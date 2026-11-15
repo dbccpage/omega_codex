@@ -1,0 +1,113 @@
+{
+  "verified": true,
+  "source": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+  "source_sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "F2IntervalDomain.extend_agrees": [
+      "propext"
+    ],
+    "F2IntervalDomain.small_increment_in_unit": [
+      "propext"
+    ],
+    "F2IntervalDomain.restrict_derivative": [
+      "propext"
+    ],
+    "F2IntervalDomain.derivative_of_extension": [
+      "propext"
+    ],
+    "F2IntervalDomain.derivative_iff_extension": [
+      "propext"
+    ],
+    "F2IntervalDomain.extension_independent": [
+      "propext"
+    ],
+    "F2IntervalDomain.max_iff_extension": [],
+    "F2IntervalDomain.score_extension": [
+      "propext"
+    ],
+    "F2IntervalDomain.activation_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.activation_interior_condition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.id_extends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.mag_extends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.id_unit_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.peak_unit_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.peak_unit_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.peak_unit_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.bowl_unit_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.bowl_unit_not_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.cusp_unit_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.cusp_unit_no_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.boundary_maximum_nonstationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.mag_no_derivative_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.boundary_extension_counterexample": [
+      "propext",
+      "Quot.sound"
+    ],
+    "F2IntervalDomain.extensions_differ_outside": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "DER-9127 scoped theorem replay; supplied ordered field, no real-host specialization. Replay with test_f2_registration --include-ignored."
+}

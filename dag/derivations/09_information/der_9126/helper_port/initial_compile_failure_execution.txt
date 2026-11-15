@@ -1,0 +1,14 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+error[E0689]: can't call method `to_bits` on ambiguous numeric type `{float}`
+  --> checks\checks_g09\tests\test_activation_foc.rs:53:19
+   |
+53 |     assert_eq!(dp.to_bits(), 0.5_f64.to_bits());
+   |                   ^^^^^^^
+   |
+help: you must specify a type for this binding, like `f32`
+   |
+51 |     let dp: f32 = 0.5 * (1.0 - 0.2) / 0.8;
+   |           +++++
+
+For more information about this error, try `rustc --explain E0689`.
+error: could not compile `checks_g09` (test "test_activation_foc") due to 1 previous error

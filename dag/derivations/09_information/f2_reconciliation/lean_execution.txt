@@ -1,0 +1,3 @@
+✔ [7/8] Built WitnessedDifference.LocalCalculus (2.1s)
+✔ [8/8] Built WitnessedDifference.ActivationScore (1.4s)
+Build completed successfully (8 jobs).

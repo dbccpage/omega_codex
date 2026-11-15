@@ -1,0 +1,420 @@
+{
+  "schema": "omega_codex.architecture_review.python_definition_context.v1",
+  "task": "T1",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "review_base": "b85dfafecdaefd7f76db80bfd78d96c01ba0aad4",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "inputs": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+      "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329",
+      "uncompressed_name": "candidates.json",
+      "uncompressed_sha256": "25ff3e9406acc087a180fca2493379382102c2f6c42aeba70bc5ff7283246e9c"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/file_context_pairs.json.gz",
+      "sha256": "56d30eaccf7e98da57fd9c4b4b45b86d6b473f57cab574c2fc619d3aa0aa1aea",
+      "uncompressed_sha256": "987bafc5d5d32b0eeab912ecc19792341e7a32e8dacf3368c6d6c44f2252648e"
+    }
+  ],
+  "results": {
+    "aliases": 1010,
+    "mixed_same_name_definition_pairs": 52,
+    "normalized_modules": 409,
+    "file_paths": 551,
+    "counts": {
+      "open_package_context": {
+        "no_observed_module_binding_for_loaded_names": 29,
+        "loaded_name_bindings_differ": 442,
+        "same_normalized_module": 72,
+        "observed_bindings_equal_other_module_changes": 413
+      },
+      "same_name_inside_rename_group": {
+        "observed_bindings_equal_other_module_changes": 34,
+        "loaded_name_bindings_differ": 8,
+        "no_observed_module_binding_for_loaded_names": 4,
+        "same_normalized_module": 8
+      }
+    },
+    "scoped_body_globals": {
+      "open_package_context": {
+        "no_measured_body_global_binding_diff": 576,
+        "body_global_binding_diff": 380
+      },
+      "same_name_inside_rename_group": {
+        "no_measured_body_global_binding_diff": 53,
+        "body_global_binding_diff": 1
+      }
+    },
+    "roles": {
+      "open_package_context": {
+        "remaining_module_context": 394,
+        "test_context": 162,
+        "paper_or_atlas_reference_code": 58,
+        "wdp_reference_and_runtime_context": 26,
+        "archived_recreated_run_source": 26,
+        "release_and_axiom_tool_source": 267,
+        "archived_runtime_snapshot": 23
+      },
+      "same_name_inside_rename_group": {
+        "test_context": 22,
+        "remaining_module_context": 32
+      }
+    },
+    "frequently_changed_binding_names": [
+      [
+        "Regime",
+        46
+      ],
+      [
+        "NewDatum",
+        23
+      ],
+      [
+        "NewForm",
+        23
+      ],
+      [
+        "ViabilityEnvelope",
+        21
+      ],
+      [
+        "NewRuleAll",
+        20
+      ],
+      [
+        "PromptGenomeV1",
+        18
+      ],
+      [
+        "CustodyTier",
+        16
+      ],
+      [
+        "import_roots",
+        16
+      ],
+      [
+        "replay_census",
+        15
+      ],
+      [
+        "ExactError",
+        14
+      ],
+      [
+        "add_instance_action",
+        13
+      ],
+      [
+        "Q",
+        13
+      ]
+    ],
+    "whole_file_line_edits_over_alias_pairs": {
+      "added": 77127,
+      "removed": 106114
+    },
+    "distinct_mixed_blob_pair_deltas": 44
+  },
+  "method": {
+    "normal_form": "Whole-module AST after removing leading string docstrings and source positions. Imports, constants, decorators, signatures and referenced names stay in the normalized tree.",
+    "observed_bindings": "Unconditional top-level imports, assignments, functions and classes. Compare only names with load sites in the matching function text and a recorded outer binding on either side.",
+    "body_global_filter": "Python symbol table identifies globally referenced names in the function and its nested blocks. A changed binding remains only for a name classified global in at least one copy.",
+    "role_label": "Textual package role by path. The remaining_module_context category covers file pairs without a narrower role in this pass."
+  },
+  "selected_examples": {
+    "census": {
+      "group": "e273072fe32ba7f52225c2d474e9b7b0937d7f8fd5728bf88cb7839dba9eaecd",
+      "coordinates": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "prior": "open_package_context",
+      "left": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "path": "dag/reviews/paper_010_support_inspection/archive/tools/replay_lean_axiom_census.py",
+        "blob": "9903272ab312e887fd88d7229852345fcd485042",
+        "line": 170,
+        "qualname": "main",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f"
+      },
+      "right": {
+        "repo": "omega_codex",
+        "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/tools/replay_lean_axiom_census.py",
+        "blob": "a0a408652120faa5ac12aeb2fb2750a8bb30b95c",
+        "line": 184,
+        "qualname": "main",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51"
+      },
+      "role": "release_and_axiom_tool_source",
+      "module_sha256": [
+        "9169c0e07d882ce582f9c212c8cf3402c471c59eed1c19d4288acd0c9057bdf1",
+        "97bf5dafd8ed27816be6848d2127d0cfef187aac8c9ec7d4e998a9ef5781a3b7"
+      ],
+      "disposition": "loaded_name_bindings_differ",
+      "inspected_names": [
+        "Path",
+        "argparse",
+        "check_census",
+        "replay_census",
+        "write_census"
+      ],
+      "body_global_binding_change_names": [
+        "replay_census"
+      ],
+      "distinct_bindings": {
+        "replay_census": [
+          [
+            [
+              "FunctionDef",
+              "7c9f8a0838dcd0ba22524d82d4bafea1a13f5a0140c6616bc458af3f33660f4a"
+            ]
+          ],
+          [
+            [
+              "FunctionDef",
+              "2230beac3144f239ec5e24d6b7408723d30a69c4905112d82ed8325107c6d1d4"
+            ]
+          ]
+        ]
+      },
+      "whole_file_line_delta": {
+        "added": 42,
+        "removed": 28
+      }
+    },
+    "pciv": {
+      "group": "03865ff19aff5bbcc6a7b7826899f31d8e9918a22b4e3cb80b57d2be62630a70",
+      "coordinates": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "prior": "open_package_context",
+      "left": {
+        "repo": "anomalon",
+        "path": "omega_engine_operating_system/adapters/prompt_civ/integration.py",
+        "blob": "723d0ffb0addded98ef158289c19232d02388e8f",
+        "line": 87,
+        "qualname": "PromptCivIntegrationRunnerV1.run_simulated_integration",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "path": "pciv/use_cases/integration.py",
+        "blob": "9faada42d3634092256dcd6cda56dbbb95396e17",
+        "line": 87,
+        "qualname": "PromptCivIntegrationRunnerV1.run_simulated_integration",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f"
+      },
+      "role": "remaining_module_context",
+      "module_sha256": [
+        "05678ac8f60dc73290ed7cfbf5c55c131394cda5f1cd3c8ba3e580f3bf574bc0",
+        "a712464676ba3c0c2f2db631431a11bd165f55d479fd4c3ea784521d8573ff79"
+      ],
+      "disposition": "loaded_name_bindings_differ",
+      "inspected_names": [
+        "CustodyTier",
+        "Fraction",
+        "PLACEHOLDER_WITNESS",
+        "PromptCivEventV1",
+        "PromptCivIntegrationReceiptV1",
+        "PromptGenomeV1",
+        "ProtectedSpanV1",
+        "RelationshipType",
+        "hashlib",
+        "json",
+        "seal_causal_witness"
+      ],
+      "body_global_binding_change_names": [
+        "CustodyTier",
+        "PLACEHOLDER_WITNESS",
+        "PromptCivEventV1",
+        "PromptGenomeV1",
+        "ProtectedSpanV1",
+        "seal_causal_witness"
+      ],
+      "distinct_bindings": {
+        "CustodyTier": [
+          [
+            [
+              "from",
+              ".record",
+              "CustodyTier"
+            ]
+          ],
+          [
+            [
+              "from",
+              "..domain.models",
+              "CustodyTier"
+            ]
+          ]
+        ],
+        "PLACEHOLDER_WITNESS": [
+          [
+            [
+              "from",
+              "omega_engine_prompt_civilization.domain.causal_witness",
+              "PLACEHOLDER_WITNESS"
+            ]
+          ],
+          [
+            [
+              "from",
+              "pciv.domain.causal_witness",
+              "PLACEHOLDER_WITNESS"
+            ]
+          ]
+        ],
+        "PromptCivEventV1": [
+          [
+            [
+              "from",
+              ".event_log",
+              "PromptCivEventV1"
+            ]
+          ],
+          [
+            [
+              "from",
+              "..infrastructure.event_log",
+              "PromptCivEventV1"
+            ]
+          ]
+        ],
+        "PromptGenomeV1": [
+          [
+            [
+              "from",
+              ".record",
+              "PromptGenomeV1"
+            ]
+          ],
+          [
+            [
+              "from",
+              "..domain.models",
+              "PromptGenomeV1"
+            ]
+          ]
+        ],
+        "ProtectedSpanV1": [
+          [
+            [
+              "from",
+              ".record",
+              "ProtectedSpanV1"
+            ]
+          ],
+          [
+            [
+              "from",
+              "..domain.models",
+              "ProtectedSpanV1"
+            ]
+          ]
+        ],
+        "seal_causal_witness": [
+          [
+            [
+              "from",
+              "omega_engine_prompt_civilization.domain.causal_witness",
+              "seal_causal_witness"
+            ]
+          ],
+          [
+            [
+              "from",
+              "pciv.domain.causal_witness",
+              "seal_causal_witness"
+            ]
+          ]
+        ]
+      },
+      "whole_file_line_delta": {
+        "added": 15,
+        "removed": 13
+      }
+    }
+  },
+  "context_sources": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "path": "dag/reviews/paper_010_support_inspection/archive/tools/replay_lean_axiom_census.py",
+      "blob": "9903272ab312e887fd88d7229852345fcd485042",
+      "line": 170,
+      "qualname": "main",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "start": 141,
+      "end": 169,
+      "sha256": "c73bf94a0b15a3c7017578f4983a9044f3896609325bda2a7e7ddfba6c44f00d"
+    },
+    {
+      "repo": "omega_codex",
+      "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/tools/replay_lean_axiom_census.py",
+      "blob": "a0a408652120faa5ac12aeb2fb2750a8bb30b95c",
+      "line": 184,
+      "qualname": "main",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "start": 145,
+      "end": 183,
+      "sha256": "a56e9b9e237a9a503fec641d79d0b82d37647c55af1210a5ac729328c21e200e"
+    },
+    {
+      "repo": "anomalon",
+      "path": "omega_engine_operating_system/adapters/prompt_civ/integration.py",
+      "blob": "723d0ffb0addded98ef158289c19232d02388e8f",
+      "line": 87,
+      "qualname": "PromptCivIntegrationRunnerV1.run_simulated_integration",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "start": 22,
+      "end": 39,
+      "sha256": "3432d11c1a1118a97baa9473d28ff4b425fc6275f253dfa86b6b21ec45711e14"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "path": "pciv/use_cases/integration.py",
+      "blob": "9faada42d3634092256dcd6cda56dbbb95396e17",
+      "line": 87,
+      "qualname": "PromptCivIntegrationRunnerV1.run_simulated_integration",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "start": 19,
+      "end": 36,
+      "sha256": "e49fe90496731ec2b18185a72d76ec8e07e10e5be2827b15697fd295d0fe47fa"
+    }
+  ],
+  "identity": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/context_comparisons.json.gz",
+    "sha256": "4f3b92e5707ca8209faa13e948ab5eb07489c5145770398302ca72d4fe493b12",
+    "uncompressed_sha256": "bd28b4199dc88331610d3aeadf1c1ac9897458dd77fe03163e3ac30afb3c7b58"
+  },
+  "commands": [
+    {
+      "command": "Anomalon venv python.exe -I -B - <pinned AST and symbol table audit>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "scope": "Parse exact Git source as data, compare 1,010 alias coordinates, and measure loaded names and enclosing declarations."
+    },
+    {
+      "command": "node <pin and line-range readback>; git cat-file --batch-check",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "scope": "Independently check 551 pinned paths, all prior-index coordinates, dispositions, and 44 new ordered blob line comparisons."
+    }
+  ],
+  "limits": "The evidence covers module syntax and directly declared bindings. It leaves computed bindings, transitive imported definitions, execution and the broader semantic search open."
+}

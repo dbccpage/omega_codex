@@ -1,0 +1,1653 @@
+{
+  "evidence_tag": "ran",
+  "source_scope": "37 measured current-review component scopes in six repositories and a linked earlier Anomalon component census at both Anomalon pins.",
+  "source_revisions": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "method": {
+    "tracked_file_modes": [
+      "100644",
+      "100755"
+    ],
+    "measured_extensions": [
+      ".rs",
+      ".py",
+      ".lean",
+      ".md"
+    ],
+    "source_lines": "Trimmed nonblank UTF-8 lines, including exactly scoped tests, generated source and retained snapshots.",
+    "rust_test_markers": "Standalone #[test] lines.",
+    "python_test_markers": "Trimmed def test_ and async def test_ lines.",
+    "lean_markers": "Line heads theorem or lemma after optional modifiers. Counts are lexical.",
+    "matched_scope_paths": "Each entry matches an exact file path or a directory prefix followed by /."
+  },
+  "component_scopes": [
+    {
+      "id": "pfp-envelope",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "PFP envelope and workflow implementation",
+      "paths": [
+        "pfp",
+        "pfp_core",
+        "workflows"
+      ],
+      "metrics": {
+        "regular_tracked_files": 18285,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 3330,
+        "python_nonblank": 475128,
+        "python_test_definitions": 7003,
+        "lean_files": 117,
+        "lean_nonblank": 14198,
+        "lean_theorem_or_lemma_heads": 2144,
+        "markdown_files": 662,
+        "markdown_nonblank": 46762,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable protocol, registry and adapters",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "README.md",
+        "blob": "20d1ae4dc48ac40d9575b96af43b734856adc8a5",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Prior scoped FidelityAdequacy elaboration concerns the proposal boundary."
+    },
+    {
+      "id": "pfp-native",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Native PFP packet and runtime crates",
+      "paths": [
+        "code/rust/pfp",
+        "code/rust/pfp_runtime"
+      ],
+      "metrics": {
+        "regular_tracked_files": 136,
+        "rust_files": 134,
+        "rust_nonblank": 64164,
+        "rust_standalone_test_attributes": 664,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable Rust workspace members",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "code/rust/Cargo.toml",
+        "blob": "458103fa3ed4bff4c2b146db9f27374daa6f70eb",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Source-bound packet and Rust drift comparisons in T1."
+    },
+    {
+      "id": "pciv",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "PCIV reference and native crate",
+      "paths": [
+        "pciv",
+        "code/rust/core_prompt_civilization"
+      ],
+      "metrics": {
+        "regular_tracked_files": 176,
+        "rust_files": 32,
+        "rust_nonblank": 13453,
+        "rust_standalone_test_attributes": 154,
+        "python_files": 96,
+        "python_nonblank": 13238,
+        "python_test_definitions": 207,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 28,
+        "markdown_nonblank": 1663,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable prompt-evolution and lineage code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pciv/documentation/README.md",
+        "blob": "a1c5d581d0bec055a33814ea9bc6da00a9bae68e",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Finite Pareto and receipt checks in the custody crosswalk."
+    },
+    {
+      "id": "eis",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "EIS reference and native crate",
+      "paths": [
+        "eis",
+        "code/rust/core_epistemic_immune_system"
+      ],
+      "metrics": {
+        "regular_tracked_files": 290,
+        "rust_files": 17,
+        "rust_nonblank": 5508,
+        "rust_standalone_test_attributes": 24,
+        "python_files": 115,
+        "python_nonblank": 16721,
+        "python_test_definitions": 413,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 8,
+        "markdown_nonblank": 489,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable screening and admission code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "eis/antiskills/README.md",
+        "blob": "8dbc909722d515f5dc4a3f73b10395fa6bebd92e",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The admission parser and scope checks are compared in T1."
+    },
+    {
+      "id": "operads",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Operads, theory and vocabulary generator",
+      "paths": [
+        "operads",
+        "code/rust/core_operads",
+        "code/rust/core_operad_theory",
+        "code/rust/core_operad_canon"
+      ],
+      "metrics": {
+        "regular_tracked_files": 2165,
+        "rust_files": 51,
+        "rust_nonblank": 13541,
+        "rust_standalone_test_attributes": 97,
+        "python_files": 682,
+        "python_nonblank": 93946,
+        "python_test_definitions": 1403,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 824,
+        "markdown_nonblank": 42064,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable code and generated consumers",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "code/rust/core_operad_canon/Cargo.toml",
+        "blob": "898db8b9231c5c94db56ea0b194770b530fa7a4c",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Fresh vocabulary generator tests are scoped to core_operad_canon."
+    },
+    {
+      "id": "governance",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Governance and contract declarations",
+      "paths": [
+        "governance",
+        "ops/governance",
+        "code/rust/core_contracts",
+        "code/rust/core_policy"
+      ],
+      "metrics": {
+        "regular_tracked_files": 372,
+        "rust_files": 99,
+        "rust_nonblank": 36333,
+        "rust_standalone_test_attributes": 450,
+        "python_files": 190,
+        "python_nonblank": 12462,
+        "python_test_definitions": 65,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 1,
+        "markdown_nonblank": 63,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable and generated contract material",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "governance/README.md",
+        "blob": "a2dd58711f1706079dada393cbb7c3d7804e9b16",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Prior contract replay covered declared fixtures and pinned corpora."
+    },
+    {
+      "id": "benchmark",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Industry-replacement benchmark and graders",
+      "paths": [
+        "benchmarks/industry_replacement"
+      ],
+      "metrics": {
+        "regular_tracked_files": 45,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 25,
+        "python_nonblank": 3241,
+        "python_test_definitions": 60,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 13,
+        "markdown_nonblank": 627,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable benchmark package",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "benchmarks/industry_replacement/README.md",
+        "blob": "1ea96b6347b3d8236db5d3e498809fe06f810158",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Offline replay and ablation evidence are bounded by the pinned tasks."
+    },
+    {
+      "id": "outer-engine-rust",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Outer ops engine Rust paths",
+      "paths": [
+        "ops/engine/crates_rs"
+      ],
+      "metrics": {
+        "regular_tracked_files": 42,
+        "rust_files": 25,
+        "rust_nonblank": 19396,
+        "rust_standalone_test_attributes": 207,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Separate Rust tree and duplicate custody",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "code/rust/Cargo.toml",
+        "blob": "458103fa3ed4bff4c2b146db9f27374daa6f70eb",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Counts refer to paths outside the root code/rust workspace."
+    },
+    {
+      "id": "proofs",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Lean proof and supporting components",
+      "paths": [
+        "lean4"
+      ],
+      "metrics": {
+        "regular_tracked_files": 17,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 11,
+        "lean_nonblank": 3121,
+        "lean_theorem_or_lemma_heads": 212,
+        "markdown_files": 1,
+        "markdown_nonblank": 36,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Lean proof code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "lean4/FidelityAdequacy.lean",
+        "blob": "eea8c4ed1c4ebd8aa241502c069171f32d588344",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "FidelityAdequacy elaborated in the prior scoped check."
+    },
+    {
+      "id": "pfp-fixtures",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "PFP fixture and receipt subtree",
+      "paths": [
+        "pfp/fixtures"
+      ],
+      "metrics": {
+        "regular_tracked_files": 21,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 3,
+        "python_nonblank": 664,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 1,
+        "markdown_nonblank": 37,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Retained fixtures and source snapshots",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "README.md",
+        "blob": "20d1ae4dc48ac40d9575b96af43b734856adc8a5",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "This subset is included in the envelope and workflow row."
+    },
+    {
+      "id": "operads-receipts",
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "Operads retained receipts",
+      "paths": [
+        "operads/receipts"
+      ],
+      "metrics": {
+        "regular_tracked_files": 622,
+        "rust_files": 1,
+        "rust_nonblank": 51,
+        "rust_standalone_test_attributes": 2,
+        "python_files": 52,
+        "python_nonblank": 8705,
+        "python_test_definitions": 100,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 76,
+        "markdown_nonblank": 3194,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Retained receipts and source snapshots",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "operads/canon/operad_canon.json",
+        "blob": "5411339e55dec36aaa502992d7f302e716a77739",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "This subset is included in the operads and generator row."
+    },
+    {
+      "id": "lggr-reference",
+      "repo": "local_green_global_red_lggr",
+      "component": "LGGR reference implementation",
+      "paths": [
+        "lggr",
+        "tests/test_descent.py",
+        "tests/test_witnesses.py",
+        "tests/test_transport.py",
+        "tests/test_linear.py",
+        "tests/test_streaming.py"
+      ],
+      "metrics": {
+        "regular_tracked_files": 15,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 15,
+        "python_nonblank": 56745,
+        "python_test_definitions": 94,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable reference code and selected tests",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "local_green_global_red_lggr",
+        "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "README.md",
+        "blob": "04d95362cee5dcfc584a740684839b2a6d558649",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Earlier 49-test replay covers descent and witness scopes."
+    },
+    {
+      "id": "lggr-guard",
+      "repo": "local_green_global_red_lggr",
+      "component": "Composition guard, replay and ledger",
+      "paths": [
+        "lggr_guard",
+        "tests/test_lggr_guard.py",
+        "tests/test_lggr_guard_ledger.py"
+      ],
+      "metrics": {
+        "regular_tracked_files": 17,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 15,
+        "python_nonblank": 1537,
+        "python_test_definitions": 28,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 2,
+        "markdown_nonblank": 198,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable pre-merge guard",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "local_green_global_red_lggr",
+        "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "lggr_guard/README.md",
+        "blob": "e53680f88a6cff3bfb7f979493b79a306d020917",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Fresh offline tests cover fixture composition and ledger behavior."
+    },
+    {
+      "id": "lggr-lean",
+      "repo": "local_green_global_red_lggr",
+      "component": "Standalone Lean modules",
+      "paths": [
+        "lean4"
+      ],
+      "metrics": {
+        "regular_tracked_files": 9,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 6,
+        "lean_nonblank": 7867,
+        "lean_theorem_or_lemma_heads": 235,
+        "markdown_files": 1,
+        "markdown_nonblank": 34,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Lean proof code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "local_green_global_red_lggr",
+        "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "lean4/LggrVII.lean",
+        "blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Prior Lean replay covers VII and VIII."
+    },
+    {
+      "id": "lggr-swarm",
+      "repo": "local_green_global_red_lggr",
+      "component": "Swarm experiments and exact grader",
+      "paths": [
+        "experiments",
+        "code/operations/swarm",
+        "tests/test_lggr_rsi_swarm.py"
+      ],
+      "metrics": {
+        "regular_tracked_files": 368,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 64,
+        "python_nonblank": 37124,
+        "python_test_definitions": 96,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 12,
+        "markdown_nonblank": 1535,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable research and retained results",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "local_green_global_red_lggr",
+        "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "experiments/lggr_rsi_swarm/REPORT.md",
+        "blob": "c314866522c2d7cdf91099ae7d3053003436d66c",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Prior replay covered source-bound development fixtures."
+    },
+    {
+      "id": "lggr-papers",
+      "repo": "local_green_global_red_lggr",
+      "component": "Paper packages and bundled implementations",
+      "paths": [
+        "papers"
+      ],
+      "metrics": {
+        "regular_tracked_files": 940,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 229,
+        "python_nonblank": 46801,
+        "python_test_definitions": 777,
+        "lean_files": 96,
+        "lean_nonblank": 12494,
+        "lean_theorem_or_lemma_heads": 874,
+        "markdown_files": 192,
+        "markdown_nonblank": 16380,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Paper packages with executable evidence",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "local_green_global_red_lggr",
+        "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "papers/README.md",
+        "blob": "6825284137c437d73ec5c5e65607c575092ae7a1",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Selected paper axiom checks and custody comparisons are in the appendices."
+    },
+    {
+      "id": "codex-lean",
+      "repo": "omega_codex",
+      "component": "Active Lean library",
+      "paths": [
+        "lean4"
+      ],
+      "metrics": {
+        "regular_tracked_files": 354,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 350,
+        "lean_nonblank": 122782,
+        "lean_theorem_or_lemma_heads": 9501,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Lean proof code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lakefile.toml",
+        "blob": "cb1b76b624eebaddb728a0dea8950d57b605c870",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Exact declaration and axiom checks are in the spine."
+    },
+    {
+      "id": "codex-rust",
+      "repo": "omega_codex",
+      "component": "Rust kernels and their workspace tests",
+      "paths": [
+        "code/rust/src",
+        "code/rust/tests"
+      ],
+      "metrics": {
+        "regular_tracked_files": 216,
+        "rust_files": 211,
+        "rust_nonblank": 55893,
+        "rust_standalone_test_attributes": 1204,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable Rust mirrors",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/Cargo.toml",
+        "blob": "a53d2c16e329e6d9e0dead108955cb7551618a19",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The sharp horizon replay was scoped to the presentation decoder."
+    },
+    {
+      "id": "codex-checks",
+      "repo": "omega_codex",
+      "component": "Repository and finite-model Rust check crates",
+      "paths": [
+        "code/rust/checks"
+      ],
+      "metrics": {
+        "regular_tracked_files": 480,
+        "rust_files": 448,
+        "rust_nonblank": 104705,
+        "rust_standalone_test_attributes": 1859,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable checks and finite fixtures",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "CONTRIBUTING.md",
+        "blob": "49d3a4650e0602d1c8efbbda579a69f3ab5ff8f1",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The derivation DAG validator and scoped case replays passed."
+    },
+    {
+      "id": "codex-atlas",
+      "repo": "omega_codex",
+      "component": "Atlas, retained source and derivation prose",
+      "paths": [
+        "atlas",
+        "dag/derivations"
+      ],
+      "metrics": {
+        "regular_tracked_files": 6345,
+        "rust_files": 91,
+        "rust_nonblank": 17061,
+        "rust_standalone_test_attributes": 227,
+        "python_files": 2162,
+        "python_nonblank": 277851,
+        "python_test_definitions": 5441,
+        "lean_files": 737,
+        "lean_nonblank": 118523,
+        "lean_theorem_or_lemma_heads": 8024,
+        "markdown_files": 1387,
+        "markdown_nonblank": 163183,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Claim ledger and archived evidence",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "atlas/claims/README.md",
+        "blob": "ef1fd432b39b87a39cd4343b76e89413278202a5",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Source counts include archived code under these paths."
+    },
+    {
+      "id": "institutions-reference",
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "component": "Witnessed decision reference",
+      "paths": [
+        "witnessed_decisions",
+        "tests/test_finite.py",
+        "tests/test_institution.py",
+        "tests/test_longitudinal.py"
+      ],
+      "metrics": {
+        "regular_tracked_files": 21,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 21,
+        "python_nonblank": 4676,
+        "python_test_definitions": 49,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable reference",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+        "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "path": "documentation/programme/institution.md",
+        "blob": "a493c6f8c9004e77943e2bdcd5a63dc9f74f647d",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Prior 38-test institution and longitudinal replay."
+    },
+    {
+      "id": "institutions-inquiry",
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "component": "Independent inquiry implementation",
+      "paths": [
+        "code/python"
+      ],
+      "metrics": {
+        "regular_tracked_files": 3,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 2,
+        "python_nonblank": 211,
+        "python_test_definitions": 13,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable boundary fixture",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+        "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "path": "lean4/InquiryBoundary.lean",
+        "blob": "d00808e3735433e3b416e5255aaa8a480c7e4642",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Fresh replay passed 13 finite inquiry tests."
+    },
+    {
+      "id": "institutions-lean",
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "component": "Institution and inquiry Lean source",
+      "paths": [
+        "lean4"
+      ],
+      "metrics": {
+        "regular_tracked_files": 5,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 3,
+        "lean_nonblank": 165,
+        "lean_theorem_or_lemma_heads": 18,
+        "markdown_files": 1,
+        "markdown_nonblank": 8,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Lean proof code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+        "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "path": "lean4/Institution.lean",
+        "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Institution and InquiryBoundary elaborated."
+    },
+    {
+      "id": "institutions-rust-shell",
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "component": "Standalone Rust directory",
+      "paths": [
+        "code/rust"
+      ],
+      "metrics": {
+        "regular_tracked_files": 1,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Scaffold",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+        "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "path": "code/rust/tests/.gitkeep",
+        "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "first_nonblank": 0,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The root Rust directory contains a placeholder. Paper packages have separate Rust material."
+    },
+    {
+      "id": "institutions-papers",
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "component": "Paper packages, including 004 and 005",
+      "paths": [
+        "papers"
+      ],
+      "metrics": {
+        "regular_tracked_files": 1138,
+        "rust_files": 10,
+        "rust_nonblank": 4285,
+        "rust_standalone_test_attributes": 47,
+        "python_files": 187,
+        "python_nonblank": 24649,
+        "python_test_definitions": 361,
+        "lean_files": 117,
+        "lean_nonblank": 14709,
+        "lean_theorem_or_lemma_heads": 1165,
+        "markdown_files": 127,
+        "markdown_nonblank": 21811,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Paper packages with executable evidence",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+        "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "path": "documentation/programme/research_core.md",
+        "blob": "231e2b840f0662abf31b3e1018c105ed023f7e66",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Package checks and ownership stay scoped to the paper evidence."
+    },
+    {
+      "id": "genesis-core",
+      "repo": "19L57G1",
+      "component": "Sealed derivation engine and Lean core",
+      "paths": [
+        "lean4/Derivation",
+        "lean4/Derivation.lean",
+        "code"
+      ],
+      "metrics": {
+        "regular_tracked_files": 137,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 60,
+        "python_nonblank": 14523,
+        "python_test_definitions": 0,
+        "lean_files": 76,
+        "lean_nonblank": 28817,
+        "lean_theorem_or_lemma_heads": 1674,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable seed derivation and formalization",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "19L57G1",
+        "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "path": "CLAUDE.md",
+        "blob": "c4210d409880114ef11e9836ab3c9999d3428064",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "PrimDiff and Inertia elaborated at the review pin."
+    },
+    {
+      "id": "genesis-tests",
+      "repo": "19L57G1",
+      "component": "Top-level sealed derivation tests",
+      "paths": [
+        "tests"
+      ],
+      "metrics": {
+        "regular_tracked_files": 63,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 61,
+        "python_nonblank": 13295,
+        "python_test_definitions": 794,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable tests and custody fixtures",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "19L57G1",
+        "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "path": "CLAUDE.md",
+        "blob": "c4210d409880114ef11e9836ab3c9999d3428064",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The count measures declarations. It carries no full-suite claim."
+    },
+    {
+      "id": "genesis-actors",
+      "repo": "19L57G1",
+      "component": "Actor, institutional and observer follow-up",
+      "paths": [
+        "research/actor_institution",
+        "research/institution_forces",
+        "research/limit_and_observer"
+      ],
+      "metrics": {
+        "regular_tracked_files": 88,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 34,
+        "python_nonblank": 7547,
+        "python_test_definitions": 214,
+        "lean_files": 15,
+        "lean_nonblank": 2767,
+        "lean_theorem_or_lemma_heads": 176,
+        "markdown_files": 14,
+        "markdown_nonblank": 2890,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable follow-up research and Lean",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "19L57G1",
+        "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "path": "research/actor_institution/README.md",
+        "blob": "5b4a63ed26f4a39eaf074345b236f2c3b6b321dd",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The spine gives the specific joint-knowledge and ballot results."
+    },
+    {
+      "id": "genesis-scaffold",
+      "repo": "19L57G1",
+      "component": "Research package scaffold",
+      "paths": [
+        "research/_scaffold"
+      ],
+      "metrics": {
+        "regular_tracked_files": 18,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 4,
+        "python_nonblank": 506,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 1,
+        "markdown_nonblank": 193,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Scaffold and verification templates",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "19L57G1",
+        "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "path": "research/README.md",
+        "blob": "e157b4a88cbf4ae5d1d4acbca887e6b3d7df6b94",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The package provides starting files rather than an additional result."
+    },
+    {
+      "id": "genesis-paper",
+      "repo": "19L57G1",
+      "component": "Sealed paper and claim ledger",
+      "paths": [
+        "paper"
+      ],
+      "metrics": {
+        "regular_tracked_files": 30,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 29,
+        "markdown_nonblank": 12598,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Paper and claim ledger",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "19L57G1",
+        "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "path": "paper/paper_claim_ledger.md",
+        "blob": "b91e39703644985e1c62f158d01ca46ce9c78ce8",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The sealed boundary is documented in CLAUDE.md."
+    },
+    {
+      "id": "tfq-import",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "Imported WitnessedDifference Lean package",
+      "paths": [
+        "lean4/Imported/WitnessedDifference"
+      ],
+      "metrics": {
+        "regular_tracked_files": 94,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 47,
+        "lean_nonblank": 11698,
+        "lean_theorem_or_lemma_heads": 729,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Imported Lean proof code",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/lean-toolchain",
+        "blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "WdpBatch3 replay checked the exact axiom boundary."
+    },
+    {
+      "id": "tfq-chsh",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "CHSH Lean and Rust check",
+      "paths": [
+        "lean4/CHSHNormAdmission.lean",
+        "code/rust/src/chsh_norm_admission"
+      ],
+      "metrics": {
+        "regular_tracked_files": 9,
+        "rust_files": 4,
+        "rust_nonblank": 579,
+        "rust_standalone_test_attributes": 10,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 1,
+        "lean_nonblank": 2035,
+        "lean_theorem_or_lemma_heads": 114,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Lean statement and finite Rust checks",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/CHSHNormAdmission.lean",
+        "blob": "f6dfe37043bf9db5b4d9266558b9d9cc87432c79",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The spine records its real norm and parallelogram assumptions."
+    },
+    {
+      "id": "tfq-contract-prompt",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "Lean challenge stubs",
+      "paths": [
+        "lean4/contract/challenge"
+      ],
+      "metrics": {
+        "regular_tracked_files": 301,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 301,
+        "lean_nonblank": 13619,
+        "lean_theorem_or_lemma_heads": 1492,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Scaffold for submitted proofs",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/lean-toolchain",
+        "blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The challenge and solution directories have distinct roles."
+    },
+    {
+      "id": "tfq-contract-replay",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "Lean solution and group surfaces",
+      "paths": [
+        "lean4/contract/solution",
+        "lean4/contract/group"
+      ],
+      "metrics": {
+        "regular_tracked_files": 315,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 315,
+        "lean_nonblank": 14249,
+        "lean_theorem_or_lemma_heads": 1492,
+        "markdown_files": 0,
+        "markdown_nonblank": 0,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable proof wrappers",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/lean-toolchain",
+        "blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "These counts establish no fresh full contract build."
+    },
+    {
+      "id": "tfq-native",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "Active Rust paths",
+      "paths": [
+        "code/rust"
+      ],
+      "metrics": {
+        "regular_tracked_files": 3051,
+        "rust_files": 1017,
+        "rust_nonblank": 310266,
+        "rust_standalone_test_attributes": 4527,
+        "python_files": 2,
+        "python_nonblank": 186,
+        "python_test_definitions": 0,
+        "lean_files": 66,
+        "lean_nonblank": 5697,
+        "lean_theorem_or_lemma_heads": 833,
+        "markdown_files": 7,
+        "markdown_nonblank": 1452,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Executable Rust verification",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "code/rust/Cargo.toml",
+        "blob": "9809af6dcc07602b718b5892c3ff138336f0f6c6",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "Fresh full workspace health remains open."
+    },
+    {
+      "id": "tfq-vendor",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "Vendored engine",
+      "paths": [
+        "vendor/engine"
+      ],
+      "metrics": {
+        "regular_tracked_files": 3067,
+        "rust_files": 2255,
+        "rust_nonblank": 812806,
+        "rust_standalone_test_attributes": 11013,
+        "python_files": 5,
+        "python_nonblank": 701,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 38,
+        "markdown_nonblank": 4394,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Vendored runtime and evidence",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "vendor/engine/Cargo.toml",
+        "blob": "e09aa25ef036e03bf4121d5d565ca4b14e6dee91",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "The pinned vendor inventory compares exact files and fixture drift."
+    },
+    {
+      "id": "tfq-claims",
+      "repo": "theory_of_finite_quantum_mechanics",
+      "component": "Derivation ledger and documented proof targets",
+      "paths": [
+        "dag/derivations/06_wdp",
+        "dag/derivations/09_finite_hilbert",
+        "dag/derivations/10_finite_qm_core"
+      ],
+      "metrics": {
+        "regular_tracked_files": 134,
+        "rust_files": 0,
+        "rust_nonblank": 0,
+        "rust_standalone_test_attributes": 0,
+        "python_files": 0,
+        "python_nonblank": 0,
+        "python_test_definitions": 0,
+        "lean_files": 0,
+        "lean_nonblank": 0,
+        "lean_theorem_or_lemma_heads": 0,
+        "markdown_files": 130,
+        "markdown_nonblank": 16724,
+        "lossy_utf8_files": 0
+      },
+      "classification": "Derivative claim prose and scoped evidence",
+      "counts_evidence_tag": "ran",
+      "classification_evidence_tag": "read",
+      "source": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "README.md",
+        "blob": "3417293e4fef39ca1981c96b78da976810052a42",
+        "first_nonblank": 1,
+        "configured_anchor_found": true
+      },
+      "prior_evidence": "These selected directories trace the spine through admitted finite structure."
+    }
+  ],
+  "independent_check": {
+    "scopes": 37,
+    "matched": 37,
+    "git_mode": "-a",
+    "pfp_receipt_paths_omitted_in_I_mode": 58,
+    "fixture_source_blobs": 36
+  },
+  "tfq_contract_scaffold": {
+    "challenge_paths_with_standalone_sorry": 301,
+    "challenge_standalone_sorry_lines": 1492,
+    "solution_paths_with_standalone_sorry": 0,
+    "solution_standalone_sorry_lines": 0
+  },
+  "fresh_checks": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "component": "operads",
+      "test_cases": 4,
+      "exit_code": 0,
+      "tool": "Cargo and rustc 1.99.0",
+      "command": "cargo test --offline --manifest-path SCRATCH/pfp-fixture/code/rust/Cargo.toml -p core_operad_canon --test canon",
+      "scope": "Isolated one-member workspace with pinned source and fixtures and cached serde 1.0.229. The test normalizes CRLF before comparing generated Python and JSON.",
+      "log_sha256": "5f2a2d24e71603b5c5a4c8acfd18cc016c23e163adde5606b61088dab4055813"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "component": "lggr-guard",
+      "test_cases": 28,
+      "exit_code": 0,
+      "tool": "Python 3.13.11 unittest",
+      "command": "python -B -S -m unittest discover -s tests -p test_lggr_guard*.py -v",
+      "scope": "Two existing guard test files with exact project modules and temporary local Git fixtures. No remote checks.",
+      "log_sha256": "01228d9215a83ae1bd58ba2baeb4b1736a347635bf66415b7c311cd66d429d9d"
+    },
+    {
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "component": "institutions-inquiry",
+      "test_cases": 13,
+      "exit_code": 0,
+      "tool": "Python 3.13.11 unittest",
+      "command": "python -B -S -m unittest discover -s tests -p test_inquiry_boundary.py -v",
+      "scope": "Independent finite inquiry oracles from two pinned source files.",
+      "log_sha256": "633647d119af68998621b618a15636c92b606ef542fab50b339ac633bd95ba14"
+    }
+  ],
+  "count_commands": [
+    {
+      "command": "rustc --edition=2021 -O -C debuginfo=0 census.rs -o census.exe",
+      "exit_code": 0
+    },
+    {
+      "command": "census.exe REPOSITORY PIN SCOPE_TSV",
+      "exit_code": 0,
+      "scope": "One invocation for each of six repositories."
+    },
+    {
+      "command": "node independent.cjs",
+      "exit_code": 0,
+      "scope": "Pinned Git grep with independent filters, source anchors and fixture-byte verification."
+    }
+  ],
+  "platform_tools": {
+    "git": "2.54.0.windows.1",
+    "node": "25.3.0",
+    "rustc": "1.99.0"
+  },
+  "pinned_check_fixture_inputs": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/Cargo.toml",
+      "blob": "898db8b9231c5c94db56ea0b194770b530fa7a4c"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/src/bin/operad_canon.rs",
+      "blob": "865b5c9c8093a089fdcf3561c40e5a678e8ef8d4"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/src/lib.rs",
+      "blob": "833b874adf2034c0465637696fc8bfb35eb04d0c"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/src/render.rs",
+      "blob": "59d6c61b175bd8556edc0c08598cbde3094eaffd"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/src/subcolour.rs",
+      "blob": "b84d85061345a494adf57c6016e537213af81ae2"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/src/types.rs",
+      "blob": "100d28e7cde0db82a4ca71edbeebc49aceb2d54c"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "code/rust/core_operad_canon/tests/canon.rs",
+      "blob": "3d3c0b403f359a5d22dfdf7b93b2340d7e6553c8"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "operads/canon/_generated.py",
+      "blob": "ce0721ddd7ff33d5e549c13740a528a280180a3e"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "operads/canon/operad_canon.json",
+      "blob": "5411339e55dec36aaa502992d7f302e716a77739"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/__init__.py",
+      "blob": "363a1a02c0359a3ea690546dc6485fe566e86ad5"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/__main__.py",
+      "blob": "49fdf6942981356d4390774976d3923e9a3ab4e3"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/benchmarks.py",
+      "blob": "4eb3f8b9bdac359af95d529dd89da5d84276e60f"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/common.py",
+      "blob": "396a74886e52a7ee4feb95ad8f68fedd61e133a6"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/descent.py",
+      "blob": "301a617ee2b8bc8974c6317d10ddb7f6be5064e8"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/examples.py",
+      "blob": "bfb14453ce9aeeebe540c6deee2c48144d519e7b"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/linear.py",
+      "blob": "0b2e5429df5ec8ddb6ea633355872da89c285e42"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/streaming.py",
+      "blob": "9fffb7dc36e0e96f37a494d9cba4f0aa2609132a"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/transport.py",
+      "blob": "f6d82b45c48a64577377677f2789b45f1e6c897c"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr/witnesses.py",
+      "blob": "97c38fb24643cfa8492de09f527df6805e17df9c"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/__init__.py",
+      "blob": "f30b76c794e21502f3bc4b92cec87451804c14b9"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/__main__.py",
+      "blob": "a3793f68f78fb58af834271dbe0b9c9a936aae10"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/compose.py",
+      "blob": "22f9fbacf070c18f05d58c0a5fdaf7c3dae2d6e5"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/demo.py",
+      "blob": "4ac493fd422754ca5ecc5eadcad0e1e448340ec1"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/frozen.py",
+      "blob": "cdf4c27fcf4930c5e5f120ae41776ba16bc70610"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/gate.py",
+      "blob": "a89baa7e94922a61ae46e3277cf7e0a0f883f125"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/git.py",
+      "blob": "0df4f87c838440f0da5282f98c659f80363acca2"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/ledger.py",
+      "blob": "3a62397f5f80896404060b2b6cf40856b81c3f27"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/ledger_cli.py",
+      "blob": "f69258126de8b72637f9868216741d76b3b93067"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/ledger_demo.py",
+      "blob": "adcf325e23254c34e57e0912e2f62d318991b37d"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/log.py",
+      "blob": "7e8a2731ff1b9b4f420e2307ee7f5f797c53cbbb"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/model.py",
+      "blob": "0702baab6a45007199c75d7084999e446850dd72"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "lggr_guard/replay.py",
+      "blob": "6271d930807944ac0840c1e1f8d3d13ec69ef2e4"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "tests/test_lggr_guard.py",
+      "blob": "ce5e69786df3084c3131745be7cc1476ca9736d3"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "rev": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "path": "tests/test_lggr_guard_ledger.py",
+      "blob": "15e93cb71ee034f6ee54aa0312a8fe0d87cc226b"
+    },
+    {
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+      "path": "code/python/inquiry_boundary.py",
+      "blob": "3005c0f7d08c5aeddd91d251e42e6310f8ad2b50"
+    },
+    {
+      "repo": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "rev": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+      "path": "code/python/tests/test_inquiry_boundary.py",
+      "blob": "d4ae165472c85071513dc827eafb916cd2dc6cae"
+    }
+  ],
+  "scratch_sha256": {
+    "census.rs": "6056f701a731fb33f29a7cdd301d1f2ec49ca251458c461f123561a83b2776e6",
+    "prepare.cjs": "cf76fa4c49f448fd0ecaa35dfaa0370f03db33a386a2dd8c0bc793be5820db66",
+    "independent.cjs": "2f8f33cfc386aa477ecc8ef4ecd7417f2c85654cdeb462dabdb14e6b05306e63",
+    "independent.json": "33a3612d7c57bb2784da707a42563d08ec43b7c7c188b77bb7d563d32ef6eb13",
+    "fixture-inputs.json": "23ee495c7c270c25189dacecaa605837a65946ad42950af28736e98eebda7d1d",
+    "pfp-fixture/code/rust/Cargo.toml": "44d8245340561fb3befc44931247911e1d8daa064a5c79c5fc551758622c989d",
+    "pfp-fixture/code/rust/Cargo.lock": "d2937374b05a77f1fbd1e792efbde97fe879b4db6add757220c52f04d896407d"
+  }
+}

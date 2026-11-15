@@ -21,32 +21,262 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "b8e0b69a6c5a9ae814f95214ac239aad9a94feac7ebcc0f79a408e2c5fd6d4b6"
+          "sha256": "bc2ec19ad8792316bc6ca695e04e50688fff9c5ceb337660e1e717b48b0afd8e"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "b32a1f831226a5f106e709443932869f8ffe6a350c7ac2e94afb16542df0a33d"
+          "sha256": "d0296e266e05967dd114f6a3d338611767a04f84ef970dfc18c4a234961e51a4"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "262edddefe0f9ff3bef1d246e5dd879526bd158c8fe14883ad761519bdaa3697",
+          "sha256": "7f8f940562db1a1c2b59413257093cae43686686f39c399022b93fa67a0ada14",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "a5771dd11a85833adb5d0d3dae26614289e44fefa76059e9a30f42de0ea45f0b"
+          "uncompressed_sha256": "f472c997c903e449a159c874678e062eebc3af30eadfe99d8aff12813a9c6abf"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
+          "sha256": "491d7205c477d1055a86f0c1fe8e81659246d7a9af1ee4f87612b706e84607aa",
+          "uncompressed_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/receipt.json",
+          "sha256": "c61cd02a3684e76217bced2c7e89f6dc9cad2d21b24cc3089b1f52273f3920ab"
+        },
+        {
+          "path": "tools/lggr_arm_freeze/src/main.rs",
+          "sha256": "add557c86643ce5b2bad63e57bd717af4a4302762ddf65aedad7fb19f737fd5c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_native_intake/receipt.json",
+          "sha256": "8b18bf3ab32bf2cf808641b966dcfbee78eee675190ffb14a817f3ae01063bcb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_retained_gate_batches/receipt.json",
+          "sha256": "2692e36d64bb5b0995faa01a2f153d87b0434afb20c4eaa046ef3cb15b3ff36d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_predicate_replay/receipt.json",
+          "sha256": "b58b6dda109eab4654d2d3085582b64a7ca0817b52d282449d8649a8b0a5f178"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/scholarly_metadata/receipt.json",
+          "sha256": "09a5e04f1af15af4a274e623889e15be28b0017d1aa03ecde65e221e8acfa825"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_refinement/receipt.json",
+          "sha256": "6e1547432e33f45e4403a37f6ce7cce0b5e1c3f91fae3792440a487dd78df4c8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_signed_allocation/receipt.json",
+          "sha256": "54f33358b6835803a3bcf365352d2e31e22bc62799c48760ddd6725e35b17bfd"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_host_verdict/receipt.json",
+          "sha256": "c89ac667cbf182063b0e93e521d7921823b87285ad4cdb328d13d58642460ee7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_endpoint_mean_bound/receipt.json",
+          "sha256": "a69ad2ec1b23757993e0ddd59f47330d46e4aed416d1f8784fcb70365d1f39d3"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/anomalon_review_component_census/receipt.json",
+          "sha256": "dea7d4e278548616c459d9694b44ab24cd889042a99e8bc06f4c93fb99717d5e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_cost_accounting/receipt.json",
+          "sha256": "4fa59d35df68a0dec176168fad9e8ebe13bfbbdf6953e937299068b62745fad7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
+          "sha256": "2521ba27a96a40ad54a6d51591457e9cda0e6b980dc6809df1eaab4ebbe4b3e8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
+          "sha256": "61f701de910a162d809f5f94a2a92085a17ed77a0c1d1e8d3704845f947d9208"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/spine_edge_audit/receipt.json",
+          "sha256": "77df0e38869355619c30afc61f868ac1a78c466fafc852415235ce5ce93fb0fe"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/component_scope_census/receipt.json",
+          "sha256": "05e4e621a7bad45adcd93a1ba6e033c2f2064c808806143eadbcf0c9f371fd07"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/prior_review_claim_audit/receipt.json",
+          "sha256": "4ca93489ce658669bbeb6be3703337015a20746e7a836f1859b413c85bdfe138"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/endpoint_decisions/receipt.json",
+          "sha256": "127f0bdd942ef358e261677b042b7831b19603adba937a5014df78aa0739713a"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_outer_rust/receipt.json",
+          "sha256": "ba156c56fa9a674ecc163d12cfce3bcea432df02557e52262eb7494f98ded4a8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_outer_rust/pfp_task_turn_outer_v1.json",
+          "sha256": "7b7d705974a6c97dcb2ff6d3afba15e8140f713d8089658c0fa3d0c1962d08b8"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_outer_rust/pfp_task_turn_active_v1.json",
+          "sha256": "ff530314aa38ab6b452d6e435e7433315418b36301af40d6d47c6696ce92c363"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_migration_map/receipt.json",
+          "sha256": "72aadc11c34d279032b964178b49d902ad51047977e6a7826da9df927f92de4f"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_gate_rename/receipt.json",
+          "sha256": "554aede09f342493b179150c033b86a4625b73c500a16deec266df4b3a56d81f"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/renamed_rust_body_index/receipt.json",
+          "sha256": "ba7de3e21c75960c4b5f060353fa8faf545667ddc2da5f33c93cd327cb1485d9"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_native_body_drift/receipt.json",
+          "sha256": "5dc2db6abe4e846de4ac5fa84b4a2265727d186a92378f4a711ed2e7f4580c5c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/governance_rust_body_drift/receipt.json",
+          "sha256": "0a225bb416bf7327f72e2733caa9a2ea300349050cb46a3a3b9f6e01135c0859"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/remaining_rust_body_drift/receipt.json",
+          "sha256": "12fb1288dede2b3cf1d64c2a948f25081d676ce695478ce940b9133a2e4d46a0"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/spine_axiom_completion/receipt.json",
+          "sha256": "2c99740b5dfcbe7bd770088d32494cedabe6a3fbb6b72813db958b29bed866d7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/receipt.json",
+          "sha256": "2d12490d4f30266b352c74f02249c70bc5d08a2a369d67efde0d42797386230d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/post_check_replay.json",
+          "sha256": "50d39c4148c5033c1390579f35d52e8226b1a154fe8290987956eb3c0be71ae4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_evaluator_boundary/receipt.json",
+          "sha256": "27edab4e590a366595de66e2d5ee0be537636323fe359addaa8970ced6e19ccb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/receipt.json",
+          "sha256": "db10356b8e1af6ca31d4afb5e3be20e816eba1ef1f56c2965869a1142c8ed341"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+          "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329",
+          "uncompressed_name": "candidates.json",
+          "uncompressed_sha256": "25ff3e9406acc087a180fca2493379382102c2f6c42aeba70bc5ff7283246e9c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_rereview_view/receipt.json",
+          "sha256": "f6c20056d0aee5a8018fec86c556fdf74aa3aa706936c76defbff8073dca1ddc"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_h2_adaptive_policy/receipt.json",
+          "sha256": "27806f91bf9e943c9a7747a6c79c48d24968d489ea80044294dd060f29aef4d0"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_run_authorization/receipt.json",
+          "sha256": "7e175ae666c6de948ae55187b2a9b54f190ac2d8100a4049bcc1deabb9b1b8da"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_rename_context/receipt.json",
+          "sha256": "ddd673cfb0697c62ea62118d826618da11a18e702b61c6c4c84d1d74ab46ca10"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/receipt.json",
+          "sha256": "00cbddb3f1b2b193d5b663b0adc8caf8b535e38ef6f333ae812b0a81f691941e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/prior_path_links.json.gz",
+          "sha256": "c856b49638bab0d520e6f41dcfd8382e440e7fc08a768772f3aa526518e6b1af",
+          "uncompressed_sha256": "ebaed9da0c8fff1022c1e94d89b5827aa63f6fbc4962592a0fb7bc6bbddd7c04"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/tower_file_pairs.json.gz",
+          "sha256": "8ef3faf4851db0105c883096a2af91cddc81e3a38e4a7f536318fbef1d8b93c8",
+          "uncompressed_sha256": "239d2bd1af6a96398b5ae67b35ffb21382534bde03a6699752b188f28f49b98d"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/receipt.json",
+          "sha256": "47524cbfb122fe4a51a00390258b370820d93e6e37f4a25491d4fbab51255c9c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/file_pairs.json.gz",
+          "sha256": "f7bf672b1da08bc01831721051f0dd66b0658ded6a00723760329c7bcff44c93",
+          "uncompressed_sha256": "b31684fe94605750a5fad8eeefe49e4d3c741cddee92296308b1fccd3ca9b84a"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/receipt.json",
+          "sha256": "9e77915e7613678e8c424700fc4cf2ceefa28447d6aef80576cfc8dc2d235acf"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/pair_attachments.json.gz",
+          "sha256": "1d6977eb416ae27543fd0fc3c5ad0f93f358569697410355ffbdf88dc9302271",
+          "uncompressed_sha256": "9d40eb8b7f2226ce170cb2ec3cbdc3e244070395d1f584f3c465ca804646ecdb"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_receiving_resolver/receipt.json",
+          "sha256": "685f9f5e1f964bb97c8e675f748e82be1b89a81417179b4478090a47cee683d7"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/receipt.json",
+          "sha256": "b19d615042c34a41be399778c595fece5e8504acc70921b74f8fa021609d603e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/export_pairs.json.gz",
+          "sha256": "271837b32ce8fb37a4c5356d77c9f9f6950e1ce39e1f3a535f05c9563ab34289",
+          "uncompressed_sha256": "b82e2ae768aaefd75ce5359fc2e5dc766b6ee0fa57ea23744252f837ff2ee2f5"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/receipt.json",
+          "sha256": "0be96ca82631ca04e7757a24e46f5a8dc01903861dcf3deb32753500cd2b48f4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/file_context_pairs.json.gz",
+          "sha256": "56d30eaccf7e98da57fd9c4b4b45b86d6b473f57cab574c2fc619d3aa0aa1aea",
+          "uncompressed_sha256": "987bafc5d5d32b0eeab912ecc19792341e7a32e8dacf3368c6d6c44f2252648e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/receipt.json",
+          "sha256": "75a8f83d5e69ab99a9a66a5785967746e7e157a7e9827482e050f6e60f4d285c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/context_comparisons.json.gz",
+          "sha256": "4f3b92e5707ca8209faa13e948ab5eb07489c5145770398302ca72d4fe493b12",
+          "uncompressed_sha256": "bd28b4199dc88331610d3aeadf1c1ac9897458dd77fe03163e3ac30afb3c7b58"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/receipt.json",
+          "sha256": "87e329329a2e9c60d6307668d6a67ec98c6e190caf1f8899b13acf5afdc233d2"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/schema_id_index.json.gz",
+          "sha256": "abbd6adf85a04ed46d7395a712abab0a1b7772c09aaa281476ab43d6c6b09ad2",
+          "uncompressed_sha256": "6b79ac7ddbbda9a2743b24e3463576e80ab04e7e932e934d8f476fc4a8e568ca"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1472,
+        "inventory_records": 1674,
+        "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
         "unreviewed_blob_pairs": 0,
         "markdown_candidate_path_pairs": 2751,
-        "markdown_reviewed_path_pairs": 2629,
-        "markdown_unreviewed_path_pairs": 122,
-        "markdown_path_pairs_with_drift_measure_or_prior_review": 2629
+        "markdown_reviewed_path_pairs": 2751,
+        "markdown_unreviewed_path_pairs": 0,
+        "lggr_scripted_delivery_slots": 840,
+        "lggr_reference_graded_development_cases": 280,
+        "markdown_path_pairs_with_drift_measure_or_prior_review": 2751
       },
-      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has 122 pairs pending source review and leaves paraphrased claims outside its scope. Offline benchmark adapter, isolation and scoring preflights remain open."
+      "open": "Semantic duplicate discovery remains open across the seven pinned repositories. The Markdown paragraph index has source dispositions for all 2,751 indexed pairs and leaves paraphrased claims outside its scope. Scripted LGGR delivery and host scoring passed for the public development fixtures. Woland v4 reached the native intake gate with a narrow one-shot fixture. Retained gate receipts and native summaries replayed for 123 historical batches. Fresh Rust replay reproduced all 2,050 historical result objects at the historical revision and measured 533 current-revision provenance differences. Full-host execution, production adapters, operating-system isolation and exact evaluation preflights remain open."
     },
     {
       "id": "LGGR-I-F1-2026-11-14",
@@ -95,26 +325,6 @@
       "open": "Benchmark-specific evaluator split, reproducible Rust instrumentation and complete prospective held-out traces remain absent from the assessed evidence. No P1 derivation, experiment or LGGR deletion is asserted."
     }
   ],
-  "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 493 derived results (checked by 10124 constructive Lean 4.33.0 theorems across 375 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 586-node derivation DAG is explicitly typed as DERIVED (493), OWED (83), or IMAGINED (10), all 10124 theorems across 375 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
-    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root."
-  },
-  "buckets": {
-    "DERIVED": {
-      "count": 493,
-      "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
-    },
-    "OWED": {
-      "count": 83,
-      "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
-    },
-    "IMAGINED": {
-      "count": 10,
-      "definition": "Planned downstream extensions still to come: higher semi-simplicial WDP complexes, observer presheaf cohomology, L1-to-L2 complex phase amplitude bridge, finite quantum mechanics (Born/Gleason/CPTP/MUB), finite gauge sectors, simplicial Regge gravity, constructor theory, and self-hosting Cosmos metatheory."
-    }
-  },
   "lean_inventory": [
     {
       "module": "OccurrenceLadder",
@@ -3837,6 +4047,35 @@
       ]
     },
     {
+      "module": "WitnessedDifference.EngineEvidence",
+      "source": "lean4/WitnessedDifference/EngineEvidence.lean",
+      "receipt": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+      "source": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "receipt": "dag/derivations/09_information/f2_interval_registration/lean.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.EffectAckCrash",
+      "source": "lean4/WitnessedDifference/EffectAckCrash.lean",
+      "receipt": "dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.SingleCrossing",
       "source": "lean4/WitnessedDifference/SingleCrossing.lean",
       "receipt": "dag/derivations/09_information/der_9127/evidence/lean.json",
@@ -3844,6 +4083,16 @@
       "allowed_axioms": [
         "propext",
         "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ClockComparison",
+      "source": "lean4/WitnessedDifference/ClockComparison.lean",
+      "receipt": "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
       ]
     },
     {
@@ -40548,15 +40797,443 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_activation_foc.rs"
         ],
         "doc_refs": [
-          "dag/derivations/09_information/f2_local_calculus.md"
+          "dag/derivations/09_information/f2_local_calculus.md",
+          "dag/derivations/09_information/f2_activation_helper.md",
+          "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+          "dag/derivations/09_information/der_9126/helper_port/validation.json"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/activation_foc.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-373",
+      "code": "ENGINE-EXTERNAL-PIN",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "External journal pins reject shorter histories",
+      "statement": "Given a separately retained head pin, a journal whose record count is strictly shorter fails exact head verification even if the reported head token equals the pinned token.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "strict_prefix_refused"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_373/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-374",
+      "code": "ENGINE-RECOVERY-TAIL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Single-segment journal recovery separates an unacknowledged tail",
+      "statement": "With a pin at a nonempty position in the current segment, recovery returns a partial result exactly when there is one extra record and its verified predecessor is the pinned head. An absent pin yields unverifiable.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "recovery_partial_iff",
+          "no_pin_unverifiable"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_374/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-375",
+      "code": "ENGINE-RESERVATION-LIMITS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Accepted dispatch reservations preserve three resource limits",
+      "statement": "From a spend vector within its call, token and cost limits, every successful finite run of fresh reservations returns a vector within all three limits.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "reservations_preserve_limits"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_375/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-376",
+      "code": "ENGINE-SETTLEMENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Pending charges and settlement without overrun",
+      "statement": "A pending reservation continues to consume its reserved amount. Replacing that charge with actual usage at most the reserved amount preserves a previously satisfied limit. An extra reservation that would exceed the pending total is inadmissible.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "settlement_preserves_limit",
+          "pending_recovery_refuses_extra"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_376/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-377",
+      "code": "ENGINE-SCOPED-GUARD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Learned guard activation requires scoped host evidence",
+      "statement": "After validation of the guard, scope and profile, the projected activation decision is positive exactly when external admission is present, suspension is absent, host health is positive and both observations match the requested subject.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "guard_admission_evidence"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_377/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-378",
+      "code": "ENGINE-ACKNOWLEDGED-REPLAY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Acknowledged requests replay the stored outcome",
+      "statement": "If the first matching key in an acknowledged prefix has outcome a, then appending any suffix preserves the stored-a decision for that key and the replay selects no execution.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "acknowledged_replay_stays_stored"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_378/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-379",
+      "code": "ENGINE-PARENT-BINDING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Child receipts require every bound parent",
+      "statement": "If a child lists a required parent key and digest, and current lookup for that key is missing or differs, then the child's parent binding check fails.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "changed_parent_refuses"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_379/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-380",
+      "code": "ENGINE-ATTESTATION-EXPIRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Expired attestations remain expired as time advances",
+      "statement": "The verifier's issue window uses inclusive issuance and exclusive expiry. If the expiry has been reached, the time check refuses at every later supplied time.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "expired_attestation_stays_expired"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_380/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-381",
+      "code": "ENGINE-FPR-NONIDENTIFICATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "False-positive rates require true-negative counts",
+      "statement": "For a fixed positive false-positive count, distinct true-negative counts give unequal false-positive rates by exact cross multiplication. Fixing the reported true-positive and false-positive totals therefore leaves the false-positive rate undetermined without true-negative information.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "missing_negatives_change_fpr"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_381/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-382",
+      "code": "ENGINE-FDP-POOLING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Pooling preserves a shared false-discovery bound",
+      "statement": "If two count panels meet the same upper bound by exact cross multiplication, the summed panel meets it too. With a positive threshold denominator and nonempty panels, this is a bound on the pooled false-discovery proportion.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineEvidence.lean",
+        "lean_module": "WitnessedDifference.EngineEvidence",
+        "receipt_json": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
+        "lean_theorems": [
+          "pooling_preserves_discovery_bound"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_engine_evidence.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/engine_evidence/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/engine_evidence/der_382/README.md",
+          "dag/derivations/06_wdp/engine_evidence/README.md"
         ]
       }
     },
     {
       "id": "DER-9127",
+      "code": "LGGR-F2-INTERVAL-DOMAIN",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F2: interval curves and extension-independent interior derivatives",
+      "statement": "Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 < a < 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+        "lean_module": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+        "receipt_json": "dag/derivations/09_information/f2_interval_registration/lean.json",
+        "lean_theorems": [
+          "F2IntervalDomain.extend_agrees",
+          "F2IntervalDomain.small_increment_in_unit",
+          "F2IntervalDomain.restrict_derivative",
+          "F2IntervalDomain.derivative_of_extension",
+          "F2IntervalDomain.derivative_iff_extension",
+          "F2IntervalDomain.extension_independent",
+          "F2IntervalDomain.max_iff_extension",
+          "F2IntervalDomain.score_extension",
+          "F2IntervalDomain.activation_derivative",
+          "F2IntervalDomain.activation_interior_condition",
+          "F2IntervalDomain.id_extends",
+          "F2IntervalDomain.mag_extends",
+          "F2IntervalDomain.id_unit_derivative",
+          "F2IntervalDomain.peak_unit_maximum",
+          "F2IntervalDomain.peak_unit_balance",
+          "F2IntervalDomain.peak_unit_derivative",
+          "F2IntervalDomain.bowl_unit_stationary",
+          "F2IntervalDomain.bowl_unit_not_maximum",
+          "F2IntervalDomain.cusp_unit_maximum",
+          "F2IntervalDomain.cusp_unit_no_derivative",
+          "F2IntervalDomain.boundary_maximum_nonstationary",
+          "F2IntervalDomain.mag_no_derivative_zero",
+          "F2IntervalDomain.boundary_extension_counterexample",
+          "F2IntervalDomain.extensions_differ_outside"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
+          "code/rust/checks/checks_g09/tests/test_f2_registration.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/f2_interval_registration/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-383",
+      "code": "ENGINE-EFFECT-ACK-CRASH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Equal crash evidence blocks exactly-once retry",
+      "statement": "For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EffectAckCrash.lean",
+        "lean_module": "WitnessedDifference.EffectAckCrash",
+        "receipt_json": "dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json",
+        "lean_theorems": [
+          "indistinguishable_cuts_no_exactly_once",
+          "retry_after_effect_counts_twice",
+          "observed_cut_suffices"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/effect_ack_crash/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/effect_ack_crash/README.md",
+          "dag/derivations/06_wdp/effect_ack_crash/replay.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9132",
       "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING",
       "bucket": "DERIVED",
       "status_detail": "DERIVED_CONDITIONALLY",
@@ -40598,7 +41275,7 @@
           "endpoint_spike_not_mean_value"
         ],
         "rust_checks": [
-          "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
+          "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_activation_density.rs"
         ],
@@ -40607,6 +41284,7 @@
           "dag/derivations/09_information/der_9127/evidence/source_custody.json",
           "dag/derivations/09_information/der_9127/evidence/validation.json",
           "dag/derivations/09_information/der_9127/evidence/CrossingOracle.lean",
+          "dag/derivations/09_information/f3_main_integration/README.md",
           "dag/derivations/09_information/f3_activation_numerics.md",
           "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
           "dag/derivations/09_information/der_9127/numerical_port/validation.json",
@@ -40624,7 +41302,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "LGGR F3: real-host and mean-value existence obligation",
-      "statement": "Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.",
+      "statement": "Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9132 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.",
       "research_map_refs": [
         "N29"
       ],
@@ -40642,6 +41320,58 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-384",
+      "code": "WDP-FINITE-CLOCK-COMPARISON",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Finite clock synchronization and its cycle obstruction",
+      "statement": "Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ClockComparison.lean",
+        "lean_module": "WitnessedDifference.ClockComparison",
+        "receipt_json": "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
+        "lean_theorems": [
+          "tick_retained",
+          "Tick.readout_advances",
+          "EventMatch.equalized_iff",
+          "matched_readouts_iff_potential",
+          "sum_of_potential",
+          "potential_iff_closed_sums_zero",
+          "finite_connected_potential_iff",
+          "nonzero_cycle_obstructs",
+          "potentials_differ_by_constant",
+          "origin_shift_of_readouts",
+          "potential_add_constant",
+          "sum_shiftOrigin",
+          "closed_sum_shiftOrigin",
+          "potential_shiftOrigin",
+          "exactness_shiftOrigin_iff",
+          "triangle_cycle_sum",
+          "each_pair_satisfiable",
+          "triangle_inconsistent"
+        ],
+        "rust_checks": [
+          "code/rust/tests/port/wdp.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/wdp/clock_comparison.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/clock_comparison/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/clock_comparison/README.md"
         ]
       }
     },
@@ -51985,13 +52715,97 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-373",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-374",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-375",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-376",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-377",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-378",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-379",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-380",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-381",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-382",
+      "kind": "requires_admission",
+      "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-9127",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host and decidably linearly ordered field; no real completeness."
+    },
+    {
+      "from": "DER-9126",
+      "to": "DER-9127",
+      "kind": "derives",
+      "note": "Imports activation-score and local-calculus laws; transports them to interval subtype curves."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-9127",
+      "kind": "derives",
+      "note": "Constructive rational host for the explicit examples and boundary counterexamples."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-383",
+      "kind": "requires_admission",
+      "note": "Lean core supplies the finite types, cases and natural counts for the recovery model."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9132",
       "kind": "requires_admission",
       "note": "Supplied Lean host and decidably ordered field."
     },
     {
       "from": "OWE-204",
-      "to": "DER-9127",
+      "to": "DER-9132",
       "kind": "requires_admission",
       "note": "The generic reversal requires MeanValueOn; rational quadratic witnesses are constructed but the source real-analysis existence theorem remains open."
     },
@@ -52003,15 +52817,39 @@
     },
     {
       "from": "DER-9125",
-      "to": "DER-9127",
+      "to": "DER-9132",
       "kind": "derives",
       "note": "Derivative uniqueness and necessary stationarity from the actual epsilon-delta calculus."
     },
     {
       "from": "DER-9126",
-      "to": "DER-9127",
+      "to": "DER-9132",
       "kind": "derives",
       "note": "Existing activation-score derivative, rational quadratic and boundary examples."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-384",
+      "kind": "requires_admission",
+      "note": "Lean core supplies finite vertex types, typed paths and the host logic for the constructive rational quotient."
+    },
+    {
+      "from": "TFQ-0551",
+      "to": "DER-384",
+      "kind": "derives",
+      "note": "Reuses typed paths, additive duration under concatenation, and telescoping when offsets are differences of a potential."
+    },
+    {
+      "from": "TFQ-0589",
+      "to": "DER-384",
+      "kind": "derives",
+      "note": "Reuses the observer packet and its memory law for retaining and retrieving local clock readouts."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-384",
+      "kind": "derives",
+      "note": "Reuses the constructive rational quotient and its additive and order operations for exact clock readouts and offsets."
     },
     {
       "from": "OWE-01",
@@ -52128,7 +52966,7 @@
       "note": "Local dashboard non-identification supplies the clean-versus-LGGR contrast."
     },
     {
-      "from": "DER-9127",
+      "from": "DER-9132",
       "to": "DER-9130",
       "kind": "derives",
       "note": "Reuses the separately validated activation numerical helper with the two exact P2 parameter sets; does not invoke a continuous optimizer."
@@ -52235,5 +53073,25 @@
     "accountability_operational_binding_admission": "OWE-121",
     "f3_mean_value_witness_admission": "OWE-204",
     "f4_real_gibbs_weight_admission": "OWE-205"
+  },
+  "buckets": {
+    "DERIVED": {
+      "count": 506,
+      "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
+    },
+    "OWED": {
+      "count": 83,
+      "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
+    },
+    "IMAGINED": {
+      "count": 10,
+      "definition": "Planned downstream extensions still to come: higher semi-simplicial WDP complexes, observer presheaf cohomology, L1-to-L2 complex phase amplitude bridge, finite quantum mechanics (Born/Gleason/CPTP/MUB), finite gauge sectors, simplicial Regge gravity, constructor theory, and self-hosting Cosmos metatheory."
+    }
+  },
+  "claim_hygiene_scope": {
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 506 derived results (checked by 10181 constructive Lean 4.33.0 theorems across 379 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 599-node derivation DAG is explicitly typed as DERIVED (506), OWED (83), or IMAGINED (10), all 10181 theorems across 379 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

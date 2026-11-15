@@ -1,0 +1,59 @@
+{
+  "assignment_manifest_digest": "3badcbf788dc5560cc154fbfbfd8a9a9f98b9c58e5d67dedf0b640aa84e85e76",
+  "cases": 280,
+  "corpus_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47",
+  "delivery_freeze_digest": "a13de952379a429c386d288f12af24f726ce984bffcd9b1abf79a3c43ff724ce",
+  "host_grade_matches": 280,
+  "intentional_sentinel_detected": true,
+  "lggr_pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+  "packets_with_private_sentinel": 0,
+  "parent_sentinel_absent_in_child_environment": true,
+  "private_field_projection_controls": 280,
+  "rejected_mutations": {
+    "changed_candidate": "changed freeze",
+    "changed_claim": "changed freeze",
+    "changed_public_packet_binding": "delivery outside assignment",
+    "claim_without_accept": "accept claim without accept delivery",
+    "duplicate_grade": "duplicate grade",
+    "duplicate_run": "duplicate assigned run",
+    "grade_bound_to_other_delivery": "grade outside frozen delivery",
+    "grade_from_other_freeze": "grade outside frozen delivery",
+    "missing_delivery": "missing or surplus delivery",
+    "missing_grade": "missing grade",
+    "omitted_proposal_field": "missing required delivery field",
+    "swapped_assignments": "delivery outside assignment",
+    "unassigned_grade": "unassigned grade",
+    "wrong_reply_run": "wrong run"
+  },
+  "schema": "lggr-development-arm-freeze/1",
+  "scripted_scores": {
+    "A": {
+      "assigned": 280,
+      "correct": 75,
+      "correct_accept": 42,
+      "correct_without_claim": 50,
+      "false_accept": 31,
+      "no_delivery": 56,
+      "submitted": 224
+    },
+    "B": {
+      "assigned": 280,
+      "correct": 89,
+      "correct_accept": 46,
+      "correct_without_claim": 68,
+      "false_accept": 35,
+      "no_delivery": 56,
+      "submitted": 224
+    },
+    "C": {
+      "assigned": 280,
+      "correct": 70,
+      "correct_accept": 39,
+      "correct_without_claim": 52,
+      "false_accept": 38,
+      "no_delivery": 56,
+      "submitted": 224
+    }
+  },
+  "slots": 840
+}

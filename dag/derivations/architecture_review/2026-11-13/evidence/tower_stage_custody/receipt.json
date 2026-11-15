@@ -1,0 +1,323 @@
+{
+  "schema": "omega_codex.architecture_review.tower_stage_custody.v1",
+  "task": "T1",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "review_base": "85350ba48783893515778fb48f1009a6efc379c4",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "inputs": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/prior_path_links.json.gz",
+      "sha256": "c856b49638bab0d520e6f41dcfd8382e440e7fc08a768772f3aa526518e6b1af",
+      "uncompressed_sha256": "ebaed9da0c8fff1022c1e94d89b5827aa63f6fbc4962592a0fb7bc6bbddd7c04"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/tower_file_pairs.json.gz",
+      "sha256": "8ef3faf4851db0105c883096a2af91cddc81e3a38e4a7f536318fbef1d8b93c8",
+      "uncompressed_sha256": "239d2bd1af6a96398b5ae67b35ffb21382534bde03a6699752b188f28f49b98d"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+      "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329",
+      "uncompressed_name": "candidates.json",
+      "uncompressed_sha256": "25ff3e9406acc087a180fca2493379382102c2f6c42aeba70bc5ff7283246e9c"
+    }
+  ],
+  "results": {
+    "paths": {
+      "anomalon": {
+        "v1": 99,
+        "v2": 99,
+        "missing": [
+          12,
+          20
+        ],
+        "research_without_declared_id": []
+      },
+      "proposal_fidelity_protocol_pfp": {
+        "v1": 99,
+        "v2": 99,
+        "missing": [
+          12,
+          20
+        ],
+        "research_without_declared_id": []
+      }
+    },
+    "joined": {
+      "anomalon": {
+        "stable": 99,
+        "same_target": 0,
+        "same_checker_id": 99,
+        "two_provenance_comments_only": 99
+      },
+      "proposal_fidelity_protocol_pfp": {
+        "stable": 99,
+        "same_target": 0,
+        "same_checker_id": 99,
+        "two_provenance_comments_only": 99
+      }
+    },
+    "sourceResult": {
+      "anomalon:v1": {
+        "pinned_checker_matches": 99,
+        "current_checker_mismatch": 99
+      },
+      "anomalon:v2": {
+        "pinned_checker_mismatch": 99,
+        "current_checker_matches": 99
+      },
+      "proposal_fidelity_protocol_pfp:v1": {
+        "pinned_checker_matches": 99,
+        "current_checker_mismatch": 99
+      },
+      "proposal_fidelity_protocol_pfp:v2": {
+        "pinned_checker_unavailable": 99,
+        "current_checker_matches": 99
+      }
+    },
+    "census": {
+      "same_single_level": {
+        "count": 876,
+        "examples": [
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/adapters/L093.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/bindings/adapters/L093.py"
+            ],
+            "attach": [
+              {
+                "role": "adapter",
+                "levels": [
+                  93
+                ]
+              },
+              {
+                "role": "adapter",
+                "levels": [
+                  93
+                ]
+              }
+            ]
+          },
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/v1/bindings/adapters/L093.py",
+              "pfp/infrastructure/tower_research/level_engine/adapters/L093.py"
+            ],
+            "attach": [
+              {
+                "role": "adapter",
+                "levels": [
+                  93
+                ]
+              },
+              {
+                "role": "adapter",
+                "levels": [
+                  93
+                ]
+              }
+            ]
+          },
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/adapters/L053.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/bindings/adapters/L053.py"
+            ],
+            "attach": [
+              {
+                "role": "adapter",
+                "levels": [
+                  53
+                ]
+              },
+              {
+                "role": "adapter",
+                "levels": [
+                  53
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "no_pair_of_attested_levels": {
+        "count": 96,
+        "examples": [
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/payload/row_margin/spec.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/payload/row_margin/spec.py"
+            ],
+            "attach": [
+              {
+                "role": "other",
+                "levels": []
+              },
+              {
+                "role": "other",
+                "levels": []
+              }
+            ]
+          },
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/v1/payload/row_margin/spec.py",
+              "pfp/infrastructure/tower_research/level_engine/payload/row_margin/spec.py"
+            ],
+            "attach": [
+              {
+                "role": "other",
+                "levels": []
+              },
+              {
+                "role": "other",
+                "levels": []
+              }
+            ]
+          },
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/payload/register_squares/spec.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/payload/register_squares/spec.py"
+            ],
+            "attach": [
+              {
+                "role": "other",
+                "levels": []
+              },
+              {
+                "role": "other",
+                "levels": []
+              }
+            ]
+          }
+        ]
+      },
+      "disjoint_levels": {
+        "count": 23416,
+        "examples": [
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/adapters/L007.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/bindings/adapters/L008.py"
+            ],
+            "attach": [
+              {
+                "role": "adapter",
+                "levels": [
+                  7
+                ]
+              },
+              {
+                "role": "adapter",
+                "levels": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/adapters/L007.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/bindings/adapters/L010.py"
+            ],
+            "attach": [
+              {
+                "role": "adapter",
+                "levels": [
+                  7
+                ]
+              },
+              {
+                "role": "adapter",
+                "levels": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paths": [
+              "omega_engine_pfp/infrastructure/level_engine/adapters/L007.py",
+              "pfp/infrastructure/tower_evidence/level_engine/v1/bindings/adapters/L018.py"
+            ],
+            "attach": [
+              {
+                "role": "adapter",
+                "levels": [
+                  7
+                ]
+              },
+              {
+                "role": "adapter",
+                "levels": [
+                  18
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "annotated_claims": 99,
+    "cross_repository_binding_v1": 99,
+    "cross_repository_binding_v2": 0,
+    "history_matches": true
+  },
+  "independent_readback": {
+    "checked": {
+      "same_checker_id": 340,
+      "different_checker_id": 23408,
+      "same_level_payload": 536,
+      "different_level_non_adapter": 8,
+      "same_payload_suffix": 68,
+      "other_unresolved": 28
+    },
+    "priorAtBaseline": 99,
+    "activeMatchedAcross": 99,
+    "changingLiteralPath": 99,
+    "unknown": {
+      "row_margin ~ row_margin": 6,
+      "register_squares ~ register_squares": 8,
+      "observer_glue ~ observer_glue": 4,
+      "face_walk_products ~ face_walk_products": 14,
+      " ~ ": 28,
+      "chord_square_rim ~ chord_square_rim": 10,
+      "walk_relabels ~ walk_relabels": 8,
+      "site_checks ~ site_checks": 8,
+      "shared_labels ~ shared_labels": 6,
+      "pairing_certificates ~ pairing_certificates": 4
+    }
+  },
+  "commands": [
+    {
+      "command": "git ls-tree -rz <pin> and git cat-file --batch, then node <stage and checker compare>",
+      "tool": "v25.3.0; git version 2.54.0.windows.1",
+      "exit": 0,
+      "scope": "Recompute object IDs, stage-table and row digests, registered binding spans and historical/current target hashes. Discover literal historical objects only in the two reviewed clones."
+    },
+    {
+      "command": "node <definition path attachment and independent readback>",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "scope": "Rejoin the remaining Tower alias matches through stage-numbered adapter paths and challenge IDs from binding records. Independently check adapter checker IDs and record counts."
+    }
+  ],
+  "detail": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/pair_attachments.json.gz",
+    "sha256": "1d6977eb416ae27543fd0fc3c5ad0f93f358569697410355ffbdf88dc9302271",
+    "uncompressed_sha256": "9d40eb8b7f2226ce170cb2ec3cbdc3e244070395d1f584f3c465ca804646ecdb",
+    "schema": "Stage table row digests, binding files with recorded/historical/current checker observations, adapter records, and per-alias assignments referring to the original syntax index with zero-based indices."
+  },
+  "scope": "Literal checker resolution here means the recorded Git commit and path in the Anomalon and PFP clones. The runtime receiving resolvers ask for the_symbol_game and may be configured with a separate clone. No receiving replay or mathematical validation is claimed."
+}
