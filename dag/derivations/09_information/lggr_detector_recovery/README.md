@@ -18,3 +18,5 @@ These are conditional finite claims. No warning is promoted to a proof of protec
 The source-bound replay at 4c424691b33e13a65bf9831438072739858edfa1 passed with one test run and no skips. [The standard receipt](../../../../docs/gated_execution_receipts/test_lggr_detector_recovery.json), [proof output](execution/proof.txt), and [control diagnostics](execution/controls.json) preserve the execution evidence. The existing P3 detector regression additionally matched 657 source rows and nine actual cut variants.
 
 [Validation](execution/validation.json): workspace build, required Fisher test compilation, the existing warning regression, 42 DAG/catalog/audit regressions, DAG validation and Atlas validation passed. No full workspace test execution or unrelated product gate is claimed.
+
+[Integration review](integration.json) reconciles main 4516b9ef223865f53a085a0bf7090e4d2e1d2a22, retaining the merged B1/D1 and carrier packages. All detector replay inputs are unchanged. The combined workspace build, audit/catalog generation, 42 regressions, DAG validation and Atlas validation passed; only DER-162 evidence references differ from the integrated main DAG.
