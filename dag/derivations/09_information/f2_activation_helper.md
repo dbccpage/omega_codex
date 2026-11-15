@@ -82,6 +82,6 @@ real host, identify empirical C and D, or turn approximate balance into an
 optimum certificate. Complete F2 import and LGGR deletion eligibility remain
 false. The published paper, old receipts and comparison fixtures are unchanged.
 
-The [integration custody record](der_9126/helper_port/f4_integration_source_custody.json)
+The [integration custody record](der_9126/helper_port/f5_integration_source_custody.json)
 binds the active test and its shared module exports alongside the original inputs.
 The earlier custody record binds the original helper run.

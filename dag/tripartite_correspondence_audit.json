@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 597 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 471 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 118 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 598 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 472 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 118 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 471 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 247 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 472 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 248 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 597,
-    "perfected_count": 471,
+    "total_nodes": 598,
+    "perfected_count": 472,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 118,
     "bucket_counts": {
-      "DERIVED": 504,
+      "DERIVED": 505,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 502,
+      "lean_verified": 503,
       "lean_partial": 3,
       "lean_missing": 92,
-      "checks_present": 492,
+      "checks_present": 493,
       "checks_missing": 105,
-      "gated_nodes": 189,
-      "gated_execution_verified": 44,
+      "gated_nodes": 190,
+      "gated_execution_verified": 45,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 247,
-      "prose_documented": 597,
+      "rust_mechanized": 248,
+      "prose_documented": 598,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 490
+      "nodes_with_ungated_checks": 491
     },
-    "lean_formalized_total_theorems": 10157,
-    "lean_formalized_total_modules": 378,
-    "unique_rust_checks": 305,
-    "nodes_with_rust_checks_count": 492,
+    "lean_formalized_total_theorems": 10181,
+    "lean_formalized_total_modules": 379,
+    "unique_rust_checks": 306,
+    "nodes_with_rust_checks_count": 493,
     "rust_verified": true,
-    "rust_files_present": 783,
-    "rust_mechanized_nodes_count": 247
+    "rust_files_present": 785,
+    "rust_mechanized_nodes_count": 248
   },
   "perfected_nodes": [
     "DER-52",
@@ -523,7 +523,8 @@
     "DER-381",
     "DER-382",
     "DER-383",
-    "DER-384"
+    "DER-384",
+    "DER-9129"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -61521,6 +61522,123 @@
         "open_bridge_dependencies": [
           "OWE-46"
         ]
+      }
+    },
+    {
+      "id": "DER-9129",
+      "code": "LGGR-F5-EXPERT-AGGREGATION",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F5 companion: hard conjunction and weighted-vote error tradeoff",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ExpertAggregation",
+          "source_file": "lean4/WitnessedDifference/ExpertAggregation.lean",
+          "receipt_file": "dag/derivations/09_information/der_9129/evidence/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 24,
+          "theorems": [
+            "hard_empty",
+            "hard_iff_all",
+            "hard_refusal",
+            "accepted_mass_nonnegative",
+            "accepted_mass_le_total",
+            "score_nonnegative",
+            "score_le_one",
+            "all_accept_mass",
+            "all_accept_score",
+            "hard_accept_implies_vote",
+            "zero_threshold_accepts_supported",
+            "total_weight_scaled",
+            "accepted_mass_scaled",
+            "score_scaled",
+            "false_accept_monotone",
+            "false_reject_antitone",
+            "expert_false_accept_bound",
+            "expert_false_reject_bound",
+            "source_asymmetric_disagreement",
+            "negative_truth_prefers_hard",
+            "positive_truth_prefers_vote",
+            "zero_weights_break_acceptance_inclusion",
+            "threshold_above_one_breaks_acceptance_inclusion",
+            "zero_weight_refusal_is_ignored_by_vote"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+              "commit": "190b70e7ddfa4ee8d5842827824b4277c30aea68",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_expert_aggregation.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 5
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g09/src/expert_aggregation.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md",
+            "dag/derivations/09_information/der_9129/evidence/source_custody.json",
+            "dag/derivations/09_information/der_9129/evidence/validation.json",
+            "dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
       }
     }
   ]
