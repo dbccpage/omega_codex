@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean",
+  "source_sha256": "78fd2bed2649401010271de154501cb92f16ad7f60d35671364a76e3a517e466",
+  "direct_imports": {
+    "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
+    "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
+    "lean4/WitnessedDifference/RationalWeightBlocks.lean": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "WitnessedDifference.SignedCycleWeightBlocks.signed_block_recovers_charge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.signed_block_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.reverse_charge_negates_block": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.lift_recovers_charges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.lift_normalized": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.lift_equality_iff_charges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.magnitude_recovers_cycle_weights": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.cycle_charges_gauge_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.mix_preserves_pair_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.SignedCycleWeightBlocks.fixed_mixing_sees_cycle_sign": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Signed charge recovery, gauge invariance, normalized rational blocks and a fixed rational mixing comparison. A false mixing weight was rejected."
+}

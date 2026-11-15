@@ -4215,6 +4215,126 @@
       "allowed_axioms": [
         "Quot.sound"
       ]
+    },
+    {
+      "module": "WitnessedDifference.RationalWeightBlocks",
+      "source": "lean4/WitnessedDifference/RationalWeightBlocks.lean",
+      "receipt": "dag/derivations/06_wdp/rational_weight_blocks/lean.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CycleRepairWeightBlocks",
+      "source": "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean",
+      "receipt": "dag/derivations/06_wdp/cycle_repair_weight_blocks/lean.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CycleRepairOverlap",
+      "source": "lean4/WitnessedDifference/CycleRepairOverlap.lean",
+      "receipt": "dag/derivations/06_wdp/cycle_repair_overlap/lean.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SignedCycleWeightBlocks",
+      "source": "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean",
+      "receipt": "dag/derivations/06_wdp/signed_cycle_weight_blocks/lean.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GaussianWeightWidth",
+      "source": "lean4/WitnessedDifference/GaussianWeightWidth.lean",
+      "receipt": "dag/derivations/06_wdp/gaussian_weight_width/lean.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelativePhasePairing",
+      "source": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+      "receipt": "dag/derivations/06_wdp/relative_phase_pairing/lean.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SectorCapacity",
+      "source": "lean4/WitnessedDifference/SectorCapacity.lean",
+      "receipt": "dag/derivations/06_wdp/sector_capacity/lean.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ResolvedRepairCapacity",
+      "source": "lean4/WitnessedDifference/ResolvedRepairCapacity.lean",
+      "receipt": "dag/derivations/06_wdp/resolved_repair_capacity/lean.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PairedCycleRepair",
+      "source": "lean4/WitnessedDifference/PairedCycleRepair.lean",
+      "receipt": "dag/derivations/06_wdp/paired_cycle_repair/lean.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FourReturnRepair",
+      "source": "lean4/WitnessedDifference/FourReturnRepair.lean",
+      "receipt": "dag/derivations/06_wdp/four_return_repair/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.BinaryReturnLift",
+      "source": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+      "receipt": "dag/derivations/06_wdp/binary_return_lift/lean.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ReturnOrbit",
+      "source": "lean4/WitnessedDifference/ReturnOrbit.lean",
+      "receipt": "dag/derivations/06_wdp/return_orbit/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -42148,6 +42268,452 @@
         ],
         "rust_correspondence": "cargo run --offline --locked --manifest-path code/rust/first_things_review/Cargo.toml --bin check_floor checks all maps and relations of the stated sizes and tests literal-token admission on supplied finite models."
       }
+    },
+    {
+      "id": "DER-9136",
+      "code": "FINITE-RATIONAL-BLOCKS-FOR-SUPPLIED-WEIGHTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Exact square-mass blocks for supplied finite weights",
+      "statement": "For a finite ordered list of natural weights with positive sum N, put m*N copies of the exact rational 1/N in the block of weight m. Its squared mass is m/N, the flattened list has N*N coordinates and its total squared mass is one. The constructive rational host is DER-9124. This is an arithmetic realization of supplied weights on a refined carrier, with sector-weight selection (OWE-09), coherent phase and the IMG-03 scalar and pairing requirements still open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RationalWeightBlocks.lean",
+        "lean_module": "WitnessedDifference.RationalWeightBlocks",
+        "receipt_json": "dag/derivations/06_wdp/rational_weight_blocks/lean.json",
+        "lean_theorems": [
+          "RationalWeightBlocks.block_mass",
+          "RationalWeightBlocks.coordinate_count",
+          "RationalWeightBlocks.normalized"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_rational_weight_blocks.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/rational_weight_blocks/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9137",
+      "code": "WEIGHTED-CYCLE-REPAIR-MINIMA-TO-RATIONAL-BLOCKS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "A shared-root potential realizes cycle repair weights as rational blocks",
+      "statement": "For a supplied finite family of cycles sharing only vertex zero, with natural edge prices and a supplied lightest edge in each cycle, one common integer potential attains all sector minima m_i = w_min,i * |h_i| and minimizes the sum of weighted absolute residual costs. Each m_i is invariant under gauge shift. If their total N is positive, DER-9136 realizes square masses m_i/N on N*N rational coordinates with unit square mass. A pair of two-edge cycles sharing both vertices can have separate minimum sum 1 and common minimum 2. Cycle incidence, price selection (OWE-09), phase, and the inner-product bridge remain open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean",
+        "lean_module": "WitnessedDifference.CycleRepairWeightBlocks",
+        "receipt_json": "dag/derivations/06_wdp/cycle_repair_weight_blocks/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.CycleRepairWeightBlocks.common_potential_attains_each",
+          "WitnessedDifference.CycleRepairWeightBlocks.simultaneous_minimum",
+          "WitnessedDifference.CycleRepairWeightBlocks.weights_gauge_invariant",
+          "WitnessedDifference.CycleRepairWeightBlocks.lift_realizes_joint_minimum",
+          "WitnessedDifference.CycleRepairWeightBlocks.two_shared_vertices_can_raise_the_minimum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_cycle_repair_weight_blocks.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/cycle_repair_weight_blocks/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9138",
+      "code": "CHECKED-CYCLE-REPAIR-OVERLAP-COMPATIBILITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Exact overlap test for joint attainment of weighted cycle repair minima",
+      "statement": "For supplied finite cycle charts with one common root, strict lightest edge prices determine the local minimizing vertex values relative to that root. A common integer potential attains every separate minimum exactly when the values agree on all identified vertices. The Boolean overlap test decides agreement and table lookup constructs a joint attainer. The construction on agreement also works when prices tie. With strict prices, disagreement forces the joint weighted absolute residual cost above the sum of the separate minima by at least one. Chart and price selection remain supplied (OWE-09); phase and the inner-product bridge remain open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CycleRepairOverlap.lean",
+        "lean_module": "WitnessedDifference.CycleRepairOverlap",
+        "receipt_json": "dag/derivations/06_wdp/cycle_repair_overlap/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.CycleRepairOverlap.minimum_fixes_relative_potential",
+          "WitnessedDifference.CycleRepairOverlap.assemble_recovers_vertex",
+          "WitnessedDifference.CycleRepairOverlap.assemble_attains",
+          "WitnessedDifference.CycleRepairOverlap.joint_minimum_iff_overlap_agrees",
+          "WitnessedDifference.CycleRepairOverlap.overlap_check_exact",
+          "WitnessedDifference.CycleRepairOverlap.disagreement_forces_positive_gap"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_cycle_repair_overlap.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/cycle_repair_overlap/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9139",
+      "code": "SIGNED-CYCLE-REPAIR-WEIGHT-BLOCKS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Signed rational repair blocks and a finite mixing comparison",
+      "statement": "For supplied oriented weighted cycles, multiplying circulation by the lightest edge price gives an integer charge c whose magnitude is the separately attained cycle cost of DER-9137. The weighted charges survive common gauge shifts. For positive sum N of charge magnitudes, negating DER-9136 coordinates on negative charges gives block sum c, block square mass |c|/N, and total square mass one on N*N coordinates. Equality of full lift records is equality of ordered charge lists. For the given (1,1) and (1,-1) cycle charges, identical squared input weights produce the distinct outputs (49/50,1/50) and (1/50,49/50) under one specified rational mixer. Orientation, prices, alignment, and mixer are supplied; coherent phase and the general inner-product bridge remain open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean",
+        "lean_module": "WitnessedDifference.SignedCycleWeightBlocks",
+        "receipt_json": "dag/derivations/06_wdp/signed_cycle_weight_blocks/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.SignedCycleWeightBlocks.signed_block_recovers_charge",
+          "WitnessedDifference.SignedCycleWeightBlocks.signed_block_mass",
+          "WitnessedDifference.SignedCycleWeightBlocks.reverse_charge_negates_block",
+          "WitnessedDifference.SignedCycleWeightBlocks.lift_recovers_charges",
+          "WitnessedDifference.SignedCycleWeightBlocks.lift_normalized",
+          "WitnessedDifference.SignedCycleWeightBlocks.lift_equality_iff_charges",
+          "WitnessedDifference.SignedCycleWeightBlocks.magnitude_recovers_cycle_weights",
+          "WitnessedDifference.SignedCycleWeightBlocks.cycle_charges_gauge_invariant",
+          "WitnessedDifference.SignedCycleWeightBlocks.mix_preserves_pair_mass",
+          "WitnessedDifference.SignedCycleWeightBlocks.fixed_mixing_sees_cycle_sign"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/signed_cycle_weight_blocks/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9200",
+      "code": "GAUSSIAN-RATIONAL-UNIT-WEIGHT-WIDTH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Exact Gaussian-rational width for two normalized weights",
+      "statement": "Pairing adjacent real rational coordinates preserves square mass and uses the rounded-up half of the input length, including for DER-9136 blocks. At unit total mass the two specified sectors with masses 1/3 and 2/3 each require at least two Gaussian-rational coordinates, with an exact witness of total width four. The vector (1, 1+i) has squared mass ratio 1:2 and has no common Gaussian-rational rescaling to unit mass. Multiplication by the supplied i preserves sector mass, and two applications negate every coordinate. The sectors and carrier are inputs; the general geometry remains open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GaussianWeightWidth.lean",
+        "lean_module": "WitnessedDifference.GaussianWeightWidth",
+        "receipt_json": "dag/derivations/06_wdp/gaussian_weight_width/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.GaussianWeightWidth.one_coordinate_cannot_realize_thirds",
+          "WitnessedDifference.GaussianWeightWidth.pack_preserves_mass",
+          "WitnessedDifference.GaussianWeightWidth.pack_coordinate_count",
+          "WitnessedDifference.GaussianWeightWidth.square_weight_blocks_pack_exactly",
+          "WitnessedDifference.GaussianWeightWidth.thirds_require_two_coordinates",
+          "WitnessedDifference.GaussianWeightWidth.two_sector_width_four_is_least",
+          "WitnessedDifference.GaussianWeightWidth.ray_ratio_exists_without_a_unit_representative",
+          "WitnessedDifference.GaussianWeightWidth.quarter_turn_preserves_refined_mass",
+          "WitnessedDifference.GaussianWeightWidth.quarter_turn_twice_is_sign_flip"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_gaussian_weight_width.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/gaussian_weight_width/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9201",
+      "code": "RELATIVE-PHASE-PAIRING-BOUNDARY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Separate sector readouts and relative quarter turns in a two-coordinate pairing",
+      "statement": "For supplied Hermitian two-coordinate forms over Gaussian rationals, the separate axis readouts and common quarter turn admit every off-diagonal coefficient c. The two antipodal joint comparisons with second coordinates ±1 and ±i detect the real and imaginary parts of c separately; both equalities hold exactly when c is zero. Invariance under turning just the second coordinate by i is equivalent to c = 0. A sum-of-squares rival with nonzero c agrees on the axes and disagrees on a joint state. On aligned DER-9200 blocks the diagonal and coupled joint readouts are 1 and 13/9, with the latter becoming 10/9 under a turn of the second block alone. The Hermitian class and phase operation are supplied.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+        "lean_module": "WitnessedDifference.RelativePhasePairing",
+        "receipt_json": "dag/derivations/06_wdp/relative_phase_pairing/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.RelativePhasePairing.axis_readouts",
+          "WitnessedDifference.RelativePhasePairing.common_quarter_turn",
+          "WitnessedDifference.RelativePhasePairing.two_comparisons_determine_cross_term",
+          "WitnessedDifference.RelativePhasePairing.relative_quarter_turn_iff_diagonal",
+          "WitnessedDifference.RelativePhasePairing.neither_comparison_alone_suffices",
+          "WitnessedDifference.RelativePhasePairing.coupled_rival_is_sum_of_squares",
+          "WitnessedDifference.RelativePhasePairing.coupled_rival_disagrees_on_joint_state",
+          "WitnessedDifference.RelativePhasePairing.normalized_thirds_allow_distinct_couplings"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_relative_phase_pairing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/relative_phase_pairing/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9202",
+      "code": "FINITE-SECTOR-CAPACITY-CALIBRATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Finite sector calibration and the squared repair-cost obstruction",
+      "statement": "For any integer-valued capacity C on a finite list of integer staging coordinates, the parallelogram law and invariance under a sign flip in any one coordinate are equivalent to C(u) being the sum of C(e_i) times u_i squared. Its polarized difference is four times the corresponding weighted dot product. On two supplied unit-price two-edge cycles sharing one root, the jointly attained minimum is 1, 1, 2, 2 at the two axis stagings, their sum, and their difference. The squared minima give 8 versus 4 in the parallelogram law. Sector choices, capacity laws and calibrations are inputs to the recovery, and this repair cost cannot supply the law by squaring.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SectorCapacity.lean",
+        "lean_module": "WitnessedDifference.SectorCapacity",
+        "receipt_json": "dag/derivations/06_wdp/sector_capacity/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.SectorCapacity.sector_calibration_determines_capacity",
+          "WitnessedDifference.SectorCapacity.diagonal_respects_signs",
+          "WitnessedDifference.SectorCapacity.diagonal_conserves_capacity",
+          "WitnessedDifference.SectorCapacity.finite_sign_invariant_capacity_iff_diagonal",
+          "WitnessedDifference.SectorCapacity.polarized_capacity_is_weighted_dot",
+          "WitnessedDifference.SectorCapacity.repair_cost_is_minimum",
+          "WitnessedDifference.SectorCapacity.repair_cost_squared_fails_capacity_conservation"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_sector_capacity.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/sector_capacity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9203",
+      "code": "RESOLVED-REPAIR-MINIMA-AND-REAL-PAIRING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Real pairing from separate repair minima and collapse through their total",
+      "statement": "For a supplied weighted shared-root cycle family, multiply the claims of each sector by its integer staging coordinate. Squaring each separately attained minimum before summing gives the diagonal capacity with weights equal to the squares of the base weighted signed circulations. This capacity satisfies the parallelogram law and independent sign invariance. Polarization is four times the real dot product of the signed charge vectors. In the unit-price two-cycle model, every integer parallelogram capacity factoring through the scalar total minimum vanishes. The stages (2,0) and (1,1) share that minimum and their separate minima produce squared sums 4 and 2. The readout rule, fixed cycles and prices are supplied; complex phase and selection remain open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ResolvedRepairCapacity.lean",
+        "lean_module": "WitnessedDifference.ResolvedRepairCapacity",
+        "receipt_json": "dag/derivations/06_wdp/resolved_repair_capacity/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_is_diagonal",
+          "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_conserves",
+          "WitnessedDifference.ResolvedRepairCapacity.resolved_pairing_is_dot_of_signed_charges",
+          "WitnessedDifference.ResolvedRepairCapacity.capacity_factoring_through_shared_root_total_is_zero",
+          "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_distinguishes_equal_totals"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_resolved_repair_capacity.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/resolved_repair_capacity/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9144",
+      "code": "PAIRED-CYCLE-REPAIR-MINIMA-AND-POLARIZATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Real polarization from paired-cycle repair minima",
+      "statement": "Build a directed cycle from the ordered edge pairs of two supplied weighted cycles, using product claims and the product of their lightest prices. Its signed circulation and exact minimum repair cost are the respective products. For a supplied matching, the shared-root minimum over all integer potentials is the sum of the matched products of minima. Self-matching gives the DER-9203 quadratic capacity. The self-matched minima of two stages' sum and difference differ by four times the real dot product of the scaled signed circulations. The two matchings in the fixture yield minima 4 and 0. The product operation and matching are inputs, and the complex lift stays open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PairedCycleRepair.lean",
+        "lean_module": "WitnessedDifference.PairedCycleRepair",
+        "receipt_json": "dag/derivations/06_wdp/paired_cycle_repair/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.PairedCycleRepair.paired_circulation_is_product",
+          "WitnessedDifference.PairedCycleRepair.paired_charge_is_product",
+          "WitnessedDifference.PairedCycleRepair.paired_weight_is_product",
+          "WitnessedDifference.PairedCycleRepair.matched_minimum_is_sum_of_products",
+          "WitnessedDifference.PairedCycleRepair.self_matched_minimum_is_capacity",
+          "WitnessedDifference.PairedCycleRepair.polarized_capacity_is_difference_of_attained_minima",
+          "WitnessedDifference.PairedCycleRepair.matching_changes_the_minimum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_paired_cycle_repair.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/paired_cycle_repair/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9145",
+      "code": "FOUR-RETURN-PARSEVAL-OF-REPAIR-MINIMA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Four-position Parseval identity and the Gaussian pairing from repair minima",
+      "statement": "On a supplied ordered four-position return over common finite integer sectors, the opposite-position differences transform by a quarter turn. They vanish exactly on rows fixed by the half turn. Four times the sum of the four original capacities equals the sum of total and alternating capacities plus twice the sum of the two difference capacities. This identity applies to the attained paired-cycle minima of DER-9144. Polarization of those minima on like and crossed differences computes four times the conjugate dot product of the Gaussian-integer charge vectors. Reversing the order preserves the difference capacity and conjugates its pairing. The return order and comparison of sectors across its positions are supplied; their derivation and the general Hilbert lift remain open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FourReturnRepair.lean",
+        "lean_module": "WitnessedDifference.FourReturnRepair",
+        "receipt_json": "dag/derivations/06_wdp/four_return_repair/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.FourReturnRepair.four_returns_cancel",
+          "WitnessedDifference.FourReturnRepair.relative_return_is_quarter_turn",
+          "WitnessedDifference.FourReturnRepair.half_turn_fixed_iff_odd_zero",
+          "WitnessedDifference.FourReturnRepair.four_return_parseval",
+          "WitnessedDifference.FourReturnRepair.odd_return_capacity_is_invariant",
+          "WitnessedDifference.FourReturnRepair.paired_cycle_minima_obey_four_return_parseval",
+          "WitnessedDifference.FourReturnRepair.odd_charge_turn_is_multiplication_by_i",
+          "WitnessedDifference.FourReturnRepair.odd_pairing_is_scaled_conjugate_dot",
+          "WitnessedDifference.FourReturnRepair.reversal_conjugates_charge_and_preserves_odd_capacity",
+          "WitnessedDifference.FourReturnRepair.reversing_the_return_order_conjugates_odd_pairing",
+          "WitnessedDifference.FourReturnRepair.four_return_can_retain_an_odd_component"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_four_return_repair.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/four_return_repair/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9146",
+      "code": "BINARY-RETURN-CENTRAL-LIFT-CLASSIFICATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Binary return lifts and the distinct half-turn criterion",
+      "statement": "On a supplied visible C2 coordinate and C2 kernel, associativity, visible projection and central kernel translation determine exactly two products by the square of a lifted step. The split product has all squares equal to identity. In the cyclic product either visible step lift squares to the nonidentity kernel element. These lifts act by opposite quarter turns on the four-position row, with reversal exchanging them and preserving the visible operation. The half turn can change the row's opposite-position readout while projecting to identity. An action of the original C2 always sends two steps to identity, and an action on Unit still hides the lifted half turn. The central lift and selection of its product remain supplied.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+        "lean_module": "WitnessedDifference.BinaryReturnLift",
+        "receipt_json": "dag/derivations/06_wdp/binary_return_lift/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.BinaryReturnLift.two_products_satisfy_lift_laws",
+          "WitnessedDifference.BinaryReturnLift.lift_product_is_determined_by_the_square",
+          "WitnessedDifference.BinaryReturnLift.split_lift_has_no_order_four_element",
+          "WitnessedDifference.BinaryReturnLift.nonsplit_lift_has_distinct_half_turn",
+          "WitnessedDifference.BinaryReturnLift.half_turn_is_independent_of_visible_lift",
+          "WitnessedDifference.BinaryReturnLift.reversing_lifts_preserves_product_and_projection",
+          "WitnessedDifference.BinaryReturnLift.no_visible_step_lift_fixed_by_reversal",
+          "WitnessedDifference.BinaryReturnLift.nonsplit_lift_acts_on_four_positions",
+          "WitnessedDifference.BinaryReturnLift.operation_reversal_effect_is_return_order_reversal",
+          "WitnessedDifference.BinaryReturnLift.c2_action_cannot_retain_a_half_turn",
+          "WitnessedDifference.BinaryReturnLift.one_place_hides_even_the_nonsplit_half_turn",
+          "WitnessedDifference.BinaryReturnLift.nonsplit_half_turn_can_change_a_staging"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_binary_return_lift.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/binary_return_lift/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9147",
+      "code": "FOUR-STEP-RETURN-FROM-TWO-EVEN-ARRIVALS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Exact four-step orbit from a surviving half turn and two even arrivals",
+      "statement": "Cancellation with a supplied undo removes adjacent inverse pairs. If the step is its own undo, the double step acts as identity. For an injective step at a supplied seed with distinct double-step arrival, bounding every even arrival by the seed and double-step arrival is equivalent to fourth-step closure. The orbit has four distinct arrivals, realizes the cyclic return product, and decides equality of forward histories by residues modulo four. With the undo, lifted labels decide all mixed word arrivals. A six-step example has inverse cancellation, alternating parity and a distinct double-step arrival, and fails fourth-step closure. Earlier reciprocity still has to supply the surviving double step and the even-arrival bound.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ReturnOrbit.lean",
+        "lean_module": "WitnessedDifference.ReturnOrbit",
+        "receipt_json": "dag/derivations/06_wdp/return_orbit/lean.json",
+        "lean_theorems": [
+          "WitnessedDifference.ReturnOrbit.advance_add",
+          "WitnessedDifference.ReturnOrbit.inverse_pair_cancels_in_any_continuation",
+          "WitnessedDifference.ReturnOrbit.own_undo_forces_half_turn_collapse",
+          "WitnessedDifference.ReturnOrbit.two_even_arrivals_force_four_step_closure",
+          "WitnessedDifference.ReturnOrbit.recovered_orbit_intertwines_step",
+          "WitnessedDifference.ReturnOrbit.recovered_orbit_intertwines_product",
+          "WitnessedDifference.ReturnOrbit.orbit_has_exactly_four_distinct_labels",
+          "WitnessedDifference.ReturnOrbit.closing_orbit_factors_all_forward_histories",
+          "WitnessedDifference.ReturnOrbit.two_even_arrival_criterion_is_exact",
+          "WitnessedDifference.ReturnOrbit.arrival_equality_is_exactly_mod_four",
+          "WitnessedDifference.ReturnOrbit.reversible_histories_follow_the_recovered_lift",
+          "WitnessedDifference.ReturnOrbit.reversible_arrivals_equal_iff_lifted_labels_equal",
+          "WitnessedDifference.ReturnOrbit.inverse_cancellation_and_parity_allow_six_steps"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_return_orbit.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/return_orbit/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -53844,6 +54410,318 @@
       "to": "DER-114",
       "kind": "derives",
       "note": "chord_drop_masks supplies the exact unfilled-triangle nonexactness witness in the LGGR C17 source recovery."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9136",
+      "kind": "requires_admission",
+      "note": "Lean core and the previously constructed rational quotient are the host."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-9136",
+      "kind": "derives",
+      "note": "Uses the constructive rational quotient and checked integer embedding."
+    },
+    {
+      "from": "DER-9136",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Realizes normalized supplied weights on rational coordinate blocks. The selection of the weights and the phase and pairing bridge remain open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9137",
+      "kind": "requires_admission",
+      "note": "Lean core hosts the finite cycle and rational calculations."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-9137",
+      "kind": "requires_admission",
+      "note": "The cost is the additive sum of weighted absolute residuals over the supplied cycles."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-9137",
+      "kind": "derives",
+      "note": "The constructive per-cycle lower bound and attaining potential supply each sector weight."
+    },
+    {
+      "from": "DER-9136",
+      "to": "DER-9137",
+      "kind": "derives",
+      "note": "Applies the rational block construction to the resulting list of sector minima."
+    },
+    {
+      "from": "DER-9137",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Computes square-mass weights from a supplied repair presentation with a common root. Weight selection and the phase and pairing bridge remain open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9138",
+      "kind": "requires_admission",
+      "note": "Lean core hosts the finite chart and integer arithmetic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-9138",
+      "kind": "requires_admission",
+      "note": "The proof uses the sum of weighted absolute residuals as the declared cost."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-9138",
+      "kind": "derives",
+      "note": "A strictly lightest edge fixes a minimizing cycle residual; the constructive potential gives its rooted values."
+    },
+    {
+      "from": "DER-9137",
+      "to": "DER-9138",
+      "kind": "derives",
+      "note": "Uses the cycle costs and weights already linked to normalized rational blocks."
+    },
+    {
+      "from": "DER-9138",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Decides when given overlapping cycle minima can be fed into the normalized block construction as jointly attained costs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9139",
+      "kind": "requires_admission",
+      "note": "Lean core and the registered constructive rationals host the finite arithmetic."
+    },
+    {
+      "from": "DER-9136",
+      "to": "DER-9139",
+      "kind": "derives",
+      "note": "Uses the rational block normalization and keeps the magnitudes of its coordinates."
+    },
+    {
+      "from": "DER-9137",
+      "to": "DER-9139",
+      "kind": "derives",
+      "note": "Identifies absolute weighted circulation with the existing sector weight."
+    },
+    {
+      "from": "DER-9139",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Recovers a real sign on supplied oriented cycles. The existence and selection of coherent complex phase and the general pairing remain open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9200",
+      "kind": "requires_admission",
+      "note": "Lean core and the registered constructive rationals host the exact arithmetic."
+    },
+    {
+      "from": "DER-9136",
+      "to": "DER-9200",
+      "kind": "derives",
+      "note": "The mass-preserving packing applies to the registered rational square-weight blocks."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9200",
+      "kind": "derives",
+      "note": "Uses the Gaussian-rational carrier, multiplicative square norm and the supplied i."
+    },
+    {
+      "from": "DER-9200",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Gives a fixed-unit width comparison on a supplied carrier. Sector selection, coherent phase, and the general pairing remain open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9201",
+      "kind": "requires_admission",
+      "note": "Lean core and the constructive rational host supply the arithmetic."
+    },
+    {
+      "from": "DER-9200",
+      "to": "DER-9201",
+      "kind": "derives",
+      "note": "Uses the explicit unit-normalized thirds blocks and Gaussian-rational quarter turn."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9201",
+      "kind": "derives",
+      "note": "Uses the Gaussian-rational scalar and norm arithmetic from the finite Hermitian host."
+    },
+    {
+      "from": "DER-9201",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "The sector readouts and common phase do not determine the joint form. Relative phase invariance selects the diagonal within a supplied two-coordinate Hermitian class."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9202",
+      "kind": "requires_admission",
+      "note": "The constructive Lean host supplies integers, finite coordinates and proofs."
+    },
+    {
+      "from": "DER-84",
+      "to": "DER-9202",
+      "kind": "derives",
+      "note": "Uses the capacity law definitions and integer homogeneity derived by polarization."
+    },
+    {
+      "from": "DER-9137",
+      "to": "DER-9202",
+      "kind": "derives",
+      "note": "Uses the common-potential proof of simultaneous attainment over all potentials."
+    },
+    {
+      "from": "DER-9202",
+      "to": "OWE-15",
+      "kind": "motivates_bridge",
+      "note": "The raw shared-root L1 minimum fails capacity conservation after squaring."
+    },
+    {
+      "from": "DER-9202",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Recovers a real weighted pairing under the law and independent sector signs. Both assumptions and any complex structure remain separate obligations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9203",
+      "kind": "requires_admission",
+      "note": "The constructive Lean host supplies the finite integer staging and arithmetic."
+    },
+    {
+      "from": "DER-9137",
+      "to": "DER-9203",
+      "kind": "derives",
+      "note": "Uses simultaneous attainment at the common potential for all the independently measured local minima."
+    },
+    {
+      "from": "DER-9139",
+      "to": "DER-9203",
+      "kind": "derives",
+      "note": "Uses that the minimum in a single cycle is the magnitude of the weighted signed circulation."
+    },
+    {
+      "from": "DER-9202",
+      "to": "DER-9203",
+      "kind": "derives",
+      "note": "Uses the existing diagonal capacity classification and weighted polarization."
+    },
+    {
+      "from": "DER-9203",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Supplies a real pairing for sector-resolved integer comparisons and excludes quadratic recovery from the scalar total alone in the two-cycle model."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9144",
+      "kind": "requires_admission",
+      "note": "Uses the constructive integer arithmetic and finite list operations of the Lean host."
+    },
+    {
+      "from": "DER-9137",
+      "to": "DER-9144",
+      "kind": "derives",
+      "note": "Uses exact shared-root attainment and its lower bound over all potentials."
+    },
+    {
+      "from": "DER-9139",
+      "to": "DER-9144",
+      "kind": "derives",
+      "note": "Uses the weighted signed circulation and its relation to the minimum."
+    },
+    {
+      "from": "DER-9203",
+      "to": "DER-9144",
+      "kind": "derives",
+      "note": "Identifies the self-matched minimum with the sector-resolved readout and gives its real polarization."
+    },
+    {
+      "from": "DER-9144",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Realizes a finite real pairing using attained repair minima. Supply of the matched composition and coherent complex phase remains open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9145",
+      "kind": "requires_admission",
+      "note": "Uses the constructive Lean host for finite integer staging and proof."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-9145",
+      "kind": "derives",
+      "note": "Uses the registered Gaussian-integer carrier and operations to identify the real quarter turn."
+    },
+    {
+      "from": "DER-84",
+      "to": "DER-9145",
+      "kind": "derives",
+      "note": "Uses integer capacity conservation and integer polarization."
+    },
+    {
+      "from": "DER-9144",
+      "to": "DER-9145",
+      "kind": "derives",
+      "note": "Uses the equality of paired minima with quadratic capacity and polarization."
+    },
+    {
+      "from": "DER-9145",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Establishes the four-position finite Fourier identity and a Gaussian-integer pairing on supplied coherent returns; does not create the return operation or normalize the general lift."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9146",
+      "kind": "requires_admission",
+      "note": "Uses the constructive host for finite product tables, functions and the carrier Unit."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-9146",
+      "kind": "derives",
+      "note": "Uses the existing two-element operation and its cancellation law as the visible history."
+    },
+    {
+      "from": "DER-9145",
+      "to": "DER-9146",
+      "kind": "derives",
+      "note": "Uses the registered return row, quarter turn and opposite-position difference readout."
+    },
+    {
+      "from": "DER-9146",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Characterizes the cyclic alternative within a supplied central binary lift; the kernel, lift law and cyclic selection still need an upstream source."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9147",
+      "kind": "requires_admission",
+      "note": "Uses the constructive host for functions, iterated actions and lists of steps."
+    },
+    {
+      "from": "DER-9146",
+      "to": "DER-9147",
+      "kind": "derives",
+      "note": "Identifies the recovered composition and inverse labels with the cyclic product of the binary lift."
+    },
+    {
+      "from": "DER-9147",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "Gives an exact criterion for the required four-position orbit. The two even-arrival premises still need an upstream derivation."
     }
   ],
   "admissions_catalog": {
@@ -53944,7 +54822,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 514,
+      "count": 526,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -53957,9 +54835,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 510 derived results (checked by 10204 constructive Lean 4.33.0 theorems across 382 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 526 derived results (checked by 10338 constructive Lean 4.33.0 theorems across 398 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 603-node derivation DAG is explicitly typed as DERIVED (510), OWED (83), or IMAGINED (10), all 10204 theorems across 382 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 619-node derivation DAG is explicitly typed as DERIVED (526), OWED (83), or IMAGINED (10), all 10338 theorems across 398 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
