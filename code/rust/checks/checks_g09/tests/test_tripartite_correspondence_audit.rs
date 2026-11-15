@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 594);
-    assert_eq!(summary["perfected_count"], 470);
+    assert_eq!(summary["total_nodes"], 595);
+    assert_eq!(summary["perfected_count"], 471);
     assert_eq!(summary["conditionally_perfected_count"], 7);
     assert_eq!(summary["non_perfected_count"], 117);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 502, "OWED": 82, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 10107);
-    assert_eq!(summary["lean_formalized_total_modules"], 376);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 503, "OWED": 82, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 10125);
+    assert_eq!(summary["lean_formalized_total_modules"], 377);
     assert_eq!(summary["unique_rust_checks"], 304);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 188);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 43);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 778);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 245);
+    assert_eq!(summary["rust_files_present"], 780);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 246);
 }
 
 #[test]
@@ -81,7 +81,7 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 470);
+    assert_eq!(perfected.len(), 471);
     assert_eq!(cond_perfected.len(), 7);
     assert_eq!(non_perfected.len(), 117);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();

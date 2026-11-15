@@ -423,6 +423,8 @@ $$\mathrm{dur}(h_1 \cdot h_2) = \mathrm{dur}(h_1) + \mathrm{dur}(h_2).$$
 
 When the step weight is the difference of a clock potential $t$ on states, a 0-cochain, duration depends only on the endpoints: exact path duration is path-independent under the potential [TFQ-0551]. On the path category the same telescoping appears as a vertex boundary that vanishes on a pair of parallel paths [DER-31]. The canonical module also carries `immediateSuccession_not_transitive_witness` and `constitutiveOrder_trans` [TFQ-0550]; that "next" is not transitive while "before" is, is a reading of those names (reading, no node).
 
+Given local observers with retained readings and declared matches, independently supplied rational offsets admit a common correction exactly when every closed walk sums to zero. On a connected comparison graph the correction is unique up to a common constant. The three-clock loop has individually satisfiable pairs and a sum of $13/12$ invariant under independent origin shifts [DER-384]. Elapsed time along different physical histories needs a separate clock law.
+
 Fix a question that can be asked of a history. Contextual equivalence is the greatest congruence that preserves the answer, stable under prefixing and suffixing (`greatest_question_preserving_congruence`), and the quotient by it, the compressed history, inherits identity and associative composition and factors the question [DER-31].
 
 Histories can also be replayed: every accepted multi-event replay trace yields a typed transition history, replay commutes with appending event lists, refusal of a step is characterised exactly, and the literal root construction replays a list of supply events to a root state while preserving the event of the initial mark [DER-32]. The canonical chapter carries the same theorems over declared finite carriers [TFQ-0634]. Note the word "supply": the root is reached by replaying events that were supplied. Two neighbouring canonical nodes belong here: finite process composition, with `mmul_assoc` and `mdagger_involutive` [TFQ-0650], and the statement that transition matrix powers intertwine with a quotient projection at every step count if and only if they do at step one [TFQ-0594].
@@ -2277,6 +2279,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-383 · Equal crash evidence blocks exactly-once retry](atlas_claim_ledger.md#der-383) | DERIVED | Authority and receipts | Yes |
 | [DER-9132 · LGGR F3: strict reversal with an explicit mean-value premise](atlas_claim_ledger.md#der-9132) | DERIVED | Outside models and analysis | Yes |
 | [OWE-204 · LGGR F3: real-host and mean-value existence obligation](atlas_claim_ledger.md#owe-204) | OWED | Outside models and analysis | Yes |
+| [DER-384 · Finite clock synchronization and its cycle obstruction](atlas_claim_ledger.md#der-384) | DERIVED | Succession | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
