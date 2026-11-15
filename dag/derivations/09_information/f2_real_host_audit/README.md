@@ -48,6 +48,12 @@ construction can exist. No external dependency was fetched or legacy project bui
 The [source hashes](sources.json) bind the inspected primary files and fixtures;
 the [validation record](validation.json) records actual checks.
 
+Provenance clarification from [PR #171 review](pr171_review.md): the original
+validation record's phrase "all other inputs match the initial audit base"
+applies to reused source files only. `CompatibilityProbe.lean` and
+`RejectedHosts.lean` were newly authored in this audit; their hashes bind the PR
+versions, not files present at the initial base. The original record is preserved.
+
 ## Candidate assessment
 
 | Candidate | Observed result | Remaining mismatch |
