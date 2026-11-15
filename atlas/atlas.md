@@ -2455,3 +2455,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR collision-family semantic recovery
 
 [Source-typed recovery](../dag/derivations/09_information/lggr_collision_recovery/README.md) connects C01/C03/C04/C11 to existing DER-153 with seven axiom-free Lean bridges. Existing Omega decoder/collision functions are reused with explicit JSON, witness-order and state-label adapters. Actual Lean/Rust and preserved-source runtime comparisons are required. No new derivation node or deletion authorization is introduced.
+
+## LGGR history recovery through DER-208
+
+[Claim-by-claim correspondence](../dag/derivations/08_succession/lggr_history_recovery/README.md) recovers C06-C10 with eleven Lean bridges using the existing history derivation. Native Lean and preserved-source Rust comparison covers the original three JSON fixtures, prefix persistence, signed/unsigned reports and the negative-budget baseline distinction. The guarded i64 adapter refuses overflow. No new DAG nodes or edges are introduced; full audit interfaces and LGGR retirement remain separate.

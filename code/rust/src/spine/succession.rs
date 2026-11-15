@@ -32,3 +32,6 @@ pub mod path_action;
 pub mod path_sum;
 pub mod quadratic_path_sum;
 pub mod relabel_noether;
+
+/// Checked LGGR C06-C10 correspondence through DER-208.
+pub mod lggr_history;

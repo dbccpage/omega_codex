@@ -1,0 +1,125 @@
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:9:12: error: unexpected token ':='; expected command
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:19:67: error(lean.unknownIdentifier): Unknown identifier `C.endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:25:34: error(lean.unknownIdentifier): Unknown identifier `C.endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:30:71: error(lean.unknownIdentifier): Unknown identifier `C.signedSteps`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:33:50: error(lean.unknownIdentifier): Unknown identifier `C.signedSteps`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:33:17: error: unsolved goals
+case cons
+y : Int
+ys : List Int
+ih : ∀ (x : Int), LggrVIII.stepDiffs x ys = sorry
+x : Int
+⊢ (y - x) :: sorry = sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:35:54: error(lean.unknownIdentifier): Unknown identifier `C.sumInt`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:38:47: error(lean.unknownIdentifier): Unknown identifier `C.sumInt`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:38:17: error: unsolved goals
+case cons
+a : Int
+xs : List Int
+ih : LggrVIII.sumInt xs = sorry
+⊢ a + sorry = sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:41:35: error(lean.unknownIdentifier): Unknown identifier `C.EndpointBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:44:53: error(lean.unknownIdentifier): Unknown identifier `C.EndpointBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:44:14: error: unsolved goals
+case cons
+B x : Int
+xs : List Int
+⊢ qabs (sorry - x) ≤ B ↔ sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:47:33: error(lean.unknownIdentifier): Unknown identifier `C.PrefixBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:50:51: error(lean.unknownIdentifier): Unknown identifier `C.PrefixBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:50:14: error: unsolved goals
+case cons
+B x : Int
+xs : List Int
+⊢ (∀ (x_1 : Int), x_1 ∈ x :: xs → qabs (x_1 - x) ≤ B) ↔ sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:53:43: error(lean.unknownIdentifier): Unknown identifier `C.unsignedSteps`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:56:63: error(lean.unknownIdentifier): Unknown identifier `C.unsignedSteps`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:56:17: error: unsolved goals
+case cons
+y : Int
+ys : List Int
+ih : ∀ (x : Int), LggrVIII.unsignedStepMagnitudes x ys = sorry
+x : Int
+⊢ qabs (y - x) :: sorry = sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:58:79: error(lean.unknownIdentifier): Unknown identifier `C.unsignedReport`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:63:68: error(lean.unknownIdentifier): Unknown identifier `C.endpointQuery`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:66:58: error(lean.unknownIdentifier): Unknown identifier `C.endpointQuery`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:66:74: error(lean.unknownIdentifier): Unknown identifier `C.EndpointBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:66:14: error: unsolved goals
+case cons
+x : Int
+xs : List Int
+⊢ decide (qabs (sorry - x) ≤ 1) = sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:69:43: error(lean.unknownIdentifier): Unknown identifier `C.StepsBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:70:39: error(lean.unknownIdentifier): Unknown identifier `C.StepsBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:69:74: error: unsolved goals
+B x0 x1 x2 : Int
+⊢ qabs (x1 - x0) ≤ B ∧ qabs (x2 - x1) ≤ B ↔ sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:70:59: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [LggrVII.LocalStepsBounded, C.StepsBounded, abs7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:73:38: error(lean.unknownIdentifier): Unknown identifier `C.EndpointBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:74:37: error(lean.unknownIdentifier): Unknown identifier `C.EndpointBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:74:55: error(lean.unknownIdentifier): Unknown identifier `C.endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:73:72: error: unsolved goals
+B x0 x1 x2 : Int
+⊢ qabs (x2 - x0) ≤ B ↔ sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:79:48: error(lean.unknownIdentifier): Unknown identifier `C.PrefixBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:82:12: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case mp
+B x0 x1 x2 x3 : Int
+h : qabs (x1 - x0) ≤ B ∧ qabs (x2 - x0) ≤ B ∧ qabs (x3 - x0) ≤ B
+⊢ sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:95:8: warning: declaration uses `sorry`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:101:12: error(lean.unknownIdentifier): Unknown identifier `C.sum_signedSteps`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:100:69: error: unsolved goals
+x0 x1 x2 : Int
+⊢ x1 - x0 + (x2 - x1) = x2 - x0
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:106:12: error(lean.unknownIdentifier): Unknown identifier `C.sum_signedSteps`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:105:37: error: unsolved goals
+x0 x1 x2 x3 : Int
+⊢ x1 - x0 + (x2 - x1) + (x3 - x2) = x3 - x0
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:113:9: error(lean.unknownIdentifier): Unknown identifier `C.steps_not_endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:113:32: error(lean.unknownIdentifier): Unknown identifier `C.steps_not_endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:117:26: error(lean.unknownIdentifier): Unknown identifier `C.prefix_implies_endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:124:33: error(lean.unknownIdentifier): Unknown identifier `C.endpoint_not_implies_prefix`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:126:10: error(lean.unknownIdentifier): Unknown identifier `C.endpoint_not_implies_prefix`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:134:15: error(lean.unknownIdentifier): Unknown identifier `C.prefix_implies_endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:137:18: error(lean.unknownIdentifier): Unknown identifier `C.EndpointBounded`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:137:36: error(lean.unknownIdentifier): Unknown identifier `C.endpoint`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:137:83: error(lean.unknownIdentifier): Unknown identifier `C.endpoint_not_implies_prefix`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:139:12: error(lean.unknownIdentifier): Unknown identifier `C.endpoint_not_implies_prefix`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:146:12: error(lean.unknownIdentifier): Unknown identifier `C.unsigned_report_collision`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:143:25: error: unsolved goals
+⊢ sorry = sorry ∧ sorry ≠ sorry
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:152:12: error(lean.unknownIdentifier): Unknown identifier `C.unsigned_report_collision`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:151:25: error: unsolved goals
+⊢ LggrVII.IsCollision LggrVII.unsignedTwoStepReport LggrVII.endpointQueryBool (0, 1, 0) (0, 1, 2)
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:160:4: error(lean.unknownIdentifier): Unknown identifier `C.signedReport`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:160:29: error(lean.unknownIdentifier): Unknown identifier `C.signedReport`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:162:13: error(lean.unknownIdentifier): Unknown identifier `C.signed_report_fiber_constant`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:160:55: error: unsolved goals
+h : sorry = sorry
+⊢ False
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:171:8: error(lean.unknownIdentifier): Unknown identifier `C.prefix_breach_persists`
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:172:2: error: No goals to be solved
+'LggrHistoryRecovery.C.recover_telescoping' depends on axioms: [sorryAx]
+'LggrHistoryRecovery.C.recover_two_step' depends on axioms: [sorryAx]
+'LggrHistoryRecovery.C.recover_three_step' depends on axioms: [sorryAx]
+'LggrHistoryRecovery.C.recover_local_not_endpoint' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrHistoryRecovery.C.recover_prefix_implies_endpoint' depends on axioms: [sorryAx]
+'LggrHistoryRecovery.C.recover_prefix_strict' depends on axioms: [sorryAx]
+'LggrHistoryRecovery.C.recover_tuple_prefix_strict' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrHistoryRecovery.C.recover_stream_collision' depends on axioms: [sorryAx]
+'LggrHistoryRecovery.C.recover_tuple_collision' depends on axioms: [sorryAx]
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:184:14: error(lean.unknownIdentifier): Unknown constant `recover_signed_separation`
+'LggrHistoryRecovery.C.recover_breach_persistence' depends on axioms: [sorryAx]
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:186:0: error: Invalid name after `end`: Expected `C`, but found `LggrHistoryRecovery`
+
+Hint: If you meant to end the outer scope(s) `LggrHistoryRecovery`, you must end all the intervening scopes `LggrHistoryRecovery.C`:
+  end LggrHistoryRecovery.̲C̲

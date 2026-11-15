@@ -1,0 +1,61 @@
+{
+  "schema": "lggr-history-source-custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "files": [
+    {
+      "source_path": "code/rust/src/history.rs",
+      "omega_path": "dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs",
+      "sha256": "8bc8208958b3c9bb924bf0ceb5ecaa60b21d7a68ce2680720d5c0bbb8df3722d",
+      "bytes": 8863
+    },
+    {
+      "source_path": "examples/bad_history.json",
+      "omega_path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/bad_history.json",
+      "sha256": "ef773ba47347a7f2d12083ec6848f5c84ca59b06d8f4e8db1506f5b2033411d9",
+      "bytes": 1577
+    },
+    {
+      "source_path": "examples/report_collision.json",
+      "omega_path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/report_collision.json",
+      "sha256": "5a83867eab4041a527c1d18973a7cba40c41c010bdd6332645465470016faaf7",
+      "bytes": 518
+    },
+    {
+      "source_path": "examples/refined_reports.json",
+      "omega_path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/refined_reports.json",
+      "sha256": "daebbf76b61815fe3d01f2bffd11642cec6ef9462415d71f4e758a8a95b6f3f9",
+      "bytes": 298
+    },
+    {
+      "source_path": "lean4/LggrVII.lean",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "bytes": 13620
+    },
+    {
+      "source_path": "lean4/LggrVIII.lean",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "bytes": 429590
+    },
+    {
+      "source_path": "code/rust/src/canon.rs",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/rust/canon.rs",
+      "sha256": "88f6f25c9d9c800bb1844a08569d4f38bde43b7e294c81d1be8dc505fca9f2ed",
+      "bytes": 2391
+    },
+    {
+      "source_path": "code/rust/src/streaming.rs",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs",
+      "sha256": "46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b",
+      "bytes": 6700
+    },
+    {
+      "source_path": "LICENSE",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "bytes": 11366
+    }
+  ]
+}

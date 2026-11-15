@@ -1,0 +1,44 @@
+{
+  "schema": "omega.lggr_history_validation/1",
+  "base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "native_tests": 2,
+  "skipped": 0,
+  "axiom_audits": 11,
+  "corpus": {
+    "histories": 3906,
+    "budgets_per_history": 6,
+    "cases": 23436,
+    "extension_checks": 117180,
+    "original_json_fixtures": 3,
+    "overflow_refusals": 5,
+    "proof_mutants_rejected": 4,
+    "corrupt_oracle_outputs_rejected": 1,
+    "comparison_sha256": "66e1b1e8ed7955d2d5a157909a78ec52bb5722c1d578026f498a964d0c00efe9",
+    "retained_corpus": "Generated deterministically by comparison_table in the bound Rust test; exact hash above, no second checked-in corpus copy."
+  },
+  "review": {
+    "new_nodes": 0,
+    "new_edges": 0,
+    "changed_nodes": [
+      "DER-208"
+    ],
+    "source_custody_files": 9,
+    "bound_inputs": 24,
+    "canonical_lean_and_rust_unchanged": true,
+    "mathematical_scope": "Source-typed arbitrary finite Int history statements and their exact tuple/list counterexamples.",
+    "runtime_scope": "Checked i64 history admission, original pure runtime and monitored-step parity; finite first-alert/latching replay. Full policy/witness audit only on the published bad-history fixture.",
+    "baseline_boundary": "Full-history predicate includes baseline, post-step monitor does not. Require budget >= 0 for their agreement.",
+    "repairs": [
+      "Fixed source/canonical Decidable instance transport before unfolding propositions.",
+      "Repaired the native oracle reserved identifier; retained the failed run."
+    ],
+    "blocking_findings": []
+  },
+  "checks": [],
+  "native_outputs": [],
+  "limits": [
+    "Scoped Lean build and actual source/proof compilation, not full default Lake build.",
+    "No full workspace test suite or hosted CI claim.",
+    "No PR #202 merge, LGGR deletion or publication/API retirement."
+  ]
+}

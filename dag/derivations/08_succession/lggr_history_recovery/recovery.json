@@ -1,0 +1,251 @@
+{
+  "schema": "omega.lggr_history_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "canonical_node": "DER-208",
+  "direct_proof_dependencies": [
+    "DER-208",
+    "TFQ-0660"
+  ],
+  "new_derivation_nodes": 0,
+  "new_dependency_edges": 0,
+  "status": "LOCAL_NATIVE_VERIFIED_INTEGRATION_PENDING",
+  "retirement_eligible": false,
+  "correspondence": [
+    {
+      "claim": "LGGR-C06",
+      "canonical": [
+        "sum_signedSteps"
+      ],
+      "recovery": [
+        "recover_telescoping",
+        "recover_two_step",
+        "recover_three_step"
+      ]
+    },
+    {
+      "claim": "LGGR-C07",
+      "canonical": [
+        "steps_not_endpoint"
+      ],
+      "recovery": [
+        "recover_local_not_endpoint"
+      ]
+    },
+    {
+      "claim": "LGGR-C08",
+      "canonical": [
+        "prefix_implies_endpoint",
+        "endpoint_not_implies_prefix"
+      ],
+      "recovery": [
+        "recover_prefix_implies_endpoint",
+        "recover_prefix_strict",
+        "recover_tuple_prefix_strict"
+      ]
+    },
+    {
+      "claim": "LGGR-C09",
+      "canonical": [
+        "unsigned_report_collision",
+        "signed_report_fiber_constant"
+      ],
+      "recovery": [
+        "recover_stream_collision",
+        "recover_tuple_collision",
+        "recover_signed_separation"
+      ]
+    },
+    {
+      "claim": "LGGR-C10",
+      "canonical": [
+        "prefix_breach_persists"
+      ],
+      "recovery": [
+        "recover_breach_persistence"
+      ]
+    }
+  ],
+  "source_records": [
+    {
+      "id": "LGGR-C06",
+      "layer": "2_histories",
+      "title": "Signed increments telescope",
+      "statement": "For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.",
+      "status": "PROVED_LEAN",
+      "scope": "general (Lean: streaming_chain_telescoping over lists)",
+      "sources": [
+        "lggr/witnesses.py"
+      ],
+      "lean_theorems": [
+        "LggrVII.two_step_telescope",
+        "LggrVII.three_step_telescope",
+        "LggrVIII.streaming_chain_telescoping"
+      ],
+      "rust_tests": [
+        "c06_telescoping_all_short_histories"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C07",
+      "layer": "2_histories",
+      "title": "Local step bounds do not imply the endpoint bound",
+      "statement": "With B = 1, the history (0, 1, 2) has every |dx_i| <= 1 but |x_2 - x_0| = 2 > 1.",
+      "status": "PROVED_LEAN",
+      "scope": "instance (0,1,2), B = 1",
+      "sources": [
+        "examples/bad_history.json"
+      ],
+      "lean_theorems": [
+        "LggrVII.local_steps_do_not_imply_endpoint_bound"
+      ],
+      "rust_tests": [
+        "c07_local_steps_do_not_imply_endpoint_bound"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C06"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C08",
+      "layer": "2_histories",
+      "title": "Every-prefix boundedness is strictly stronger than endpoint boundedness",
+      "statement": "Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 is endpoint-bounded but not prefix-bounded.",
+      "status": "PROVED_LEAN",
+      "scope": "implication general; separation on the instance (0,1,2,1)",
+      "sources": [
+        "lggr/witnesses.py",
+        "cookbooks/02_streaming_budget_audit.py"
+      ],
+      "lean_theorems": [
+        "LggrVII.every_prefix_strictly_stronger_than_endpoint",
+        "LggrVIII.prefix_implies_endpoint",
+        "LggrVIII.online_prefix_strictly_stronger_than_endpoint"
+      ],
+      "rust_tests": [
+        "c08_every_prefix_strictly_stronger_than_endpoint"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C06"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C09",
+      "layer": "2_histories",
+      "title": "Unsigned step reports collide; signed reports separate",
+      "statement": "(0, 1, 0) and (0, 1, 2) have the same unsigned step report (1, 1) but different endpoint verdicts; the signed report separates them.",
+      "status": "PROVED_LEAN",
+      "scope": "instance",
+      "sources": [
+        "examples/report_collision.json",
+        "examples/refined_reports.json"
+      ],
+      "lean_theorems": [
+        "LggrVII.unsigned_report_collision_good_vs_bad",
+        "LggrVIII.streaming_unsigned_report_collision"
+      ],
+      "rust_tests": [
+        "c09_unsigned_reports_collide_signed_reports_separate",
+        "c09_report_examples_collision_and_refinement"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C01",
+        "LGGR-C07"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C10",
+      "layer": "2_histories",
+      "title": "Prefix violations latch (online early stopping is sound)",
+      "statement": "Once a prefix exceeds the bound, no extension restores prefix admissibility, so stopping at the first excursion loses nothing.",
+      "status": "PROVED_LEAN",
+      "scope": "general",
+      "sources": [
+        "lggr/streaming.py",
+        "cookbooks/02_streaming_budget_audit.py"
+      ],
+      "lean_theorems": [
+        "LggrVIII.prefix_violation_monotonicity"
+      ],
+      "rust_tests": [
+        "c10_prefix_violation_latches",
+        "cookbook02_prefix_excursion_alert"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C08"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    }
+  ],
+  "proof_boundary": {
+    "carrier": "List Int and Int tuples; supplied budgets; Lean core; empty-history convention.",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "axiom_free": [
+      "recover_tuple_collision"
+    ],
+    "forbidden": [
+      "sorryAx",
+      "Classical.choice"
+    ],
+    "baseline": "Full-list prefix includes the initial state. Source tuple conjunction omits it but already entails nonnegative budget.",
+    "operational_specification": "Prefix persistence is universal mathematics. Rust first-alert/latching is covered by native finite replay, not a machine-checked Rust transition-system equivalence."
+  },
+  "runtime": {
+    "adapter": "code/rust/src/spine/succession/lggr_history.rs",
+    "canonical": "code/rust/src/spine/succession/prefix_endpoint.rs",
+    "admission": "Checked i64 deltas, magnitudes, cumulative sums and baseline differences. Refusal is stricter than unchecked source; arbitrary Int theorem is not arbitrary i64 acceptance.",
+    "post_step_monitor": "No construction alert. First alert is a 1-based step count. Agreement with full-list prefix verdict requires budget >= 0; negative-budget baseline discrepancy explicitly tested.",
+    "fixtures": [
+      "bad_history.json",
+      "report_collision.json",
+      "refined_reports.json"
+    ],
+    "audit_scope": "Only the original bad_history fixture executes source::audit. Full witness, policy, authority, malformed-input and CLI equivalence remain open."
+  },
+  "remaining": [
+    "No merge or remote-main recovery yet.",
+    "Full audit/API, Python/CLI/cookbook behavior and all publication editions are not migrated.",
+    "No new claim that monitored physical behavior follows from finite mathematics.",
+    "No LGGR deletion; shared modules still contain other claims."
+  ],
+  "source_pins": [
+    {
+      "path": "dag/derivations/derivation_dag.json",
+      "sha256": "6156481baf5e1b29bf408901101999165539875b36b7146e3ac22dcb53d0cc98",
+      "git_blob": "5f2893138b6a8fc24e7b0e73f24eb11b3434b112"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8c9506a68d8ca0e8f65dacae8b36e4adbbbccd32f4f9144909ab754976d6c434",
+      "git_blob": "92cd8ccc4dd984753b34c19e3e2468c6e4e057fb"
+    },
+    {
+      "path": "code/rust/tests/derivations.rs",
+      "sha256": "64791942ea9c551b8c44badf988ed751372a4b66901eb88c49d55482e5c20961",
+      "git_blob": "796d87b929fdd57c7c97c1cc91e50d535bd86ec2"
+    },
+    {
+      "path": "code/rust/tests/boundary.rs",
+      "sha256": "a2218c15555ae6567e203469af6b8ff07bff5f224d492461cf74916d817bae7a",
+      "git_blob": "b33af44ad26a8bd138e6336c44e9faf21fdb5712"
+    }
+  ]
+}
