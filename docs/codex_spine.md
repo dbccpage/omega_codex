@@ -6,13 +6,13 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 592 nodes: 368 on the seven rungs, 219 in bands off the ladder, 5 unsorted.
+The DAG has 593 nodes: 369 on the seven rungs, 219 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 19 | 6 |
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 28 | 6 |
-| 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 60 | 16 |
+| 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 61 | 16 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 76 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 48 | 15 |
@@ -60,7 +60,7 @@ Composition, cancellation, the swap, histories, retention and counting.
 - Forced, given the admissions: Given a step rule: no-return and growth bounds, retention as greatest bisimulation, exact reachability by additions, Grothendieck completion of a cancellative count (DER-18, DER-35, DER-149, DER-60); and the naturals characterised: a structure whose step is injective, whose origin is fresh and which satisfies induction is the naturals up to unique correspondence, each clause priced by a countermodel, addition forced by the step with each law priced, and counting the count of occurrences (DER-500).
 - Admitted: The composition law and the retention axis (OWE-03), an unfreezing mechanism (OWE-04), and every step rule, which is supplied and not generated (OWE-07, OWE-13). Finite path sums also take amplitude addition and its laws as a supplied input (OWE-118).
 - Missing: A step that is not supplied: no node derives that anything happens next (OWE-07). The naturals are characterised, not constructed from the Codex alone: host Nat still indexes iteration and host List carries histories (OWE-250), and recursion and the sum are relations, not functions (OWE-251).
-- Derived nodes (60): DER-08, DER-09, DER-10, DER-18, DER-23, DER-24, DER-29, DER-31, DER-32, DER-34, DER-35, DER-36, DER-60, TFQ-0539, TFQ-0541, TFQ-0550, TFQ-0551, TFQ-0594, TFQ-0574, TFQ-0451, TFQ-0449, TFQ-0634, TFQ-0648, TFQ-0650, TFQ-0652, TFQ-0654, TFQ-0668, TFQ-0669, TFQ-0689, TFQ-0693, TFQ-0696, TFQ-0697, DER-93, DER-95, DER-96, DER-126, DER-127, DER-129, DER-134, DER-136, DER-137, DER-139, DER-145, DER-146, DER-147, DER-149, DER-156, DER-165, DER-168, DER-172, DER-208, DER-250, DER-251, DER-500, DER-503, DER-343, DER-344, DER-347, DER-345, DER-348
+- Derived nodes (61): DER-08, DER-09, DER-10, DER-18, DER-23, DER-24, DER-29, DER-31, DER-32, DER-34, DER-35, DER-36, DER-60, TFQ-0539, TFQ-0541, TFQ-0550, TFQ-0551, TFQ-0594, TFQ-0574, TFQ-0451, TFQ-0449, TFQ-0634, TFQ-0648, TFQ-0650, TFQ-0652, TFQ-0654, TFQ-0668, TFQ-0669, TFQ-0689, TFQ-0693, TFQ-0696, TFQ-0697, DER-93, DER-95, DER-96, DER-126, DER-127, DER-129, DER-134, DER-136, DER-137, DER-139, DER-145, DER-146, DER-147, DER-149, DER-156, DER-165, DER-168, DER-172, DER-208, DER-250, DER-251, DER-500, DER-503, DER-343, DER-344, DER-347, DER-345, DER-348, DER-384
 - Owed nodes (16): OWE-04, OWE-06, OWE-07, OWE-13, OWE-26, OWE-34, OWE-35, OWE-36, OWE-38, OWE-40, OWE-41, OWE-42, OWE-250, OWE-251, OWE-118, OWE-120
 
 ## Rung 4. Information

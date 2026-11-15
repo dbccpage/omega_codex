@@ -2,6 +2,20 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "WitnessedDifference.ClockComparison",
+      "namespace": "WitnessedDifference.ClockComparison",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.Observer",
+        "WitnessedDifference.Succession"
+      ],
+      "receipt": "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json"
+    },
+    {
       "module": "WitnessedDifference.EffectAckCrash",
       "standalone": true,
       "namespace": "WitnessedDifference.EffectAckCrash",

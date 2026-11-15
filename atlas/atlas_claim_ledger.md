@@ -9685,3 +9685,16 @@ For a single non-idempotent effect with one serial recovery decision, if a crash
 - [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
 - [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
 - [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+
+<a id="der-384"></a>
+
+## DER-384 · Finite clock synchronization and its cycle obstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
+
+Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.
+
+- [Derivation](../dag/derivations/06_wdp/clock_comparison/README.md).
+- [Lean source](../lean4/WitnessedDifference/ClockComparison.lean) and [Lean receipt](../dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json).
+- [Rust checks](../code/rust/tests/port/wdp/clock_comparison.rs) and [Rust receipt](../dag/derivations/06_wdp/clock_comparison/rust_verification.json).
