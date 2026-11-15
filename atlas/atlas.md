@@ -2285,6 +2285,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9129 · LGGR F5 companion: hard conjunction and weighted-vote error tradeoff](atlas_claim_ledger.md#der-9129) | DERIVED | Outside models and analysis | Yes |
 | [DER-9130 · LGGR I P2: synthetic figure and notebook reproduction with preserved originals](atlas_claim_ledger.md#der-9130) | DERIVED | Outside models and analysis | Yes |
 | [DER-9131 · LGGR I P3: source-bound reference engine API with explicit Rust adaptations](atlas_claim_ledger.md#der-9131) | DERIVED | Outside models and analysis | Yes |
+| [DER-9133 · LGGR F2: local minima and Horner derivatives](atlas_claim_ledger.md#der-9133) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2431,6 +2432,11 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR Volume I P3 reference engine
 
 [DER-9131](atlas_claim_ledger.md#der-9131) maps the complete declared reference API to typed Rust, reuses 21 existing Lean proofs and compares 4,680 ordered samples with actual Lean. The 139-item inventory and 130-test classification preserve source defaults, aliases, metadata semantics and warning limits. [Evidence and host adaptations](../dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md) keep finite implementation checks separate from general formal equivalence. Published papers remain unchanged and deletion remains disabled.
+
+## LGGR F2 local minima and Horner derivatives
+
+[DER-9133] extends the canonical F2 calculus with stationarity at local minima and the derivative of arbitrary finite coefficient lists. The interval statement requires a strict interior point. The rational endpoint example and the finite 2,169-row Rust/Lean replay document the checked boundary. [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md)
+
 
 ## LGGR semantic recovery: existing DER-162
 

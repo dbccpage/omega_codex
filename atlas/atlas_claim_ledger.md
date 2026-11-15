@@ -9893,6 +9893,16 @@ IMPLEMENTATION_FACT for the LGGR I reference engine at source commit 5a132051a6c
 
 - [Derivation](../dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md), [API inventory](../dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json), [proof reuse](../dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json), [validation](../dag/derivations/09_information/lggr_i_p3_reference_engine/validation.json).
 
+<a id="der-9133"></a>
+
+## DER-9133 · LGGR F2: local minima and Horner derivatives
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For a supplied decidably linearly ordered field, a differentiable function has derivative zero at a local minimum. On the closed unit interval this holds for the subtype derivative at a strict interior minimum; the rational identity at zero has derivative one and is a relative minimum. Every finite coefficient list has the stated recursive Horner derivative. The four Lean statements use propext and Quot.sound. The independent Rust power sum and Lean Horner oracle agree on 2169 ordered exact rational observations, with thirteen corrupted tables rejected. Two altered theorem statements fail to compile. This recovers the unique content of PR #167 without a second scalar calculus. The real host and native-derivative bridge remain open.
+
+- [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md), [Lean](../dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean), [receipt](../dag/derivations/09_information/f2_minimum_polynomial/lean.json).
+
 ## LGGR semantic recovery: existing DER-162
 
 [Source-to-canonical recovery](../dag/derivations/09_information/lggr_semantic_recovery/README.md) verifies Volume I B1 and D1 by actual Lean applications of DER-162, using the unchanged published source definitions and an explicit representation bridge. No new derivation node is introduced. The Rust test executes Lean, compares all eight Boolean rows and rejects three false controls. Remaining LGGR claims retain their unresolved correspondence obligations.
