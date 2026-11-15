@@ -192,9 +192,9 @@ full workspace test sweep or independent review.
   are outside this uniform local-control slice.
 - Optimum existence, sufficiency, uniqueness, F3/single crossing and empirical
   identification of capability/defect curves remain separate. The merged F3
-  work is not extended here. The F2 reconciliation record also retains the
-  unported original numerical helper fixture and its strict tolerance behavior;
-  this FTC slice does not close that gap.
+  work is not extended here. The separate numerical-helper gap was closed by
+  PR #172 on main at `e3962845e92517c08adb6ddb4b5a05fd5d1d6632` while this
+  slice was being checked; it is not counted as an FTC result or remaining gap.
 - DAG/default-library registration and independent authored review of these
   new statements are not performed here. Existing historical registration
   audit limits are unchanged. `complete_f2_import` and
