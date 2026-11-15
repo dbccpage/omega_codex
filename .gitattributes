@@ -235,3 +235,7 @@ dag/derivations/09_information/lggr_finite_decoder_recovery/execution/*.txt -tex
 dag/derivations/08_succession/lggr_history_recovery/source/** -text -whitespace
 
 dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -whitespace
+
+# Preserve LGGR transport source bytes and raw execution diagnostics.
+dag/derivations/06_wdp/lggr_transport_recovery/source/** -text -whitespace
+dag/derivations/06_wdp/lggr_transport_recovery/execution/*.txt -text -whitespace

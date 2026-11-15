@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T13:42:58.453934+00:00",
+  "generated_at": "2026-11-15T14:13:15.821600+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 148,
+    "existing_tests_with_sufficient_execution_evidence": 150,
     "existing_tests_with_insufficient_execution_evidence": 156
   },
   "nodes": {
@@ -3145,13 +3145,14 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Witnessed-Difference Contravariant Cochain Pullback, Coboundary Commutation, and Repair-Relation Transport",
+      "title": "Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes",
       "current_coverage": {
         "lean_theorems_count": 4,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -3201,7 +3202,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-38 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-38 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     },
     "DER-39": {
       "id": "DER-39",
@@ -28902,7 +28910,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
           "code/rust/tests/spine/succession.rs",
-          "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs"
+          "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -28960,6 +28969,12 @@
         },
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
           "item": "Gated suite execution evidence.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true

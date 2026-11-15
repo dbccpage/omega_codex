@@ -2,7 +2,7 @@
   "schema": "omega.lggr_transport_recovery/1",
   "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
   "omega_base": "e0783debb165836e5783b1e567ae046e5075ca70",
-  "status": "EXECUTABLE_RECOVERY_REVIEW_PENDING",
+  "status": "LOCAL_VERIFIED_REVIEWED_PENDING_REMOTE_PR",
   "canonical_nodes": [
     "DER-38",
     "DER-208"
