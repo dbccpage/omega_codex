@@ -22,7 +22,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 | Repository | Components and measured scope | Checked result |
 | --- | --- | --- |
-| Anomalon | [ran] 58 Rust member entries, 914,805 LOC, 15,926 test markers. Active Symbol Game, Woland, protocol and mathematical runtimes. Python coordinates teamwork and governance. Cognitive operations is experimental. | [read] The historical audit records failures. Current full workspace health is OPEN. |
+| Anomalon | [ran] 58 Rust member entries, 920,638 nonblank Rust src/ lines, 15,926 test markers across all member paths. Active Symbol Game, Woland, protocol and mathematical runtimes. Python coordinates teamwork and governance. Cognitive operations is experimental. | [read] The historical audit records failures. Current full workspace health is OPEN. |
 | PFP | [ran] 39 Rust workspace entries, 669,636 LOC, 11,993 test markers. Active PFP, PCIV, EIS, operads, governance and an offline benchmark. | [ran] `FidelityAdequacy` elaborated. [read] The offline ablation is finite evidence. |
 | LGGR | [ran] 56,004 reference LOC, 1,243 guard LOC and 168 guard test markers. Experiments contain 34,819 LOC. | [ran] 49 descent and witness tests passed. Lean VII and VIII elaborated. |
 | Omega Codex | [ran] 350 active Lean files, 9,501 declarations, 98,554 Rust LOC and 3,063 Rust test markers. Atlas includes historical copies. | [ran] Scoped declarations elaborated. [read] DER-339 records 10,584 direct comparisons. |
@@ -127,7 +127,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 | Repository | Principal components and measured scope | Checked at the pin |
 | --- | --- | --- |
-| Anomalon | [ran] 58 Rust member entries, 914,805 LOC and 15,926 test markers. Active Symbol Game, Woland, WDP, LGGR, operads, EIS, PCIV, contracts, policy, replay and exact kernels. Python coordinates teamwork and retains protocol and governance code. Cognitive operations is experimental. [Anomalon@063b897e:omega_engine/crates_rs/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/Cargo.toml#L1) [Anomalon@063b897e:omega_engine_woland/use_cases/teamwork/run.py:98](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L98) | [read] Prior audit recorded build and test failures. Current workspace health is OPEN. [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:28](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L28) |
+| Anomalon | [ran] 58 Rust member entries, 920,638 nonblank Rust src/ lines and 15,926 test markers across all member paths. Active Symbol Game, Woland, WDP, LGGR, operads, EIS, PCIV, contracts, policy, replay and exact kernels. Python coordinates teamwork and retains protocol and governance code. Cognitive operations is experimental. [Anomalon@063b897e:omega_engine/crates_rs/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/Cargo.toml#L1) [Anomalon@063b897e:omega_engine_woland/use_cases/teamwork/run.py:98](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/run.py#L98) | [read] Prior audit recorded build and test failures. Current workspace health is OPEN. [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:28](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L28) |
 | PFP | [ran] 39 Rust workspace entries, 669,636 LOC and 11,993 test markers. Active Python PFP and workflows, PCIV, EIS, operads, governance and the offline industry benchmark. [PFP@0e47e7fe:README.md:27](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L27) [PFP@0e47e7fe:code/rust/Cargo.toml:1](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) | [ran] FidelityAdequacy elaborated. [read] The ablation records scoped finite results. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) |
 | LGGR | [ran] Reference 56,004 LOC, guard 1,243 LOC and 168 test markers, experiments 34,819 LOC and 74 test markers, Lean 235 declarations outside the paper packages. [LGGR@0b026fac:README.md:35](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/README.md#L35) | [ran] 49 descent and witness tests passed. Lean VII and VIII elaborated. |
 | Omega Codex | [ran] 350 active Lean files, 122,782 LOC and 9,501 declarations. Rust mirrors and checks 98,554 LOC and 3,063 test markers. Atlas includes preserved source archives. [Codex@368ce91b:lakefile.toml:1](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lakefile.toml#L1) | [ran] Scoped Lean elaboration in T2. [read] DER-339 records 10,584 comparisons. [Codex@368ce91b:dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md:84](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md#L84) |
@@ -6506,7 +6506,7 @@ fn main() {
 | 25–26. PCIV and EIS | [read] Confirmed real implementations and an authenticated observation bridge. Current v4 path inspection supports absence of PCIV evolution and the danger-gate policy there. #1627's journal anchor is a scoped control. Any conclusion that the anchor or these components improve run outcomes is unverifiable. [Anomalon@063b897e:omega_engine/crates_rs/omega_prompt_civilization/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/Cargo.toml#L1) [Anomalon@063b897e:omega_engine/crates_rs/omega_woland/src/oewas_oeeis_bridge.rs:83](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/oewas_oeeis_bridge.rs#L83) |
 | 27–28. Councils and cognitive operations | [read] Refuted in part. The pinned Rust Symbol Game dispatcher exposes standard council decision and defense actions. Rust owns the named voting and pivotality rule. Python retains jurisdiction, appeal and receipt binding. The Rust parity source checks the production decoder against a frozen Python capture. Stock Woland invocation of these actions remains unverifiable. Python cognitive-operations code and the separate Rust policy crate are confirmed. [Runtime routes](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/invoke.rs#L430) [Native dispatcher](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_symbol_game/src/invoke/council.rs#L11) [Parity fixture tests](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/tests/omega_contracts/council_standard_decision_parity.rs#L114) |
 | 29. LGGR | [read] Confirmed V soundness call, floating guard thresholds and the specific 3.50% vs 3.50% comparison. Refuted as a general 3,600-verdict or agent-equivalence claim. The cited controller comparisons contain 300 + 1,200 + 1,200 primary sessions, and one reported comparison differs. The 1,200 primary snapshots come from 400 worlds with three repeated draws per truth assignment. “Idle” is unverifiable from a last commit. [Anomalon@063b897e:omega_engine/crates_rs/omega_woland/src/soundness.rs:28](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/soundness.rs#L28) [LGGR@0b026fac:lggr_guard/frozen.py:38](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lggr_guard/frozen.py#L38) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10) |
-| 30. WDP/CODA | [read] Confirmed runtime layers and the prior audit's CODA-4 fixture failure. Current failure state and the prior 912-test count under current method are unverifiable. Formal layer/runtime equivalence is still conditional. [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs#L42) [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:117](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L117) |
+| 30. WDP/CODA | [read] Confirmed runtime layers and the prior audit's CODA-4 fixture failure. Current fixture failure state is unverifiable. [ran] The crate has 911 standalone test attributes and 912 literal matches, including one generated-source string. [Component count replay](#anomalon-component-counts-at-both-pins) Formal layer/runtime equivalence is still conditional. [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs#L42) [Anomalon@063b897e:omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md:117](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_ppo/architecture_review/omega_engine_status_2026-11-11/report.md#L117) |
 | 31–32. Kernel, replay and pricing | [read] Confirmed kernel/certifier/replay code and the thin terminalizer. [ran] The morning pin has 261 nonblank terminalizer source lines, eight unit tests and two separately declared integration tests. All ten passed in scratch. [Exact-pin follow-up](#checks-at-the-earlier-anomalon-pin) [inferred] Refuted as a whole-estate “pricing is scaffold” claim by the finite adaptive solver, Lean optimum and external execution. The pinned provider implementation also quotes from time-scoped observations and emits debit receipts. A benchmark-wide join from settled attempts to a typed run cost remains open. [Debit receipt](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/providers/budget.rs#L242) [Teamwork export](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L1115) [Anomalon@063b897e:omega_engine/crates_rs/omega_terminalizers/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_terminalizers/Cargo.toml#L1) [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/src/observation_cost.rs:301](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L301) [Codex@368ce91b:lean4/PricedObservation.lean:1116](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/PricedObservation.lean#L1116) |
 | 33–34. Codex and Genesis | [ran] Confirmed 1,498 Lean files including archives and 350 in the live tree. [read] Active core-only Codex and sealed Genesis. A pinned Codex Lean snapshot is an executed input of Anomalon's evidence gate. Refuted if “no build dependency” excludes that gate. [ran] A case-sensitive fixed-string scan found 60 tracked non-binary Anomalon files with the token omega_codex at the earlier pin. Any narrower scan behind the reported 13 is unspecified. [Exact-pin follow-up](#checks-at-the-earlier-anomalon-pin) [Codex@368ce91b:lakefile.toml:1](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lakefile.toml#L1) [Anomalon@063b897e:omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json:101](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json#L101) [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) |
 | 38. Two Rust estates | [ran] Confirmed 2,494 Rust files at the PFP scope and substantial drift. The universal “only 0 or 1” fails outside the named sample (e.g. WDP and linear algebra). EIS additions are confirmed. Cross-estate sync absence is unverifiable as a universal. PFP has an internal canon guard. Its migration map retains an obsolete workspace root. At this pin 3,531 of 3,539 Python-row Rust references resolve under the declared path rewrites. [PFP@0e47e7fe:pfp/documentation/rust_migration/file_map.json:8](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L8) [PFP@0e47e7fe:code/rust/Cargo.toml:1](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) [PFP@0e47e7fe:wiki/gap_report.md:33](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/wiki/gap_report.md#L33) [Anomalon@063b897e:omega_engine/crates_rs/omega_wdp/Cargo.toml:1](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/Cargo.toml#L1) |
@@ -6535,6 +6535,214 @@ fn main() {
 
 [read] PFP lists a prepared 24-run campaign per provider over six arms and treats repeated trials as later work. Its zero-spend note is scoped to building the benchmark. [inferred] Four task types × five seeds is a proposed sizing, and the bounded manifest and note cannot establish total campaign spend. [ran] The earlier Anomalon tree contained no tracked paths matching omega_vs_plain, pub_check.py or rich_3105. The reported paired pilot outcome is still unverifiable from this check. [Prepared campaign and repetitions](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L112) [Zero-spend scope](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L49)
 
+### Anomalon component counts at both pins
+
+[ran] A Rust census read regular Git blobs for all 58 manifest entries and seven Python roots, with the governance _law subtree listed separately. The morning pin is 1a6fad47e632a8e2017834494664c87c485e5d86 and the review pin is 063b897e8bd41368c808b0ea7af3033c87079144. The receipt contains all 132 component rows. [Workspace manifest](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/Cargo.toml#L3) [Census receipt](evidence/anomalon_review_component_census/receipt.json)
+
+[ran] The review pin has 1,198,661 nonblank lines across all tracked Rust source paths in the 58 entries, and 920,638 below their src/ directories. Excluding conventional test paths and filenames under src/ leaves 911,767 and still includes inline tests. There are 15,926 standalone test attribute lines across the full Rust path set. The main inventory now states its line and marker scopes explicitly. The earlier 914,805 aggregate is unreproduced by these filters. The morning pin has 1,198,399 full-path lines, 920,376 src/ lines, and 15,921 test attribute lines. [Census receipt](evidence/anomalon_review_component_census/receipt.json)
+
+[ran] The table compares the earlier report’s stated sizes with the exact counts. The source-path filter keeps only Rust src/ paths, and for both languages excludes conventional test directories and filenames. It retains comments, inline Rust tests and source with names outside those conventions. Markers are standalone Rust test attributes or Python def and async def lines beginning with a test name. These are counts of source lines. The prior-line column identifies the attached morning review.
+
+| Anomalon component | Prior line | Prior LOC | Morning all LOC | Morning filtered LOC | Morning all test markers | Review all LOC / test markers |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [omega_symbol_game](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_symbol_game) | 21 | 55.5k | 55,471 | 52,850 | 567 | 55,471 / 567 |
+| [omega_symbol_game_runtime](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_symbol_game_runtime) | 21 | 30.4k | 30,416 | 27,753 | 267 | 30,416 / 267 |
+| [omega_woland](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_woland) | 22 | 49.8k | 49,776 | 49,776 | 204 | 50,038 / 209 |
+| [omega_engine_woland](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_woland) | 22 | 78k | 123,520 | 78,141 | 2,166 | 123,869 / 2,177 |
+| [omega_engine_pfp](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_pfp) | 23 | 164k | 396,333 | 163,700 | 4,993 | 396,333 / 4,993 |
+| [omega_prompt_workbench](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_prompt_workbench) | 23 | 8.7k | 8,691 | 8,691 | 51 | 8,691 / 51 |
+| [omega_operads](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_operads) | 24 | 5.1k | 5,087 | 5,087 | 26 | 5,087 / 26 |
+| [omega_operad_theory](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_operad_theory) | 24 | 8.6k | 8,599 | 8,599 | 78 | 8,599 / 78 |
+| [omega_engine_operads](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_operads) | 24 | 88.7k | 125,329 | 87,504 | 1,722 | 125,329 / 1,722 |
+| [omega_prompt_civilization](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_prompt_civilization) | 25 | 12.9k | 12,932 | 12,932 | 140 | 12,932 / 140 |
+| [omega_engine_prompt_civilization](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_prompt_civilization) | 25 | 8.4k | 16,904 | 8,402 | 471 | 16,904 / 471 |
+| [omega_epistemic_immune_system](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_epistemic_immune_system) | 26 | 8.0k | 7,965 | 7,965 | 45 | 7,965 / 45 |
+| [omega_engine_epistemic_immune_system](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_epistemic_immune_system) | 26 | 8.2k | 16,078 | 8,244 | 393 | 16,078 / 393 |
+| [omega_engine_governance](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_governance) | 27 | about 56k | 73,763 | 45,819 | 1,363 | 73,763 / 1,363 |
+| [omega_engine_governance/_law](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_governance/_law) | 27 | about 130k | 147,791 | 147,791 | 0 | 147,791 / 0 |
+| [omega_policy](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_policy) | 27 | 5.8k | 5,808 | 5,808 | 57 | 5,808 / 57 |
+| [omega_engine_cognitive_operations](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_cognitive_operations) | 28 | 4.2k | 5,969 | 4,209 | 91 | 5,969 / 91 |
+| [omega_local_green_global_red_lggr](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_local_green_global_red_lggr) | 29 | 10.4k | 10,424 | 10,424 | 86 | 10,424 / 86 |
+| [omega_wdp](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_wdp) | 30 | 101k | 101,283 | 100,908 | 911 | 101,283 / 911 |
+| [omega_kernel](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_kernel) | 31 | 4.6k | 4,617 | 4,617 | 93 | 4,617 / 93 |
+| [omega_certifiers](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_certifiers) | 31 | 9.3k | 9,265 | 9,265 | 116 | 9,265 / 116 |
+| [omega_replay](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_replay) | 31 | 6.3k | 6,253 | 6,253 | 66 | 6,253 / 66 |
+| [omega_terminalizers](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_terminalizers) | 32 | 261 | 261 | 261 | 8 | 261 / 8 |
+
+[ran] WDP is largest by both Rust line filters at both pins. At the morning pin it has 911 standalone test attributes. The 912th literal match is a generated-source string in agent_contract.rs. The exact 204 Woland and 140 PCIV markers reproduce the earlier counts at the morning pin. Woland reaches 209 at the review pin. The terminalizer’s eight standalone attributes are under its crate path, and two separate attributes are in the workspace integration target. [WDP generated source](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/omega_wdp/src/ddc/agent_contract.rs#L880) [Terminalizer integration](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/tests/omega_terminalizers/descent_integration.rs#L3)
+
+[inferred] Most quoted crate sizes match rounded full-path counts, which include test source. The Woland, PFP, PCIV, EIS and cognitive-operations Python sizes are consistent with the stated source-path filter and rounding. The operads Python result depends on the filter. Excluding only tests/ directories yields 88,270 lines. The governance counts of about 56k outside _law and 130k inside it remain unverifiable under the stated filters. The measured populations are 45,819 nonblank lines outside _law after test-path exclusion, and 147,791 inside _law. A narrower generated-validator count needs its file list. [Governance contract source](https://github.com/dbccpage/anomalon/tree/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_governance/_law) [Filter comparisons](evidence/anomalon_review_component_census/receipt.json)
+
+[ran] Independent Git grep counts matched both Rust metrics across all 116 member-and-pin rows. The integration attributes were checked separately. No component tests were executed in this census. The earlier scoped terminalizer execution is recorded above. [Independent counts](evidence/anomalon_review_component_census/receipt.json)
+
+<details>
+<summary>Rust census replay</summary>
+
+Compile the listing with Rust 1.99.0 using `rustc --edition=2021 -C debuginfo=0 -O census.rs -o census.exe`. Pass the Anomalon checkout path and then the two Git revisions. The independent check uses Git 2.54.0.windows.1 and its grep command with nonblank-line and standalone-attribute patterns, grouped by member path. Both commands exited zero in the reported run.
+
+```rust
+use std::collections::BTreeMap;
+use std::env;
+use std::io::{BufRead, BufReader, Read, Write};
+use std::process::{Command, Stdio};
+use std::thread;
+
+const RUST_ROOT: &str = "omega_engine/crates_rs";
+const PYTHON_ROOTS: [&str; 7] = [
+    "omega_engine_woland",
+    "omega_engine_pfp",
+    "omega_engine_operads",
+    "omega_engine_prompt_civilization",
+    "omega_engine_epistemic_immune_system",
+    "omega_engine_governance",
+    "omega_engine_cognitive_operations",
+];
+
+#[derive(Default)]
+struct Counts {
+    all_files: usize,
+    all_nonblank: usize,
+    production_files: usize,
+    production_nonblank: usize,
+    test_markers_all: usize,
+    test_markers_production: usize,
+    cfg_test_markers: usize,
+}
+
+fn git(repo: &str, args: &[&str]) -> Vec<u8> {
+    let result = Command::new("git").arg("-C").arg(repo).args(args).output().unwrap();
+    assert!(result.status.success(), "{args:?}: {}", String::from_utf8_lossy(&result.stderr));
+    result.stdout
+}
+
+fn designated_test(path: &str) -> bool {
+    let mut parts = path.rsplit('/');
+    let file = parts.next().unwrap();
+    parts.any(|part| matches!(part, "test" | "tests" | "testdata" | "__tests__"))
+        || matches!(file, "test.rs" | "tests.rs" | "test.py" | "tests.py" | "conftest.py")
+        || file.starts_with("test_")
+        || ["_test.rs", "_tests.rs", "_test.py", "_tests.py"]
+            .iter().any(|suffix| file.ends_with(suffix))
+}
+
+fn describe<'a>(path: &'a str, members: &[&str]) -> Option<(&'a str, bool, bool)> {
+    if let Some(rest) = path.strip_prefix("omega_engine/crates_rs/") {
+        let (member, relative) = rest.split_once('/')?;
+        return (path.ends_with(".rs") && members.contains(&member)).then(|| {
+            (member, relative.starts_with("src/") && !designated_test(relative), true)
+        });
+    }
+    let (root, relative) = path.split_once('/')?;
+    if !path.ends_with(".py") || !PYTHON_ROOTS.contains(&root) {
+        return None;
+    }
+    let root = if root == "omega_engine_governance" && relative.starts_with("_law/") {
+        "omega_engine_governance/_law"
+    } else {
+        root
+    };
+    Some((root, !designated_test(relative), false))
+}
+
+fn measure(counts: &mut Counts, contents: &[u8], production: bool, rust: bool) {
+    let source = String::from_utf8_lossy(contents);
+    let mut nonblank = 0;
+    let mut markers = 0;
+    let mut cfg_markers = 0;
+    for line in source.lines().map(str::trim).filter(|line| !line.is_empty()) {
+        nonblank += 1;
+        if rust {
+            markers += usize::from(line == "#[test]");
+            cfg_markers += usize::from(line == "#[cfg(test)]");
+        } else {
+            markers += usize::from(line.starts_with("def test_") || line.starts_with("async def test_"));
+        }
+    }
+    counts.all_files += 1;
+    counts.all_nonblank += nonblank;
+    counts.test_markers_all += markers;
+    counts.cfg_test_markers += cfg_markers;
+    if production {
+        counts.production_files += 1;
+        counts.production_nonblank += nonblank;
+        counts.test_markers_production += markers;
+    }
+}
+
+fn census(repo: &str, pin: &str) {
+    let manifest = String::from_utf8(git(repo, &["show", &format!("{pin}:{RUST_ROOT}/Cargo.toml")])).unwrap();
+    let members: Vec<_> = manifest.split_once("members = [").unwrap().1.split_once(']').unwrap().0
+        .lines().map(str::trim).filter(|line| !line.is_empty())
+        .map(|line| line.strip_prefix('"').unwrap().strip_suffix("\",").unwrap()).collect();
+    assert_eq!(members.len(), 58);
+    let mut counts: BTreeMap<_, Counts> = members.iter().copied().chain(PYTHON_ROOTS)
+        .chain(["omega_engine_governance/_law"]).map(|name| (name, Counts::default())).collect();
+    assert_eq!(counts.len(), 66);
+    let mut tree_args = vec!["ls-tree", "-r", "-z", pin, "--", RUST_ROOT];
+    tree_args.extend(PYTHON_ROOTS);
+    let tree = git(repo, &tree_args);
+    let selected: Vec<_> = String::from_utf8(tree).unwrap().split_terminator('\0').map(|entry| {
+        let (record, path) = entry.split_once('\t').unwrap();
+        let mut fields = record.split_ascii_whitespace();
+        let mode = fields.next().unwrap();
+        let kind = fields.next().unwrap();
+        let oid = fields.next().unwrap();
+        (path, mode, kind, oid)
+    }).filter_map(|(path, mode, kind, oid)| {
+        if !matches!(mode, "100644" | "100755") {
+            return None;
+        }
+        assert_eq!(kind, "blob");
+        describe(path, &members).map(|(group, production, rust)| (group.to_owned(), production, rust, oid.to_owned()))
+    }).collect();
+    let requests = selected.iter().map(|(_, _, _, oid)| oid.as_str()).collect::<Vec<_>>().join("\n") + "\n";
+    let mut child = Command::new("git").arg("-C").arg(repo).args(["cat-file", "--batch"])
+        .stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+    let mut input = child.stdin.take().unwrap();
+    let writer = thread::spawn(move || input.write_all(requests.as_bytes()).unwrap());
+    let mut output = BufReader::new(child.stdout.take().unwrap());
+    let mut header = String::new();
+    let mut data = Vec::new();
+    for (group, production, rust, oid) in selected {
+        header.clear();
+        output.read_line(&mut header).unwrap();
+        let mut fields = header.split_ascii_whitespace();
+        assert_eq!(fields.next(), Some(oid.as_str()));
+        assert_eq!(fields.next(), Some("blob"));
+        let length = fields.next().unwrap().parse().unwrap();
+        assert!(fields.next().is_none());
+        data.resize(length, 0);
+        output.read_exact(&mut data).unwrap();
+        let mut separator = [0];
+        output.read_exact(&mut separator).unwrap();
+        assert_eq!(separator, [b'\n']);
+        measure(counts.get_mut(group.as_str()).unwrap(), &data, production, rust);
+    }
+    assert_eq!(output.read(&mut [0]).unwrap(), 0);
+    writer.join().unwrap();
+    assert!(child.wait().unwrap().success());
+    for (group, row) in counts {
+        println!("{pin}\t{group}\t{}\t{}\t{}\t{}\t{}\t{}\t{}",
+            row.all_files, row.all_nonblank, row.production_files, row.production_nonblank,
+            row.test_markers_all, row.test_markers_production, row.cfg_test_markers);
+    }
+}
+
+fn main() {
+    let args: Vec<_> = env::args().collect();
+    assert!(args.len() >= 3);
+    assert!(designated_test("src/checks/tests.rs"));
+    assert!(!designated_test("src/integration/mod.rs"));
+    assert!(designated_test("checks/test_gate.py"));
+    println!("pin\tgroup\tall_files\tall_nonblank\tproduction_files\tproduction_nonblank\ttest_markers_all\ttest_markers_production\tcfg_test_markers");
+    for pin in &args[2..] {
+        census(&args[1], pin);
+    }
+}
+```
+
+</details>
+
 ## Appendix F. Obligation sources and acceptance checks
 
 1. **Connect the task-specific refinement to production v4.** [ran] On one frozen allocation task, the Lean and Rust comparison establishes the conditional decoder, the signed replay checks process observation custody, and the stock v3 run checks the final exit-status rule on all 27 worlds. [inferred] The remaining artifact is a trace from the pinned v4 action through signed admission to a verdict on the same bound candidate. Require rejection of stale candidate, grant or reply bindings and a separately reported execution error. Estimate after confirming the v4 host is available. [Conditional proof](#a-bound-verdict-for-one-lggr-allocation-task) [Signed observation](#authenticated-process-observations-for-the-allocation-task) [Stock host replay](#woland-verdicts-for-the-two-allocation-checker-conventions)
@@ -6556,6 +6764,8 @@ fn main() {
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records source dispositions for all 2,751 indexed Markdown path pairs.
 
 ## Execution record
+
+- [ran] The [Anomalon component census](#anomalon-component-counts-at-both-pins) read 132 component rows at the two Anomalon pins. Rust 1.99.0, Git 2.54.0.windows.1 and the independent Node v25.3.0 check exited zero. The independent pass matched both Rust metrics for each of the 116 member-and-pin rows.
 
 - [ran] [Final Markdown dispositions](#final-markdown-source-dispositions) verified the last 60 indexed pairs and compared three WDP fixture files across the pinned mirrors. Git 2.54.0.windows.1 and Node v25.3.0 exited zero on the scoped rechecks.
 

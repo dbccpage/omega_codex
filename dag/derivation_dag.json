@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "a0dddce40b666bf06a92e9203ae9c717c01847b12eefbc7a71987541e107975d"
+          "sha256": "7a63b17b06fa3f411a8323bcb4ca062e546f9c59f141e3d2f07acd13e922b3b1"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -77,6 +77,10 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_endpoint_mean_bound/receipt.json",
           "sha256": "a69ad2ec1b23757993e0ddd59f47330d46e4aed416d1f8784fcb70365d1f39d3"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/anomalon_review_component_census/receipt.json",
+          "sha256": "dea7d4e278548616c459d9694b44ab24cd889042a99e8bc06f4c93fb99717d5e"
         }
       ],
       "coverage": {
