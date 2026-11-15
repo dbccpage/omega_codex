@@ -239,13 +239,13 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "lake-manifest.json",
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
-        "ci/gates.toml",
+        "operations/cicd/gates.toml",
         "code/rust/atpu_c5/Cargo.toml",
         "code/rust/atpu_c5_protocol/Cargo.toml",
         "code/rust/atpu_c5_firmware/Cargo.toml",
         "code/rust/atpu_c5_firmware/build.rs",
         "code/rust/atpu_c5_firmware/memory.x",
-        "research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv",
+        "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv",
     ] {
         closure(&root, file, &mut hashes);
     }
@@ -261,7 +261,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
     let path = root
-        .join("research/products/2026-11-13_omega_products/s4/review/finite_lift_handoff/circuit_lean_receipt.json");
+        .join("operations/cicd/receipts/u0_relocation/circuit_lean_receipt.json");
     fs::write(
         dir.join("receipt.json"),
         serde_json::to_string_pretty(&receipt).unwrap() + "\n",

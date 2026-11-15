@@ -14,7 +14,7 @@
 //!   kernels as the TFQM files; the TFQM copies are the ones ported)
 //! * 19L57G1 @ 45bb09864f9b52ed5ecf66e977ca81f0ed623de7 (no Rust source for
 //!   these nodes; the Lean module of DER-89 cites its revision 217130a)
-//! No claim listed in `research/integration/tfqm_pfprust_2026-11-11/ERRATA.md`
+//! No claim listed in `dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md`
 //! is carried; none of the ported files appears there.
 
 pub mod finite;

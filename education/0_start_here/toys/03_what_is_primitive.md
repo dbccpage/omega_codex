@@ -2,7 +2,7 @@
 
 > After this page you can take a drawing of one arrow apart into its pieces, say which pieces you could rebuild from the others and which you had to bring, and see why the answer depends on which kind of drawings you compare.
 
-**Status note.** The verdict this page explains is a referee answer dated 2026-11-11, written against omega_codex commit `f74d69d`. It and its Lean check file are kept in the repository as a research record, in [research/involution_primitive](../../../research/involution_primitive/README.md). The check file compiled again on main `ac02099` with no axiom beyond `propext` and `Quot.sound`. It is not yet a registered node: it has no receipt, no mutation test and no entry in the derivation graph. So PROVED on this page means "accepted by Lean in that research file", which is a weaker standing than the registered modules have.
+**Status note.** The verdict this page explains is a referee answer dated 2026-11-11, written against omega_codex commit `f74d69d`. It and its Lean check file are kept in the repository as a research record, in [research/involution_primitive](../../../dag/derivations/01_pregenesis/involution_primitive/README.md). The check file compiled again on main `ac02099` with no axiom beyond `propext` and `Quot.sound`. It is not yet a registered node: it has no receipt, no mutation test and no entry in the derivation graph. So PROVED on this page means "accepted by Lean in that research file", which is a weaker standing than the registered modules have.
 
 ## The toy
 
@@ -47,13 +47,13 @@ From these, the relation is the least one containing the pair, and the asserted 
 
 | Statement | Status | Where |
 |---|---|---|
-| The pointing is not recoverable from paper, arrows and no-loops (path of three dots) | COUNTERMODEL, `k2_padoa` | [WirPrimitiveChecks.lean](../../../research/involution_primitive/WirPrimitiveChecks.lean), a research check file, not a registered node |
+| The pointing is not recoverable from paper, arrows and no-loops (path of three dots) | COUNTERMODEL, `k2_padoa` | [WirPrimitiveChecks.lean](../../../lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean), a research check file, not a registered node |
 | No-loops is not recovered from edge, "not the same" and one-way (loop card) | COUNTERMODEL, `k5_padoa` | same research file |
 | The least relation containing the pair is irreflexive iff the two dots differ | PROVED in the research check file, `edge_irrefl_iff` | same research file |
 | The oriented two-dot card is initial among pointed relations | PROVED, `d2_initial` (DER-102) | `lean4/WitnessedDifference/PointedInitiality.lean` |
 | Only the identity preserves the oriented pair and the swap is not a pointed morphism of the symmetric one | PROVED, `pointed_rigid`, `swap_not_hom_s2` (DER-102) | same file |
 | The paper as a sort with identity | ADMITTED (price: the host) | OWE-01 in `dag/derivation_dag.json` |
-| No formulation of no-loops avoids a readout that tells related dots apart | ARGUED, not proved | [the verdict](../../../research/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), in prose |
+| No formulation of no-loops avoids a readout that tells related dots apart | ARGUED, not proved | [the verdict](../../../dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), in prose |
 | Four cells of the nine-readings matrix (A, Bs, Bc, F each implying Bl) priced as equal to Boolean comprehension | PROVED as equivalences in the research check file; the cells themselves stay OPEN | OWE-44 |
 
 ## What this does not say
@@ -86,4 +86,4 @@ Draw the symmetric card (two dots, an arrow each way) and try to say which dot i
 - [Occurrence ladder, which feeds the occurrence-first class (DER-86)](../../../dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md)
 - [Derivation graph with OWE-01, OWE-44, DER-102, DER-103, DER-112](../../../dag/derivation_dag.json)
 - [Status words](../how_we_know/status_words.md)
-- [The verdict](../../../research/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), [the question it answers](../../../research/involution_primitive/WIR_PRIMITIVE_PROMPT.md) and [the Lean check file](../../../research/involution_primitive/WirPrimitiveChecks.lean), a research record, not a registered node
+- [The verdict](../../../dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), [the question it answers](../../../dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_PROMPT.md) and [the Lean check file](../../../lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean), a research record, not a registered node

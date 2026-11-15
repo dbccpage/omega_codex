@@ -19,7 +19,7 @@
 //! What this port does and does not establish. The functions are exercised by
 //! tests on temporary git repositories and scripted runners; no container was
 //! started and the POSIX-only parts (process-group kill) were not compiled or
-//! run on the Windows host this was written on. `ci/local_ci/README.md`
+//! run on the Windows host this was written on. `operations/cicd/local_ci/README.md`
 //! calls the Docker runner retired; its `Dockerfile` names this binary as the entry point
 //! and the selector binary under `/opt/omega-ci/bin`.
 //!
@@ -63,7 +63,7 @@ pub struct ProgramInvocation {
 /// `select_checks.ROOT` set to the checkout. Here the same selector is started
 /// as a program with `OMEGA_ROOT` set to the checkout; its `--json` output is
 /// the same dictionary. `/opt/omega-ci` is where `run.ps1` mounts
-/// `ci/local_ci` and where the `Dockerfile` copies it.
+/// `operations/cicd/local_ci` and where the `Dockerfile` copies it.
 pub const PROGRAM_INVOCATIONS: [ProgramInvocation; 1] = [ProgramInvocation {
     role: "selector",
     argv: &["/opt/omega-ci/bin/select_checks"],

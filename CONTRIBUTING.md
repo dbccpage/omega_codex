@@ -31,13 +31,13 @@ under `.lake/` before invoking the checker. See
 - Languages: the repository is Rust and Lean only; it holds no Python. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept unchanged as records and are not run.
 - Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
-- CI: per-PR gates run through local-gate (`ci/gates.toml`); hosted Actions are not used.
+- CI: per-PR gates run through local-gate (`operations/cicd/gates.toml`); hosted Actions are not used.
 
 The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `ci/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/autop_s2/README.md). Other deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `operations/cicd/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `operations/cicd/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/autop_s2/README.md). Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 
@@ -71,7 +71,7 @@ commit in Git history; a shallow checkout must obtain that history first.
 ## Approved S3 AutoP core
 
 The selected flat core and its proof/evidence boundary are described in
-[the S3 report](research/products/2026-11-13_omega_products/s3/README.md).
+[the S3 report](dag/derivations/integration/omega_products_2026-11-13/s3/README.md).
 Run its required gate from the repository root:
 
 ```powershell
@@ -92,7 +92,7 @@ to refresh historical receipts or to conceal a failing comparison.
 ## Approved S4 software and firmware
 
 The user approved the software package and requested results before physical
-testing. See [S4](research/products/2026-11-13_omega_products/s4/README.md) for
+testing. See [S4](dag/derivations/integration/omega_products_2026-11-13/s4/README.md) for
 the protocol, parts, firmware provenance and staged physical handoff.
 
 ```powershell
@@ -238,7 +238,7 @@ the scoped module, checks all 24 theorem axiom reports and source bindings,
 rejects eight mutants, and runs the exact Rust/Lean extension comparison.
 The three ignored Lean tests must be enabled; `lake build` alone does not cover
 this scoped module. This command is not automatically selected by the shared
-`ci/gates.toml` catalog, whose bytes are bound into historical product receipts.
+`operations/cicd/gates.toml` catalog, whose bytes are bound into historical product receipts.
 Real-host specialization remains open. The subsequent DER-9127 registration
 uses a separate receipt; the original slice evidence remains unchanged.
 

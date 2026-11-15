@@ -17,9 +17,9 @@ Finite check: `code/rust/checks/checks_g06/src/bin/check_beginning.rs`, label FI
 `code/rust/checks/checks_g06/tests/test_check_beginning.rs`. It enumerates quivers, maps of places, pointed relations
 and counts on small carriers in Rust, independently of Lean.
 
-Source: `research/cosmos_beginning/CosmosBeginningChecks.lean`, the check file of the note
-`research/cosmos_beginning/FIRST_50_STEPS.md` (2026-11-11). The slice was proposed in
-`research/cosmos_beginning/SLICE_PROPOSAL.md` and agreed as proposed on 2026-11-11. No
+Source: `lean4/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean`, the check file of the note
+`dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md` (2026-11-11). The slice was proposed in
+`dag/derivations/01_pregenesis/der_333/beginning_record/SLICE_PROPOSAL.md` and agreed as proposed on 2026-11-11. No
 legacy Lean is reconstructed in this node.
 
 ## What the node says
@@ -168,5 +168,5 @@ in the check file, each a control on a hypothesis or on a one-sided statement:
   the registered no-return law for a strictly increasing measure. `step_oneway` restates
   its content for a bare `Nat` count so that `step_carries_beginning` can be stated; no
   edge from DER-18 is drawn because nothing of DER-18 is imported.
-- The note `research/cosmos_beginning/FIRST_50_STEPS.md` orders 50 steps after this node
+- The note `dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md` orders 50 steps after this node
   and cites existing nodes for them. That order is the note's reading and adds no DAG edge.

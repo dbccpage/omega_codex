@@ -3939,8 +3939,8 @@
     },
     {
       "module": "research.unnamed_structure.C2.UnnamedStructure",
-      "source": "research/unnamed_structure/C2/UnnamedStructure.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+      "source": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
       "theorems_checked": 15,
       "allowed_axioms": [
         "Quot.sound",
@@ -3949,8 +3949,8 @@
     },
     {
       "module": "research.unnamed_structure.C2.Presentations",
-      "source": "research/unnamed_structure/C2/Presentations.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json",
+      "source": "lean4/research/unnamed_structure/C2/Presentations.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.json",
       "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
@@ -3959,8 +3959,8 @@
     },
     {
       "module": "research.unnamed_structure.C6.Rebuild",
-      "source": "research/unnamed_structure/C6/Rebuild.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json",
+      "source": "lean4/research/unnamed_structure/C6/Rebuild.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "Quot.sound",
@@ -3969,8 +3969,8 @@
     },
     {
       "module": "research.unnamed_structure.C6.OrientationPrice",
-      "source": "research/unnamed_structure/C6/OrientationPrice.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+      "source": "lean4/research/unnamed_structure/C6/OrientationPrice.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json",
       "theorems_checked": 1,
       "allowed_axioms": [
         "Quot.sound",
@@ -3979,8 +3979,8 @@
     },
     {
       "module": "research.unnamed_structure.C1.Yardstick",
-      "source": "research/unnamed_structure/C1/Yardstick.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json",
+      "source": "lean4/research/unnamed_structure/C1/Yardstick.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.json",
       "theorems_checked": 15,
       "allowed_axioms": [
         "Quot.sound",
@@ -3989,8 +3989,8 @@
     },
     {
       "module": "research.unnamed_structure.C3.ApartFirst",
-      "source": "research/unnamed_structure/C3/ApartFirst.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json",
+      "source": "lean4/research/unnamed_structure/C3/ApartFirst.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.json",
       "theorems_checked": 8,
       "allowed_axioms": [
         "Quot.sound",
@@ -3999,15 +3999,15 @@
     },
     {
       "module": "research.unnamed_structure.C3.ApartnessFibres",
-      "source": "research/unnamed_structure/C3/ApartnessFibres.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json",
+      "source": "lean4/research/unnamed_structure/C3/ApartnessFibres.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.json",
       "theorems_checked": 1,
       "allowed_axioms": []
     },
     {
       "module": "research.unnamed_structure.C4.QuantumFork",
-      "source": "research/unnamed_structure/C4/QuantumFork.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json",
+      "source": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
@@ -4016,8 +4016,8 @@
     },
     {
       "module": "research.unnamed_structure.C4.HalfExchangeExtension",
-      "source": "research/unnamed_structure/C4/HalfExchangeExtension.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json",
+      "source": "lean4/research/unnamed_structure/C4/HalfExchangeExtension.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json",
       "theorems_checked": 2,
       "allowed_axioms": [
         "propext"
@@ -4025,8 +4025,8 @@
     },
     {
       "module": "research.unnamed_structure.C4.LocalDifference",
-      "source": "research/unnamed_structure/C4/LocalDifference.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+      "source": "lean4/research/unnamed_structure/C4/LocalDifference.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json",
       "theorems_checked": 7,
       "allowed_axioms": [
         "Quot.sound",
@@ -4035,15 +4035,15 @@
     },
     {
       "module": "research.unnamed_structure.C4.ContextualModels",
-      "source": "research/unnamed_structure/C4/ContextualModels.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json",
+      "source": "lean4/research/unnamed_structure/C4/ContextualModels.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.json",
       "theorems_checked": 5,
       "allowed_axioms": []
     },
     {
       "module": "research.unnamed_structure.C5.Reflective",
-      "source": "research/unnamed_structure/C5/Reflective.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json",
+      "source": "lean4/research/unnamed_structure/C5/Reflective.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.json",
       "theorems_checked": 6,
       "allowed_axioms": [
         "propext"
@@ -4051,8 +4051,8 @@
     },
     {
       "module": "research.unnamed_structure.C5.ReflectionBridges",
-      "source": "research/unnamed_structure/C5/ReflectionBridges.lean",
-      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json",
+      "source": "lean4/research/unnamed_structure/C5/ReflectionBridges.lean",
+      "receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.json",
       "theorems_checked": 4,
       "allowed_axioms": [
         "Quot.sound",
@@ -4210,7 +4210,7 @@
     {
       "module": "WitnessedDifference.FirstThings",
       "source": "lean4/WitnessedDifference/FirstThings.lean",
-      "receipt": "dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/relocation/first_things_verification.json",
       "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound"
@@ -4768,7 +4768,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
-          "research/conceptual/mark_i_mark_ii_witness/README.md"
+          "atlas/archive/mark_i_mark_ii_witness/README.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -4876,7 +4876,7 @@
           "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-          "research/conceptual/mark_i_mark_ii_witness/README.md"
+          "atlas/archive/mark_i_mark_ii_witness/README.md"
         ],
         "lean_module": "PrimitiveDifference"
       },
@@ -4947,7 +4947,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
-          "research/conceptual/mark_i_mark_ii_witness/README.md"
+          "atlas/archive/mark_i_mark_ii_witness/README.md"
         ],
         "lean_module": "TorsorAndOperations",
         "rust_modules": [
@@ -7765,7 +7765,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
-          "research/conceptual/mark_i_mark_ii_witness/README.md"
+          "atlas/archive/mark_i_mark_ii_witness/README.md"
         ],
         "rust_checks": []
       },
@@ -25193,7 +25193,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "Nine Readings of One Primitive Difference: Implication Matrix with Four OPEN Located Cells",
-      "statement": "In lean4/WitnessedDifference/NineReadings.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean and PrimDiff.lean; formal distinction, not an obstruction or a witnessing): one signature Setting (carrier, asserted relation, endpoints, retention store, protected-demand store, admitted operation family) carries nine readings W, A, Bs, Bc, Bl, C, D, E, F. Reading D is endpoint inequality (D_iff_ne, from factors_through_point_iff: a selection of a, b factors through the one-point carrier iff a = b). All 72 off-diagonal cells are carried and checked by cell_sound over the status table kind, tallied in kind_tally: 17 implications over every Setting (imp_<p>_<q>), 51 countermodels (nimp_<p>_<q>) on carriers Fin 1, Fin 2, Fin 3 with decided relations, and 4 cells OPEN. OPEN, not refuted, not independent, not closed: A to Bl, Bs to Bl, Bc to Bl, F to Bl. The reason is located_of_decidable (reused from ApartnessSchemaPrices): every pointwise-decidable relation is located, so Bl and A coincide on decidable relations (bl_iff_a_of_decidable) and no decidable setting, hence no finite decided countermodel, exists for these cells (no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl); the four implications into Bl are not derived here; no countermodel can be exhibited in Lean at all since each implication holds under excluded middle together with unique choice into Bool, and each is equivalent in core to Boolean comprehension (research/involution_primitive/WirPrimitiveChecks.lean: cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff; those statements are outside this node's module and receipt); their status in core logic without excluded middle is left OPEN and is not settled by this module. Negative fixtures: d2_not_symm, tri_not_cotrans, triSym_not_cotrans, the merger (merger_erases) for E, and bl_nonvacuous. Differences from the source: carriers Fin 1/2/3 instead of Unit/Bool/Fin 3; the string table matrixCells and string constants open_cell_* are replaced by the checked table (Reading, kind, cell_sound, kind_tally); f_ops_irrelevant (Iff.rfl) and bool_class are not carried; the minimum-carrier-size remarks are carried only at relation level (cotrans_auto_on_two, no_witness_on_subsingleton). Admissions: the Setting signature, chosen finite carriers, locatedness as separate data.",
+      "statement": "In lean4/WitnessedDifference/NineReadings.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean and PrimDiff.lean; formal distinction, not an obstruction or a witnessing): one signature Setting (carrier, asserted relation, endpoints, retention store, protected-demand store, admitted operation family) carries nine readings W, A, Bs, Bc, Bl, C, D, E, F. Reading D is endpoint inequality (D_iff_ne, from factors_through_point_iff: a selection of a, b factors through the one-point carrier iff a = b). All 72 off-diagonal cells are carried and checked by cell_sound over the status table kind, tallied in kind_tally: 17 implications over every Setting (imp_<p>_<q>), 51 countermodels (nimp_<p>_<q>) on carriers Fin 1, Fin 2, Fin 3 with decided relations, and 4 cells OPEN. OPEN, not refuted, not independent, not closed: A to Bl, Bs to Bl, Bc to Bl, F to Bl. The reason is located_of_decidable (reused from ApartnessSchemaPrices): every pointwise-decidable relation is located, so Bl and A coincide on decidable relations (bl_iff_a_of_decidable) and no decidable setting, hence no finite decided countermodel, exists for these cells (no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl); the four implications into Bl are not derived here; no countermodel can be exhibited in Lean at all since each implication holds under excluded middle together with unique choice into Bool, and each is equivalent in core to Boolean comprehension (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean: cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff; those statements are outside this node's module and receipt); their status in core logic without excluded middle is left OPEN and is not settled by this module. Negative fixtures: d2_not_symm, tri_not_cotrans, triSym_not_cotrans, the merger (merger_erases) for E, and bl_nonvacuous. Differences from the source: carriers Fin 1/2/3 instead of Unit/Bool/Fin 3; the string table matrixCells and string constants open_cell_* are replaced by the checked table (Reading, kind, cell_sound, kind_tally); f_ops_irrelevant (Iff.rfl) and bool_class are not carried; the minimum-carrier-size remarks are carried only at relation level (cotrans_auto_on_two, no_witness_on_subsingleton). Admissions: the Setting signature, chosen finite carriers, locatedness as separate data.",
       "research_map_refs": [
         "N03",
         "N04"
@@ -31274,7 +31274,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
         ]
       }
     },
@@ -31303,7 +31303,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
         ]
       }
     },
@@ -31332,7 +31332,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
         ]
       }
     },
@@ -31361,7 +31361,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
         ]
       }
     },
@@ -31398,7 +31398,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_182_rewriting.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -31457,7 +31457,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_183_boole_from_difference.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -31513,7 +31513,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_184_binary_coding.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/information/binary_coding.rs"
@@ -31592,7 +31592,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_185_circuit_counting.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/information/circuit_counting.rs"
@@ -31719,7 +31719,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_186_word_rewriting.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -31813,7 +31813,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_187_turing_rewriting.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -31881,7 +31881,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_188_diagonal_halting.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -31966,7 +31966,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_189_authorization_boundary.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32049,7 +32049,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_190_authorization_machines.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32163,7 +32163,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_191_poly_time_classes.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32277,7 +32277,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_192_tag_colouring.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32371,7 +32371,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_193_signed_sum_count.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32471,7 +32471,7 @@
         ],
         "doc_refs": [
           "dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md",
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32502,7 +32502,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32530,7 +32530,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32558,7 +32558,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32587,7 +32587,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32615,7 +32615,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32643,7 +32643,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32672,7 +32672,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32701,7 +32701,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32727,7 +32727,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32755,7 +32755,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32784,7 +32784,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32814,7 +32814,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -32844,7 +32844,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/integration/computation_2026-11-11/REPORT.md"
+          "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ]
       }
     },
@@ -33069,7 +33069,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ],
         "lean_theorems": [
           "prod_append",
@@ -33198,7 +33198,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33302,7 +33302,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33403,7 +33403,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33519,7 +33519,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33612,7 +33612,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33694,7 +33694,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33755,7 +33755,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33821,7 +33821,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33879,7 +33879,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -33964,7 +33964,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -34029,7 +34029,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
           "dag/derivations/08_succession/lggr_history_recovery/README.md",
           "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
@@ -34123,7 +34123,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md"
         ],
         "rust_modules": [
@@ -34198,7 +34198,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -34277,7 +34277,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -34351,7 +34351,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -34433,7 +34433,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md"
         ],
         "rust_modules": [
@@ -34467,7 +34467,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
           "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
@@ -34597,7 +34597,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -34675,7 +34675,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/06_wdp/der_216_forced_sign_slackness.md"
         ]
       }
@@ -34708,7 +34708,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ],
         "lean_theorems": [
           "le_iabs",
@@ -34827,7 +34827,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
     },
@@ -34898,7 +34898,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
           "dag/derivations/09_information/lggr_minimax_recovery/README.md",
           "dag/derivations/09_information/lggr_minimax_recovery/recovery.json",
@@ -35013,7 +35013,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
           "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
-          "research/conceptual/mark_i_mark_ii_witness/README.md"
+          "atlas/archive/mark_i_mark_ii_witness/README.md"
         ],
         "receipt_checker_after_registration": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs (runs once the MODULES/RECEIPTS entries land; it is not a recomputation)",
         "rust_modules": [
@@ -35602,7 +35602,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
-      "statement": "In lean4/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of research/involution_primitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -> 1 -> 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.",
+      "statement": "In lean4/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -> 1 -> 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.",
       "research_map_refs": [
         "N03",
         "N05"
@@ -35967,7 +35967,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
-      "statement": "In lean4/WitnessedDifference/Beginning.lean (the statements of research/cosmos_beginning/CosmosBeginningChecks.lean, the check file of the note research/cosmos_beginning/FIRST_50_STEPS.md of 2026-11-11, taken over with their proofs, with the definitions qRel, endS, endT and glue of DER-331 not restated and six controls added; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated; 'beginning' names the first position in an order of dependence, not a moment). (1) Support. For a quiver (a sort of occurrences with two end maps into a sort of places), a place that is the end of no occurrence is related to nothing, and related places are ends (unoccupied_unrelated, related_are_ends); a place is an end exactly when the gluing map reaches it (isEnd_iff_glue, supported_iff_glue_onto); the ends modulo 'glued to the same place' map injectively to the places, and onto them exactly when every place is an end (ofEnds_injective, ofEnds_onto_iff_supported); support can fail (support_can_fail). (2) Re-housing. Along an injective map of places the quiver relation between images is the relation between originals, irreflexivity holds of the one exactly when it holds of the other, a place outside the image is no end, and support is kept exactly when the map reaches every place (rehouse_rel, rehouse_irrefl, rehouse_outside, rehouse_supported_iff); a map that sends the two ends of one occurrence to one place makes a loop there, so the injectivity is used (merge_makes_loop, collapse_not_rehousing). (3) The one-occurrence object. With unglued ends the gluing is the identity, every place is an end and no pair is related both ways, for every occurrence sort (own_ends_glue_id, own_ends_supported, own_ends_asymm). The pointed relation oneOcc on Unit x Bool, pointed at the two ends of the one token, has exactly one morphism into every pointed witnessed relation in the class of DER-102 (oneOcc_initial); its points differ and its relation holds from the first to the second and nowhere else (oneOcc_ne, oneOcc_edge_iff); it is isomorphic to d2 of DER-102 by mutually inverse morphisms (oneOcc_iso_d2). With two occurrences there are two distinct morphisms into s2, so uniqueness fails (twoOccA_ne_twoOccB, twoOcc_not_initial). (4) The bill. Forced bill fact is defined as: the fact holds in every model of the bill; one model of the bill in which the fact fails refutes it (not_forced_of_model). With the bill 'the relation of a pointed witnessed relation is irreflexive', oneOcc is a model without a third place and without a second edge (oneOcc_bill, oneOcc_no_third, oneOcc_no_second_edge), so neither is Forced (third_not_forced, second_edge_not_forced); s2 and a three-point object are models that have them, so neither is excluded (bill_leaves_open); the bill does give that the designated points differ and that every morphism from oneOcc into a model is injective (ne_forced, beginning_embeds). (5) A supplied step. If a relation on states strictly raises a Nat count, it has no loop and relates no pair both ways, and the pointed relation on the two states of one step is a model of the bill into which every morphism from oneOcc is injective (step_oneway, step_carries_beginning); the hypothesis is satisfiable and its strictness is used (succ_step_raises, loop_step_not_oneway). Admissions: S0_lean_core_host, including Bool, Unit, Prod, Option, Quot, Nat and Fin; the occurrence sort with one term is here Unit with its term, and the unglued-ends representation Oc x Bool is the chosen definition of DER-331; injectivity of a re-housing map, a step relation and a count that it strictly raises enter as hypotheses. Not claimed: any minimum (no comparison class or cost measure is fixed under which the bill is least; initiality is stated in the class of DER-102 only); a derivation of two-ness (the inequality used is false != true of the host); an occurrence from inside; an operational specification or a performed witnessing; that a step exists or must happen; a ranking of the symmetric pair against the one-way pair (no class of maps other than that of DER-102 is in this node); the statements of item 4 over quivers with the unglued-ends condition.",
+      "statement": "In lean4/WitnessedDifference/Beginning.lean (the statements of lean4/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean, the check file of the note dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md of 2026-11-11, taken over with their proofs, with the definitions qRel, endS, endT and glue of DER-331 not restated and six controls added; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated; 'beginning' names the first position in an order of dependence, not a moment). (1) Support. For a quiver (a sort of occurrences with two end maps into a sort of places), a place that is the end of no occurrence is related to nothing, and related places are ends (unoccupied_unrelated, related_are_ends); a place is an end exactly when the gluing map reaches it (isEnd_iff_glue, supported_iff_glue_onto); the ends modulo 'glued to the same place' map injectively to the places, and onto them exactly when every place is an end (ofEnds_injective, ofEnds_onto_iff_supported); support can fail (support_can_fail). (2) Re-housing. Along an injective map of places the quiver relation between images is the relation between originals, irreflexivity holds of the one exactly when it holds of the other, a place outside the image is no end, and support is kept exactly when the map reaches every place (rehouse_rel, rehouse_irrefl, rehouse_outside, rehouse_supported_iff); a map that sends the two ends of one occurrence to one place makes a loop there, so the injectivity is used (merge_makes_loop, collapse_not_rehousing). (3) The one-occurrence object. With unglued ends the gluing is the identity, every place is an end and no pair is related both ways, for every occurrence sort (own_ends_glue_id, own_ends_supported, own_ends_asymm). The pointed relation oneOcc on Unit x Bool, pointed at the two ends of the one token, has exactly one morphism into every pointed witnessed relation in the class of DER-102 (oneOcc_initial); its points differ and its relation holds from the first to the second and nowhere else (oneOcc_ne, oneOcc_edge_iff); it is isomorphic to d2 of DER-102 by mutually inverse morphisms (oneOcc_iso_d2). With two occurrences there are two distinct morphisms into s2, so uniqueness fails (twoOccA_ne_twoOccB, twoOcc_not_initial). (4) The bill. Forced bill fact is defined as: the fact holds in every model of the bill; one model of the bill in which the fact fails refutes it (not_forced_of_model). With the bill 'the relation of a pointed witnessed relation is irreflexive', oneOcc is a model without a third place and without a second edge (oneOcc_bill, oneOcc_no_third, oneOcc_no_second_edge), so neither is Forced (third_not_forced, second_edge_not_forced); s2 and a three-point object are models that have them, so neither is excluded (bill_leaves_open); the bill does give that the designated points differ and that every morphism from oneOcc into a model is injective (ne_forced, beginning_embeds). (5) A supplied step. If a relation on states strictly raises a Nat count, it has no loop and relates no pair both ways, and the pointed relation on the two states of one step is a model of the bill into which every morphism from oneOcc is injective (step_oneway, step_carries_beginning); the hypothesis is satisfiable and its strictness is used (succ_step_raises, loop_step_not_oneway). Admissions: S0_lean_core_host, including Bool, Unit, Prod, Option, Quot, Nat and Fin; the occurrence sort with one term is here Unit with its term, and the unglued-ends representation Oc x Bool is the chosen definition of DER-331; injectivity of a re-housing map, a step relation and a count that it strictly raises enter as hypotheses. Not claimed: any minimum (no comparison class or cost measure is fixed under which the bill is least; initiality is stated in the class of DER-102 only); a derivation of two-ness (the inequality used is false != true of the host); an occurrence from inside; an operational specification or a performed witnessing; that a step exists or must happen; a ranking of the symmetric pair against the one-way pair (no class of maps other than that of DER-102 is in this node); the statements of item 4 over quivers with the unglued-ends condition.",
       "research_map_refs": [
         "N03",
         "N04"
@@ -37686,8 +37686,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/owe_200/README.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/01_pregenesis/owe_200/README.md"
         ]
       }
     },
@@ -37742,7 +37742,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
-          "research/unnamed_structure/REGISTRATION.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md"
         ]
       }
     },
@@ -40543,9 +40543,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C2/UnnamedStructure.lean",
+        "lean_file": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
         "lean_module": "research.unnamed_structure.C2.UnnamedStructure",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
         "lean_theorems": [
           "Unnamed.occurrence_forgets_labels",
           "Unnamed.occurrence_iff_ends",
@@ -40565,8 +40565,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C2/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md"
         ]
       }
     },
@@ -40589,9 +40589,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C2/Presentations.lean",
+        "lean_file": "lean4/research/unnamed_structure/C2/Presentations.lean",
         "lean_module": "research.unnamed_structure.C2.Presentations",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.json",
         "lean_theorems": [
           "Unnamed.Presentations.bool_graph_iff_s2",
           "Unnamed.Presentations.free_single_orbit_is_involutive",
@@ -40601,8 +40601,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C2/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md"
         ]
       }
     },
@@ -40625,9 +40625,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C6/Rebuild.lean",
+        "lean_file": "lean4/research/unnamed_structure/C6/Rebuild.lean",
         "lean_module": "research.unnamed_structure.C6.Rebuild",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json",
         "lean_theorems": [
           "Unnamed.Rebuild.bool_orientation_is_d2",
           "Unnamed.Rebuild.d2_initial_rebuilt",
@@ -40640,8 +40640,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C6/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md"
         ]
       }
     },
@@ -40664,16 +40664,16 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C6/OrientationPrice.lean",
+        "lean_file": "lean4/research/unnamed_structure/C6/OrientationPrice.lean",
         "lean_module": "research.unnamed_structure.C6.OrientationPrice",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json",
         "lean_theorems": [
           "Unnamed.Rebuild.per_object_orientation_iff_unique_choice_bool"
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C6/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md"
         ]
       }
     },
@@ -40696,9 +40696,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C1/Yardstick.lean",
+        "lean_file": "lean4/research/unnamed_structure/C1/Yardstick.lean",
         "lean_module": "research.unnamed_structure.C1.Yardstick",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.json",
         "lean_theorems": [
           "UnnamedStructure.C1.local_iff_initial",
           "UnnamedStructure.C1.arbitrary_collapse",
@@ -40718,8 +40718,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C1/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C1/REPORT.md"
         ]
       }
     },
@@ -40742,9 +40742,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C3/ApartFirst.lean",
+        "lean_file": "lean4/research/unnamed_structure/C3/ApartFirst.lean",
         "lean_module": "research.unnamed_structure.C3.ApartFirst",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.json",
         "lean_theorems": [
           "Unnamed.ApartFirst.same_equivalence",
           "Unnamed.ApartFirst.same_can_fail_transitivity",
@@ -40757,8 +40757,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C3/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md"
         ]
       }
     },
@@ -40779,16 +40779,16 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C3/ApartnessFibres.lean",
+        "lean_file": "lean4/research/unnamed_structure/C3/ApartnessFibres.lean",
         "lean_module": "research.unnamed_structure.C3.ApartnessFibres",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.json",
         "lean_theorems": [
           "Unnamed.ApartFirst.cotransitive_pair_can_fail_tightness"
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C3/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md"
         ]
       }
     },
@@ -40811,9 +40811,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C4/QuantumFork.lean",
+        "lean_file": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
         "lean_module": "research.unnamed_structure.C4.QuantumFork",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.json",
         "lean_theorems": [
           "Unnamed.QuantumFork.no_internal_half_exchange",
           "Unnamed.QuantumFork.four_point_half_exchange",
@@ -40830,8 +40830,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C4/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
         ]
       }
     },
@@ -40854,17 +40854,17 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C4/HalfExchangeExtension.lean",
+        "lean_file": "lean4/research/unnamed_structure/C4/HalfExchangeExtension.lean",
         "lean_module": "research.unnamed_structure.C4.HalfExchangeExtension",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json",
         "lean_theorems": [
           "Unnamed.QuantumFork.half_exchange_on_four",
           "Unnamed.QuantumFork.retraction_loses_imaginary_coherence"
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C4/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
         ]
       }
     },
@@ -40886,9 +40886,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C4/LocalDifference.lean",
+        "lean_file": "lean4/research/unnamed_structure/C4/LocalDifference.lean",
         "lean_module": "research.unnamed_structure.C4.LocalDifference",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json",
         "lean_theorems": [
           "Unnamed.LocalDifference.classical_iff_glues",
           "Unnamed.LocalDifference.one_context_recovers",
@@ -40900,8 +40900,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C4/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
         ]
       }
     },
@@ -40923,9 +40923,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C4/ContextualModels.lean",
+        "lean_file": "lean4/research/unnamed_structure/C4/ContextualModels.lean",
         "lean_module": "research.unnamed_structure.C4.ContextualModels",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.json",
         "lean_theorems": [
           "Unnamed.LocalDifference.pr_table_support",
           "Unnamed.LocalDifference.pr_table_matching_overlap",
@@ -40935,8 +40935,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C4/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
         ]
       }
     },
@@ -40958,9 +40958,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C5/Reflective.lean",
+        "lean_file": "lean4/research/unnamed_structure/C5/Reflective.lean",
         "lean_module": "research.unnamed_structure.C5.Reflective",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.json",
         "lean_theorems": [
           "Unnamed.Reflective.sum_models_pair",
           "Unnamed.Reflective.inductive_models_pair",
@@ -40971,8 +40971,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C5/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md"
         ]
       }
     },
@@ -40994,9 +40994,9 @@
       ],
       "defines_admissions": [],
       "artifacts": {
-        "lean_file": "research/unnamed_structure/C5/ReflectionBridges.lean",
+        "lean_file": "lean4/research/unnamed_structure/C5/ReflectionBridges.lean",
         "lean_module": "research.unnamed_structure.C5.ReflectionBridges",
-        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json",
+        "receipt_json": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.json",
         "lean_theorems": [
           "Unnamed.Reflective.prop_readout_iff_unique_choice",
           "Unnamed.Reflective.checker_image_iso",
@@ -41005,8 +41005,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md",
-          "research/unnamed_structure/C5/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md"
         ]
       }
     },
@@ -41037,7 +41037,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "research/unnamed_structure/REGISTRATION.md"
+          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md"
         ]
       }
     },
@@ -42252,7 +42252,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/FirstThings.lean",
         "lean_module": "WitnessedDifference.FirstThings",
-        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/relocation/first_things_verification.json",
         "lean_theorems": [
           "WitnessedDifference.FirstThings.floor_has_two_ends",
           "WitnessedDifference.FirstThings.decidable_two_ends_supply_floor",
@@ -54904,6 +54904,6 @@
     "supports": "A machine-readable, acyclicity-checked dependency graph separating 527 derived results (checked by 10342 constructive Lean 4.33.0 theorems across 399 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
     "narrowest_defensible_claim": "Every node in the 620-node derivation DAG is explicitly typed as DERIVED (527), OWED (83), or IMAGINED (10), all 10342 theorems across 399 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
-    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
+    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

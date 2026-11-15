@@ -1,0 +1,135 @@
+{
+  "schema": "omega.lggr_minimax_inputs/1",
+  "files": [
+    {
+      "path": "code/rust/Cargo.lock",
+      "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+      "raw": false
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "sha256": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+      "raw": false
+    },
+    {
+      "path": "code/rust/checks/checks_g05/Cargo.toml",
+      "sha256": "15ab206e74dd55952dfbb7d9b20d4cbc18cd9e43cdd8cbb1e6461ca1857e310a",
+      "raw": false
+    },
+    {
+      "path": "code/rust/checks/common/src/lib.rs",
+      "sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
+      "raw": false
+    },
+    {
+      "path": "code/rust/src/lib.rs",
+      "sha256": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
+      "raw": false
+    },
+    {
+      "path": "code/rust/src/spine/information.rs",
+      "sha256": "5a88eaa2f5c78f8f015b871e272bdfe3877b5e324ae572a5b74e75cdd1b3289e",
+      "raw": false
+    },
+    {
+      "path": "code/rust/src/spine/information/decoder_minimax.rs",
+      "sha256": "c3bc366fc8faeebb9e7e5bbdf2f584659fbadf5c999873df46393d0a6ac0d1c3",
+      "raw": false
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_minimax.rs",
+      "sha256": "10cc09a94517e6de2ff46036d8d264b602f0ed1936c3e87baa94bb72e04604ed",
+      "raw": false
+    },
+    {
+      "path": "code/rust/src/spine/mod.rs",
+      "sha256": "1b764e9539c34841b54871dad875418a384cf463997cab5fea17519a1d724aa0",
+      "raw": false
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "raw": true
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "raw": true
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean",
+      "sha256": "a297b1be51a0d9ba1359d78f5c9170f79bf6bf69d4e118d13d439fc67da8e9ae",
+      "raw": false
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/Oracle.lean",
+      "sha256": "563cba9f02fc84e2e6ea99c095698b3c1ceb391a0568d3df7e2ac49f8a29704b",
+      "raw": false
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs",
+      "sha256": "75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c",
+      "raw": true
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/SourceBridge.lean",
+      "sha256": "8b884bfae588a4225c5f69f4d8ea0303adfe4289a183829a0ad78c9bfec81be0",
+      "raw": false
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "4e4c61b1d87b72ac1927a8f42f0d7b0be7b386f8bd607707cca4497d23a19aa4",
+      "raw": false
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/DecoderMinimax.lean",
+      "sha256": "7b34d6c8b73f10098258942a1b2bd30dbb29ec5c8e1e1d8568693a39d74634ea",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+      "raw": false
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+      "raw": false
+    }
+  ]
+}

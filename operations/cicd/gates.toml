@@ -1,0 +1,84 @@
+# Gates for local-gate (dbccpage/local-gate): `local-gate run` in this checkout.
+# Per PR, REQUIRED checks include the Rust and Lean builds and the path-scoped
+# Fisher compilation, AutoP S1/S2/S3, and S4 circuit/firmware gates below.
+# Other deeper checks (Lean mutation suites, receipt replays, Rust check suites) are opt-in until the math settles;
+# `suggest_checks` lists which of them a change reaches, without running them.
+
+[[gate]]
+id = "rust_build"
+disposition = "REQUIRED"
+run = ["cargo", "build", "--offline", "--manifest-path", "code/rust/Cargo.toml", "--workspace"]
+paths = ["code/rust/**"]
+timeout = 1200
+why = "The Rust kernels and every check crate (code/rust/checks/*) must compile. --workspace is needed: the root package is the only default member."
+
+[[gate]]
+id = "rust_fisher_check_tests_build"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "-p", "checks_g09", "--test", "test_check_discrete_fisher", "--test", "test_discrete_fisher_mutations", "--no-run"]
+paths = ["code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**", "lean4/WitnessedDifference/DiscreteFisher.lean"]
+timeout = 1200
+why = "rust_build compiles libraries and binaries, not integration tests. This compiles (does not run) the two DER-336 test targets, so the six density-coefficient mutants (M10 to M15) and the cross-multiplied tests cannot stop compiling unnoticed (PR 76 review, 76-B)."
+
+[[gate]]
+id = "lean_build"
+disposition = "REQUIRED"
+run = ["lake", "build"]
+paths = ["lean4/**", "code/rust/autop_s2/lean/**", "code/rust/atpu_c5/lean/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+timeout = 3600
+why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
+
+[[gate]]
+id = "autop_s1"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s1", "--", "--include-ignored"]
+paths = ["code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "lean4/AutoPHiddenChordCensus.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "lake-manifest.json", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg", "dag/derivations/integration/omega_products_2026-11-13/design_check.json"]
+timeout = 1200
+why = "Execute S1's independent finite checker, CLI controls, committed circuit calculation, and explicit Lean comparison. The Lean test builds its own scoped census target before executing it, so this gate does not depend on gate order or an existing .lake cache."
+
+[[gate]]
+id = "autop_s2"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2"]
+paths = ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"]
+timeout = 1200
+why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/verification cases, strict input/effect/evidence boundaries, CLI, and resource stops. The selected Lean core comparison is run separately by autop_s3."
+
+[[gate]]
+id = "autop_s3"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2", "--test", "s3_conformance", "--", "--include-ignored", "--test-threads=1"]
+paths = ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**"]
+timeout = 1200
+why = "Build the selected Lean core, execute it against parsed/normalized Rust programs, audit current theorem statements/axioms and source-bound receipt, and reject semantic definition mutants. Explicitly enables the Lean test; does not depend on another gate's cache or order."
+
+[[gate]]
+id = "atpu_s4"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5", "--", "--include-ignored", "--test-threads=1"]
+paths = ["code/rust/atpu_c5/**", "code/rust/atpu_c5_protocol/**", "code/rust/atpu_c5_firmware/**", "code/rust/autop_s1/**", "code/rust/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**"]
+timeout = 1200
+why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed firmware source/image consistency, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
+
+[[gate]]
+id = "atpu_s4_firmware"
+disposition = "REQUIRED"
+run = ["cargo", "build", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5_firmware", "--features", "device", "--target", "thumbv8m.main-none-eabihf", "--release"]
+paths = ["code/rust/atpu_c5_protocol/**", "code/rust/atpu_c5_firmware/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"]
+timeout = 1200
+why = "Cross-link the real Pico 2 firmware; the explicit Arm target is installed during S4 setup. Host workspace success cannot replace this check. Does not flash hardware."
+
+[[gate]]
+id = "suggest_checks"
+disposition = "ADVISORY"
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "--bin", "select_checks"]
+timeout = 120
+why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."
+
+[[gate]]
+id = "atlas_receipts"
+disposition = "ADVISORY"
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "tools/atlas_receipts/Cargo.toml", "--", "--root", ".", "--check"]
+paths = ["atlas/atlas.md", "atlas/atlas_claim_ledger.md", "atlas/atlas_change_log.md", "dag/**", "tools/atlas_receipts/**"]
+timeout = 600
+why = "The three active Atlas files link together, and the Atlas citations, index, and claim ledger match the DAG."

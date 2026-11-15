@@ -3,7 +3,7 @@
 This executable profile combines immutable entity methods, first-order pure
 functions, and finite set queries in one language. An explicit action lowers
 public values to the existing S1 hidden-chord operation. It implements the
-[agreed S2 proposal](../../../research/products/2026-11-13_omega_products/S2_PROPOSAL.md).
+[agreed S2 proposal](../../../dag/derivations/integration/omega_products_2026-11-13/S2_PROPOSAL.md).
 Ordinary evaluation is supplied engineering semantics; it is not derived from
 Genesis or certified by a general Lean compiler theorem. S3 remains deferred.
 
@@ -177,7 +177,7 @@ This crate is newly reconstructed against S1 merge
 references are Anomalon `a3303b18e23ca76ee95bdb864c8292b19657eda5`:
 `omega_engine/crates_rs/auto_p/src/compiler/{lexer,parser,sql_normal_form}.rs`
 and `omega_simplex_autop/grammar/atp_grammar_05_status_and_roadmap.ebnf`.
-See the [source pins](../../../research/products/2026-11-13_omega_products/source_pins.tsv).
+See the [source pins](../../../dag/derivations/integration/omega_products_2026-11-13/source_pins.tsv).
 The profile/version boundary, methods, relational operators, and bounded
 evaluation are adapted design decisions, not a copy of that compiler or a
 reinterpretation of its descriptive grammar's keyword bans.
@@ -191,13 +191,13 @@ S1 gate retains its Rust/Lean comparison. `lake build` checks the pinned
 existing mathematics; this slice adds **no new Lean theorem or axiom**.
 The general S2 typing/preservation/lowering proof is still a later slice.
 
-The subsequent [S3 report](../../../research/products/2026-11-13_omega_products/s3/README.md)
+The subsequent [S3 report](../../../dag/derivations/integration/omega_products_2026-11-13/s3/README.md)
 adds a selected flat Lean core, source-bound theorem audit, and independent
 execution comparison through `formal::export_entry` / `export_preparation`.
 It preserves the S2 contract. Its coverage manifest lists the remaining
 parser/compiler bridges; it is not a proof of the full nested S2 language.
 
-The [PR #107 review report](../../../research/products/2026-11-13_omega_products/s2/review/REPORT.md)
+The [PR #107 review report](../../../dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md)
 records the saved ordinary-receipt decoder repair and compiler resource fixes.
 The original S2 evidence remains unchanged at its recorded contract digest;
 the review directory contains fresh evidence for the updated contract.

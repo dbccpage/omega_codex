@@ -1,7 +1,7 @@
 //! Independent endpoint oracle and the preserved concrete package/pin netlist.
 use std::collections::{BTreeMap, BTreeSet};
 pub const NETLIST: &str =
-    include_str!("../../../../research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv");
+    include_str!("../../../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv");
 pub fn direct(h: u8, u: u8) -> u8 {
     let endpoints = [(0, 1), (1, 3), (3, 2), (2, 0), (0, 3)];
     let mut result = 0;

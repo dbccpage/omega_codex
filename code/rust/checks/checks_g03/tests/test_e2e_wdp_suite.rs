@@ -1084,7 +1084,8 @@ fn tier1_f13_all_receipt_files_marked_verified() {
     // Scoped experiments have dedicated replays. The energy and first-things
     // proofs import modules from dag/ and research/, outside the default closure.
     let mut expected: BTreeSet<&str> = inventory().iter()
-        .filter(|entry| text(entry.g("source")).starts_with("lean4/"))
+        .filter(|entry| text(entry.g("source")).starts_with("lean4/")
+            && !text(entry.g("module")).starts_with("research.unnamed_structure."))
         .map(|entry| text(entry.g("module")))
         .collect();
     for scoped in [

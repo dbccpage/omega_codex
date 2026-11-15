@@ -179,9 +179,9 @@ fn deterministic_word_ops_across_repeated_quick_runs() {
 fn committed_hyp_b2_report_json_satisfies_invariants() {
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
     let raw = std::fs::read_to_string(
-        root.join("research/benchmarks/2026-11-14_hyp_b2_p1/report.json"),
+        root.join("dag/derivations/integration/benchmarks/2026-11-14_hyp_b2_p1/report.json"),
     )
-    .expect("read research/benchmarks/2026-11-14_hyp_b2_p1/report.json");
+    .expect("read dag/derivations/integration/benchmarks/2026-11-14_hyp_b2_p1/report.json");
     let report = parse(&raw).expect("parse committed HYP-B2 report.json");
     assert_eq!(report.at("ok"), &J::Bool(true));
     assert_eq!(report.at("hypothesis"), &J::Str("HYP-B2".to_string()));

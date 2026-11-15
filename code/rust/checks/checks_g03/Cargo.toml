@@ -13,3 +13,11 @@ num-traits = "0.2"
 num-integer = "0.1"
 omega_codex_kernels = { path = "../.." }
 
+[[bin]]
+name = "lean_receipt_closure"
+path = "../../src/tools/lean_receipt_closure.rs"
+
+[[bin]]
+name = "verify_source_review"
+path = "../../src/tools/verify_source_review.rs"
+

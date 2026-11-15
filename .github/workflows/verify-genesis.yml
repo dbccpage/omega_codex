@@ -1,7 +1,7 @@
 name: Verify Genesis archive
 
 # Hosted Actions are not used for this repository at present (per-PR gates run through
-# local-gate, see ci/gates.toml and ci/local_ci/README.md). This file states what a
+# local-gate, see operations/cicd/gates.toml and operations/cicd/local_ci/README.md). This file states what a
 # hosted run would do; it is kept truthful, not run. The repository is Rust and Lean only.
 
 on:

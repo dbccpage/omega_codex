@@ -10,7 +10,7 @@ const LF_PINS:&[(&str,&str)]=&[
     ("lean4/WitnessedDifference/PathSum.lean","c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"),
     ("lean4/WitnessedDifference/LggrIKernelComposition.lean","36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"),
     ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
-    ("code/rust/checks/checks_g09/tests/test_lggr_epk.rs","e7dfe9bf0e27ea442a974a64465fc16e05bee8b0976107039e4f8f0f4d86aeb0"),
+    ("code/rust/checks/checks_g09/tests/test_lggr_epk.rs","6d8724d122136c9978175f36a05f9d28f40f1775016d8e36af53fd1973b2a580"),
     ("code/rust/checks/checks_g09/src/lggr_epk/kernel.rs","353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8"),
     ("code/rust/checks/checks_g09/src/lggr_epk/data.rs","93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"),
 ];

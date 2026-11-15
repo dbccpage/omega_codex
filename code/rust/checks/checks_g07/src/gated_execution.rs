@@ -200,7 +200,14 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
 }
 
 fn current_receipt_path(check: &str, root: &Path) -> PathBuf {
-    root.join(RECEIPT_DIR).join("current").join(format!("{}.json", stem(check)))
+    let current = root.join(RECEIPT_DIR).join("current");
+    let filename = format!("{}.json", stem(check));
+    let revision = current.join("v2").join(&filename);
+    if revision.exists() {
+        revision
+    } else {
+        current.join(filename)
+    }
 }
 
 fn node_checks(node: &Value) -> Vec<&str> {

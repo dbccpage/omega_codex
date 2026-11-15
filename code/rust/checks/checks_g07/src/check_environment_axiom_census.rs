@@ -186,8 +186,18 @@ pub fn source_of_lakefile(text: &str, module: &str) -> Option<PathBuf> {
             _ => lib.name.into_iter().collect(),
         };
         if roots.iter().any(|r| r == module) {
+            let mut relative = String::new();
+            let mut quoted = false;
+            for character in module.chars() {
+                match character {
+                    '«' => quoted = true,
+                    '»' => quoted = false,
+                    '.' if !quoted => relative.push('/'),
+                    character => relative.push(character),
+                }
+            }
             return Some(PathBuf::from(lib.src_dir.unwrap_or_else(|| ".".into()))
-                .join(format!("{}.lean", module.replace('.', "/"))));
+                .join(format!("{relative}.lean")));
         }
     }
     None

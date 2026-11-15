@@ -2,7 +2,7 @@
 
 Source folder: `atlas/finite_to_continuum` (code/, lean4/). This note states, for each carried
 slice, what is derived, from what, and where the finite statement stops. Node ids are listed in
-`research/integration/finite_to_continuum_2026-11-11/ids.json`; slice labels F1 to F8 and G1 to
+`dag/derivations/08_finite_to_continuum/integration_2026-11-11/ids.json`; slice labels F1 to F8 and G1 to
 G4 are used below so that the text survives a renumbering.
 
 All Lean is core-only Lean 4.33 (no Mathlib, no `Classical.choice`, no `sorry`; axioms

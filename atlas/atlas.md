@@ -239,7 +239,7 @@ The language of occurrences invites a slide from "a token of the occurrence sort
 
 **Admitted.** The Lean host and the free single orbit [OWE-01, OWE-203]. A selected end and decidable equality suffice for the oriented local bill [DER-802]. The original oriented route supplies an off-diagonal relation witness [OWE-02]. In its one-occurrence formulation the occurrence sort with one token is a parameter and the class of pointed witnessed relations is a supplied signature [DER-331, DER-333, DER-102].
 
-**Prices and open questions.** For each supplied U0, existence in Prop of a locally characterized orientation is equivalent to unique choice into Bool [DER-803]. The uniform unordered extraction schema over fixed carriers is equivalent to binary selection [DER-800, OWE-202]. The ordered extraction has the separate unique-choice price [DER-402]. In the choice-free set interpretation of the formal Lean 3 theory, unique choice holds and binary selection fails. The transfer to sound Lean 4 rules remains open [OWE-200]. See the [OWE-200 comparison](../research/owe_200/README.md). So do a host-wide supply theorem, the bridge from a single undivided mark to the two-ended root, and a common bill grammar [DER-401, OWE-201, OWE-05, DER-804].
+**Prices and open questions.** For each supplied U0, existence in Prop of a locally characterized orientation is equivalent to unique choice into Bool [DER-803]. The uniform unordered extraction schema over fixed carriers is equivalent to binary selection [DER-800, OWE-202]. The ordered extraction has the separate unique-choice price [DER-402]. In the choice-free set interpretation of the formal Lean 3 theory, unique choice holds and binary selection fails. The transfer to sound Lean 4 rules remains open [OWE-200]. See the [OWE-200 comparison](../dag/derivations/01_pregenesis/owe_200/README.md). So do a host-wide supply theorem, the bridge from a single undivided mark to the two-ended root, and a common bill grammar [DER-401, OWE-201, OWE-05, DER-804].
 
 **Verdict.** The floor exhibits one supplied orbit with its bill. The two-ness is borrowed. The C1 grammar refutes atomhood of both oriented bills in its declared comparison class [DER-804].
 
@@ -249,7 +249,7 @@ The partner law gives symmetry for U0. The original directed route lists the ext
 
 ### Comparisons registered with U0
 
-DER-401 compares three ways of trying to obtain the required supply. The registration adds the apartness-first and higher-universe comparisons, with tightness and the declared catalogue where used [DER-805, DER-806]. The carrier comparisons treat half-exchange and diagonal coherence [DER-807, DER-808]. The supplied covers give the local difference and contextual gluing results [DER-809, DER-810]. The reflection branch uses supplied host presentations and the actual verdict image of the Reach checker [DER-811, DER-812]. The [registration record](../research/unnamed_structure/REGISTRATION.md) states each comparison’s scope.
+DER-401 compares three ways of trying to obtain the required supply. The registration adds the apartness-first and higher-universe comparisons, with tightness and the declared catalogue where used [DER-805, DER-806]. The carrier comparisons treat half-exchange and diagonal coherence [DER-807, DER-808]. The supplied covers give the local difference and contextual gluing results [DER-809, DER-810]. The reflection branch uses supplied host presentations and the actual verdict image of the Reach checker [DER-811, DER-812]. The [registration record](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md) states each comparison’s scope.
 
 <a id="chapter-2"></a>
 
@@ -2512,3 +2512,24 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR transport recovery
 
 The C19/C20 [recovery package](../dag/derivations/06_wdp/lggr_transport_recovery/README.md) links the exact source statements to DER-38 and DER-208 without new nodes. Generic collision rules out a left inverse; the chord-drop example additionally demonstrates loss of repairability information. A noninjective map can still reflect exactness when every cochain is exact. The original zero-projection JSON, faithful retraction, and chord-drop example are checked separately. [Executed evidence](../dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json).
+
+### Rational realizations and finite geometry
+
+- Exact square-mass blocks for supplied finite weights [DER-9136]
+- A shared-root potential realizes cycle repair weights as rational blocks [DER-9137]
+- Exact overlap test for joint attainment of weighted cycle repair minima [DER-9138]
+- Signed rational repair blocks and a finite mixing comparison [DER-9139]
+
+### Recent finite derivations
+
+- Real polarization from paired-cycle repair minima [DER-9144]
+- Four-position Parseval identity and the Gaussian pairing from repair minima [DER-9145]
+- Binary return lifts and the distinct half-turn criterion [DER-9146]
+- Exact four-step orbit from a surviving half turn and two even arrivals [DER-9147]
+
+### Registered proof recoveries
+
+- Exact Gaussian-rational width for two normalized weights [DER-9200]
+- Separate sector readouts and relative quarter turns in a two-coordinate pairing [DER-9201]
+- Finite sector calibration and the squared repair-cost obstruction [DER-9202]
+- Real pairing from separate repair minima and collapse through their total [DER-9203]

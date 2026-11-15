@@ -36,7 +36,7 @@ fn sources() -> BTreeMap<String, String> {
 }
 fn bundle(dir: &str) -> (Value, Vec<u8>, Vec<u8>) {
     let dir = root()
-        .join("research/products/2026-11-13_omega_products/s4/firmware")
+        .join("dag/derivations/integration/omega_products_2026-11-13/s4/firmware")
         .join(dir);
     (
         serde_json::from_slice(&fs::read(dir.join("manifest.json")).unwrap()).unwrap(),
