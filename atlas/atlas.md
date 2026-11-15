@@ -2431,3 +2431,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR Volume I P3 reference engine
 
 [DER-9131](atlas_claim_ledger.md#der-9131) maps the complete declared reference API to typed Rust, reuses 21 existing Lean proofs and compares 4,680 ordered samples with actual Lean. The 139-item inventory and 130-test classification preserve source defaults, aliases, metadata semantics and warning limits. [Evidence and host adaptations](../dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md) keep finite implementation checks separate from general formal equivalence. Published papers remain unchanged and deletion remains disabled.
+
+## LGGR semantic recovery: existing DER-162
+
+[Source-to-canonical recovery](../dag/derivations/09_information/lggr_semantic_recovery/README.md) verifies Volume I B1 and D1 by actual Lean applications of DER-162, using the unchanged published source definitions and an explicit representation bridge. No new derivation node is introduced. The Rust test executes Lean, compares all eight Boolean rows and rejects three false controls. Remaining LGGR claims retain their unresolved correspondence obligations.

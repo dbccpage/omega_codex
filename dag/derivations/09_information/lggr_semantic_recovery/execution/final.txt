@@ -1,0 +1,47 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 0.49s
+     Running tests\test_lggr_semantic_recovery.rs (code\rust\target\debug\deps\test_lggr_semantic_recovery-7afe80be7d02ca60.exe)
+
+running 1 test
+ROW false false false 0 0
+ROW false false true 1 1
+ROW false true false 0 0
+ROW false true true 1 1
+ROW true false false 0 0
+ROW true false true 1 1
+ROW true true false -1 -1
+ROW true true true 0 0
+theorem LggrSemanticRecovery.recover_B1 : PaperAE004.deltaEval true true false = -1 :=
+Eq.mpr (id (congrArg (fun _a => _a = -1) (source_delta_eq_omega true true false))) lggr_triple_delta
+theorem LggrSemanticRecovery.recover_D1 : ∀ (a b g : Bool),
+  PaperAE004.deltaEval a b g = -1 ∨ PaperAE004.deltaEval a b g = 0 ∨ PaperAE004.deltaEval a b g = 1 :=
+fun a b g =>
+  Eq.mpr
+    (id
+      (congr (congrArg Or (congrFun' (congrArg Eq (source_delta_eq_omega a b g)) (-1)))
+        (congr (congrArg Or (congrFun' (congrArg Eq (source_delta_eq_omega a b g)) 0))
+          (congrFun' (congrArg Eq (source_delta_eq_omega a b g)) 1))))
+    (delta_trichotomy { e1 := a, e2 := b, eg := g })
+'LggrSemanticRecovery.source_delta_eq_omega' does not depend on any axioms
+'LggrSemanticRecovery.recover_B1' does not depend on any axioms
+'LggrSemanticRecovery.recover_D1' does not depend on any axioms
+'LggrSemanticRecovery.local_passes_do_not_force_global' does not depend on any axioms
+
+REJECTED swapped_global
+REJECTED wrong_witness
+REJECTED incomplete_range
+PASS: source recovery; 8 exact rows; 4 axiom-free declarations; 3 rejected false controls
+test boolean_claims_are_recovered_by_actual_lean_and_independent_rust ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.27s
+
