@@ -104,6 +104,8 @@ The [Tower receiving proof obligations](../dag/derivations/architecture_review/2
 
 The [Python export-boundary comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#matching-python-dispatchers-and-export-boundaries) connects the dispatch template to its package-specific route tables. The [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/receipt.json) records the 10,583 decisions and the exact Certified Progress package correspondence.
 
+The [Python package and challenge correspondence audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#python-module-correspondence-and-challenge-package-identity) records exact file drift, role-specific ownership proposals and the [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/receipt.json).
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

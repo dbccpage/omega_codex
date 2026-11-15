@@ -16,6 +16,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [Python package comparison](../architecture_foundations_review_2026-11-13.md#python-module-correspondence-and-challenge-package-identity) measured file drift for all 6,898 previously unassigned aliases. The evidence binds 4,101 relative-path correspondences. Package context remains open for 956 alias pairs.
+
 [ran] The [lazy export audit](../architecture_foundations_review_2026-11-13.md#matching-python-dispatchers-and-export-boundaries) resolved 10,583 repeated syntax candidates against their literal public routes. The Certified Progress facades have the only identical route table in the tested group.
 
 [ran] The [Tower receiving replay](../architecture_foundations_review_2026-11-13.md#tower-receiving-resolver-and-effective-checker-bytes) checked all 396 resolver inputs and isolated the v2 checker-pin refusal on a level 002 record. The 99 corresponding current checkers also share the same assembled source across both pins.
