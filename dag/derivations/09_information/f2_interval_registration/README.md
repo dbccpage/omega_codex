@@ -64,6 +64,9 @@ calculus. `complete_f2_import` and `lggr_deletion_eligible` remain false.
 Real-carrier identification and native derivative/norm/topology compatibility
 remain open. Default-library promotion is not part of this registration.
 Integration with the standard gated-execution recorder also remains open.
+Independent adversarial review remains pending in the gap catalog. Its
+review-derived commentary is not a fresh review of this slice; current
+dependency edges are checked against the DAG by the registration target.
 Optimum existence, sufficiency, uniqueness, F3/single crossing and empirical
 identification of C and D remain separate. Compiler and hardware work stay
 stopped. Review this slice before implementing anything further.

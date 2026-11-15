@@ -416,6 +416,10 @@ Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered
 
 Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.
 
+### 2026-11-14 · Omega Engine evidence and resource contracts
+
+Registered [DER-373 through DER-382](atlas_claim_ledger.md#der-373) from the pinned Anomalon replay, resource, authority and regulation sources. The batch includes 12 Lean theorems with a source-bound axiom receipt and ten finite Rust controls with an execution receipt. The Atlas and ledger cover 590 DAG entries.
+
 ### 2026-11-14 — DER-9124 refreshed main integration
 
 [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.
@@ -433,6 +437,6 @@ Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits
 [DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain
 theorems from PR #180 with a separate source-bound receipt and type census.
 The original proof and historical evidence are unchanged. The Atlas and ledger
-now cover 581 DAG nodes. Real-host specialization remains open; no complete F2
+now cover 591 DAG nodes after integrating the ten Engine evidence nodes. Real-host specialization remains open; no complete F2
 import or deletion eligibility is claimed. See the
 [registration report](../dag/derivations/09_information/f2_interval_registration/README.md).

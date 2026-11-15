@@ -21,30 +21,6 @@ fn validate(data: &J) -> Result<Summary, String> {
     validate_dag_data(data, &Source::repo(), Options::default())
 }
 
-#[test]
-fn interval_registration_binds_transitive_imports() {
-    let data = canonical();
-    let src = Source::repo();
-    let receipt_path = "dag/derivations/09_information/f2_interval_registration/lean.json";
-    let transitive = "lean4/WitnessedDifference/ConstructiveOrderedField.lean";
-    assert!(validate_dag_data(&data, &src, Options::default()).unwrap().valid);
-    let mut receipt = J::parse(&src.read_text(receipt_path).unwrap()).unwrap();
-    if let Some(J::Obj(entries)) = receipt.get_mut("import_closure") {
-        let before = entries.len();
-        entries.retain(|(k, _)| k != transitive);
-        assert_eq!(entries.len() + 1, before);
-    } else { panic!("missing closure"); }
-    let omitted = src.clone().with_override(receipt_path, receipt.dumps());
-    let err = validate_dag_data(&data, &omitted, Options::default()).unwrap_err();
-    assert!(err.contains("import_closure omits transitive import"), "{err}");
-    let edited = src.clone().with_override(transitive, format!("{}\n-- changed import\n", src.read_text(transitive).unwrap()));
-    // Check this receipt before the older receipts that bind the same import.
-    let mut registration_first = data.clone();
-    list(&mut registration_first, "lean_inventory").rotate_right(1);
-    let err = validate_dag_data(&registration_first, &edited, Options::default()).unwrap_err();
-    assert!(err.contains("f2_interval_registration/lean.json") && err.contains("SHA-256 mismatch"), "{err}");
-}
-
 fn list<'a>(holder: &'a mut J, key: &str) -> &'a mut Vec<J> {
     holder.get_mut(key).and_then(J::as_arr_mut).unwrap_or_else(|| panic!("no list {key}"))
 }
@@ -77,13 +53,13 @@ fn refused(mutate: impl FnOnce(&mut J), expect: &str) {
 fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 581);
-    assert_eq!(summary.total_edges, 1859);
-    assert_eq!(summary.requires_admission_edges, 715);
+    assert_eq!(summary.total_nodes, 591);
+    assert_eq!(summary.total_edges, 1869);
+    assert_eq!(summary.requires_admission_edges, 725);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 490), ("IMAGINED", 10), ("OWED", 81)]);
-    assert_eq!(summary.lean_modules_verified, 373);
-    assert_eq!(summary.total_lean_theorems, 10072);
+    assert_eq!(counts, vec![("DERIVED", 500), ("IMAGINED", 10), ("OWED", 81)]);
+    assert_eq!(summary.lean_modules_verified, 374);
+    assert_eq!(summary.total_lean_theorems, 10084);
 }
 
 #[test]
@@ -344,4 +320,30 @@ fn tfq_0609_conditional_short_time_bound_binding() {
     ] {
         assert!(statement.contains(name), "{name}");
     }
+}
+
+#[test]
+fn interval_registration_binds_transitive_imports() {
+    let data = canonical();
+    let src = Source::repo();
+    let receipt_path = "dag/derivations/09_information/f2_interval_registration/lean.json";
+    let transitive = "lean4/WitnessedDifference/ConstructiveOrderedField.lean";
+    assert!(validate_dag_data(&data, &src, Options::default()).unwrap().valid);
+    let mut receipt = J::parse(&src.read_text(receipt_path).unwrap()).unwrap();
+    if let Some(J::Obj(entries)) = receipt.get_mut("import_closure") {
+        let before = entries.len();
+        entries.retain(|(k, _)| k != transitive);
+        assert_eq!(entries.len() + 1, before);
+    } else { panic!("missing closure"); }
+    let omitted = src.clone().with_override(receipt_path, receipt.dumps());
+    let err = validate_dag_data(&data, &omitted, Options::default()).unwrap_err();
+    assert!(err.contains("import_closure omits transitive import"), "{err}");
+    let edited = src.clone().with_override(transitive, format!("{}\n-- changed import\n", src.read_text(transitive).unwrap()));
+    // Check this receipt before the older receipts that bind the same import.
+    let mut registration_first = data.clone();
+    let inventory = list(&mut registration_first, "lean_inventory");
+    let index = inventory.iter().position(|e| e.g("receipt").as_str() == Some(receipt_path)).unwrap();
+    inventory.swap(0, index);
+    let err = validate_dag_data(&registration_first, &edited, Options::default()).unwrap_err();
+    assert!(err.contains("f2_interval_registration/lean.json") && err.contains("SHA-256 mismatch"), "{err}");
 }

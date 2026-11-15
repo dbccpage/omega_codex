@@ -28,9 +28,8 @@
 //! - Percentages are rounded half-to-even from the exact ratio, not from a binary float.
 //! - `--out-dir DIR` (not in the Python script) writes the two files elsewhere.
 //!
-//! Kept as found: a node with no Adversary 1 text still gets one item
-//! "[Adversary 1 - Formal Soundness] " with empty content in each of the four lists,
-//! and those items are counted in the totals. The fixed prose of the claim-hygiene
+//! Nodes without either adversary's inputs are marked pending review.
+//! The fixed prose of the claim-hygiene
 //! summary and of the systemic vulnerabilities (read from
 //! `dag/test_gap_catalog_static.json`) is historical text with numbers that this
 //! generator does not recompute.
@@ -382,22 +381,28 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         let audit_node = audit_by_id.get(nid.as_str()).copied().unwrap_or(&empty);
         let adv1_c = inp.adv1.get(&nid).unwrap_or(&empty);
         let adv2_c = inp.adv2.get(&nid).unwrap_or(&empty);
+        let categories = [
+            ("missing_unit", "Unit", "missing_unit_tests"),
+            ("missing_integration", "Integration", "missing_integration_tests"),
+            ("missing_e2e", "End-to-End", "missing_end_to_end_tests"),
+            ("missing_mutation", "Mutation", "missing_mutation_tests"),
+        ];
+        let review_pending = ["soundness", "prose_vs_code", "boundaries_assumptions"]
+            .iter().all(|key| !adv1_c.g(key).truthy())
+            && categories.iter().all(|(a1, prefix, a2)| adv2_c.g(a2).items().is_empty()
+                && parse_adv1_items(adv1_c.g(a1).text(), prefix).iter().all(|item| item.is_empty()));
         let artifacts = node.g("artifacts");
         let node_checks: Vec<String> = artifacts.g("rust_checks").str_items().into_iter().map(String::from).collect();
         let rust = has_rust_modules(node, root);
 
         let mut lists: Vec<Vec<String>> = Vec::new();
         let mut existing: Vec<Existing> = Vec::new();
-        for (a1_key, prefix, a2_key) in [
-            ("missing_unit", "Unit", "missing_unit_tests"),
-            ("missing_integration", "Integration", "missing_integration_tests"),
-            ("missing_e2e", "End-to-End", "missing_end_to_end_tests"),
-            ("missing_mutation", "Mutation", "missing_mutation_tests"),
-        ] {
-            let mut items: Vec<String> = parse_adv1_items(adv1_c.g(a1_key).text(), prefix)
-                .into_iter()
-                .map(|it| format!("{ADV1_TAG} {it}"))
-                .collect();
+        for (a1_key, prefix, a2_key) in categories {
+            let mut items = Vec::new();
+            if !review_pending {
+                items.extend(parse_adv1_items(adv1_c.g(a1_key).text(), prefix)
+                    .into_iter().map(|it| format!("{ADV1_TAG} {it}")));
+            }
             items.extend(adv2_c.g(a2_key).items().iter().map(|it| format!("{ADV2_TAG} {}", py_str(it))));
             let (missing, ex) = split_existing_execution_items(&items, &node_checks);
             lists.push(missing);
@@ -448,7 +453,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         let edge = |k: &str| cov2.get(k).cloned().unwrap_or_else(|| J::i(0));
         let strs = |v: &Vec<String>| J::arr(v.iter().map(|s| J::s(s.clone())));
 
-        let entry = J::obj([
+        let mut entry = J::obj([
             ("id", J::s(nid.clone())),
             ("code", or_empty(node.get("code"))),
             ("layer", or_empty(node.get("layer"))),
@@ -520,6 +525,11 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
             ("missing_mutation_tests", strs(&lists[3])),
             ("existing_tests_execution_evidence", J::Arr(evidence)),
         ]);
+        if let J::Obj(fields) = &mut entry {
+            if review_pending {
+                fields.push(("adversarial_review".into(), J::s("PENDING")));
+            }
+        }
         // a repeated node id keeps its first position and its last value
         match index.get(&nid) {
             Some(&pos) => nodes_out[pos].1 = entry,
@@ -726,6 +736,11 @@ pub fn generate_markdown(catalog: &J) -> Result<String, String> {
             md.push("\n**Key Adversarial Vulnerabilities**:".into());
             for vuln in n.g("key_adversarial_vulnerabilities").items() {
                 md.push(format!("- {}", py_str(vuln)));
+            }
+
+            if n.g("adversarial_review").as_str() == Some("PENDING") {
+                md.push("\n**Independent adversarial review pending.**\n".into());
+                continue;
             }
 
             md.push("\n**Adversary 1 Findings (Formal Soundness & Prose)**:".into());
