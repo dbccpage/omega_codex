@@ -1,0 +1,13 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 2.87s
+     Running tests\test_activation_foc.rs (code\rust\target\debug\deps\test_activation_foc-5e117ad224f4557a.exe)
+
+running 5 tests
+test actual_lean_software_model_and_table_corruptions ... ok
+test eight_semantic_alternatives_have_counterexamples ... ok
+test published_fixture_and_default_are_preserved ... ok
+test source_and_check_inputs_match_custody ... ok
+test strict_boundaries_nonfinite_and_separate_rounding_remain_literal ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.69s
+

@@ -121,3 +121,7 @@ receipt verification and the enabled Rust/Lean replay at e544387c. It links
 the archived source to DER-9125 and DER-9126 and pins the alternative work
 that used the same identifiers. The real-host and original-helper gaps
 described there are dated to that replay.
+
+## Original helper compatibility
+
+[The source helper port](f2_activation_helper.md) binds the original two-case fixture and scalar binary64 tolerance behavior to an unconditional Rust/Lean software-model comparison. It reuses ActivationScore and does not change the theorem statements or close the real-valued specialization gap.

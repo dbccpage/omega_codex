@@ -3,14 +3,14 @@
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 594 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
 1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (376 modules, 10107 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 490 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 776 Rust source files covering 244 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 188 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (43 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 490 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 778 Rust source files covering 245 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 188 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (43 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
 - **Supports**: A strict, deterministic audit of all 594 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 470 nodes as unconditionally perfected, 7 nodes as conditionally perfected, and 117 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 470 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 244 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Narrowest defensible claim**: All 470 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 245 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
 - **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations.
 
 ---
@@ -34,7 +34,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
 | **Facet 1: Lean 4 Formalization** | 500 derived + 3 partial | 91 missing | 10107 theorems across 376 modules |
-| **Facet 2: Rust Mechanization** | 502 derived + 9 owed (244 Rust-mechanized) | 104 missing | 303 Rust checks + 776 Rust kernel files (presence; 43/188 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
+| **Facet 2: Rust Mechanization** | 502 derived + 9 owed (245 Rust-mechanized) | 104 missing | 304 Rust checks + 778 Rust kernel files (presence; 43/188 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
 | **Facet 3: Mathematical Prose** | 594 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
@@ -1320,7 +1320,7 @@ The 117 non-perfected nodes include the following records.
 | `DER-812` | `U0-REFLECTION-BRIDGES` | `DERIVED` | `LEAN4_VERIFIED` | `research.unnamed_structure.C5.ReflectionBridges` | 4 | 0 scripts | `NON_PERFECTED` |
 | `OWE-203` | `R1-SUPPLIED-FREE-SINGLE-ORBIT` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-9125` | `LOCAL-ORDERED-FIELD-CALCULUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LocalCalculus` | 44 | 2 scripts | `PERFECTED` |
-| `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ActivationScore` | 15 | 2 scripts | `PERFECTED` |
+| `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ActivationScore` | 15 | 3 scripts | `PERFECTED` |
 | `DER-373` | `ENGINE-EXTERNAL-PIN` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EngineEvidence` | 1 | 2 scripts | `PERFECTED` |
 | `DER-374` | `ENGINE-RECOVERY-TAIL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EngineEvidence` | 2 | 2 scripts | `PERFECTED` |
 | `DER-375` | `ENGINE-RESERVATION-LIMITS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.EngineEvidence` | 1 | 2 scripts | `PERFECTED` |
@@ -1348,10 +1348,10 @@ The 117 non-perfected nodes include the following records.
 - **Coverage**: 500 of 502 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 2 (`DER-20`, `DER-363`).
 
 ### 5.2 Rust Mechanization Facet
-- **Rust Checks**: 303 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 490 nodes. The audit does not execute them; 488 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (776 Rust files total, covering 244 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Rust Checks**: 304 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 490 nodes. The audit does not execute them; 488 nodes have ungated checks with no execution evidence recorded here.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (778 Rust files total, covering 245 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
-- **Coverage**: 481 of 502 DERIVED nodes list Rust checks (244 nodes also carry Rust kernel suites or `rust_modules`). 9 of 82 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 481 of 502 DERIVED nodes list Rust checks (245 nodes also carry Rust kernel suites or `rust_modules`). 9 of 82 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
 - **Documentation Coverage**: 594 of 594 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.

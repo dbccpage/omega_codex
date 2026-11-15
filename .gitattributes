@@ -150,3 +150,7 @@ dag/derivations/06_wdp/effect_ack_crash/replay_* -text
 # Preserve F2 correspondence execution logs at their tested bytes.
 dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
 /dag/derivations/09_information/f3_numeric_main_integration/execution/** -text -whitespace
+
+# F2 helper fixture and raw execution evidence retain their exact bytes.
+dag/derivations/09_information/der_9126/helper_port/** -text
+dag/derivations/09_information/der_9126/helper_port/*_execution.txt -text -whitespace
