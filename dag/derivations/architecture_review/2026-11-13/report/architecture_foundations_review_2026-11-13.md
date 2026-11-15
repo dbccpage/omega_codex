@@ -50,6 +50,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 [ran] The [PCIV, operads and EIS source comparison](../architecture_foundations_review_2026-11-13.md#changed-rust-bodies-in-pciv-operads-and-eis) covers 65 changed bodies in the retained index. Isolated Rust tests found two compatibility gaps involving undeclared EIS request fields and the evidence requirement for a repaired prompt family.
 
+[ran] The [governance contract comparison](../architecture_foundations_review_2026-11-13.md#governance-contract-bodies-and-finding-custody) measures 478 changed bodies in the retained index. Three Anomalon finding variants fail decoding in PFP and TFQ’s vendor copy. A separate probe traces a conflated seat and citation into the Anomalon finding.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](../architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts)

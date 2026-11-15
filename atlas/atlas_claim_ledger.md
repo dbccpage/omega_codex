@@ -74,6 +74,8 @@ The [renamed Rust body audit](../dag/derivations/architecture_review/2026-11-13/
 
 The [PCIV, operads and EIS body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#changed-rust-bodies-in-pciv-operads-and-eis) records 65 changed-body comparisons and links the exact EIS request and PCIV repaired-terminal checks.
 
+The [governance contract body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#governance-contract-bodies-and-finding-custody) records 478 changed Rust body comparisons and links the three-variant and seat-identity differential tests.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

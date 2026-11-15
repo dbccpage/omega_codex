@@ -50,6 +50,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 [ran] The [PCIV, operads and EIS source comparison](#changed-rust-bodies-in-pciv-operads-and-eis) covers 65 changed bodies in the retained index. Isolated Rust tests found two compatibility gaps involving undeclared EIS request fields and the evidence requirement for a repaired prompt family.
 
+[ran] The [governance contract comparison](#governance-contract-bodies-and-finding-custody) measures 478 changed bodies in the retained index. Three Anomalon finding variants fail decoding in PFP and TFQ’s vendor copy. A separate probe traces a conflated seat and citation into the Anomalon finding.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](#what-each-spine-arrow-asserts)
@@ -548,6 +550,18 @@ fn main() {
 [read] The pinned PFP dispatcher omits ten Anomalon match arms with 20 literal selector spellings. That absence is scoped to the compared execute function. The two graph checks admit the same ten colour names, one from the fixed list and one from PFP’s canon crate. Operad canonical IDs also carry different literal provenance domains in the compared methods. [Anomalon dispatcher](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs#L261) [PFP dispatcher](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_prompt_civilization/src/civilization.rs#L154) [PFP colour canon](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/lib.rs#L171) [PFP domain](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_theory/src/kernel/capability.rs#L96) [Selector and domain inventory](evidence/pfp_native_body_drift/receipt.json)
 
 [inferred] Keep PFP’s protocol estate as the proposed home for PCIV, operad and EIS semantics. Export only explicitly versioned validators and bindings. Keep the deployed Anomalon and TFQ receipt domains source-bound. Before replacing a deployed copy, require negative controls for unknown fields, unchanged legacy record identity, and evidence-policy differences. [Source dispositions](evidence/pfp_native_body_drift/receipt.json)
+
+### Governance contract bodies and finding custody
+
+[ran] Re-read 156 pinned files across 135 matched file pairs. The receipt covers all 478 changed-body comparisons in the retained contracts and policy scope. Under the declared textual profile substitution, 193 pairs agree and 285 still differ. Thirty-six declaration headers differ under the header token comparison. The receipt keeps both the retained and direct source line counts where the measures differ. These are lexical findings. [Body inventory and methods](evidence/governance_rust_body_drift/receipt.json)
+
+[read] The Anomalon finding mapper adds DecisionStale, UncitedSupport, and RedundancyBelowFloor. Its adapter functions consume a staleness verdict, a typed defense refusal, or a defended record. The PFP and TFQ vendored enums lack those three variants. The policy comparison also retains the estate-specific action-license digest prefix. [Anomalon finding mapper](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs#L227) [PFP mapper](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_contracts/src/enforcement_governance_blackrod.rs#L208) [TFQ vendored mapper](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_contracts/src/enforcement_governance_blackrod.rs#L208) [PFP action-license binding](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_policy/src/lib.rs#L492)
+
+[ran] Seven exact pinned modules compiled in a standalone Rust test crate. All 73 tests passed, including two new differential tests. Anomalon mapped all three added findings. Both other types refused all three wire inputs. The shared EvidenceViolation control produced the same serialized Block action in each. These tests build typed actions with no application of those actions. [Finite checks](evidence/governance_rust_body_drift/receipt.json)
+
+[ran] A three-voter fixture supplied an undeclared citation for s1. The defender produced UNKNOWN_EVIDENCE_ITEM with detail s1:missing-item. The adapter then emitted that entire detail as the finding’s seat_id. A separate no-citation control kept seat_id equal to s1. This establishes a loss of structured identity at this adapter. The scoped literal call scan found the three helper declarations and two calls in tests. [Decision defense](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs#L695) [Finding adapter](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/src/enforcement_governance_blackrod.rs#L994) [Fixture and call scan](evidence/governance_rust_body_drift/receipt.json)
+
+[inferred] Keep the Anomalon defensive mapping with its typed host and keep PFP and TFQ bindings versioned. A common export needs to carry the seat and item identities separately through the refusal, then reproduce the three variant and six cross-profile refusal cases. The larger residual source set still needs behavior or lineage evidence before an export decision. [Source dispositions](evidence/governance_rust_body_drift/receipt.json)
 
 ### Next source comparison batch
 
@@ -7776,6 +7790,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] Measured 478 contract and policy body comparisons and ran 73 tests on the pinned enforcement and decision modules. The two new differential tests cover three finding variants and the loss of separate seat and citation identity. [Governance body comparison](evidence/governance_rust_body_drift/receipt.json)
 
 - [ran] All 65 PCIV, operad and EIS comparisons were source-read and measured. The isolated Rust suite passed 14 tests including three new differential tests. [Changed-body source and replay receipt](evidence/pfp_native_body_drift/receipt.json)
 
