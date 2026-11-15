@@ -15,8 +15,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 582 | 100.0% |
 | Unconditionally Perfected Nodes | 459 | 78.9% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.0% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 117 | 20.1% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 7 | 1.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 116 | 19.9% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2388 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1931 | N/A |
 | Total Missing Mutation Test Prescriptions | 1995 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8275** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 133 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 145 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 134 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -25233,7 +25233,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9127` — LGGR-F3-CONDITIONAL-SINGLE-CROSSING: LGGR F3: strict reversal with an explicit mean-value premise
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_single_crossing.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -25268,7 +25268,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] The targeted controls do not exhaust possible hypothesis changes.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_single_crossing.rs`: `GATED_NO_RECEIPT` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_single_crossing.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -27216,7 +27216,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-203` | `R1-SUPPLIED-FREE-SINGLE-ORBIT` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9125` | `LOCAL-ORDERED-FIELD-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 44 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-9127` | `LGGR-F3-CONDITIONAL-SINGLE-CROSSING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 20 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9127` | `LGGR-F3-CONDITIONAL-SINGLE-CROSSING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `CONDITIONALLY_PERFECTED` | 20 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-204` | `LGGR-F3-MEAN-VALUE-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap

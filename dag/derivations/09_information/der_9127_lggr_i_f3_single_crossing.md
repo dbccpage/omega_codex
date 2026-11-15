@@ -38,3 +38,5 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09
 [Source custody](der_9127/evidence/source_custody.json), [theorem receipt](der_9127/evidence/lean.json), [comparison](der_9127/evidence/comparison.tsv), [execution record](der_9127/evidence/validation.json). Normal replay does not overwrite the fixture or historical receipts. Review is by the implementation author; no independent review is asserted.
 
 The execution registry conservatively treats use of the shared Lean mutation harness as gated. A separate schema /2 receipt records all four passing tests at their committed inputs, even though this suite itself never skips without an environment flag.
+
+Final validation: all four scoped tests, all 435 Lake jobs, required Rust/Fisher/S1/S2/S3/S4 gates, Atlas/DAG/spine checks and all 246 graph regressions passed. Full Rust workspace tests and physical/firmware execution are not asserted. The separate F3 execution receipt is [bound to the committed inputs](../../../docs/gated_execution_receipts/test_single_crossing.json).

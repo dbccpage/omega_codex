@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 582 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T00:20:19.340654+00:00",
+  "generated_at": "2026-11-15T00:27:38.157679+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -135,8 +135,8 @@
   "census_summary": {
     "total_nodes_audited": 582,
     "perfected_nodes": 459,
-    "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 117,
+    "conditionally_perfected_nodes": 7,
+    "non_perfected_nodes": 116,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2388,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1931,
     "total_missing_mutation_tests": 1995,
     "total_missing_test_items": 8275,
-    "existing_tests_with_sufficient_execution_evidence": 133,
-    "existing_tests_with_insufficient_execution_evidence": 145
+    "existing_tests_with_sufficient_execution_evidence": 134,
+    "existing_tests_with_insufficient_execution_evidence": 144
   },
   "nodes": {
     "DER-52": {
@@ -36940,7 +36940,7 @@
       "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "CONDITIONALLY_PERFECTED",
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "LGGR F3: strict reversal with an explicit mean-value premise",
       "current_coverage": {
@@ -36991,8 +36991,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
