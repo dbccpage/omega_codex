@@ -1,6 +1,7 @@
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 use std::{
+    collections::BTreeMap,
     env, fs,
     io::Write,
     path::{Path, PathBuf},
@@ -72,18 +73,30 @@ impl Provider {
 
 fn anthropic_stream(body: &str) -> Result<Value, String> {
     let mut message = Value::Null;
-    let mut answer = String::new();
+    let mut text_blocks = BTreeMap::new();
     let mut stopped = false;
     for data in body.lines().filter_map(|line| line.strip_prefix("data: ")) {
         let event: Value = serde_json::from_str(data).map_err(|_| "invalid Anthropic event")?;
         match event["type"].as_str() {
             Some("message_start") => message = event["message"].clone(),
+            Some("content_block_start") if event["content_block"]["type"] == "text" => {
+                let index = event["index"].as_u64().ok_or("missing text block index")?;
+                let text = event["content_block"]["text"]
+                    .as_str()
+                    .ok_or("invalid text block")?;
+                if text_blocks.insert(index, text.to_owned()).is_some() {
+                    return Err("duplicate text block".into());
+                }
+            }
             Some("content_block_delta") if event["delta"]["type"] == "text_delta" => {
-                answer.push_str(
-                    event["delta"]["text"]
-                        .as_str()
-                        .ok_or("invalid text delta")?,
-                );
+                let index = event["index"].as_u64().ok_or("missing text block index")?;
+                let block = text_blocks
+                    .get_mut(&index)
+                    .ok_or("text delta before block start")?;
+                let delta = event["delta"]["text"]
+                    .as_str()
+                    .ok_or("invalid text delta")?;
+                block.push_str(delta);
             }
             Some("message_delta") => {
                 message["stop_reason"] = event["delta"]["stop_reason"].clone();
@@ -101,7 +114,12 @@ fn anthropic_stream(body: &str) -> Result<Value, String> {
     if !stopped || message["stop_reason"].as_str().is_none() {
         return Err("Anthropic stream ended before the final message".into());
     }
-    message["content"] = json!([{ "type": "text", "text": answer }]);
+    message["content"] = Value::Array(
+        text_blocks
+            .into_values()
+            .map(|text| json!({ "type": "text", "text": text }))
+            .collect(),
+    );
     Ok(message)
 }
 
@@ -286,5 +304,37 @@ fn main() -> std::process::ExitCode {
             eprintln!("{problem}");
             std::process::ExitCode::FAILURE
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn anthropic_stream_preserves_visible_blocks_and_thinking_only_stops() {
+        let start = r#"data: {"type":"message_start","message":{"usage":{"input_tokens":7}}}"#;
+        let limit = r#"data: {"type":"message_delta","delta":{"stop_reason":"max_tokens"},"usage":{"output_tokens":20}}"#;
+        let done = r#"data: {"type":"message_stop"}"#;
+        let raw = format!("{start}\n{limit}\n{done}");
+        let parsed = anthropic_stream(&raw).unwrap();
+        assert_eq!(
+            Provider::Anthropic.text_and_finish(&parsed),
+            (vec![], "max_tokens")
+        );
+
+        let visible = r#"data: {"type":"content_block_start","index":1,"content_block":{"type":"text","text":"A"}}
+data: {"type":"content_block_delta","index":1,"delta":{"type":"text_delta","text":" B"}}
+data: {"type":"content_block_start","index":3,"content_block":{"type":"text","text":"C"}}"#;
+        let parsed = anthropic_stream(&format!("{start}\n{visible}\n{limit}\n{done}")).unwrap();
+        assert_eq!(
+            Provider::Anthropic.text_and_finish(&parsed),
+            (vec!["A B", "C"], "max_tokens")
+        );
+        assert_eq!(
+            parsed["usage"],
+            json!({ "input_tokens": 7, "output_tokens": 20 })
+        );
+        assert!(anthropic_stream(&format!("{start}\n{visible}")).is_err());
     }
 }

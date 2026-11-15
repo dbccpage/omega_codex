@@ -16,7 +16,7 @@ The existing Rust replay passed seven tests. Its independent partition search us
 
 ## Independent review records
 
-The coordinator sent only the linked standalone briefs, with no repository tools attached. Each provider answered both independently. The coordinator reviewed the answers before changing the formalization or its claim status. Both models distinguished an unordered proposition from a partner as data. Fable supplied the covering-relation proof sketch and the omitted-freeness control. Codex singled out the occupant-budget premise. In the synthesis, existence proved in Prop and extraction as executable data are different outcomes. The proposed general impossibility or unique-choice necessity arguments remain unresolved. The finite incidence calculation requires finite, explicit link data for its exhaustive decision procedure.
+The coordinator sent only the linked standalone briefs, with no repository tools attached. Each provider answered both independently. The coordinator checked the proposals against the formalization and finite replays. Both models distinguished an unordered proposition from a partner as data. Fable supplied the covering-relation proof sketch and the omitted-freeness control. Codex singled out the occupant-budget premise. In the synthesis, existence proved in Prop and extraction as executable data are different outcomes. The proposed general impossibility or unique-choice necessity arguments remain unresolved. The finite incidence calculation requires finite, explicit link data for its exhaustive decision procedure.
 
 | Part | Prompt | Claude Fable 5.2 | GPT-5.3-Codex |
 |---|---|---|---|

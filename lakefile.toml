@@ -129,6 +129,14 @@ srcDir = "."
 roots = ["research.unnamed_structure.C2.UnnamedStructure"]
 
 [[lean_lib]]
+name = "F2DerivativeProofs"
+srcDir = "."
+roots = [
+  "dag.derivations.«09_information».f2_interval_domain.IntervalDomain",
+  "dag.derivations.«09_information».f2_minimum_polynomial.MinimumPolynomial",
+]
+
+[[lean_lib]]
 name = "WitnessedDifference"
 srcDir = "lean4"
 roots = [
@@ -229,6 +237,8 @@ roots = [
   "WitnessedDifference.ToricSyndromeCorrespondence",
   "WitnessedDifference.CARResponseWitness",
   "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.MultiplicityNormalization",
+  "WitnessedDifference.EnergySlopeExperiment",
   "WitnessedDifference.FiniteStateEffectReadout",
   "WitnessedDifference.FiniteProcessComposition",
   "WitnessedDifference.CertifiedPreservers",

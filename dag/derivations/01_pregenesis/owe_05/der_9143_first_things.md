@@ -12,13 +12,15 @@ For partner data, the existing `Ends` presentation supplies a total function, fr
 
 ## Exact conditional interpretation
 
-The proposed reading recognizes the literal token `<>` and, given a proof of `TwoPointCarrier X`, associates the token with the unique class of pair labels up to exchange. Given a floor `p : U0`, it associates the same token with the unique orbit of the supplied partner. Each different string lacks a denotation. `interpreted_pair_seed_has_unique_occurrence`, `interpreted_seed_has_unique_orbit`, and `other_text_has_no_denotation` check these consequences. A policy that licenses supplying the proposition or partner on receipt of the token is a further admission.
+The mark `<>` is received from outside a system without outsides. This is a statement about the boundary at which the presentation receives a mark. Receipt gives the mark no special authority and introduces no exterior object into the formal carrier.
+
+The interpretation relation requires both exact spelling and a unique inhabitant of the supplied occurrence type. Given a proof of `TwoPointCarrier X`, it associates the token with the unique class of pair labels up to exchange. Given a floor `p : U0`, it associates the same token with the unique orbit of the supplied partner. Each different string lacks a denotation. The literal token also fails when the two raw Boolean values themselves are offered as candidate occurrences. The Boolean swap still gives a floor with a single orbit. `interpreted_pair_seed_has_unique_occurrence`, `interpreted_seed_has_unique_orbit`, `other_text_has_no_denotation`, and `literal_does_not_denote_on_bool` check these consequences. A policy that licenses supplying the proposition or partner on receipt of the token is a further admission.
 
 `inscription_underdetermines_floor` refutes a classifier `String → Bool` that receives only the literal token and correctly decides whether `Ends X` is inhabited for every supplied `X`. That classifier receives the same input for `Bool`, which has the swapping model, and `Unit`, on which freeness fails. This fixes the precise point where an interpretation or extra input is needed. Before the semantic rule, byte equality can establish spelling. A byte grammar or a custody receipt gives no reason to admit an instance of the floor. OWE-05 remains open.
 
 ## Checked declarations and finite comparison
 
-All eight declarations use the namespace `WitnessedDifference.FirstThings`. The three quotient-uniqueness declarations use `Quot.sound`. The other five have empty axiom dependencies. The Lean result about underdetermination ranges over `X : Type` within the supplied host.
+All nine declarations use the namespace `WitnessedDifference.FirstThings`. The three quotient-uniqueness declarations use `Quot.sound`. The other six have empty axiom dependencies. The Lean result about underdetermination ranges over `X : Type` within the supplied host.
 
 The Rust program enumerates all 289 functions and 66,067 binary relations on indexed carriers of sizes zero through four. It checks freeness, coverage and involution for the maps, and symmetry, irreflexivity and a covering edge for the relations. Only the two-element swap and two-element inequality relation pass their respective checks. Dropping freeness changes the two-point coverage count from one to three. The same token is tested on a singleton, a swap, and a four-point free involution with two orbits. Four alternate spellings are refused. The carrier indices and exact byte spellings are explicit inputs to this comparison.
 

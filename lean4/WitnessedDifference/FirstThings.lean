@@ -61,26 +61,33 @@ theorem inscription_underdetermines_floor :
   obtain ⟨ends⟩ := (correct Unit).mp yes
   exact ends.free () (Subsingleton.elim _ _)
 
-/-- The spelling condition for a conditional interpretation. A separate premise
-supplies a carrier with a unique exchange class. -/
-def Denotes {Occurrence : Type} (text : String) (_ : Occurrence) : Prop := text = inscription
+/-- The literal inscription denotes a value only in a supplied type with that
+value as its unique inhabitant. This rule supplies neither the type nor the value. -/
+def Denotes {Occurrence : Type} (text : String) (occurrence : Occurrence) : Prop :=
+  text = inscription ∧ ∀ other : Occurrence, other = occurrence
 
 theorem interpreted_pair_seed_has_unique_occurrence {X : Type} (two : TwoPointCarrier X) :
     ∃ occurrence : UnorderedOccurrence X, Denotes inscription occurrence ∧
       ∀ other, Denotes inscription other → other = occurrence := by
   obtain ⟨occurrence, unique⟩ := carrier_pair_has_unique_occurrence two
-  exact ⟨occurrence, rfl, fun other _ => unique other⟩
+  exact ⟨occurrence, ⟨rfl, unique⟩, fun other _ => unique other⟩
 
 theorem interpreted_seed_has_unique_orbit (p : U0) :
     ∃ orbit : p.Orbit, Denotes inscription orbit ∧
       ∀ other, Denotes inscription other → other = orbit := by
   obtain ⟨orbit, unique⟩ := unique_occurrence p
-  exact ⟨orbit, rfl, fun other _ => unique other⟩
+  exact ⟨orbit, ⟨rfl, unique⟩, fun other _ => unique other⟩
 
 theorem other_text_has_no_denotation {Occurrence : Type} {text : String}
     (different : text ≠ inscription) : ¬ ∃ occurrence : Occurrence, Denotes text occurrence := by
   rintro ⟨_, denotes⟩
-  exact different denotes
+  exact different denotes.1
+
+theorem literal_does_not_denote_on_bool : ¬ ∃ occurrence : Bool, Denotes inscription occurrence := by
+  rintro ⟨occurrence, _, unique⟩
+  cases occurrence
+  · exact Bool.noConfusion (unique true)
+  · exact Bool.noConfusion (unique false)
 
 end WitnessedDifference.FirstThings
 
@@ -92,3 +99,4 @@ end WitnessedDifference.FirstThings
 #print axioms WitnessedDifference.FirstThings.interpreted_pair_seed_has_unique_occurrence
 #print axioms WitnessedDifference.FirstThings.interpreted_seed_has_unique_orbit
 #print axioms WitnessedDifference.FirstThings.other_text_has_no_denotation
+#print axioms WitnessedDifference.FirstThings.literal_does_not_denote_on_bool

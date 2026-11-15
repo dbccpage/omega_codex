@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/FirstThings.lean",
-  "source_sha256": "70e6f87850d8b409bcd4eba62c66cd60ec3126d56ed60e87858d4d09d9ba8b48",
+  "source_sha256": "15fd66e016d6dd1bbe145228ee35ec28717fd7ba70b7a2962be3148647833603",
   "direct_imports": {
     "research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
   },
@@ -17,7 +17,7 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 8,
+  "theorems_checked": 9,
   "allowed_axioms": [
     "Quot.sound"
   ],
@@ -35,6 +35,7 @@
     "WitnessedDifference.FirstThings.interpreted_seed_has_unique_orbit": [
       "Quot.sound"
     ],
-    "WitnessedDifference.FirstThings.other_text_has_no_denotation": []
+    "WitnessedDifference.FirstThings.other_text_has_no_denotation": [],
+    "WitnessedDifference.FirstThings.literal_does_not_denote_on_bool": []
   }
 }

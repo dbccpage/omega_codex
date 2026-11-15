@@ -4211,7 +4211,7 @@
       "module": "WitnessedDifference.FirstThings",
       "source": "lean4/WitnessedDifference/FirstThings.lean",
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json",
-      "theorems_checked": 8,
+      "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound"
       ]
@@ -42073,7 +42073,8 @@
           "WitnessedDifference.FirstThings.inscription_underdetermines_floor",
           "WitnessedDifference.FirstThings.interpreted_pair_seed_has_unique_occurrence",
           "WitnessedDifference.FirstThings.interpreted_seed_has_unique_orbit",
-          "WitnessedDifference.FirstThings.other_text_has_no_denotation"
+          "WitnessedDifference.FirstThings.other_text_has_no_denotation",
+          "WitnessedDifference.FirstThings.literal_does_not_denote_on_bool"
         ],
         "rust_checks": [],
         "rust_modules": [
