@@ -1,0 +1,24 @@
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:69:4: error: `simp` made no progress
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    PrefixEndpointAdmissibility.decEndpointBounded 1 (x :: xs)
+  has type
+    Decidable (PrefixEndpointAdmissibility.EndpointBounded 1 (x :: xs))
+  but is expected to have type
+    Decidable (qabs (PrefixEndpointAdmissibility.endpoint (x :: xs) - x) ≤ 1)
+  in the application
+    @decide (qabs (PrefixEndpointAdmissibility.endpoint (x :: xs) - x) ≤ 1)
+      (PrefixEndpointAdmissibility.decEndpointBounded 1 (x :: xs))
+'LggrHistoryRecovery.recover_telescoping' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_two_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_three_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_local_not_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_implies_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_stream_collision' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_collision' does not depend on any axioms
+'LggrHistoryRecovery.recover_signed_separation' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_breach_persistence' depends on axioms: [propext, Quot.sound]

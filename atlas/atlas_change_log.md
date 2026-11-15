@@ -530,3 +530,7 @@ Added DER-9131 with the complete declared API inventory, typed Rust port, unchan
 ## LGGR finite rational minimax recovery
 
 [DER-219](atlas_claim_ledger.md#der-219) gains the [LGGR C21/C22/C37 transport](../dag/derivations/09_information/lggr_minimax_recovery/README.md): constructive common denominators, rational finite-fiber minimax, integer ceiling and exact source bridges. It reuses canonical extrema and integer kernels, with two dependency edges from DER-9124/DER-9125 and no new nodes. Native Lean/Rust replay and source bindings accompany the package. DER-115 supplies the previously merged C14 half of O02. This is pending remote integration; no LGGR deletion or whole-publication retirement is authorized.
+
+## 2026-11-15 · LGGR C06-C10 correspondence
+
+Attached [source recovery and executable evidence](../dag/derivations/08_succession/lggr_history_recovery/README.md) to existing DER-208, without new nodes or edges. Preserved source/fixtures and earlier receipts remain unchanged. The full-prefix and post-step monitor semantics are explicitly distinguished for negative budgets.

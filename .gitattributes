@@ -230,3 +230,7 @@ dag/derivations/09_information/lggr_proposal_recovery/execution/*.txt -text whit
 
 # Preserve finite decoder execution logs.
 dag/derivations/09_information/lggr_finite_decoder_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
+
+dag/derivations/08_succession/lggr_history_recovery/source/** -text -whitespace
+
+dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -whitespace

@@ -151,3 +151,7 @@ existence of a potential. The content planned for a separate `HistoryAudit` modu
 ## §7. Discrepancies
 
 None found between the DAG statement and the Lean source for the statements read.
+
+## 2026-11-15 source correspondence addendum
+
+The historical inventory above described an earlier snapshot. The current DAG already contains the canonical Rust prefix_endpoint module. [C06-C10 source recovery](lggr_history_recovery/README.md) adds exact published-source bridges, a guarded canonical runtime adapter and native replay. The original receipt is unchanged. This addendum supersedes the earlier no-Rust inventory for these claims without changing its historical record.

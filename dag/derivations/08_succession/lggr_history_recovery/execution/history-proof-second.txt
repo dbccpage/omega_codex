@@ -1,0 +1,33 @@
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:65:14: error: unsolved goals
+case cons
+x : Int
+xs : List Int
+⊢ decide (qabs (PrefixEndpointAdmissibility.endpoint (x :: xs) - x) ≤ 1) =
+    decide (qabs (PrefixEndpointAdmissibility.endpoint (x :: xs) - x) ≤ 1)
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:83:37: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  x = x3 ∨ x ∈ []
+
+case mp.inr.inr.inr
+B x0 x1 x2 x3 : Int
+h : qabs (x1 - x0) ≤ B ∧ qabs (x2 - x0) ≤ B ∧ qabs (x3 - x0) ≤ B
+x : Int
+h✝ : x = x3 ∨ x ∈ []
+⊢ qabs (x - x0) ≤ B
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:82:29: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LggrHistoryRecovery.recover_telescoping' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_two_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_three_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_local_not_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_implies_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_prefix_strict' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrHistoryRecovery.recover_stream_collision' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_collision' does not depend on any axioms
+'LggrHistoryRecovery.recover_signed_separation' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_breach_persistence' depends on axioms: [propext, Quot.sound]

@@ -2471,3 +2471,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR finite-table decoding through DER-11
 
 [The C02 recovery](../dag/derivations/09_information/lggr_finite_decoder_recovery/README.md) applies Omega's existing constructive decoder to Option-valued answers, giving exact occupied-image support and an exclusive collision alternative without assuming an inhabited output type. Two axiom-free statements and 27,993 actual Lean/source-Rust/target-Rust table comparisons are recorded. No new derivation node is added; this evidence is scoped to C02, not every DER-11 obligation.
+
+## LGGR history recovery through DER-208
+
+[Claim-by-claim correspondence](../dag/derivations/08_succession/lggr_history_recovery/README.md) recovers C06-C10 with eleven Lean bridges using the existing history derivation. Native Lean and preserved-source Rust comparison covers the original three JSON fixtures, prefix persistence, signed/unsigned reports and the negative-budget baseline distinction. The guarded i64 adapter refuses overflow. No new DAG nodes or edges are introduced; full audit interfaces and LGGR retirement remain separate.

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T13:31:06.814721+00:00",
+  "generated_at": "2026-11-15T13:42:58.453934+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 147,
+    "existing_tests_with_sufficient_execution_evidence": 148,
     "existing_tests_with_insufficient_execution_evidence": 156
   },
   "nodes": {
@@ -1414,7 +1414,6 @@
       "key_adversarial_vulnerabilities": [
         "Formal limitation: Verified across 7 Lean theorems in RetentionAndRefusal.lean. Establishes choice-free report factorization through canonical quotient projections. Vulnerability:...",
         "Prose vs code gap: Prose presents choice-free factorization as an elimination of arbitrary observer discretion. Lean formalization implements this via Quotient.lift under demonstr...",
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -28902,7 +28901,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
-          "code/rust/tests/spine/succession.rs"
+          "code/rust/tests/spine/succession.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -28957,6 +28957,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

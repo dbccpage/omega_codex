@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10204,
     "lean_formalized_total_modules": 382,
-    "unique_rust_checks": 319,
+    "unique_rust_checks": 320,
     "nodes_with_rust_checks_count": 499,
     "rust_verified": true,
-    "rust_files_present": 819,
+    "rust_files_present": 821,
     "rust_mechanized_nodes_count": 253
   },
   "perfected_nodes": [
@@ -46724,11 +46724,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
-            "code/rust/tests/spine/succession.rs"
+            "code/rust/tests/spine/succession.rs",
+            "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -46754,6 +46755,21 @@
               "skipped": 0,
               "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+              "commit": "982d18032a3ac21759ccb52613a3644810f9b94e",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_history_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
             }
           ],
           "ungated_checks": [
@@ -46763,17 +46779,26 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/succession/prefix_endpoint.rs"
+              "code/rust/src/spine/succession/prefix_endpoint.rs",
+              "code/rust/src/spine/succession/lggr_history.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 11,
           "doc_files": [
             "docs/research_map.md",
             "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
-            "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md"
+            "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
+            "dag/derivations/08_succession/lggr_history_recovery/README.md",
+            "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
+            "dag/derivations/08_succession/lggr_history_recovery/source_custody.json",
+            "dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean",
+            "dag/derivations/08_succession/lggr_history_recovery/Statements.lean",
+            "dag/derivations/08_succession/lggr_history_recovery/Oracle.lean",
+            "dag/derivations/08_succession/lggr_history_recovery/inputs.json",
+            "dag/derivations/08_succession/lggr_history_recovery/execution/summary.json"
           ],
           "research_map_refs": [
             "RT-07"

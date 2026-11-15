@@ -1,0 +1,17 @@
+{
+  "valid": true,
+  "schema_version": "1.0.0",
+  "total_nodes": 603,
+  "bucket_counts": {
+    "DERIVED": 510,
+    "OWED": 83,
+    "IMAGINED": 10
+  },
+  "total_edges": 1929,
+  "requires_admission_edges": 741,
+  "lean_modules_verified": 382,
+  "total_lean_theorems": 10204,
+  "rust_checks_executed": 0,
+  "rust_checks_with_skipped_tests": {},
+  "rust_checks_executed_without_skips": 0
+}

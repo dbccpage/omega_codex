@@ -1,0 +1,17 @@
+dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean:65:14: error: unsolved goals
+case cons
+x : Int
+xs : List Int
+⊢ qabs (PrefixEndpointAdmissibility.endpoint (x :: xs) - x) ≤ 1 ↔
+    decide (qabs (PrefixEndpointAdmissibility.endpoint (x :: xs) - x) ≤ 1) = true
+'LggrHistoryRecovery.recover_telescoping' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_two_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_three_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_local_not_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_implies_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_stream_collision' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_collision' does not depend on any axioms
+'LggrHistoryRecovery.recover_signed_separation' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_breach_persistence' depends on axioms: [propext, Quot.sound]

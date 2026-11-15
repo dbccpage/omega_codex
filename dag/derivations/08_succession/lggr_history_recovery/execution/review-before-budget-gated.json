@@ -1,0 +1,40 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+  "nodes": [
+    "DER-208"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g05/Cargo.toml",
+    "--test",
+    "test_lggr_history_recovery",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "d4786a6240bdac491ee47471dc55979155c37e4c",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-15T13:14:35+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs": "c3c8bdab9d7743c35aee442fa01729ddf32b13618cbc80ed7b9fc41aa4c099d1",
+    "dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json": "5aead55f5c97f5d53af149bc0c7158ad95665f3a063d175be0da0bc00b3f9d1e",
+    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

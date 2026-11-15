@@ -1,0 +1,45 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 2.10s
+     Running tests\test_lggr_history_recovery.rs (code\rust\target\debug\deps\test_lggr_history_recovery-af1e19abd9eaccc8.exe)
+
+running 2 tests
+test native_history_proofs_oracle_and_mutants ... 
+
+'LggrHistoryRecovery.recover_telescoping' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_two_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_three_step' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_local_not_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_implies_endpoint' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_prefix_strict' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_stream_collision' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_tuple_collision' does not depend on any axioms
+'LggrHistoryRecovery.recover_signed_separation' depends on axioms: [propext, Quot.sound]
+'LggrHistoryRecovery.recover_breach_persistence' depends on axioms: [propext, Quot.sound]
+
+HISTORY_CASES 23436 EXTENSION_CHECKS 117180
+HISTORY_VERIFIED 23436
+
+REJECTED wrong_telescope_sign
+REJECTED local_implies_endpoint
+REJECTED endpoint_implies_prefix
+REJECTED endpoint_breach_persists
+REJECTED corrupt_prefix_verdict
+SCRATCH C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_history_recovery\19532-1794747697813134000
+ok
+test source_runtime_fixtures_and_boundaries ... HISTORY_CASES 23436 EXTENSION_CHECKS 117180
+ORIGINAL_FIXTURES 3 OVERFLOW_REFUSALS 5 NEGATIVE_BASELINE_BOUNDARY verified
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 34.38s
+
