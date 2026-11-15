@@ -132,6 +132,36 @@ const PACKAGE_MUTATIONS: &[Mutation] = &[
         "theorem tm0_no_const_budget_decides_allTrue :\n    ¬ ∃ (p : cleanTm0CostModel.Prog) (C : Nat),\n      Decides cleanTm0CostModel p allTrue ∧\n        ∀ x : List Bool, cleanTm0CostModel.steps p x ≤ C := by\n",
         "theorem tm0_no_const_budget_decides_allTrue :\n    ∃ (p : cleanTm0CostModel.Prog) (C : Nat),\n      Decides cleanTm0CostModel p allTrue ∧\n        ∀ x : List Bool, cleanTm0CostModel.steps p x ≤ C := by\n",
     ),
+    (
+        "W9_clean_tm0_claims_decides_allTrue",
+        "theorem cleanTM0_cannot_decide_allTrue :\n    ¬ ∃ p : CleanTM0, Decides cleanTm0CostModel p allTrue := by\n",
+        "theorem cleanTM0_cannot_decide_allTrue :\n    ∃ p : CleanTM0, Decides cleanTm0CostModel p allTrue := by\n",
+    ),
+    (
+        "W10_blank_clean_const_budget_negation_dropped",
+        "theorem blankCleanTm0_no_const_budget_decides_allTrue :\n    ¬ ∃ (p : blankCleanTm0CostModel.Prog) (C : Nat),\n      Decides blankCleanTm0CostModel p allTrue ∧\n        ∀ x : List Bool, blankCleanTm0CostModel.steps p x ≤ C := by\n",
+        "theorem blankCleanTm0_no_const_budget_decides_allTrue :\n    ∃ (p : blankCleanTm0CostModel.Prog) (C : Nat),\n      Decides blankCleanTm0CostModel p allTrue ∧\n        ∀ x : List Bool, blankCleanTm0CostModel.steps p x ≤ C := by\n",
+    ),
+    (
+        "W11_allTrue_blank_steps_wrong_coeff",
+        "theorem allTrueBlankCleanTM0_steps (b : Bool) (bs : List Bool) :\n    blankCleanTm0CostModel.steps allTrueBlankCleanTM0 (b :: bs) = 4 * (b :: bs).length := by\n",
+        "theorem allTrueBlankCleanTM0_steps (b : Bool) (bs : List Bool) :\n    blankCleanTm0CostModel.steps allTrueBlankCleanTM0 (b :: bs) = 3 * (b :: bs).length := by\n",
+    ),
+    (
+        "W12_step_only_simulation_negation_dropped",
+        "theorem no_stepOnlySimulation_fnModel_to_blankCleanTm0 :\n    ¬ Nonempty (StepOnlySimulation fnModel blankCleanTm0CostModel) := by\n",
+        "theorem no_stepOnlySimulation_fnModel_to_blankCleanTm0 :\n    Nonempty (StepOnlySimulation fnModel blankCleanTm0CostModel) := by\n",
+    ),
+    (
+        "W13_batched_within_class_drops_hsim",
+        "theorem batchedWithinClass_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State) (observe : State → Readout)\n    (hsim : ∀ (c : Context) (s : State),\n      BehavioralEq action observe (action' c s) (action c s))\n    (x y : State) :\n",
+        "theorem batchedWithinClass_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State) (observe : State → Readout)\n    (x y : State) :\n",
+    ),
+    (
+        "W14_batched_outside_cone_drops_hy",
+        "theorem batchedOutsideCone_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State) (observe : State → Readout)\n    (Edited : State → Prop)\n    (hagree : ∀ (c : Context) (s : State), ¬ Edited s → action' c s = action c s)\n    (x y : State)\n    (hx : ¬ ReachesEdited action Edited x) (hy : ¬ ReachesEdited action Edited y) :\n",
+        "theorem batchedOutsideCone_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State) (observe : State → Readout)\n    (Edited : State → Prop)\n    (hagree : ∀ (c : Context) (s : State), ¬ Edited s → action' c s = action c s)\n    (x y : State)\n    (hx : ¬ ReachesEdited action Edited x) :\n",
+    ),
 ];
 
 #[test]
@@ -141,10 +171,10 @@ fn wave1_wave2_mutation_anchors() {
     assert!(PACKAGE_HARNESS.prebuild.is_none());
     assert_eq!(FERMAT_MUTATIONS.len(), 3);
     assert_eq!(REPAIR_MUTATIONS.len(), 5);
-    assert_eq!(PACKAGE_MUTATIONS.len(), 8);
+    assert_eq!(PACKAGE_MUTATIONS.len(), 14);
     assert_eq!(
         FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len(),
-        16
+        22
     );
 
     FERMAT_HARNESS.assert_table_well_formed(FERMAT_MUTATIONS);
