@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Actor/report experiment
+
+DER-9134 traces the constant report, priced inspection, and separate dispatch permission through the claim ledger, Lean proofs, and executed Rust comparison. [Claim](atlas_claim_ledger.md#der-9134).
+
 ## PFP outer Rust custody checkpoint
 
 Recorded all 42 retained paths, the missing outer workspace member manifests, and the Rust source bindings for the 16 JSON fixtures. [Review and evidence](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-outer-rust-tree-and-active-consumers)

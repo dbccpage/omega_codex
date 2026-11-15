@@ -1,0 +1,64 @@
+{
+  "dispatch_cases": [
+    {
+      "dispatched_reroute": null,
+      "observation_cost": 3,
+      "recommended_reroute": false,
+      "supplied_permission": null,
+      "world_requires_reroute": false
+    },
+    {
+      "dispatched_reroute": null,
+      "observation_cost": 3,
+      "recommended_reroute": false,
+      "supplied_permission": false,
+      "world_requires_reroute": false
+    },
+    {
+      "dispatched_reroute": false,
+      "observation_cost": 3,
+      "recommended_reroute": false,
+      "supplied_permission": true,
+      "world_requires_reroute": false
+    },
+    {
+      "dispatched_reroute": null,
+      "observation_cost": 3,
+      "recommended_reroute": true,
+      "supplied_permission": null,
+      "world_requires_reroute": true
+    },
+    {
+      "dispatched_reroute": null,
+      "observation_cost": 3,
+      "recommended_reroute": true,
+      "supplied_permission": false,
+      "world_requires_reroute": true
+    },
+    {
+      "dispatched_reroute": true,
+      "observation_cost": 3,
+      "recommended_reroute": true,
+      "supplied_permission": true,
+      "world_requires_reroute": true
+    }
+  ],
+  "maximum_observation_depth": 3,
+  "prices": {
+    "inspect_route": 3,
+    "repeat_report": 1
+  },
+  "report_only": {
+    "correct_plans": 0,
+    "plans": 8
+  },
+  "schema": "omega-codex.actor-report/1",
+  "with_inspection": {
+    "correct_plans": 1386,
+    "minimum_cost_plans": 1,
+    "minimum_worst_case_cost": 3,
+    "plans": 5552,
+    "selected_plan": "inspect once, keep on false, reroute on true",
+    "world_evaluations": 11104
+  }
+}
