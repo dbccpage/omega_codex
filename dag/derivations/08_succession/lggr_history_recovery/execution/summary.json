@@ -1,6 +1,6 @@
 {
   "schema": "omega.lggr_history_validation/1",
-  "base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "base": "cfa01d7dba15c1ceaa7de72548e015a23eb217d9",
   "native_tests": 2,
   "skipped": 0,
   "axiom_audits": 11,
@@ -14,7 +14,8 @@
     "proof_mutants_rejected": 4,
     "corrupt_oracle_outputs_rejected": 1,
     "comparison_sha256": "66e1b1e8ed7955d2d5a157909a78ec52bb5722c1d578026f498a964d0c00efe9",
-    "retained_corpus": "Generated deterministically by comparison_table in the bound Rust test; exact hash above, no second checked-in corpus copy."
+    "retained_corpus": "Generated deterministically by comparison_table in the bound Rust test; exact hash above, no second checked-in corpus copy.",
+    "independent_budget_pairs": 2
   },
   "review": {
     "new_nodes": 0,
@@ -30,15 +31,125 @@
     "baseline_boundary": "Full-history predicate includes baseline, post-step monitor does not. Require budget >= 0 for their agreement.",
     "repairs": [
       "Fixed source/canonical Decidable instance transport before unfolding propositions.",
-      "Repaired the native oracle reserved identifier; retained the failed run."
+      "Repaired the native oracle reserved identifier; retained the failed run.",
+      "Added unequal step/total budget checks after review; recorded a fresh native receipt on the committed repair.",
+      "Windows refused to replace the running audit executable during a concurrent workspace build. Preserved the failed build log; serialized the final generator and build checks.",
+      "Current main added DER-9134/9135 without updating three fixed census regressions. Updated the verified node/edge/module/check/file counts while retaining all assertions.",
+      "The census edit also matched the DER-808 identifier; restored it, retained the failed regression log, and reran the exact-membership test."
     ],
-    "blocking_findings": []
+    "blocking_findings": [],
+    "main_integration": "Integrated df7e335d and cfa01d7d from current main. Native receipt remains bound to 982d1803; all 24 bound inputs and the test remain unchanged after the second main integration. Current-main workspace and catalog checks are recorded separately.",
+    "no_blocking_findings": true,
+    "current_graph": {
+      "nodes": 603,
+      "edges": 1929,
+      "lean_modules": 382,
+      "lean_theorems": 10204
+    }
   },
-  "checks": [],
-  "native_outputs": [],
+  "checks": [
+    {
+      "name": "workspace",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/workspace.txt",
+      "sha256": "0931b7817dc142098b6740253b3acb781a54ea889c4872fe0366af56f3b0bbfd",
+      "result": "PASS"
+    },
+    {
+      "name": "dag",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/dag.txt",
+      "sha256": "65fd2fd61cb1574285ab74e038f9a177508ec3f96315063f26b01f4c22c5c72c",
+      "result": "PASS"
+    },
+    {
+      "name": "atlas",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/atlas.txt",
+      "sha256": "ca6a4ca3bb263e741545a62ef0b80a85616f891135fba438567d352ee5ba4a53",
+      "result": "PASS"
+    },
+    {
+      "name": "gated",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/gated.txt",
+      "sha256": "ba945418d4630b990125798971ec6f25acdfa7f1619044220ee10263310cd9fa",
+      "result": "PASS"
+    },
+    {
+      "name": "audit",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/audit.txt",
+      "sha256": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+      "result": "PASS"
+    },
+    {
+      "name": "catalog",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/catalog.txt",
+      "sha256": "8f314805c710ebd1d8cd63aeb3bebde5c1af673d944935bc30ddc041f9dfc805",
+      "result": "PASS"
+    },
+    {
+      "name": "regressions",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/regressions.txt",
+      "sha256": "9e680dfe95bf1b3d74bae68852c5c66a0f7eff98d4441b9f4dfe1af4764edfcc",
+      "result": "PASS"
+    },
+    {
+      "name": "fisher",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/fisher.txt",
+      "sha256": "573b5e649b02d6a968e109bc34c6ee0e6df287e40d10e53494e9d1b60532d9ed",
+      "result": "PASS"
+    },
+    {
+      "name": "existing-runtime",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/existing-runtime.txt",
+      "sha256": "efc62bbab187172ce327171ce26c26450731d8a83580f1f729f8a864e2cd2bef",
+      "result": "PASS"
+    }
+  ],
+  "native_outputs": [
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-HistoryRecovery.txt",
+      "sha256": "c9769a5e2ca79207a6ff7904a977c8537594d284b8c94c82de1d3986a0db4d63"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-statements.txt",
+      "sha256": "40bab53a90e19631a7c9f73d835e4320bad83b504c09605a2f88f8a0a64f1efa"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-oracle.txt",
+      "sha256": "9bc563c71e27f4cccde8339f03bae19c6ead0719cf18a0424df37a8bd698bf79"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-wrong_telescope_sign.txt",
+      "sha256": "8d38d679ee412568495679970813199502354fba6c42a74fdbb7ad924e2c9d9f"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-local_implies_endpoint.txt",
+      "sha256": "21ebed6ce72dfb9b15f6e7d1681845b7f688c367a69f06b9ef493623f942aa77"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-endpoint_implies_prefix.txt",
+      "sha256": "ed8d0f40e52f3f3e8163b01faf4fc49c885060ca0dfd39f2594e81fc1fc40899"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-endpoint_breach_persists.txt",
+      "sha256": "91ba3ea1d2cf21f1819e76773263274265977f1bd4562b6fdacf73ebb60db486"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-corrupt.txt",
+      "sha256": "0606f8aae91c34b836d265a928bf056adfcf6efaa1b6c7040207034dedac1626"
+    }
+  ],
   "limits": [
     "Scoped Lean build and actual source/proof compilation, not full default Lake build.",
     "No full workspace test suite or hosted CI claim.",
     "No PR #202 merge, LGGR deletion or publication/API retirement."
-  ]
+  ],
+  "initial_base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "native_test_commit": "982d18032a3ac21759ccb52613a3644810f9b94e",
+  "regressions": [
+    23,
+    13,
+    6
+  ],
+  "existing_runtime_tests": 5,
+  "existing_runtime_scope": "Run at the df7e335d integration, before the unrelated second main batch; canonical prefix_endpoint.rs and all 24 recovery inputs are unchanged through current main.",
+  "integration_head": "7f2392a7e5fe9f5a369b2ff0b03eb732127c1bf6"
 }

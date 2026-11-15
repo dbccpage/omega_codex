@@ -1,0 +1,22 @@
+LggrHistoryRecovery.recover_telescoping (x : Int) (xs : List Int) :
+  LggrVIII.sumInt (LggrVIII.stepDiffs x xs) = LggrVIII.endpointState x xs - x
+LggrHistoryRecovery.recover_two_step (x0 x1 x2 : Int) : x1 - x0 + (x2 - x1) = x2 - x0
+LggrHistoryRecovery.recover_three_step (x0 x1 x2 x3 : Int) : x1 - x0 + (x2 - x1) + (x3 - x2) = x3 - x0
+LggrHistoryRecovery.recover_local_not_endpoint : LggrVII.LocalStepsBounded 1 0 1 2 ∧ ¬LggrVII.EndpointBounded 1 0 2
+LggrHistoryRecovery.recover_prefix_implies_endpoint (B : Int) (H : List Int) (h : LggrVIII.PrefixBounded B H) :
+  LggrVIII.EndpointBounded B H
+LggrHistoryRecovery.recover_prefix_strict :
+  (∀ (B : Int) (H : List Int), LggrVIII.PrefixBounded B H → LggrVIII.EndpointBounded B H) ∧
+    LggrVIII.EndpointBounded 1 [0, 1, 2, 1] ∧ ¬LggrVIII.PrefixBounded 1 [0, 1, 2, 1]
+LggrHistoryRecovery.recover_tuple_prefix_strict :
+  (∀ (B x0 x1 x2 x3 : Int), LggrVII.EveryPrefixBounded3 B x0 x1 x2 x3 → LggrVII.EndpointBounded B x0 x3) ∧
+    LggrVII.EndpointBounded 1 0 1 ∧ ¬LggrVII.EveryPrefixBounded3 1 0 1 2 1
+LggrHistoryRecovery.recover_stream_collision :
+  LggrVIII.IsCollision LggrVIII.unsignedHistoryReport LggrVIII.endpointHistoryQuery [0, 1, 0] [0, 1, 2]
+LggrHistoryRecovery.recover_tuple_collision :
+  LggrVII.IsCollision LggrVII.unsignedTwoStepReport LggrVII.endpointQueryBool (0, 1, 0) (0, 1, 2)
+LggrHistoryRecovery.recover_signed_separation :
+  WitnessedDifference.PrefixEndpointAdmissibility.signedReport [0, 1, 0] ≠
+    WitnessedDifference.PrefixEndpointAdmissibility.signedReport [0, 1, 2]
+LggrHistoryRecovery.recover_breach_persistence (B : Int) (H H' : List Int) (h : ¬LggrVIII.PrefixBounded B H) :
+  ¬LggrVIII.PrefixBounded B (H ++ H')

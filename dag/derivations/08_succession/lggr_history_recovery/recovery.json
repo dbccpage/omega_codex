@@ -1,7 +1,7 @@
 {
   "schema": "omega.lggr_history_recovery/1",
   "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
-  "omega_base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "omega_base": "cfa01d7dba15c1ceaa7de72548e015a23eb217d9",
   "canonical_node": "DER-208",
   "direct_proof_dependencies": [
     "DER-208",
@@ -9,7 +9,7 @@
   ],
   "new_derivation_nodes": 0,
   "new_dependency_edges": 0,
-  "status": "LOCAL_NATIVE_VERIFIED_INTEGRATION_PENDING",
+  "status": "REVIEWED_PR_CANDIDATE_NOT_MERGED",
   "retirement_eligible": false,
   "correspondence": [
     {
@@ -247,5 +247,15 @@
       "sha256": "a2218c15555ae6567e203469af6b8ff07bff5f224d492461cf74916d817bae7a",
       "git_blob": "b33af44ad26a8bd138e6336c44e9faf21fdb5712"
     }
-  ]
+  ],
+  "initial_base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "native_receipt": {
+    "path": "docs/gated_execution_receipts/test_lggr_history_recovery.json",
+    "commit": "982d18032a3ac21759ccb52613a3644810f9b94e",
+    "result": "PASS",
+    "tests_run": 2,
+    "skipped": 0,
+    "inputs": 24,
+    "audited_declarations": 11
+  }
 }

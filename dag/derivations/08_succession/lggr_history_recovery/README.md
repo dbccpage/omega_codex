@@ -76,7 +76,7 @@ overflow refusals and the negative-budget distinction. Without the environment
 flag the native test is skipped; that run is not native verification.
 
 [inputs.json](inputs.json) binds the proof/runtime source closure and fixtures;
-its digest is embedded in the Rust test. The gated receipt binds that test to a
-Git commit. [Execution evidence](execution/summary.json) distinguishes the final
+its digest is embedded in the Rust test. The [gated receipt](../../../../docs/gated_execution_receipts/test_lggr_history_recovery.json)
+binds that test to a Git commit. [Execution evidence](execution/summary.json) distinguishes the final
 native run, repository integration checks and preserved failed attempts. Earlier
 DER-208 and source receipts are unchanged. Hosted Actions are not used here.

@@ -1,0 +1,14 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+    Finished `test` profile [unoptimized] target(s) in 29.13s
+     Running unittests src\lib.rs (code\rust\target\debug\deps\omega_codex_kernels-856647455a54de8b.exe)
+
+running 5 tests
+test spine::succession::prefix_endpoint::tests::chord_drop_has_no_left_inverse_on_a_box ... ok
+test spine::succession::prefix_endpoint::tests::decided_fixtures ... ok
+test spine::succession::prefix_endpoint::tests::ramp_attains_the_step_bound ... ok
+test spine::succession::prefix_endpoint::tests::prefix_and_endpoint_laws_on_all_short_histories ... ok
+test spine::succession::prefix_endpoint::tests::signed_report_decides_the_endpoint_query_and_unsigned_does_not ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 478 filtered out; finished in 0.48s
+
