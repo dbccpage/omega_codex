@@ -1,0 +1,91 @@
+{
+  "schema": "omega_codex.f2_real_host_audit_validation/1",
+  "recorded_at": "2026-11-14T23:28:56.7162898Z",
+  "audit_base": "e544387c25cf564fef1b05a44a2f4941bca15b88",
+  "result": "PASS within the bounded audit scope; no compatible real host identified",
+  "provenance": "Fresh local checks by the implementation agent; no independent review asserted",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "checks": {
+    "full_lake_build": {
+      "exit_code": 0,
+      "jobs": 434
+    },
+    "compatibility_probe": {
+      "exit_code": 0,
+      "statements": 5,
+      "inhabited_carrier": "Q",
+      "output": "probe_output.txt",
+      "output_sha256": "1ecf32b413f80b621e2cba0737a7933dc67898c2ceaa3c2fba6cd46b671cf77e",
+      "axioms": {
+        "point_iff_increment": [
+          "propext"
+        ],
+        "max_iff_increment": [],
+        "native_product_rule": [
+          "propext",
+          "Quot.sound"
+        ],
+        "native_interior_condition": [
+          "propext",
+          "Quot.sound"
+        ],
+        "coordinateAdapter": [
+          "propext"
+        ]
+      }
+    },
+    "rejected_hosts": {
+      "exit_code": 0,
+      "expected_errors": 3,
+      "cases": [
+        "Field Float unavailable",
+        "Field Int unavailable",
+        "Real unknown in F2 import closure"
+      ]
+    },
+    "registered_receipts": {
+      "LocalCalculus": 0,
+      "ActivationScore": 0,
+      "mode": "--verify-receipt; no rewrite"
+    },
+    "rust_f2": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0,
+      "lean_mutations_enabled": true,
+      "definition_statement_mutants_rejected": 10,
+      "exact_comparison_rows": 48,
+      "corrupted_tables_rejected": 16,
+      "output": "rust_f2_output.txt",
+      "output_sha256": "d74da8ffcd9903b1f521c68c7feff07d3658dbcfca9aa496a0fccf6a91098e26"
+    },
+    "dag": {
+      "exit_code": 0,
+      "valid": true,
+      "nodes": 580,
+      "registered_modules": 372,
+      "registered_theorems": 10048,
+      "rust_checks_executed_by_validator": 0
+    },
+    "atlas": {
+      "exit_code": 0,
+      "matched_nodes": 580
+    }
+  },
+  "unchanged": "Registered Lean modules, Rust sources, Lake roots/dependencies, DAG registration, archive and historical receipts",
+  "not_run": [
+    "Full Rust workspace build/test sweep: no Rust source or manifest changes; existing targeted F2 suite and validator/Atlas executables ran",
+    "S1-S4 and firmware gates: none of their watched paths changed",
+    "External Mathlib or legacy-project builds; native real topology/derivative compatibility; real-number construction"
+  ],
+  "development_notes": [
+    "An initial coordinate proof using grind introduced Classical.choice. Replaced it with explicit group identities; final axiom reports above pass the existing policy.",
+    "Corrected expected-error formatting for the unknown Real identifier; final guarded negative fixture exits zero."
+  ],
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "next_slice_started": false,
+  "integrated_main": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+  "integration_checks": "Main added the OWE-200 choice-separation record. All bound F2 source/fixture files unchanged; DAG and Atlas checks rerun and passed on the integrated tree. The DAG input hash records this integrated version; all other inputs match the initial audit base."
+}

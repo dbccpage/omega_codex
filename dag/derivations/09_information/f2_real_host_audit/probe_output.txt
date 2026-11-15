@@ -1,0 +1,5 @@
+'F2RealHostAudit.point_iff_increment' depends on axioms: [propext]
+'F2RealHostAudit.max_iff_increment' does not depend on any axioms
+'F2RealHostAudit.native_product_rule' depends on axioms: [propext, Quot.sound]
+'F2RealHostAudit.native_interior_condition' depends on axioms: [propext, Quot.sound]
+'F2RealHostAudit.coordinateAdapter' depends on axioms: [propext]
