@@ -16,6 +16,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [final Lean candidate dispositions](../architecture_foundations_review_2026-11-13.md#final-lean-candidate-dispositions) record the conclusions and evidence for the last 33 groups. All 86 groups in the pinned index now have dispositions, including all 53 groups from the audit goal. [Receipt](../evidence/lean_binder_correspondence/structural_candidates_receipt.json)
+
 [ran] The [graph and face correspondence audit](../architecture_foundations_review_2026-11-13.md#graph-predicates-and-oriented-face-restriction) checks three further groups and gives source dispositions for the indexed graph fixture files. Its receipt records the scope of the Lean replay and Rust checks. [Receipt](../evidence/lean_binder_correspondence/graph_cochain_receipt.json)
 
 [ran] The [core Lean proposition audit](../architecture_foundations_review_2026-11-13.md#core-propositions-across-lean-candidate-groups) checks 55 declarations across 17 further groups, with exact derivation references and Rust test results. The indexed remainder is 36 groups. [Receipt](../evidence/lean_binder_correspondence/core_propositions_receipt.json)
