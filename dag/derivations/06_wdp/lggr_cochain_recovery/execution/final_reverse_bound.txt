@@ -1,0 +1,25 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\reverse_bound.lean:114:2: error: Type mismatch
+  lb
+has type
+  w j * mag (hol k c) ≤ cost k w c u
+but is expected to have type
+  cost k w c u ≤ w j * mag (hol k c)
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\reverse_bound.lean:169:44: error: Type mismatch
+  bound u
+has type
+  cost k w (along forward c) u ≤ w j * mag (hol k (along forward c))
+but is expected to have type
+  w j * mag (hol k (along forward c)) ≤ cost k w (along forward c) u
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\reverse_bound.lean:186:54: error: Application type mismatch: The argument
+  mag_pos h
+has type
+  0 < mag (hol k c)
+but is expected to have type
+  mag (hol k c) < 0
+in the application
+  not_lt_of_le bound (mag_pos h)
+'LggrRationalCycle.rational_lower_bound' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.rational_attained' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.oriented_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.nonzero_circulation_obstructs' depends on axioms: [propext, sorryAx, Quot.sound]

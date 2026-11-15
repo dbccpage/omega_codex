@@ -1,0 +1,21 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_transport_recovery\4608-1794751671208339300\remove_backward_square.lean:25:23: error: Application type mismatch: The argument
+  square
+has type
+  True
+but is expected to have type
+  ∀ (r : C0_T), G1 (Dt r) = Ds (G0 r)
+in the application
+  CochainTransport.retraction_reflects_repair (fun x b => b) (fun x b => b) Ds Dt F1 G0 G1 (fun x x_1 => rfl) square
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_transport_recovery\4608-1794751671208339300\remove_backward_square.lean:50:43: error: Application type mismatch: The argument
+  square
+has type
+  ∀ (y : γ), G1 (Dt y) = Ds (G0 y)
+but is expected to have type
+  True
+in the application
+  recover_retraction Ds Dt F1 G0 G1 square
+'LggrTransportRecovery.recover_retraction' depends on axioms: [sorryAx]
+'LggrTransportRecovery.recover_noninjective' depends on axioms: [propext]
+'LggrTransportRecovery.recover_streaming' depends on axioms: [sorryAx]
+'LggrTransportRecovery.recover_exactness_collision' depends on axioms: [propext, Quot.sound]
+'LggrTransportRecovery.noninjective_can_reflect' depends on axioms: [propext]

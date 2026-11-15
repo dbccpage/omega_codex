@@ -1,0 +1,30 @@
+dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean:21:4: error: Type mismatch: After simplification, term
+  cert
+ has type
+  1 ≤
+    (if 1 - (x1 - x0) < 0 then -(1 - (x1 - x0)) else 1 - (x1 - x0)) +
+      ((if 1 - (x2 - x1) < 0 then -(1 - (x2 - x1)) else 1 - (x2 - x1)) +
+        if 1 - (x2 - x0) < 0 then -(1 - (x2 - x0)) else 1 - (x2 - x0))
+but is expected to have type
+  1 ≤
+    (if x1 - x0 ≤ 1 then 1 - (x1 - x0) else -(1 - (x1 - x0))) +
+      ((if x2 - x1 ≤ 1 then 1 - (x2 - x1) else -(1 - (x2 - x1))) +
+        if x2 - x0 ≤ 1 then 1 - (x2 - x0) else -(1 - (x2 - x0)))
+dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean:44:6: error: Type mismatch: After simplification, term
+  lb
+ has type
+  (if h1 + (h2 + h3) < 0 then -(h1 + (h2 + h3)) else h1 + (h2 + h3)) ≤
+    (if h1 - (x1 - x0) < 0 then -(h1 - (x1 - x0)) else h1 - (x1 - x0)) +
+      ((if h2 - (x2 - x1) < 0 then -(h2 - (x2 - x1)) else h2 - (x2 - x1)) +
+        if h3 - (x0 - x2) < 0 then -(h3 - (x0 - x2)) else h3 - (x0 - x2))
+but is expected to have type
+  (if h1 + (h2 + h3) < 0 then -(h1 + (h2 + h3)) else h1 + (h2 + h3)) ≤
+    (if x1 - x0 ≤ h1 then h1 - (x1 - x0) else -(h1 - (x1 - x0))) +
+      ((if x2 - x1 ≤ h2 then h2 - (x2 - x1) else -(h2 - (x2 - x1))) +
+        if x0 - x2 ≤ h3 then h3 - (x0 - x2) else -(h3 - (x0 - x2)))
+'LggrCochainRecovery.recover_triangle_optimality' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrCochainRecovery.recover_filled_triangle' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_cycle_obstruction' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrCochainRecovery.recover_closed_nonexact' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_unfilled_triangle' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_open_chain' depends on axioms: [propext, Quot.sound]

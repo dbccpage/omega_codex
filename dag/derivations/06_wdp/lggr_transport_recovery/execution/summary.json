@@ -1,0 +1,125 @@
+{
+  "schema": "omega.lggr_transport_validation/1",
+  "base": "e0783debb165836e5783b1e567ae046e5075ca70",
+  "native_commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
+  "native_tests": 2,
+  "skipped": 0,
+  "axiom_audits": 5,
+  "corpus": {
+    "integer_transport": 1458,
+    "triangle": 125,
+    "native_lean_rows": 1583,
+    "rational_transport": 1458,
+    "rational_conjugations": 8,
+    "rational_rank_cases": 1560,
+    "rectangular_repair_witnesses": 7,
+    "original_json_fixtures": 2,
+    "shape_refusals": 24,
+    "isolated_law_refusals": 4,
+    "proof_mutants_rejected": 3,
+    "corrupt_oracle_outputs_rejected": 1,
+    "comparison_sha256": "a771a8109bdbbb800af3ca8219fb585bd7dffe785808bc3d6dc4007444c706e9",
+    "retained_corpus": "Generated deterministically by the bound test; hash above, no duplicate corpus."
+  },
+  "review": {
+    "new_nodes": 0,
+    "new_edges": 0,
+    "changed_nodes": [
+      "DER-38",
+      "DER-208"
+    ],
+    "source_custody_files": 7,
+    "bound_inputs": 24,
+    "canonical_lean_and_rust_unchanged": true,
+    "repairs": [
+      "Corrected stale DER-38 descriptions to actual module declarations.",
+      "Separated zero-projection JSON from the chord-drop claim.",
+      "Added a Lean countermodel to the overbroad noninjectivity interpretation.",
+      "Replaced a non-isolated scalar backward-square test with a rectangular counterexample satisfying the other laws.",
+      "Added independent source/canonical rank parity on 1560 rational matrices."
+    ],
+    "blocking_findings": [],
+    "no_blocking_findings": true,
+    "census": {
+      "nodes": 603,
+      "edges": 1931,
+      "canonical_lean_modules": 382,
+      "canonical_lean_theorems": 10204,
+      "unique_rust_checks": 321,
+      "rust_files": 822
+    },
+    "integration_tests": 51,
+    "native_test_unchanged_from_receipt": true,
+    "remaining_limits": [
+      "Machine-checked equivalence of Rust for all rational matrices",
+      "Lean derivation of rank criterion for a rational left inverse",
+      "Full LGGR JSON/CLI/runtime API replacement",
+      "All DER-38 theorems have a finite oracle"
+    ]
+  },
+  "checks": [
+    {
+      "name": "native_record",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/native_record.txt",
+      "result": "PASS",
+      "sha256": "0daceb18f9af8f74d99605df92885cf54215527ba97da73cf6a39038bee9f8ff"
+    },
+    {
+      "name": "workspace",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/workspace.txt",
+      "result": "PASS",
+      "sha256": "6bedc816e2d091ff32153c3605abcb0b6a93dea7045a46987b6c6b462e095b4c"
+    },
+    {
+      "name": "dag",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/dag.txt",
+      "result": "PASS",
+      "sha256": "f7e24e493d14dcaeffbe93e0b3ec02b381323708408525eae45ac33befdf494a"
+    },
+    {
+      "name": "atlas",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/atlas.txt",
+      "result": "PASS",
+      "sha256": "bfeae3ca0d39952f05d7b929389e2fa9465e16fb989e5e8d2e697bff1607f89f"
+    },
+    {
+      "name": "audit",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/audit.txt",
+      "result": "PASS",
+      "sha256": "4defc1c9e782ebf2bda6c847ee0633c75f90cbe28c5f1f531f8dc195c5becc32"
+    },
+    {
+      "name": "catalog",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/catalog.txt",
+      "result": "PASS",
+      "sha256": "b212d72fc07d80130bae98ab470a11973a25cbb5c72b8d0fd85f4ea9b2649305"
+    },
+    {
+      "name": "regressions",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/regressions.txt",
+      "result": "PASS",
+      "sha256": "210c2372853bcb784366402ee573709ed2a25f3b6b297a36c421c01440c09b7f"
+    },
+    {
+      "name": "fisher_compile",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/fisher_compile.txt",
+      "result": "PASS",
+      "sha256": "73267b2d7cb3931fd47ba70dba30589d117f11175d3ace1e3b4ba165490200a6"
+    }
+  ],
+  "scope": "Exact source statements plus finite executable evidence; no general Rust correctness theorem, full CLI migration, merge approval or retirement authorization.",
+  "receipt": {
+    "path": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
+    "commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
+    "tests_run": 2,
+    "skipped": 0,
+    "bound_test_sha256": "540a04cbcb972bcbb77a35c7379b573a129ea08b24b97f31b22f704cbe1e1fbe",
+    "input_manifest_sha256": "8e0c76df520ac770cb976b3d2ac8803663d4e887d4887b4f21c5bec43d84221f"
+  },
+  "hash_normalization": "UTF-8 LF for execution logs and non-source inputs; raw bytes for source custody.",
+  "not_run": [
+    "Full Lake build (no watched canonical Lean or Lake files changed)",
+    "Full Rust workspace test suite",
+    "Hosted CI (repository uses local gates)"
+  ]
+}

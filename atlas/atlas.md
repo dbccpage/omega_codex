@@ -1151,7 +1151,7 @@ The cancellation holds in every dimension. For lists of naturals as cells, with 
 
 When values are pushed along restriction maps, $d_1 d_0$ need not vanish. For Int-valued restriction maps that are additive, $d_1(d_0 s) = K s$ on a triple, where $K$ is the curvature of the restriction system, and $d_1 d_0$ vanishes everywhere exactly when $K$ does; one degree up, $\delta_2 \delta_1$ equals a commutator, derived from additivity with no cancellation hypothesis, and countermodels show additivity is needed [DER-120]. The node calls this an algebraic identity with no geometric reading. A legacy node records that curvature accumulated along a chain is monotone under extension, so a prefix that breaches a budget condemns the whole chain [TFQ-0614].
 
-Cochains pull back contravariantly along chain maps; the coboundary commutes with pullback under declared incidence compatibility; and the repair relation defined in the next section is transported across chain maps [DER-38, TFQ-0673] (`repair_transport`). Edge-sign changes of orientation intertwine with the coboundaries and preserve quotient $\ell_1$ residuals [TFQ-0543]. On any presentation with three levels and $d_1 d_0 = 0$, maps commuting with both coboundaries fix the top zero and preserve cocycles and coboundaries [DER-178].
+Maps preserving the declared operation and commuting with the coboundary carry repairs forward; a backward commuting map that is a left inverse reflects repairs [DER-38, TFQ-0673] (`repair_transport`, `retraction_reflects_repair`). Edge-sign changes of orientation intertwine with the coboundaries and preserve quotient $\ell_1$ residuals [TFQ-0543]. On any presentation with three levels and $d_1 d_0 = 0$, maps commuting with both coboundaries fix the top zero and preserve cocycles and coboundaries [DER-178].
 
 ### Locally green, globally red
 
@@ -1747,7 +1747,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-35 · Witnessed-Difference Relational Retention, Greatest Bisimulation Quotient, Descending Refinement Stabilization, and Reachability Acyclicity](atlas_claim_ledger.md#der-35) | DERIVED | Succession | Yes |
 | [DER-36 · Witnessed-Difference Structural Retention Packets, All-Word Tolerance Compatibility, Readout Descent, and Nontransitive Tolerance Countermodel](atlas_claim_ledger.md#der-36) | DERIVED | Succession | Yes |
 | [DER-37 · Witnessed-Difference Seed-25 Pair Transport across Identification/Projection and Paid Partial-Run Trace Equivalence](atlas_claim_ledger.md#der-37) | DERIVED | Presentation | Yes |
-| [DER-38 · Witnessed-Difference Contravariant Cochain Pullback, Coboundary Commutation, and Repair-Relation Transport](atlas_claim_ledger.md#der-38) | DERIVED | Obstruction geometry | Yes |
+| [DER-38 · Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes](atlas_claim_ledger.md#der-38) | DERIVED | Obstruction geometry | Yes |
 | [DER-39 · Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient](atlas_claim_ledger.md#der-39) | DERIVED | Presentation | Yes |
 | [DER-40 · Witnessed-Difference Relation-Coarsening Reflection: Congruence Completion Initiality and Reflecting-Unit Obstruction](atlas_claim_ledger.md#der-40) | DERIVED | Presentation | Yes |
 | [DER-41 · Witnessed-Difference Faithful Representation: Transported Soundness, Coverage-Relative Search Completeness, and Guarded Reentry Budget](atlas_claim_ledger.md#der-41) | DERIVED | Presentation | Yes |
@@ -2486,3 +2486,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR history recovery through DER-208
 
 [Claim-by-claim correspondence](../dag/derivations/08_succession/lggr_history_recovery/README.md) recovers C06-C10 with eleven Lean bridges using the existing history derivation. Native Lean and preserved-source Rust comparison covers the original three JSON fixtures, prefix persistence, signed/unsigned reports and the negative-budget baseline distinction. The guarded i64 adapter refuses overflow. No new DAG nodes or edges are introduced; full audit interfaces and LGGR retirement remain separate.
+
+## LGGR transport recovery
+
+The C19/C20 [recovery package](../dag/derivations/06_wdp/lggr_transport_recovery/README.md) links the exact source statements to DER-38 and DER-208 without new nodes. Generic collision rules out a left inverse; the chord-drop example additionally demonstrates loss of repairability information. A noninjective map can still reflect exactness when every cochain is exact. The original zero-projection JSON, faithful retraction, and chord-drop example are checked separately. [Executed evidence](../dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json).

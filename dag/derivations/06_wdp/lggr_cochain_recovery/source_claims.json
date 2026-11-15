@@ -1,0 +1,99 @@
+{
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "claims": [
+    {
+      "id": "LGGR-C15",
+      "layer": "3_linear_cochains",
+      "title": "Triangle l1 primal/dual optimality",
+      "statement": "For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1, 2) certify min_x ||h - D_0 x||_1 = 1.",
+      "status": "PROVED_LEAN",
+      "scope": "instance",
+      "sources": [
+        "examples/triangle_l1.json"
+      ],
+      "lean_theorems": [
+        "LggrVII.triangle_l1_primal_dual_optimality"
+      ],
+      "rust_tests": [
+        "c15_triangle_l1_optimality_example"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C14"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C16",
+      "layer": "3_linear_cochains",
+      "title": "Filled triangle: closure failure vs budget exactness",
+      "statement": "D_1 D_0 = 0; D_1 (1, 1, 1) = 1 != 0 (closure failure); (1, 1, 2) = D_0 (0, 1, 2) is exact.",
+      "status": "PROVED_LEAN",
+      "scope": "instance",
+      "sources": [
+        "examples/triangle_filled.json",
+        "examples/budget_exact_cochain.json"
+      ],
+      "lean_theorems": [
+        "LggrVII.filled_triangle_closure_vs_budget_exactness"
+      ],
+      "rust_tests": [
+        "c16_filled_triangle_closure_vs_exactness_examples",
+        "c16_triangle_budget_differences_exact"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C17",
+      "layer": "3_linear_cochains",
+      "title": "Cycle closure: nonzero circulation is an obstruction, certified by a cycle-flow dual",
+      "statement": "When a streamed edge closes a cycle with defect d = h_e - (x_v - x_u) != 0, the cochain is not exact; on the unfilled triangle (1, 1, 1) is closed but not exact (nonzero H^1). For one fundamental cycle the weighted-l1 repair distance is |d| times the minimum weight on the cycle.",
+      "status": "PROVED_LEAN",
+      "scope": "Lean: integer circulation instance (residual >= 1) and the 4-vertex complex; Rust: monitor instances incl. cookbook 03 (defect 3, distance 3)",
+      "sources": [
+        "lggr/streaming.py",
+        "cookbooks/03_cochain_cycle_repair.py",
+        "examples/triangle_unfilled.json"
+      ],
+      "lean_theorems": [
+        "LggrVIII.incremental_cycle_closure_obstruction",
+        "LggrVIII.streaming_closed_nonexact_cohomology"
+      ],
+      "rust_tests": [
+        "c17_incremental_cycle_closure_certificate",
+        "c17_unfilled_triangle_nonzero_h1_example"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C14"
+      ],
+      "archive_refs": [],
+      "notes": "The weighted min-weight formula is checked in Rust on instances; Lean covers the unit-weight residual bound."
+    },
+    {
+      "id": "LGGR-C18",
+      "layer": "3_linear_cochains",
+      "title": "Open chains are exact",
+      "statement": "A streamed acyclic (tree) family of 1-cochains has zero circulation and is a coboundary.",
+      "status": "PROVED_LEAN",
+      "scope": "Lean: two-edge chain; Rust: tree instance",
+      "sources": [
+        "lggr/streaming.py"
+      ],
+      "lean_theorems": [
+        "LggrVIII.open_chain_exactness"
+      ],
+      "rust_tests": [
+        "c18_open_chain_exactness"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [],
+      "archive_refs": [],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+import ForestAcyclicity
+#check LggrForestAcyclicity.roots_eq_iff_connected
+#check LggrForestAcyclicity.acyclic_iff_no_return_walk
+#check LggrForestAcyclicity.acyclicB_iff
+#check LggrForestAcyclicity.acyclic_integer_exact
+#check LggrForestAcyclicity.acyclic_rational_exact
+#check LggrForestAcyclicity.loop_rejected
+#check LggrForestAcyclicity.parallel_edges_rejected
+#check LggrForestAcyclicity.triangle_rejected
+#check LggrForestAcyclicity.unordered_path_is_acyclic_not_peel

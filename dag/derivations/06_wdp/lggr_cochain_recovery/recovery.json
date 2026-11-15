@@ -1,0 +1,115 @@
+{
+  "schema": "omega.lggr_cochain_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "e0783debb165836e5783b1e567ae046e5075ca70",
+  "canonical_nodes": [
+    "DER-51",
+    "DER-114",
+    "DER-214"
+  ],
+  "direct_proof_dependencies": [
+    "DER-51",
+    "DER-114",
+    "DER-208",
+    "DER-214",
+    "DER-115",
+    "DER-219"
+  ],
+  "new_derivation_nodes": 0,
+  "new_dependency_edges": 4,
+  "status": "REVIEWED_PR_CANDIDATE_NOT_MERGED",
+  "retirement_eligible": false,
+  "correspondence": [
+    {
+      "claim": "LGGR-C15",
+      "canonical": [
+        "DER-51:dual_certificate_lower_bound",
+        "DER-51:tri_dual_annihilates",
+        "DER-51:tri_dual_bounded"
+      ],
+      "recovery": [
+        "LggrCochainRecovery.recover_triangle_optimality"
+      ],
+      "scope": "All three source conjuncts; exact h=(1,1,1), optimum 1. Canonical triDefect=(1,1,0) has optimum 2 and is a different fixture."
+    },
+    {
+      "claim": "LGGR-C16",
+      "canonical": [
+        "DER-51:tri_d1_d0"
+      ],
+      "recovery": [
+        "LggrCochainRecovery.recover_filled_triangle"
+      ],
+      "scope": "All four source conjuncts including budget exactness and zero residual."
+    },
+    {
+      "claim": "LGGR-C17",
+      "canonical": [
+        "DER-114:cobd_sum_zero",
+        "DER-114:cycle_lower_bound",
+        "DER-114:cycle_attained",
+        "DER-51:tri_d1_d0",
+        "DER-208:chord_drop_masks",
+        "DER-219:finite_common_scale"
+      ],
+      "recovery": [
+        "LggrCochainRecovery.recover_cycle_obstruction",
+        "LggrCochainRecovery.recover_closed_nonexact",
+        "LggrCochainRecovery.recover_unfilled_triangle",
+        "LggrRationalCycle.rational_lower_bound",
+        "LggrRationalCycle.rational_attained",
+        "LggrRationalCycle.rational_cycle_minimum",
+        "LggrRationalCycle.oriented_cycle_minimum",
+        "LggrRationalCycle.nonzero_circulation_obstructs"
+      ],
+      "scope": "All source Lean conjuncts plus arbitrary finite nonempty rational cycles, arbitrary orientations, supplied minimum-weight index and nonnegative minimum; all rational candidate potentials. Weighted cost scales by d squared. Rational uniqueness and real-valued statements are not proved."
+    },
+    {
+      "claim": "LGGR-C18",
+      "canonical": [
+        "DER-214:forest_exact"
+      ],
+      "reused_source": [
+        "LggrVIII.open_chain_exactness"
+      ],
+      "recovery": [
+        "LggrCochainRecovery.recover_open_chain",
+        "LggrRationalForest.rational_forest_exact",
+        "LggrRationalForest.peelB_iff"
+      ],
+      "scope": "All three two-edge source conjuncts and original tree runtime instance. General rational edge values on supplied leaf-peeling orders.",
+      "remaining": "General graph acyclicity implies existence of a leaf-peeling order is OPEN; this is not assumed proved."
+    }
+  ],
+  "evidence": {
+    "source_claims": "source_claims.json",
+    "custody": "source_custody.json",
+    "inputs": "inputs.json",
+    "execution": "execution/summary.json",
+    "rust_check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+    "lean_modules": [
+      "CochainRecovery.lean",
+      "RationalCycle.lean",
+      "RationalForest.lean",
+      "Statements.lean",
+      "Oracle.lean"
+    ],
+    "audited_declarations": 13,
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycles": 1116,
+    "forest_cases": 603,
+    "native_rows": 1719,
+    "proof_mutants": 6,
+    "corrupt_tables": 2
+  },
+  "limits": [
+    "No proof of the LP or streaming implementation correctness; runtime evidence remains finite.",
+    "The monitor and LP require strictly positive weights; the Lean formula permits zero weights.",
+    "Single-cycle minima do not add on overlapping cycles: the checked shared-edge example has two costs 1 but graph optimum 1.",
+    "General graph acyclicity to peeling-order existence remains open.",
+    "No full CLI/API, publication custody or repository retirement claim. LGGR deletion is disabled."
+  ]
+}

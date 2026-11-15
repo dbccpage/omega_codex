@@ -1,0 +1,94 @@
+{
+  "schema": "omega.lggr_transport_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "e0783debb165836e5783b1e567ae046e5075ca70",
+  "status": "LOCAL_VERIFIED_REVIEWED_PENDING_REMOTE_PR",
+  "canonical_nodes": [
+    "DER-38",
+    "DER-208"
+  ],
+  "new_derivation_nodes": 0,
+  "new_dependency_edges": 0,
+  "retirement_eligible": false,
+  "correspondence": [
+    {
+      "source": "C19 and all conjuncts of LggrVII.retraction_reflects_repair_and_obstruction",
+      "theorem": "LggrTransportRecovery.recover_retraction",
+      "reuse": "DER-38.retraction_reflects_repair with right-projection operations; exact image repair has no additive-group assumptions.",
+      "hypotheses": [
+        "G1 o Dt = Ds o G0",
+        "G1 o F1 = identity"
+      ],
+      "axioms": []
+    },
+    {
+      "source": "C20 and both conjuncts of LggrVIII.non_injective_projection_blocks_retraction",
+      "theorem": "LggrTransportRecovery.recover_noninjective",
+      "reuse": "Original generic collision lemma reused unchanged; chord-drop nonexistence uses DER-208.chord_drop_no_left_inverse.",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "source": "Both conjuncts of LggrVIII.streaming_transport_projection_vs_retraction",
+      "theorem": "LggrTransportRecovery.recover_streaming",
+      "reuse": "Exact source fixture and generic DER-38 specialization.",
+      "axioms": []
+    },
+    {
+      "source": "C20 exact versus frustrated chord-drop collision",
+      "theorem": "LggrTransportRecovery.recover_exactness_collision",
+      "reuse": "DER-208.chord_drop_masks with existence-of-potential/source-tuple conversion.",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "Correction to overbroad C20 title",
+      "theorem": "LggrTransportRecovery.noninjective_can_reflect",
+      "reuse": "Source generic collision lemma; identity coboundaries make every source and target cochain exact even under a constant projection.",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "runtime": {
+    "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+    "canonical_reuse": [
+      "wdp::linalg::matmul",
+      "wdp::linalg::rank",
+      "prefix_endpoint::tri_exact",
+      "prefix_endpoint::chord_drop"
+    ],
+    "source_runtime": "Compile unchanged source linear.rs and transport.rs; compare exact rational outcomes and all four status classes.",
+    "stronger_runtime_contract": "Forward square, backward square, and left inverses at both degrees; Lean reflection only needs backward square and degree-1 left inverse.",
+    "original_fixtures": [
+      "faithful_transport.json",
+      "lossy_transport.json"
+    ],
+    "lossy_fixture": "Zero projection to a one-dimensional zero differential; distinct from the separately replayed chord-drop matrix.",
+    "boundary": "Checked nonempty rectangular rational matrices; parser in the test admits integer JSON fixtures only. No floating arithmetic. Existing canonical i64 triangle kernel is exercised only on the safe [-2,2] box.",
+    "not_claimed": [
+      "Machine-checked equivalence of Rust for all rational matrices",
+      "Lean derivation of rank criterion for a rational left inverse",
+      "Full LGGR JSON/CLI/runtime API replacement",
+      "All DER-38 theorems have a finite oracle"
+    ]
+  },
+  "proof_boundary": {
+    "host": "Lean 4.33 core, arbitrary Type carriers for generic reflection and collision; Int triangle fixture.",
+    "noninjectivity": "Excludes a left inverse. It does not by itself imply failure to reflect exactness; the chord-drop witness supplies that failure.",
+    "no_sorry": true,
+    "no_classical_choice": true
+  },
+  "source_custody": "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+  "inputs": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+  "execution": "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json",
+  "unresolved": [
+    "C12/C13 full audit and policy digest API",
+    "C15-C18 cycle/cohomology/forest rational correspondence",
+    "Broader LGGR semantic reconciliation and remote closure review"
+  ],
+  "deletions_allowed": false
+}

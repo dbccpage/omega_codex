@@ -4177,6 +4177,18 @@
         "Init.Data.List.Count"
       ],
       "receipt": "dag/derivations/09_information/der_9129/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.MultiplicityNormalization",
+      "namespace": "WitnessedDifference.MultiplicityNormalization.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/09_information/lean_receipts/rational_multiplicity_normalization_verification.json"
     }
   ]
 }

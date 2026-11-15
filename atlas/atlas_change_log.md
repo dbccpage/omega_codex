@@ -538,3 +538,7 @@ Added DER-9131 with the complete declared API inventory, typed Rust port, unchan
 ## 2026-11-15 · LGGR C06-C10 correspondence
 
 Attached [source recovery and executable evidence](../dag/derivations/08_succession/lggr_history_recovery/README.md) to existing DER-208, without new nodes or edges. Preserved source/fixtures and earlier receipts remain unchanged. The full-prefix and post-step monitor semantics are explicitly distinguished for negative budgets.
+
+## 2026-11-15 · LGGR C19/C20 transport recovery
+
+Reused DER-38 and DER-208 with zero new nodes or edges. The [package](../dag/derivations/06_wdp/lggr_transport_recovery/README.md) preserves all three cited source theorem statements and the exact JSON fixtures. Corrected DER-38 descriptions that named absent declarations, and separated noninjectivity from the stronger failure of exactness reflection. Published LGGR sources and historical receipts remain unchanged. [Claim](atlas_claim_ledger.md#der-38); [evidence](../dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json).
