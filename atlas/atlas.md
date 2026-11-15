@@ -2445,3 +2445,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR carrier-family semantic recovery
 
 [Exact source recovery](../dag/derivations/09_information/lggr_carrier_recovery/README.md) checks I1, I2, I3, I4, I5, I6, I7a and I7b as applications of existing DER-153, DER-162, DER-05 and admitted equality congruence. Actual Lean compiles the unchanged archived source and recovered statements; Rust compares 82,176 ordered observations, including constructed quotient factors, and rejects nine false controls. No derivation node is added. The finite pass-gap result does not close the real weighted-mass or empirical obligations.
+
+## LGGR detector-family recovery through DER-162
+
+[Exact source recovery](../dag/derivations/09_information/lggr_detector_recovery/README.md) connects H1, H2a, H2b and H2c to existing alignment and count results. The full source structural guard is retained; its LRGR witness is the numerical premise needed for the strict count gap. The existing P3 warning implementation is reused. Actual Lean proof execution and source/canonical/Rust finite comparison are required by the linked test. No new derivation node or detector-adequacy conclusion is introduced.

@@ -200,3 +200,6 @@ dag/derivations/09_information/lggr_semantic_recovery/execution/*.txt -text whit
 
 # Preserve raw carrier-recovery execution evidence.
 dag/derivations/09_information/lggr_carrier_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve detector recovery execution logs.
+dag/derivations/09_information/lggr_detector_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
