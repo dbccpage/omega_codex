@@ -76,6 +76,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 ## T3. Woland mechanisms and their mathematical scope
 
+[ran] A [post-repair fixture](#woland-v4-re-review-after-a-dependency-change) found that `quorum3` can skip a previously clean reviewer after the dependency she checks changes. The full schedule requested another repair on those same artifact bytes.
+
 [ran] The [v4 post-check replay](#woland-v4-workflow-status-and-checker-verdict) observed `CHECK_PASSED` alongside `blocked` when a newly required native predicate returned `HOLD`. The one-shot replay covers two declared scopes through `native_post`.
 
 | Mechanism | Pinned behavior and remaining obligation |
@@ -7878,6 +7880,14 @@ fn main() {
 - **Genesis delta serialization** [read] The same normalized definition serializes new datum, form and rule records. Genesis owns the historical delta format. Preserve the original derivation snapshot in the PFP paper and treat the later Genesis research consumer as its own context. [ran] Definition lines +2/−4 from the first source to the second. [source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original/code/derivation/engine.py#L301) [source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/identification_dual/dual.py#L832)
 
 [inferred] Matching definitions identify candidates for shared ownership. A generated export requires the same imports, receiver invariants, call contracts and relevant runtime behavior. The scan leaves differently structured implementations and definitions below its thresholds open.
+
+### Woland v4 re-review after a dependency change
+
+[ran] Paired the default full schedule with `quorum3` on two repairs. In both pairs Polina flagged the primary file and Annushka was initially clean. The full schedule ran 15 post-repair reviews per case, and `quorum3` ran three. When the repair also changed the dependency Annushka checks, full review recorded her finding and requested another repair. `quorum3` recorded `REPAIR_COHORT_SCOPE` for her seat and advanced to `native_pre`. When the dependency stayed fixed, both schedules advanced to `native_pre`. The four runs reached this boundary with `OPEN_RESIDUAL` and zero original-check episodes. [Trace and source custody](evidence/woland_rereview_view/receipt.json) [Pinned quorum policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml#L29-L36) [Cohort assignment](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L575-L588)
+
+[ran] Replayed the six earlier Lean statements and all 524,288 finite Rust schedule comparisons. The axiom-free `selective_valid_iff_view_eq` requires equality of every skipped seat's supplied view to guarantee replay for all deterministic Boolean reviewers. `selective_matches_full` uses `propext`. The cost result uses `propext` and `Quot.sound` for additive natural reopening weights. The fixture gives one deterministic review whose observed dependency changes after a prior clean result. [Exact formal statements and cost scope](#minimum-re-review-at-fixed-input-views)
+
+[inferred] Prior findings alone cannot guarantee replay parity for the supplied dependency fixture. A policy that claims full-review equivalence needs the pre- and post-repair inputs and a retention check for skipped reviewers. The fixture uses a one-shot Rust intake adapter and scripted replies. Production views, the full dependency graph, checker outcome and end-to-end costs remain open.
 
 ## Execution record
 

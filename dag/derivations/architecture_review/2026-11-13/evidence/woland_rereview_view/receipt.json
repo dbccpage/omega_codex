@@ -1,0 +1,1767 @@
+{
+  "schema": "omega_codex.woland_rereview_view.v1",
+  "task": "T3",
+  "evidence_tag": "ran",
+  "evidence_status": "VERIFIED_FINITE",
+  "authority_effect": "None",
+  "anomalon_pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+  "codex_base": "14ba6054ab1c37ea042a1150bbdd50761bf079fb",
+  "source_refs": [
+    {
+      "path": "omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml",
+      "git_blob": "386c88d6683eb49778974f4329921a7e4bcd4c88",
+      "first": 29,
+      "last": 36,
+      "sha256": "b08eb8342c473a4b39eb01ee15b5bae775c04782a03b7efe5d02b4eb9f5c9aee",
+      "span_sha256": "8c1f5cc8ca0b425743fb853df07038b7c3bd2da1f99b87b3ecb40ee01ee53ec3"
+    },
+    {
+      "path": "omega_engine_woland/use_cases/teamwork_schedule.py",
+      "git_blob": "3331c9b36caf27b82e86d97174e45da7bf5c9fe5",
+      "first": 62,
+      "last": 85,
+      "sha256": "c44bd309168361aa1fbfed756a54ee19ab4da0c765960e97649489d5376dbdc0",
+      "span_sha256": "f7741c2620b75811da8cd02ab4ec800ffe3bce0d152d0ee119014e796ca5f856"
+    },
+    {
+      "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+      "git_blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+      "first": 575,
+      "last": 588,
+      "sha256": "23eb10f2d61f43b5b48e16e03ce5f277ddb534892c6f7973c1ed02b25f4636ba",
+      "span_sha256": "82879a549482b4b1952be7dacaabbe04650bdc8228defecab71c6ef87c63ac93"
+    },
+    {
+      "path": "omega_engine_woland/use_cases/teamwork/trace_v3.py",
+      "git_blob": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+      "first": 650,
+      "last": 694,
+      "sha256": "23eb10f2d61f43b5b48e16e03ce5f277ddb534892c6f7973c1ed02b25f4636ba",
+      "span_sha256": "b49ee9d2c1ec522c6569764eae4ab3f9851fa8eb38981477339005d06aa5080c"
+    },
+    {
+      "path": "omega_engine_woland/use_cases/teamwork/finding.py",
+      "git_blob": "962d625bd1b719eb8f3fc16929457d0af3d7ba2d",
+      "first": 199,
+      "last": 208,
+      "sha256": "d436f4db8cc829fd3e71be430387f10ecf8ad21dc34ce30e2618ad0a8a4dfbe4",
+      "span_sha256": "bd876771029d8b53b30b403e3cf044b9af6b836f86a5c4b8906495a95546d749"
+    },
+    {
+      "path": "omega_engine_woland/infrastructure/teamwork_retinue.py",
+      "git_blob": "83e7bd439f28d825e58abe3f173b00590ef09b77",
+      "first": 145,
+      "last": 165,
+      "sha256": "459056cf29dc173456b15c4d48c27103d1a6d53bb29e2ccaf26b0533ed532ff8",
+      "span_sha256": "8289bd23fccdf4cd3bc7558b573e18b0911aeb60d12cdb00f1405f3e67f8ea3c"
+    },
+    {
+      "path": "omega_engine_woland/tests/teamwork_support.py",
+      "git_blob": "e368784f17d46f14800a9fe0a11e096ea1dcd518",
+      "first": 20,
+      "last": 41,
+      "sha256": "5c05e33c51cc8ce794ffbf934818656e9db7386e2f4de99935786e91dcb64554",
+      "span_sha256": "f7e2943f5ae8e788a0e2e2803f3b85ed512c6e816b470b94ac31cd57b9c8d25a"
+    }
+  ],
+  "python_import_pins": {
+    "omega_engine_governance/__init__.py": "83e7eaaf15c28bba628590130043afd875961c80",
+    "omega_engine_governance/_law/__init__.py": "a47a90383ee73c11e11256cad915e71d1f251e61",
+    "omega_engine_governance/anomalon_councils/__init__.py": "f4d0b0b338f8a9b2f436f808c2dd4c04dabeccd8",
+    "omega_engine_governance/contracts/__init__.py": "44dec40ccd753e32872c3b9cf7678175d66109dc",
+    "omega_engine_governance/domain/__init__.py": "6a8f146d7edc2163097de77a2ae4ee54d8e9fe64",
+    "omega_engine_governance/domain/ingress/__init__.py": "3ab76c3b8b515e3d7f5471d929c3ae1e28955d99",
+    "omega_engine_governance/domain/ingress/limits.py": "b2b93662678340481b90249e135e699ac7ad1299",
+    "omega_engine_governance/domain/intelligence_community.py": "2914768c133321c40d90ee8ab998c1b68e266e08",
+    "omega_engine_governance/domain/shared_kernel/__init__.py": "160cd9ccaf54f5c160cef1d979b5c1eb01f8b24f",
+    "omega_engine_governance/domain/shared_kernel/commands/__init__.py": "aabff4ca36710602a2ce173ed78b65d14876d77f",
+    "omega_engine_governance/domain/shared_kernel/commands/command.py": "d791f06044dfce73542248ffa317677b1e680e6c",
+    "omega_engine_governance/domain/shared_kernel/commands/command_status.py": "445bc9ea2c7ea9c7611e49284092a8a4db40c842",
+    "omega_engine_governance/domain/shared_kernel/commands/command_verdict.py": "3a9b7a93db7af58ff0a30cac9316916d6c257810",
+    "omega_engine_governance/domain/shared_kernel/entities/__init__.py": "6474732e2a842725b7e4f7507535e1b4f1513959",
+    "omega_engine_governance/domain/shared_kernel/entities/aggregate_root.py": "02ed046b8624aeee4023d5ca852e9b03a4f4b4e8",
+    "omega_engine_governance/domain/shared_kernel/entities/entity.py": "3c58f6de6c716c3bf5cd2558dadd55ec9fd8e86e",
+    "omega_engine_governance/domain/shared_kernel/events/__init__.py": "d8eef00916f03157ac6aa737878c9af4829a34b9",
+    "omega_engine_governance/domain/shared_kernel/events/domain_event.py": "c7ded3f14ed28a9efbde676fa94850cc425f1059",
+    "omega_engine_governance/domain/shared_kernel/events/event_recorder.py": "7a4b87e9daaba42507ef8109e21a6279e0ef538b",
+    "omega_engine_governance/domain/shared_kernel/events/event_stream.py": "436a3440ec354ef6df4ad548330b31861ebf60f8",
+    "omega_engine_governance/domain/shared_kernel/value_objects/__init__.py": "7585c9119d330a185d9f4b65257d6c1d354392db",
+    "omega_engine_governance/domain/shared_kernel/value_objects/digest.py": "7bd00c1b53d653a431c94511c0f8c3ce56d505c5",
+    "omega_engine_governance/domain/shared_kernel/value_objects/digest_kind.py": "e5bae13470851b5568f4cf4ff643c4a1c40996d4",
+    "omega_engine_governance/domain/shared_kernel/value_objects/domain_invariant_error.py": "7808f636b527b989e81fd208ae37173d7a1e428c",
+    "omega_engine_governance/domain/shared_kernel/value_objects/epoch.py": "d0bc0be71adaae68a0ae35f447f98f14dc9735c3",
+    "omega_engine_governance/domain/shared_kernel/value_objects/fence_token.py": "a53f7768dc8ac17901e508d0de9fd8b8c1774ede",
+    "omega_engine_governance/domain/shared_kernel/value_objects/id_kind.py": "ee9413917cc70ebb501d85e0d0999bfe956a9faf",
+    "omega_engine_governance/domain/shared_kernel/value_objects/identifier.py": "f93839ae57fceeffaf7a55485e8a009293d5e969",
+    "omega_engine_governance/domain/shared_kernel/value_objects/mutation_action.py": "f131c7a4b4fa6e5cb7e11aa57a5c01f401d03e78",
+    "omega_engine_governance/domain/shared_kernel/value_objects/mutation_item_v1.py": "fe601cfc3f436c84d3809d23346643edad6a1e78",
+    "omega_engine_governance/domain/shared_kernel/value_objects/mutation_manifest_v1.py": "ff5e666cc636be89d3de643101bd5b9b28de0d69",
+    "omega_engine_governance/domain/shared_kernel/value_objects/path.py": "7738ed42d1efe7cfa0885bb115d622bad3f28473",
+    "omega_engine_governance/domain/shared_kernel/value_objects/sequence_number.py": "fb4ed9ebcf4fb030025b4e0055fb16c490687730",
+    "omega_engine_governance/domain/shared_kernel/value_objects/temporal.py": "bc2681e146083b9ff5297f2d3be6a0d208fbf633",
+    "omega_engine_operads/__init__.py": "e42c3cdde7bbbd07d18d4389faf4aae95788353c",
+    "omega_engine_operads/contracts/model_binding_error.py": "18225fa163418d59416e86d84cf209876c9e4b99",
+    "omega_engine_operads/contracts/native_model_binding.py": "30798f871b2ef4e2e052ebb070be4014af66ddd3",
+    "omega_engine_operads/contracts/operad_realization_v1.py": "933eda038ef0f43d321e1bc7297cded9ce9677c4",
+    "omega_engine_operads/contracts/operad_realization_v1_support.py": "445f8a3b173b33a61e33e8365e6211126c46c0c9",
+    "omega_engine_operads/domain/__init__.py": "a1889724e4fc992790300e161ff8b529551b9b95",
+    "omega_engine_operads/domain/ddc_execution/__init__.py": "aad43a4635dd9cb7acf59ea3579a4dc6532aea6d",
+    "omega_engine_operads/domain/ddc_execution/constants.py": "f2dcb0f6b2e2ec2e62b227ce04e4444542f5fc57",
+    "omega_engine_operads/domain/domain_error.py": "48c520167455e3accfa44e829f3563558f15aa52",
+    "omega_engine_operads/domain/operad/__init__.py": "19eab120211e98810c3c763e63ba6be20dafc1e0",
+    "omega_engine_operads/domain/operad/arity_mismatch_error.py": "4e9f2a8ebe7a240ce4c781f304bf2b9d4dd479e9",
+    "omega_engine_operads/domain/operad/errors_support.py": "f2a674637cc5480c0daef526b6b0fb692fb40159",
+    "omega_engine_operads/domain/operad/ill_typed_composition_error.py": "e2949a26e48c139029639d2d2195a1e5d14b5765",
+    "omega_engine_operads/domain/operad/invalid_colour_error.py": "a5cb79ce659827c45dbc102a0b6160a38b5f5bc7",
+    "omega_engine_operads/domain/operad/missing_unit_error.py": "28789dd356aa6d0dede046a4c0936962423ed88b",
+    "omega_engine_operads/domain/operad/operad_domain_error.py": "38df0610926ca0194c395379bf1e19f3f5602ccd",
+    "omega_engine_operads/domain/operad/slice_violation_error.py": "65432cd12d694b4b4e906a42957344583d162860",
+    "omega_engine_operads/skill_operad/__init__.py": "6551ee2a1c66f419a1f75430159ac959d49af43d",
+    "omega_engine_operads/skill_operad/domain/__init__.py": "f8cb1d67ab8be29ebc0ffe907dbba383c7f6f310",
+    "omega_engine_operads/skill_operad/domain/argument_count_error.py": "66105e11cb07a82ddceeb4dd35ca6707f66c4e8c",
+    "omega_engine_operads/skill_operad/domain/arity_mismatch.py": "8c686abd4f439a3002c1dadf8c1b5e70a2d45f25",
+    "omega_engine_operads/skill_operad/domain/arity_mismatch_error.py": "aa0c7131e42e8b596a3dfc12d9c3b39ac2abed4e",
+    "omega_engine_operads/skill_operad/domain/color_mismatch.py": "f53de92585f1ac11e281788370fae1c31b053791",
+    "omega_engine_operads/skill_operad/domain/colored_op.py": "e921e55f393561c6f7121d4d8c41fb8e9bdbceee",
+    "omega_engine_operads/skill_operad/domain/command_record.py": "02c5cce21fc562dfe56aceb9058db704547a18b1",
+    "omega_engine_operads/skill_operad/domain/concrete_witness.py": "a40c0d3239b4aa10406cd85d7ad7b611a853114f",
+    "omega_engine_operads/skill_operad/domain/diagnostic_observation.py": "2a9957829f719df98bb389f5582a74c80379f079",
+    "omega_engine_operads/skill_operad/domain/errors.py": "39e9d397cb7fefc17635aead6076e0539d4e66d0",
+    "omega_engine_operads/skill_operad/domain/errors_support.py": "ce25cca36297f69df98669f2ca35167e104dee91",
+    "omega_engine_operads/skill_operad/domain/evidence.py": "938a61b35748583f9b27f813a435869becdf13cd",
+    "omega_engine_operads/skill_operad/domain/evidence_empty_binding.py": "b55b9fb6f93d4b48f47ad9e6b8ae7538e444ca33",
+    "omega_engine_operads/skill_operad/domain/evidence_receipt.py": "df52afcd62f700081f5f07b0fc0e3bd9585f6256",
+    "omega_engine_operads/skill_operad/domain/hallucination_witness.py": "45ac4cf4f9011f5379903af50d4196e38c293f25",
+    "omega_engine_operads/skill_operad/domain/ill_typed_composition_error.py": "d87012951fc3d79c8ee18920efcbfc9e898bc5bc",
+    "omega_engine_operads/skill_operad/domain/invalid_colour_error.py": "629942de2e42e662bb58f0f60d62a6540ade8208",
+    "omega_engine_operads/skill_operad/domain/invariant_violation_error.py": "68a756afa13874fedf355220c84f07fb50e1b99e",
+    "omega_engine_operads/skill_operad/domain/missing_unit_error.py": "90a1db8fbdcaf5bbdf23892bfcd6e8447b7dc800",
+    "omega_engine_operads/skill_operad/domain/operad_error.py": "9fa8af6e0add419ffb87722ff8f127c5435a90ab",
+    "omega_engine_operads/skill_operad/domain/path_obstruction_witness.py": "5c8ecdf02c9f630032a348ba542293d22c89dd32",
+    "omega_engine_operads/skill_operad/domain/planar.py": "39403c1c4c43be7a0605eacad47e53bc87fd63c9",
+    "omega_engine_operads/skill_operad/domain/planar_support.py": "1bb8ae491a3b6850496da37ff4193bbc3ef6b94b",
+    "omega_engine_operads/skill_operad/domain/residual.py": "3000d30acfec4058d045148d49ffdcf93eae809c",
+    "omega_engine_operads/skill_operad/domain/slice_violation_error.py": "96c9b28025c85b541d0b7865057995d865df95e4",
+    "omega_engine_operads/skill_operad/domain/term.py": "3640c587cee355d8dbcc17fc8bbb4c5f149134c8",
+    "omega_engine_operads/skill_operad/domain/witness.py": "5d4ad682323fd4b586653a20d179246b7bf167df",
+    "omega_engine_operads/skill_operad/resolver/__init__.py": "98f3de785591bd78906cd34fbff41061ed4b79dc",
+    "omega_engine_operads/skill_operad/resolver/_stop.py": "67215f997aeb0b930a9442c1e45e3cc24e3fce7a",
+    "omega_engine_operads/skill_operad/resolver/checked_occurrence_rejection.py": "66cc31613347da9219634c6cd94d2c3a447a0d11",
+    "omega_engine_operads/skill_operad/resolver/composition.py": "3ee90bcac80fac8128dca81e334be7c893d89dab",
+    "omega_engine_operads/skill_operad/resolver/execution_result.py": "6c2339973bcc3f17121672b4e920dc5933ab4216",
+    "omega_engine_operads/skill_operad/resolver/executors.py": "5a34e67536285a2614db8a976afb0e75c8d7f4d5",
+    "omega_engine_operads/skill_operad/resolver/invocation_snapshot.py": "e8b55a638f35845efeccbed8da2d886a42447cb0",
+    "omega_engine_operads/skill_operad/resolver/native_runtime.py": "6df2d35ca4d1ab627859ac271064ea953aa22309",
+    "omega_engine_operads/skill_operad/resolver/null_tree.py": "d52794386d7c1bd7b559f1a76eef558447b5d9e8",
+    "omega_engine_operads/skill_operad/resolver/refusal.py": "c172c0261b03fecfd70f0360307044ad7805b114",
+    "omega_engine_operads/skill_operad/resolver/resolver.py": "6b4261c3c979434d036a2d6a7c3171a1fb48d1c1",
+    "omega_engine_operads/skill_operad/resolver/resolver_support.py": "e58e6b012e7bd11c12e36f6544fbf99b914cc8e0",
+    "omega_engine_operads/skill_operad/resolver/run_receipt.py": "2edade98dce75253f63c5a9286d29bb5011cc0dc",
+    "omega_engine_operads/skill_operad/resolver/step.py": "7ccb0eb67ecd8ded2606b66a284d586afdb2d329",
+    "omega_engine_operads/skill_operad/skill_compiler/__init__.py": "6e93fb5e8ff106b522e42fbc528a7e3c52c5102a",
+    "omega_engine_operads/skill_operad/skill_compiler/_model.py": "dd92b5694ff9c2799cd70933b6752d3ec5018010",
+    "omega_engine_operads/skill_operad/skill_compiler/anti_op_spec.py": "b11d57dd53f2a014078afbbca82956426ce24710",
+    "omega_engine_operads/skill_operad/skill_compiler/finding.py": "5426ce0c140c876a4023fb1866dc20d0139888d0",
+    "omega_engine_operads/skill_operad/skill_compiler/host_binding.py": "b974d6861456eca49625e7737ce387871fe8be5f",
+    "omega_engine_operads/skill_operad/skill_compiler/op_inventory.py": "bb80f5793b484a67fdde1da8e62719a2cc4bb202",
+    "omega_engine_operads/skill_operad/skill_compiler/op_inventory_op_inventory.py": "dc6d91e9fb46e8d7c2c2cc22dcff6654f90760a7",
+    "omega_engine_operads/skill_operad/skill_compiler/op_inventory_support.py": "7f86bd46b8c8ba4d210006ecc6040d0ad0eda963",
+    "omega_engine_operads/skill_operad/skill_compiler/op_spec.py": "a6a74b2ca5d41574538fa371913d7f0b344bf69d",
+    "omega_engine_operads/skill_operad/skill_compiler/pfp_turn_binding.py": "63f1ce0d829aa383a9598197c0e8fd25d52e1515",
+    "omega_engine_operads/skill_operad/skill_compiler/skill_decomposition.py": "7cdfecb143f33fd12aff537f425e1d6faf039ab4",
+    "omega_engine_operads/skill_operad/skill_compiler/wire.py": "ba15ae83b77d92d7c44e7dacf6c7b0a4ef9358ee",
+    "omega_engine_operating_system/__init__.py": "8618356efba5e77156ca9857c49fa82dfd6e2e31",
+    "omega_engine_operating_system/adapters/__init__.py": "400f6c2a440d3d74c25571325b6bc3cfd274df72",
+    "omega_engine_operating_system/adapters/fixtures.py": "56390aed1e45bd90194679bb378002be2a0ac39e",
+    "omega_engine_operating_system/adapters/rust_host/__init__.py": "28a076bd12d7596ac575f7ef3ba92579509413be",
+    "omega_engine_operating_system/adapters/rust_host/ffi.py": "f678ee2163783e648f1595abfda7dab9b62715c9",
+    "omega_engine_operating_system/adapters/rust_host/source_packet.py": "b940fe55053ef2ea5ee482d01c10692b84099285",
+    "omega_engine_operating_system/adapters/rust_host/source_packet_requests.py": "8e0ba2702b4f97f1ec80abb17f3934387175f720",
+    "omega_engine_operating_system/adapters/rust_host/theory_requests.py": "ab92f8b0ebab5bd82b121c0c59a76cd7d91f47c0",
+    "omega_engine_operating_system/application/__init__.py": "f63abbc4a6d27efad2fb4c460e979becad3446a3",
+    "omega_engine_operating_system/application/ports.py": "60b4af4670f923ddc0bbc2e930f8966dd60dd0ee",
+    "omega_engine_operating_system/application/task_service.py": "1202f33dc88aa780b4e8ccb5f30b512a10189695",
+    "omega_engine_operating_system/domain/__init__.py": "095c157e2d0c9c1a5e3e26de0513546ca2c51182",
+    "omega_engine_operating_system/domain/task.py": "aae14bea36a079f1125d375d3d26b1fdbf362d5b",
+    "omega_engine_operations/__init__.py": "e36ecfab56a6aab85f7884b33f5679dca6d593f7",
+    "omega_engine_operations/domain/__init__.py": "0790fdbe1ac68e11dac636b20f81956ad560fb32",
+    "omega_engine_operations/domain/rop/__init__.py": "0151befb7156c43f32d530e42f521147c88f835d",
+    "omega_engine_operations/domain/rop/err.py": "f91671dae93131a69b4e2c2d1c96de28e3c8d363",
+    "omega_engine_operations/domain/rop/ok.py": "b90c12cf6b0a91b125154bf74d2939c76e2a0319",
+    "omega_engine_operations/domain/rop/refusal.py": "390e412d6188c7bc6787935defdba2f1fce98620",
+    "omega_engine_operations/domain/rop/result.py": "7d7b7b4bc96210138de8b7431f60e8c6b1f17937",
+    "omega_engine_operations/use_cases/__init__.py": "2c4986dadc2fef6ab31bbb2b4b0c06d4dd3f4bd3",
+    "omega_engine_operations/use_cases/verification/silent_failure_hunter.py": "1af86c496a2581372b6ef546e9e313b743fdce46",
+    "omega_engine_pfp/__init__.py": "5c2c23cb737a17a99436c866d5177739ff73fdc5",
+    "omega_engine_pfp/domain/__init__.py": "f32d300747a2ef2bb720eb60c1995824130e8cf8",
+    "omega_engine_pfp/domain/bounded_contexts/__init__.py": "c9d494a9500e6bb86af7cdd4d8afa912a85ddf2f",
+    "omega_engine_pfp/domain/bounded_contexts/governance/__init__.py": "b0ac45ad89ca75cc8d88fe0c4859d09e7c30962d",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/__init__.py": "1d0605ff37e8edd150c2043c6f38b019e036aea3",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/allostery.py": "de0ea8141ea74e4cbef962ae52840ecc04560166",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/complement.py": "2d6005b7593011bfc859e160a6e9efb3bb968772",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/danger_gate.py": "fc8a8fee699c9fe6746731d546ae59c1716743c8",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/mhc.py": "5fea47ea60c9ec5808028f7c9b5af41810007c5e",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/ports.py": "8033674965cb5adeed648b9ef928fdb8dfccd33d",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/proofreading.py": "d44310dcd75aba5767a8422c9c2ed1110c409ddd",
+    "omega_engine_pfp/domain/bounded_contexts/governance/immune/turn_loop_wiring.py": "805d9b120f0cdd789850b5d3bc24ea62e70ba391",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/__init__.py": "c84520eb7ec4db355781e19373b17e0f31cebe9c",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/decoding/__init__.py": "410b4525d9329235eccb99f4a492ec818076b6be",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/dual_witness.py": "048506249c795afe17c90fd094c1f1f1d3124ea4",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/prompt_artifact/__init__.py": "8ae94ecc2cf1b1f843b7996eebbcb0beb8dd4815",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/prompt_representations/__init__.py": "16eefe18ef47ef47b8ccc66d9a46f51c0a16cea2",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/prompts/__init__.py": "e3f392b0eaeefc51fea2658801e5e4f87595b5c8",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/routing/__init__.py": "9c7e471f07b2c9747058e01f3b947bd05cc8ecf6",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/sandbox.py": "941cf753c69ab20940d597d9f739bb83213a51d2",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/stages/__init__.py": "88fe82f2cc5320be8ba666a6f6bce44f9d708090",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/stages/host_stages.py": "1b620290ad4582d185d4f057d912f42b8d704ee9",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/stages/host_wire.py": "36eb776778da692ec95c40bf6eb9fafada80e7e8",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/stages/stages.py": "577f6fde8ab38ec844715df102cbac2d682c9da1",
+    "omega_engine_pfp/domain/bounded_contexts/symbol_game/task_families.py": "9ac0361608a83f22d987012a9e0d352840279bf5",
+    "omega_engine_pfp/domain/bounded_contexts/verification/__init__.py": "8e446b998e31a1e53de9f829a546789880957a01",
+    "omega_engine_pfp/domain/bounded_contexts/verification/bridge/__init__.py": "2a1885d6a796a12d9293c0efe6f5c281f5adc866",
+    "omega_engine_pfp/domain/bounded_contexts/verification/contracts/__init__.py": "4be6af4cb721189da0b6e7bc89b23de72f735157",
+    "omega_engine_pfp/domain/bounded_contexts/verification/contracts/pfp_runtime.py": "252b3ca1a7da5de9f6ce6687b4af8806787e7009",
+    "omega_engine_pfp/domain/bounded_contexts/verification/lean_bridge.py": "a704ce94d674bdb6b1a926cf9aaea09079ac3ab1",
+    "omega_engine_pfp/domain/entities/__init__.py": "c5e02fa726c8a5e84ff0e3bd13cec2df260a5746",
+    "omega_engine_pfp/domain/entities/candidate_artifact.py": "f4cc1fd0c30134543e1ad9de119d5a1ca6812b3c",
+    "omega_engine_pfp/domain/entities/coboundary_score.py": "8c4fa27788626a5bb6f392d115e039c41fb8cb59",
+    "omega_engine_pfp/domain/entities/gate_receipt.py": "70e8b23ac479787e237031a3f634deeb81e84f28",
+    "omega_engine_pfp/domain/entities/obstruction.py": "289c5718b257c05ef4afc5f26e24970c1b045b9f",
+    "omega_engine_pfp/domain/entities/obstruction_ledger_event.py": "d511b363a55e5f7186d524581284fc441e982e63",
+    "omega_engine_pfp/domain/entities/packet_envelope.py": "f170f6e994eb5db891be6cd7928e1202ddf20587",
+    "omega_engine_pfp/domain/entities/process_event.py": "9d27a742ccc20c4003e3605f01917966c924bf3f",
+    "omega_engine_pfp/domain/entities/research_packets.py": "3c0d0c672e94fe94225e0b9ba7100fa51fdbab88",
+    "omega_engine_pfp/domain/entities/turn_driver_state.py": "d642660da865fad543900d90b284f0cfc159ea05",
+    "omega_engine_pfp/domain/errors/__init__.py": "d2540e3e673f91036d34d2dc1b55ac8ad669b588",
+    "omega_engine_pfp/domain/errors/errors.py": "ebda95c184921708f17c304a47c43c83a8c6607a",
+    "omega_engine_pfp/domain/errors/exceptions.py": "154aada369752f6a8fd6c31268a52d689507eaf8",
+    "omega_engine_pfp/domain/events/__init__.py": "889bd1eb56da554676d058cac08562e6a6e97925",
+    "omega_engine_pfp/domain/events/events.py": "685b28b6220f0775e1cde8e0cbc62c44923bcfa8",
+    "omega_engine_pfp/domain/exceptions.py": "a9e4ea48edfeee81b00d5e00a8ba28f4746d21da",
+    "omega_engine_pfp/domain/pfp_ingress.py": "7e61bd1dfa5ac13aa9c512a3fa5639d6780199b6",
+    "omega_engine_pfp/domain/ports/__init__.py": "b654b53463c3d9b356fd24cf6aa594887533776d",
+    "omega_engine_pfp/domain/ports/event_dispatcher.py": "25c9f79c3eaf42911126454a3346b4118354ea0f",
+    "omega_engine_pfp/domain/ports/turn_driver_journal.py": "4ec6b6c33f86fa10a1e3347c7631252c9d3f11e5",
+    "omega_engine_pfp/domain/services/__init__.py": "7a3de6f4853579390f50ffcd711d97db66ae73cf",
+    "omega_engine_pfp/domain/services/pfp_ingress.py": "aa2db5c73253ddae807e24f9190c69eb2a86c62e",
+    "omega_engine_pfp/domain/shared_kernel/__init__.py": "59c90a7bd46d0f00ec724ca5700aa382d0e7294a",
+    "omega_engine_pfp/domain/shared_kernel/authority_effect.py": "b08327aaec1dd84c731cc0f150d2584dfb39f0da",
+    "omega_engine_pfp/domain/shared_kernel/budget.py": "bd2ab86d9bb5148cb6a3c4e6c3740729d56cf820",
+    "omega_engine_pfp/domain/shared_kernel/canonical.py": "957d649f2a6d3970c9e748d31e21f6bd4c7243b2",
+    "omega_engine_pfp/domain/shared_kernel/disposition.py": "c2969ff4f13d7e9c357113d97518b3f05aaddf60",
+    "omega_engine_pfp/domain/shared_kernel/exact.py": "a4dadd6c362e51c6317cdfa707b256746e071b46",
+    "omega_engine_pfp/domain/shared_kernel/gate.py": "80a3e86c582f27914a1520ead1b307dec31cc5cf",
+    "omega_engine_pfp/domain/shared_kernel/id.py": "65bc4821144626a1ae00d98e135e38293992df8f",
+    "omega_engine_pfp/domain/shared_kernel/path.py": "8ce709730c47a86dec53933a12a9c64b857b22c6",
+    "omega_engine_pfp/domain/shared_kernel/research_digest.py": "bdf7de810b61a37df184879fec901b440ff9169a",
+    "omega_engine_pfp/domain/shared_kernel/residual_colour.py": "3ea9c571c5acb8c1b258795d2d26e5837e403683",
+    "omega_engine_pfp/domain/shared_kernel/result.py": "84a9069a5ca7e950ecaf2d5dc8ed2a98bee2f799",
+    "omega_engine_pfp/domain/shared_kernel/types/__init__.py": "5032631f70cc0a1e5438cfb8fbf0981d22690121",
+    "omega_engine_pfp/domain/shared_kernel/types/base.py": "73887fcc9daaec3d40f926724e62c6ff995e554e",
+    "omega_engine_pfp/domain/shared_kernel/yaml_strict.py": "aad588e9543f4bb7fc07dac8af01a2c0afd07307",
+    "omega_engine_pfp/domain/specifications/__init__.py": "94a633ca3af7718797e69acd78d0cc4789dcbb39",
+    "omega_engine_pfp/domain/specifications/invariants.py": "ba327bdd695045a669facc515ef006f32a33719d",
+    "omega_engine_pfp/domain/specifications/validation.py": "2ab4184aa645c5706a534185fa9ed9beafc740e8",
+    "omega_engine_pfp/infrastructure/__init__.py": "16a091b20c4a72ec5ea10a198c5c602723ac928b",
+    "omega_engine_pfp/infrastructure/adapters/__init__.py": "19d466f5060b256ff274745acedcd2cee77fee11",
+    "omega_engine_pfp/infrastructure/adapters/pfp_campaign.py": "eb0069170f6838a8a973a10d42e5c9dc9906b248",
+    "omega_engine_pfp/infrastructure/estimated_gateway.py": "7d10fe22676ce2642bfdf5c2e11a3bd705df0f6f",
+    "omega_engine_pfp/infrastructure/pilot_matrix.py": "c52d837027234bbb92203248da4c04746c16af44",
+    "omega_engine_pfp/infrastructure/task_turn.py": "91909076776321ecf00b5725a66249da9a39e230",
+    "omega_engine_pfp/tests/__init__.py": "330b5c2df3742cd61e94195492bc781da599761f",
+    "omega_engine_pfp/tests/test_anthropic_accounted_turn.py": "bcda4bf6962ef0eda2708c55f7d5d24e0aab906b",
+    "omega_engine_pfp/use_cases/__init__.py": "91445f408570fe98d9d0aaae4571c24390e482c2",
+    "omega_engine_pfp/use_cases/commands/__init__.py": "cb57399beab23e6e9c1a768aa1dd964f34bef78b",
+    "omega_engine_pfp/use_cases/commands/dtos.py": "3f11e886ade0c6b442b62dff0f0b419ee13ce574",
+    "omega_engine_pfp/use_cases/commands/handlers.py": "06b3368c73f7ac6eb05c32f0d61e24d7cc77d17b",
+    "omega_engine_pfp/use_cases/drive_turn.py": "b3564a93a4d069cf8cde9f74f5e9b551eecd5660",
+    "omega_engine_pfp/use_cases/pfp_prompt.py": "697ebc2067aaf52fbc54ba8bee77fc5f3631c322",
+    "omega_engine_pfp/use_cases/pfp_proposal.py": "2384808f1cb5a44b44dd3cf2d522bd94d5f236f8",
+    "omega_engine_pfp/use_cases/pfp_stages.py": "64ac061e6423c8b52b7ff7fe33f2fd8039e39bb8",
+    "omega_engine_pfp/use_cases/queries/__init__.py": "7f63eb94598019acd546b6cafedbf603c0e22d37",
+    "omega_engine_pfp/use_cases/queries/dtos.py": "c71c40191106532ab3037814dacefbf1548f7e6d",
+    "omega_engine_pfp/use_cases/queries/handlers.py": "8cb6b97e6aea2443aa16cf98a4592a2630fcdb50",
+    "omega_engine_woland/__init__.py": "a273516fceff77fb6d27edb4e0ae5ecf5abfe033",
+    "omega_engine_woland/domain/__init__.py": "162a23162ed54b778376a23f5b05166139de4040",
+    "omega_engine_woland/domain/canonical.py": "9c59b66e8e26b44b51efe08c67d220cde365cef1",
+    "omega_engine_woland/domain/checked_reuse.py": "869b613d431339ea02904ba26a272cbad334fc03",
+    "omega_engine_woland/domain/circuit.py": "c4c2852ce19d24dc84fb6d86028ba7d3892769d8",
+    "omega_engine_woland/domain/contracts/__init__.py": "389bdf4988c196cfceec038bca68909893c60b02",
+    "omega_engine_woland/domain/contracts/gate_contracts.py": "4043ce2a9401e7444cfbe9df54f300e561aa355a",
+    "omega_engine_woland/domain/contracts/gate_occurrences.py": "afdc4c14e614d0cd3146a95e9a51a89584c5d7bc",
+    "omega_engine_woland/domain/ddc_program.py": "37e5c160fb5efd91711f2bf202c5db01f7cc6a2e",
+    "omega_engine_woland/domain/evidence.py": "de39be8ecb2a9701dbda1beaaa8916c2eb3e2e1d",
+    "omega_engine_woland/domain/instruction_ingress.py": "5da13cedfb9b006232650038f4e05ab01042cc12",
+    "omega_engine_woland/domain/intelligence_digestion/__init__.py": "b8d26a0e308bc69c8f79a34a3ca232286eb5559a",
+    "omega_engine_woland/domain/intelligence_digestion/ports.py": "2d6c1b654c0bcf1eec9c7f3fc46f30f9a5236954",
+    "omega_engine_woland/domain/intergates/__init__.py": "77b16a603f683b96ae04e53059f05b2594f4162c",
+    "omega_engine_woland/domain/intergates/payload_contract.py": "c525df0ebe46010e25ee84dca43462e560a134eb",
+    "omega_engine_woland/domain/models.py": "e0d6aefed6ad2dea4a51658333af7941cb96d874",
+    "omega_engine_woland/domain/native.py": "e0e2ad7909757edb581b5e93facd24e548b010d4",
+    "omega_engine_woland/domain/native_gate_check.py": "f93e7e2d5cf5ede086a2fe027f7ab0899fe0421a",
+    "omega_engine_woland/domain/network.py": "71981070666099fd1c0274cb3e814ee63ff7f3e4",
+    "omega_engine_woland/domain/packets.py": "ace381f798e6fe77a1791b5caf10cb8c1051e301",
+    "omega_engine_woland/domain/ports.py": "7bb33eaa8e9b1cc2a36ce1759ad9039d781fc36c",
+    "omega_engine_woland/domain/prompt_family.py": "35604810a507c05ac648e3cefc0b8d30131625f3",
+    "omega_engine_woland/domain/providers/__init__.py": "d5b478b999e68fcb75269f29bba111ef44c9bb1e",
+    "omega_engine_woland/domain/providers/allowlist.py": "fa3f808cd249967789a9faadb446d3db8d6bdebb",
+    "omega_engine_woland/domain/providers/attempt.py": "b48055642b78cbf57177d669bb8a9f1f1c9b1e75",
+    "omega_engine_woland/domain/providers/budget.py": "1b735de96e844d1a4b2cb02e98694cd44693fad4",
+    "omega_engine_woland/domain/providers/ledger.py": "aaf74ebe6d43a391141e359fb4d1e70dec5b6ad6",
+    "omega_engine_woland/domain/providers/ports.py": "cf2566759e6c2eb06bb02a69914870459c310e42",
+    "omega_engine_woland/domain/providers/types.py": "0468be507781b4cbe2d11fc55d5841f14f6e5802",
+    "omega_engine_woland/domain/specialization.py": "dca76a290aab05c87b0fbd5df5031337b2973462",
+    "omega_engine_woland/domain/topology.py": "7fbd701eaa436ea4352ad75b8148469b88958988",
+    "omega_engine_woland/infrastructure/__init__.py": "37890c54ebffa82ab9409800ebfb981709f0f844",
+    "omega_engine_woland/infrastructure/gate_occurrences.py": "1531038ae0875f9e0101cabb3873e4384aa15303",
+    "omega_engine_woland/infrastructure/native.py": "3fcc45bfd66659d3ef6e37f5c4ad277da84af1ef",
+    "omega_engine_woland/infrastructure/operad_binding.py": "84ea5fa8d611fb5d8472b5f62f40fe451f2b1c21",
+    "omega_engine_woland/infrastructure/prompt_geometry.py": "af416a81c038bd580c8f952161336093f1db45de",
+    "omega_engine_woland/infrastructure/providers/__init__.py": "80ca6d982b7b98b8cb50f79210d23bb303765a1d",
+    "omega_engine_woland/infrastructure/providers/adapters/__init__.py": "5169a4539775df294871621c3b15b819a0472b2f",
+    "omega_engine_woland/infrastructure/providers/adapters/model_backends.py": "0f639c2074b0ddedd966c99bca0ad79233a486ec",
+    "omega_engine_woland/infrastructure/providers/anthropic_messages.py": "0acd784fe86f38cf70c2b93b110aeea9159f46e1",
+    "omega_engine_woland/infrastructure/providers/budget_ledger.py": "2fcab59a04f1c387b94aff9ad75b26254d894e36",
+    "omega_engine_woland/infrastructure/providers/credential_source.py": "6d5723dd933d4c128d5b79df7636c5d9b32f8442",
+    "omega_engine_woland/infrastructure/providers/gateway.py": "c792f95360b530f0e2c37b2f6ba5463ba503e807",
+    "omega_engine_woland/infrastructure/providers/generation_reconciler.py": "f3021fbbdf050dafe43be90880e05cd4cbd5fd4d",
+    "omega_engine_woland/infrastructure/providers/http.py": "f2f49b031412ce3dfec6c32a03c803735992a728",
+    "omega_engine_woland/infrastructure/providers/llm_gateway.py": "6f816b6daeca9b5060ed55283a67ff4b1f21f421",
+    "omega_engine_woland/infrastructure/providers/openai_compat.py": "261b1a71f7570b551cd066c7b5224055452c88c5",
+    "omega_engine_woland/infrastructure/providers/openrouter_catalog.py": "97d5f9d17b5f27652d28f3ce7f40358ac0e4c96d",
+    "omega_engine_woland/infrastructure/providers/openrouter_transport.py": "ccf1fc36ed1acf7a51487594e0d6194f3ac67387",
+    "omega_engine_woland/infrastructure/providers/rust_budget.py": "d0fb18b8ac7c76d64ed9580c34acce3950df04ff",
+    "omega_engine_woland/infrastructure/providers/wire.py": "4e517307ccf528d5ee3eabdc8ff3632441913fa2",
+    "omega_engine_woland/infrastructure/source_file_reader.py": "686db1b281df531515e8d50225a5474ea30a1e12",
+    "omega_engine_woland/infrastructure/teamwork_anthropic.py": "521f337f9b9a905aebecbadb0b5f475677726cd3",
+    "omega_engine_woland/infrastructure/teamwork_intelligence_host.py": "f34daaca3d0c2aaad3f857f83db8d91fd2ece638",
+    "omega_engine_woland/infrastructure/teamwork_native_gates.py": "01e41864021e50ea24f6f9deae944fc44a07e421",
+    "omega_engine_woland/infrastructure/teamwork_remote.py": "63caacc4aa7d2ab0f234781b13bcc78230043fcc",
+    "omega_engine_woland/infrastructure/teamwork_retinue.py": "83e7bd439f28d825e58abe3f173b00590ef09b77",
+    "omega_engine_woland/tests/teamwork_support.py": "e368784f17d46f14800a9fe0a11e096ea1dcd518",
+    "omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml": "386c88d6683eb49778974f4329921a7e4bcd4c88",
+    "omega_engine_woland/the_master_and_margarita/wolands_retinue.yaml": "6c1392f25b29c39dfdebad508bd6591b4ebaddc6",
+    "omega_engine_woland/use_cases/__init__.py": "3778ccc6f4d304c6b55268aaa38de24991a71699",
+    "omega_engine_woland/use_cases/intelligence_digestion/__init__.py": "8aa02b071d96090d2b2a0e2603fe3a51cb099473",
+    "omega_engine_woland/use_cases/intelligence_digestion/archive_custody.py": "24f29f011d8d852b2112078aaa9d4a52723d627e",
+    "omega_engine_woland/use_cases/intelligence_digestion/archive_operations.py": "11e2ea2013d3de1738ef525d9e1ab131b2717c67",
+    "omega_engine_woland/use_cases/intelligence_digestion/digestion_models.py": "b0f6319c308be0af6cdca901a277a0dd0d67db76",
+    "omega_engine_woland/use_cases/intelligence_digestion/digestion_service.py": "0334bd3c630051cc31ebf933570cfeb002fcfc9e",
+    "omega_engine_woland/use_cases/intelligence_digestion/finding_extraction.py": "a62dd2dbf3baf642509edc81cfe207d728e488c2",
+    "omega_engine_woland/use_cases/intelligence_digestion/harvest_operations.py": "6a5c4c90c05cce1a473cfb3e47892c57fddf6281",
+    "omega_engine_woland/use_cases/intelligence_digestion/lifecycle_operations.py": "f0a0aa740165b13b6c11950f39cd0667f67c988b",
+    "omega_engine_woland/use_cases/intelligence_digestion/transfer_custody.py": "9c05ec0c350194ec80dafba6b6eb8efa4b060588",
+    "omega_engine_woland/use_cases/prompt_family_replay.py": "b107676e7c9ba8446877c635c45c7c3322f10aa5",
+    "omega_engine_woland/use_cases/providers/__init__.py": "482e0afcb1da42fe76ea7cfb3434f903bb48028d",
+    "omega_engine_woland/use_cases/providers/completion.py": "8619562c69ca6c416822cb9ed49171a0a162abc6",
+    "omega_engine_woland/use_cases/teamwork.py": "4361a9171fbbf5b4c2710cf790f6917450bda565",
+    "omega_engine_woland/use_cases/teamwork/actions.py": "1d101189f3fdea5c0f4c887aab3ab668045a0b6f",
+    "omega_engine_woland/use_cases/teamwork/allowance.py": "fb7a27be6c68ee6c6cb4f9f7fb8d2f1d08338f6e",
+    "omega_engine_woland/use_cases/teamwork/brief.py": "3569c2eed55d467e80e14bc155e04716a09d007f",
+    "omega_engine_woland/use_cases/teamwork/finding.py": "962d625bd1b719eb8f3fc16929457d0af3d7ba2d",
+    "omega_engine_woland/use_cases/teamwork/legacy.py": "60b0400d2ec5d616bad5624f80d7289bc2873694",
+    "omega_engine_woland/use_cases/teamwork/run.py": "e2d99e29bfcbef5d68566e08be4c694cd0ff6ed5",
+    "omega_engine_woland/use_cases/teamwork/trace_v3.py": "b6a9d55972a3c64390648f8cfa7d4d1f55986100",
+    "omega_engine_woland/use_cases/teamwork/verdict.py": "ffe233c74daa0f4dfa9fc0d182072cf4156af393",
+    "omega_engine_woland/use_cases/teamwork_pfp.py": "2b51f9ab4b73cf3546cc6391bdfe79d541770d11",
+    "omega_engine_woland/use_cases/teamwork_schedule.py": "3331c9b36caf27b82e86d97174e45da7bf5c9fe5"
+  },
+  "commands": [
+    {
+      "command": "Anomalon venv python.exe -c <pinned v4 simulated reviewer runs>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "84ce2fdf8231abd2b82514d913b60ffb1ca3769ba00288aa4ac06eb2329b9887"
+    },
+    {
+      "command": "lean Review.lean",
+      "tool": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "exit": 0,
+      "source_sha256": "6ba276d0566b88314203e618774f024598ed25206a313ac67b341b38da0808f4",
+      "axiom_output": [
+        "'ReviewAtFixedViews.reopenChanged_min_cost' depends on axioms: [propext, Quot.sound]",
+        "'ReviewAtFixedViews.universal_replay_iff_view_eq' does not depend on any axioms",
+        "'ReviewAtFixedViews.selective_valid_iff_view_eq' does not depend on any axioms",
+        "'ReviewAtFixedViews.reopenChanged_valid' depends on axioms: [propext]",
+        "'ReviewAtFixedViews.reopenChanged_least' depends on axioms: [propext]",
+        "'ReviewAtFixedViews.selective_matches_full' depends on axioms: [propext]"
+      ]
+    },
+    {
+      "command": "rustc --edition 2021 -O -C debuginfo=0 review.rs -o review-rechecked.exe; review-rechecked.exe",
+      "tool": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "exit": 0,
+      "source_sha256": "7243c5847ed493e47d94c87f42eab8573a3b12b0261d0fbd660f5122b72abb0e",
+      "stdout": "65536 view-change cases, 524288 schedules, 228096 fixture cost units saved"
+    }
+  ],
+  "boundary": "The pinned v4 coordinator used scripted reviewer replies and the prior one-shot adapter for the single native intake gate per run. Each run stopped at its first action after the repair review. No original checker ran.",
+  "native_bridge": {
+    "sha256": "7a7f0eede6b5e69a14fdfbeafff9e381918631d8594c163352e989c57869132b",
+    "receipt": "../woland_v4_check_boundary/post_check_replay.json"
+  },
+  "fixture_comparison": "The first reviewer finding was always assigned to Polina and concerned the primary fixture. Annushka was clean and checks only the nominated dependency's bytes. After repairing the primary, the dependency-change control rewrites the dependency, and the disjoint control leaves it fixed.",
+  "observations": 112,
+  "cases": [
+    {
+      "actions": [
+        {
+          "action_id": "4daf604039a9be2b3bbea4d88a33f7378d4b668a1353bad0471fe5afbb115968",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "hella"
+        },
+        {
+          "action_id": "13bfe9d683efea049a1db5b137ccfc0662503b823d34386a060c82d59cb7037d",
+          "after_repair": false,
+          "findings": [],
+          "kind": "native_gates",
+          "phase": "native_intake",
+          "role": "host_native_gates"
+        },
+        {
+          "action_id": "5cf574603e517a5cb8ae4d2ad95791f93a7533734bf8c697f55da3d4242e3774",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "azazello"
+        },
+        {
+          "action_id": "f2ed38d1a44515430efab4c99e8848cc21e404dfafda4bc8704f916463c9c5d5",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "natasha"
+        },
+        {
+          "action_id": "d8d4214e1ffd11a30812066406463069b9a06c1c452d0a60dd1d4bcfefd39d33",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "yaroslava"
+        },
+        {
+          "action_id": "96ad8f7622c7e8df5873102d1c8989110f20fd130016be1df50ba3a4cdd032e3",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "begemot"
+        },
+        {
+          "action_id": "892d6c25c59b84a5d34a24ae6f67dc49e5c6c63f0bdbbc26400c255455c3159c",
+          "after_repair": false,
+          "findings": [],
+          "kind": "build",
+          "phase": "build",
+          "role": "jeremy"
+        },
+        {
+          "action_id": "325c5f93ca1e45f9f8c349711c0d35085c5ffbb54e3febac6cd7d8d132ae0ee7",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "729e1a485d86e2269b036a699987b4d44815f4e8eae66262467c89245f98a35a",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "annushka"
+        },
+        {
+          "action_id": "66b461ea3990fd5abfbcc67c60a85b9e91c267e57c19d6fa90238ee8d233ae93",
+          "after_repair": false,
+          "findings": [
+            "Primary fixture needs its declared repair."
+          ],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "6a0399e81756a403bcf21cb9a96efe4728e3ee518b06a3815b49900f8e821e0f",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "bengalsky"
+        },
+        {
+          "action_id": "0deae2acc7350997d1a5145dcf3aa6e70be21e0bf477e1cba9ef2d0870137be5",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "stravinsky"
+        },
+        {
+          "action_id": "5d6f0f3b270f53191bb5ef445acad26453a13eaaf2b1697cd3a1623bd7c8c076",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "liudmila"
+        },
+        {
+          "action_id": "b33910ba5e0459cee1daaa2ca31b7d749cc98496db9ff20bcd70f1b2ddb83fe1",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "levy_matvei"
+        },
+        {
+          "action_id": "d298ec16882cadcc61780867ef38e5a6fb88ee63b707aa7d1d47104975cb5847",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "aphranius"
+        },
+        {
+          "action_id": "470d72c45c57f31ca38ec0ffc3f9ffdca0d61341b54774d19fd86078e42f78ab",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "pontius_pilate"
+        },
+        {
+          "action_id": "27e65e1781b9b5617a1ad652582189664aab5d56f448b2fac980f6b6ea705b40",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "mark_ratslayer"
+        },
+        {
+          "action_id": "3c64c8dd9b8e26941d56aa6ed9da58db40b34a55c2b600e0e8ef715849943d53",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "yeshua"
+        },
+        {
+          "action_id": "2439103d88e4b201bd9e8275a0f59ee7d27bd853b365672998bf412b45b7ea76",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "margarita"
+        },
+        {
+          "action_id": "f0fb8389fea9ef205657401602ae336680f6f8a57206d2d1a0ecbf07fee462dd",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "abadonna"
+        },
+        {
+          "action_id": "daf9d59271f16901a4e9066016bea8c20af25b29bd689a7102343d5d077cc454",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "master"
+        },
+        {
+          "action_id": "4d66c77590c9c51dce56820dd5ff64395cc211d91aca250c8ffc44f4385c8db3",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        },
+        {
+          "action_id": "cead21414e87c01a8297be22d1cab62468e8501e4301feacca437369e2e28549",
+          "after_repair": true,
+          "findings": [],
+          "kind": "repair",
+          "phase": "repair",
+          "role": "margarita"
+        },
+        {
+          "action_id": "598d2699f1edd69306a7c0480eab6264d83b4be0763819617a7515fd94fe0abd",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "123bbf237cf35be48136361b0045a6b52edf0a7f7749d4ecc9da8d8162d21224",
+          "after_repair": true,
+          "findings": [
+            "Dependency fixture no longer satisfies its check."
+          ],
+          "kind": "review",
+          "phase": "review",
+          "role": "annushka"
+        },
+        {
+          "action_id": "c938ba95384b485505b144f8ea56c1903fba4d0313d3bae5e87bbb643ea5ba55",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "811caf35867943fff10681bd1a2db282f44597b60d00f92c9a1c555a38ccab66",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "bengalsky"
+        },
+        {
+          "action_id": "c3ace3da067893eeef4da6d53377aa6bb910b8b3f25dced0d646c85f2c9c3be8",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "stravinsky"
+        },
+        {
+          "action_id": "42c5695082c16bbf4570b600f162c5542fba6368e7b4366d6ca8f04b3c3c01c5",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "liudmila"
+        },
+        {
+          "action_id": "aa41658a528eafb8a905381bf9c89064da8225dc1b6dec2db3ccd22a87ff77bd",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "levy_matvei"
+        },
+        {
+          "action_id": "e00f53439a65d5e47dfaef76850d1c5a4fc4b8e5aeb99f11412dbfe193392878",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "aphranius"
+        },
+        {
+          "action_id": "543b8b728beea01ba803397a4cc37aae8c9a352ae91e93b7e903c61821cc181d",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "pontius_pilate"
+        },
+        {
+          "action_id": "1beac36da05134495c68454944adfef728ef1638054c320b4db5ba17634fdc15",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "mark_ratslayer"
+        },
+        {
+          "action_id": "12dc36ff3aa9a0f1b6627be479be9cc30d38215a1f0401f95167ea04d9976fd3",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "yeshua"
+        },
+        {
+          "action_id": "987868a8688e6fbbbaeef85fa1fb031f10c44b301ebfa9ca386d9150a2fb94c1",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "margarita"
+        },
+        {
+          "action_id": "2c6fe798eb3e92d6120baf976ecd40cf68bb64dc2d5b8a41fda2e3a6bf5ac280",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "abadonna"
+        },
+        {
+          "action_id": "25f7e4559ac82a7ff30fa533941e4e94b5cff9f7f6b2076f95c188a2fada9dd6",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "master"
+        },
+        {
+          "action_id": "49ee800e66d1ca325966dc1dbd34ec786d7e076e07dd3fe2199e20282c04101c",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        }
+      ],
+      "after_repair_sha256": {
+        "dependency": "ebd303fa4e19661f9a3e0a964822011fd3405c455e05f61ddb7fb041f823110c",
+        "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+      },
+      "case": "dependency-full",
+      "changed_dependency": true,
+      "host_evaluations": 0,
+      "initial_reviews": [
+        "koroviev",
+        "annushka",
+        "polina",
+        "bengalsky",
+        "stravinsky",
+        "liudmila",
+        "levy_matvei",
+        "aphranius",
+        "pontius_pilate",
+        "mark_ratslayer",
+        "yeshua",
+        "margarita",
+        "abadonna",
+        "master",
+        "woland"
+      ],
+      "intake_receipts": [
+        {
+          "phase": "native_intake",
+          "receipt_sha256": "3c23c072474854d21325b08d7572b39c7ba0ad12b626189ec607078c848a8279",
+          "wire_sha256": "66b48e109cf613b0c09612e5e6a0cd5abf1f6e6346784e51ce45a88034e165b8"
+        }
+      ],
+      "pending_findings": [
+        "Dependency fixture no longer satisfies its check."
+      ],
+      "pending_kind": "repair",
+      "pending_phase": "repair",
+      "repair_reviews": [
+        "koroviev",
+        "annushka",
+        "polina",
+        "bengalsky",
+        "stravinsky",
+        "liudmila",
+        "levy_matvei",
+        "aphranius",
+        "pontius_pilate",
+        "mark_ratslayer",
+        "yeshua",
+        "margarita",
+        "abadonna",
+        "master",
+        "woland"
+      ],
+      "retinue_skips": [],
+      "roundtrip_matches": true,
+      "schedule": "full_default",
+      "schema": "omega.woland.teamwork.v4",
+      "trace_sha256": "3b450f04bb0b6466c806dfea25668a9597e9ed679e5c99eac8617e835a899e93",
+      "verdict": "OPEN_RESIDUAL",
+      "reviewed_artifact_sha256": {
+        "before": {
+          "primary": "05d6f3823d173e789a43fdbe4c1a938462cb7beb96688d0502ecd35a5a037292",
+          "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9"
+        },
+        "after": {
+          "dependency": "ebd303fa4e19661f9a3e0a964822011fd3405c455e05f61ddb7fb041f823110c",
+          "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+        }
+      }
+    },
+    {
+      "actions": [
+        {
+          "action_id": "afa3b82ba255a3bce90a23cbba832aca2fde80f451009f08f8c9278222941726",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "hella"
+        },
+        {
+          "action_id": "91429a6e2bc27d0521b5ac22195e7f4c1c93738e1f5efd24dbe499d1d53baa3d",
+          "after_repair": false,
+          "findings": [],
+          "kind": "native_gates",
+          "phase": "native_intake",
+          "role": "host_native_gates"
+        },
+        {
+          "action_id": "956e213b90555050e63fcd80eb9a88337c2cc25d01b06cb9f81d6e9c1a590e57",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "azazello"
+        },
+        {
+          "action_id": "915a9e753c9ffe3559dbec0f07251d477eed6955a244d5c48ae01ef6b40a7657",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "natasha"
+        },
+        {
+          "action_id": "813b0c5c23e3fd516138ce9d89d53d65d01ad9754866d2718c01dea20734ea9c",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "yaroslava"
+        },
+        {
+          "action_id": "51bcb6ebb2dc8cbd7c97417df9324892e8313898aa0fe009be1ad3d9fef709f1",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "begemot"
+        },
+        {
+          "action_id": "c28ce83fdbd519cf00f3c19cd00574cc11e02ac0b0382ff6aa192f1da5c37a86",
+          "after_repair": false,
+          "findings": [],
+          "kind": "build",
+          "phase": "build",
+          "role": "jeremy"
+        },
+        {
+          "action_id": "b3a48845e679ca46a08a04433d0f3df20f5077ed95a74e27dd9263e766aaa7d0",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "4ac445b16004663f12d8251da6397379d1762cbb7521fa4c9db8db69a226df77",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "annushka"
+        },
+        {
+          "action_id": "7ebee14a11be1833faa32a0c54312e754feed92710b4ed8ef0af5e40b1225092",
+          "after_repair": false,
+          "findings": [
+            "Primary fixture needs its declared repair."
+          ],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "d1c4a58ce4da94b3dad7a94c5fb2c9cca5d5038700b3d0f50593e781748abfaa",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "bengalsky"
+        },
+        {
+          "action_id": "63425fa440aecec6d3d8b49d4ffd97ea165c214b5e5e1a760d07887404e2152f",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "stravinsky"
+        },
+        {
+          "action_id": "cd9fec38e15fd3404901a7b317ef1420233e8f49900447bc4eb595698bd58b8b",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "liudmila"
+        },
+        {
+          "action_id": "8a648d57322d2b59d48df15c4cd6c4d91c9070d1485cb68521082a35a69b921a",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        },
+        {
+          "action_id": "2a9464477355bbc40e411227dee5d242d0feb150161379a5dc5bf3dfbf0423d4",
+          "after_repair": true,
+          "findings": [],
+          "kind": "repair",
+          "phase": "repair",
+          "role": "margarita"
+        },
+        {
+          "action_id": "6eccc3635975cf43ae4d86b9bd53b77bdc523149742325299ec4a81a6f8a9445",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "5fd566d62fc9b44788971cc0d98ca425f89abed836487badcc28e2bd1965133b",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "3cbc2ecf203e6599664198d5cf3317c3c1b3033e778b897b8913e3edecfd3835",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        }
+      ],
+      "after_repair_sha256": {
+        "dependency": "ebd303fa4e19661f9a3e0a964822011fd3405c455e05f61ddb7fb041f823110c",
+        "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+      },
+      "case": "dependency-quorum3",
+      "changed_dependency": true,
+      "host_evaluations": 0,
+      "initial_reviews": [
+        "koroviev",
+        "annushka",
+        "polina",
+        "bengalsky",
+        "stravinsky",
+        "liudmila",
+        "woland"
+      ],
+      "intake_receipts": [
+        {
+          "phase": "native_intake",
+          "receipt_sha256": "d06c798b845b96bbeb3956ec2dbb88f705a5d6435e6f36f3d7477808ebb77707",
+          "wire_sha256": "0f275a76ec029c139b0f112d5784063caa39f5e4c4c47641ba6901f4430bfd79"
+        }
+      ],
+      "pending_findings": [],
+      "pending_kind": "native_gates",
+      "pending_phase": "native_pre",
+      "repair_reviews": [
+        "koroviev",
+        "polina",
+        "woland"
+      ],
+      "retinue_skips": [
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "levy_matvei"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "aphranius"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "pontius_pilate"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "mark_ratslayer"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "yeshua"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "margarita"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "abadonna"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "master"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "annushka"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "bengalsky"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "stravinsky"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "liudmila"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "levy_matvei"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "aphranius"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "pontius_pilate"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "mark_ratslayer"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "yeshua"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "margarita"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "abadonna"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "master"
+        }
+      ],
+      "roundtrip_matches": true,
+      "schedule": "quorum3",
+      "schema": "omega.woland.teamwork.v4",
+      "trace_sha256": "419c85bfe5296c8e99e83399482ef01c735d83dd244d20f1fa0a37e398b38298",
+      "verdict": "OPEN_RESIDUAL",
+      "reviewed_artifact_sha256": {
+        "before": {
+          "primary": "05d6f3823d173e789a43fdbe4c1a938462cb7beb96688d0502ecd35a5a037292",
+          "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9"
+        },
+        "after": {
+          "dependency": "ebd303fa4e19661f9a3e0a964822011fd3405c455e05f61ddb7fb041f823110c",
+          "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+        }
+      }
+    },
+    {
+      "actions": [
+        {
+          "action_id": "482c220cd098c9613d63aaddae2b28568da7a85b8bb1a19fec644a7a5dfe7e4f",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "hella"
+        },
+        {
+          "action_id": "f466765dea6fb63f9b1a5ca7582b34e8dd497e9a0bb533d0cd72d2637f15d285",
+          "after_repair": false,
+          "findings": [],
+          "kind": "native_gates",
+          "phase": "native_intake",
+          "role": "host_native_gates"
+        },
+        {
+          "action_id": "12d0db1c2a3f35265b70b40a5fd31686ab351e7ba0e1402a2242ac2fa0f76c8d",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "azazello"
+        },
+        {
+          "action_id": "c856347412d4990a9a506ed41e78073ae55cb09261ecd11b6a873e8d00fb0d79",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "natasha"
+        },
+        {
+          "action_id": "9075ff946560541536e5c89e4d3c037164657662a7a8b845f076988844ef8a61",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "yaroslava"
+        },
+        {
+          "action_id": "acb5bed170d1f1df94066a799283ad581acef73cd2586655de50dc1b0865da44",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "begemot"
+        },
+        {
+          "action_id": "a2106983d3e811987c70fed60dd7e64c5cc11a728e106359f93d556df6302ea7",
+          "after_repair": false,
+          "findings": [],
+          "kind": "build",
+          "phase": "build",
+          "role": "jeremy"
+        },
+        {
+          "action_id": "ef6e29284de38484a07cc921bb9a57942e51e8233e53cca3c4d9287c68c12896",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "122acf7554dc7041bb863ebceacb3832fbbb3e5fb2414f57a93bb4d5c4bd6908",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "annushka"
+        },
+        {
+          "action_id": "6ad8815e8a05c8414324a520dc3d3b3ed52e0ef0f56fb9d861155d4cb84e97af",
+          "after_repair": false,
+          "findings": [
+            "Primary fixture needs its declared repair."
+          ],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "a1665eac486826bc94969457274ba19ca9c3799f34209dd061afe949f7ecddd4",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "bengalsky"
+        },
+        {
+          "action_id": "d87facf3e8b03bc6351100a228d9d5e21cc63ce0fd584eb0ce36565a9dd46a3c",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "stravinsky"
+        },
+        {
+          "action_id": "555f5f14a1602ec24c9f6c7a6629a0d9014571b3bd4edfab7463c58f698b05e0",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "liudmila"
+        },
+        {
+          "action_id": "adca19d801eb278248a106a3ecc3ca1389c851b881cdcef7750ffa828a9b6a57",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "levy_matvei"
+        },
+        {
+          "action_id": "dfcb73319f1c133d7dc8df8ec6b2e6a91af74531e781c386ba016b377aa43358",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "aphranius"
+        },
+        {
+          "action_id": "6ecb52a7cdc2b7ed1098d7a7757beb240e561d8e0315d5e8fd0e37c9f95b8b53",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "pontius_pilate"
+        },
+        {
+          "action_id": "a24fdd71fef63a2e18456b5f135b5933a020150e7882612afdde0febdb849730",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "mark_ratslayer"
+        },
+        {
+          "action_id": "4198ecff669b6d76e6315ae13b789abf002bb91044138f8a082e003509ee39aa",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "yeshua"
+        },
+        {
+          "action_id": "8b47632350a069ab1e564a64b23c8daae795855d4b47103d258875535627cb71",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "margarita"
+        },
+        {
+          "action_id": "e855c8596b20851d827019b81b3ef1ff92754ad1f15035f77be6cab3266f54b5",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "abadonna"
+        },
+        {
+          "action_id": "5271afa81d57f174b7b9276f6359f4ce859c89e2559282cfb4cc144a34b78ef2",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "master"
+        },
+        {
+          "action_id": "8d232f1818d980f45b78c34140c78c75686102ef834003dcebe134957e08db87",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        },
+        {
+          "action_id": "26dfa7ee2dbcd166b80e80ae36304fb5dbd07f7dc1bb3c0b737f15259423e12a",
+          "after_repair": true,
+          "findings": [],
+          "kind": "repair",
+          "phase": "repair",
+          "role": "margarita"
+        },
+        {
+          "action_id": "5c7eef40b260aced7b558f39fde0f1a5b0491e803d8952ab7f47dce277e010c7",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "97c005afd2549089ddb63fad39fce73f4ef4f46f302bf010b3fc1d5f9230bbfc",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "annushka"
+        },
+        {
+          "action_id": "7e5c1e9daefda71d4669a2d2844824a61bf7097d46d49bf236d48d61ee5570c0",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "2ecb0ccbd4e1616fe181d6bfa044c435ea4f3a5ab9210687ac58b0afde29a890",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "bengalsky"
+        },
+        {
+          "action_id": "c1541274c3a6f1bed0c92b994c061bb36472e8be86860f028a11f7ef9b24768b",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "stravinsky"
+        },
+        {
+          "action_id": "b5478e876606df420c3e892765a92a6b7500fefee8cf26e7acb8d98d5b99df22",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "liudmila"
+        },
+        {
+          "action_id": "5fc85cd535625b3c81d6506271c1859e0b5a4afac5509a05e30b87b9dc742ef0",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "levy_matvei"
+        },
+        {
+          "action_id": "4e970887b9c47df8cb8693a3c5bcca2f68a82b560032534c82c7519496dd9e05",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "aphranius"
+        },
+        {
+          "action_id": "fc2b0dab8cba7d637b49efa863cb740194618ee14d6994fe26464829cf593c2e",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "pontius_pilate"
+        },
+        {
+          "action_id": "4a985ea449d5f6bb5d28d18ef6b5f07d2ae1d209ed845284182b0aadba1f07ff",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "mark_ratslayer"
+        },
+        {
+          "action_id": "4c421a1f972ad9a36cf02524887a3aa3ef831afd19bb97522abe1894a7504b6f",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "yeshua"
+        },
+        {
+          "action_id": "8028ef4b8c710b29d360fe422ac4a72644dc8e1c97946e9865d9b49d35e7134c",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "margarita"
+        },
+        {
+          "action_id": "2fba61a18d3ce71aa6876c3a894160491d780e81f4ce02e288eeaadb56c5f599",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "abadonna"
+        },
+        {
+          "action_id": "73b73aa87aae863e2efd7f374a58419c3d32a425ac3f7feac5f96de95df05301",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "master"
+        },
+        {
+          "action_id": "4ab599ecd629a2082d3a8f2952536fda2404a073c1a5f3cb9f54071b2ca8d81b",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        }
+      ],
+      "after_repair_sha256": {
+        "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9",
+        "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+      },
+      "case": "disjoint-full",
+      "changed_dependency": false,
+      "host_evaluations": 0,
+      "initial_reviews": [
+        "koroviev",
+        "annushka",
+        "polina",
+        "bengalsky",
+        "stravinsky",
+        "liudmila",
+        "levy_matvei",
+        "aphranius",
+        "pontius_pilate",
+        "mark_ratslayer",
+        "yeshua",
+        "margarita",
+        "abadonna",
+        "master",
+        "woland"
+      ],
+      "intake_receipts": [
+        {
+          "phase": "native_intake",
+          "receipt_sha256": "5bdc848a0fabec63feaf77440967fd21082f8f28a848c8b7a0a9d745c29bf884",
+          "wire_sha256": "2fe53650d0679c3b4dc2b21a1c9880889db7732aa9457ff60e173e678684c69d"
+        }
+      ],
+      "pending_findings": [],
+      "pending_kind": "native_gates",
+      "pending_phase": "native_pre",
+      "repair_reviews": [
+        "koroviev",
+        "annushka",
+        "polina",
+        "bengalsky",
+        "stravinsky",
+        "liudmila",
+        "levy_matvei",
+        "aphranius",
+        "pontius_pilate",
+        "mark_ratslayer",
+        "yeshua",
+        "margarita",
+        "abadonna",
+        "master",
+        "woland"
+      ],
+      "retinue_skips": [],
+      "roundtrip_matches": true,
+      "schedule": "full_default",
+      "schema": "omega.woland.teamwork.v4",
+      "trace_sha256": "e65eab2ceb96816eef31dcad0d20bea7a5eb3adea06cba2aa9bff503e69b33d0",
+      "verdict": "OPEN_RESIDUAL",
+      "reviewed_artifact_sha256": {
+        "before": {
+          "primary": "05d6f3823d173e789a43fdbe4c1a938462cb7beb96688d0502ecd35a5a037292",
+          "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9"
+        },
+        "after": {
+          "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9",
+          "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+        }
+      }
+    },
+    {
+      "actions": [
+        {
+          "action_id": "b238abaae2603f848d78ce405a4168507733ef3be98d66ab0e5ab4e8ccd05e82",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "hella"
+        },
+        {
+          "action_id": "760496616fab28503a80c64d87b248eaa72bbcf57cc37f98cc98c40929be7eeb",
+          "after_repair": false,
+          "findings": [],
+          "kind": "native_gates",
+          "phase": "native_intake",
+          "role": "host_native_gates"
+        },
+        {
+          "action_id": "0aee6ee0943e4c21223ddccf67e3667682a8e7c4f2128f7fdd7c12105d475d80",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "azazello"
+        },
+        {
+          "action_id": "feb03acf06e7c8698324154ea5a453364271414f20a8346d68b152baffb759e4",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "natasha"
+        },
+        {
+          "action_id": "3055e158a11f4d10685c477957f1f8c4756e08167960fd1b432b4aa4cdc8c5c6",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "yaroslava"
+        },
+        {
+          "action_id": "27a0c298f071f8b6d920aab24aa2d549601ccf48fc30cb758f28f8f9800555c9",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "intake",
+          "role": "begemot"
+        },
+        {
+          "action_id": "66fe144399b2434a42a3df2c25a49f45fbc28798be4405074efcfeec785ccfa7",
+          "after_repair": false,
+          "findings": [],
+          "kind": "build",
+          "phase": "build",
+          "role": "jeremy"
+        },
+        {
+          "action_id": "3b2e65a76f1cce45ace92e6561939e158736f8b20555623a754f8a8c3103d7eb",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "6ee234b9a8e8d89cc14ca7e991fbd758af12bcae2d98901c37a347841fb49da7",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "annushka"
+        },
+        {
+          "action_id": "ade6b161f75072aaea4d338676819ea3b6ce20752d64f8836e5a49eb6c67248c",
+          "after_repair": false,
+          "findings": [
+            "Primary fixture needs its declared repair."
+          ],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "44ca8b3ab62b8623843c096984aeac033c46c90e8440f39c32a5b8637cc8c883",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "bengalsky"
+        },
+        {
+          "action_id": "a19c38575a762d23f068a2f67cba271dc853835694c952cb3fb98b1adad92d93",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "stravinsky"
+        },
+        {
+          "action_id": "828f02da6cc5b67b8a51c7234b318d0cd57600b3bb228eae80f2acadc24ecd3f",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "liudmila"
+        },
+        {
+          "action_id": "bae145d9f27ebe5c915eaab7bae008aa58ebd818b742aa43a76b7995ccf77b4b",
+          "after_repair": false,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        },
+        {
+          "action_id": "f199e971cd59618ab9e76a965795cfa4da8884dcfcdb1df5892e17739a07e7ac",
+          "after_repair": true,
+          "findings": [],
+          "kind": "repair",
+          "phase": "repair",
+          "role": "margarita"
+        },
+        {
+          "action_id": "90ef5922ded08555c503ba6c3a07698152cc63e32bdc5660808eb3e9165e5919",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "koroviev"
+        },
+        {
+          "action_id": "4c1079ea54722aed62fb00cdc257303971faeabb7b4898d9a4af624fede37e63",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "polina"
+        },
+        {
+          "action_id": "bf23eda51dac1f24cc9c63b393dc1546dc22262dd116fb8dde76292ec28a2f20",
+          "after_repair": true,
+          "findings": [],
+          "kind": "review",
+          "phase": "review",
+          "role": "woland"
+        }
+      ],
+      "after_repair_sha256": {
+        "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9",
+        "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+      },
+      "case": "disjoint-quorum3",
+      "changed_dependency": false,
+      "host_evaluations": 0,
+      "initial_reviews": [
+        "koroviev",
+        "annushka",
+        "polina",
+        "bengalsky",
+        "stravinsky",
+        "liudmila",
+        "woland"
+      ],
+      "intake_receipts": [
+        {
+          "phase": "native_intake",
+          "receipt_sha256": "687538bd6929a4f2782e84b0a486b1bf8846c09d08e370b7dc606ae2003bd91b",
+          "wire_sha256": "b5f9a3e9c7051d4cc2b2fd096152b5488d959145ba5d284059d35491f6493018"
+        }
+      ],
+      "pending_findings": [],
+      "pending_kind": "native_gates",
+      "pending_phase": "native_pre",
+      "repair_reviews": [
+        "koroviev",
+        "polina",
+        "woland"
+      ],
+      "retinue_skips": [
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "levy_matvei"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "aphranius"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "pontius_pilate"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "mark_ratslayer"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "yeshua"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "margarita"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "abadonna"
+        },
+        {
+          "cohort": 1,
+          "reason": "QUORUM_REACHED",
+          "role_id": "master"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "annushka"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "bengalsky"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "stravinsky"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "liudmila"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "levy_matvei"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "aphranius"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "pontius_pilate"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "mark_ratslayer"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "yeshua"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "margarita"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "abadonna"
+        },
+        {
+          "cohort": 2,
+          "reason": "REPAIR_COHORT_SCOPE",
+          "role_id": "master"
+        }
+      ],
+      "roundtrip_matches": true,
+      "schedule": "quorum3",
+      "schema": "omega.woland.teamwork.v4",
+      "trace_sha256": "63fbdbec67106d6b69fff40c7eb4bb53b3a983bf39ce7fe4ccd550314f96e45f",
+      "verdict": "OPEN_RESIDUAL",
+      "reviewed_artifact_sha256": {
+        "before": {
+          "primary": "05d6f3823d173e789a43fdbe4c1a938462cb7beb96688d0502ecd35a5a037292",
+          "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9"
+        },
+        "after": {
+          "dependency": "d6335c3468bf8d4caf25fb8e67c08e31a461a4a4700b8ebbe617f598fb447fa9",
+          "primary": "f58fd755aaa7338d66ff8a1b0cf47cf3ee053f544224aaf646e3d8769a45e525"
+        }
+      }
+    }
+  ],
+  "open_scope": [
+    "Runtime identification of complete reviewer views and transitive dependencies",
+    "Production scheduling and model behavior",
+    "Original checker verdicts and end-to-end run cost",
+    "AuthorityEffect remains None"
+  ]
+}

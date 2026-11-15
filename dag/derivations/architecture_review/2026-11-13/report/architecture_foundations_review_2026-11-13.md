@@ -76,6 +76,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T3. Woland mechanisms and their mathematical scope
 
+[ran] A [post-repair fixture](../architecture_foundations_review_2026-11-13.md#woland-v4-re-review-after-a-dependency-change) found that `quorum3` can skip a previously clean reviewer after the dependency she checks changes. The full schedule requested another repair on those same artifact bytes.
+
 [ran] The [v4 post-check replay](../architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) observed `CHECK_PASSED` alongside `blocked` when a newly required native predicate returned `HOLD`. The one-shot replay covers two declared scopes through `native_post`.
 
 | Mechanism | Pinned behavior and remaining obligation |
