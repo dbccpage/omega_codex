@@ -1,0 +1,113 @@
+{
+  "schema": "omega_codex.lggr_p1_assessment_validation/1",
+  "status": "DOCUMENTATION_AND_CURRENT_REMOTE_MATCH_VERIFIED_EMPIRICAL_OPEN",
+  "reviewed_at": "2026-11-15T02:25:34.157Z",
+  "review_kind": "same_author",
+  "independent_review": false,
+  "source_inputs": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "source_matches": true
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "source_matches": true
+    }
+  ],
+  "source_protocol_sha256_lf": "291aa40ce684f64ffd12ff458f7f65a3522078ccee681f5366e6cac28ee95671",
+  "source_protocol_matches": true,
+  "related_proofs": [
+    {
+      "id": "DER-162",
+      "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "equals_remote_main": true
+    },
+    {
+      "id": "DER-364",
+      "source": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+      "equals_remote_main": true
+    },
+    {
+      "id": "DER-9105",
+      "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "equals_remote_main": true
+    },
+    {
+      "id": "DER-9106",
+      "source": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "equals_remote_main": true
+    },
+    {
+      "id": "DER-9122",
+      "source": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+      "equals_remote_main": true
+    }
+  ],
+  "remote_main_commit": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "remote_tree": "4047a306a37bb083b529cae65a0b037d9ed6de2c",
+  "local_tree_matches_remote": true,
+  "protocol_requirements": 8,
+  "checkpoint_artifacts": [
+    {
+      "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.md",
+      "sha256": "48502a82c2277bd6fbf6d7a05774a8b6ae1585645f3b77157def1dc1a1806b0e"
+    },
+    {
+      "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.json",
+      "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+      "exit_code": 0
+    },
+    {
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "exit_code": 0
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_derivation_dag -- --test-threads=1",
+      "exit_code": 0,
+      "passed": 22,
+      "failed": 0,
+      "ignored": 0
+    }
+  ],
+  "logs": {
+    "dag": {
+      "path": "dag/derivations/archive_review/lggr_volume_i_p1/execution_dag.txt",
+      "sha256": "b5e03296c1ce6bc2096e0d5eb17b92aa77e78c24d69a872a9755788c856068c2"
+    },
+    "atlas": {
+      "path": "dag/derivations/archive_review/lggr_volume_i_p1/execution_atlas.txt",
+      "sha256": "0388e6027d198ea2f80b9bb6b697c71011dd8eed0629960a04bd1be5d600be70"
+    },
+    "regressions": {
+      "path": "dag/derivations/archive_review/lggr_volume_i_p1/execution_regressions.txt",
+      "sha256": "e37128430d2ef07125e5ce769756d794e2fb3b5f7b753133b0c7da056fa04536"
+    }
+  },
+  "failed_attempts": [
+    {
+      "path": "dag/derivations/archive_review/lggr_volume_i_p1/atlas_initial_anchor.txt",
+      "reason": "An explicit ledger anchor was interpreted as an extra DAG node; used the normal Markdown heading anchor for this non-node assessment and reran successfully."
+    }
+  ],
+  "new_lean_theorems": 0,
+  "new_rust_implementation": false,
+  "new_experiment": false,
+  "source_claim_derived": false,
+  "complete_remote_import": false,
+  "lggr_deletion_eligible": false,
+  "required_build_gates_triggered": [],
+  "required_gate_basis": "Only Atlas prose, DAG review checkpoint, assessment/evidence and log attributes changed; no Lean/Rust/workspace-manifest path changed.",
+  "full_workspace_test_suite_run": false
+}

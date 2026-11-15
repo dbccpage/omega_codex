@@ -173,3 +173,6 @@ dag/derivations/09_information/der_9129/evidence/*.log -text -whitespace
 dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean -text
 dag/derivations/09_information/der_9129/evidence/comparison.tsv -text
 dag/derivations/09_information/der_9129/evidence/lean.json -text
+
+# P1 assessment raw validation logs.
+dag/derivations/archive_review/lggr_volume_i_p1/*.txt -text -whitespace

@@ -1,0 +1,39 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 5.41s
+     Running tests\test_derivation_dag.rs (code\rust\target\debug\deps\test_derivation_dag-4c1232841d7393fa.exe)
+
+running 22 tests
+test bucket_count_mismatch_fails_closed ... ok
+test canonical_dag_validates ... ok
+test claim_hygiene_violations_fail_closed ... ok
+test cycle_detection_fails_closed ... ok
+test dangling_node_id_reference_in_statement_fails_closed ... ok
+test derived_conditionally_without_bridge_provider_fails_closed ... ok
+test derived_node_without_executable_artifacts_fails_closed ... ok
+test derived_without_s0_host_admission_fails_closed ... ok
+test epistemic_ordering_violations_fail_closed ... ok
+test missing_artifact_files_fail_closed ... ok
+test missing_lean_module_fails_closed ... ok
+test missing_research_map_ref_fails_closed ... ok
+test missing_theorem_in_receipt_fails_closed ... ok
+test removing_all_requires_admission_edges_fails_closed ... ok
+test removing_single_requires_admission_edge_with_compensating_edge_fails_closed ... ok
+test self_loop_and_duplicate_edge_fail_closed ... ok
+test tfq_0609_conditional_short_time_bound_binding ... ok
+test three_digit_node_references_are_validated ... ok
+test unreferenced_theorem_in_module_fails_closed ... ok
+test unresolved_admission_identifier_fails_closed ... ok
+test wrong_existing_lean_file_fails_closed ... ok
+test wrong_lean_module_fails_closed ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.04s
+
