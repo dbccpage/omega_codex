@@ -70,6 +70,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 [ran] TFQ is a side branch. The CHSH comparison assumes real norm geometry and the parallelogram law, with `propext`, `Classical.choice` and `Quot.sound`. The finite counterexamples and the gauge, graph-minimax and normalization gaps are in the spine records. [chsh_le_two_sqrt_two](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/CHSHNormAdmission.lean#L84) [Appendix B](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine)
 
+[ran] The [theorem and handoff check](../architecture_foundations_review_2026-11-13.md#spine-theorem-replay-and-deliverable-check) supplies fresh Lean types and verbatim axiom output for the 58 entries that previously carried only an axiom list. All 75 theorem references now carry output in the spine ledger.
+
 ## T3. Woland mechanisms and their mathematical scope
 
 | Mechanism | Pinned behavior and remaining obligation |

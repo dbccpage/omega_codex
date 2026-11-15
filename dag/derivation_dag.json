@@ -21,11 +21,11 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "514b5cb39e5520eb77a0b7926b436b41009c2c60c354650210fa04212d638241"
+          "sha256": "c8a3d51b9ada5d43a86e763e4d33d5b6f5cb2d46f4a21ef17d4ddca939d58dbe"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "86fa2e15c4642d895fda1cb0821a29ddf5b9c8f0cec7c4cd93c92d908be90325"
+          "sha256": "d0296e266e05967dd114f6a3d338611767a04f84ef970dfc18c4a234961e51a4"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "fb1e4d8a274ef9fd3d5d1a181278bbc8c935753616eab7fab5340b8131f8f1e0"
+          "sha256": "ef802c544654beafcc718ef47acb9a8f3aa90452912733a1595758d5612681fc"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -145,6 +145,10 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/remaining_rust_body_drift/receipt.json",
           "sha256": "12fb1288dede2b3cf1d64c2a948f25081d676ce695478ce940b9133a2e4d46a0"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/spine_axiom_completion/receipt.json",
+          "sha256": "2c99740b5dfcbe7bd770088d32494cedabe6a3fbb6b72813db958b29bed866d7"
         }
       ],
       "coverage": {

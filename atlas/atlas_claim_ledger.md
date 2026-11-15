@@ -78,6 +78,8 @@ The [governance contract body comparison](../dag/derivations/architecture_review
 
 The [remaining Rust body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#remaining-rust-body-drift-and-lggr-identity-profiles) completes source measurement for the retained 1,349-entry index and records the exact LGGR shape and class identity checks.
 
+The [spine theorem replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#spine-theorem-replay-and-deliverable-check) binds fresh Lean output to the 58 missing transcript entries. The declared admissions and edge statuses retain their original scope.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

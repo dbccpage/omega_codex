@@ -70,6 +70,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 [ran] TFQ is a side branch. The CHSH comparison assumes real norm geometry and the parallelogram law, with `propext`, `Classical.choice` and `Quot.sound`. The finite counterexamples and the gauge, graph-minimax and normalization gaps are in the spine records. [chsh_le_two_sqrt_two](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/CHSHNormAdmission.lean#L84) [Appendix B](#appendix-b-mathematical-spine)
 
+[ran] The [theorem and handoff check](#spine-theorem-replay-and-deliverable-check) supplies fresh Lean types and verbatim axiom output for the 58 entries that previously carried only an axiom list. All 75 theorem references now carry output in the spine ledger.
+
 ## T3. Woland mechanisms and their mathematical scope
 
 | Mechanism | Pinned behavior and remaining obligation |
@@ -2829,6 +2831,24 @@ flowchart LR
 [ran] **Three proof-to-prose gaps.** Each cited Lean module elaborated. TFQ-0603's two theorems give finite counterexamples to uniform weighting and edge separability over naturals. The common-weight identities assume the weight is already uniform. The prose asserts a uniform-weight classification under maximal symmetry. TFQ-0604's declarations prove telescoping and circulation invariance for periodic integer potentials. Its prose also asserts local SO(k) norm selection and an outer ℓ₁ law. TFQ-0611 proves CHSH = 4 for the given PR-box correlator and `¬ 4 ≤ 2`. Its prose asserts a graph-state minimax bound. The proof-to-prose edges are OPEN. See the claim records for exact missing hypotheses and suggested corrections. [Codex@368ce91b:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:36](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean#L36) [Codex@368ce91b:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:33](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean#L33) [Codex@368ce91b:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:51](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean#L51)
 
 [ran] **Integer normalization.** Codex's `sumUniv_div` and `sum_normalizedMultiplicity` elaborate with no axioms and a local `Fintype` assumption. Lean 4.33.0 proved `Fintype Bool → False` because the required integer division law fails on two counts of one. The pinned TFQ import normalizes rational multiplicities. In an isolated Lean 4.35.0 probe, a concrete Bool instance supplies the required rational laws, and the theorem gives a sum of one for all two-outcome natural counts with nonzero total. Both TFQ declarations and the Bool proof use `propext`, `Classical.choice` and `Quot.sound`. Correspondence to the active Codex Rust reduced fractions remains OPEN for valid indices and a positive total representable in `u64`. [TFQ rational theorem](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean#L38) [Codex Rust fraction](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L81) [Codex@368ce91b:lean4/WitnessedDifference/Core.lean:117](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/Core.lean#L117) [Codex@368ce91b:dag/derivation_dag.json:9842](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L9842) [Codex@368ce91b:code/rust/src/spine/information/local_observation.rs:226](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L226)
+
+### Spine theorem replay and deliverable check
+
+[ran] Recompiled 45 pinned project modules in eight scratch import environments. Lean printed the type and axiom report for all 58 entries missing their output. Each recorded axiom set matched after removing printed universe annotations. The 58 declarations have no sorryAx dependency. The spine ledger now carries axiom output for all 75 references, including 17 retained reports. [Spine ledger](spine_nodes.json) [Exact source and transcripts](evidence/spine_axiom_completion/receipt.json)
+
+[ran] InquiryBoundary imports Core from the pinned Paper 002 package, which the scratch build supplied by its exact tracked path. The archived OR and FDA packages declare Lean 4.34.0-rc1 and compiled in this replay with Lean 4.33.0. The source groups and outputs record both versions. These checks preserve the scope of the conditional results and open theorem-to-runtime links. [Import and toolchain bindings](evidence/spine_axiom_completion/receipt.json)
+
+| Task | Checked scope | Remaining condition |
+| --- | --- | --- |
+| T1 | [ran] Seven pins and 1,617 inventory records, with exact archived source and scoped drift measurements. | [read] Semantic duplicate discovery and residual implementation equivalence remain open. |
+| T2 | [ran] All 33 nodes, 47 acyclic edges and 75 axiom reports are accounted for. | [read] The spine retains 36 OPEN edges and nine CONDITIONAL edges. |
+| T3 | [read] The seven mechanism rows cover seats, schedule, verdict, gates, re-review, findings and learning hooks. | [read] The production route still needs the observation, candidate and authority correspondence. |
+| T4 | [ran] Three proposals bind 120, 160 and 244 paired units to the exact thresholds and both vendor comparators. | [read] Frozen cohorts, evaluator isolation and real cost-meter admission remain open. |
+| T5 | [ran] Checked the attachment digest and all 137 claim classifications across 65 source lines. | [read] Raw pilot observations and full-workspace replay remain unavailable at the audited scope. |
+
+
+
+[ran] Before registering this checkpoint, the standalone bundle matched 31 registered artifact digests and resolved 451 local links across the two reports. The reader report retains five summary bullets, T1 through T5, ranked obligations and the remaining conditions. [Requirement check](evidence/spine_axiom_completion/receipt.json)
 
 ### What each spine arrow asserts
 
@@ -7802,6 +7822,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] Rechecked 58 spine declarations from 45 pinned source modules and verified their recorded axiom sets. The standalone handoff check replayed the T1–T5 artifact structure and attachment bindings. [Proof and handoff receipt](evidence/spine_axiom_completion/receipt.json)
 
 - [ran] Read the remaining 806 matched Rust body comparisons. The isolated LGGR replay passed two tests with 912 preimage or digest comparisons and three blank-namespace refusals. [Remaining Rust body index](evidence/remaining_rust_body_drift/receipt.json)
 
