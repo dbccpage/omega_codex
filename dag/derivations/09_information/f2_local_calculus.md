@@ -113,3 +113,11 @@ now supplies scoped coordinate-equivalence proofs, a conditional adapter
 specification and host assessment. It identifies no compatible constructed real
 host under the current policy. The original proofs and receipts above remain
 unchanged, and `complete_f2_import` remains false.
+
+## LGGR correspondence at the original merge
+
+[The source-to-remote reconciliation](f2_reconciliation/README.md) records
+receipt verification and the enabled Rust/Lean replay at e544387c. It links
+the archived source to DER-9125 and DER-9126 and pins the alternative work
+that used the same identifiers. The real-host and original-helper gaps
+described there are dated to that replay.
