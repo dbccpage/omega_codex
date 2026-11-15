@@ -16,6 +16,10 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [packet schema review](../architecture_foundations_review_2026-11-13.md#packet-schema-identity-and-llm-turn-admission) found 12 host namespace pairs and a same-ID PFP LLM-turn schema mismatch. The 23-case replay also measures the wire and typed value list bounds. [Receipt](../evidence/json_schema_identity/receipt.json)
+
+[ran] The [Python module binding audit](../architecture_foundations_review_2026-11-13.md#shared-python-bodies-and-their-module-bindings) traced the 956 remaining package-context candidates and 54 same-name comparisons within rename groups. It found 380 of the 956 with differing declarations for globally referenced body names.
+
 [ran] The [Python package comparison](../architecture_foundations_review_2026-11-13.md#python-module-correspondence-and-challenge-package-identity) measured file drift for all 6,898 previously unassigned aliases. The evidence binds 4,101 relative-path correspondences. Package context remains open for 956 alias pairs.
 
 [ran] The [lazy export audit](../architecture_foundations_review_2026-11-13.md#matching-python-dispatchers-and-export-boundaries) resolved 10,583 repeated syntax candidates against their literal public routes. The Certified Progress facades have the only identical route table in the tested group.
