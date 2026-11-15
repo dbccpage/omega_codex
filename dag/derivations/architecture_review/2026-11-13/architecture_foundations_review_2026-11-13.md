@@ -38,6 +38,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 - [ran] The [pair-equality acquisition crosswalk](#pair-equality-acquisition-as-priced-observation) identifies the Genesis actor kernel as a specialization of the Codex pricing model. It gives a strict fixed-versus-adaptive case and the Anomalon runtime cap that prevents the full four-point replay.
 
+[ran] The [declared-source census](#declared-source-links-and-the-horizon-claim) found 313 cross-repository Markdown pointer pairs outside the paragraph index. It traced ten archived or relocated source paths and isolated a TFQ-0575 prose mismatch. Both Lean copies support the bounded count-vector claim, and Rust matched 508,077 direct comparisons.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Lean connects priced observation to the hidden-chord policy directly. The other arrows identify the assumptions or bridges each step needs, including the projection, CODA, observer, institutional and Woland correspondences.
@@ -2318,6 +2320,109 @@ fn main() {
 [read] Both copies of *The Authority Firewall and Verification Limits* use the literal `10.5281/zenodo.pending`. [inferred] Treat that field as a placeholder and retain each package's pinned source identity. Shared local release metadata supports custody links. Publication status, DOI resolution, proof equivalence and runtime equivalence require their own evidence. [Authority Firewall metadata](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/030_authority_firewall_and_verification_limits/zenodo_metadata.json#L10)
 
 [ran] Git enumerated each pinned tree and returned original blob bytes. Node checked Git blob identity, computed SHA-256 and parsed the release metadata. The receipt records the scopes, commands, revisions, integer counts and source locators. The citation scan enumerated top-level CFF DOI fields and the package scan counted regular files, including tracked support files, within each selected package root.
+
+### Declared source links and the horizon claim
+
+[ran] A full-commit Markdown URL census at the seven review pins found 314 foreign Markdown links in 34 citing files. They resolve to 313 citing-file and target-location pairs across 180 cited locations. All are outside the paragraph index. Checking the link lines and the three numeric fragments found no missing target at its cited commit. The same path at the target review pin kept the cited blob in 282 cases, changed it in 20, and was absent in 11. The 20 changed pairs cover 18 distinct file diffs. [Pinned links and diffs](evidence/declared_markdown_provenance/receipt.json)
+
+[ran] Ten of the eleven absent paths have byte-identical counterparts at the review pins. Seven are now represented by Codex archived copies, one by the Institutions paper package, and two by relocated TFQ paths. A separate byte-equality check found the PFP detector demo and its author-review snapshot use the same blob and cite the same three Genesis locations. These are path and custody statements. The source links also serve as references for advance evidence and scope without asserting sameness of the citing texts. [PFP detector demo](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/papers/pfp/003_pfp_host_admitted_failure_detectors/demos/demo_3/3_demo.md) [Institutions source register](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/sources.md) [Path-by-path evidence](evidence/declared_markdown_provenance/receipt.json)
+
+[ran] The eleventh absent path is the WDP outstanding-derivations document. Relative to its cited TFQ version, the Codex archive has two added and six removed lines, replacing the note about a written argument with the three general-horizon Lean references. Both pinned copies elaborate. Codex Lean 4.33.0 reports propext and Quot.sound on all four checked declarations. TFQ Lean 4.35.0 reports the same two axioms on the three other declarations and adds Classical.choice to general_horizon_clipped_signed_counts_unique. Those are axiom reports for the exact source and toolchain pairs. [Cited TFQ document](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/88e8c24b88ef07d561855437ef363d36f616a78f/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md#L169) [Codex archive](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md#L169) [Codex theorem](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/WdpBatch3.lean#L400) [TFQ theorem](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch3.lean#L371)
+
+[read] The reconstruction theorem concerns nonnegative count vectors with matching lengths and fixed coordinate signs. Each vector has sum at most 2h. Equality of the caps and equality of the signed totals together imply equal vectors. The sharp example uses two positive signs and the distinct vectors (h,h+1) and (h+1,h). The vectors have the same caps and both their signed and unsigned totals are 2h+1. The third theorem bounds the combined lengths of two supplied composable layer paths. It has separate premises from the count result. [Sharp collision](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/WdpBatch3.lean#L446) [Composition bound](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/WdpBatch3.lean#L493)
+
+[ran] Three small Lean controls on both pins checked that the sharp pair has equal unsigned totals, that caps alone collide on [1] and [2] at h=1, and that different event orders can have identical counts. The existing derivation and a copied generated data field say the sharp pair has different sums. The Atlas ledger calls the theorem an injectivity result on event traces. Those phrases overstate or contradict the checked count-vector result. [read] The derivation’s named reconstruction function computes running clamped sums. The report decoder is decode_clipped in the presentation observer module. [Atlas wording](https://github.com/dbccpage/omega_codex/blob/bd2df25c325066dbff74b58d859a0a51c8c01cac/atlas/atlas_claim_ledger.md#L2464) [Derivation wording](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivations/06_wdp/tfq_0575_wdp_out_5_future_faithful_compression.md#L44) [Generated projection](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/checks/checks_g04/data/wdp_wave1_papers.json#L282) [Exact decoder](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/presentation/observers/histories.rs#L252)
+
+[ran] Rust 1.99.0 passed both existing TFQ-0575 tests in an isolated harness and two additional controls. A direct independent enumeration compared 508,077 report cells at h=0 through 8, arities 0 through 3, every sign assignment and all capped vectors and declared signed totals. All 23,751 realized cells decoded to the direct vector and all 484,326 remaining cells refused. The first compile exposed a missing harness dependency. The final compile extracted the original crate’s two gcd functions. [Existing scoped test](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/tests/presentation/observers.rs#L2129) [Exact checks and versions](evidence/declared_markdown_provenance/receipt.json)
+
+[inferred] The smallest claim repair is to register the exact report-uniqueness and same-total collision statements and link the actual Rust decoder and tests. Keep the composition bound as an explicitly scoped statement. The archived source retains its provenance, and the generated prose can then be rebuilt from the corrected claim. This review records the mismatch and owner proposals.
+
+<details>
+<summary>Direct enumeration replay</summary>
+
+[ran] Export the pinned finite.rs and histories.rs modules, the two original tests and their three helpers, and the two original gcd functions from the source bindings in the receipt. Compile the following listing with Rust 1.99.0 using rustc --edition=2021 --test -O -C debuginfo=0 direct.rs -o direct.exe. Run direct.exe --nocapture. The fixture totals range from −(2h+1) to 2h+1 so the enumeration includes boundary refusals.
+
+```rust
+#![allow(dead_code)]
+mod finite;
+mod histories;
+mod original_test;
+include!("gcd.rs");
+
+use std::collections::BTreeMap;
+
+fn count_vectors(len: usize, total_bound: u64) -> Vec<Vec<u64>> {
+    if len == 0 {
+        return vec![Vec::new()];
+    }
+    let mut vectors = Vec::new();
+    for count in 0..=total_bound {
+        for mut tail in count_vectors(len - 1, total_bound - count) {
+            tail.insert(0, count);
+            vectors.push(tail);
+        }
+    }
+    vectors
+}
+
+#[test]
+fn report_decoder_matches_direct_enumeration() {
+    let mut queries = 0;
+    let mut realized = 0;
+    let mut missing = 0;
+    for h in 0..=8_u64 {
+        for len in 0..=3 {
+            let values = count_vectors(len, 2 * h);
+            for sign_map in 0..(1 << len) {
+                let signs: Vec<bool> = (0..len).map(|i| sign_map & (1 << i) != 0).collect();
+                let mut expected = BTreeMap::new();
+                for xs in &values {
+                    let caps = xs.iter().map(|x| (*x).min(h)).collect::<Vec<_>>();
+                    let signed: i128 = xs.iter().zip(&signs).map(|(&x, &sign)| {
+                        if sign { i128::from(x) } else { -i128::from(x) }
+                    }).sum();
+                    assert!(expected.insert((caps, signed), xs).is_none());
+                    realized += 1;
+                }
+                let length = (h as usize + 1).pow(len as u32);
+                for cap_index in 0..length {
+                    let mut encoded = cap_index;
+                    let caps: Vec<_> = (0..len).map(|_| {
+                        let cap = encoded % (h as usize + 1);
+                        encoded /= h as usize + 1;
+                        cap as u64
+                    }).collect();
+                    for total in -(2 * i128::from(h) + 1)..=(2 * i128::from(h) + 1) {
+                        let actual = histories::decode_clipped(h, &signs, &caps, total);
+                        let oracle = expected.get(&(caps.clone(), total));
+                        match oracle {
+                            Some(&xs) => assert_eq!(actual.as_deref(), Ok(xs.as_slice())),
+                            None => {
+                                missing += 1;
+                                assert!(actual.is_err());
+                            }
+                        }
+                        queries += 1;
+                    }
+                }
+            }
+        }
+    }
+    assert_eq!(queries, realized + missing);
+    println!("query_cells={queries} realized={realized} refused={missing}");
+}
+
+#[test]
+fn signed_total_is_essential_even_inside_the_bound() {
+    let xs = [1];
+    let ys = [2];
+    assert_eq!(histories::clipped_at(1, &xs), histories::clipped_at(1, &ys));
+    assert_eq!(histories::decode_clipped(1, &[true], &[1], 1), Ok(xs.to_vec()));
+    assert_eq!(histories::decode_clipped(1, &[true], &[1], 2), Ok(ys.to_vec()));
+}
+```
+
+</details>
 
 ## Appendix B. Mathematical spine
 
@@ -6843,11 +6948,13 @@ fn main() {
 
 [ran] The [short report](report/architecture_foundations_review_2026-11-13.md) contains T1 through T5 and the ranked obligations. This longer file retains the detailed evidence, links and execution record. The 33 spine records have 47 resolved dependency links and form an acyclic graph. The two open endpoints of the spine leave theorem or implementation fields empty where those artifacts are absent. [Spine records](spine_nodes.json)
 
-[ran] The duplicate inventory has 1,478 records including the Markdown candidate index. All comparison records now carry proposed ownership, export disposition and evidence tags. The index locates its paths through the 2,751 stored pair endpoints. Eight ownership proposals, 44 export dispositions and six evidence tags were added to the existing source comparisons. The drift fields are unchanged. Canonical ownership is proposed and needs the author’s decision. [Duplicate inventory](dual_homes.json.gz) [Source comparisons](#next-source-comparison-batch)
+[ran] The handoff check covered 1,478 records including the Markdown candidate index. The [declared-source audit](#declared-source-links-and-the-horizon-claim) added 12 records, bringing the inventory to 1,490. All comparison records now carry proposed ownership, export disposition and evidence tags. The index locates its paths through the 2,751 stored pair endpoints. Eight ownership proposals, 44 export dispositions and six evidence tags were added to the existing source comparisons. The drift fields are unchanged. Canonical ownership is proposed and needs the author’s decision. [Duplicate inventory](dual_homes.json.gz) [Source comparisons](#next-source-comparison-batch)
 
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] The [declared-source audit](#declared-source-links-and-the-horizon-claim) checked 314 foreign Markdown locators and 18 distinct file diffs. It elaborated the pinned Codex and TFQ horizon declarations, passed four isolated Rust tests, and verified 508,077 report cells. The receipt records source hashes, tool versions and commands.
 
 - [ran] The [Woland cost accounting replay](#woland-cost-admission-and-accounting) checked 11 existing synthetic tests, eight SQLite ledgers, 183 pinned Anomalon source blobs and three independent Rust arithmetic tests. The receipt records tool versions, commands and exit codes.
 

@@ -38,6 +38,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 - [ran] The [pair-equality acquisition crosswalk](../architecture_foundations_review_2026-11-13.md#pair-equality-acquisition-as-priced-observation) identifies the Genesis actor kernel as a specialization of the Codex pricing model. It gives a strict fixed-versus-adaptive case and the Anomalon runtime cap that prevents the full four-point replay.
 
+[ran] The [declared-source census](../architecture_foundations_review_2026-11-13.md#declared-source-links-and-the-horizon-claim) found 313 cross-repository Markdown pointer pairs outside the paragraph index. It traced ten archived or relocated source paths and isolated a TFQ-0575 prose mismatch. Both Lean copies support the bounded count-vector claim, and Rust matched 508,077 direct comparisons.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Lean connects priced observation to the hidden-chord policy directly. The other arrows identify the assumptions or bridges each step needs, including the projection, CODA, observer, institutional and Woland correspondences.

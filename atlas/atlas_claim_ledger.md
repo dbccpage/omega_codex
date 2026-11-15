@@ -54,6 +54,8 @@ The [Woland accounting replay](../dag/derivations/architecture_review/2026-11-13
 
 The [short architecture review](../dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md) gives the seven-repository findings and obligations. The [handoff check](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#review-handoff-check) records the inventory ownership and export dispositions and the bounds of the search.
 
+The [declared-source census and horizon review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#declared-source-links-and-the-horizon-claim) links seven pinned trees, revised source ownership proposals and the exact TFQ-0575 Lean and Rust evidence.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

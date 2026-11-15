@@ -21,15 +21,15 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "119bf47f31ca3c834f5aa176cf20a53e6632f5b3dc16871d04535e2ba134b527"
+          "sha256": "4702c04e60a97202348fb2600c17e4a40893fdee22d5506f6ac28db1bca82dfc"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
-          "sha256": "e4498e3d7d9ab2ae2cc99db91386066ee9a0f3c2d19da0e519de86523283366c"
+          "sha256": "590d02788a207060f09bc6a57c3ae0af86ecb795d7cea023c397a84e60fd4f28"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "b3fcbf8abb5d2f65d3ed695944f62da1b3607c1d3655dfb5fdc031c7c2ff76f1",
+          "sha256": "e1f7234f29d87f008d1f9f69c03263f17355b6037ac8d59f352e1ab083c7aff7",
           "uncompressed_name": "dual_homes.json",
           "uncompressed_sha256": "31df7ff403f311e5bb2172ea0637596e5f81a12fc1b152ec44adb1919e3fa26c"
         },
@@ -88,13 +88,17 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "fa0d1c0a9d80b0b6f308bf69d4c607683ae5f1dbd0d7bff4e1d71cc9570670e6"
+          "sha256": "d1b4e3c77a98748cc45fc5695a901150b952527305ba72f20cc1c0097cc42bf4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
+          "sha256": "61f701de910a162d809f5f94a2a92085a17ed77a0c1d1e8d3704845f947d9208"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1478,
+        "inventory_records": 1490,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,

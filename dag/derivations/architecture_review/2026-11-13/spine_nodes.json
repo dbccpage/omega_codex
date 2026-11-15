@@ -328,7 +328,50 @@
     },
     "hypotheses": [
       "Supplied carrier X, report p, target q and section sec with p(sec a) = a.1. Separate decidability premises for the two collision lemmas."
-    ]
+    ],
+    "horizon_report_inventory": {
+      "status": "PROVED",
+      "evidence_tag": "ran",
+      "report_anchor": "declared-source-links-and-the-horizon-claim",
+      "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
+      "claim_id": "TFQ-0575",
+      "scope": "Uniqueness of bounded count vectors at fixed signs from caps and signed totals. Sharp same-total collision and separately scoped layer composition.",
+      "codex_pinned_lean": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/WdpBatch3.lean",
+        "line": 400,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "tfq_pinned_lean": {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch3.lean",
+        "line": 371,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "rust_decoder": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/src/presentation/observers/histories.rs",
+        "line": 252
+      },
+      "rust_test": {
+        "repo": "omega_codex",
+        "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/tests/presentation/observers.rs",
+        "line": 2129
+      },
+      "cases": 508077,
+      "open": "Atlas and derivation prose mismatch and the exact Rust link need the documented repair."
+    }
   },
   {
     "id": "PROJECTION",
