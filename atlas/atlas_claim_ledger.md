@@ -108,6 +108,8 @@ The [Python package and challenge correspondence audit](../dag/derivations/archi
 
 The [Python module context audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-python-bodies-and-their-module-bindings) links the remaining syntax candidates to source roles and exact declarations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/receipt.json) records compiler, package and PCIV import boundaries.
 
+The [packet schema identity review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#packet-schema-identity-and-llm-turn-admission) records 12 namespace pairs and the acceptance differences between the pinned packet schemas, PFP normal form and typed value. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/receipt.json) binds 138 case-layer outcomes to exact source revisions.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
