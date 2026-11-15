@@ -65,8 +65,8 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 
 ### 2.1 Lean 4 Module
 - **Module**: none (`lean_module: null` in the DAG record; no receipt).
-- **Documents bound to the node**: `research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md`
-- The summary table is row G3 of `research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md`.
+- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`
+- The summary table is row G3 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`.
 
 ### 2.2 Primary Declarations & Theorems
 This node binds no theorem. The statements below belong to neighbouring derived nodes and are quoted (theorem statements with line breaks collapsed and without their proofs, structures as written) to mark where the derived part stops.

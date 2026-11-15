@@ -97,8 +97,7 @@ pub fn check_node_id_references(text: &str, valid_ids: &HashSet<String>, context
 fn module_rel(module: &str) -> String {
     let path = module.replace('.', "/");
     // Explicitly registered scoped modules live outside the default Lake roots.
-    if module.starts_with("research.unnamed_structure.")
-        || module == "dag.derivations.09_information.f2_interval_domain.IntervalDomain"
+    if module == "dag.derivations.09_information.f2_interval_domain.IntervalDomain"
         || module == "dag.derivations.09_information.f2_minimum_polynomial.MinimumPolynomial"
     {
         format!("{path}.lean")

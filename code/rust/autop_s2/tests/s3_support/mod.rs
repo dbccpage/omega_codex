@@ -12,7 +12,7 @@ use std::{
 
 const LEAN: &str = "code/rust/autop_s2/lean";
 const RECEIPT: &str =
-    "research/products/2026-11-13_omega_products/s4/review/finite_lift_handoff/s3_regression_lean_receipt.json";
+    "operations/cicd/receipts/u0_relocation/s3_regression_lean_receipt.json";
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {
@@ -295,12 +295,12 @@ pub fn run(root: &Path, dir: &Path) -> Value {
         "lake-manifest.json",
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
-        "ci/gates.toml",
+        "operations/cicd/gates.toml",
         "code/rust/autop_s2/Cargo.toml",
         "code/rust/autop_s1/Cargo.toml",
         "code/rust/autop_s2/contract.json",
         "code/rust/autop_s1/contract.json",
-        "research/products/2026-11-13_omega_products/s3/coverage.json",
+        "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json",
     ] {
         hashes.insert(file.to_owned(), digest(read(root, file).as_bytes()));
     }

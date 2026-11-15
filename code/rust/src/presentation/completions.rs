@@ -12,7 +12,7 @@
 //! (`code/rust/src/number_theory/dyadic_presentation.rs`,
 //! `code/rust/src/wdp/dyadic_character_adapter.rs`,
 //! `code/rust/src/wdp/distinct_image_completion.rs`).
-//! Claims listed in `research/integration/tfqm_pfprust_2026-11-11/ERRATA.md` are
+//! Claims listed in `dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md` are
 //! not carried; none of the three files above is named there.
 //!
 //! Open obligations that are NOT implemented here: OWE-47 (selecting the integer

@@ -252,7 +252,7 @@ Extending directed difference D2 to symmetric apartness S2 (S2), equipping endom
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
 - Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
-- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md), [atlas/archive/mark_i_mark_ii_witness/README.md](../atlas/archive/mark_i_mark_ii_witness/README.md)
 
 <a id="owe-04"></a>
 
@@ -285,7 +285,7 @@ Global pairwise soundness of a relation R (every related pair is non-identical) 
 - Verification receipt: [dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json](../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
 - Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py)
-- Document references: [dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md](../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md](../dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Document references: [dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md](../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md](../dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md), [atlas/archive/mark_i_mark_ii_witness/README.md](../atlas/archive/mark_i_mark_ii_witness/README.md)
 
 <a id="der-02"></a>
 
@@ -303,7 +303,7 @@ Among the 16 binary relations on Bool, 4 are irreflexive (empty, D2, D2rev, S2Bo
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
 - Historical audit scripts: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py)
-- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md](../dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md), [dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md](../dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md), [atlas/archive/mark_i_mark_ii_witness/README.md](../atlas/archive/mark_i_mark_ii_witness/README.md)
 
 <a id="der-03"></a>
 
@@ -1193,7 +1193,7 @@ OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23) and lean4/WitnessedDiff
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md), [atlas/archive/mark_i_mark_ii_witness/README.md](../atlas/archive/mark_i_mark_ii_witness/README.md)
 
 <a id="owe-08"></a>
 
@@ -5119,7 +5119,7 @@ In lean4/WitnessedDifference/PointedInitiality.lean (core-only reconstruction of
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Distinction
 
-In lean4/WitnessedDifference/NineReadings.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean and PrimDiff.lean; formal distinction, not an obstruction or a witnessing): one signature Setting (carrier, asserted relation, endpoints, retention store, protected-demand store, admitted operation family) carries nine readings W, A, Bs, Bc, Bl, C, D, E, F. Reading D is endpoint inequality (D_iff_ne, from factors_through_point_iff: a selection of a, b factors through the one-point carrier iff a = b). All 72 off-diagonal cells are carried and checked by cell_sound over the status table kind, tallied in kind_tally: 17 implications over every Setting (imp_&lt;p&gt;_&lt;q&gt;), 51 countermodels (nimp_&lt;p&gt;_&lt;q&gt;) on carriers Fin 1, Fin 2, Fin 3 with decided relations, and 4 cells OPEN. OPEN, not refuted, not independent, not closed: A to Bl, Bs to Bl, Bc to Bl, F to Bl. The reason is located_of_decidable (reused from ApartnessSchemaPrices): every pointwise-decidable relation is located, so Bl and A coincide on decidable relations (bl_iff_a_of_decidable) and no decidable setting, hence no finite decided countermodel, exists for these cells (no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl); the four implications into Bl are not derived here; no countermodel can be exhibited in Lean at all since each implication holds under excluded middle together with unique choice into Bool, and each is equivalent in core to Boolean comprehension (research/involution_primitive/WirPrimitiveChecks.lean: cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff; those statements are outside this node's module and receipt); their status in core logic without excluded middle is left OPEN and is not settled by this module. Negative fixtures: d2_not_symm, tri_not_cotrans, triSym_not_cotrans, the merger (merger_erases) for E, and bl_nonvacuous. Differences from the source: carriers Fin 1/2/3 instead of Unit/Bool/Fin 3; the string table matrixCells and string constants open_cell_* are replaced by the checked table (Reading, kind, cell_sound, kind_tally); f_ops_irrelevant (Iff.rfl) and bool_class are not carried; the minimum-carrier-size remarks are carried only at relation level (cotrans_auto_on_two, no_witness_on_subsingleton). Admissions: the Setting signature, chosen finite carriers, locatedness as separate data.
+In lean4/WitnessedDifference/NineReadings.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean and PrimDiff.lean; formal distinction, not an obstruction or a witnessing): one signature Setting (carrier, asserted relation, endpoints, retention store, protected-demand store, admitted operation family) carries nine readings W, A, Bs, Bc, Bl, C, D, E, F. Reading D is endpoint inequality (D_iff_ne, from factors_through_point_iff: a selection of a, b factors through the one-point carrier iff a = b). All 72 off-diagonal cells are carried and checked by cell_sound over the status table kind, tallied in kind_tally: 17 implications over every Setting (imp_&lt;p&gt;_&lt;q&gt;), 51 countermodels (nimp_&lt;p&gt;_&lt;q&gt;) on carriers Fin 1, Fin 2, Fin 3 with decided relations, and 4 cells OPEN. OPEN, not refuted, not independent, not closed: A to Bl, Bs to Bl, Bc to Bl, F to Bl. The reason is located_of_decidable (reused from ApartnessSchemaPrices): every pointwise-decidable relation is located, so Bl and A coincide on decidable relations (bl_iff_a_of_decidable) and no decidable setting, hence no finite decided countermodel, exists for these cells (no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl); the four implications into Bl are not derived here; no countermodel can be exhibited in Lean at all since each implication holds under excluded middle together with unique choice into Bool, and each is equivalent in core to Boolean comprehension (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean: cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff; those statements are outside this node's module and receipt); their status in core logic without excluded middle is left OPEN and is not settled by this module. Negative fixtures: d2_not_symm, tri_not_cotrans, triSym_not_cotrans, the merger (merger_erases) for E, and bl_nonvacuous. Differences from the source: carriers Fin 1/2/3 instead of Unit/Bool/Fin 3; the string table matrixCells and string constants open_cell_* are replaced by the checked table (Reading, kind, cell_sound, kind_tally); f_ops_irrelevant (Iff.rfl) and bool_class are not carried; the minimum-carrier-size remarks are carried only at relation level (cotrans_auto_on_two, no_witness_on_subsingleton). Admissions: the Setting signature, chosen finite carriers, locatedness as separate data.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/01_pregenesis/der_103_nine_readings_matrix.md](../dag/derivations/01_pregenesis/der_103_nine_readings_matrix.md)
@@ -6854,7 +6854,7 @@ OWED: Three constructions must be kept apart. (a) Discrete route. For the discre
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_47_ftc_integer_selection_on_dyadic_dual.md](../dag/derivations/08_finite_to_continuum/owe_47_ftc_integer_selection_on_dyadic_dual.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md](../research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md)
+- Document references: [dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md](../dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md)
 
 <a id="owe-48"></a>
 
@@ -6869,7 +6869,7 @@ OWED: The circle group U(1), its characters e_k, the normalized Haar measure, an
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_48_ftc_circle_dual_and_haar_integral.md](../dag/derivations/08_finite_to_continuum/owe_48_ftc_circle_dual_and_haar_integral.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md](../research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md)
+- Document references: [dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md](../dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md)
 
 <a id="owe-49"></a>
 
@@ -6884,7 +6884,7 @@ OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and o
 - Derivation: [dag/derivations/08_finite_to_continuum/owe_49_ftc_primitive_dyadic_root_tower.md](../dag/derivations/08_finite_to_continuum/owe_49_ftc_primitive_dyadic_root_tower.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md](../research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md)
+- Document references: [dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md](../dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md)
 
 <a id="owe-50"></a>
 
@@ -6899,7 +6899,7 @@ OWED: The defect carriers of DER-180 enclose the exact value only when the decla
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md](../research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md)
+- Document references: [dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md](../dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md)
 
 <a id="der-182"></a>
 
@@ -6915,7 +6915,7 @@ In lean4/Computation/Rewriting.lean (core-only restatement of the rewriting rela
 - Lean declarations: `Reach.single`, `Reach.trans`, `Reach.head`, `Step.context`, `Reach.context`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json](../dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs](../code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_182_rewriting.md](../dag/derivations/07_computation/der_182_rewriting.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_182_rewriting.md](../dag/derivations/07_computation/der_182_rewriting.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-183"></a>
 
@@ -6932,7 +6932,7 @@ In lean4/Computation/BooleFromDifference.lean (new core-only derivation on the t
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json](../dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs](../code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Document references: [dag/derivations/07_computation/der_183_boole_from_difference.md](../dag/derivations/07_computation/der_183_boole_from_difference.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_183_boole_from_difference.md](../dag/derivations/07_computation/der_183_boole_from_difference.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-184"></a>
 
@@ -6949,7 +6949,7 @@ In lean4/Computation/BinaryCoding.lean (core-only reconstruction of TFQM@fdf9bbd
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json](../dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs](../code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/binary_coding.rs](../code/rust/src/spine/information/binary_coding.rs)
-- Document references: [dag/derivations/07_computation/der_184_binary_coding.md](../dag/derivations/07_computation/der_184_binary_coding.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_184_binary_coding.md](../dag/derivations/07_computation/der_184_binary_coding.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-185"></a>
 
@@ -6966,7 +6966,7 @@ In lean4/Computation/CircuitCounting.lean (core-only new derivation of the count
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json](../dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs](../code/rust/checks/checks_g09/tests/test_circuit_counting_mutations.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/circuit_counting.rs](../code/rust/src/spine/information/circuit_counting.rs)
-- Document references: [dag/derivations/07_computation/der_185_circuit_counting.md](../dag/derivations/07_computation/der_185_circuit_counting.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_185_circuit_counting.md](../dag/derivations/07_computation/der_185_circuit_counting.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-186"></a>
 
@@ -6982,7 +6982,7 @@ In lean4/Computation/WordRewriting.lean (core-only reconstruction of TFQM@fdf9bb
 - Lean declarations: `unarySep_iff`, `pairwiseSeparated_iff`, `canonicalRegime_forms_length`, `canonicalRegime_insts_length`, `getD_replicate_one`, `mem_diag`, `canonicalRegime_pairwise`, `canonicalRegime_four_pairwise_decide`, `collapsed_of_no_forms`, `two_data_without_forms_collapsed`, `separated_not_collapsed`, `Step.map_step`, `Reach.map_reach`, `Step.exists_step_of_map`, `Reach.exists_reach_of_map`, `Reach.of_map`, `of_map_needs_injective`, `plug1_ofSplit`, `holes_map_some`, `holes_ofSplit`, `holes_cons_none`, `holes_cons_some`, `exists_allSome`, `oneHole_iff_split`, `ofSplit_injective`, `plug1_ofSplit_context`, `length_le_of_mem_wordsLE`, `mem_wordsLE_of_length_le`, `mem_wordsLE`, `powSum_eq_sum`, `one_add_mul_powSum`, `sum_map_const`, `length_wordsLE`, `nodup_flatMap_cons`, `wordsLE_nodup`, `wordsLE_dup_letter`, `mem_succList`, `ReachB.trans_bounded`, `ReachB.head_bounded`, `ReachB.reach`, `ReachB.mono_bound`, `ReachB.length_le`, `Reach.exists_bound`, `stepB_iff_mem_succB`, `Walk.snoc`, `Walk.suffix`, `Walk.nodup_shortcut`, `Walk.length_pos`, `nodup_length_le_of_subset`, `mem_layer`, `reachB_iff_walk`, `walk_nodes_bounded`, `walk_of_long`, `reachB_of_mem_reachSet`, `mem_reachSet`, `decideReachB_iff`, `reachSet_subset_wordsLE`, `closedB_iff`, `exists_of_all_false`, `closed_reach`, `reach_iff_reachB_of_closed`, `verdict_reachable_sound`, `verdict_unreachable_sound`, `verdict_boundExceeded_witness`, `decideReachB_needs_complete`, `verdict_unreachable_needs_complete`, `closed_bounds_reach`, `not_closed_of_unbounded`, `verdict_ne_unreachable_of_unbounded`, `boolLetters_complete`, `reach_replicate`, `growRules_unbounded`, `long_start_grow_verdict`, `long_start_shrink_verdict`, `reachSet_subset_needs_bound`, `not_closed_needs_complete`, `replayE_cons`, `replay_admitDatum_replicate`, `genesis_unbounded_admission`, `stepE_data_mono`, `replayE_data_mono`, `replayE_append`, `replay_admitForm_replicate`, `replay_diag`, `canonicalHistory_length`, `canonicalRegime_replay`, `supply_step_exact`, `supply_step_needs_discharge_bound`, `supply_step_needs_births_cover`, `supply_growth`, `supply_growth_needs_births`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json](../dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs](../code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_186_word_rewriting.md](../dag/derivations/07_computation/der_186_word_rewriting.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_186_word_rewriting.md](../dag/derivations/07_computation/der_186_word_rewriting.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-187"></a>
 
@@ -6998,7 +6998,7 @@ In lean4/Computation/TuringRewriting.lean (core-only reconstruction of TFQM@fdf9
 - Lean declarations: `BlankEq.rfl_of`, `BlankEq.symm_of`, `BlankEq.trans_of`, `BlankEq.cons`, `BlankEq.headD_tail`, `CfgEq.rfl_of`, `CfgEq.symm_of`, `CfgEq.trans_of`, `blankEq_equivalence`, `cfgEq_equivalence`, `blankEq_pad`, `blankEq_least`, `step_congr`, `step_congr_none`, `reaches_congr`, `halts_congr`, `noSt_map_sym`, `noSt_prefix`, `noSt_suffix`, `split_st`, `cfgWord_eq`, `map_sym_inj`, `cfgWord_injective`, `rep_exists`, `rep_unique`, `rep_congr`, `word_step_fwd`, `snoc_inj`, `prefix_snoc`, `word_step_bwd`, `word_step_deterministic`, `step_fwd`, `step_bwd`, `irreducible_iff_halted`, `reaches_fwd`, `reach_bwd`, `halts_iff`, `allMarks_length`, `mem_allMarks`, `nodup_map_of_inj`, `allMarks_nodup`, `mem_ruleList_sound`, `mem_ruleList_complete`, `inRules_ruleList_iff`, `step_mono`, `reach_mono`, `reach_ruleList_iff`, `runnerWord_length`, `runner_cfg_step`, `runner_step`, `runner_reach`, `runner_unbounded`, `runner_not_reachBounded`, `runner_ruleList_not_reachBounded`, `runner_never_halts`, `writeOne_halts`, `writeOne_irreducible`, `halts_iff_needs_rep`, `step_bwd_needs_rep`, `ruleList_needs_cover`, `ruleList_needs_state_cover`, `rep_unique_not_eq`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json](../dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs](../code/rust/checks/checks_g09/tests/test_turing_rewriting_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_187_turing_rewriting.md](../dag/derivations/07_computation/der_187_turing_rewriting.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_187_turing_rewriting.md](../dag/derivations/07_computation/der_187_turing_rewriting.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-188"></a>
 
@@ -7014,7 +7014,7 @@ DERIVED_CONDITIONALLY: In lean4/Computation/DiagonalHalting.lean (core-only reco
 - Lean declarations: `pair_halting_no_allowed_decider`, `pointwise_diagonal_of_realises`, `no_decider_of_pointwise_diagonal`, `self_halting_no_allowed_decider`, `unit_system_decided`, `unit_system_pair_decided`, `unit_system_not_realises`, `unit_full_not_realises`, `unit_full_countermodel`, `row_system_realises`, `row_system_not_neg_closed`, `row_system_decided`, `row_system_not_diag_closed`, `row_system_pair_decided`, `row_system_self_countermodel`, `row_system_pair_countermodel`, `bool_system_realises`, `bool_system_neg_closed`, `bool_system_no_const_decider`, `bool_system_decided_outside_class`, `total_decider_pullback`, `no_decider_transport`, `transport_needs_closure_fixture`, `transport_needs_iff_fixture`, `pair_halting_no_allowed_decider_of_self`, `nfReach_no_allowed_decider`, `nfReach_undecidable_of_fixed_interpreter`, `empty_rules_nfReach_decided`, `loop_nonempty_reducible`, `loop_reach_nonempty`, `loop_nfReach_iff`, `bool_fixed_interpreter_fixture`, `loop_rules_nfReach_decided_outside_class`, `o05_start_closure_needed`, `o05_sim_needed`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json](../dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs](../code/rust/checks/checks_g09/tests/test_diagonal_halting_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_188_diagonal_halting.md](../dag/derivations/07_computation/der_188_diagonal_halting.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_188_diagonal_halting.md](../dag/derivations/07_computation/der_188_diagonal_halting.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-189"></a>
 
@@ -7030,7 +7030,7 @@ In lean4/Computation/AuthorizationBoundary.lean (core-only reconstruction of TFQ
 - Lean declarations: `total_authorization_requires_adequacy`, `split_fiber_blocks_total_authorization`, `identity_report_decides`, `self_receipt_splits_validity`, `self_receipt_blocks_authorization`, `complete_receipt_decides_toy_contract`, `acceptance_bit_true_iff`, `acceptance_bit_decides_of_sound_complete`, `sound_complete_of_acceptance_bit_decides`, `acceptance_bit_decides_iff`, `no_total_decider_blocks_sound_complete_authorization`, `closed_two_sided_terminalization_is_acceptance_complete`, `no_total_decider_blocks_closed_two_sided_terminalization`, `bool_terminalization_acceptance_sound`, `bool_terminalization_acceptance_complete`, `bool_terminalization_rejection_sound`, `bool_terminalization_closed`, `finite_closed_terminalizer_remains_possible`, `decides_bool_validity_at_false`, `decides_bool_validity_at_true`, `closed_two_sided_needs_no_decider`, `closed_two_sided_needs_allowed_bit`, `closed_two_sided_needs_acceptance_sound`, `closed_two_sided_needs_rejection_sound`, `closed_two_sided_needs_closed`, `sound_complete_needs_no_decider`, `sound_complete_needs_allowed_bit`, `sound_complete_needs_acceptance_sound`, `sound_complete_needs_acceptance_complete`, `acceptance_complete_needs_rejection_sound`, `acceptance_complete_needs_closed`, `can_authorize_requires_adequacy`, `can_authorize_site_independent`, `coLocatedComplete_same_site`, `coLocatedComplete_can_authorize`, `separatedCollapsed_distinct_sites`, `separatedCollapsed_split_fiber`, `separatedCollapsed_cannot_authorize`, `physical_separation_neither_needed_nor_sufficient_for_toy_authorization`, `site_relation_irrelevant_all_corners`, `boolPrimitive_has_two_marks`, `boolPrimitive_marks_the_pair`, `same_primitive_extensions_split_validity`, `same_primitive_extensions_split_policy`, `extensions_differ`, `primitive_interface_has_distinct_authorization_extensions`, `pd_quotient_total_decision_requires_zeroRel_constancy`, `pd_quotient_split_blocks_report_only_authorization`, `pd_quotient_decision_if_zeroRel_constant`, `pd_quotient_decision_exists_iff`, `collapse_pd_zeroRel_splits_validity`, `collapse_pd_blocks_report_only_authorization`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json](../dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs](../code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_189_authorization_boundary.md](../dag/derivations/07_computation/der_189_authorization_boundary.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_189_authorization_boundary.md](../dag/derivations/07_computation/der_189_authorization_boundary.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-190"></a>
 
@@ -7046,7 +7046,7 @@ In lean4/Computation/AuthorizationMachines.lean (core-only reconstruction of TFQ
 - Lean declarations: `blank_symbol_is_not_option_absence`, `step_halted_iff_declared_halt`, `execute_halted_of_declared_halt`, `write_and_halt_transition_writes_mark`, `write_and_halt_transition_reaches_declared_halt`, `empty_rule_fixture_is_stuck`, `looping_fixture_exhausts_bounded_fuel`, `write_and_halt_executes_to_syntactic_halt`, `syntactic_halt_does_not_select_direct_machine_policy`, `decodeTapeSymbol_encodeTapeSymbol`, `decodeMove_encodeMove`, `decodeRules_encodeRules`, `decodeMachine_encodeMachine`, `encodeMachine_injective`, `encodeRules_length`, `encodeMachine_length`, `empty_machine_code_is_rejected`, `truncated_rule_code_is_rejected`, `invalid_symbol_tag_is_rejected`, `invalid_move_tag_is_rejected`, `blank_is_a_declared_tape_cell`, `halting_presentations_share_control_report`, `read_is_syntactic_selection`, `unread_report_forgets_scanned_cell`, `same_read_token_allows_distinct_semantic_adapters`, `shared_halt_control_splits_content_contract`, `syntactic_halt_does_not_select_terminal_policy`, `same_halt_control_blocks_control_only_decider`, `unread_report_blocks_content_decider`, `read_report_decides_content_on_halt`, `transition_exposes_advance_stay_and_halt`, `transition_output_satisfies_clean_terminal_contract`, `transition_preserves_clean_terminal_contract`, `marked_contract_countertrace`, `transition_does_not_preserve_marked_cell_contract`, `shared_stay_control_splits_marked_cell_contract`, `shared_stay_control_blocks_control_only_contract_decider`, `full_configuration_report_adequate_for_marked_cell_contract`, `full_configuration_report_admits_marked_cell_decider`, `control_report_not_adequate_for_marked_cell_contract`, `trusted_checker_matches_true_contract`, `self_pass_cannot_authorize_invalid_content`, `checker_substitution_is_binding_rejected`, `contract_version_substitution_is_binding_rejected`, `schema_version_substitution_is_binding_rejected`, `issued_receipt_replays_exact_submission`, `replay_rejects_payload_substitution`, `replayed_status_requires_bound_submission`, `terminal_policy_is_not_selected_by_verification`, `verify_ignores_selfPass`, `issued_receipt_replays_own_submission`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json](../dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs](../code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_190_authorization_machines.md](../dag/derivations/07_computation/der_190_authorization_machines.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_190_authorization_machines.md](../dag/derivations/07_computation/der_190_authorization_machines.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-191"></a>
 
@@ -7062,7 +7062,7 @@ DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reco
 - Lean declarations: `powBound_mono`, `polyBounded_powBound`, `polyBounded_const`, `polyBounded_id`, `polyBounded_of_le`, `polyBounded_add`, `polyBounded_mul`, `polyBounded_comp`, `comp_bound_of_mono`, `comp_bound_needs_mono`, `linear_polyBounded`, `gen_linear_polyBounded`, `gen_congr`, `pow_in_gen_linear`, `sq_le_two_pow`, `self_lt_two_pow`, `two_pow_escapes`, `two_pow_not_polyBounded`, `generators_decide_the_class`, `polyBounded_iff_dominated`, `linear_mono`, `gen_linear_mono`, `polyBounded_without_gen_linear`, `out_comp`, `polyProg_size`, `comp_poly`, `inP_congr`, `inP_preimage`, `p_transport`, `np_congr`, `np_preimage`, `np_transport`, `p_sub_np`, `verifier_poly_in_x`, `dbl_length`, `dec_tpair`, `dec_length`, `fnModel_all_in_P`, `mem_allWords`, `len_allWords`, `fnModel_PEqualsNP`, `MProg.eval_size`, `minModel_out_shape`, `minModel_not_inP`, `minModel_const_poly`, `minModel_id_poly`, `transport_needs_round_trip`, `p_sub_np_needs_projection`, `SProg.out_le_steps`, `synModel_all_poly`, `encNat_app`, `encWord_app`, `SProg.enc_app`, `synDiag_not_NP`, `np_transport_needs_round_trip`, `mem_of_getElem_some`, `getElem_some_of_mem`, `NReachLe.mono`, `replayN_sound`, `replayN_complete`, `choice_replay_iff_branching_reach`, `branching_bound_needed`, `ReachLe.mono`, `ReachLe.toReach`, `ReachLe.tail`, `reach_iff_exists_reachLe`, `check_iff`, `applyAt_step`, `applyAt_of_step`, `replay_sound`, `replay_complete`, `cert_iff_reachLe`, `step_length`, `reachLe_length`, `intermediate_length`, `length_bound_needs_rhs_bound`, `replay_complete_small`, `stepWork_le`, `replayWork_le`, `checkWork_bound`, `checkWork_poly`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json](../dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs](../code/rust/checks/checks_g09/tests/test_poly_time_classes_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_191_poly_time_classes.md](../dag/derivations/07_computation/der_191_poly_time_classes.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_191_poly_time_classes.md](../dag/derivations/07_computation/der_191_poly_time_classes.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-192"></a>
 
@@ -7078,7 +7078,7 @@ In lean4/Computation/TagColouring.lean (core-only reconstruction of OmegaCodex@4
 - Lean declarations: `b2n_le`, `bits_length`, `val_lt`, `b2n_mod`, `val_bits`, `bits_val`, `val_inj`, `enc_inj`, `tagAsColour_proper`, `colourAsTag_tag`, `tag_iff_colourable`, `apex_length`, `apex_forward`, `apex_reverse`, `apex_iff`, `allAssign_length`, `mem_allAssign`, `tab_length`, `tab_getD`, `tab_mem`, `bne_b2n`, `two_vals`, `twoColB_sound`, `twoColB_complete`, `twoColB_iff`, `oneBit_decide`, `colourable_two_iff_gauge`, `gaugeCheckB_iff`, `oneBit_check_iff`, `onGraph_cons`, `mergeRP_inv`, `forestRP_inv`, `forestRP_rootPaths`, `rootPaths_exist`, `oneBit_forest_check`, `oneBit_iff_even_closed`, `gauge_iff_negCount_zero`, `cut_le`, `neg_add_cut`, `negCount_allNeg`, `foldr_min_sub`, `frustration_allNeg`, `foldr_min_le`, `foldr_min_attained`, `foldr_max_ge`, `foldr_max_attained`, `allAssign_ne`, `negCount_le`, `frustration_le`, `frustration_attained`, `maxCut_ge`, `maxCut_attained`, `negCount_congr`, `cutSize_congr`, `maxCut_ge_all`, `frustration_le_all`, `tri_twoColB`, `tri_no_one_bit`, `tri_two_bit`, `tri_negSign`, `tri_no_gauge`, `c4_twoColB`, `c4_one_bit`, `tri_frustration`, `tri_maxCut`, `k4_frustration`, `k4_maxCut`, `c4_frustration`, `tri_colourable_zero`, `twoColB_needs_wf`, `gauge_link_needs_wf`, `triPath_rootPaths`, `check_needs_wf`, `check_needs_rootPaths`, `forest_check_needs_wf`, `c4_forest_check`, `maxCut_ge_all_needs_wf`, `frustration_le_all_needs_wf`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json](../dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs](../code/rust/checks/checks_g09/tests/test_tag_colouring_mutations.rs), [code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs](../code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs), [code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs](../code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs)
-- Document references: [dag/derivations/07_computation/der_192_tag_colouring.md](../dag/derivations/07_computation/der_192_tag_colouring.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_192_tag_colouring.md](../dag/derivations/07_computation/der_192_tag_colouring.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-193"></a>
 
@@ -7094,7 +7094,7 @@ In lean4/Computation/SignedSumCount.lean (core-only reconstruction of omega_code
 - Lean declarations: `cnfSat_append`, `monoClauses_eval`, `monoClauses_sat`, `yBlock_sat`, `xorClauses_sat`, `zBlock_sat`, `unitClause_sat`, `lookup_append_left`, `lookup_append_right`, `lookup_eq_getElem`, `ext_lookup`, `lookup_forcedY`, `lookup_forcedZ`, `length_forcedY`, `length_forcedZ`, `prefXor_zero`, `prefXor_succ`, `prefXor_last`, `all_congr_mem`, `zs_rec_iff`, `eval_eq_prefXor`, `cnf_sat_iff`, `cnf_sat_iff_forced`, `length_allVecs`, `mem_allVecs`, `count_allVecs`, `countP_allVecs_add`, `countP_eq_sum_indicator`, `sum_map_congr_mem`, `extensions_count`, `models_eq_zeros`, `signed_sum_list`, `signedSum_eq_zeros`, `signedSum_eq_models`, `length_le_degree`, `monoClauses_mem`, `yBlock_mem`, `xorClauses_shape`, `cnf_width`, `cnf_width_four`, `cnf_vars`, `length_yBlock`, `length_zBlock_aux`, `cnf_length`, `sum_le_four`, `cnf_length_le`, `x012_cnf`, `x012_counts`, `mixed_counts`, `empty_poly`, `constant_monomial`, `needs_wellFormed`, `needs_length_x`, `needs_wellFormed_vars`, `needs_wellFormed_parsimony`, `needs_length_y`, `needs_length_z`, `needs_length_x_ext`, `needs_length_a`, `degree_four_exceeds`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json](../dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs](../code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs), [code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs](../code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs), [code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs](../code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs)
-- Document references: [dag/derivations/07_computation/der_193_signed_sum_count.md](../dag/derivations/07_computation/der_193_signed_sum_count.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_193_signed_sum_count.md](../dag/derivations/07_computation/der_193_signed_sum_count.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-194"></a>
 
@@ -7110,7 +7110,7 @@ In lean4/Computation/FaultToleranceRecurrences.lean (core-only reconstruction of
 - Lean declarations: `backlog_succ`, `backlog_ge_linear`, `backlog_le_of_drift_nonpos`, `backlog_nonneg`, `backlog_linear`, `backlog_linear_needs_nonneg_start`, `bounded_iff`, `max0_mul`, `backlog_scale`, `backlog_bounded_iff`, `no_bounded_backlog_if_unit_gain`, `supply_bounded_iff`, `no_supply_linear_growth`, `le_hsum`, `rounds_le_budget`, `budget_exhausted`, `two_pow_ge_succ`, `lt_of_mul_lt_mul_left_nat`, `pow_ratio_anti`, `pow_gap`, `pow_gap_eventually`, `bernoulli`, `lin_closed`, `lin_ge_initial`, `lin_not_tendsToZero`, `pairCount_mono`, `pairCount_pos`, `threshold_decreases_with_repair`, `sqRec_succ`, `sqRec_pos`, `conc_closed`, `sub_bound`, `sub_half_bound`, `sub_tendsToZero`, `fixed_point`, `super_bound`, `sqRec_const_zero_den`, `super_diverges`, `tendsToZero_iff_below_threshold`, `threshold_trichotomy`, `concv_eq_amp`, `ampBounded_region`, `region_ampBounded`, `threshold_region_iff`, `threshold_region_needs_pos_den`, `region_empty_iff`, `amp_le_of_bounded`, `ampBounded_of_bounded`, `bounded_overhead_tendsToZero`, `bounded_overhead_rational_instance`, `amp_le_of_geom`, `ampBounded_of_geom`, `sq_le_two_pow_aux`, `sq_succ_le_two_pow`, `ampBounded_poly`, `dexpExp_two_mul`, `dexp_lower`, `dexp_not_ampBounded`, `dexp_region_empty`, `dexp_needs_pos_den`, `level_error_ge`, `level_error_le`, `model_viable_iff`, `not_viable_without_supply`, `not_viable_unit_gain`, `not_viable_dexp_profile`, `conditional_viability`, `conditional_viability_instance`
 - Verification receipt: [dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json](../dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs](../code/rust/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs)
-- Document references: [dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md](../dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md), [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md](../dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md), [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-51"></a>
 
@@ -7125,7 +7125,7 @@ OPEN: whether every language with a polynomial-time verifier and polynomially bo
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-52"></a>
 
@@ -7140,7 +7140,7 @@ IMPORTED (Cook 1971; Levin 1973), not derived here: every language in NP reduces
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-53"></a>
 
@@ -7155,7 +7155,7 @@ IMPORTED (Karp 1972; Garey, Johnson and Stockmeyer 1976), not derived here: 3-co
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-54"></a>
 
@@ -7170,7 +7170,7 @@ OWED: Computation.PolyTimeClasses defines P and NP relative to a declared cost m
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-55"></a>
 
@@ -7185,7 +7185,7 @@ OWED host admission: a single TM0 machine M0 over one finite mark set that halts
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-56"></a>
 
@@ -7200,7 +7200,7 @@ OWED host admission: an inexhaustible supply of fresh blank marks, one per tape 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-57"></a>
 
@@ -7215,7 +7215,7 @@ OPEN: that the TM0 machine compiled from the TM2 interpreter halts with a tape f
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-58"></a>
 
@@ -7230,7 +7230,7 @@ OWED (conjecture plus imports): for finite cochain windows (graph and 2-complex 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-59"></a>
 
@@ -7244,7 +7244,7 @@ OWED: Shannon entropy H(p) = -sum p_i log2 p_i, the source coding theorem (expec
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-60"></a>
 
@@ -7259,7 +7259,7 @@ OWED: qubit systems, an efficiently specified finite gate set, ancillas, computa
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-61"></a>
 
@@ -7274,7 +7274,7 @@ OWED: for d x d complex matrices, depolarizing at rate p multiplies the trace di
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-62"></a>
 
@@ -7289,7 +7289,7 @@ OWED: with the Turing instance of the cost-model laws (OWE-54) in hand, two equi
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="owe-63"></a>
 
@@ -7304,7 +7304,7 @@ OWED: for the concrete fixed interpreter of OWE-55, with the allowed class taken
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [research/integration/computation_2026-11-11/REPORT.md](../research/integration/computation_2026-11-11/REPORT.md)
+- Document references: [dag/derivations/integration/computation_2026-11-11/REPORT.md](../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 
 <a id="der-173"></a>
 
@@ -7369,7 +7369,7 @@ In lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean (core-only 
 - Lean declarations: `prod_append`, `prod_of_all_e`, `identity_links_give_identity`, `prod_revLinks`, `prod_rotate`, `prod_reverse_of_comm`, `pathHol_gauge`, `closed_gauge_conj`, `conj_eq_e_iff`, `closed_gauge_flat_iff`, `pathHol_snoc`, `pathHol_reverse`, `plaq_reverse`, `plaq_rotate`, `inv_conj`, `plaq_gauge`, `gauge_flat_iff`, `skip_verdict`, `seqProd_tele`, `nxt_finMod`, `finMod_self`, `cycA_gauge`, `cycB_gauge`, `comm4_eq`, `comm4_e_left`, `comm4_e_right`, `comm4_e_iff`, `seam_plaq`, `seam_corner`, `seam_other_flat`, `seam_flat_iff_commute`, `seqProd_seam_lt`, `seqProd_seam`, `seam_cycA`, `seam_cycB`, `seqProd_all_e`, `seam_gauge_trivial_iff`, `seam_flat_nontrivial`, `Hom.map_e`, `Hom.map_inv`, `hom_comm4`, `abelian_readout_blind_seam`, `q8_hamilton`, `q8_inv_conj`, `q8Quat_injective`, `s3_nonabelian`, `q8_nonabelian`, `q8_unique_involution`, `s3_seam_flat_count`, `q8_seam_flat_count`, `s3_seam_nonflat_count`, `q8_seam_nonflat_count`, `seam_trivial_count`, `s3_seam_gauge_trivial_iff`, `q8_seam_gauge_trivial_iff`, `s3_seam_sign_blind`, `s3_seam_not_flat`, `s3_seam_corner_three_cycle`, `identity_readout_sees_seam`, `pois09_sign_blind`, `pois09_not_flat`, `pois09_two_nonflat`, `abelian_readout_not_decides_s3`, `s3_word_closes`, `s3_reversed_word_is_r`, `seam_empty_flat`, `seam_empty_gauge_trivial`, `seam_empty_flat_cols`, `seam_empty_gauge_trivial_cols`, `open_path_not_conj`, `nonantisymmetric_reverse`, `base02_gauge_trivial`, `base02_flat`, `base02_no_skippable`, `base02_nonidentity_links`
 - Verification receipt: [dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json](../dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs](../code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-198"></a>
 
@@ -7385,7 +7385,7 @@ In lean4/WitnessedDifference/WalkTransportCovariance.lean (core-only reconstruct
 - Lean declarations: `regauge_unregauge`, `Repres.fwd_step`, `Repres.bwd_step`, `transport_regauge`, `loopFixed_regauge_iff`, `composite_congr`, `composite_regauge_intertwine`, `composite_regauge`, `down_up`, `left_law_needed`, `right_law_needed`, `triGauge_inv`, `tri_composite`, `tri_moved`, `tri_recomposite`, `oneEnd_open_walk_agrees`, `tri_loop_composite`, `tri_loop_fixed_point_free`, `oneEnd_loop_involution`, `oneEnd_not_regauge`, `oneEnd_realized_without_inverse`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json](../dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs](../code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-199"></a>
 
@@ -7401,7 +7401,7 @@ In lean4/WitnessedDifference/DiscreteHodgeSplit.lean (core-only reconstruction o
 - Lean declarations: `sumTo_congr`, `sumTo_zero`, `sumTo_add`, `sumTo_sub`, `sumTo_mul_left`, `sumTo_mul_right`, `sumTo_swap`, `sumTo_sq_nonneg`, `sumTo_sq_eq_zero`, `inner_comm`, `inner_congr_right`, `inner_add_right`, `inner_zero_right`, `sumTo_mul_sub`, `d0_adjoint`, `d1_adjoint`, `d1_d0_apply`, `delta_delta_apply`, `nilpotent_d`, `nilpotent_delta`, `exact_perp_harmonic`, `harmonic_perp_coexact`, `exact_perp_coexact`, `three_way_orthogonal`, `split_energy`, `applyD0_sub`, `applyD1T_sub`, `balanced_sub`, `split_unique`, `triangle_rims_close`, `triangle_d_squared_zero`, `triangle_delta_squared_zero`, `triangle_laplacian`, `triangle_reconstruction`, `triangle_orthogonal`, `triangle_harmonic_vanishes`, `zero_balanced`, `triangle_components_unique`, `triangle_potential_zero_mean`, `hollow_cycle_harmonic`, `triangle_cycle_not_closed`, `triangle_gradient_not_coclosed`, `twoTri_rims_close`, `twoTri_balanced`, `twoTri_rebuilds`, `twoTri_orthogonal`, `twoTri_energy`, `nearRim_not_closed`, `nearRim_not_perp`, `rimless_split_not_unique`, `twoTri_unbalanced_split`, `nearBalance_not_balanced`, `nearBalance_not_perp`, `curlLoad_coclosed`, `curlLoad_not_perp`, `nearMark_not_rebuilds`, `twoHole_rims_close`, `twoHole_balanced`, `twoHole_rebuilds`, `twoHole_harmonic_norm`, `twoHole_orthogonal`, `twoHole_d0_kernel`, `twoHole_d0_const`, `twoHole_d0_rank_certificate`, `twoHole_d1_onto`, `twoHole_harmonic_basis`, `twoHole_betti`, `twoHole_split_unique`, `twoHole_unbalanced_split`, `twoHole_shifted_split`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json](../dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs](../code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-200"></a>
 
@@ -7417,7 +7417,7 @@ In lean4/WitnessedDifference/ChshRepairFloor.lean (core-only reconstruction of C
 - Lean declarations: `toGlobal_pm1`, `score_point`, `xb_mod`, `yb_mod`, `ab_mod`, `bb_mod`, `coeff_mod`, `agree_mod`, `marg_mod`, `score_cons`, `mixture_bound`, `coeff_pm1`, `term_le`, `score_sub`, `score_lipschitz`, `l1_nonneg`, `l1_self`, `local_score_bound`, `repair_floor`, `uncertain_floor`, `uncertainty_excludes`, `ind_ctx`, `local_context_total`, `prBox_score`, `prBox_not_local`, `floor_needs_local`, `score_scale`, `iso_score`, `marg_map_const`, `total_map_const`, `halfMix_total`, `halfMix_marg`, `halfLocal_local`, `marg_append`, `total_append`, `uniform_marg`, `diag_marg`, `iso_local_below_half`, `coeff_ctx0`, `iso_not_local`, `sum_const`, `iso_matched`, `score_consZ`, `signed_negativity_floor`, `extOne_marg`, `extOne_total`, `fine_forward`, `det_normalized`, `det_stoch`, `det_total`, `local_iff_stochastic`, `stoch_zero_of_zero`, `stochastic_chsh_bound`, `isotropic34_not_local`, `isotropic34_matched`, `isotropic34_uncertainty_remainder`, `isotropic34_uncertainty_excludes`, `isotropic34_exclusion_sharp`, `isotropic27_margin_explained`, `isotropic_one_signed_extension`, `isotropic_one_not_local`, `uniform_extension_not_matched`, `exclusion_needs_enclosure`, `exclusion_needs_violation`, `iso_matched_needs_visibility`, `iso_half_local`, `below_half_needs_visibility`, `isotropic_low_visibility_local`, `context_total_needs_range`, `fine_needs_normalization`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json](../dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs](../code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-201"></a>
 
@@ -7433,7 +7433,7 @@ In lean4/WitnessedDifference/ContextualFractionCertificates.lean (core-only reco
 - Lean declarations: `sumL_append`, `sumL_range_succ`, `sumL_add`, `sumL_sub`, `sumL_zero`, `sumL_nonneg`, `single_le_sumL`, `sumL_mul_right`, `negPart_nonneg`, `posPart_nonneg`, `negPart_add_le`, `greedy_split`, `packing_from_signed`, `cf_certificate_le_signed_mass`, `column_sum_eight`, `packing_table_nonneg`, `signed_total`, `cf_le_seven_negmass`, `cf_le_seven_nmin`, `pstar_total`, `q58_total`, `pstar_cf_le_seven_nmin`, `q58_cf_le_seven_nmin`, `negMassOn_nonneg`, `indicator_sum`, `spread_sum`, `spread_total`, `spread_nonneg`, `negPart_sumL_le`, `spread_negMass_le`, `five_is_table`, `fiveH_ids`, `fiveQ_ids`, `fiveY_ids`, `fiveZ_ids`, `five_packing_feasible`, `five_nmin_lower`, `five_cover_bound`, `five_extension`, `five_cf_le_seven_nmin`, `five_four_fails`, `chain_facts`, `chain_duals`, `kmul2s`, `pair_sum`, `chain_table_normalised`, `chain_nmin_lower`, `chain_cover_bound`, `chain_packing`, `chain_extension`, `chain_extension_negmass`, `chain_cf_le_four_nmin`, `chain_cf_le_seven_nmin`, `chain_exact`, `sum_split`, `sum_single`, `posI_nonneg`, `posI_sub`, `posI_add`, `l1_weak_duality`, `l1_optimum_of_certificate`, `chsh_classical_defect`, `chsh_pr_defect`, `chsh_near_defect`, `chsh_boundary_defect`, `triangle_defect`, `pr_box_not_local`, `sumL_range_one`, `sumL_range_two`, `packing_needs_nonneg_incidence`, `packing_needs_column_sums`, `packing_needs_nonneg_table`, `packing_needs_marginals`, `cf_bound_needs_total`, `chain_packing_needs_lower`, `chain_packing_needs_upper`, `l1_needs_nonneg_weights`, `l1_needs_normalisation`, `l1_needs_dual_bound`, `l1_needs_dual_columns`, `forged_five_packing_infeasible`, `forged_five_dual_fails_range`, `forged_five_cover_fails`, `forged_pr_offset_fails`, `pr_box_signed_exact`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json](../dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs](../code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-202"></a>
 
@@ -7449,7 +7449,7 @@ In lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean (core-only re
 - Lean declarations: `sum_sub`, `mul_sum`, `sum_nonneg`, `sum_eq_zero`, `dot_add_right`, `dot_smul_right`, `dot_zero_left`, `dot_le_dot_left`, `dot_le_dot_right`, `dot_nonneg`, `dot_mulVec`, `mulVec_add_smul`, `weak_duality`, `weak_duality_scaled`, `zero_gap_primal_optimal`, `zero_gap_primal_optimal_scaled`, `zero_gap_dual_optimal`, `farkas_infeasible_scaled`, `farkas_infeasible`, `left_null_refutes_scaled`, `left_null_refutes`, `farkas_free_infeasible`, `ray_feasible`, `ray_value`, `ray_unbounded`, `fx_primal_feasible`, `fx_dual_feasible`, `fx_zero_gap`, `fx_optimal`, `fx_dual_optimal`, `fx_gap_needed`, `farkas_fixture_infeasible`, `left_null_fixture`, `left_null_fixture_rational`, `ray_fixture_unbounded`, `weak_duality_needs_x_nonneg`, `weak_duality_needs_primal`, `weak_duality_needs_y_nonneg`, `weak_duality_needs_dual`, `farkas_needs_y_nonneg`, `farkas_needs_x_nonneg`, `farkas_scaled_needs_pos`, `left_null_needs_annihilation`, `left_null_scaled_needs_nonzero`, `ray_feasible_needs_t_nonneg`, `ray_needs_d_nonneg`, `ray_needs_Ad_nonpos`, `ray_needs_positive_value`, `ray_needs_feasible_point`, `farkas_needs_dual_nonneg`, `farkas_needs_negative_value`, `farkas_free_needs_y_nonneg`, `left_null_needs_nonzero_value`, `ray_feasible_needs_x_nonneg`, `ray_feasible_needs_primal`, `ray_feasible_needs_d_nonneg`, `ray_feasible_needs_Ad_nonpos`, `ray_unbounded_needs_x_nonneg`, `ray_unbounded_needs_primal`, `farkas_free_needs_negative_value`, `farkas_free_needs_annihilation`
 - Verification receipt: [dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json](../dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs](../code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-203"></a>
 
@@ -7465,7 +7465,7 @@ In lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean (core-
 - Lean declarations: `sum_ite_mem`, `sum_point`, `sum_update`, `sum_eq_of_le_of_sum_eq`, `sum_comp_perm`, `source_side_netOut`, `netOut_source_eq_crossFlow`, `cross_term_le`, `flow_le_cut`, `cut_certificate_optimal`, `equal_cut_forces_slackness`, `slackness_gives_equal_cut`, `potentials_lower_bound`, `potentials_zero_gap_optimal`, `potentials_certify_minimiser`, `mem_eraseAll`, `length_eraseAll_le`, `length_eraseAll_lt`, `inj_length_le`, `hall_violator_cover`, `mem_nbr`, `hall_violator_no_perfect`, `dm_flow_feasible`, `dm_cut`, `dm_value`, `dm_max_flow`, `dm_min_cut`, `dm_not_tight`, `as3_potentials`, `as3_gap`, `as3_optimal`, `as3_all_perms`, `as3_identity_cost`, `as3_potential_raised`, `hall4_violator`, `hall4_no_perfect`, `hall4_not_violator`, `flow_le_cut_needs_flow_nonneg`, `flow_le_cut_needs_capacity`, `flow_le_cut_needs_conservation`, `flow_le_cut_needs_source_in`, `flow_le_cut_needs_sink_out`, `flow_le_cut_needs_source_node`, `potentials_needs_dual`, `potentials_needs_range`, `potentials_needs_allowed`, `potentials_needs_injective`, `hall_needs_nodup`, `hall_needs_rows_in_range`, `hall_needs_strict`
 - Verification receipt: [dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json](../dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs](../code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-204"></a>
 
@@ -7481,7 +7481,7 @@ In lean4/WitnessedDifference/TorsionPairingCertificate.lean (core-only; the cert
 - Lean declarations: `sumBelow_congr`, `sumBelow_add`, `sumBelow_mul_left`, `sumBelow_mul_right`, `sumBelow_comm`, `sumBelow_dvd`, `boundary_eq_coboundary_transpose`, `pairing_congr`, `pairing_coboundary_eq`, `pairing_coboundary_dvd`, `not_int_coboundary_of_mod_certificate`, `not_int_coboundary_of_exact_certificate`, `pairing_mod_invariant`, `not_int_boundary_of_mod_certificate`, `rp2_allOnes_boundary_even`, `rp2_repair_table_spec`, `rp2_double_indicator_spec`, `rp2_double_indicator_int_coboundary`, `pairing_allOnes`, `rp2_odd_total_not_int_coboundary`, `rp2_indicator_not_int_coboundary`, `sumBelow_mul_indicator_of_le`, `sumBelow_mul_indicator`, `coboundary_combination`, `rp2_int_coboundary_iff_even`, `rp2_two_mul_int_coboundary`, `certificate_needs_boundary_condition`, `certificate_needs_nonzero_pairing`, `rp2_out_of_range_indicator_int_coboundary`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json](../dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs](../code/rust/checks/checks_g09/tests/test_torsion_pairing_certificate_mutations.rs), [code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs](../code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-205"></a>
 
@@ -7497,7 +7497,7 @@ In lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean (core-only reconstructi
 - Lean declarations: `star_column_xor_false`, `plaq_fold_xor`, `plaq_column_xor_false`, `sum_map_mod_congr`, `flux_sector_empty_of_odd`, `flux_needs_even_use`, `rp2_rows_are_wdp_tables_mod_two`, `surfaces_edges_used_twice`, `tetrahedron_ranks`, `torus_one_vertex_rows_zero`, `torus_one_vertex_ranks`, `rp2_one_vertex_ranks`, `rp2_six_vertex_ranks`, `klein_ranks`, `logical_count_euler`, `rp2_count_not_orientable_formula`, `rp2_single_flux_obstruction`, `torus_one_vertex_logicals`, `rp2_one_vertex_logicals`, `rp2_six_vertex_logicals`, `klein_logicals`, `tetrahedron_no_logicals`, `plaq_column_needs_even_use`, `star_column_needs_wellformed`, `exists_of_filter_length_ne_zero`, `sat_of_sectorCount_ne_zero`, `gauss_sector_empty_of_odd_charge`, `gauss_sector_needs_wellformed`, `sector_formula_path3`, `sector_formula_c3`, `sector_formula_c4`, `sector_formula_k4`, `sector_formula_loop_multi`, `sector_formula_needs_connected`, `graph_star_rank_fixtures`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json](../dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs](../code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-206"></a>
 
@@ -7513,7 +7513,7 @@ In lean4/WitnessedDifference/Z2Associator.lean (core-only reconstruction of PFP@
 - Lean declarations: `t2_eta`, `t3_eta`, `xyz_coherent`, `xyz_not_coboundary_exhaustive`, `xyz_not_coboundary`, `xyz_coherent_nontrivial`, `cob_coherent_vals`, `cob_coherent`, `cob_inv_vals`, `cob_inv`, `eq_of_pointwise`, `not_coboundary_of_inv`, `xor_five`, `coherent_add`, `inv_add`, `xyz_inv`, `coherent_inv_zero_vals`, `coherent_inv_zero_coboundary`, `coherent_class_dichotomy`, `xyz_shift_not_coboundary`, `own_neg_not_coherent`, `mut_not_coherent`, `own_neg_not_coboundary`, `own_neg_dichotomy_fails`, `xor_five_needs_hyps`, `coherent_add_needs_hyps`, `zero_is_coboundary`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json](../dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs](../code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-207"></a>
 
@@ -7529,7 +7529,7 @@ In lean4/WitnessedDifference/ForwardDifferenceCertificates.lean (core-only recon
 - Lean declarations: `int_lt_of_pos_mul_lt`, `le_refl`, `lt_irrefl`, `le_of_lt`, `lt_trans`, `le_trans`, `pos_add_nonneg`, `zero_lt_one`, `nonneg_of_mul_pos_left`, `add_sub_cancel_left`, `mul_right_cancel`, `natQ_nonneg`, `natQ_pos`, `natQ_ne_zero`, `qpow_pos`, `eval_padd`, `eval_pneg`, `eval_scale`, `eval_cons_zero`, `eval_single`, `eval_mulX1`, `eval_shift`, `eval_diff`, `eval_tailZero`, `eval_const`, `nonneg_step`, `pos_step`, `nonneg_from`, `pos_from`, `eval_append`, `qpow_zero_mul_eval`, `eval_reverse_mul`, `eval_reverse`, `eval_belowBy`, `eval_aboveBy`, `halving_bound`, `eval_rateUpper`, `eval_rateLower`, `rated_limit`, `thirdNum_eval`, `thirdDen_eval`, `third_rate`, `third_rate_constant_sharp`, `third_rate_fails_at_zero`, `third_rate_constant_least`, `nonneg_from_needs_const`, `nonneg_from_needs_start`, `pos_from_needs_strict_start`, `rated_limit_needs_positive_start`, `rated_limit_needs_positive_den`, `eval_reverse_needs_nonzero`, `halving_identity`, `halving_identity_fails_at_zero`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json](../dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs](../code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-208"></a>
 
@@ -7546,7 +7546,7 @@ In lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (core-only reconst
 - Verification receipt: [dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json](../dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs](../code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/prefix_endpoint.rs](../code/rust/src/spine/succession/prefix_endpoint.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md](../dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md](../dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md)
 
 - LGGR C06-C10 recovery: [claim correspondence and limits](../dag/derivations/08_succession/lggr_history_recovery/README.md), [exact source statements](../dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean), [native evidence](../dag/derivations/08_succession/lggr_history_recovery/execution/summary.json), [Rust replay](../code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs).
 
@@ -7567,7 +7567,7 @@ In lean4/SideRecordMinimum.lean (core-only reconstruction of CW@15df75f8c153e30a
 - Verification receipt: [dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json](../dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs](../code/rust/checks/checks_g09/tests/test_side_record_minimum_mutations.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/side_record_minimum.rs](../code/rust/src/spine/information/side_record_minimum.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md](../dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md](../dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md)
 
 <a id="der-210"></a>
 
@@ -7583,7 +7583,7 @@ In lean4/Computation/SeparatedWordsStateBound.lean (core-only reconstruction of 
 - Lean declarations: `run_append`, `accepts_append`, `same_state_same_residual`, `separated_states_distinct`, `separated_states_not_behavioral`, `access_map_injective`, `state_bound_of_code`, `state_bound`, `no_smaller_dfa`, `minimum_of_separated`, `separation_from_dfa`, `pairwise_of_table`, `pairwise_of_candidates`, `ends_iff_reverse`, `abb_step`, `abb_window`, `abb_accept_window`, `abb_recognizes`, `abb_access`, `abb_separators`, `abb_pairwise`, `abb_minimum`, `abb_no_three_state`, `abb_states_not_behavioral`, `abb_b_same_state_as_empty`, `third_step`, `third_window`, `third_accept_window`, `third_recognizes`, `third_access`, `third_separators`, `third_pairwise`, `third_minimum`, `third_no_seven_state`, `state_bound_needs_recognition`, `state_bound_needs_separation`, `state_bound_needs_code_injective`, `residual_needs_recognition`
 - Verification receipt: [dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json](../dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs](../code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-211"></a>
 
@@ -7599,7 +7599,7 @@ In lean4/Computation/SortingNetworkObstructions.lean (core-only reconstruction o
 - Lean declarations: `cmpB_fix`, `runB_fix`, `sorts_prepend`, `sorts_replicate`, `adjInput_true`, `adjInput_fixed`, `adjacent_necessary`, `cmp_mirror`, `run_mirror`, `refl_refl`, `sorted_refl`, `mirror_sorts`, `mirror_length`, `mirror_oriented`, `mirror_inRange`, `mirror_mirror`, `allInputs_cover_aux`, `allInputs_cover`, `sortedB_iff`, `cmpB_congr`, `runB_congr`, `checkOn_sound`, `checkOn_complete`, `mem_seqs`, `comp_mem4`, `opt4_sorts`, `none_of_length_four`, `no_sorter_le_four`, `min_size_four`, `run_map`, `mono_min`, `mono_max`, `run_mono`, `b2nat_and`, `b2nat_or`, `zero_one_principle`, `opt4_sorts_nat`, `ex01_sorts`, `ex05_sorts`, `opt4_drop_last_fails`, `opt4_swap_fails`, `mirror_opt4_sorts`, `no_sorter_without_01`, `adjacent_needs_oriented`, `adjacent_needs_bound`, `mirror_needs_inRange`, `checkOn_needs_inRange`, `checkOn_needs_le`
 - Verification receipt: [dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json](../dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs](../code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-212"></a>
 
@@ -7615,7 +7615,7 @@ In lean4/WitnessedDifference/MinkowskiRepair.lean (core-only reconstruction of L
 - Lean declarations: `sq_nonneg`, `sq_eq_zero`, `diag_l1_eq_cycle_cost`, `diag_l1_ge`, `diag_l1_iff`, `diag_l2_cleared`, `diag_l2_ge`, `diag_l2_iff`, `diag_linf_ge`, `diag_linf_iff`, `diag_attained`, `diag_mid_attains_all`, `diag_zero_l1_iff`, `diag_zero_l2_iff`, `diag_zero_linf_iff`, `diag_vanish_iff`, `skew_l1_ge_weighted`, `skew_l1_ge`, `skew_l1_iff`, `skew_l2_cleared`, `skew_l2_ge`, `skew_l2_iff`, `skew_linf_ge`, `skew_linf_iff`, `skew_attained`, `skew_zero_l1_iff`, `skew_zero_l2_iff`, `skew_zero_linf_iff`, `skew_vanish_iff`, `skew_common_minimiser_iff`, `omega_not_exact`, `repair_mass_ge_two_scaled`, `repair_mass_set_scaled`, `repair_mass_ge_two`, `repair_mass_attained`, `r2_l2_iff`, `r2_linf_iff`, `skew_pair_values`, `skew_pair_no_common_minimiser`, `l1_set_wider_than_l2`, `diag_linf_needs_half`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json](../dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs](../code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-213"></a>
 
@@ -7632,7 +7632,7 @@ In lean4/WitnessedDifference/AdjointProbing.lean (core-only reconstruction of LG
 - Verification receipt: [dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json](../dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs](../code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/adjoint_probing.rs](../code/rust/src/spine/information/adjoint_probing.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md](../dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md](../dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md)
 
 <a id="der-214"></a>
 
@@ -7650,7 +7650,7 @@ In lean4/WitnessedDifference/DetectorCarrierCollapse.lean (core-only reconstruct
 - Lean declarations: `occB_iff`, `mem_occurs`, `pot_cons`, `pot_old`, `pot_head`, `peel_exact`, `forest_exact`, `peel_needs_no_loop`, `digon_not_exact`, `peel_needs_fresh_end`, `e0Edge_spec`, `e0_tree_inv`, `e0_tree_exact`, `e0_tree_needs_earlier_citations`, `in_star_sink_exact`, `in_star_needs_sink`, `cyc_exact_iff`, `cyc_cancel_exact`, `cyc_single_not_exact`, `gtri_exact_iff`, `gtri_exact_iff_kernel`, `gtri_cancel_literal_not_exact`, `e1_triangle_exact_iff`, `e1_defects_zero`, `e1_weights_zero`, `e1_exact_iff_all_zero`, `digon_sum_zero`, `single_edge_exact`, `zero_sum_neither_necessary_nor_sufficient`, `digon_cycle_is_cycle`, `digon_pairing`, `digon_window_values_sum_zero`, `digon_window_not_exact`, `iabs_nonneg`, `iabs_ge`, `iabs_eq_zero`, `l1Scaled_append`, `l1_zero_of_exact`, `l1_chords`, `tree_potential_l1`, `holSum_zero_iff_each`, `not_occurs_nil`, `connPeel_peel`, `gauge_constant`, `holSum_zero_iff`, `holSum_iff_needs_connected`, `holSum_iff_needs_chord_on_tree`, `k4_bases_connected`, `k4_holonomy_sums`, `k4_star3_not_exact`, `k4_unit_not_exact`, `k4_phi1_lower`, `k4_phi1_attained`, `k4_reorder`, `k4_phi1_basis_free`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json](../dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs](../code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-215"></a>
 
@@ -7666,7 +7666,7 @@ In lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean (core-only reco
 - Lean declarations: `phi1_nonneg`, `phi1_gauge_invariant`, `residual_expand`, `hol_le_residual`, `neg_hol_le_residual`, `residual_tight`, `phi1_is_min`, `phi1_zero_iff_exact`, `admission_blind`, `phi1_zero_table`, `zero_cut_admitted`, `zero_cut_faithful_iff`, `phi1_closeOnUnshared`, `faithful_zero_repair_exists`, `incomplete_refused`, `ground_phi1`, `faithful_fixture`, `zeroed_fixture`, `incomplete_fixture`, `fidelity_not_function_of_phi1`, `admission_needs_same_completeness`, `admission_needs_same_phi1`, `zero_fill_loses_fidelity`, `refusal_needs_incomplete`, `keeps_phi1_needs_fidelity`, `all_shared_keeps_phi1`, `all_shared_no_zero_repair`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json](../dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs](../code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-216"></a>
 
@@ -7682,7 +7682,7 @@ In lean4/WitnessedDifference/ForcedSignSlackness.lean (core-only reconstruction 
 - Lean declarations: `qabs_nonneg`, `le_qabs`, `qabs_eq_natAbs`, `qabs_mul`, `qabs_neg`, `sq_nonneg`, `sumOver_mul_left`, `sumOver_nonneg`, `le_sumOver_of_mem`, `eq_zero_of_sumOver_eq_zero`, `slack_eq`, `term_nonneg`, `bound_split`, `slack_nonneg`, `term_zero_of_slack_zero`, `forced_sign_term`, `forced_sign`, `qabs_mul_sgn`, `support_le_l1`, `dual_mass_at_least_one`, `gap_step`, `gap_cross`, `cross_nonneg`, `sumSq_nonneg`, `cauchy_gap_nonneg`, `sumSq_sub`, `sumSq_add`, `equal_norm_product`, `trace_gap_identity`, `l1_neg`, `l1_scale`, `weight_sign_cross`, `weight_scale_cross`, `scale_increases_mass`, `unbounded_term_negative`, `unbounded_sign_not_forced`, `unbounded_support_exceeds_l1`, `zero_entry_sign_free`, `positive_slack_sign_free`, `positive_slack_mass_zero`, `zero_residual_mass_zero`, `unequal_norm_trace_gap_fails`, `rational_witness_fixture`, `mass_bound_attained`, `support_bound_attained`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json](../dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs](../code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs), [code/rust/checks/checks_g09/tests/test_cross_nonneg.rs](../code/rust/checks/checks_g09/tests/test_cross_nonneg.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/06_wdp/der_216_forced_sign_slackness.md](../dag/derivations/06_wdp/der_216_forced_sign_slackness.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/06_wdp/der_216_forced_sign_slackness.md](../dag/derivations/06_wdp/der_216_forced_sign_slackness.md)
 
 <a id="der-217"></a>
 
@@ -7698,7 +7698,7 @@ In lean4/WitnessedDifference/HollowSphereDualities.lean (core-only reconstructio
 - Lean declarations: `le_iabs`, `neg_le_iabs`, `iabs_cases`, `mul_le_iabs_of_box`, `pent_pair_d2_transpose`, `pent_d3_eq_pair_W`, `hollow_pent_closed_iff_multiple_W`, `hollow_pent_l1_weak_duality`, `hollow_pent_l1_strong_duality`, `hollow_pent_lp_weak_duality`, `hollow_pent_dual_attained`, `hollow_pent_phi3_duality`, `hollow_pent_W_fixture`, `hollow_pent_lp_needs_closed`, `hollow_pent_lp_needs_box`, `s4_cochain4_ext`, `s4Flux_eq_pair_vstar`, `s4_d3_comp_d2_zero`, `s4_d3T_vstar`, `s4_closed_iff_multiple_vstar`, `s4_pair_d3_transpose`, `s4_flux_d3_zero`, `s4_prim_residual`, `s4_exact_iff_flux_zero`, `s4_l1_weak_duality`, `s4_l1_strong_duality`, `s4_lp_weak_duality`, `s4_dual_attained`, `s4_phi4_duality`, `s4_vstar_fixture`, `s4_unit_cell_fixture`, `s4_near_miss_suboptimal_gauge`, `s4_near_miss_not_closed`, `s4_near_miss_box`, `two_cavity_exact_iff`, `two_cavity_l1_weak_duality`, `two_cavity_l1_strong_duality`, `two_cavity_total_flux_of_exact`, `two_cavity_total_flux_le_phi2`, `poison_cancelling_flux_fixture`, `total_flux_test_unsound`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json](../dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs](../code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-218"></a>
 
@@ -7714,7 +7714,7 @@ In lean4/WitnessedDifference/RationalRepairMinima.lean (core-only extension of t
 - Lean declarations: `qabs_mul_nonneg`, `sumOver_mul`, `sumOver_congr`, `finSum_mul`, `natAbs_mul_nonneg`, `weightedL1_scale`, `scaled_dual_pairing`, `d0_scale`, `scaled_lower_bound`, `scaled_rescale`, `cost_well_defined`, `scaled_at_int`, `annulus_rational_minimum`, `rational_minimum_unique`, `annulus_rational_minimum_not_eight`, `half_primal_attains`, `half_indicator_attains`, `third_indicator_above`, `scaled_at_int_needs_nonneg`, `scaled_dualObjective`, `scaled_weak_duality`, `sys_scaled_rescale`, `sys_cost_well_defined`, `sys_scaled_at_int`, `scaleSys_one_primal`, `rational_optimum_of_certificate`, `rational_optimum_unique`, `triangle_homogeneous`, `diamond_homogeneous`, `overlap_homogeneous`, `intSys_homogeneous`, `triangle_rational_lower_bound`, `triangle_sum_gauge_gap`, `triangle_rational_optimum`, `triangle_rational_optimum_needs_sum_nonneg`, `diamond_rational_optimum`, `overlap_rational_optimum`, `integrality_half_gauge_exact`, `integrality_rational_optimum`, `integrality_gap_rational_vs_int`, `scaled_integrality_certificate_exists`, `sys_scaled_at_int_needs_homogeneous`, `sys_scaled_at_int_needs_nonneg`
 - Verification receipt: [dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json](../dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs](../code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md)
 
 <a id="der-219"></a>
 
@@ -7732,7 +7732,7 @@ In lean4/WitnessedDifference/DecoderMinimax.lean (core-only reconstruction of CW
 - Verification receipt: [dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json](../dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs](../code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs), [code/rust/tests/spine/information.rs](../code/rust/tests/spine/information.rs)
 - Rust modules: [code/rust/src/spine/information/decoder_minimax.rs](../code/rust/src/spine/information/decoder_minimax.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [research/integration/legacy_2026-11-10/WAVEC_REPORT.md](../research/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md](../dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md), [dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md](../dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md)
 
 <a id="der-250"></a>
 
@@ -7750,7 +7750,7 @@ In lean4/WitnessedDifference/PrimitivePassage.lean (core-only reconstruction of 
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs](../code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/primitive_passage.rs](../code/rust/src/spine/succession/primitive_passage.rs)
 - Receipt checker: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs) (`(runs once the MODULES/RECEIPTS entries land; it is not a recomputation)`)
-- Document references: [docs/research_map.md](../docs/research_map.md), [docs/occurrence_ladder.md](../docs/occurrence_ladder.md), [dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md](../dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md), [research/conceptual/mark_i_mark_ii_witness/README.md](../research/conceptual/mark_i_mark_ii_witness/README.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [docs/occurrence_ladder.md](../docs/occurrence_ladder.md), [dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md](../dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md), [atlas/archive/mark_i_mark_ii_witness/README.md](../atlas/archive/mark_i_mark_ii_witness/README.md)
 
 <a id="der-251"></a>
 
@@ -7871,7 +7871,7 @@ OWED: DER-330 classifies the exchange characters (exactly the trivial one and th
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
 
-In lean4/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of research/involution_primitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -&gt; 1 -&gt; 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.
+In lean4/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -&gt; 1 -&gt; 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/01_pregenesis/der_331_pointing_floor.md](../dag/derivations/01_pregenesis/der_331_pointing_floor.md)
@@ -7996,7 +7996,7 @@ In lean4/WitnessedDifference/MorphismClasses.lean (a core-only reconstruction of
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
 
-In lean4/WitnessedDifference/Beginning.lean (the statements of research/cosmos_beginning/CosmosBeginningChecks.lean, the check file of the note research/cosmos_beginning/FIRST_50_STEPS.md of 2026-11-11, taken over with their proofs, with the definitions qRel, endS, endT and glue of DER-331 not restated and six controls added; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated; 'beginning' names the first position in an order of dependence, not a moment). (1) Support. For a quiver (a sort of occurrences with two end maps into a sort of places), a place that is the end of no occurrence is related to nothing, and related places are ends (unoccupied_unrelated, related_are_ends); a place is an end exactly when the gluing map reaches it (isEnd_iff_glue, supported_iff_glue_onto); the ends modulo 'glued to the same place' map injectively to the places, and onto them exactly when every place is an end (ofEnds_injective, ofEnds_onto_iff_supported); support can fail (support_can_fail). (2) Re-housing. Along an injective map of places the quiver relation between images is the relation between originals, irreflexivity holds of the one exactly when it holds of the other, a place outside the image is no end, and support is kept exactly when the map reaches every place (rehouse_rel, rehouse_irrefl, rehouse_outside, rehouse_supported_iff); a map that sends the two ends of one occurrence to one place makes a loop there, so the injectivity is used (merge_makes_loop, collapse_not_rehousing). (3) The one-occurrence object. With unglued ends the gluing is the identity, every place is an end and no pair is related both ways, for every occurrence sort (own_ends_glue_id, own_ends_supported, own_ends_asymm). The pointed relation oneOcc on Unit x Bool, pointed at the two ends of the one token, has exactly one morphism into every pointed witnessed relation in the class of DER-102 (oneOcc_initial); its points differ and its relation holds from the first to the second and nowhere else (oneOcc_ne, oneOcc_edge_iff); it is isomorphic to d2 of DER-102 by mutually inverse morphisms (oneOcc_iso_d2). With two occurrences there are two distinct morphisms into s2, so uniqueness fails (twoOccA_ne_twoOccB, twoOcc_not_initial). (4) The bill. Forced bill fact is defined as: the fact holds in every model of the bill; one model of the bill in which the fact fails refutes it (not_forced_of_model). With the bill 'the relation of a pointed witnessed relation is irreflexive', oneOcc is a model without a third place and without a second edge (oneOcc_bill, oneOcc_no_third, oneOcc_no_second_edge), so neither is Forced (third_not_forced, second_edge_not_forced); s2 and a three-point object are models that have them, so neither is excluded (bill_leaves_open); the bill does give that the designated points differ and that every morphism from oneOcc into a model is injective (ne_forced, beginning_embeds). (5) A supplied step. If a relation on states strictly raises a Nat count, it has no loop and relates no pair both ways, and the pointed relation on the two states of one step is a model of the bill into which every morphism from oneOcc is injective (step_oneway, step_carries_beginning); the hypothesis is satisfiable and its strictness is used (succ_step_raises, loop_step_not_oneway). Admissions: S0_lean_core_host, including Bool, Unit, Prod, Option, Quot, Nat and Fin; the occurrence sort with one term is here Unit with its term, and the unglued-ends representation Oc x Bool is the chosen definition of DER-331; injectivity of a re-housing map, a step relation and a count that it strictly raises enter as hypotheses. Not claimed: any minimum (no comparison class or cost measure is fixed under which the bill is least; initiality is stated in the class of DER-102 only); a derivation of two-ness (the inequality used is false != true of the host); an occurrence from inside; an operational specification or a performed witnessing; that a step exists or must happen; a ranking of the symmetric pair against the one-way pair (no class of maps other than that of DER-102 is in this node); the statements of item 4 over quivers with the unglued-ends condition.
+In lean4/WitnessedDifference/Beginning.lean (the statements of lean4/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean, the check file of the note dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md of 2026-11-11, taken over with their proofs, with the definitions qRel, endS, endT and glue of DER-331 not restated and six controls added; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated; 'beginning' names the first position in an order of dependence, not a moment). (1) Support. For a quiver (a sort of occurrences with two end maps into a sort of places), a place that is the end of no occurrence is related to nothing, and related places are ends (unoccupied_unrelated, related_are_ends); a place is an end exactly when the gluing map reaches it (isEnd_iff_glue, supported_iff_glue_onto); the ends modulo 'glued to the same place' map injectively to the places, and onto them exactly when every place is an end (ofEnds_injective, ofEnds_onto_iff_supported); support can fail (support_can_fail). (2) Re-housing. Along an injective map of places the quiver relation between images is the relation between originals, irreflexivity holds of the one exactly when it holds of the other, a place outside the image is no end, and support is kept exactly when the map reaches every place (rehouse_rel, rehouse_irrefl, rehouse_outside, rehouse_supported_iff); a map that sends the two ends of one occurrence to one place makes a loop there, so the injectivity is used (merge_makes_loop, collapse_not_rehousing). (3) The one-occurrence object. With unglued ends the gluing is the identity, every place is an end and no pair is related both ways, for every occurrence sort (own_ends_glue_id, own_ends_supported, own_ends_asymm). The pointed relation oneOcc on Unit x Bool, pointed at the two ends of the one token, has exactly one morphism into every pointed witnessed relation in the class of DER-102 (oneOcc_initial); its points differ and its relation holds from the first to the second and nowhere else (oneOcc_ne, oneOcc_edge_iff); it is isomorphic to d2 of DER-102 by mutually inverse morphisms (oneOcc_iso_d2). With two occurrences there are two distinct morphisms into s2, so uniqueness fails (twoOccA_ne_twoOccB, twoOcc_not_initial). (4) The bill. Forced bill fact is defined as: the fact holds in every model of the bill; one model of the bill in which the fact fails refutes it (not_forced_of_model). With the bill 'the relation of a pointed witnessed relation is irreflexive', oneOcc is a model without a third place and without a second edge (oneOcc_bill, oneOcc_no_third, oneOcc_no_second_edge), so neither is Forced (third_not_forced, second_edge_not_forced); s2 and a three-point object are models that have them, so neither is excluded (bill_leaves_open); the bill does give that the designated points differ and that every morphism from oneOcc into a model is injective (ne_forced, beginning_embeds). (5) A supplied step. If a relation on states strictly raises a Nat count, it has no loop and relates no pair both ways, and the pointed relation on the two states of one step is a model of the bill into which every morphism from oneOcc is injective (step_oneway, step_carries_beginning); the hypothesis is satisfiable and its strictness is used (succ_step_raises, loop_step_not_oneway). Admissions: S0_lean_core_host, including Bool, Unit, Prod, Option, Quot, Nat and Fin; the occurrence sort with one term is here Unit with its term, and the unglued-ends representation Oc x Bool is the chosen definition of DER-331; injectivity of a re-housing map, a step relation and a count that it strictly raises enter as hypotheses. Not claimed: any minimum (no comparison class or cost measure is fixed under which the bill is least; initiality is stated in the class of DER-102 only); a derivation of two-ness (the inequality used is false != true of the host); an occurrence from inside; an operational specification or a performed witnessing; that a step exists or must happen; a ranking of the symmetric pair against the one-way pair (no class of maps other than that of DER-102 is in this node); the statements of item 4 over quivers with the unglued-ends condition.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/01_pregenesis/der_333_beginning_one_occurrence_unglued_ends.md](../dag/derivations/01_pregenesis/der_333_beginning_one_occurrence_unglued_ends.md)
@@ -8376,7 +8376,7 @@ OWED: DER-400 states that each of the four cells into the located reading Bl is 
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/codex_spine.md](../docs/codex_spine.md), [OWE-200 comparison](../research/owe_200/README.md)
+- Document references: [docs/codex_spine.md](../docs/codex_spine.md), [OWE-200 comparison](../dag/derivations/01_pregenesis/owe_200/README.md)
 
 <a id="owe-201"></a>
 
@@ -9498,7 +9498,7 @@ Woland reports the first mismatched binding field. Current acceptance uses CHECK
 
 U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C2/UnnamedStructure.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C2/UnnamedStructure.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json).
 
 <a id="der-801"></a>
 
@@ -9508,7 +9508,7 @@ U0 supplies a carrier and a free partner covering one orbit through a propositio
 
 Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C2/Presentations.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C2/Presentations.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.json).
 
 <a id="der-802"></a>
 
@@ -9518,7 +9518,7 @@ Freeness and coverage force the involution law. A supplied end and decidable car
 
 Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C6/Rebuild.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C6/Rebuild.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json).
 
 <a id="der-803"></a>
 
@@ -9528,7 +9528,7 @@ Selecting an end gives the oriented relation from U0. For that selected end the 
 
 The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C6/OrientationPrice.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C6/OrientationPrice.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json).
 
 <a id="der-804"></a>
 
@@ -9538,7 +9538,7 @@ The proposition that each supplied U0 has some end whose orientation satisfies t
 
 The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C1/Yardstick.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C1/Yardstick.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.json).
 
 <a id="der-805"></a>
 
@@ -9548,7 +9548,7 @@ The eight-production Build grammar gives a non-collapsing interpretation preorde
 
 Cotransitivity gives transitivity of sameness defined as absence of apartness. Tightness supplies the bridge into host equality for recovering a partner presentation. The DER-90 observer cotransitivity schema has the WLEM price. A declared catalogue can strengthen what its listed models force, and the map-class result restricts to a catalogue. Unit and Empty also supply a pair of types at the next universe level. The host-former inventory remains open under OWE-201.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C3/ApartFirst.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C3/ApartFirst.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.json).
 
 <a id="der-806"></a>
 
@@ -9558,7 +9558,7 @@ Cotransitivity gives transitivity of sameness defined as absence of apartness. T
 
 A cotransitive apartness presentation of a single pair can have two host-distinct elements that are not apart, so the complement of apartness can identify more than host equality.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C3/ApartnessFibres.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C3/ApartnessFibres.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.json).
 
 <a id="der-807"></a>
 
@@ -9568,7 +9568,7 @@ A cotransitive apartness presentation of a single pair can have two host-distinc
 
 For the set-map square-root task, the carrier contains the two specified ends and the cost is its number of places. Four places are necessary. For two-by-two scalar matrices over a field in which 2 is invertible, a square root of the swap exists exactly when the field has a square root of minus one. The declared finite Hermitian model exhibits a distinction erased by diagonal readout. A physical regime selector remains open.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/QuantumFork.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C4/QuantumFork.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.json).
 
 <a id="der-808"></a>
 
@@ -9578,7 +9578,7 @@ For the set-map square-root task, the carrier contains the two specified ends an
 
 Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/HalfExchangeExtension.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C4/HalfExchangeExtension.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json).
 
 <a id="der-809"></a>
 
@@ -9588,7 +9588,7 @@ Every supplied U0 admits a four-place set-map half-exchange extension, attaining
 
 The presentation supplies a cover, restrictions to overlaps and compatible local supports. The declared Specker support model has no global section and its uniform tables lack a nonnegative global extension. Two nonnegative integer binary tables agreeing on their common singleton marginal admit an integer gluing.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/LocalDifference.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C4/LocalDifference.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json).
 
 <a id="der-810"></a>
 
@@ -9598,7 +9598,7 @@ The presentation supplies a cover, restrictions to overlaps and compatible local
 
 The declared PR support model has no global section. The uniform two-cell tables induce matching singleton marginals on the actual overlaps. A general positivity-preserving translation from the Codex weighted models remains open.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/ContextualModels.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C4/ContextualModels.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.json).
 
 <a id="der-811"></a>
 
@@ -9608,7 +9608,7 @@ The declared PR support model has no global section. The uniform two-cell tables
 
 The sum and option presentations use supplied constructor distinctions. The two-proposition presentation uses the supplied proposition subtype and its partner by negation. A separating Boolean readout exactly supplies the relevant equivariant isomorphism. The Reach checker realizes a verdict pair on its declared input words.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C5/Reflective.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C5/Reflective.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.json).
 
 <a id="der-812"></a>
 
@@ -9618,7 +9618,7 @@ The sum and option presentations use supplied constructor distinctions. The two-
 
 The Boolean readout of the two-proposition presentation is equivalent to UniqueChoiceBool. The actual verdict image of the Reach checker is equivariantly isomorphic to Bool, with explicit accepted and refused encoded inputs. Encoding and verifying the checker in its own rules and a host-general reflection theorem remain open.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C5/ReflectionBridges.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md), [Lean source](../lean4/research/unnamed_structure/C5/ReflectionBridges.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.json).
 
 <a id="owe-203"></a>
 
@@ -9628,7 +9628,7 @@ The Boolean readout of the two-proposition presentation is equivalent to UniqueC
 
 R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
 
-- [Registration](../research/unnamed_structure/REGISTRATION.md).
+- [Registration](../dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md).
 
 <a id="der-9125"></a>
 
@@ -10006,4 +10006,124 @@ For a supplied finite list in the constructed rational field Q, summation commut
 
 A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied U0, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md) · [Lean](../lean4/WitnessedDifference/FirstThings.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json) · [Rust](../code/rust/first_things_review/src/bin/check_floor.rs) · [Review](../dag/derivations/01_pregenesis/owe_05/review.md) · [Evidence](../dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md) · [Lean](../lean4/WitnessedDifference/FirstThings.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/relocation/first_things_verification.json) · [Rust](../code/rust/first_things_review/src/bin/check_floor.rs) · [Review](../dag/derivations/01_pregenesis/owe_05/review.md) · [Evidence](../dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json).
+
+<a id="der-9136"></a>
+
+## DER-9136 · Exact square-mass blocks for supplied finite weights
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For a finite ordered list of natural weights with positive sum N, put m*N copies of the exact rational 1/N in the block of weight m. Its squared mass is m/N, the flattened list has N*N coordinates and its total squared mass is one. The constructive rational host is DER-9124. This is an arithmetic realization of supplied weights on a refined carrier, with sector-weight selection (OWE-09), coherent phase and the IMG-03 scalar and pairing requirements still open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/RationalWeightBlocks.lean) · [Lean receipt](../dag/derivations/06_wdp/rational_weight_blocks/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/rational_weight_blocks/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_rational_weight_blocks.rs).
+
+<a id="der-9137"></a>
+
+## DER-9137 · A shared-root potential realizes cycle repair weights as rational blocks
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied finite family of cycles sharing only vertex zero, with natural edge prices and a supplied lightest edge in each cycle, one common integer potential attains all sector minima m_i = w_min,i * |h_i| and minimizes the sum of weighted absolute residual costs. Each m_i is invariant under gauge shift. If their total N is positive, DER-9136 realizes square masses m_i/N on N*N rational coordinates with unit square mass. A pair of two-edge cycles sharing both vertices can have separate minimum sum 1 and common minimum 2. Cycle incidence, price selection (OWE-09), phase, and the inner-product bridge remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/CycleRepairWeightBlocks.lean) · [Lean receipt](../dag/derivations/06_wdp/cycle_repair_weight_blocks/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/cycle_repair_weight_blocks/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_cycle_repair_weight_blocks.rs).
+
+<a id="der-9138"></a>
+
+## DER-9138 · Exact overlap test for joint attainment of weighted cycle repair minima
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For supplied finite cycle charts with one common root, strict lightest edge prices determine the local minimizing vertex values relative to that root. A common integer potential attains every separate minimum exactly when the values agree on all identified vertices. The Boolean overlap test decides agreement and table lookup constructs a joint attainer. The construction on agreement also works when prices tie. With strict prices, disagreement forces the joint weighted absolute residual cost above the sum of the separate minima by at least one. Chart and price selection remain supplied (OWE-09); phase and the inner-product bridge remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/CycleRepairOverlap.lean) · [Lean receipt](../dag/derivations/06_wdp/cycle_repair_overlap/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/cycle_repair_overlap/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_cycle_repair_overlap.rs).
+
+<a id="der-9139"></a>
+
+## DER-9139 · Signed rational repair blocks and a finite mixing comparison
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For supplied oriented weighted cycles, multiplying circulation by the lightest edge price gives an integer charge c whose magnitude is the separately attained cycle cost of DER-9137. The weighted charges survive common gauge shifts. For positive sum N of charge magnitudes, negating DER-9136 coordinates on negative charges gives block sum c, block square mass |c|/N, and total square mass one on N*N coordinates. Equality of full lift records is equality of ordered charge lists. For the given (1,1) and (1,-1) cycle charges, identical squared input weights produce the distinct outputs (49/50,1/50) and (1/50,49/50) under one specified rational mixer. Orientation, prices, alignment, and mixer are supplied; coherent phase and the general inner-product bridge remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/SignedCycleWeightBlocks.lean) · [Lean receipt](../dag/derivations/06_wdp/signed_cycle_weight_blocks/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/signed_cycle_weight_blocks/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs).
+
+<a id="der-9200"></a>
+
+## DER-9200 · Exact Gaussian-rational width for two normalized weights
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Pairing adjacent real rational coordinates preserves square mass and uses the rounded-up half of the input length, including for DER-9136 blocks. At unit total mass the two specified sectors with masses 1/3 and 2/3 each require at least two Gaussian-rational coordinates, with an exact witness of total width four. The vector (1, 1+i) has squared mass ratio 1:2 and has no common Gaussian-rational rescaling to unit mass. Multiplication by the supplied i preserves sector mass, and two applications negate every coordinate. The sectors and carrier are inputs; the general geometry remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/GaussianWeightWidth.lean) · [Lean receipt](../dag/derivations/06_wdp/gaussian_weight_width/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/gaussian_weight_width/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_gaussian_weight_width.rs).
+
+<a id="der-9201"></a>
+
+## DER-9201 · Separate sector readouts and relative quarter turns in a two-coordinate pairing
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For supplied Hermitian two-coordinate forms over Gaussian rationals, the separate axis readouts and common quarter turn admit every off-diagonal coefficient c. The two antipodal joint comparisons with second coordinates ±1 and ±i detect the real and imaginary parts of c separately; both equalities hold exactly when c is zero. Invariance under turning just the second coordinate by i is equivalent to c = 0. A sum-of-squares rival with nonzero c agrees on the axes and disagrees on a joint state. On aligned DER-9200 blocks the diagonal and coupled joint readouts are 1 and 13/9, with the latter becoming 10/9 under a turn of the second block alone. The Hermitian class and phase operation are supplied.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/RelativePhasePairing.lean) · [Lean receipt](../dag/derivations/06_wdp/relative_phase_pairing/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/relative_phase_pairing/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_relative_phase_pairing.rs).
+
+<a id="der-9202"></a>
+
+## DER-9202 · Finite sector calibration and the squared repair-cost obstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For any integer-valued capacity C on a finite list of integer staging coordinates, the parallelogram law and invariance under a sign flip in any one coordinate are equivalent to C(u) being the sum of C(e_i) times u_i squared. Its polarized difference is four times the corresponding weighted dot product. On two supplied unit-price two-edge cycles sharing one root, the jointly attained minimum is 1, 1, 2, 2 at the two axis stagings, their sum, and their difference. The squared minima give 8 versus 4 in the parallelogram law. Sector choices, capacity laws and calibrations are inputs to the recovery, and this repair cost cannot supply the law by squaring.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/SectorCapacity.lean) · [Lean receipt](../dag/derivations/06_wdp/sector_capacity/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/sector_capacity/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_sector_capacity.rs).
+
+<a id="der-9203"></a>
+
+## DER-9203 · Real pairing from separate repair minima and collapse through their total
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For a supplied weighted shared-root cycle family, multiply the claims of each sector by its integer staging coordinate. Squaring each separately attained minimum before summing gives the diagonal capacity with weights equal to the squares of the base weighted signed circulations. This capacity satisfies the parallelogram law and independent sign invariance. Polarization is four times the real dot product of the signed charge vectors. In the unit-price two-cycle model, every integer parallelogram capacity factoring through the scalar total minimum vanishes. The stages (2,0) and (1,1) share that minimum and their separate minima produce squared sums 4 and 2. The readout rule, fixed cycles and prices are supplied; complex phase and selection remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/ResolvedRepairCapacity.lean) · [Lean receipt](../dag/derivations/06_wdp/resolved_repair_capacity/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/resolved_repair_capacity/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_resolved_repair_capacity.rs).
+
+<a id="der-9144"></a>
+
+## DER-9144 · Real polarization from paired-cycle repair minima
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Build a directed cycle from the ordered edge pairs of two supplied weighted cycles, using product claims and the product of their lightest prices. Its signed circulation and exact minimum repair cost are the respective products. For a supplied matching, the shared-root minimum over all integer potentials is the sum of the matched products of minima. Self-matching gives the DER-9203 quadratic capacity. The self-matched minima of two stages' sum and difference differ by four times the real dot product of the scaled signed circulations. The two matchings in the fixture yield minima 4 and 0. The product operation and matching are inputs, and the complex lift stays open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/PairedCycleRepair.lean) · [Lean receipt](../dag/derivations/06_wdp/paired_cycle_repair/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/paired_cycle_repair/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_paired_cycle_repair.rs).
+
+<a id="der-9145"></a>
+
+## DER-9145 · Four-position Parseval identity and the Gaussian pairing from repair minima
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+On a supplied ordered four-position return over common finite integer sectors, the opposite-position differences transform by a quarter turn. They vanish exactly on rows fixed by the half turn. Four times the sum of the four original capacities equals the sum of total and alternating capacities plus twice the sum of the two difference capacities. This identity applies to the attained paired-cycle minima of DER-9144. Polarization of those minima on like and crossed differences computes four times the conjugate dot product of the Gaussian-integer charge vectors. Reversing the order preserves the difference capacity and conjugates its pairing. The return order and comparison of sectors across its positions are supplied; their derivation and the general Hilbert lift remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/FourReturnRepair.lean) · [Lean receipt](../dag/derivations/06_wdp/four_return_repair/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/four_return_repair/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_four_return_repair.rs).
+
+<a id="der-9146"></a>
+
+## DER-9146 · Binary return lifts and the distinct half-turn criterion
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+On a supplied visible C2 coordinate and C2 kernel, associativity, visible projection and central kernel translation determine exactly two products by the square of a lifted step. The split product has all squares equal to identity. In the cyclic product either visible step lift squares to the nonidentity kernel element. These lifts act by opposite quarter turns on the four-position row, with reversal exchanging them and preserving the visible operation. The half turn can change the row's opposite-position readout while projecting to identity. An action of the original C2 always sends two steps to identity, and an action on Unit still hides the lifted half turn. The central lift and selection of its product remain supplied.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/BinaryReturnLift.lean) · [Lean receipt](../dag/derivations/06_wdp/binary_return_lift/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/binary_return_lift/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_binary_return_lift.rs).
+
+<a id="der-9147"></a>
+
+## DER-9147 · Exact four-step orbit from a surviving half turn and two even arrivals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Cancellation with a supplied undo removes adjacent inverse pairs. If the step is its own undo, the double step acts as identity. For an injective step at a supplied seed with distinct double-step arrival, bounding every even arrival by the seed and double-step arrival is equivalent to fourth-step closure. The orbit has four distinct arrivals, realizes the cyclic return product, and decides equality of forward histories by residues modulo four. With the undo, lifted labels decide all mixed word arrivals. A six-step example has inverse cancellation, alternating parity and a distinct double-step arrival, and fails fourth-step closure. Earlier reciprocity still has to supply the surviving double step and the even-arrival bound.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/ReturnOrbit.lean) · [Lean receipt](../dag/derivations/06_wdp/return_orbit/lean.json) · [Derivation or evidence](../dag/derivations/06_wdp/return_orbit/README.md) · [Rust](../code/rust/checks/checks_g09/tests/test_return_orbit.rs).

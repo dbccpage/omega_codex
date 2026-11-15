@@ -125,4 +125,4 @@ Level file names (for example "regge" or "zeta") are old subject names kept so l
 - [S(n) lesson index](../../2_symmetric_group_presentations/levels/README.md)
 - [S(n) source correspondence](../../2_symmetric_group_presentations/source_correspondence.md)
 - [S(n) grammar guide](../../2_symmetric_group_presentations/grammar/sn_guide.md)
-- [Review: recovery target for S(n) and MSS-N](../../../research/reviews/2026-11-06-sn-mss-recovery-target.md)
+- [Review: recovery target for S(n) and MSS-N](../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md)

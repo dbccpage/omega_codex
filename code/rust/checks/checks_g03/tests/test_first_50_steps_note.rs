@@ -1,4 +1,4 @@
-//! Checks on research/cosmos_beginning/FIRST_50_STEPS.md.
+//! Checks on dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md.
 //!
 //! The note orders 50 steps after DER-333 and cites existing nodes for them. These tests bind
 //! the note to the repository: the table and its counts, every cited DAG id, every cited Lean
@@ -12,7 +12,7 @@ use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::path::Path;
 use std::sync::OnceLock;
 
-const NOTE: &str = "research/cosmos_beginning/FIRST_50_STEPS.md";
+const NOTE: &str = "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md";
 const NODE: &str = "DER-333";
 const MODULE_FILE: &str = "lean4/WitnessedDifference/Beginning.lean";
 const RECEIPT: &str = "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json";

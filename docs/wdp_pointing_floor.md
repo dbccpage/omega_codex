@@ -12,9 +12,9 @@ Finite check: `code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs`, lab
 `code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs`. It enumerates relations, maps, quivers and partner maps
 on carriers of size at most 3 in Rust, independently of Lean.
 
-Source: sections C, D and F of `research/involution_primitive/WirPrimitiveChecks.lean` and
+Source: sections C, D and F of `lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean` and
 its statement `k5_padoa`, the check file of
-`research/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` (2026-11-11, on main since
+`dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` (2026-11-11, on main since
 PR #56, reviewed in PR #58). No legacy Lean is reconstructed in this node.
 
 ## What the node says

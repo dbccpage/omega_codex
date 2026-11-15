@@ -4,7 +4,7 @@ S1 implements a finite source language for one witnessed repair task. A public
 case and a relation of priced observation offers compile to a private `Program`,
 which requests one separating read and returns a checked minimum edit plan.
 This is the agreed `omega.c5.v1` profile, not the full language in the product
-proposal. See the [implementation report](../../../research/products/2026-11-13_omega_products/s1/REPORT.md).
+proposal. See the [implementation report](../../../dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md).
 
 The shared [contract](contract.json) fixes the F₂ carrier, edge and bit orders,
 instrument formulas, tie rules, budget convention, and supported domain. The

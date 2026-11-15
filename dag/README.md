@@ -6,16 +6,16 @@ This directory contains the machine-auditable directed acyclic graph ([`derivati
 2. **`OWED` (83 nodes, including 70 open proof obligations)**. The historical requests in OWE-29 through OWE-33 retain their identifiers and source links. Their discharged status points to the verified result. The original twelve are described here. Explicit host substrate admissions (`S0`–`S5`), post-seal unfreezing mechanism choices (`M1`–`M3`), and open bridge obligations (`OWE-05` through `OWE-10` and `OWE-12` through `OWE-13`, covering `PG-R-GAP`, `N21` endogenous internal witness acquisition/invocation, `N19`–`N20` endogenous sheet-flip holonomy forcing and `n = 10` vs minimal `n = 3` carrier selection, `L1-R-RESIDUAL-TO-WEIGHTS` per-orbit weight selection and continuous $\mathbb{Q}/\mathbb{R}$ cochain extensions, `N23`/`N25`/`N26` infinite/continuum completion, `OQ-08` prose `WDP-CH01-D03` to pinned legacy `Represented`/`Horizon` bridge, and `N22` endogenous state-mutation repair under fixed-radius observation or bounded memory $|M| < 2^k$).
 3. **`IMAGINED` (10 nodes)**: Planned downstream Cosmos extensions still to come (`IMG-01` through `IMG-10`): higher $k$-simplex WDP cohomology, causal-diamond observer functors, $\ell_1$-to-$\ell_2$ Parseval phase bridge, finite quantum mechanics (Born rule, finite Gleason frame functions, CPTP channels), MUBs and entanglement, discrete Noether currents, finite lattice gauge sectors, simplicial Regge gravity, finite constructor theory, and self-hosting Cosmos metatheory.
 
-[U0 registration](../research/unnamed_structure/REGISTRATION.md) traces R1 and the side branches to their checked statements.
+[U0 registration](derivations/08_spine/unnamed_structure/record/REGISTRATION.md) traces R1 and the side branches to their checked statements.
 
 The [evidence relocation map](evidence_relocation.md) identifies candidates and dependencies for moving material from `docs/`, `research/`, and `audit/` into derivation folders.
 
 ## Conceptual provenance beside the DAG
 
-[Mark I, Mark II, and witness before identification](../research/conceptual/mark_i_mark_ii_witness/README.md)
+[Mark I, Mark II, and witness before identification](../atlas/archive/mark_i_mark_ii_witness/README.md)
 preserves a historical Genesis note, its corrections, and an open conceptual
 question at the author's request. The
-[provenance record](../research/conceptual/mark_i_mark_ii_witness/provenance.json)
+[provenance record](../atlas/archive/mark_i_mark_ii_witness/provenance.json)
 links registry entry `L57-research-13/notes-mark-peirce` to documentation
 references on DER-01, DER-02, OWE-03, OWE-07, and DER-250. Those references supply
 context only: the note is not a theorem, a premise on a derivation edge, or a

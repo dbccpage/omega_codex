@@ -112,7 +112,7 @@ Recorded in the node and the module header: a core-only reconstruction from the 
 
 Differences from the source, as recorded: necessity is a theorem over every carrier, input type and label type, where the source enumerates machines with at most three states; reversible is read as injective action per input (on finite carriers the source's permutation-column test; on infinite carriers weaker than bijectivity); the empty carrier is allowed and realises the same tuple as a singleton; recognition is a map on raw report values.
 
-Errata: the list of PR #69 (`research/integration/tfqm_pfprust_2026-11-11/ERRATA.md`) was searched. It has no entry naming `finite_functional_classification.rs`. It has one general item, "Census prose", saying the source cites an independent Python implementation that is not in the sources at the pinned revisions; that item does not name this file. This paper relies on no source prose: only on the Lean statements and on the repository's own check script.
+Errata: the list of PR #69 (`dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md`) was searched. It has no entry naming `finite_functional_classification.rs`. It has one general item, "Census prose", saying the source cites an independent Python implementation that is not in the sources at the pinned revisions; that item does not name this file. This paper relies on no source prose: only on the Lean statements and on the repository's own check script.
 
 Named modelling inputs (not Lean axioms): `DecidableEq` on the state type (used to turn the absence of a distinct pair into equality without classical logic); the chosen predicate readings; list-presented `Fin n` witnesses with `Nat` labels.
 

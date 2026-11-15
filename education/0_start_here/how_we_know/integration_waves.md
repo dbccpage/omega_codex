@@ -106,9 +106,9 @@ Pick one row of the wave 3 slice table. Find its module and its DER node in `dag
 - [Wave 1 report](../../../dag/derivations/integration/legacy_2026-11-09/WAVE1_REPORT.md), [Wave 2](../../../dag/derivations/integration/legacy_2026-11-09/WAVE2_REPORT.md), [Wave 3](../../../dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md), [Wave 4](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md)
 - [Wave 4 open items](../../../dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md)
 - [Claim registry](../../../dag/derivations/integration/legacy_2026-11-09/claim_registry.json)
-- [Plan, waves A to D](../../../research/integration/legacy_2026-11-10/PLAN.md), [Wave A report](../../../research/integration/legacy_2026-11-10/WAVEA_REPORT.md), [Wave B report](../../../research/integration/legacy_2026-11-10/WAVEB_REPORT.md)
-- [Computation wave report](../../../research/integration/computation_2026-11-11/REPORT.md)
-- [Finite to continuum report](../../../research/integration/finite_to_continuum_2026-11-11/REPORT.md)
-- [Source relevance audit status](../../../research/source_relevance_audit_2026_11_09/REVIEW_STATUS_2026_11_10.md)
+- [Plan, waves A to D](../../../dag/derivations/integration/legacy_2026-11-10/PLAN.md), [Wave A report](../../../dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md), [Wave B report](../../../dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md)
+- [Computation wave report](../../../dag/derivations/integration/computation_2026-11-11/REPORT.md)
+- [Finite to continuum report](../../../dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md)
+- [Source relevance audit status](../../../dag/derivations/integration/source_relevance_audit_2026_11_09/REVIEW_STATUS_2026_11_10.md)
 - [DER-20 migration record](../../../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md)
 - In the project Library, not yet in the repository: `repo_catalog_README_START_HERE.md`, `integration_tfqm_pfprust_PLAN.md`, `TFQM_intake_report.md`, `three_action_principles_README.md`

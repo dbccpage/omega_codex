@@ -3,21 +3,21 @@
 ## Per-PR gates: local-gate
 
 Per-PR checks now run through [local-gate](https://github.com/dbccpage/local-gate), which
-reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or Actions minutes.
+reads `operations/cicd/gates.toml`. It runs natively on this machine, with no Docker, WSL or Actions minutes.
 
 | Gate | Disposition | Runs when | Command |
 |---|---|---|---|
 | `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --offline --manifest-path code/rust/Cargo.toml --workspace` |
-| `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `ci/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
+| `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `operations/cicd/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
-| `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
+| `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
 | `autop_s2` | REQUIRED | AutoP S2 and its S1/workspace dependencies | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2` |
-| `autop_s3` | REQUIRED | AutoP S1/S2, selected core, proof receipt and dependencies declared in `ci/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1` |
+| `autop_s3` | REQUIRED | AutoP S1/S2, selected core, proof receipt and dependencies declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1` |
 | `atpu_s4` | REQUIRED | S4 circuit, protocol, firmware, evidence and AutoP dependencies | `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1` |
 | `atpu_s4_firmware` | REQUIRED | S4 firmware, shared protocol and workspace manifests | Locked offline release cross-build with `--features device --target thumbv8m.main-none-eabihf` |
 | `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
-The required checks are selected by the changed paths in `ci/gates.toml`.
+The required checks are selected by the changed paths in `operations/cicd/gates.toml`.
 The S1 gate includes its Lean comparison, which builds its scoped target first.
 The S3 gate likewise builds its core before the Rust/Lean comparison, current
 theorem/axiom receipt check, and semantic definition mutations. The full Lean

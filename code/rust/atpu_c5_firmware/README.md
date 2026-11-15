@@ -2,8 +2,8 @@
 
 The software is prepared for the non-wireless Raspberry Pi Pico 2 at 3.3 V.
 It has not been flashed or physically tested in S4's software delivery.
-See the [S4 instructions](../../../research/products/2026-11-13_omega_products/s4/README.md)
-and [parts list](../../../research/products/2026-11-13_omega_products/s4/PARTS.md).
+See the [S4 instructions](../../../dag/derivations/integration/omega_products_2026-11-13/s4/README.md)
+and [parts list](../../../dag/derivations/integration/omega_products_2026-11-13/s4/PARTS.md).
 
 Build from the repository root, after installing the Arm target and filling
 the pinned Cargo cache:
@@ -19,7 +19,7 @@ the firmware/protocol sources, manifests, lockfile, compiler version, target,
 profile and flags. It is a build fingerprint, not an image hash or attestation.
 The S4 artifact manifest separately hashes the ELF and UF2 bytes.
 
-Use the corrected [review bundle](../../../research/products/2026-11-13_omega_products/s4/firmware/review/manifest.json).
+Use the corrected [review bundle](../../../dag/derivations/integration/omega_products_2026-11-13/s4/firmware/review/manifest.json).
 PR #119 review found that pinned HAL function changes reset IO_CTRL overrides:
 disabling OE before converting to an output did not keep startup high impedance.
 Drivers now remain `FunctionSioInput`; OUTOVER sets their value and OEOVER

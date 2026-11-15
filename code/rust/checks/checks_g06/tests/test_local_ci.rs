@@ -1,6 +1,6 @@
 //! Regression tests for the local CI entry point (isolation, honest verdicts)
 //! and for the neighbour files it works with, read as data:
-//!   scripts/local_ci/run.ps1   scripts/local_ci/Dockerfile   ci/gates.toml
+//!   scripts/local_ci/run.ps1   scripts/local_ci/Dockerfile   operations/cicd/gates.toml
 //!
 //! They use small temporary git repositories and scripted runners; they do not
 //! start containers and do not start the selector. The selection tests of the
@@ -585,7 +585,7 @@ fn run_ps1_pins_container_to_a_cpu_set() {
     assert!(neighbour("scripts/local_ci/run.ps1").contains("--cpuset-cpus"));
 }
 
-// ---------------------------------------------------------------- gate catalog (ci/gates.toml)
+// ---------------------------------------------------------------- gate catalog (operations/cicd/gates.toml)
 
 #[derive(Clone, Debug, PartialEq)]
 enum Toml {
@@ -600,12 +600,12 @@ fn toml_string(text: &str) -> String {
     inner.to_string()
 }
 
-/// Reads the subset of TOML that ci/gates.toml uses: comments, blank lines,
+/// Reads the subset of TOML that operations/cicd/gates.toml uses: comments, blank lines,
 /// `[[gate]]` headers and one-line `key = "string" | integer | ["a", "b"]`.
 /// Anything else is a panic, so an unread construct cannot pass silently.
 fn load_gates() -> Vec<Vec<(String, Toml)>> {
     let mut gates: Vec<Vec<(String, Toml)>> = Vec::new();
-    for raw in neighbour("ci/gates.toml").lines() {
+    for raw in neighbour("operations/cicd/gates.toml").lines() {
         let line = raw.trim();
         if line.is_empty() || line.starts_with('#') {
             continue;
@@ -677,19 +677,19 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         list_of(autop, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored"
     );
-    for path in ["code/rust/autop_s1/**", "lean4/AutoPHiddenChordCensus.lean", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv"] {
+    for path in ["code/rust/autop_s1/**", "lean4/AutoPHiddenChordCensus.lean", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv"] {
         assert!(list_of(autop, "paths").contains(&path.to_string()), "unwatched S1 dependency: {path}");
     }
     let s2 = by_id("autop_s2");
     assert_eq!(list_of(s2, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2");
-    for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "ci/gates.toml"] {
+    for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"] {
         assert!(list_of(s2, "paths").contains(&path.to_string()), "unwatched S2 dependency: {path}");
     }
     let s3 = by_id("autop_s3");
     assert_eq!(list_of(s3, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1");
-    for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "ci/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "research/products/2026-11-13_omega_products/s3/**"] {
+    for path in ["code/rust/autop_s2/**", "code/rust/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**"] {
         assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
     }
     assert!(list_of(by_id("lean_build"), "paths").contains(&"code/rust/autop_s2/lean/**".to_string()));

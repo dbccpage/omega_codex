@@ -57,8 +57,8 @@ Redo the arrow game on a ring with 6 ticks (not a power of 2) and with frequency
 
 ## Where this lives
 - [Derivation note](../../../docs/ftc_finite_to_continuum.md)
-- [Wave report](../../../research/integration/finite_to_continuum_2026-11-11/REPORT.md)
-- [Owed items](../../../research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md)
+- [Wave report](../../../dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md)
+- [Owed items](../../../dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md)
 - [Finite cyclic duality](../../../lean4/FiniteToContinuum/FiniteCyclicDuality.lean)
 - [Character orthogonality](../../../lean4/FiniteToContinuum/CharacterOrthogonality.lean)
 - [Dyadic stabilization](../../../lean4/FiniteToContinuum/DyadicCharacterStabilization.lean)

@@ -25,7 +25,7 @@ The programme asks how much structure can be made explicit when you start from a
 | --- | --- | --- | --- |
 | In a relation with an irreflexive law, related ends are unequal (`irrefl_witness_ne`) | formal distinction | PROVED | `lean4/PrimitiveDifference.lean` (named in the research map) |
 | No rule that treats every element alike can pick one element of a bare finite set (`no_fully_invariant_point`, ledger row WDP-CH03-P01) | structural obstruction | PROVED (`theorem no_fully_invariant_point` exists in `lean4/WitnessedDifference/Symmetry.lean`; I did not read its proof) | ledger row in the atlas |
-| If a report gives the same answer for two inputs, any target that differs on them cannot be computed from the report alone | structural obstruction | ARGUED in the research map; the Bool countermodel in `ObserverDescent` shows that compatibility alone does not force admissibility | `research/witnessed_non_sameness_to_interference.md`, `lean4/WitnessedDifference/ObserverDescent.lean` |
+| If a report gives the same answer for two inputs, any target that differs on them cannot be computed from the report alone | structural obstruction | ARGUED in the research map; the Bool countermodel in `ObserverDescent` shows that compatibility alone does not force admissibility | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `lean4/WitnessedDifference/ObserverDescent.lean` |
 | An observation receipt with five fields (WDP-CH12-D01) | operational specification | A written definition. It says what a record must contain. | Level 11 |
 | An event `supply "<>"` kept in a recorded history and replayed | operational specification (recording rule) | PROVED for the stated replay interface | `lean4/WitnessedDifference/GenesisConstruction.lean` |
 | A person or instrument actually performing a test | performed witnessing | None was found in the files read for this page. The monograph's own nonclaim says a formal witness is not experience or agency (WDP-CH00-N02). | ledger, atlas |
@@ -82,5 +82,5 @@ Make a third box that rattles exactly like box one, and ask: is that a witnessed
 - [Level 11, the observation ladder](../../8_witnessed_difference_programme/levels/level_11_linear_sensing_projection.md)
 - [Atlas README](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/README.md)
 - [Claim ledger](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-- [Research map](../../../research/witnessed_non_sameness_to_interference.md)
+- [Research map](../../../dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md)
 - [Lean folder](../../../lean4/WitnessedDifference/)

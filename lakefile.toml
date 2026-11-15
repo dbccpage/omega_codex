@@ -125,7 +125,7 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "UnnamedStructureC2"
-srcDir = "."
+srcDir = "lean4"
 roots = ["research.unnamed_structure.C2.UnnamedStructure"]
 
 [[lean_lib]]

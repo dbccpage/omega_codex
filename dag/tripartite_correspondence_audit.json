@@ -1413,7 +1413,7 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
-            "research/conceptual/mark_i_mark_ii_witness/README.md"
+            "atlas/archive/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -1607,7 +1607,7 @@
             "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-            "research/conceptual/mark_i_mark_ii_witness/README.md"
+            "atlas/archive/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -1716,7 +1716,7 @@
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
-            "research/conceptual/mark_i_mark_ii_witness/README.md"
+            "atlas/archive/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -6893,7 +6893,7 @@
           "doc_files": [
             "docs/research_map.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
-            "research/conceptual/mark_i_mark_ii_witness/README.md"
+            "atlas/archive/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N21",
@@ -41753,7 +41753,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+            "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
           ],
           "research_map_refs": [
             "N23",
@@ -41824,7 +41824,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+            "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
           ],
           "research_map_refs": [
             "N23",
@@ -41892,7 +41892,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+            "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
           ],
           "research_map_refs": [
             "N23",
@@ -41960,7 +41960,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+            "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md"
           ],
           "research_map_refs": [
             "N23",
@@ -42059,7 +42059,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_182_rewriting.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N02",
@@ -42181,7 +42181,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_183_boole_from_difference.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N03",
@@ -42300,7 +42300,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_184_binary_coding.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N09",
@@ -42443,7 +42443,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_185_circuit_counting.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N24"
@@ -42625,7 +42625,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_186_word_rewriting.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N02",
@@ -42780,7 +42780,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_187_turing_rewriting.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N02",
@@ -42910,7 +42910,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_188_diagonal_halting.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N16",
@@ -43057,7 +43057,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_189_authorization_boundary.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N28",
@@ -43201,7 +43201,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_190_authorization_machines.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N08",
@@ -43377,7 +43377,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_191_poly_time_classes.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N01",
@@ -43554,7 +43554,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_192_tag_colouring.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N07",
@@ -43712,7 +43712,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_193_signed_sum_count.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N30",
@@ -43872,7 +43872,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md",
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N22",
@@ -43938,7 +43938,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N01",
@@ -44011,7 +44011,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N01"
@@ -44078,7 +44078,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N07"
@@ -44145,7 +44145,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N01",
@@ -44213,7 +44213,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N21"
@@ -44279,7 +44279,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N22"
@@ -44346,7 +44346,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N21"
@@ -44416,7 +44416,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N26",
@@ -44484,7 +44484,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N09"
@@ -44551,7 +44551,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N23"
@@ -44618,7 +44618,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N22",
@@ -44686,7 +44686,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N01",
@@ -44757,7 +44757,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/integration/computation_2026-11-11/REPORT.md"
+            "dag/derivations/integration/computation_2026-11-11/REPORT.md"
           ],
           "research_map_refs": [
             "N16",
@@ -45313,7 +45313,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N08",
@@ -45426,7 +45426,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -45587,7 +45587,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N26",
@@ -45751,7 +45751,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -45927,7 +45927,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -46079,7 +46079,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N08",
@@ -46221,7 +46221,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N08",
@@ -46344,7 +46344,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -46470,7 +46470,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -46588,7 +46588,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N27"
@@ -46732,7 +46732,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N23",
@@ -46895,7 +46895,7 @@
           "doc_files_count": 20,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
             "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
             "dag/derivations/08_succession/lggr_history_recovery/README.md",
             "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
@@ -47048,7 +47048,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
             "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md"
           ],
           "research_map_refs": [
@@ -47179,7 +47179,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N14",
@@ -47320,7 +47320,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "RT-07"
@@ -47452,7 +47452,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N18",
@@ -47601,7 +47601,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
             "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md"
           ],
           "research_map_refs": [
@@ -47764,7 +47764,7 @@
           "doc_files_count": 13,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
             "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
             "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
             "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
@@ -47893,7 +47893,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "OQ-02",
@@ -48035,7 +48035,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
             "dag/derivations/06_wdp/der_216_forced_sign_slackness.md"
           ],
           "research_map_refs": [
@@ -48169,7 +48169,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N27",
@@ -48306,7 +48306,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
           ],
           "research_map_refs": [
             "N08",
@@ -48459,7 +48459,7 @@
           "doc_files_count": 10,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
             "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
             "dag/derivations/09_information/lggr_minimax_recovery/README.md",
             "dag/derivations/09_information/lggr_minimax_recovery/recovery.json",
@@ -48631,7 +48631,7 @@
             "docs/research_map.md",
             "docs/occurrence_ladder.md",
             "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
-            "research/conceptual/mark_i_mark_ii_witness/README.md"
+            "atlas/archive/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -53363,8 +53363,8 @@
           "doc_files_count": 3,
           "doc_files": [
             "docs/codex_spine.md",
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/owe_200/README.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/01_pregenesis/owe_200/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -53495,7 +53495,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "docs/codex_spine.md",
-            "research/unnamed_structure/REGISTRATION.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md"
           ],
           "research_map_refs": [
             "N03",
@@ -59216,8 +59216,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C2.UnnamedStructure",
-          "source_file": "research/unnamed_structure/C2/UnnamedStructure.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+          "source_file": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
           "receipt_verified": true,
           "theorems_count": 15,
           "theorems": [
@@ -59265,8 +59265,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C2/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md"
           ],
           "research_map_refs": [
             "N03",
@@ -59302,8 +59302,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C2.Presentations",
-          "source_file": "research/unnamed_structure/C2/Presentations.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json",
+          "source_file": "lean4/research/unnamed_structure/C2/Presentations.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.json",
           "receipt_verified": true,
           "theorems_count": 5,
           "theorems": [
@@ -59341,8 +59341,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C2/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md"
           ],
           "research_map_refs": [
             "N05",
@@ -59378,8 +59378,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C6.Rebuild",
-          "source_file": "research/unnamed_structure/C6/Rebuild.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json",
+          "source_file": "lean4/research/unnamed_structure/C6/Rebuild.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json",
           "receipt_verified": true,
           "theorems_count": 8,
           "theorems": [
@@ -59420,8 +59420,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C6/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md"
           ],
           "research_map_refs": [
             "N03",
@@ -59457,8 +59457,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C6.OrientationPrice",
-          "source_file": "research/unnamed_structure/C6/OrientationPrice.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+          "source_file": "lean4/research/unnamed_structure/C6/OrientationPrice.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json",
           "receipt_verified": true,
           "theorems_count": 1,
           "theorems": [
@@ -59492,8 +59492,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C6/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md"
           ],
           "research_map_refs": [
             "N03",
@@ -59529,8 +59529,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C1.Yardstick",
-          "source_file": "research/unnamed_structure/C1/Yardstick.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json",
+          "source_file": "lean4/research/unnamed_structure/C1/Yardstick.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.json",
           "receipt_verified": true,
           "theorems_count": 15,
           "theorems": [
@@ -59578,8 +59578,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C1/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C1/REPORT.md"
           ],
           "research_map_refs": [
             "N03",
@@ -59615,8 +59615,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C3.ApartFirst",
-          "source_file": "research/unnamed_structure/C3/ApartFirst.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json",
+          "source_file": "lean4/research/unnamed_structure/C3/ApartFirst.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.json",
           "receipt_verified": true,
           "theorems_count": 8,
           "theorems": [
@@ -59657,8 +59657,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C3/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md"
           ],
           "research_map_refs": [
             "N05",
@@ -59694,8 +59694,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C3.ApartnessFibres",
-          "source_file": "research/unnamed_structure/C3/ApartnessFibres.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json",
+          "source_file": "lean4/research/unnamed_structure/C3/ApartnessFibres.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.json",
           "receipt_verified": true,
           "theorems_count": 1,
           "theorems": [
@@ -59726,8 +59726,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C3/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md"
           ],
           "research_map_refs": [
             "N05",
@@ -59761,8 +59761,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C4.QuantumFork",
-          "source_file": "research/unnamed_structure/C4/QuantumFork.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json",
+          "source_file": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_QuantumFork.json",
           "receipt_verified": true,
           "theorems_count": 12,
           "theorems": [
@@ -59807,8 +59807,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C4/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
           ],
           "research_map_refs": [
             "N05",
@@ -59844,8 +59844,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C4.HalfExchangeExtension",
-          "source_file": "research/unnamed_structure/C4/HalfExchangeExtension.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json",
+          "source_file": "lean4/research/unnamed_structure/C4/HalfExchangeExtension.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json",
           "receipt_verified": true,
           "theorems_count": 2,
           "theorems": [
@@ -59879,8 +59879,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C4/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
           ],
           "research_map_refs": [
             "N05",
@@ -59916,8 +59916,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C4.LocalDifference",
-          "source_file": "research/unnamed_structure/C4/LocalDifference.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+          "source_file": "lean4/research/unnamed_structure/C4/LocalDifference.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json",
           "receipt_verified": true,
           "theorems_count": 7,
           "theorems": [
@@ -59957,8 +59957,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C4/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
           ],
           "research_map_refs": [
             "N11",
@@ -59993,8 +59993,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C4.ContextualModels",
-          "source_file": "research/unnamed_structure/C4/ContextualModels.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json",
+          "source_file": "lean4/research/unnamed_structure/C4/ContextualModels.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_ContextualModels.json",
           "receipt_verified": true,
           "theorems_count": 5,
           "theorems": [
@@ -60029,8 +60029,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C4/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
           ],
           "research_map_refs": [
             "N11",
@@ -60065,8 +60065,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C5.Reflective",
-          "source_file": "research/unnamed_structure/C5/Reflective.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json",
+          "source_file": "lean4/research/unnamed_structure/C5/Reflective.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.json",
           "receipt_verified": true,
           "theorems_count": 6,
           "theorems": [
@@ -60104,8 +60104,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C5/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md"
           ],
           "research_map_refs": [
             "N06",
@@ -60140,8 +60140,8 @@
         "lean_4": {
           "status": "VERIFIED",
           "module": "research.unnamed_structure.C5.ReflectionBridges",
-          "source_file": "research/unnamed_structure/C5/ReflectionBridges.lean",
-          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json",
+          "source_file": "lean4/research/unnamed_structure/C5/ReflectionBridges.lean",
+          "receipt_file": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.json",
           "receipt_verified": true,
           "theorems_count": 4,
           "theorems": [
@@ -60178,8 +60178,8 @@
           "status": "DOCUMENTED",
           "doc_files_count": 2,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md",
-            "research/unnamed_structure/C5/REPORT.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+            "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md"
           ],
           "research_map_refs": [
             "N06",
@@ -60245,7 +60245,7 @@
           "status": "DOCUMENTED",
           "doc_files_count": 1,
           "doc_files": [
-            "research/unnamed_structure/REGISTRATION.md"
+            "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md"
           ],
           "research_map_refs": [
             "N03",
@@ -62736,7 +62736,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.FirstThings",
           "source_file": "lean4/WitnessedDifference/FirstThings.lean",
-          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/relocation/first_things_verification.json",
           "receipt_verified": true,
           "theorems_count": 9,
           "theorems": [
