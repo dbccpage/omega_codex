@@ -9,17 +9,7 @@ The experiment supplies the rational Hamiltonian `H(q,p) = p²/(2m) + kq²/2`, a
 ## Replay from the repository root
 
 ```powershell
-lake build PrimitiveDifference ZeroEquivalence WitnessedDifference.BehavioralQuotient OmegaCodex.Presentation WitnessedDifference.ActivationScore
-$modules = @(
-    'dag/derivations/09_information/f2_interval_domain/IntervalDomain'
-    'dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial'
-)
-foreach ($module in $modules) {
-    $object = ".lake/build/lib/lean/$module.olean"
-    New-Item -ItemType Directory -Force (Split-Path $object -Parent) | Out-Null
-    lake env lean -o $object "$module.lean"
-    if ($LASTEXITCODE) { throw "Lean dependency failed: $module" }
-}
+lake build +WitnessedDifference.EnergySlopeExperiment:olean
 lake env lean lean4/WitnessedDifference/EnergySlopeExperiment.lean
 cargo run --offline --locked --manifest-path code/rust/energy_slope_harness/Cargo.toml
 ```

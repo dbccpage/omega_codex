@@ -36,10 +36,10 @@ The Lean module uses Int quotients. Under the supplied Core.Fintype class it est
 
 ## §3. Computational Complexity / Mechanics
 
-The Rust `normalized_multiplicity` check sums the fractions at a common denominator and handles a zero total by returning `None`. It carries a rational arithmetic comparison. The legacy Lean definitions use truncated integer quotients. [Rust check](../../../code/rust/src/spine/information/local_observation.rs).
+The Rust `normalized_multiplicity` comparison sums reduced fractions at a common denominator and handles a zero total by returning `None`. The registered Chapter 8 oracle `evaluate_ch08` separately normalizes rational weights and checks their pushforward by parity. Both use rational arithmetic. The legacy Lean definitions use integer quotients. [Rust comparison](../../../code/rust/src/spine/information/local_observation.rs) · [Chapter 8 oracle](../../../code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs).
 
 ## §4. Falsification Criteria / Negative Controls
 
-For counts 1 and 1 the integer quotients sum to 0. This rules out reading the legacy result as a normalization theorem for two or more outcomes. DER-9142 gives the rational comparison and the exact `1/2, 1/2` fixture.
+On a complete duplicate-free list of two or more distinct outcomes, take the function with value 1 at two outcomes and 0 elsewhere. At denominator 2 all individual integer quotients are 0 while the quotient of the sum is 1. Thus the `sum_div` field rules out that finite-carrier model. DER-9142 gives the rational comparison and the exact `1/2, 1/2` fixture.
 
 [DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/atlas_claim_ledger.md#tfq-0552).
