@@ -416,6 +416,14 @@ Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered
 
 Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.
 
+### 2026-11-14 · Effect acknowledgement crash replay
+
+Registered [DER-383](atlas_claim_ledger.md#der-383) after Anomalon repeated a local keyed effect whose outcome had not reached the journal before process termination. Three axiom-free Lean theorems and two Rust controls verify the scoped obstruction and the sufficiency of correct readback. The Atlas and ledger cover 591 DAG entries.
+
+### 2026-11-14 · Omega Engine evidence and resource contracts
+
+Registered [DER-373 through DER-382](atlas_claim_ledger.md#der-373) from the pinned Anomalon replay, resource, authority and regulation sources. The batch includes 12 Lean theorems with a source-bound axiom receipt and ten finite Rust controls with an execution receipt. The Atlas and ledger cover 590 DAG entries.
+
 ### 2026-11-14 — DER-9124 refreshed main integration
 
 [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.

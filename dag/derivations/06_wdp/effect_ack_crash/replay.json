@@ -1,0 +1,36 @@
+{
+  "schema": "omega_codex.anomalon_effect_ack_crash_replay/1",
+  "repository": "dbccpage/the_symbol_game",
+  "revision": "c0ac0291be644635dec1797549cefd1d6b4a145f",
+  "source_sha256": {
+    "omega_engine/crates_rs/omega_replay/src/append_log.rs": "3b414acce25441977a6d354e439b343be9b78cd6f270f894fec2074cc1dfe16f",
+    "omega_engine/crates_rs/omega_replay/src/record_log.rs": "a7c755e5b9fffdc9cb07174ac896afb5e98b9bd4cdadd545e7919c907768079d",
+    "omega_engine/crates_rs/omega_types/src/execution_record.rs": "497a14b4b726c6c425280c187e6c77ed7f47406d21ce21fa3362faa2466a0dc3"
+  },
+  "harness_sha256": "070d2fee966d2c33d9f1efbccc6a0c84f8c0a40ce357dc2eeb3d16b56f4d55c5",
+  "lockfile_sha256": "39ac92789ad8bab70676aae704506fc4e9a3c71b545983fcab1bce55bfb667f9",
+  "observed": {
+    "before_effect": {
+      "effects": 0,
+      "effect_journal": "Orphan"
+    },
+    "after_effect_before_store": {
+      "effects": 1,
+      "effect_journal": "Orphan",
+      "pin_and_segment_equal_to_before_effect": true
+    },
+    "after_store_before_outcome": {
+      "effects": 1,
+      "second_recovery": "Completed",
+      "recovery": "RecoveredFromStore",
+      "output_digest": "sha256:45e911374251be1817eb97da5246694255946d24dd8a152baf52a96af150ef0c"
+    },
+    "keyed_after_effect_before_outcome": {
+      "effects_before_retry": 1,
+      "retry": "Executed",
+      "prefix_recovery": "Complete",
+      "second_retry": "Stored",
+      "effects_after_retry": 2
+    }
+  }
+}
