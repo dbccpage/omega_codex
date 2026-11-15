@@ -44,6 +44,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 [ran] The [PFP outer Rust tree review](../architecture_foundations_review_2026-11-13.md#pfp-outer-rust-tree-and-active-consumers) accounts for all 42 retained files and resolves the active Rust includes for their JSON counterparts. Cargo metadata on the pinned outer tree fails at the missing first member manifest.
 
+[ran] The [PFP migration map audit](../architecture_foundations_review_2026-11-13.md#pfp-migration-map-baseline-and-remaining-targets) traced all eight unresolved workspace references to six paths at the map’s Anomalon baseline. Two paths were later deleted. Four have registered Anomalon and TFQ source copies with measured drift.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](../architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts)
