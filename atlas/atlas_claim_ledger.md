@@ -84,6 +84,8 @@ The [v4 workflow status and checker verdict](../dag/derivations/architecture_rev
 
 The [PFP evaluator replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-delivery-freeze-and-evaluator-inputs) binds 24 fixture assignments to the delivery freeze and records the evaluator inputs and two manifest omissions.
 
+The [Python definition census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#python-definition-matches-and-ownership) links eight reviewed source pairs to the duplicate inventory, with exact definition spans, line differences and proposed ownership.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
