@@ -1219,6 +1219,8 @@ OBL-04 is closed for the declared finite scope. Anomalon's Lean evaluator and Ru
 
 ### Certificates: how a minimum is witnessed
 
+When a plan only needs a common admissible action, it can stop as soon as one action works across the remaining situations. Exact local Bellman checks determine the least worst-case total read price and distinguish impossibility from an insufficient budget. In the DER-117 three-way fixture one read at cost 1 suffices. Lean checks all seven nonempty rows and the pinned Anomalon and Codex solvers agree on those rows and on the larger finite replay [DER-9135]. [Derivation and replay](../dag/derivations/09_information/der_9135_common_action_bellman.md).
+
 A minimum over infinitely many potentials is witnessed from the other side. A dual witness is a vector $z$ on the edges that annihilates every coboundary, $\langle z, d_0 u\rangle = 0$, and lies in the weight box, $\lvert z_e \rvert \le w_e$. Then for every repair $u$,
 
 $$ \langle z, \varphi \rangle = \langle z, \varphi - d_0 u \rangle \le \lVert z \rVert_\infty \, \lVert \varphi - d_0 u \rVert_1 , $$
@@ -1568,6 +1570,8 @@ The last entry concerns games: a belief game quotient over declared finite carri
 #### No change, and what is owed
 
 One entry writes the fibre criterion out for four situations that the governance repositories name separately, and adds no criterion of its own [DER-349]. Local green with global red is three situations: a wrong rule with nothing lost, where one red all-green presentation makes every all-green presentation red (`lggr_all_green_red`); lost information, where a red and a green presentation share the all-green report and no decoder exists (`lggr_mixed_green_no_decoder`); and a report that no presentation gives, which earlier nodes hold [DER-15, DER-117].
+
+In a two-situation routing experiment the same public report requires two different actions. A responder satisfying DER-349's `Correct` contract must request more information. Repeating the report costs 1 and leaves the obstruction in place. Inspecting the route costs 3 and is optimal among the declared finite plans. A separate grant still governs dispatch. The experiment records which inputs are supplied and where both inferences fail [DER-9134]. [Derivation and replay](../dag/derivations/integration/der_9134_actor_report_observation.md).
 
 A response is an action or a request for more observation. With $Q$ the report and $f$ the needed action, a responder $\rho$ is correct when
 
@@ -2288,6 +2292,8 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9130 · LGGR I P2: synthetic figure and notebook reproduction with preserved originals](atlas_claim_ledger.md#der-9130) | DERIVED | Outside models and analysis | Yes |
 | [DER-9131 · LGGR I P3: source-bound reference engine API with explicit Rust adaptations](atlas_claim_ledger.md#der-9131) | DERIVED | Outside models and analysis | Yes |
 | [DER-9133 · LGGR F2: local minima and Horner derivatives](atlas_claim_ledger.md#der-9133) | DERIVED | Outside models and analysis | Yes |
+| [DER-9134 · Actor report, priced inspection, and permission](atlas_claim_ledger.md#der-9134) | DERIVED | Authority and receipts | Yes |
+| [DER-9135 · Common-action Bellman certificate and Rust replay](atlas_claim_ledger.md#der-9135) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -707,6 +707,8 @@
     "DER-9129": "B-EXT",
     "DER-9130": "B-EXT",
     "DER-9131": "B-EXT",
-    "DER-9133": "B-EXT"
+    "DER-9133": "B-EXT",
+    "DER-9134": "B-GOV",
+    "DER-9135": "R4"
   }
 }

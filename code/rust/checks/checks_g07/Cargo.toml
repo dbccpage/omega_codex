@@ -261,3 +261,8 @@ required-features = ["grp_d"]
 [[test]]
 name = "test_lggr_collision_recovery"
 path = "tests/test_lggr_collision_recovery.rs"
+
+[[test]]
+name = "test_f2_score_bounds"
+path = "tests/test_f2_score_bounds.rs"
+required-features = ["grp_d"]

@@ -4157,6 +4157,25 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ActorReport",
+      "source": "lean4/WitnessedDifference/ActorReport.lean",
+      "receipt": "dag/derivations/integration/lean_receipts/wdp_actor_report_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CommonActionBellman",
+      "source": "lean4/WitnessedDifference/CommonActionBellman.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/common_action_bellman_verification.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -41740,6 +41759,98 @@
           "dag/derivations/09_information/f2_minimum_polynomial/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-9134",
+      "code": "ACTOR-REPORT-PRICED-INSPECTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Actor report, priced inspection, and permission",
+      "statement": "In the supplied two-situation routing model the public report is constant, the required recommendation is the situation bit, rereading yields one outcome for price 1, and inspection returns the situation bit for price 3 without changing it. Actions are free. No decoder on the report image recovers the action, and every responder satisfying DER-349's Correct contract asks. Among all finite deterministic plans formed from answers, rereading and inspection, each correct plan pays at least 3 on each situation and inspecting once attains worst-case cost 3. Holding the routing situation fixed while varying the supplied permission gives the same recommendation, so no decoder of the recommendation recovers permission. Modeled dispatch yields an action exactly on a supplied grant. Rust enumerates 5,552 plans through observation depth three, evaluates both situations per plan, finds 1,386 correct plans with one minimum-cost plan, and finds no correct plan among the eight without inspection. It executes all six situation and permission cases. The world table, observations, cost rules and permission are supplied inputs. The experiment does not authenticate permission, establish sensor reliability in a real system, or demonstrate blind discovery or cross-domain transfer.",
+      "research_map_refs": [
+        "N14",
+        "RT-07",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ActorReport.lean",
+        "lean_module": "WitnessedDifference.ActorReport",
+        "receipt_json": "dag/derivations/integration/lean_receipts/wdp_actor_report_verification.json",
+        "lean_theorems": [
+          "report_has_no_decoder",
+          "report_requires_ask",
+          "inspect_once_solves",
+          "inspect_once_cost",
+          "correct_plan_pays_for_inspection",
+          "inspect_once_is_optimal",
+          "dispatch_iff_granted",
+          "resolved_action_has_no_permission_decoder"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/src/bin/check_actor_report.rs"
+        ],
+        "doc_refs": [
+          "atlas/atlas_claim_ledger.md",
+          "dag/derivations/integration/der_9134_actor_report_observation.md",
+          "dag/derivations/integration/der_9134/actor_report_run.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-9135",
+      "code": "ACTION-SET-BELLMAN-CERTIFICATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Common-action Bellman certificate and Rust replay",
+      "statement": "In a declared residual-family model, a plan may stop at a common admissible action. A priced read either has the same state as its only child or has at least two children of smaller natural rank. Under exact local Bellman row conditions, a row fits a budget exactly when a finite deterministic plan fits it. A finite value is the least feasible worst-case additive observation cost and a missing value denotes impossibility in the model. Lean checks these statements and the seven nonempty DER-117 three-way rows, with minimum cost 1 for choosing a common action. Rust runs the existing Codex solver and the unchanged source-pinned Anomalon module on identical action and observation tables. The solvers agree on value, selected observation and terminal action for 147,484 nonempty rows across 16,388 requests, and on the full-mask budget verdicts. The reference verifier rejects eight certificate corruptions. The seven three-way Lean row values and choices agree with both Rust solvers. The action tables, outcomes and prices are supplied. Dispatch authority, arbitrary-input Rust-to-Lean translation and empirical outcomes are outside the result.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CommonActionBellman.lean",
+        "lean_module": "WitnessedDifference.CommonActionBellman",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/common_action_bellman_verification.json",
+        "lean_theorems": [
+          "worst_fits",
+          "read_value_fits",
+          "exact_rows_checked",
+          "any_plan_bounds_row",
+          "checked_row_constructs_plan",
+          "checked_row_iff_budget",
+          "checked_row_exact_minimum",
+          "checked_row_none_iff",
+          "bellman_certificate",
+          "ThreeWay.table_exact",
+          "ThreeWay.minimum_one"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g06/src/acquisition_minimax.rs",
+          "code/rust/der117_bridge/src/main.rs",
+          "code/rust/der117_bridge/build.rs"
+        ],
+        "doc_refs": [
+          "atlas/atlas_claim_ledger.md",
+          "dag/derivations/09_information/der_9135_common_action_bellman.md",
+          "dag/derivations/09_information/der_9135/rust_replay.json"
+        ],
+        "rust_correspondence": "The registry check executes the existing Codex minimax solver. The recorded differential replay runs the separate pinned-source bridge at code/rust/der117_bridge/Cargo.toml with OMEGA_ANOMALON_ACTION_OBSERVATION set, as documented in the derivation."
+      }
     }
   ],
   "edges": [
@@ -53268,6 +53379,54 @@
       "to": "DER-115",
       "kind": "derives",
       "note": "Specializes the generic finite matrix bound to the existing constructed rational quotient Q with its checked field and decidable order instances. The original DER-115 Int/Nat proof remains unchanged."
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-9134",
+      "kind": "derives",
+      "note": "Applies equal_report_opposite_decision_no_decoder to the shared public report and to equal resolved recommendations with different supplied permissions."
+    },
+    {
+      "from": "DER-349",
+      "to": "DER-9134",
+      "kind": "derives",
+      "note": "Applies correct_asks_on_mixed to the two situations. The concrete plan syntax, cost objective and permission input are supplied in DER-9134."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9134",
+      "kind": "requires_admission",
+      "note": "S0_lean_core_host supplies the Lean core used to check the declarations."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-9134",
+      "kind": "requires_admission",
+      "note": "S5_additive_cost_target supplies additive read cost for the stated comparison."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-9135",
+      "kind": "derives",
+      "note": "Uses the common-action terminal condition and the three-way fixture. Generalizes the finite optimality argument for that fixture to checked Bellman rows."
+    },
+    {
+      "from": "DER-340",
+      "to": "DER-9135",
+      "kind": "extends_to",
+      "note": "Uses the same worst-case additive read objective with common admissible actions as the terminal condition."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9135",
+      "kind": "requires_admission",
+      "note": "S0_lean_core_host supplies the Lean core used to check the declarations."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-9135",
+      "kind": "requires_admission",
+      "note": "S5_additive_cost_target supplies additive read cost for the stated comparison."
     }
   ],
   "admissions_catalog": {
@@ -53368,7 +53527,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 508,
+      "count": 510,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {

@@ -1,0 +1,401 @@
+{
+  "codex_solver_source_sha256": "fe94a8f7ed7269aea2ddeb3b0c0dce7472e0866a68a28c2d2a3b27ffe88cf006",
+  "four_world_census": {
+    "certified_roots": 864,
+    "finite_rows": 50320,
+    "impossible_roots": 2416,
+    "impossible_rows": 11120,
+    "over_budget_roots": 816,
+    "requests": 4096,
+    "residual_rows": 61440
+  },
+  "named_counts": {
+    "certified_roots": 2,
+    "finite_rows": 27,
+    "impossible_roots": 1,
+    "impossible_rows": 1,
+    "over_budget_roots": 1,
+    "requests": 4,
+    "residual_rows": 28
+  },
+  "named_fixtures": {
+    "three_outcomes": {
+      "certificate": {
+        "authority_effect": "None",
+        "request_sha256": "6a93ebbd0cfb3032c45e8421549e76b41757c8c896c15ff147824b8e79595419",
+        "rows": [
+          {
+            "action": null,
+            "test": null,
+            "value": null
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": null,
+            "test": "inspect",
+            "value": 3
+          },
+          {
+            "action": "c",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": null,
+            "test": "inspect",
+            "value": 3
+          },
+          {
+            "action": null,
+            "test": "inspect",
+            "value": 3
+          },
+          {
+            "action": null,
+            "test": "inspect",
+            "value": 3
+          }
+        ],
+        "schema": "institution-witness-decision/v2",
+        "status": "certified_actionable"
+      },
+      "input": {
+        "compute_limit": 1000,
+        "context": {
+          "fixture": "three outcomes"
+        },
+        "instruments": {
+          "inspect": {
+            "cost": 3,
+            "outcomes": {
+              "p": "p",
+              "q": "q",
+              "r": "r"
+            }
+          }
+        },
+        "observation_budget": 4,
+        "permitted_actions": {
+          "p": [
+            "a"
+          ],
+          "q": [
+            "b"
+          ],
+          "r": [
+            "c"
+          ]
+        },
+        "schema": "institution-witness-decision/v2",
+        "states": [
+          "p",
+          "q",
+          "r"
+        ]
+      }
+    },
+    "three_way": {
+      "certificate": {
+        "authority_effect": "None",
+        "request_sha256": "e6c662dc29128c5ab3d761306b77957eb13a75b02ef5f213bd52ed15014870f9",
+        "rows": [
+          {
+            "action": null,
+            "test": null,
+            "value": null
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "c",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": null,
+            "test": "t1",
+            "value": 1
+          }
+        ],
+        "schema": "institution-witness-decision/v2",
+        "status": "certified_actionable"
+      },
+      "input": {
+        "compute_limit": 100,
+        "context": {
+          "fixture": "DER-117 three-way-v1"
+        },
+        "instruments": {
+          "t1": {
+            "cost": 1,
+            "outcomes": {
+              "m1": "0",
+              "m2": "1",
+              "m3": "1"
+            }
+          },
+          "t2": {
+            "cost": 10,
+            "outcomes": {
+              "m1": "0",
+              "m2": "0",
+              "m3": "1"
+            }
+          }
+        },
+        "observation_budget": 1,
+        "permitted_actions": {
+          "m1": [
+            "a",
+            "b"
+          ],
+          "m2": [
+            "b",
+            "c"
+          ],
+          "m3": [
+            "a",
+            "c"
+          ]
+        },
+        "schema": "institution-witness-decision/v2",
+        "states": [
+          "m1",
+          "m2",
+          "m3"
+        ]
+      }
+    },
+    "three_way_identification_codex_only": 11,
+    "three_way_no_instruments": {
+      "certificate": {
+        "authority_effect": "None",
+        "request_sha256": "a027b8a22fb991d476a9efc051e524b93f6f0f1c402b35945079391760dd7b42",
+        "rows": [
+          {
+            "action": null,
+            "test": null,
+            "value": null
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "c",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": null,
+            "test": null,
+            "value": null
+          }
+        ],
+        "schema": "institution-witness-decision/v2",
+        "status": "impossible_witness_family"
+      },
+      "input": {
+        "compute_limit": 100,
+        "context": {
+          "fixture": "DER-117 three-way-v1"
+        },
+        "instruments": {},
+        "observation_budget": 0,
+        "permitted_actions": {
+          "m1": [
+            "a",
+            "b"
+          ],
+          "m2": [
+            "b",
+            "c"
+          ],
+          "m3": [
+            "a",
+            "c"
+          ]
+        },
+        "schema": "institution-witness-decision/v2",
+        "states": [
+          "m1",
+          "m2",
+          "m3"
+        ]
+      }
+    },
+    "three_way_over_budget": {
+      "certificate": {
+        "authority_effect": "None",
+        "request_sha256": "5109c0a77cb6f037082189e26ba6de091a1a8c8fc7e52ea3db9648f50a4d60cf",
+        "rows": [
+          {
+            "action": null,
+            "test": null,
+            "value": null
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "b",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "a",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": "c",
+            "test": null,
+            "value": 0
+          },
+          {
+            "action": null,
+            "test": "t1",
+            "value": 1
+          }
+        ],
+        "schema": "institution-witness-decision/v2",
+        "status": "unresolved_budget"
+      },
+      "input": {
+        "compute_limit": 100,
+        "context": {
+          "fixture": "DER-117 three-way-v1"
+        },
+        "instruments": {
+          "t1": {
+            "cost": 1,
+            "outcomes": {
+              "m1": "0",
+              "m2": "1",
+              "m3": "1"
+            }
+          },
+          "t2": {
+            "cost": 10,
+            "outcomes": {
+              "m1": "0",
+              "m2": "0",
+              "m3": "1"
+            }
+          }
+        },
+        "observation_budget": 0,
+        "permitted_actions": {
+          "m1": [
+            "a",
+            "b"
+          ],
+          "m2": [
+            "b",
+            "c"
+          ],
+          "m3": [
+            "a",
+            "c"
+          ]
+        },
+        "schema": "institution-witness-decision/v2",
+        "states": [
+          "m1",
+          "m2",
+          "m3"
+        ]
+      }
+    }
+  },
+  "reference": {
+    "path": "omega_engine/crates_rs/omega_wdp/src/action_observation.rs",
+    "revision": "a3303b18e23ca76ee95bdb864c8292b19657eda5",
+    "source_sha256": "4eed0c3c962706d4771914c65450e4ab5f89434a61f8699a743831ddbdf0378f"
+  },
+  "rejected_certificate_mutations": [
+    "value",
+    "choice",
+    "action",
+    "empty_row",
+    "coverage",
+    "request",
+    "budget",
+    "authority"
+  ],
+  "schema": "omega-codex.der117-bellman-bridge/1",
+  "three_world_census": {
+    "certified_roots": 4128,
+    "finite_rows": 51624,
+    "impossible_roots": 7896,
+    "impossible_rows": 34392,
+    "over_budget_roots": 264,
+    "requests": 12288,
+    "residual_rows": 86016
+  }
+}

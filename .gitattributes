@@ -27,6 +27,10 @@ code/rust/** -text
 dag/derivations/09_information/f2_fundamental_calculus/** -text
 dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespace=cr-at-eol,-blank-at-eof
 
+# Keep F2 dyadic proof, custody and replay fixtures byte-exact.
+/dag/derivations/09_information/f2_dyadic_schedules/** -text
+/dag/derivations/09_information/f2_score_bounds/** -text
+
 docs/*.json -text
 docs/**/*.json -text
 
