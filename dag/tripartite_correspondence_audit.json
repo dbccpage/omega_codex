@@ -6597,14 +6597,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
-              "commit": "7e74842f0a57ced33976c1ee2758bd0d327b9b02",
+              "commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json",
+              "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -31288,14 +31288,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
-              "commit": "7e74842f0a57ced33976c1ee2758bd0d327b9b02",
+              "commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json",
+              "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -47680,14 +47680,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
-              "commit": "7e74842f0a57ced33976c1ee2758bd0d327b9b02",
+              "commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json",
+              "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2

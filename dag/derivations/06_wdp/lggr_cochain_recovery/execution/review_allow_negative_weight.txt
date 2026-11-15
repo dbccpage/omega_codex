@@ -1,0 +1,13 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\37460-1794755140694777700\allow_negative_weight.lean:100:21: error: Application type mismatch: The argument
+  h0
+has type
+  True
+but is expected to have type
+  0 ≤ w j
+in the application
+  mul_nonneg h0
+'LggrRationalCycle.rational_lower_bound' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.rational_attained' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.oriented_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.nonzero_circulation_obstructs' depends on axioms: [propext, sorryAx, Quot.sound]

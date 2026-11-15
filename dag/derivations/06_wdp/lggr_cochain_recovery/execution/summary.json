@@ -3,8 +3,8 @@
   "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
   "omega_base": "e0783debb165836e5783b1e567ae046e5075ca70",
   "integrated_main": "9a620f238297f02bc03b96c72775a26ddec8db12",
-  "executed_commit": "7e74842f0a57ced33976c1ee2758bd0d327b9b02",
-  "receipt": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json",
+  "executed_commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
+  "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
   "result": "PASS",
   "native_tests": {
     "run": 2,
@@ -50,7 +50,7 @@
   },
   "required_build": {
     "rust_workspace": "PASS",
-    "log": "workspace_build.txt",
+    "log": "review_workspace_build.txt",
     "full_lake": "Not path-triggered: no canonical lean4 or lake configuration changed. The native suite built scoped dependencies and compiled every recovery/source module."
   },
   "review": {
@@ -72,7 +72,10 @@
       "Original source monitor examples and tree are checked explicitly.",
       "Failed compiler, manifest and metadata attempts remain retained."
     ],
-    "latest_main_verified": "9a620f238297f02bc03b96c72775a26ddec8db12"
+    "latest_main_verified": "9a620f238297f02bc03b96c72775a26ddec8db12",
+    "final_format_repair": "Removed the oracle terminal blank line; updated manifest/test binding; repeated native replay passed with the identical comparison corpus. Original receipt retained, current receipt selected by the standard reader.",
+    "format_replay_result": "PASS: 2 tests, 0 failures, 0 skipped; 13 axiom audits, 6 proof mutants, 2 corrupted tables.",
+    "final_diff_check": "PASS"
   },
   "integration_checks": {
     "dag": "PASS",
@@ -104,7 +107,7 @@
           "ignored": 0
         }
       ],
-      "log": "regressions.txt"
+      "log": "review_regressions.txt"
     },
     "fisher_compile": {
       "result": "PASS",
@@ -113,7 +116,8 @@
     },
     "full_workspace_tests": "Not run; scoped verification only",
     "hosted_ci": "Not used by repository; local gates per CONTRIBUTING.md",
-    "audit_scope": "DER-114 and DER-214 retain their separate historical Python-era mutation receipts; this native receipt adds a distinct scoped cochain check."
+    "audit_scope": "DER-114 and DER-214 retain their separate historical Python-era mutation receipts; this native receipt adds a distinct scoped cochain check.",
+    "final_audit_receipt_selection": "PASS: current receipt dbf2a57f018681e45b9e9a05c3e04ca92c3418a6 selected for DER-51, DER-114 and DER-214."
   },
   "failures_preserved": [
     {
@@ -137,5 +141,6 @@
       "reason": "The same linter also rejects prove in a negative scope statement; replaced with excludes."
     }
   ],
-  "lggr_deletion_enabled": false
+  "lggr_deletion_enabled": false,
+  "previous_receipt": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json"
 }
