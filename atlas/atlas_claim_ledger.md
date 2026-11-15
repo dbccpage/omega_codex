@@ -9673,3 +9673,15 @@ If two count panels meet the same upper bound by exact cross multiplication, the
 Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 &lt; a &lt; 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.
 
 - [Registration](../dag/derivations/09_information/f2_interval_registration/README.md), [Lean](../dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean), [receipt](../dag/derivations/09_information/f2_interval_registration/lean.json).
+
+<a id="der-383"></a>
+
+## DER-383 · Equal crash evidence blocks exactly-once retry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).

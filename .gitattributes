@@ -131,3 +131,6 @@ dag/derivations/09_information/f2_interval_domain/** -text
 dag/derivations/09_information/f2_interval_domain/*.txt whitespace=cr-at-eol,-blank-at-eof
 # Preserve the separate registration receipt and exact theorem-type census.
 dag/derivations/09_information/f2_interval_registration/** -text
+
+# Process replay inputs kept at the exact tested bytes.
+dag/derivations/06_wdp/effect_ack_crash/replay_* -text

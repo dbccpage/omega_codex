@@ -2261,6 +2261,7 @@ analysis compatibility remain open.
 | [DER-381 · False-positive rates require true-negative counts](atlas_claim_ledger.md#der-381) | DERIVED | Authority and receipts | Yes |
 | [DER-382 · Pooling preserves a shared false-discovery bound](atlas_claim_ledger.md#der-382) | DERIVED | Authority and receipts | Yes |
 | [DER-9127 · LGGR F2: interval curves and extension-independent interior derivatives](atlas_claim_ledger.md#der-9127) | DERIVED | Outside models and analysis | Yes |
+| [DER-383 · Equal crash evidence blocks exactly-once retry](atlas_claim_ledger.md#der-383) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2360,3 +2361,5 @@ Omega's existing rational quotient now carries the standard constructive field a
 ## LGGR Volume I F2: local calculus
 
 [DER-9125](atlas_claim_ledger.md#der-9125) proves epsilon–delta limit laws, the product rule and the necessary interior-maximum condition over a supplied decidably ordered field. [DER-9126](atlas_claim_ledger.md#der-9126) applies them to C(1-D), retains the integer algebraic baseline, and supplies rational examples and hypothesis counterexamples. The [derivation](../dag/derivations/09_information/f2_local_calculus.md) distinguishes this analytic progress from the still-open literal real-valued specialization. Compiler and hardware work remains parked.
+
+The inherited crash-window result [DER-383] is preserved from main. See the [source-bound report](../dag/derivations/06_wdp/effect_ack_crash/README.md).

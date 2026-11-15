@@ -9,6 +9,13 @@ original slice did not register a DER node. The separate
 [registration record](registration.json) describes the current registration.
 No legacy source is imported in this slice.
 
+The initial integrated replay is preserved in [validation.json](validation.json)
+at branch commit `7ada79dd067fb8f10bd0e0ea472cf24ee9446535`. The subsequent
+integration with main `cd70d38d21a186f01206cd780baf7a773c29bcf8` preserves
+DER-383's crash-window result and has its own
+[validation record](integration_cd70.json). The combined registry has 592 nodes,
+375 modules and 10,087 theorems; the F2 source and its 24 declarations are unchanged.
+
 ## Assumptions and result
 
 The supplied scalar host is a decidably linearly ordered field with the existing
