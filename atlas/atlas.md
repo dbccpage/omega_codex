@@ -129,6 +129,8 @@ R1 starts with U0, a supplied host carrier with a free partner map and one propo
 
 `<>` is a mark from outside a system without outsides. “Outside” describes the receipt of the mark at the presentation boundary. Receipt alone confers no authority and supplies no exterior object in the system. For the task of asserting an unordered occurrence, a supplied carrier covered by two distinct ends suffices in Prop. Partner data, a selected end, and equality decisions are additional inputs for their respective tasks. A conditional interpretation on a supplied pair or U0 associates the token with its unique exchange class. The license to supply the floor remains open. [DER-9143, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md).
 
+On a supplied byte frame, the exact spelling of the mark admits a receipt event into the presentation record. DER-33 makes that event inert on replay state. Lean checks preservation for every suffix, and Rust compares the complete short-frame census with Lean and replays the existing finite fixtures. The reason to associate a received mark with the two-ended floor remains owed [DER-9148, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md).
+
 Pair labels modulo exchange give one occurrence. With a supplied end and the stated equality decisions, the label quotient and full-support symmetric relation give presentations of U0. Equivariant map classes are unique modulo target swap with source equality decisions. The raw maps retain the swap obstruction [DER-800, DER-801].
 
 Two cautions apply to the whole chapter. First, the central results here are formal distinctions: statements proved in a supplied formal setting about relations, points and maps. None is an operational specification, and none is a performed witnessing. The central nodes say so in their own statements [DER-102, DER-331, DER-333, DER-335], and two of them add that a token is a term of a supplied sort and that nothing states that anything occurred [DER-331, DER-333]. Second, the word "beginning" names the first position in an order of dependence and not a moment [DER-333]. Nothing in this chapter is a claim about the physical world.
@@ -153,7 +155,7 @@ The node that names the passage from one undivided mark to a two-ended root is a
 
 $$r_{FF} = \mathsf{false}, \qquad r_{TT} = \mathsf{false}, \qquad r_{FT} = \mathsf{true} \ \text{ or } \ r_{TF} = \mathsf{true},$$
 
-which leaves three relations: the one-way pair $D_2$, its reverse, and the symmetric pair $S_2$. The orientation condition $r_{TF} = \mathsf{false}$ selects $D_2$ uniquely, and the symmetry condition $r_{FT} = r_{TF}$ selects $S_2$ uniquely. The obligation closes by keeping the split of the mark into two endpoints an explicit owed admission [OWE-05]. The census of the two-point carrier it relies on is a derived result: of the sixteen relations on $\mathsf{Bool}$, four are irreflexive, namely the empty relation, $D_2$, its reverse and $S_2$ [DER-02].
+which leaves three relations: the one-way pair $D_2$, its reverse, and the symmetric pair $S_2$. The orientation condition $r_{TF} = \mathsf{false}$ selects $D_2$ uniquely, and the symmetry condition $r_{FT} = r_{TF}$ selects $S_2$ uniquely. The split of the mark into two endpoints remains an explicit owed admission [OWE-05]. The census of the two-point carrier it relies on is a derived result: of the sixteen relations on $\mathsf{Bool}$, four are irreflexive, namely the empty relation, $D_2$, its reverse and $S_2$ [DER-02].
 
 So the first thing the Floor says is negative. One place is not enough, and no re-indexing or projection of one place makes two [DER-45, OWE-05].
 
@@ -2326,6 +2328,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9145 · Four-position Parseval identity and the Gaussian pairing from repair minima](atlas_claim_ledger.md#der-9145) | DERIVED | Outside models and analysis | Yes |
 | [DER-9146 · Binary return lifts and the distinct half-turn criterion](atlas_claim_ledger.md#der-9146) | DERIVED | Outside models and analysis | Yes |
 | [DER-9147 · Exact four-step orbit from a surviving half turn and two even arrivals](atlas_claim_ledger.md#der-9147) | DERIVED | Outside models and analysis | Yes |
+| [DER-9148 · Exact boundary receipt and replay preservation](atlas_claim_ledger.md#der-9148) | DERIVED | Floor | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

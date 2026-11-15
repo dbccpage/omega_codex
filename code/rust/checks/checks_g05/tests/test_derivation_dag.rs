@@ -54,32 +54,37 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 619);
-    assert_eq!(summary.total_edges, 2001);
-    assert_eq!(summary.requires_admission_edges, 760);
+    assert_eq!(summary.total_nodes, 620);
+    assert_eq!(summary.total_edges, 2005);
+    assert_eq!(summary.requires_admission_edges, 761);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 526), ("IMAGINED", 10), ("OWED", 83)]);
-    assert_eq!(summary.lean_modules_verified, 398);
-    assert_eq!(summary.total_lean_theorems, 10338);
+    assert_eq!(counts, vec![("DERIVED", 527), ("IMAGINED", 10), ("OWED", 83)]);
+    assert_eq!(summary.lean_modules_verified, 399);
+    assert_eq!(summary.total_lean_theorems, 10342);
 }
 
 #[test]
-fn conditional_inscription_result_leaves_the_bridge_owed() {
+fn conditional_inscription_and_boundary_receipt_leave_the_bridge_owed() {
     let mut dag = canonical();
     let obligation = node(&mut dag, "OWE-05");
     assert_eq!(obligation.g("bucket").as_str(), Some("OWED"));
     assert_eq!(obligation.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"));
     assert!(obligation.g("artifacts").g("lean_file").as_str().is_none());
 
-    let conditional = node(&mut dag, "DER-9143");
-    assert_eq!(conditional.g("bucket").as_str(), Some("DERIVED"));
-    assert!(!conditional.g("unpriced_inputs_or_admissions").items().iter().any(|admission| {
-        admission.as_str() == Some("pg_r_gap_diamond_to_root_admission")
-    }));
+    let results = ["DER-9143", "DER-9148"];
+    for id in results {
+        let conditional = node(&mut dag, id);
+        assert_eq!(conditional.g("bucket").as_str(), Some("DERIVED"));
+        assert!(!conditional.g("unpriced_inputs_or_admissions").items().iter().any(|admission| {
+            admission.as_str() == Some("pg_r_gap_diamond_to_root_admission")
+        }));
+    }
     let edges = dag.g("edges").items();
-    assert!(edges.iter().any(|edge| {
-        is_edge(edge, "DER-9143", "OWE-05") && edge.g("kind").as_str() == Some("motivates_bridge")
-    }));
+    for id in results {
+        assert!(edges.iter().any(|edge| {
+            is_edge(edge, id, "OWE-05") && edge.g("kind").as_str() == Some("motivates_bridge")
+        }));
+    }
 }
 
 #[test]

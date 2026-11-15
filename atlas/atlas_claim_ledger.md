@@ -10127,3 +10127,13 @@ On a supplied visible C2 coordinate and C2 kernel, associativity, visible projec
 Cancellation with a supplied undo removes adjacent inverse pairs. If the step is its own undo, the double step acts as identity. For an injective step at a supplied seed with distinct double-step arrival, bounding every even arrival by the seed and double-step arrival is equivalent to fourth-step closure. The orbit has four distinct arrivals, realizes the cyclic return product, and decides equality of forward histories by residues modulo four. With the undo, lifted labels decide all mixed word arrivals. A six-step example has inverse cancellation, alternating parity and a distinct double-step arrival, and fails fourth-step closure. Earlier reciprocity still has to supply the surviving double step and the even-arrival bound.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/return_orbit/README.md) · [Lean](../lean4/WitnessedDifference/ReturnOrbit.lean) · [Lean receipt](../dag/derivations/06_wdp/return_orbit/lean.json) · [Rust](../code/rust/checks/checks_g09/tests/test_return_orbit.rs).
+
+<a id="der-9148"></a>
+
+## DER-9148 · Exact boundary receipt and replay preservation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+For a supplied framed byte list, receipt emits the existing literal supply event exactly at bytes 3C 3E and emits no event for other frames. Prefixing that event to any presented replay preserves its result, including refusal. Rust compares the 65,793 short frames and five longer controls with Lean and checks unchanged replay outcomes for the 365 bounded and 13 named DER-33 cases. Framing and arrival are supplied. OWE-05 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md) · [Lean](../lean4/WitnessedDifference/BoundaryReceipt.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/boundary_receipt_verification.json) · [Rust](../code/rust/checks/checks_g07/tests/test_boundary_receipt.rs).
