@@ -1,0 +1,95 @@
+{
+  "schema": "omega.lggr_semantic_recovery/1",
+  "source_repo": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base_commit": "3cc9f8506745639cdca9cd4ab83eba1522485b3e",
+  "canonical_node": "DER-162",
+  "new_derivation_nodes": 0,
+  "source_custody": {
+    "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+    "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+    "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+    "byte_identical": true
+  },
+  "claims": [
+    {
+      "source_id": "LGGR-PI-B1",
+      "source_statement": "Local passes do not imply a global pass.",
+      "source_root_declaration": "B1_local_green_global_red_witness",
+      "canonical_theorem": "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta",
+      "recovery": "LggrSemanticRecovery.recover_B1",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "independent_new_mathematics": false,
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "B1",
+        "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 31,
+        "end_line": 31,
+        "sha256": "967306fac9fc2d7bbd64db8c9d7c2fa6cca63d66029f4dab2d4c1d43a5599992",
+        "text": "| B1 | Finite theorem by counterexample | Local passes do not imply a global pass. | The tuple \\((1,1,0)\\) has \\(\\Delta_E=-1\\). Lean root declaration B1_local_green_global_red_witness; Python five-trace tests. |",
+        "fields": {
+          "ID": "B1",
+          "Status": "Finite theorem by counterexample",
+          "Statement": "Local passes do not imply a global pass.",
+          "Evidence and conditions": "The tuple \\((1,1,0)\\) has \\(\\Delta_E=-1\\). Lean root declaration B1_local_green_global_red_witness; Python five-trace tests."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L31-L31"
+      }
+    },
+    {
+      "source_id": "LGGR-PI-D1",
+      "source_statement": "For Boolean verdicts, global minus the local product lies in {-1,0,1}.",
+      "source_root_declaration": "D1_delta_trichotomy",
+      "canonical_theorem": "WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy",
+      "recovery": "LggrSemanticRecovery.recover_D1",
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION",
+      "independent_new_mathematics": false,
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "D1",
+        "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 37,
+        "end_line": 37,
+        "sha256": "328e4313e5bb14aaedf53575ae9301ca805c7854abdf1a66b0ca24932f074fea",
+        "text": "| D1 | Definition plus finite range theorem | \\(\\Delta_E=E_g-E_1E_2\\in\\{-1,0,1\\}\\). | Lean D1_delta_trichotomy; calculate_evaluator_defect. |",
+        "fields": {
+          "ID": "D1",
+          "Status": "Definition plus finite range theorem",
+          "Statement": "\\(\\Delta_E=E_g-E_1E_2\\in\\{-1,0,1\\}\\).",
+          "Evidence and conditions": "Lean D1_delta_trichotomy; calculate_evaluator_defect."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L37-L37"
+      }
+    }
+  ],
+  "translation": {
+    "theorem": "LggrSemanticRecovery.source_delta_eq_omega",
+    "content": "For all Bool a b g, source deltaEval a b g equals canonical delta of EvalTriple(a,b,g).",
+    "hypotheses": [],
+    "axioms": []
+  },
+  "checks": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_semantic_recovery -- --nocapture",
+    "actual_lean": true,
+    "rows": 8,
+    "axiom_free_declarations": 4,
+    "false_lean_controls_rejected": 3,
+    "execution": "dag/derivations/09_information/lggr_semantic_recovery/execution/final.txt",
+    "execution_sha256": "1c3ffe9c2e47a39189d641476522de694b5fa7629b3b7a2ace05c327af83afbe"
+  },
+  "limits": [
+    "No complete Volume I recovery.",
+    "No real-analysis, physical-law, quantum-realizability or empirical claim.",
+    "Recovery harness elaborates proof terms; JSON and theorem-name presence do not establish recovery.",
+    "LGGR DAG retirement requires verified remote integration and references that preserve provenance."
+  ],
+  "lggr_retirement_authorized_by_this_receipt": false,
+  "inputs_sha256_lf": {
+    "dag/derivations/09_information/lggr_semantic_recovery/BooleanRecovery.lean": "5f3c62c27e7d8d27c4e809b0b4a2204d97f8160ae201f871ca82311ff727f06f",
+    "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs": "9be431c274ca81a4638a246eee09903c338341133898b076e1d3120f4ca431ea",
+    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+  }
+}

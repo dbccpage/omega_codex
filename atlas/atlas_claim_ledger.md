@@ -116,6 +116,8 @@ The [Lean binder correspondence review](../dag/derivations/architecture_review/2
 
 The [Genesis correspondence replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#genesis-footprints-family-closure-and-interpreter-replay) links DER-128, DER-130 and DER-143 to their sealed-source counterparts, exact Lean checks and Rust mutation tables. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/genesis_context_receipt.json) records 28 additional candidate groups and the scope of each correspondence.
 
+The [core proposition audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#core-propositions-across-lean-candidate-groups) records the common Lean propositions and exact source coordinates of 17 further groups. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/core_propositions_receipt.json) links the scoped derivations, axiom reports and Rust checks.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
@@ -9902,6 +9904,14 @@ IMPLEMENTATION_FACT for the LGGR I reference engine at source commit 5a132051a6c
 For a supplied decidably linearly ordered field, a differentiable function has derivative zero at a local minimum. On the closed unit interval this holds for the subtype derivative at a strict interior minimum; the rational identity at zero has derivative one and is a relative minimum. Every finite coefficient list has the stated recursive Horner derivative. The four Lean statements use propext and Quot.sound. The independent Rust power sum and Lean Horner oracle agree on 2169 ordered exact rational observations, with thirteen corrupted tables rejected. Two altered theorem statements fail to compile. This recovers the unique content of PR #167 without a second scalar calculus. The real host and native-derivative bridge remain open.
 
 - [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md), [Lean](../dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean), [receipt](../dag/derivations/09_information/f2_minimum_polynomial/lean.json).
+
+## LGGR semantic recovery: existing DER-162
+
+[Source-to-canonical recovery](../dag/derivations/09_information/lggr_semantic_recovery/README.md) verifies Volume I B1 and D1 by actual Lean applications of DER-162, using the unchanged published source definitions and an explicit representation bridge. No new derivation node is introduced. The Rust test executes Lean, compares all eight Boolean rows and rejects three false controls. Remaining LGGR claims retain their unresolved correspondence obligations.
+
+## LGGR carrier-family semantic recovery
+
+[Exact source recovery](../dag/derivations/09_information/lggr_carrier_recovery/README.md) checks I1, I2, I3, I4, I5, I6, I7a and I7b as applications of existing DER-153, DER-162, DER-05 and admitted equality congruence. Actual Lean compiles the unchanged archived source and recovered statements; Rust compares 82,176 ordered observations, including constructed quotient factors, and rejects nine false controls. No derivation node is added. The finite pass-gap result does not close the real weighted-mass or empirical obligations.
 
 ## LGGR detector-family recovery through DER-162
 

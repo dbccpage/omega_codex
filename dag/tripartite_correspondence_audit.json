@@ -36,8 +36,8 @@
       "lean_missing": 94,
       "checks_present": 496,
       "checks_missing": 105,
-      "gated_nodes": 191,
-      "gated_execution_verified": 46,
+      "gated_nodes": 192,
+      "gated_execution_verified": 47,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 251,
       "prose_documented": 601,
@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10185,
     "lean_formalized_total_modules": 380,
-    "unique_rust_checks": 310,
+    "unique_rust_checks": 311,
     "nodes_with_rust_checks_count": 496,
     "rust_verified": true,
-    "rust_files_present": 800,
+    "rust_files_present": 801,
     "rust_mechanized_nodes_count": 251
   },
   "perfected_nodes": [
@@ -2019,17 +2019,34 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/tests/spine/distinction.rs"
+            "code/rust/tests/spine/distinction.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "NO_GATED_CHECKS",
-          "gated_execution_status": "NONE",
-          "gated_checks": [],
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_carrier_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
+            }
+          ],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/tests/spine/distinction.rs"
@@ -2043,11 +2060,15 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 7,
           "doc_files": [
             "docs/zero_equivalence.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
-            "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md"
+            "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
+            "dag/derivations/09_information/lggr_carrier_recovery/README.md",
+            "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+            "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N18",
@@ -36301,11 +36322,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
-            "code/rust/tests/spine/information.rs"
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -36331,6 +36353,21 @@
               "skipped": 0,
               "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_carrier_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [
@@ -36346,10 +36383,14 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 6,
           "doc_files": [
             "docs/research_map.md",
-            "dag/derivations/09_information/der_153_fiber_minimax_greatest_sound_acceptor_k_pair_floor.md"
+            "dag/derivations/09_information/der_153_fiber_minimax_greatest_sound_acceptor_k_pair_floor.md",
+            "dag/derivations/09_information/lggr_carrier_recovery/README.md",
+            "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+            "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N14",
@@ -37429,11 +37470,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
-            "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs"
+            "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -37462,35 +37504,39 @@
             },
             {
               "attestation": "SELF_REPORTED_RECEIPT",
-              "check": "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs",
-              "commit": "4c424691b33e13a65bf9831438072739858edfa1",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+              "commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "docs/gated_execution_receipts/test_lggr_detector_recovery.json",
+              "receipt": "docs/gated_execution_receipts/test_lggr_carrier_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 1
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 5,
+          "doc_files_count": 8,
           "doc_files": [
             "docs/research_map.md",
-            "dag/derivations/09_information/lggr_detector_recovery/README.md",
-            "dag/derivations/09_information/lggr_detector_recovery/recovery.json",
-            "dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean",
-            "dag/derivations/09_information/lggr_detector_recovery/Oracle.lean"
+            "dag/derivations/09_information/lggr_semantic_recovery/README.md",
+            "dag/derivations/09_information/lggr_semantic_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_semantic_recovery/BooleanRecovery.lean",
+            "dag/derivations/09_information/lggr_carrier_recovery/README.md",
+            "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+            "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N18",
