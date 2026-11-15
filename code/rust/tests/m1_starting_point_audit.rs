@@ -1612,15 +1612,15 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
     // 1. Verify all 14 committed Lean receipts across the U0 -> DER-384 -> DER-53 / TFQ-0682 chain.
     let chain_receipts: [(&str, usize); 14] = [
         (
-            "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json",
+            "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
             15,
         ),
         (
-            "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json",
+            "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json",
             1,
         ),
         (
-            "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json",
+            "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.json",
             7,
         ),
         (
