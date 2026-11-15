@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T14:23:49.216206+00:00",
+  "generated_at": "2026-11-15T15:00:15.479877+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 150,
+    "existing_tests_with_sufficient_execution_evidence": 153,
     "existing_tests_with_insufficient_execution_evidence": 154
   },
   "nodes": {
@@ -4002,7 +4002,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
-          "code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs"
+          "code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -4052,7 +4053,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-51 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-51 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     },
     "OWE-05": {
       "id": "OWE-05",
@@ -19550,11 +19558,12 @@
         "lean_theorems_count": 43,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 5,
+        "incoming_edge_count": 8,
         "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
@@ -19605,6 +19614,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -19626,7 +19641,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -28907,7 +28922,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -29330,11 +29345,12 @@
         "lean_theorems_count": 55,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 12,
+        "incoming_edge_count": 13,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -29385,6 +29401,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -29688,7 +29710,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",

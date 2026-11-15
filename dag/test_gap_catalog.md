@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1939 | N/A |
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 150 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 153 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 154 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -836,7 +836,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-51` — WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY: Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs', 'code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs']`
+- **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs', 'code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs', 'code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...
@@ -878,6 +878,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-51).
 - [Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-51 inputs).
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-51 causes check failure).
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -934,7 +937,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-114` — PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE: Weighted L1 Minimum w_min*|h| on a k-Cycle, Uniqueness on a Strictly Lightest Edge, Tie Countermodel and C4 Fixture
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs']`
+- **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs', 'code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 43 Lean theorems in WitnessedDifference.CycleL1Minimum under propext and Quot.sound, no Classical.choice (axiom tally {"none": 1, "{Quot.sound, ...
@@ -978,6 +981,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -24836,7 +24840,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-214` — WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS: Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 55 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs']`
+- **Current Coverage**: 55 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs', 'code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 55 Lean theorems in WitnessedDifference.DetectorCarrierCollapse under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, pr...
@@ -24880,6 +24884,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 

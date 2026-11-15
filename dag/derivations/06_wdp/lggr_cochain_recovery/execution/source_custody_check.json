@@ -1,0 +1,85 @@
+{
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "checked": [
+    {
+      "source_path": "examples/triangle_l1.json",
+      "omega_path": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_l1.json",
+      "source_sha256": "38c9fb43e4e84484b2a0e7ff14145a4fa58a6af064bc71f2c9b7a3067d8b5305",
+      "target_sha256": "38c9fb43e4e84484b2a0e7ff14145a4fa58a6af064bc71f2c9b7a3067d8b5305",
+      "bytes": 290,
+      "match": true
+    },
+    {
+      "source_path": "examples/triangle_filled.json",
+      "omega_path": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_filled.json",
+      "source_sha256": "9ac70b0af656885f1463456ded89ea92a0ac24d9df13d984ffdb4dda5b85c258",
+      "target_sha256": "9ac70b0af656885f1463456ded89ea92a0ac24d9df13d984ffdb4dda5b85c258",
+      "bytes": 225,
+      "match": true
+    },
+    {
+      "source_path": "examples/budget_exact_cochain.json",
+      "omega_path": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/budget_exact_cochain.json",
+      "source_sha256": "c8f163073a104299abe9c8ba2e0d32c3e9f24340095f33217b0215dc585f1987",
+      "target_sha256": "c8f163073a104299abe9c8ba2e0d32c3e9f24340095f33217b0215dc585f1987",
+      "bytes": 225,
+      "match": true
+    },
+    {
+      "source_path": "examples/triangle_unfilled.json",
+      "omega_path": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_unfilled.json",
+      "source_sha256": "f5b5f32adb9e9effa73a817f59c3a689208987c49220ff5dc98bc0b9c1e09e99",
+      "target_sha256": "f5b5f32adb9e9effa73a817f59c3a689208987c49220ff5dc98bc0b9c1e09e99",
+      "bytes": 183,
+      "match": true
+    },
+    {
+      "source_path": "code/rust/src/linear.rs",
+      "omega_path": "dag/derivations/09_information/lggr_rational_duality/source/rust/linear.rs",
+      "source_sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2",
+      "target_sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2",
+      "bytes": 8069,
+      "match": true
+    },
+    {
+      "source_path": "code/rust/src/streaming.rs",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs",
+      "source_sha256": "46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b",
+      "target_sha256": "46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b",
+      "bytes": 6700,
+      "match": true
+    },
+    {
+      "source_path": "lean4/LggrVII.lean",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "target_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "bytes": 13620,
+      "match": true
+    },
+    {
+      "source_path": "lean4/LggrVIII.lean",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "source_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "target_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "bytes": 429590,
+      "match": true
+    },
+    {
+      "source_path": "LICENSE",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+      "source_sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "target_sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "bytes": 11366,
+      "match": true
+    },
+    {
+      "source_path": "code/rust/src/canon.rs",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/rust/canon.rs",
+      "source_sha256": "88f6f25c9d9c800bb1844a08569d4f38bde43b7e294c81d1be8dc505fca9f2ed",
+      "target_sha256": "88f6f25c9d9c800bb1844a08569d4f38bde43b7e294c81d1be8dc505fca9f2ed",
+      "bytes": 2391,
+      "match": true
+    }
+  ]
+}
