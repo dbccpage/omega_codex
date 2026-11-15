@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 590 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T02:23:53.068828+00:00",
+  "generated_at": "2026-11-15T02:31:50.495480+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -139,11 +139,11 @@
     "non_perfected_nodes": 115,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2394,
-    "total_missing_integration_tests": 1967,
-    "total_missing_end_to_end_tests": 1937,
-    "total_missing_mutation_tests": 2001,
-    "total_missing_test_items": 8299,
+    "total_missing_unit_tests": 2384,
+    "total_missing_integration_tests": 1957,
+    "total_missing_end_to_end_tests": 1927,
+    "total_missing_mutation_tests": 1991,
+    "total_missing_test_items": 8259,
     "existing_tests_with_sufficient_execution_evidence": 133,
     "existing_tests_with_insufficient_execution_evidence": 144
   },
@@ -36967,22 +36967,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-374": {
       "id": "DER-374",
@@ -37016,22 +37008,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-375": {
       "id": "DER-375",
@@ -37065,22 +37049,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-376": {
       "id": "DER-376",
@@ -37114,22 +37090,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-377": {
       "id": "DER-377",
@@ -37163,22 +37131,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-378": {
       "id": "DER-378",
@@ -37212,22 +37172,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-379": {
       "id": "DER-379",
@@ -37261,22 +37213,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-380": {
       "id": "DER-380",
@@ -37310,22 +37254,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-381": {
       "id": "DER-381",
@@ -37359,22 +37295,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     },
     "DER-382": {
       "id": "DER-382",
@@ -37408,22 +37336,14 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_integration_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_end_to_end_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] "
-      ],
-      "existing_tests_execution_evidence": []
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
     }
   }
 }
