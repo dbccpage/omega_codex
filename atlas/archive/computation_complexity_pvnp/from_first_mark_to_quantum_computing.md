@@ -16,7 +16,7 @@ and TM2→TM1→TM0 compilation to obtain one fixed machine M₀. On the encoded
 pair of a program c and input n, it halts iff evaluation of c on n terminates.
 `COMP-C6-FINITE-MARKS` supplies a finite mark set. This is the existing
 Universal Turing Machine (UTM) route, conditional on its explicit imports.
-The TM0 output decoding result remains `COMP-C6-TM0-OUTPUT-FORM-OPEN`.
+Output decoding for that specific compiled interpreter remains [OWE-57](../../../atlas/atlas_claim_ledger.md#owe-57).
 Halting equivalence alone should not be quoted as that stronger output theorem.
 
 A finite alphabet is compatible with unbounded word length. A fixed finite
@@ -26,7 +26,7 @@ Binary coding of marks also does not automatically preserve every operational
 or time-cost property of a rewriting implementation.
 
 Sources: [the detailed proofs](computation_proofs.md#1-rewriting-over-marks-and-turing-machines),
-[the machine research record](../../dag/derivations/29_computation/genesis_to_universal_computation.md),
+[DER-187 machine-to-rewriting simulation](../../../dag/derivations/07_computation/der_187_turing_rewriting.md),
 and [Mathlib's evaluator construction](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/TuringMachine/ToPartrec.html).
 
 ## 2. The extra step from computability to complexity
@@ -36,6 +36,16 @@ elementary steps. P consists of languages decided by a deterministic machine
 in time bounded by a polynomial in |x|. A computable interpreter does not by
 itself provide a polynomial simulation theorem; the chosen encoding and
 simulation overhead must be accounted for.
+
+The finite Boolean-word multi-tape TM0 model now counts executed transitions.
+It has polynomial realizations of the pairing projection, verifier transport
+and witness-length guard used by the cost model. If supplied polynomial programs
+f and g satisfy g(f(x)) = x and L′(w) iff L(g(w)), the named P and NP transport
+theorems preserve class membership within this model.
+An explicit halting program emits the empty word after at least 2^|x|
+steps. Its lower bound concerns that program. The broader Turing cost bridge
+remains [OWE-54](../../../atlas/atlas_claim_ledger.md#owe-54).
+[Lean cost-model results](../../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8324) · [Rust finite replay](../../../code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs#L1830)
 
 NP consists of languages L for which there exist a polynomial p and a
 deterministic polynomial-time verifier V such that
@@ -78,7 +88,7 @@ needs its own polynomial reduction; it is not inherited from the word NP.
 P versus NP asks whether every language with such short verifiable witnesses
 also has a deterministic polynomial-time decision algorithm. It remains open
 in the [official Clay problem statement](https://www.claymath.org/millennium/p-vs-np/).
-The route introduces the question and its premises, not an answer.
+The Codex tracks the class equality question as [OWE-51](../../../atlas/atlas_claim_ledger.md#owe-51).
 
 Two encodings preserve P and NP membership when they translate faithfully in
 both directions in polynomial time, with polynomial size bounds and valid
@@ -102,12 +112,15 @@ reversible gates can compute its intermediate values into ancillas, copy the
 output and reverse the computation to clear those ancillas. The gate and
 workspace overhead must be bounded relative to that circuit.
 
-A finite permutation matrix is unitary under the standard complex inner
-product. This embeds the classical reversible circuit in a supplied quantum
-model. It does not force that model: phases, linear superposition, tensor
-products and the probability rule are new premises. The graph connects this
-step to the conditional Hilbert and tensor results and to
-[quantum information](../../dag/derivations/13_finite_qm_information/quantum_information.md).
+DER-183 checks that the Boolean embedding is self-inverse, injective, and
+reads f in the second slot when that slot starts at false.
+[DER-183 reversible embedding](../../../dag/derivations/07_computation/der_183_boole_from_difference.md)
+
+To represent the resulting permutation as a unitary map, supply a complex
+inner-product space with an orthonormal basis indexed by the classical states.
+Permuting that basis preserves the inner product. Phase, superposition, tensor
+composition and the probability rule require their stated structure. The uniform
+quantum-circuit continuation is tracked by [OWE-60](../../../atlas/atlas_claim_ledger.md#owe-60).
 
 ## 6. Quantum circuits and BQP
 

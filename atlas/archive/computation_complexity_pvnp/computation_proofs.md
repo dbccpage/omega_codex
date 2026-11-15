@@ -306,6 +306,44 @@ Lean: `lean4/GenesisComputation.lean::replay_admitDatum_replicate`,
 `lean4/GenesisComputation.lean::stepE_data_mono`, `lean4/GenesisComputation.lean::stepE`,
 `lean4/GenesisComputation.lean::supply_growth`.
 
+### 1.11 Executed-transition cost on the multi-tape TM0 model
+
+The machine has a Boolean-word input/output tape, finitely many supplied work
+tapes and a clocked run. Its program data give a halting budget and clean
+output for every input. The measured cost in the model is the number of steps
+executed before halting. The pairing and length-guard machines in
+`multiTapePairTransport` provide the implementation required by the abstract
+transport result of DER-191.
+
+For supplied polynomial programs f and g with g(f(x)) = x, set L′(w) iff
+L(g(w)). `multiTape_p_transport` and `multiTape_np_transport` give
+the respective membership equivalences. `multiTape_np_preimage` needs
+only a supplied polynomial map for its one-way implication. The Rust check
+exercises the named finite cases.
+
+The exhibited clock program terminates with an empty output. Lean gives the
+lower bound 2^|x| on its executed transition count and uses that bound to
+exclude this program from `PolyProg`. The bound is on an implementation
+with a specified cost. The open output theorem for the specific compiled
+interpreter is [OWE-57](../../../atlas/atlas_claim_ledger.md#owe-57), and the general cost-model bridge
+is still tracked under [OWE-54](../../../atlas/atlas_claim_ledger.md#owe-54).
+[DER-191 abstract transport](../../../dag/derivations/07_computation/der_191_poly_time_classes.md) · [Multi-tape Lean definitions](../../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8324) · [Clock theorem](../../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8642) · [Rust check](../../../code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs#L1830)
+
+### 1.12 Restricting a finite machine to a closed carrier
+
+Give the smaller machine its own action and readout. If its inclusion
+commutes with every labelled action and preserves readout, induction on the
+word gives the same execution under inclusion. The theorem
+`closedSubcarrier_shrink_behavioralEq_iff` identifies all-word behavioral
+equivalence between retained states before and after restriction.
+
+The recorded Rust lifecycle experiment compared dynamic refinement with
+scratch Hopcroft on 32 steps per size, up to 16,384 states. The benchmark
+checks the same canonical partitions at each step and includes atomic refusal
+when the retained prefix fails transition closure. The operation ratios belong
+to that finite benchmark and its stated counters.
+[Lean restriction theorem](../../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8695) · [Benchmark scope and controls](../../../research/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md) · [Recorded results](../../../research/benchmarks/2026-11-14_hyp_b1_quotient/wave6-report.json)
+
 ## 2. Models of fault-tolerant viability
 
 All quantities in this section are rational unless stated otherwise. The models are simple
