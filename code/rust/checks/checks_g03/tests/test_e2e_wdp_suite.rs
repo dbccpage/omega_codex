@@ -1031,12 +1031,12 @@ fn tier1_f12_perfected_nodes_exact_count() {
 #[test]
 fn tier1_f12_conditional_nodes_exact_enumeration() {
     let listed: BTreeSet<&str> = audit().g("conditionally_perfected_nodes").items().iter().map(text).collect();
-    assert_eq!(listed, BTreeSet::from(["DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191"]));
+    assert_eq!(listed, BTreeSet::from(["DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191", "DER-9132"]));
 }
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(116));
+    assert_eq!(summary("non_perfected_count"), Some(117));
 }
 
 #[test]
@@ -1049,9 +1049,9 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
         .map(|n| text(n.g("id")).to_string())
         .collect();
     // OWE-01..OWE-63 without OWE-11, OWE-110..OWE-120, and the spine rung blocks
-    // OWE-200..OWE-203, OWE-250..OWE-251 and OWE-350.
+    // OWE-200..OWE-204, OWE-250..OWE-251 and OWE-350.
     let expected: BTreeSet<String> =
-        (1..=63).filter(|k| *k != 11).chain(110..=121).chain(200..=203).chain(250..=251).chain([350]).map(|k| format!("OWE-{k:02}")).collect();
+        (1..=63).filter(|k| *k != 11).chain(110..=121).chain(200..=204).chain(250..=251).chain([350]).map(|k| format!("OWE-{k:02}")).collect();
     assert_eq!(expected.len(), 82);
     assert_eq!(owed, expected);
 }
@@ -1508,8 +1508,8 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(admission_edges(), 729);
     assert_eq!(dag().g("edges").items().len(), 1875);
     assert_eq!(summary("perfected_count"), Some(470));
-    assert_eq!(summary("conditionally_perfected_count"), Some(6));
-    assert_eq!(summary("non_perfected_count"), Some(116));
+    assert_eq!(summary("conditionally_perfected_count"), Some(7));
+    assert_eq!(summary("non_perfected_count"), Some(117));
 }
 
 #[test]

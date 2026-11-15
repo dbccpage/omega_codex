@@ -9697,6 +9697,9 @@ For a supplied decidably ordered field and lo&lt;=star&lt;=hi, derivatives on th
 
 - [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
 
+Current registration: [F3 identifier reconciliation and preserved evidence](../dag/derivations/09_information/f3_main_integration/README.md).
+
+
 <a id="owe-204"></a>
 
 ## OWE-204 · LGGR F3: real-host and mean-value existence obligation

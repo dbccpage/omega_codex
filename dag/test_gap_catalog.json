@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 592 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T04:12:32.546108+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 594 Derivation DAG Nodes",
+  "generated_at": "2026-11-15T04:51:43.011240+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 592 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 594 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 592,
+    "total_nodes_audited": 594,
     "perfected_nodes": 470,
-    "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 116,
+    "conditionally_perfected_nodes": 7,
+    "non_perfected_nodes": 117,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2384,
-    "total_missing_integration_tests": 1957,
-    "total_missing_end_to_end_tests": 1927,
-    "total_missing_mutation_tests": 1991,
-    "total_missing_test_items": 8259,
-    "existing_tests_with_sufficient_execution_evidence": 133,
+    "total_missing_unit_tests": 2388,
+    "total_missing_integration_tests": 1961,
+    "total_missing_end_to_end_tests": 1931,
+    "total_missing_mutation_tests": 1995,
+    "total_missing_test_items": 8275,
+    "existing_tests_with_sufficient_execution_evidence": 134,
     "existing_tests_with_insufficient_execution_evidence": 146
   },
   "nodes": {
@@ -25282,8 +25282,8 @@
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -25294,7 +25294,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['real_analysis_host_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -36830,7 +36830,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -36841,7 +36841,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -36891,7 +36891,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -36902,7 +36902,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -37361,28 +37361,42 @@
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 3,
+        "incoming_edge_count": 4,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
+        "soundness_critique": "For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not port the original floating-point curve/grid optimizer. Full F3 import and LGGR deletion eligibility remain false.",
+        "prose_vs_code": "The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation.",
+        "boundaries_and_assumptions": "Decidable ordered field, supplied crossing and explicit derivative/mean-value hypotheses. No real host or arbitrary-curve mean-value existence is inferred."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
+        "Formal limitation: For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit inte...",
+        "Prose vs code gap: The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation....",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] The original clipped floating-point curve and optimizer port remain pending.",
+        "[Adversary 2 - Mechanization] Port the original fractional-power/clipped curve and grid optimizer with their boundary behavior."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] A source-compatible real host and mean-value existence theorem remain open.",
+        "[Adversary 2 - Mechanization] Establish real-host and derivative compatibility."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No empirical curve identification or primitive sign-condition derivation is claimed.",
+        "[Adversary 2 - Mechanization] Derive the mean-value property for the intended curves; the rational quadratic is an example only."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Sixteen targeted variants are checked for the derived node; they do not cover all possible statement changes.",
+        "[Adversary 2 - Mechanization] The targeted controls do not exhaust possible hypothesis changes."
+      ],
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
@@ -37396,8 +37410,7 @@
           "execution_status": "GATED_NO_RECEIPT",
           "sufficient": false
         }
-      ],
-      "adversarial_review": "PENDING"
+      ]
     },
     "DER-383": {
       "id": "DER-383",
@@ -37439,6 +37452,107 @@
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
       "adversarial_review": "PENDING"
+    },
+    "DER-9132": {
+      "id": "DER-9132",
+      "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "CONDITIONALLY_PERFECTED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "title": "LGGR F3: strict reversal with an explicit mean-value premise",
+      "current_coverage": {
+        "lean_theorems_count": 20,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'f3_mean_value_witness_admission']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f3_mean_value_witness_admission']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-204": {
+      "id": "OWE-204",
+      "code": "LGGR-F3-MEAN-VALUE-HOST",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "LGGR F3: real-host and mean-value existence obligation",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.",
+        "prose_vs_code": "The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation.",
+        "boundaries_and_assumptions": "Decidable ordered field, supplied crossing and explicit derivative/mean-value hypotheses. No real host or arbitrary-curve mean-value existence is inferred."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['real_analysis_host_admission']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiabi...",
+        "Prose vs code gap: The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] The original clipped floating-point curve and optimizer port remain pending.",
+        "[Adversary 2 - Mechanization] Port the original fractional-power/clipped curve and grid optimizer with their boundary behavior."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] A source-compatible real host and mean-value existence theorem remain open.",
+        "[Adversary 2 - Mechanization] Establish real-host and derivative compatibility."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] No empirical curve identification or primitive sign-condition derivation is claimed.",
+        "[Adversary 2 - Mechanization] Derive the mean-value property for the intended curves; the rational quadratic is an example only."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Sixteen targeted variants are checked for the derived node; they do not cover all possible statement changes.",
+        "[Adversary 2 - Mechanization] The targeted controls do not exhaust possible hypothesis changes."
+      ],
+      "existing_tests_execution_evidence": []
     }
   }
 }
