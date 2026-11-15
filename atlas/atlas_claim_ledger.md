@@ -64,6 +64,8 @@ The [prior review claim ledger](../dag/derivations/architecture_review/2026-11-1
 
 The [cohort decision replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#exact-cohort-decisions-with-partial-evidence) links the three proposed endpoints to exact grade, guard and cap checks on synthetic evidence.
 
+The [PFP outer Rust tree review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-outer-rust-tree-and-active-consumers) links all 42 retained paths to the pinned Git inventory, the Cargo metadata result, and 17 active-source fixture includes. The derivation evidence includes both task-turn fixture versions.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

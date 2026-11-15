@@ -1,5 +1,9 @@
 # Atlas change log
 
+## PFP outer Rust custody checkpoint
+
+Recorded all 42 retained paths, the missing outer workspace member manifests, and the Rust source bindings for the 16 JSON fixtures. [Review and evidence](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-outer-rust-tree-and-active-consumers)
+
 ## 2026-11-13 · First consolidation
 
 - Source revision `e7aef57f3b25144b4cfecd794fad9956c490c558`.
