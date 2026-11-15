@@ -2,7 +2,7 @@
 dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/** -text -whitespace
 dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json -text -whitespace
 # This is a verbatim conversation source, including Markdown line breaks.
-docs/genesis_discussion.md -text -whitespace
+dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md -text -whitespace
 
 # Keep theorem-source receipt hashes stable across checkouts.
 lean4/*.lean text eol=lf
@@ -32,14 +32,14 @@ dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespac
 /dag/derivations/09_information/f2_dyadic_schedules/** -text
 /dag/derivations/09_information/f2_score_bounds/** -text
 
-docs/*.json -text
-docs/**/*.json -text
+
+
 
 # Keep M1 evidence inputs byte-exact.
 /dag/derivations/06_wdp/clock_comparison/README.md -text
 /dag/derivations/06_wdp/clock_comparison/rust_verification.json -text
-/docs/incidence_identity.md -text
-/docs/rational_lorentz_boost.md -text
+/dag/derivations/09_information/incidence_identity.md -text
+/dag/derivations/09_information/rational_lorentz_boost.md -text
 dag/derivation_dag.json -text
 
 # The existing Lake manifest is committed with CRLF; retain that formatting.
@@ -259,3 +259,10 @@ research/handoffs/2026-11-15_lggr_claude/integration/*.txt -text -whitespace
 
 # Preserve the CRLF bytes bound by the archived energy-slope receipt.
 lean4/WitnessedDifference/EnergySlopeExperiment.lean -text whitespace=cr-at-eol
+
+# Preserve the relocated verification and historical receipt bytes.
+dag/derivations/integration/verification/**/*.json -text
+dag/derivations/architecture_review/2026-11-13/evidence/m1_starting_point_receipt.json -text
+dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md -text
+dag/derivations/08_finite_to_continuum/cf_negative_mass_fixture.json -text
+dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json -text

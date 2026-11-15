@@ -15,7 +15,7 @@ H1, H2a, H2b and H2c are a family of consequences of the existing DER-162 Boolea
 
 These are conditional finite claims. No warning is promoted to a proof of protected distinctions, evaluator correctness, nontrivial interior cuts, deployment reliability, or a completed empirical protocol. No real exponential weighting is introduced. LGGR and its publications remain unchanged; retirement is disabled.
 
-The source-bound replay at 4c424691b33e13a65bf9831438072739858edfa1 passed with one test run and no skips. [The standard receipt](../../../../docs/gated_execution_receipts/test_lggr_detector_recovery.json), [proof output](execution/proof.txt), and [control diagnostics](execution/controls.json) preserve the execution evidence. The existing P3 detector regression additionally matched 657 source rows and nine actual cut variants.
+The source-bound replay at 4c424691b33e13a65bf9831438072739858edfa1 passed with one test run and no skips. [The standard receipt](../../integration/verification/gated_execution_receipts/test_lggr_detector_recovery.json), [proof output](execution/proof.txt), and [control diagnostics](execution/controls.json) preserve the execution evidence. The existing P3 detector regression additionally matched 657 source rows and nine actual cut variants.
 
 [Validation](execution/validation.json): workspace build, required Fisher test compilation, the existing warning regression, 42 DAG/catalog/audit regressions, DAG validation and Atlas validation passed. No full workspace test execution or unrelated product gate is claimed.
 

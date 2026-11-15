@@ -133,7 +133,7 @@ pub fn register(
                     ("receipt_json", J::Null),
                     ("lean_theorems", J::Arr(vec![])),
                     ("rust_checks", strs(&["code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"])),
-                    ("doc_refs", strs(&["docs/research_map.md", &format!("{PAPERS_DIR}/{filename}")])),
+                    ("doc_refs", strs(&["dag/derivations/01_pregenesis/foundation_notes/research_map.md", &format!("{PAPERS_DIR}/{filename}")])),
                 ]),
             ),
         ]));

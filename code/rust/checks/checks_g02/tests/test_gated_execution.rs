@@ -641,7 +641,7 @@ mod repository_audit {
         let node = audit["nodes"].as_array().unwrap().iter().find(|n| n["id"] == json!("DER-330")).unwrap();
         // the receipt records the run of the Python suite this Rust check replaced (schema /1)
         assert_eq!(node["facets"]["mechanization"]["gated_execution_status"], json!("RECORDED_UNDER_PYTHON"));
-        let rec = read_json("docs/gated_execution_receipts/test_exchange_sign_character_mutations.json").unwrap();
+        let rec = read_json("dag/derivations/integration/verification/gated_execution_receipts/test_exchange_sign_character_mutations.json").unwrap();
         assert_eq!(rec["environment"], json!({"OMEGA_TEST_LEAN_MUTATIONS": "1"}));
         assert!(rec["tests_run"].as_i64().unwrap() > 0);
         assert_eq!((&rec["skipped"], &rec["failures"], &rec["errors"]), (&json!(0), &json!(0), &json!(0)));

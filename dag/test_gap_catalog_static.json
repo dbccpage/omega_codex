@@ -111,7 +111,7 @@
       "title": "Scale Divergence between Mathematical Prose and Constructive Formalization",
       "severity": "MEDIUM",
       "affected_files": [
-        "docs/research_map.md",
+        "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
         "dag/README.md",
         "lean4/*"
       ],

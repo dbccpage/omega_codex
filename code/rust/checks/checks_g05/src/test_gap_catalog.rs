@@ -703,7 +703,7 @@ pub fn generate_markdown(catalog: &J) -> Result<String, String> {
          node's own registered checks and asks for its execution is not a missing test; it is listed \
          under the node's existing tests with the execution state the audit reads for that check \
          (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in \
-         `docs/gated_execution_receipts/`).\n"
+         `dag/derivations/integration/verification/gated_execution_receipts/`).\n"
             .into(),
     );
 

@@ -51,15 +51,16 @@ fn refused(mutate: impl FnOnce(&mut J), expect: &str) {
 
 #[test]
 fn canonical_dag_validates() {
+    assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 607);
-    assert_eq!(summary.total_edges, 1949);
-    assert_eq!(summary.requires_admission_edges, 746);
+    assert_eq!(summary.total_nodes, 619);
+    assert_eq!(summary.total_edges, 2001);
+    assert_eq!(summary.requires_admission_edges, 760);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 514), ("IMAGINED", 10), ("OWED", 83)]);
-    assert_eq!(summary.lean_modules_verified, 386);
-    assert_eq!(summary.total_lean_theorems, 10242);
+    assert_eq!(counts, vec![("DERIVED", 526), ("IMAGINED", 10), ("OWED", 83)]);
+    assert_eq!(summary.lean_modules_verified, 398);
+    assert_eq!(summary.total_lean_theorems, 10338);
 }
 
 #[test]
@@ -245,7 +246,7 @@ fn unresolved_admission_identifier_fails_closed() {
 #[test]
 fn derived_node_without_executable_artifacts_fails_closed() {
     refused(
-        |d| node(d, "DER-01").set("artifacts", J::obj(vec![("doc_refs", J::strs(&["docs/research_map.md"]))])),
+        |d| node(d, "DER-01").set("artifacts", J::obj(vec![("doc_refs", J::strs(&["dag/derivations/01_pregenesis/foundation_notes/research_map.md"]))])),
         "DERIVED node DER-01 must bind to",
     );
 }

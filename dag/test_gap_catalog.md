@@ -1,23 +1,23 @@
-# Two-Person Adversarial Test Gap Catalog across 607 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 619 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 607 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 619 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 607 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 619 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 607 | 100.0% |
-| Unconditionally Perfected Nodes | 478 | 78.7% |
+| Total Derivation DAG Nodes Audited | 619 | 100.0% |
+| Unconditionally Perfected Nodes | 490 | 79.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 121 | 19.9% |
-| Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 121 | 19.5% |
+| Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.1% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
 | Total Missing Integration Test Prescriptions | 1967 | N/A |
@@ -27,7 +27,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 155 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 154 | not missing |
 
-Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
+Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
 ## 2. Systemic Vulnerabilities
 
@@ -98,7 +98,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-09: Scale Divergence between Mathematical Prose and Constructive Formalization
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `docs/research_map.md, dag/README.md, lean4/*`
+- **Affected Files**: `dag/derivations/01_pregenesis/foundation_notes/research_map.md, dag/README.md, lean4/*`
 - **Description**: Mathematical prose documents employ terminology from continuous physics, differential geometry, and quantum field theory (e.g., Einstein-Hilbert action, Regge calculus, cosmological horizons, quantum state spaces), whereas formal code implements strictly discrete, finite combinatorial structures (e.g., Bool, Fin 3, single Platonic solids, hardcoded fractions).
 - **Epistemic Impact**: Creates semantic inflation where readers may confuse toy combinatorial models with continuous physical theories.
 - **Remediation**: Align mathematical prose strictly with finite discrete structures and explicitly label all continuum descriptions as non-formalized conjectures.
@@ -4537,7 +4537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 519.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 520.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -8066,7 +8066,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['pg_r_gap_diamond_to_root_admission'].
 
 **Missing Unit Tests**:
@@ -15785,7 +15785,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_CHAPTER (147 Nodes)
+### Layer: 6_WDP_CANONICAL_CHAPTER (155 Nodes)
 
 #### `TFQ-0537` — PGW-WDP-POINTED-APARTNESS: Pointed Relation Independence and Local Apartness
 
@@ -22131,7 +22131,95 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (79 Nodes)
+#### `DER-9200` — GAUSSIAN-RATIONAL-UNIT-WEIGHT-WIDTH: Exact Gaussian-rational width for two normalized weights
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_gaussian_weight_width.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9201` — RELATIVE-PHASE-PAIRING-BOUNDARY: Separate sector readouts and relative quarter turns in a two-coordinate pairing
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_relative_phase_pairing.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9202` — FINITE-SECTOR-CAPACITY-CALIBRATION: Finite sector calibration and the squared repair-cost obstruction
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_sector_capacity.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9203` — RESOLVED-REPAIR-MINIMA-AND-REAL-PAIRING: Real pairing from separate repair minima and collapse through their total
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_resolved_repair_capacity.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9144` — PAIRED-CYCLE-REPAIR-MINIMA-AND-POLARIZATION: Real polarization from paired-cycle repair minima
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_paired_cycle_repair.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9145` — FOUR-RETURN-PARSEVAL-OF-REPAIR-MINIMA: Four-position Parseval identity and the Gaussian pairing from repair minima
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_four_return_repair.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9146` — BINARY-RETURN-CENTRAL-LIFT-CLASSIFICATION: Binary return lifts and the distinct half-turn criterion
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_binary_return_lift.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9147` — FOUR-STEP-RETURN-FROM-TWO-EVEN-ARRIVALS: Exact four-step orbit from a surviving half turn and two even arrivals
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_return_orbit.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (83 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -25684,6 +25772,50 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-9136` — FINITE-RATIONAL-BLOCKS-FOR-SUPPLIED-WEIGHTS: Exact square-mass blocks for supplied finite weights
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_rational_weight_blocks.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9137` — WEIGHTED-CYCLE-REPAIR-MINIMA-TO-RATIONAL-BLOCKS: A shared-root potential realizes cycle repair weights as rational blocks
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_cycle_repair_weight_blocks.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9138` — CHECKED-CYCLE-REPAIR-OVERLAP-COMPATIBILITY: Exact overlap test for joint attainment of weighted cycle repair minima
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_cycle_repair_overlap.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9139` — SIGNED-CYCLE-REPAIR-WEIGHT-BLOCKS: Signed rational repair blocks and a finite mixing comparison
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (10 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -27665,6 +27797,18 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9141` | `ENERGY-SLOPE-PRESENTATION-COMPARISON` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9142` | `RATIONAL-LIST-MULTIPLICITY-NORMALIZATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9143` | `INSCRIPTION-AND-SUPPLIED-FLOOR` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9136` | `FINITE-RATIONAL-BLOCKS-FOR-SUPPLIED-WEIGHTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9137` | `WEIGHTED-CYCLE-REPAIR-MINIMA-TO-RATIONAL-BLOCKS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9138` | `CHECKED-CYCLE-REPAIR-OVERLAP-COMPATIBILITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9139` | `SIGNED-CYCLE-REPAIR-WEIGHT-BLOCKS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9200` | `GAUSSIAN-RATIONAL-UNIT-WEIGHT-WIDTH` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9201` | `RELATIVE-PHASE-PAIRING-BOUNDARY` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9202` | `FINITE-SECTOR-CAPACITY-CALIBRATION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9203` | `RESOLVED-REPAIR-MINIMA-AND-REAL-PAIRING` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9144` | `PAIRED-CYCLE-REPAIR-MINIMA-AND-POLARIZATION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9145` | `FOUR-RETURN-PARSEVAL-OF-REPAIR-MINIMA` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9146` | `BINARY-RETURN-CENTRAL-LIFT-CLASSIFICATION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9147` | `FOUR-STEP-RETURN-FROM-TWO-EVEN-ARRIVALS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

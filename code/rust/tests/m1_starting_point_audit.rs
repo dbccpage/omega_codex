@@ -1170,7 +1170,15 @@ impl<'a> JsonParser<'a> {
 }
 
 fn verify_file_digest(root: &Path, rel_path: &str, expected_hex: &str) -> Outcome<Vec<u8>> {
-    let full = root.join(rel_path);
+    let current_path = match rel_path {
+        "docs/incidence_identity.md" => "dag/derivations/09_information/incidence_identity.md",
+        "docs/rational_lorentz_boost.md" => "dag/derivations/09_information/rational_lorentz_boost.md",
+        "docs/u0_to_clock_starting_point.md" => {
+            "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md"
+        }
+        _ => rel_path,
+    };
+    let full = root.join(current_path);
     let bytes =
         fs::read(&full).map_err(|e| inv_err(format!("Failed reading {}: {e}", full.display())))?;
     let actual = dual_sha256_hex(&bytes)?;
@@ -2365,8 +2373,8 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
     );
 
     let root = repo_root();
-    let doc_rel = "docs/u0_to_clock_starting_point.md";
-    let receipt_rel = "docs/evidence/m1_starting_point_receipt.json";
+    let doc_rel = "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md";
+    let receipt_rel = "dag/derivations/architecture_review/2026-11-13/evidence/m1_starting_point_receipt.json";
     let self_rel = "code/rust/tests/m1_starting_point_audit.rs";
 
     let doc_text = fs::read_to_string(root.join(doc_rel)).unwrap();
@@ -2751,7 +2759,7 @@ fn group_d_live_lean_axiom_and_type_audit_matches_receipt() {
 
     // 2. Load and validate M1 evidence receipt (`D3a` + `D3b` + custody) before running live Lean.
     let receipt_text =
-        fs::read_to_string(root.join("docs/evidence/m1_starting_point_receipt.json")).unwrap();
+        fs::read_to_string(root.join("dag/derivations/architecture_review/2026-11-13/evidence/m1_starting_point_receipt.json")).unwrap();
     let receipt_val = JsonParser::parse_all(&receipt_text).unwrap();
     validate_m1_evidence_receipt(&receipt_val, &root).unwrap();
     let Value::Map(rm) = &receipt_val else {

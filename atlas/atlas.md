@@ -2,7 +2,7 @@
 
 *A story of the cosmos in which every step carries its receipt, and every debt is written where it was incurred.*
 
-This book follows the seven rungs of the [Codex spine](../docs/codex_spine.md), then the work that sits beside them.
+This book follows the seven rungs of the [Codex spine](../dag/derivations/08_spine/codex_spine.md), then the work that sits beside them.
 
 ## Reading the Atlas
 
@@ -1688,6 +1688,10 @@ With a supplied rational Hamiltonian and a five-state fixture, momenta minus one
 
 For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise. [DER-9142]. [Derivation](../dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md).
 
+### Finite repair and return derivations
+
+The finite repair results cover rational weight blocks and the joint attainment of cycle minima [DER-9136, DER-9137, DER-9138, DER-9139]. The supplied weights and repairs also support Gaussian-rational width, sector readouts, and a pairing that the aggregate repair cost can erase [DER-9200, DER-9201, DER-9202, DER-9203]. The paired-cycle and return derivations check polarization, the four-position identity, and the additional premises for an exact four-step orbit [DER-9144, DER-9145, DER-9146, DER-9147].
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2310,6 +2314,18 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9141 · Energy compression and momentum-slope recovery](atlas_claim_ledger.md#der-9141) | DERIVED | Outside models and analysis | Yes |
 | [DER-9142 · Rational list normalization with a nonzero total](atlas_claim_ledger.md#der-9142) | DERIVED | Information | Yes |
 | [DER-9143 · The inscription and the supplied two-ended floor](atlas_claim_ledger.md#der-9143) | DERIVED | Floor | Yes |
+| [DER-9136 · Exact square-mass blocks for supplied finite weights](atlas_claim_ledger.md#der-9136) | DERIVED | Outside models and analysis | Yes |
+| [DER-9137 · A shared-root potential realizes cycle repair weights as rational blocks](atlas_claim_ledger.md#der-9137) | DERIVED | Obstruction geometry | Yes |
+| [DER-9138 · Exact overlap test for joint attainment of weighted cycle repair minima](atlas_claim_ledger.md#der-9138) | DERIVED | Obstruction geometry | Yes |
+| [DER-9139 · Signed rational repair blocks and a finite mixing comparison](atlas_claim_ledger.md#der-9139) | DERIVED | Obstruction geometry | Yes |
+| [DER-9200 · Exact Gaussian-rational width for two normalized weights](atlas_claim_ledger.md#der-9200) | DERIVED | Outside models and analysis | Yes |
+| [DER-9201 · Separate sector readouts and relative quarter turns in a two-coordinate pairing](atlas_claim_ledger.md#der-9201) | DERIVED | Outside models and analysis | Yes |
+| [DER-9202 · Finite sector calibration and the squared repair-cost obstruction](atlas_claim_ledger.md#der-9202) | DERIVED | Outside models and analysis | Yes |
+| [DER-9203 · Real pairing from separate repair minima and collapse through their total](atlas_claim_ledger.md#der-9203) | DERIVED | Outside models and analysis | Yes |
+| [DER-9144 · Real polarization from paired-cycle repair minima](atlas_claim_ledger.md#der-9144) | DERIVED | Outside models and analysis | Yes |
+| [DER-9145 · Four-position Parseval identity and the Gaussian pairing from repair minima](atlas_claim_ledger.md#der-9145) | DERIVED | Outside models and analysis | Yes |
+| [DER-9146 · Binary return lifts and the distinct half-turn criterion](atlas_claim_ledger.md#der-9146) | DERIVED | Outside models and analysis | Yes |
+| [DER-9147 · Exact four-step orbit from a surviving half turn and two even arrivals](atlas_claim_ledger.md#der-9147) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -23,6 +23,6 @@ State labels are opaque. The original monitor accepts reused labels, so its retu
 
 The finite checks support the generic proved statements and the exercised implementation domain; they are not proof of arbitrary operational environments. C02 constructive decoder extraction is a separate claim. Original parser and CLI interfaces are preserved as source references, not declared migrated APIs. [Recovery metadata](recovery.json) retains each full source DAG record. LGGR deletion remains disabled.
 
-The source-bound replay at 4be6a1d1b7c34833af603a294f6d809921205411 passed both tests with no skips. [The standard receipt](../../../../docs/gated_execution_receipts/test_lggr_collision_recovery.json) binds the test and canonical inputs; the test's literal hashes bind the preserved source, adapters and oracle.
+The source-bound replay at 4be6a1d1b7c34833af603a294f6d809921205411 passed both tests with no skips. [The standard receipt](../../integration/verification/gated_execution_receipts/test_lggr_collision_recovery.json) binds the test and canonical inputs; the test's literal hashes bind the preserved source, adapters and oracle.
 
 [Final validation](execution/validation.json): required workspace build and Fisher test compilation, source-bound replay, generated audit/catalog, all 42 focused regressions, DAG and Atlas checks passed. There are no added graph nodes/edges; only DER-153 artifact references change. Full workspace test execution and unrelated product gates are not claimed. This branch is independent of PR #202.

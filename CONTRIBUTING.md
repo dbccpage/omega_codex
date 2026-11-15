@@ -148,11 +148,11 @@ After `lake build`, run the existing census and also `cargo run --offline --mani
 
 ## Deferred torsor comparison proposal
 
-The [research map](docs/research_map.md#proposed-next-slice-for-discussion-not-implementation) retains the deferred comparison: identity-only, one-object C2 operations, reciprocal S2, and a two-position C2 torsor bridge. The follow-up review specifies singleton-action, automorphism/action, displacement, and assumption-comparison targets. These remain proposals for a later three-way discussion; committing or merging this record does not authorize their implementation. The ten-stick and lifted-state investigations remain deferred.
+The [research map](dag/derivations/01_pregenesis/foundation_notes/research_map.md#proposed-next-slice-for-discussion-not-implementation) retains the deferred comparison: identity-only, one-object C2 operations, reciprocal S2, and a two-position C2 torsor bridge. The follow-up review specifies singleton-action, automorphism/action, displacement, and assumption-comparison targets. These remain proposals for a later three-way discussion; committing or merging this record does not authorize their implementation. The ten-stick and lifted-state investigations remain deferred.
 
 ## Approved zero-equivalence slice
 
-The user approved the bounded quotient bridge described in [zero_equivalence.md](docs/zero_equivalence.md). It reconstructs E and its quotient, arbitrary-equivalence descent criteria, named-readout obstructions, the four fixtures, the reverse-bridge limit, relabeling invariance, and the static continuation boundary. It imports only PrimitiveDifference and uses the pinned toolchain. No internal evaluator or later Genesis layer is inferred.
+The user approved the bounded quotient bridge described in [zero_equivalence.md](dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md). It reconstructs E and its quotient, arbitrary-equivalence descent criteria, named-readout obstructions, the four fixtures, the reverse-bridge limit, relabeling invariance, and the static continuation boundary. It imports only PrimitiveDifference and uses the pinned toolchain. No internal evaluator or later Genesis layer is inferred.
 
 The checker has a module-specific axiom policy: only `propext` for the two previous modules, and `propext` plus `Quot.sound` for ZeroEquivalence. It verifies the declared import list and all theorem declarations. The new source-bound receipt is `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`; normal checks do not rewrite it or the earlier receipts.
 
@@ -163,7 +163,7 @@ The next step is the three-way adversarial review of the coarsest-identification
 Requested by the user on 2026-11-09 as one bounded Genesis/PreWitness
 reconciliation with the read-only 19L57G1 `lean4/Derivation` sources at
 `45bb09864f9b52ed5ecf66e977ca81f0ed623de7`. See
-[docs/occurrence_ladder.md](docs/occurrence_ladder.md). It adds
+[dag/derivations/01_pregenesis/occurrence_ladder.md](dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md). It adds
 `lean4/OccurrenceLadder.lean` (imports PrimitiveDifference and
 TorsorAndOperations; axioms within `propext`, `Quot.sound`), its receipt, and a
 statement-mutation test. Run `lake build OccurrenceLadder`,

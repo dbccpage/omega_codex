@@ -56,7 +56,7 @@ Redo the arrow game on a ring with 6 ticks (not a power of 2) and with frequency
 - **Admission:** an assumption taken on purpose, with its price written down.
 
 ## Where this lives
-- [Derivation note](../../../docs/ftc_finite_to_continuum.md)
+- [Derivation note](../../../dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md)
 - [Wave report](../../../research/integration/finite_to_continuum_2026-11-11/REPORT.md)
 - [Owed items](../../../research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md)
 - [Finite cyclic duality](../../../lean4/FiniteToContinuum/FiniteCyclicDuality.lean)

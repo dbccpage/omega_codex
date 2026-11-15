@@ -86,7 +86,7 @@ generic decision-tree model via its repair-correctness equivalence.
   verifies the source binding and theorem axiom inventory for the module.
 - `checks_g09` [`priced_observation_digests` binary](../../../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs)
   uses the [digest implementation](../../../code/rust/checks/checks_g09/src/priced_observation_digests.rs)
-  to recompute the [statement digest table](../../../docs/priced_observation_statement_digests.json)
+  to recompute the [statement digest table](der_340/evidence/priced_observation_statement_digests.json)
   from Lean. The [same-named test target](../../../code/rust/checks/checks_g09/tests/priced_observation_digests.rs)
   verifies the table covers the source declarations.
 - `checks_g09` [`test_priced_observation_mutations`](../../../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs)
@@ -117,7 +117,7 @@ at commit `063b897e8bd41368c808b0ea7af3033c87079144`. The Git blob is
 `16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778`.
 The run binds Codex commit `0f545f28ccdea87e610730303d3cd711d9c8a3c7`.
 The bound [Lean source](../../../lean4/PricedObservation.lean) and
-[statement digest table](../../../docs/priced_observation_statement_digests.json)
+[statement digest table](der_340/evidence/priced_observation_statement_digests.json)
 match their SHA-256 values in the archived record.
 
 The [correspondence producer](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/bin/obl04_correspondence.rs)
