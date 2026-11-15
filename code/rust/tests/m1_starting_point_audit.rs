@@ -5,7 +5,7 @@
 
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
 use std::fs;
-use std::path::{Path, PathBuf};
+use std::path::{Component, Path, PathBuf};
 use std::process::Command;
 use std::sync::atomic::{AtomicU64, Ordering};
 
@@ -464,7 +464,7 @@ fn transitive_closure(pole_count: usize, links: &[(usize, usize)]) -> Vec<Vec<bo
 }
 
 /// Task (3-link deletion): admit a locally distinct filling `fill : Pole(Fin 3) -> A` respecting kept links.
-/// Comparison class: all `2^3 = 8` subsets of `IncidenceIdentity.threeLinks` (`0- = 1-`, `1- = 2-`, `2- = 0+`).
+/// Comparison class: all `2^3 = 8` subsets of `OmegaCodex.IncidenceIdentity.cycleLinks` (`0- = 1-`, `1- = 2-`, `2- = 0+`).
 /// Cost measure: number of deleted links (`0` fails via `0- = 0+`; deleting `1` link suffices for every edge).
 #[test]
 fn group_b_incidence_identity_recurrence_and_three_link_collapse() {
@@ -921,8 +921,9 @@ fn dual_sha256_hex(data: &[u8]) -> Outcome<String> {
     Ok(d_ind)
 }
 
-/// Minimal exact RFC 8259 JSON parser into `omega_codex_kernels::wdp::Value` (integers, bools, nulls,
-/// strings, arrays, objects; refuses floats/malformed syntax with `RefusalCode::InvalidInput`).
+/// Strict exact RFC 8259 JSON parser into `omega_codex_kernels::wdp::Value` (integers, bools, nulls,
+/// strings, arrays, objects; refuses floats, leading-zero integers, duplicate object keys, lone
+/// UTF-16 surrogates, excessive nesting, and malformed syntax with `RefusalCode::InvalidInput`).
 struct JsonParser<'a> {
     bytes: &'a [u8],
     pos: usize,
@@ -934,7 +935,7 @@ impl<'a> JsonParser<'a> {
             bytes: text.as_bytes(),
             pos: 0,
         };
-        let val = p.parse_value()?;
+        let val = p.parse_value(0)?;
         p.skip_ws();
         if p.pos != p.bytes.len() {
             return Err(inv_err("Trailing characters after JSON value"));
@@ -964,12 +965,15 @@ impl<'a> JsonParser<'a> {
         }
     }
 
-    fn parse_value(&mut self) -> Outcome<Value> {
+    fn parse_value(&mut self, depth: usize) -> Outcome<Value> {
+        if depth > 128 {
+            return Err(inv_err("JSON nesting depth exceeded"));
+        }
         self.skip_ws();
         match self.peek().ok_or_else(|| inv_err("Unexpected EOF in JSON"))? {
             b'"' => Ok(Value::Str(self.parse_string()?)),
-            b'{' => self.parse_object(),
-            b'[' => self.parse_array(),
+            b'{' => self.parse_object(depth + 1),
+            b'[' => self.parse_array(depth + 1),
             b't' => self.parse_literal(b"true", Value::Bool(true)),
             b'f' => self.parse_literal(b"false", Value::Bool(false)),
             b'n' => self.parse_literal(b"null", Value::Null),
@@ -995,16 +999,48 @@ impl<'a> JsonParser<'a> {
         if self.peek() == Some(b'-') {
             self.pos += 1;
         }
-        let digits_start = self.pos;
-        while matches!(self.peek(), Some(b'0'..=b'9')) {
-            self.pos += 1;
+        match self.peek() {
+            Some(b'0') => {
+                self.pos += 1;
+                if matches!(self.peek(), Some(b'0'..=b'9')) {
+                    return Err(Refused::new(
+                        RefusalCode::InvalidInput,
+                        "leading zero in JSON integer",
+                    ));
+                }
+            }
+            Some(b'1'..=b'9') => {
+                self.pos += 1;
+                while matches!(self.peek(), Some(b'0'..=b'9')) {
+                    self.pos += 1;
+                }
+            }
+            _ => {
+                return Err(inv_err("Missing digits in JSON integer"));
+            }
         }
-        if self.pos == digits_start || matches!(self.peek(), Some(b'.' | b'e' | b'E')) {
-            return Err(inv_err("Invalid or floating-point JSON number refused"));
+        if matches!(self.peek(), Some(b'.' | b'e' | b'E')) {
+            return Err(inv_err("Floating-point JSON number refused"));
         }
-        let s = std::str::from_utf8(&self.bytes[start..self.pos]).map_err(|_| inv_err("UTF-8"))?;
-        let n: i64 = s.parse().map_err(|_| inv_err("JSON integer overflow"))?;
-        Ok(Value::Int(BigInt::from(n)))
+        let n = BigInt::parse_bytes(&self.bytes[start..self.pos], 10)
+            .ok_or_else(|| inv_err("Invalid JSON integer"))?;
+        Ok(Value::Int(n))
+    }
+
+    fn parse_hex4(&mut self) -> Outcome<u32> {
+        let hex = self
+            .bytes
+            .get(self.pos..self.pos + 4)
+            .ok_or_else(|| inv_err("Short \\u escape"))?;
+        if !hex.iter().all(u8::is_ascii_hexdigit) {
+            return Err(inv_err("Invalid hex digit in \\u escape"));
+        }
+        let hex_str =
+            std::str::from_utf8(hex).map_err(|_| inv_err("Invalid UTF-8 in \\u escape"))?;
+        let cp =
+            u32::from_str_radix(hex_str, 16).map_err(|_| inv_err("Invalid hex in \\u escape"))?;
+        self.pos += 4;
+        Ok(cp)
     }
 
     fn parse_string(&mut self) -> Outcome<String> {
@@ -1028,17 +1064,28 @@ impl<'a> JsonParser<'a> {
                         b'r' => out.push('\r'),
                         b't' => out.push('\t'),
                         b'u' => {
-                            let hex = self
-                                .bytes
-                                .get(self.pos..self.pos + 4)
-                                .ok_or_else(|| inv_err("Short \\u escape"))?;
-                            let hex_str = std::str::from_utf8(hex)
-                                .map_err(|_| inv_err("Invalid UTF-8 in \\u escape"))?;
-                            let cp = u32::from_str_radix(hex_str, 16)
-                                .map_err(|_| inv_err("Invalid hex in \\u escape"))?;
-                            self.pos += 4;
+                            let hi = self.parse_hex4()?;
+                            let scalar = if (0xD800..=0xDBFF).contains(&hi) {
+                                if self.bytes.get(self.pos..self.pos + 2) != Some(b"\\u") {
+                                    return Err(inv_err(
+                                        "Unpaired high UTF-16 surrogate in \\u escape",
+                                    ));
+                                }
+                                self.pos += 2;
+                                let lo = self.parse_hex4()?;
+                                if !(0xDC00..=0xDFFF).contains(&lo) {
+                                    return Err(inv_err(
+                                        "Invalid low UTF-16 surrogate in \\u escape",
+                                    ));
+                                }
+                                0x10000 + ((hi - 0xD800) << 10) + (lo - 0xDC00)
+                            } else if (0xDC00..=0xDFFF).contains(&hi) {
+                                return Err(inv_err("Lone low UTF-16 surrogate in \\u escape"));
+                            } else {
+                                hi
+                            };
                             out.push(
-                                char::from_u32(cp)
+                                char::from_u32(scalar)
                                     .ok_or_else(|| inv_err("Invalid scalar value in \\u escape"))?,
                             );
                         }
@@ -1047,19 +1094,24 @@ impl<'a> JsonParser<'a> {
                 }
                 0x00..=0x1f => return Err(inv_err("Unescaped control char in JSON string")),
                 _ => {
-                    self.pos -= 1;
-                    let rest = std::str::from_utf8(&self.bytes[self.pos..])
+                    let run_start = self.pos - 1;
+                    while self.pos < self.bytes.len() {
+                        let c = self.bytes[self.pos];
+                        if c == b'"' || c == b'\\' || c <= 0x1f {
+                            break;
+                        }
+                        self.pos += 1;
+                    }
+                    let chunk = std::str::from_utf8(&self.bytes[run_start..self.pos])
                         .map_err(|_| inv_err("Invalid UTF-8 in JSON string"))?;
-                    let ch = rest.chars().next().unwrap();
-                    out.push(ch);
-                    self.pos += ch.len_utf8();
+                    out.push_str(chunk);
                 }
             }
         }
         Err(inv_err("Unterminated JSON string"))
     }
 
-    fn parse_array(&mut self) -> Outcome<Value> {
+    fn parse_array(&mut self, depth: usize) -> Outcome<Value> {
         self.expect_byte(b'[')?;
         self.skip_ws();
         if self.peek() == Some(b']') {
@@ -1068,7 +1120,7 @@ impl<'a> JsonParser<'a> {
         }
         let mut items = Vec::new();
         loop {
-            items.push(self.parse_value()?);
+            items.push(self.parse_value(depth)?);
             self.skip_ws();
             match self.peek() {
                 Some(b',') => self.pos += 1,
@@ -1081,7 +1133,7 @@ impl<'a> JsonParser<'a> {
         }
     }
 
-    fn parse_object(&mut self) -> Outcome<Value> {
+    fn parse_object(&mut self, depth: usize) -> Outcome<Value> {
         self.expect_byte(b'{')?;
         self.skip_ws();
         if self.peek() == Some(b'}') {
@@ -1095,8 +1147,14 @@ impl<'a> JsonParser<'a> {
                 return Err(inv_err("Expected string key in JSON object"));
             }
             let key = self.parse_string()?;
+            if map.contains_key(&key) {
+                return Err(Refused::new(
+                    RefusalCode::InvalidInput,
+                    format!("duplicate JSON object key: {key}"),
+                ));
+            }
             self.expect_byte(b':')?;
-            let val = self.parse_value()?;
+            let val = self.parse_value(depth)?;
             map.insert(key, val);
             self.skip_ws();
             match self.peek() {
@@ -1431,15 +1489,64 @@ fn group_c_custody_mutation_and_json_parser_negative_controls() {
         );
     }
 
-    // Malformed JSON and float-literal negative controls.
+    // Valid RFC 8259 edge controls: 0, -0, sibling objects with same inner key, and UTF-16 surrogate pair.
+    let ok_val = JsonParser::parse_all(
+        "{\"z\": 0, \"nz\": -0, \"a\": {\"k\": 1}, \"b\": {\"k\": 2}, \"s\": \"\\uD83D\\uDE00\"}",
+    )
+    .unwrap();
+    let Value::Map(ok_map) = ok_val else {
+        panic!("expected JSON object");
+    };
+    assert_eq!(ok_map.get("z"), Some(&Value::Int(BigInt::from(0))));
+    assert_eq!(ok_map.get("nz"), Some(&Value::Int(BigInt::from(0))));
+    assert_eq!(ok_map.get("s").and_then(Value::as_str), Some("\u{1F600}"));
+
+    // Leading-zero integer negative controls (`D3c`, RFC 8259 §6 `int = zero / ( digit1-9 *DIGIT )`).
+    for bad_leading_zero in [
+        "{\"n\": 00}",
+        "{\"n\": 01}",
+        "{\"n\": -00}",
+        "{\"n\": -01}",
+    ] {
+        let err = JsonParser::parse_all(bad_leading_zero).unwrap_err();
+        assert_eq!(err.code, RefusalCode::InvalidInput, "for {bad_leading_zero}");
+        assert_eq!(err.message, "leading zero in JSON integer");
+    }
+
+    // Duplicate object key negative controls (`D3c`, including Unicode-escaped duplicate key).
+    for bad_dup_key in [
+        "{\"verified\": false, \"verified\": true}",
+        "{\"\\u0076erified\": false, \"verified\": true}",
+        "{\"outer\": {\"k\": 1, \"k\": 2}}",
+    ] {
+        let err = JsonParser::parse_all(bad_dup_key).unwrap_err();
+        assert_eq!(err.code, RefusalCode::InvalidInput, "for {bad_dup_key}");
+        assert!(
+            err.message.starts_with("duplicate JSON object key: "),
+            "unexpected message for {bad_dup_key}: {}",
+            err.message
+        );
+    }
+
+    // Malformed JSON, bare-minus, signed-int, lone-surrogate, and float-literal negative controls.
     for bad_json in [
         "",
         "{",
         "[1,]",
+        "{\"a\": 1,}",
         "\"unterminated",
         "tru",
         "true false",
         "{\"x\": 1.5}",
+        "{\"x\": 0.0}",
+        "{\"x\": 1e2}",
+        "{\"n\": -}",
+        "{\"n\": -.5}",
+        "{\"n\": +1}",
+        "\"\\uD800\"",
+        "\"\\uDC00\"",
+        "\"\\uD800\\u0041\"",
+        "\"\\u+041\"",
     ] {
         assert_eq!(
             JsonParser::parse_all(bad_json).unwrap_err().code,
@@ -1520,6 +1627,9 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
 
     let mut total_theorems = 0usize;
     for (rel, expected_theorems) in chain_receipts {
+        let raw_receipt = fs::read_to_string(root.join(rel)).unwrap();
+        JsonParser::parse_all(&raw_receipt)
+            .unwrap_or_else(|e| panic!("strict RFC 8259 check failed for {rel}: {e}"));
         let parsed = verify_lean_receipt_file(&root.join(rel), &root, false)
             .unwrap_or_else(|e| panic!("receipt failed {rel}: {}", e.message));
         let Json::Object(deps) = parsed.get("dependencies").unwrap() else {
@@ -1668,6 +1778,8 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
 fn group_d_dag_and_atlas_alignment_for_five_target_nodes() {
     let root = repo_root();
     let dag_text = fs::read_to_string(root.join("dag/derivation_dag.json")).unwrap();
+    JsonParser::parse_all(&dag_text)
+        .unwrap_or_else(|e| panic!("strict RFC 8259 check failed for derivation_dag.json: {e}"));
     let dag_json = po_parse_json(&dag_text).unwrap();
     let Some(Json::Array(nodes)) = dag_json.get("nodes") else {
         panic!("missing nodes array in derivation_dag.json");
@@ -1848,9 +1960,392 @@ fn extract_dag_node_refs(text: &str) -> BTreeSet<String> {
     out
 }
 
+const EXPECTED_M1_THEOREMS: [&str; 20] = [
+    "WitnessedDifference.ClockComparison.tick_retained",
+    "WitnessedDifference.ClockComparison.Tick.readout_advances",
+    "WitnessedDifference.ClockComparison.EventMatch.equalized_iff",
+    "WitnessedDifference.ClockComparison.matched_readouts_iff_potential",
+    "WitnessedDifference.ClockComparison.sum_of_potential",
+    "WitnessedDifference.ClockComparison.potential_iff_closed_sums_zero",
+    "WitnessedDifference.ClockComparison.finite_connected_potential_iff",
+    "WitnessedDifference.ClockComparison.nonzero_cycle_obstructs",
+    "WitnessedDifference.ClockComparison.potentials_differ_by_constant",
+    "WitnessedDifference.ClockComparison.origin_shift_of_readouts",
+    "WitnessedDifference.ClockComparison.potential_add_constant",
+    "WitnessedDifference.ClockComparison.sum_shiftOrigin",
+    "WitnessedDifference.ClockComparison.closed_sum_shiftOrigin",
+    "WitnessedDifference.ClockComparison.potential_shiftOrigin",
+    "WitnessedDifference.ClockComparison.exactness_shiftOrigin_iff",
+    "WitnessedDifference.ClockComparison.triangle_cycle_sum",
+    "WitnessedDifference.ClockComparison.each_pair_satisfiable",
+    "WitnessedDifference.ClockComparison.triangle_inconsistent",
+    "WitnessedDifference.RationalLorentzBoost.boost_preserves_interval",
+    "WitnessedDifference.RationalLorentzBoost.three_fifths_boost_preserves_interval",
+];
+
+const EXPECTED_ENVIRONMENT_KEYS: [&str; 7] = [
+    "os",
+    "kernel",
+    "lean_toolchain",
+    "lean_version",
+    "lake_version",
+    "rustc_version",
+    "cargo_version",
+];
+
+const EXPECTED_EXECUTED_CHECK_IDS: [&str; 14] = [
+    "der384_lean_receipt_replay",
+    "der384_rust_port_tests",
+    "pr197_lean_direct_replay",
+    "pr197_rust_tests",
+    "m1_starting_point_audit_ungated",
+    "m1_starting_point_audit_with_live_lean",
+    "verify_genesis_record",
+    "validate_derivation_dag",
+    "test_e2e_wdp_suite",
+    "gated_execution_node_status",
+    "gated_execution_global_check_baseline",
+    "autop_s3_conformance",
+    "atpu_s4_conformance",
+    "atlas_receipts_check",
+];
+
+const REQUIRED_BOUND_FILES: [&str; 12] = [
+    "docs/u0_to_clock_starting_point.md",
+    "code/rust/tests/m1_starting_point_audit.rs",
+    "lean4/WitnessedDifference/ClockComparison.lean",
+    "lean4/WitnessedDifference/RationalLorentzBoost.lean",
+    "code/rust/tests/rational_lorentz_boost.rs",
+    "docs/rational_lorentz_boost.md",
+    "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
+    "dag/derivations/06_wdp/clock_comparison/rust_verification.json",
+    "lean-toolchain",
+    "lakefile.toml",
+    "code/rust/Cargo.toml",
+    "code/rust/Cargo.lock",
+];
+
+const LIVE_CHECK_DECLARATIONS: [&str; 28] = [
+    "@OmegaCodex.IncidenceIdentity.Pole",
+    "@OmegaCodex.IncidenceIdentity.LocallyDistinct",
+    "@OmegaCodex.IncidenceIdentity.Identified",
+    "@OmegaCodex.IncidenceIdentity.respects_generated_identity",
+    "@OmegaCodex.IncidenceIdentity.cycleFrom",
+    "@OmegaCodex.IncidenceIdentity.cycleTo",
+    "@OmegaCodex.IncidenceIdentity.cycleLinks",
+    "@OmegaCodex.IncidenceIdentity.three_links_force_collapse",
+    "@OmegaCodex.IncidenceIdentity.three_links_have_no_completion",
+    "@OmegaCodex.IncidenceIdentity.fillAfterOmitting",
+    "@OmegaCodex.IncidenceIdentity.each_two_links_have_completion",
+    "@WitnessedDifference.Retention",
+    "@WitnessedDifference.Memory",
+    "@WitnessedDifference.Memory.retrieve_store",
+    "@WitnessedDifference.ObserverPacket",
+    "@WitnessedDifference.ClockComparison.ClockPresentation",
+    "@WitnessedDifference.ClockComparison.Tick",
+    "@WitnessedDifference.ClockComparison.EventMatch",
+    "@WitnessedDifference.ClockComparison.EventMatch.offset",
+    "@WitnessedDifference.ClockComparison.Graph",
+    "@WitnessedDifference.ClockComparison.Graph.Walk",
+    "@WitnessedDifference.ClockComparison.Graph.sum",
+    "@WitnessedDifference.ClockComparison.Graph.RootWalks",
+    "@WitnessedDifference.ClockComparison.Graph.Potential",
+    "@WitnessedDifference.ClockComparison.Graph.reverseWalk",
+    "@WitnessedDifference.ClockComparison.Graph.shiftOrigin",
+    "@WitnessedDifference.ClockComparison.triangle",
+    "@WitnessedDifference.ClockComparison.triangleWalk",
+];
+
+/// Split-pair scan for non-existent survey shorthand Lean identifiers so raw source stays
+/// clean under `git grep` while runtime checks catch any re-introduction.
+fn find_nonexistent_lean_shorthand(text: &str) -> Option<String> {
+    for (lhs, rhs) in [
+        ("Generated", "Identity"),
+        ("three", "Links"),
+        ("Position ", "Three"),
+        ("Memory", "Law"),
+    ] {
+        let needle = format!("{lhs}{rhs}");
+        if text.contains(&needle) {
+            return Some(needle);
+        }
+    }
+    None
+}
+
+fn is_safe_repo_rel_path(rel: &str) -> bool {
+    !rel.is_empty()
+        && Path::new(rel)
+            .components()
+            .all(|c| matches!(c, Component::Normal(_)))
+}
+
+/// Full ungated & gated structural, axiom (`D3a`), environment/check (`D3b`), and SHA-256
+/// custody validator for `docs/evidence/m1_starting_point_receipt.json`.
+fn validate_m1_evidence_receipt(receipt: &Value, repo: &Path) -> Outcome<()> {
+    let Value::Map(rm) = receipt else {
+        return Err(inv_err("M1 receipt root must be a JSON object"));
+    };
+    if rm.get("schema").and_then(Value::as_str) != Some("omega_codex.m1_starting_point_receipt/1") {
+        return Err(cert_err("Unexpected or missing M1 receipt schema"));
+    }
+    if rm.get("verified").and_then(Value::as_bool) != Some(true) {
+        return Err(cert_err("M1 receipt not marked verified: true"));
+    }
+    if rm.get("authority_effect").and_then(Value::as_str) != Some("None") {
+        return Err(Refused::new(
+            RefusalCode::ScopeViolation,
+            "M1 receipt authority_effect must be 'None'",
+        ));
+    }
+    if rm.get("base_commit").and_then(Value::as_str)
+        != Some("9a6199e628c06f77fca7aa9ed64929b2484f94d7")
+    {
+        return Err(cert_err("Unexpected or missing base_commit in M1 receipt"));
+    }
+    for str_field in ["milestone", "branch", "recorded_at", "scope"] {
+        if !rm
+            .get(str_field)
+            .and_then(Value::as_str)
+            .is_some_and(|s| !s.trim().is_empty())
+        {
+            return Err(cert_err(format!("Missing or empty '{str_field}' in M1 receipt")));
+        }
+    }
+
+    // 1. Validate `environment` (`D3b`).
+    let Some(Value::Map(env_map)) = rm.get("environment") else {
+        return Err(cert_err("Missing or non-object 'environment' in M1 receipt"));
+    };
+    for key in EXPECTED_ENVIRONMENT_KEYS {
+        if !env_map
+            .get(key)
+            .and_then(Value::as_str)
+            .is_some_and(|s| !s.trim().is_empty())
+        {
+            return Err(cert_err(format!(
+                "Missing or empty environment.{key} in M1 receipt"
+            )));
+        }
+    }
+    let pinned_toolchain = fs::read_to_string(repo.join("lean-toolchain"))
+        .map_err(|e| inv_err(format!("Failed reading lean-toolchain: {e}")))?;
+    let pinned_toolchain = pinned_toolchain.trim();
+    if pinned_toolchain != "leanprover/lean4:v4.33.0" {
+        return Err(cert_err(format!(
+            "Unexpected repo lean-toolchain '{pinned_toolchain}'"
+        )));
+    }
+    if env_map.get("lean_toolchain").and_then(Value::as_str) != Some(pinned_toolchain) {
+        return Err(cert_err(
+            "environment.lean_toolchain must equal 'leanprover/lean4:v4.33.0'",
+        ));
+    }
+    if !env_map
+        .get("lean_version")
+        .and_then(Value::as_str)
+        .is_some_and(|s| s.contains("4.33.0"))
+    {
+        return Err(cert_err("environment.lean_version must contain '4.33.0'"));
+    }
+
+    // 2. Validate `pr197_audit`.
+    let Some(Value::Map(pr197)) = rm.get("pr197_audit") else {
+        return Err(cert_err("Missing or non-object 'pr197_audit' in M1 receipt"));
+    };
+    if pr197.get("number") != Some(&Value::Int(BigInt::from(197)))
+        || pr197.get("state").and_then(Value::as_str) != Some("MERGED")
+        || pr197.get("head_commit").and_then(Value::as_str)
+            != Some("77f58231f430068a7d3674ed1e7051a71e8b7aef")
+        || pr197.get("merge_commit").and_then(Value::as_str)
+            != Some("75febc8e5a9997f1c16413f587fcf29f426e295d")
+        || !pr197
+            .get("merged_at")
+            .and_then(Value::as_str)
+            .is_some_and(|s| !s.trim().is_empty())
+        || pr197.get("reviews_total") != Some(&Value::Int(BigInt::from(0)))
+        || pr197.get("comments_total") != Some(&Value::Int(BigInt::from(0)))
+        || pr197.get("review_threads_total") != Some(&Value::Int(BigInt::from(0)))
+    {
+        return Err(cert_err("Invalid or mismatched 'pr197_audit' fields in M1 receipt"));
+    }
+
+    // 3. Validate `live_lean_axiom_census` (`D3a`).
+    let Some(Value::Map(census)) = rm.get("live_lean_axiom_census") else {
+        return Err(cert_err(
+            "Missing or non-object 'live_lean_axiom_census' in M1 receipt",
+        ));
+    };
+    for (thm, ax_val) in census {
+        let Value::List(axs) = ax_val else {
+            return Err(cert_err(format!(
+                "Axiom list for '{thm}' must be a JSON array"
+            )));
+        };
+        let mut ax_set = BTreeSet::new();
+        for ax in axs {
+            let Some(s) = ax.as_str() else {
+                return Err(cert_err(format!("Axiom entry on '{thm}' must be a string")));
+            };
+            if FORBIDDEN_AXIOMS.contains(&s) || (s != "propext" && s != "Quot.sound") {
+                return Err(Refused::new(
+                    RefusalCode::ScopeViolation,
+                    format!("Disallowed axiom '{s}' on theorem '{thm}'"),
+                ));
+            }
+            if !ax_set.insert(s) {
+                return Err(cert_err(format!("Duplicate axiom '{s}' on theorem '{thm}'")));
+            }
+        }
+        if ax_set.len() != 2 {
+            return Err(cert_err(format!(
+                "Expected [propext, Quot.sound] on theorem '{thm}', got {ax_set:?}"
+            )));
+        }
+    }
+    if census.len() != EXPECTED_M1_THEOREMS.len() {
+        return Err(cert_err(format!(
+            "live_lean_axiom_census must contain {} entries, got {}",
+            EXPECTED_M1_THEOREMS.len(),
+            census.len()
+        )));
+    }
+    for expected_thm in EXPECTED_M1_THEOREMS {
+        if !census.contains_key(expected_thm) {
+            return Err(cert_err(format!(
+                "Missing theorem '{expected_thm}' in live_lean_axiom_census"
+            )));
+        }
+    }
+
+    // 4. Validate `executed_checks` (`D3b`).
+    let Some(Value::List(checks)) = rm.get("executed_checks") else {
+        return Err(cert_err("Missing or non-array 'executed_checks' in M1 receipt"));
+    };
+    if checks.len() != EXPECTED_EXECUTED_CHECK_IDS.len() {
+        return Err(cert_err(format!(
+            "executed_checks must contain {} entries, got {}",
+            EXPECTED_EXECUTED_CHECK_IDS.len(),
+            checks.len()
+        )));
+    }
+    let mut seen_check_ids = BTreeSet::new();
+    for entry in checks {
+        let Value::Map(cm) = entry else {
+            return Err(cert_err("Each executed_checks entry must be a JSON object"));
+        };
+        let Some(id) = cm
+            .get("id")
+            .and_then(Value::as_str)
+            .filter(|s| !s.trim().is_empty())
+        else {
+            return Err(cert_err("Missing or empty executed_checks[].id"));
+        };
+        if !EXPECTED_EXECUTED_CHECK_IDS.contains(&id) {
+            return Err(cert_err(format!("Unexpected check id '{id}' in executed_checks")));
+        }
+        if !seen_check_ids.insert(id.to_owned()) {
+            return Err(cert_err(format!("Duplicate check id '{id}' in executed_checks")));
+        }
+        if !cm
+            .get("command")
+            .and_then(Value::as_str)
+            .is_some_and(|s| !s.trim().is_empty())
+        {
+            return Err(cert_err(format!("Missing or empty command for check '{id}'")));
+        }
+        let Some(exit_status) = cm.get("exit_status").and_then(Value::as_int) else {
+            return Err(cert_err(format!("Missing integer exit_status for check '{id}'")));
+        };
+        let Some(passed) = cm.get("passed").and_then(Value::as_int) else {
+            return Err(cert_err(format!("Missing integer passed count for check '{id}'")));
+        };
+        let Some(failed) = cm.get("failed").and_then(Value::as_int) else {
+            return Err(cert_err(format!("Missing integer failed count for check '{id}'")));
+        };
+        if passed.is_negative() {
+            return Err(cert_err(format!(
+                "Negative passed count {passed} for check '{id}'"
+            )));
+        }
+        if id == "gated_execution_global_check_baseline" {
+            if *exit_status != BigInt::from(1)
+                || *failed != BigInt::from(2)
+                || *passed != BigInt::from(0)
+                || !cm
+                    .get("note")
+                    .and_then(Value::as_str)
+                    .is_some_and(|s| !s.trim().is_empty())
+            {
+                return Err(cert_err(format!(
+                    "Unexpected baseline status for '{id}': exit={exit_status}, passed={passed}, failed={failed}"
+                )));
+            }
+        } else {
+            if *exit_status != BigInt::from(0) || *failed != BigInt::from(0) {
+                return Err(cert_err(format!(
+                    "Check '{id}' failed: exit={exit_status}, failed={failed}"
+                )));
+            }
+            if id == "gated_execution_node_status" {
+                if *passed != BigInt::from(0) {
+                    return Err(cert_err(format!(
+                        "Expected passed == 0 for '{id}', got {passed}"
+                    )));
+                }
+            } else if !passed.is_positive() {
+                return Err(cert_err(format!(
+                    "Expected positive passed count for '{id}', got {passed}"
+                )));
+            }
+        }
+    }
+
+    // 5. Validate `bound_sha256` custody map.
+    let Some(Value::Map(bound_map)) = rm.get("bound_sha256") else {
+        return Err(cert_err("Missing or non-object 'bound_sha256' in M1 receipt"));
+    };
+    if bound_map.len() < 58 {
+        return Err(cert_err(format!(
+            "expected >= 58 bound files in bound_sha256, got {}",
+            bound_map.len()
+        )));
+    }
+    for req in REQUIRED_BOUND_FILES {
+        if !bound_map.contains_key(req) {
+            return Err(cert_err(format!(
+                "Missing required bound file '{req}' in bound_sha256"
+            )));
+        }
+    }
+    for (rel, sha_val) in bound_map {
+        if !is_safe_repo_rel_path(rel) {
+            return Err(Refused::new(
+                RefusalCode::ScopeViolation,
+                format!("Unsafe relative path in bound_sha256: {rel}"),
+            ));
+        }
+        let Some(expected_sha) = sha_val.as_str() else {
+            return Err(cert_err(format!("Non-string SHA-256 for '{rel}'")));
+        };
+        if expected_sha.len() != 64
+            || !expected_sha
+                .bytes()
+                .all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f'))
+        {
+            return Err(cert_err(format!("Malformed SHA-256 hex digest for '{rel}'")));
+        }
+        let bytes = verify_file_digest(repo, rel, expected_sha)?;
+        if bytes.is_empty() {
+            return Err(cert_err(format!("Bound file '{rel}' must be non-empty")));
+        }
+    }
+    Ok(())
+}
+
 #[test]
 fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
-    // Self-check on the claim-hygiene scanner (negative controls).
+    // Self-check on the claim-hygiene and non-existent-Lean-shorthand scanners (negative controls).
     for sample in [
         "This theorem proves the bound.",
         "It is IMPOSSIBLE to glue.",
@@ -1863,18 +2358,26 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         );
     }
     assert!(find_forbidden_hygiene_phrase("Proof receipt establishes the finite bound.").is_none());
+    let sample_bad_ident = format!("See IncidenceIdentity.{}{}", "three", "Links");
+    assert!(find_nonexistent_lean_shorthand(&sample_bad_ident).is_some());
+    assert!(
+        find_nonexistent_lean_shorthand("See OmegaCodex.IncidenceIdentity.cycleLinks").is_none()
+    );
 
     let root = repo_root();
     let doc_rel = "docs/u0_to_clock_starting_point.md";
     let receipt_rel = "docs/evidence/m1_starting_point_receipt.json";
+    let self_rel = "code/rust/tests/m1_starting_point_audit.rs";
 
     let doc_text = fs::read_to_string(root.join(doc_rel)).unwrap();
     let receipt_text = fs::read_to_string(root.join(receipt_rel)).unwrap();
+    let self_text = fs::read_to_string(root.join(self_rel)).unwrap();
     assert!(!doc_text.contains('\r'), "{doc_rel} must use LF line endings");
     assert!(
         !receipt_text.contains('\r'),
         "{receipt_rel} must use LF line endings"
     );
+    assert!(!self_text.contains('\r'), "{self_rel} must use LF line endings");
 
     assert_eq!(
         find_forbidden_hygiene_phrase(&doc_text),
@@ -1886,6 +2389,89 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         None,
         "{receipt_rel} contains forbidden claim-hygiene phrase"
     );
+    assert_eq!(
+        find_nonexistent_lean_shorthand(&doc_text),
+        None,
+        "{doc_rel} cites non-existent survey-shorthand Lean identifier"
+    );
+    assert_eq!(
+        find_nonexistent_lean_shorthand(&self_text),
+        None,
+        "{self_rel} cites non-existent survey-shorthand Lean identifier"
+    );
+
+    // Cross-check cited Lean declarations against live `.lean` sources on disk.
+    let inc_src = fs::read_to_string(root.join("lean4/IncidenceIdentity.lean")).unwrap();
+    for (src_decl, doc_sym) in [
+        ("inductive Identified", "Identified"),
+        ("def cycleLinks", "cycleLinks"),
+    ] {
+        assert!(inc_src.contains(src_decl), "IncidenceIdentity.lean missing '{src_decl}'");
+        assert!(doc_text.contains(doc_sym), "{doc_rel} must cite '{doc_sym}'");
+    }
+    let obs_src = fs::read_to_string(root.join("lean4/WitnessedDifference/Observer.lean")).unwrap();
+    for (src_decl, doc_sym) in [
+        ("structure Memory", "Memory"),
+        ("retrieve_store :", "retrieve_store"),
+    ] {
+        assert!(obs_src.contains(src_decl), "Observer.lean missing '{src_decl}'");
+        assert!(doc_text.contains(doc_sym), "{doc_rel} must cite '{doc_sym}'");
+    }
+    let cc_src =
+        fs::read_to_string(root.join("lean4/WitnessedDifference/ClockComparison.lean")).unwrap();
+    let rlb_src = fs::read_to_string(
+        root.join("lean4/WitnessedDifference/RationalLorentzBoost.lean"),
+    )
+    .unwrap();
+    for cc_decl in [
+        "structure ClockPresentation",
+        "structure Tick",
+        "structure EventMatch",
+        "def EventMatch.offset",
+        "structure Graph",
+        "abbrev Graph.Walk",
+        "def Graph.sum",
+        "abbrev Graph.RootWalks",
+        "def Graph.Potential",
+        "def Graph.reverseWalk",
+        "def Graph.shiftOrigin",
+        "def triangle",
+        "def triangleWalk",
+    ] {
+        assert!(cc_src.contains(cc_decl), "ClockComparison.lean missing '{cc_decl}'");
+        assert!(doc_text.contains(cc_decl), "{doc_rel} missing '{cc_decl}'");
+    }
+    for rlb_decl in [
+        "def squaredInterval",
+        "def boost",
+        "def threeFifthsBoost",
+    ] {
+        assert!(rlb_src.contains(rlb_decl), "RationalLorentzBoost.lean missing '{rlb_decl}'");
+        assert!(doc_text.contains(rlb_decl), "{doc_rel} missing '{rlb_decl}'");
+    }
+    for full_thm in EXPECTED_M1_THEOREMS {
+        if let Some(short) = full_thm.strip_prefix("WitnessedDifference.ClockComparison.") {
+            assert!(
+                cc_src.contains(&format!("theorem {short}")),
+                "ClockComparison.lean missing 'theorem {short}'"
+            );
+            assert!(
+                doc_text.contains(short),
+                "{doc_rel} missing exported ClockComparison theorem '{short}'"
+            );
+        } else if let Some(short) =
+            full_thm.strip_prefix("WitnessedDifference.RationalLorentzBoost.")
+        {
+            assert!(
+                rlb_src.contains(&format!("theorem {short}")),
+                "RationalLorentzBoost.lean missing 'theorem {short}'"
+            );
+            assert!(
+                doc_text.contains(short),
+                "{doc_rel} missing exported RationalLorentzBoost theorem '{short}'"
+            );
+        }
+    }
 
     // Check required AGENTS.md categories and lower-bound components in the M1 note.
     let doc_lower = doc_text.to_ascii_lowercase();
@@ -1925,61 +2511,218 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         );
     }
 
-    // Parse and verify `docs/evidence/m1_starting_point_receipt.json` and every bound file SHA-256.
+    // Parse and fully validate `docs/evidence/m1_starting_point_receipt.json` (`D3a` + `D3b` + custody).
     let receipt_val = JsonParser::parse_all(&receipt_text).unwrap();
-    let Value::Map(rm) = &receipt_val else {
-        panic!("expected receipt object");
-    };
-    assert_eq!(
-        rm.get("schema").and_then(Value::as_str),
-        Some("omega_codex.m1_starting_point_receipt/1")
-    );
-    assert_eq!(rm.get("verified").and_then(Value::as_bool), Some(true));
-    assert_eq!(
-        rm.get("authority_effect").and_then(Value::as_str),
-        Some("None")
-    );
-    assert_eq!(
-        rm.get("base_commit").and_then(Value::as_str),
-        Some("9a6199e628c06f77fca7aa9ed64929b2484f94d7")
-    );
+    validate_m1_evidence_receipt(&receipt_val, &root).unwrap();
 
-    let Value::Map(pr197) = rm.get("pr197_audit").unwrap() else {
-        panic!("expected pr197_audit object");
-    };
-    assert_eq!(pr197.get("state").and_then(Value::as_str), Some("MERGED"));
-    assert_eq!(
-        pr197.get("head_commit").and_then(Value::as_str),
-        Some("77f58231f430068a7d3674ed1e7051a71e8b7aef")
-    );
-    assert_eq!(
-        pr197.get("merge_commit").and_then(Value::as_str),
-        Some("75febc8e5a9997f1c16413f587fcf29f426e295d")
-    );
-    assert_eq!(
-        pr197.get("review_threads_total"),
-        Some(&Value::Int(BigInt::from(0)))
-    );
+    // ------------------------------------------------------------------------
+    // In-memory negative-control mutations on cloned `Value` (`D3a` & `D3b`)
+    // ------------------------------------------------------------------------
 
-    let Value::Map(bound_map) = rm.get("bound_sha256").unwrap() else {
-        panic!("expected bound_sha256 object");
-    };
-    assert!(
-        bound_map.len() >= 55,
-        "expected >= 55 bound files, got {}",
-        bound_map.len()
-    );
-    assert!(bound_map.contains_key(doc_rel));
-    assert!(bound_map.contains_key("code/rust/tests/m1_starting_point_audit.rs"));
+    // D3a-1: Missing `live_lean_axiom_census` -> CertificateMismatch.
+    {
+        let mut bad = receipt_val.clone();
+        if let Value::Map(m) = &mut bad {
+            m.remove("live_lean_axiom_census");
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&bad, &root).unwrap_err().code,
+            RefusalCode::CertificateMismatch
+        );
+    }
 
-    for (rel, sha_val) in bound_map {
-        let expected_sha = sha_val.as_str().unwrap();
-        let bytes = verify_file_digest(&root, rel, expected_sha).unwrap();
-        assert!(!bytes.is_empty(), "{rel} must be non-empty");
+    // D3a-2: Wrong theorem count (19 and 21) -> CertificateMismatch.
+    {
+        let mut bad_19 = receipt_val.clone();
+        if let Value::Map(m) = &mut bad_19 {
+            if let Some(Value::Map(c)) = m.get_mut("live_lean_axiom_census") {
+                c.remove("WitnessedDifference.ClockComparison.triangle_inconsistent");
+            }
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&bad_19, &root).unwrap_err().code,
+            RefusalCode::CertificateMismatch
+        );
+
+        let mut bad_21 = receipt_val.clone();
+        if let Value::Map(m) = &mut bad_21 {
+            if let Some(Value::Map(c)) = m.get_mut("live_lean_axiom_census") {
+                c.insert(
+                    "WitnessedDifference.ClockComparison.extra_thm".to_owned(),
+                    Value::List(vec![Value::from("propext"), Value::from("Quot.sound")]),
+                );
+            }
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&bad_21, &root).unwrap_err().code,
+            RefusalCode::CertificateMismatch
+        );
+    }
+
+    // D3a-3: Missing required ClockComparison or RationalLorentzBoost theorem key (count still 20) -> CertificateMismatch.
+    for (removed, bogus) in [
+        (
+            "WitnessedDifference.ClockComparison.tick_retained",
+            "WitnessedDifference.ClockComparison.bogus_cc",
+        ),
+        (
+            "WitnessedDifference.RationalLorentzBoost.three_fifths_boost_preserves_interval",
+            "WitnessedDifference.RationalLorentzBoost.bogus_rlb",
+        ),
+    ] {
+        let mut bad = receipt_val.clone();
+        if let Value::Map(m) = &mut bad {
+            if let Some(Value::Map(c)) = m.get_mut("live_lean_axiom_census") {
+                c.remove(removed);
+                c.insert(
+                    bogus.to_owned(),
+                    Value::List(vec![Value::from("propext"), Value::from("Quot.sound")]),
+                );
+            }
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&bad, &root).unwrap_err().code,
+            RefusalCode::CertificateMismatch
+        );
+    }
+
+    // D3a-4: Disallowed / forbidden axioms (`Classical.choice`, `sorryAx`, custom axiom) -> ScopeViolation.
+    for disallowed in ["Classical.choice", "sorryAx", "Lean.ofReduceBool"] {
+        let mut bad = receipt_val.clone();
+        if let Value::Map(m) = &mut bad {
+            if let Some(Value::Map(c)) = m.get_mut("live_lean_axiom_census") {
+                if let Some(Value::List(axs)) =
+                    c.get_mut("WitnessedDifference.RationalLorentzBoost.boost_preserves_interval")
+                {
+                    axs.push(Value::from(disallowed));
+                }
+            }
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&bad, &root).unwrap_err().code,
+            RefusalCode::ScopeViolation,
+            "disallowed axiom '{disallowed}' must be refused with ScopeViolation"
+        );
+    }
+
+    // D3b-1: Missing `environment`, missing/empty required keys, wrong `lean_toolchain`, wrong `lean_version`.
+    {
+        let mut no_env = receipt_val.clone();
+        if let Value::Map(m) = &mut no_env {
+            m.remove("environment");
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&no_env, &root).unwrap_err().code,
+            RefusalCode::CertificateMismatch
+        );
+
+        for env_key in EXPECTED_ENVIRONMENT_KEYS {
+            let mut missing_k = receipt_val.clone();
+            if let Value::Map(m) = &mut missing_k {
+                if let Some(Value::Map(em)) = m.get_mut("environment") {
+                    em.remove(env_key);
+                }
+            }
+            assert_eq!(
+                validate_m1_evidence_receipt(&missing_k, &root)
+                    .unwrap_err()
+                    .code,
+                RefusalCode::CertificateMismatch
+            );
+
+            let mut empty_k = receipt_val.clone();
+            if let Value::Map(m) = &mut empty_k {
+                if let Some(Value::Map(em)) = m.get_mut("environment") {
+                    em.insert(env_key.to_owned(), Value::from("   "));
+                }
+            }
+            assert_eq!(
+                validate_m1_evidence_receipt(&empty_k, &root)
+                    .unwrap_err()
+                    .code,
+                RefusalCode::CertificateMismatch
+            );
+        }
+
+        for (env_key, bad_val) in [
+            ("lean_toolchain", "leanprover/lean4:v4.32.0"),
+            ("lean_version", "Lean (version 4.32.0, Release)"),
+        ] {
+            let mut bad = receipt_val.clone();
+            if let Value::Map(m) = &mut bad {
+                if let Some(Value::Map(em)) = m.get_mut("environment") {
+                    em.insert(env_key.to_owned(), Value::from(bad_val));
+                }
+            }
+            assert_eq!(
+                validate_m1_evidence_receipt(&bad, &root).unwrap_err().code,
+                RefusalCode::CertificateMismatch
+            );
+        }
+    }
+
+    // D3b-2: `executed_checks` wrong count, non-zero `exit_status`/`failed`, negative `passed`, and tampered baseline.
+    {
+        let mut short_checks = receipt_val.clone();
+        if let Value::Map(m) = &mut short_checks {
+            if let Some(Value::List(cs)) = m.get_mut("executed_checks") {
+                cs.pop();
+            }
+        }
+        assert_eq!(
+            validate_m1_evidence_receipt(&short_checks, &root)
+                .unwrap_err()
+                .code,
+            RefusalCode::CertificateMismatch
+        );
+
+        for (field, bad_int) in [("exit_status", 1i64), ("failed", 99), ("passed", -1)] {
+            let mut bad = receipt_val.clone();
+            if let Value::Map(m) = &mut bad {
+                if let Some(Value::List(cs)) = m.get_mut("executed_checks") {
+                    if let Value::Map(c0) = &mut cs[0] {
+                        c0.insert(field.to_owned(), Value::from(bad_int));
+                    }
+                }
+            }
+            assert_eq!(
+                validate_m1_evidence_receipt(&bad, &root).unwrap_err().code,
+                RefusalCode::CertificateMismatch,
+                "tampered executed_checks[0].{field}={bad_int} must be refused"
+            );
+        }
+
+        for (field, bad_int) in [("exit_status", 0i64), ("failed", 3), ("passed", -1)] {
+            let mut bad = receipt_val.clone();
+            if let Value::Map(m) = &mut bad {
+                if let Some(Value::List(cs)) = m.get_mut("executed_checks") {
+                    for entry in cs {
+                        if let Value::Map(cm) = entry {
+                            if cm.get("id").and_then(Value::as_str)
+                                == Some("gated_execution_global_check_baseline")
+                            {
+                                cm.insert(field.to_owned(), Value::from(bad_int));
+                            }
+                        }
+                    }
+                }
+            }
+            assert_eq!(
+                validate_m1_evidence_receipt(&bad, &root).unwrap_err().code,
+                RefusalCode::CertificateMismatch,
+                "tampered baseline {field}={bad_int} must be refused"
+            );
+        }
     }
 
     // 1-byte mutation negative control on the M1 note and this test file.
-    for target in [doc_rel, "code/rust/tests/m1_starting_point_audit.rs"] {
+    let Value::Map(rm) = &receipt_val else {
+        panic!("expected receipt object");
+    };
+    let Value::Map(bound_map) = rm.get("bound_sha256").unwrap() else {
+        panic!("expected bound_sha256 object");
+    };
+    for target in [doc_rel, self_rel] {
         let expected = bound_map[target].as_str().unwrap();
         let mut bytes = fs::read(root.join(target)).unwrap();
         let mid = bytes.len() / 2;
@@ -2006,26 +2749,35 @@ fn group_d_live_lean_axiom_and_type_audit_matches_receipt() {
             .unwrap_or_else(|e| panic!("compiled .olean check failed for {rel}: {}", e.message));
     }
 
-    // 2. Load expected 20 theorems (18 ClockComparison + 2 RationalLorentzBoost) from M1 evidence receipt.
+    // 2. Load and validate M1 evidence receipt (`D3a` + `D3b` + custody) before running live Lean.
     let receipt_text =
         fs::read_to_string(root.join("docs/evidence/m1_starting_point_receipt.json")).unwrap();
-    let Value::Map(rm) = JsonParser::parse_all(&receipt_text).unwrap() else {
+    let receipt_val = JsonParser::parse_all(&receipt_text).unwrap();
+    validate_m1_evidence_receipt(&receipt_val, &root).unwrap();
+    let Value::Map(rm) = &receipt_val else {
         panic!("expected map");
     };
     let Value::Map(expected_axioms) = rm.get("live_lean_axiom_census").unwrap() else {
         panic!("expected live_lean_axiom_census");
     };
-    assert_eq!(expected_axioms.len(), 20);
+    assert_eq!(expected_axioms.len(), EXPECTED_M1_THEOREMS.len());
 
-    // 3. Emit temporary Lean driver outside the repository for ClockComparison (18 theorems)
-    //    and invoke standalone `lake env lean` directly on RationalLorentzBoost.lean (2 theorems).
+    // 3. Emit temporary Lean driver outside the repository checking all 28 exported structures/defs
+    //    across `IncidenceIdentity`, `Observer`, and `ClockComparison` + `#print axioms` on all 18
+    //    `ClockComparison` theorems, and invoke `lake env lean` directly on `RationalLorentzBoost.lean`.
     let seq = TEMP_COUNTER.fetch_add(1, Ordering::SeqCst);
     let tmp_lean = std::env::temp_dir().join(format!(
         "omega_m1_live_audit_{}_{}.lean",
         std::process::id(),
         seq
     ));
-    let mut driver = String::from("import WitnessedDifference.ClockComparison\n\n");
+    let mut driver = String::from(
+        "import IncidenceIdentity\nimport WitnessedDifference.Observer\nimport WitnessedDifference.ClockComparison\n\n",
+    );
+    for decl in LIVE_CHECK_DECLARATIONS {
+        driver.push_str(&format!("#check {decl}\n"));
+    }
+    driver.push('\n');
     for thm in expected_axioms.keys() {
         if thm.starts_with("WitnessedDifference.ClockComparison.") {
             driver.push_str(&format!("#print axioms {thm}\n"));
@@ -2042,7 +2794,7 @@ fn group_d_live_lean_axiom_and_type_audit_matches_receipt() {
     let out_cc = out_cc.expect("failed to execute `lake env lean` for ClockComparison");
     assert!(
         out_cc.status.success(),
-        "ClockComparison `lake env lean` failed ({:?}):\n{}\n{}",
+        "ClockComparison/IncidenceIdentity/Observer `lake env lean` failed ({:?}):\n{}\n{}",
         out_cc.status.code(),
         String::from_utf8_lossy(&out_cc.stdout),
         String::from_utf8_lossy(&out_cc.stderr)
