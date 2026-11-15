@@ -1,0 +1,62 @@
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:110:30: error: Function expected at
+  h c hc
+but this term has type
+  (!roots c.snd c.fst.fst == roots c.snd c.fst.snd) = true
+
+Note: Expected a function because this term is being applied to the argument
+  ((roots_eq_iff_connected _ _ _).mpr hconn)
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:111:17: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case mpr
+es : List (Nat × Nat)
+h : ∀ (c : (Nat × Nat) × List (Nat × Nat)), c ∈ cuts es → ¬Connected c.snd c.fst.fst c.fst.snd
+c : (Nat × Nat) × List (Nat × Nat)
+hc : c ∈ cuts es
+⊢ (!roots c.snd c.fst.fst == roots c.snd c.fst.snd) = true
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:108:39: warning: This simp argument is unused:
+  Bool.not_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [acyclicB, List.all_eq_true, beq_eq_false_iff_ne, Acyclic]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:108:56: warning: This simp argument is unused:
+  beq_eq_false_iff_ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [acyclicB, List.all_eq_true, Bool.not_eq_true, Acyclic]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:145:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  d ≥ 0
+  d - f ≥ 1
+  a + b - c ≤ -1
+where
+ a := potential fs e.src
+ b := e.w
+ c := potential fs e.tgt
+ d := ↑(roots (DetectorCarrierCollapse.shape fs) (e.src, e.tgt).snd)
+ f := ↑(roots (DetectorCarrierCollapse.shape fs) (e.src, e.tgt).fst)
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:153:45: error: Application type mismatch: The argument
+  he
+has type
+  e ∈ xs
+but is expected to have type
+  Acyclic (DetectorCarrierCollapse.shape xs) →
+    ∀ (e : DetectorCarrierCollapse.WEdge), e ∈ xs → e.w = potential xs e.tgt - potential xs e.src
+in the application
+  hi he
+dag/derivations/06_wdp/lggr_cochain_recovery/ForestAcyclicity.lean:144:27: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [potential, if_neg hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LggrForestAcyclicity.roots_eq_iff_connected' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.acyclic_iff_no_return_walk' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.acyclicB_iff' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrForestAcyclicity.acyclic_integer_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrForestAcyclicity.acyclic_rational_exact' depends on axioms: [propext, sorryAx, Quot.sound]

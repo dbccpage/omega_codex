@@ -1,0 +1,9 @@
+'LggrForestAcyclicity.roots_eq_iff_connected' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.acyclic_iff_no_return_walk' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.acyclicB_iff' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.acyclic_integer_exact' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.acyclic_rational_exact' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.loop_rejected' depends on axioms: [propext, Quot.sound]
+'LggrForestAcyclicity.parallel_edges_rejected' does not depend on any axioms
+'LggrForestAcyclicity.triangle_rejected' does not depend on any axioms
+'LggrForestAcyclicity.unordered_path_is_acyclic_not_peel' depends on axioms: [propext, Quot.sound]

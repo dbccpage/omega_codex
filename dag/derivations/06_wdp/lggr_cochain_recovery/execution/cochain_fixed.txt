@@ -1,0 +1,6 @@
+'LggrCochainRecovery.recover_triangle_optimality' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_filled_triangle' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_cycle_obstruction' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_closed_nonexact' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_unfilled_triangle' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_open_chain' depends on axioms: [propext, Quot.sound]

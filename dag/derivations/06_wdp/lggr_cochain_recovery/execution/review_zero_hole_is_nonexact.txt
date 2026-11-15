@@ -1,0 +1,16 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\37460-1794755140694777700\zero_hole_is_nonexact.lean:66:2: error: Tactic `contradiction` failed
+
+x0 x1 x2 x3 : Int
+_h01 : x1 - x0 = 0
+_h12 : x2 - x1 = 0
+h02 : x2 - x0 = 0
+h23 : x3 - x2 = 0
+h03 : x3 - x0 = 0
+hole : 0 + 0 - 0 = 0
+⊢ False
+'LggrCochainRecovery.recover_triangle_optimality' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_filled_triangle' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_cycle_obstruction' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_closed_nonexact' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrCochainRecovery.recover_unfilled_triangle' depends on axioms: [propext, Quot.sound]
+'LggrCochainRecovery.recover_open_chain' depends on axioms: [propext, Quot.sound]

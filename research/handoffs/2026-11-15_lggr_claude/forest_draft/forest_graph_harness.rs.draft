@@ -1,0 +1,87 @@
+//! C18: graph-only acyclicity, constructed potentials and canonical/source comparison.
+use codex_check_common::{repo_root, sha256_hex};
+use num_traits::{One, Zero};
+use omega_codex_kernels::{
+    po::lggr_l1,
+    wdp::{
+        cochains::{d0_matrix, d1_matrix, FiniteComplex},
+        obstruction::{self, DiagnosticClass},
+    },
+};
+use serde_json::Value;
+use std::{
+    env, fs,
+    path::Path,
+    process::{Command, Output},
+    sync::OnceLock,
+    time::{SystemTime, UNIX_EPOCH},
+};
+pub type Q = num_rational::BigRational;
+pub fn q(n: i64) -> Q {
+    Q::from_integer(n.into())
+}
+pub fn q_from_json(v: &Value) -> Result<Q, String> {
+    v.as_i64()
+        .map(q)
+        .ok_or_else(|| "integer fixture required".into())
+}
+#[allow(dead_code)]
+#[rustfmt::skip]
+#[path="../../../../../dag/derivations/09_information/lggr_rational_duality/source/rust/linear.rs"]
+mod source;
+#[allow(dead_code)]
+#[rustfmt::skip]
+#[path="../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/canon.rs"]
+mod canon;
+#[allow(dead_code)]
+#[rustfmt::skip]
+#[path="../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs"]
+mod streaming;
+const DIR: &str = "dag/derivations/06_wdp/lggr_cochain_recovery";
+const INPUTS_SHA: &str = "PENDING";
+fn verify_inputs() {
+    let root = repo_root();
+    let raw = fs::read_to_string(root.join(DIR).join("forest_inputs.json"))
+        .unwrap()
+        .replace("\r\n", "\n");
+    assert_eq!(
+        sha256_hex(raw.as_bytes()),
+        INPUTS_SHA,
+        "input manifest binding"
+    );
+    let pins: Value = serde_json::from_str(&raw).unwrap();
+    for p in pins["files"].as_array().unwrap() {
+        let b = fs::read(root.join(p["path"].as_str().unwrap())).unwrap();
+        let b = if p["raw"] == true {
+            b
+        } else {
+            String::from_utf8(b)
+                .unwrap()
+                .replace("\r\n", "\n")
+                .into_bytes()
+        };
+        assert_eq!(
+            sha256_hex(&b),
+            p["sha256"].as_str().unwrap(),
+            "{}",
+            p["path"]
+        );
+    }
+}
+fn fraction(v: &Q) -> String {
+    format!("{}/{}", v.numer(), v.denom())
+}
+fn certificate(c: &FiniteComplex, h: &[Q], w: &[Q]) -> obstruction::QuotientCertificate {
+    let cert = obstruction::exact_quotient_l1(c, h, Some(w)).unwrap();
+    obstruction::verify_quotient_certificate(&cert).unwrap();
+    if !c.edges.is_empty() {
+        let d = d0_matrix(c).unwrap();
+        let original = source::verify_l1(&d, h, w, &cert.potential, &cert.dual).unwrap();
+        let canonical = lggr_l1::verify_l1(&d, h, w, &cert.potential, &cert.dual).unwrap();
+        assert_eq!(original.status, source::L1Status::OptimalityVerified);
+        assert_eq!(canonical.status, lggr_l1::L1Status::OptimalityVerified);
+        assert_eq!(original.upper, cert.value);
+        assert_eq!(canonical.upper, cert.value);
+    }
+    cert
+}
