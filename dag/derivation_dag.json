@@ -80,7 +80,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 499,
+      "count": 500,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3820,6 +3820,15 @@
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.EffectAckCrash",
+      "source": "lean4/WitnessedDifference/EffectAckCrash.lean",
+      "receipt": "dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
         "propext"
       ]
     }
@@ -40843,6 +40852,41 @@
           "dag/derivations/06_wdp/engine_evidence/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-383",
+      "code": "ENGINE-EFFECT-ACK-CRASH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Equal crash evidence blocks exactly-once retry",
+      "statement": "For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.",
+      "research_map_refs": [
+        "N14"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EffectAckCrash.lean",
+        "lean_module": "WitnessedDifference.EffectAckCrash",
+        "receipt_json": "dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json",
+        "lean_theorems": [
+          "indistinguishable_cuts_no_exactly_once",
+          "retry_after_effect_counts_twice",
+          "observed_cut_suffices"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs"
+        ],
+        "rust_receipt_json": "dag/derivations/06_wdp/effect_ack_crash/rust_verification.json",
+        "doc_refs": [
+          "dag/derivations/06_wdp/effect_ack_crash/README.md",
+          "dag/derivations/06_wdp/effect_ack_crash/replay.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -52041,6 +52085,12 @@
       "to": "DER-382",
       "kind": "requires_admission",
       "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-383",
+      "kind": "requires_admission",
+      "note": "Lean core supplies the finite types, cases and natural counts for the recovery model."
     }
   ],
   "admissions_catalog": {
