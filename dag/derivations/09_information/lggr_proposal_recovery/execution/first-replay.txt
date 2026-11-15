@@ -1,0 +1,243 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1.78s
+     Running tests\test_lggr_proposal_recovery.rs (code\rust\target\debug\deps\test_lggr_proposal_recovery-95cd129db0822f50.exe)
+
+running 1 test
+'LggrProposalRecovery.sum_transport' depends on axioms: [propext]
+'LggrProposalRecovery.flatten_map_transport' does not depend on any axioms
+'LggrProposalRecovery.cartesian_transport' does not depend on any axioms
+'LggrProposalRecovery.row_factor_from_omega' depends on axioms: [propext]
+'LggrProposalRecovery.matrix_factor_from_omega' depends on axioms: [propext]
+'LggrProposalRecovery.recover_P5_source' depends on axioms: [propext]
+'LggrProposalRecovery.recover_P5_independent_corpus' depends on axioms: [propext, Quot.sound]
+theorem LggrProposalRecovery.recover_P5_source : ∀ {Boundary Left Right : Type}
+  (rows : List (BoundaryRow Boundary Left Right)) (evalLeft : Left → Int) (evalRight : Right → Int)
+  (proposalLeft actionLeft : Left → Int) (proposalRight actionRight : Right → Int)
+  (globalEval globalProposal globalAction : SegmentPair Boundary Left Right → Int),
+  (∀ (p : SegmentPair Boundary Left Right),
+      p ∈ flatten (List.map BoundaryRow.pairs rows) → globalEval p = evalRight p.right * evalLeft p.left) →
+    (∀ (p : SegmentPair Boundary Left Right),
+        p ∈ flatten (List.map BoundaryRow.pairs rows) →
+          globalProposal p = proposalRight p.right * proposalLeft p.left) →
+      (∀ (p : SegmentPair Boundary Left Right),
+          p ∈ flatten (List.map BoundaryRow.pairs rows) → globalAction p = actionRight p.right * actionLeft p.left) →
+        flatKernel (List.map BoundaryRow.pairs rows)
+            (proposalWeightedContribution globalEval globalProposal globalAction) =
+          matrixKernel rows (fun left => evalLeft left * proposalActionWeight proposalLeft actionLeft left) fun right =>
+            evalRight right * proposalActionWeight proposalRight actionRight right :=
+fun {Boundary Left Right} rows evalLeft evalRight proposalLeft actionLeft proposalRight actionRight globalEval
+    globalProposal globalAction hEval hProposal hAction =>
+  trans
+    (list_sum_map_congr_mem (flatten (List.map BoundaryRow.pairs rows))
+      (proposalWeightedContribution globalEval globalProposal globalAction)
+      (pairProductContribution (fun left => evalLeft left * proposalActionWeight proposalLeft actionLeft left)
+        fun right => evalRight right * proposalActionWeight proposalRight actionRight right)
+      fun p hp =>
+      id
+        (id
+          (id
+            (Eq.mpr
+              (id
+                (congrArg
+                  (fun _a =>
+                    _a * (globalProposal p * globalAction p) =
+                      (fun right => evalRight right * (proposalRight right * actionRight right)) p.right *
+                        (fun left => evalLeft left * (proposalLeft left * actionLeft left)) p.left)
+                  (hEval p hp)))
+              (Eq.mpr
+                (id
+                  (congrArg
+                    (fun _a =>
+                      evalRight p.right * evalLeft p.left * (_a * globalAction p) =
+                        (fun right => evalRight right * (proposalRight right * actionRight right)) p.right *
+                          (fun left => evalLeft left * (proposalLeft left * actionLeft left)) p.left)
+                    (hProposal p hp)))
+                (Eq.mpr
+                  (id
+                    (congrArg
+                      (fun _a =>
+                        evalRight p.right * evalLeft p.left * (proposalRight p.right * proposalLeft p.left * _a) =
+                          (fun right => evalRight right * (proposalRight right * actionRight right)) p.right *
+                            (fun left => evalLeft left * (proposalLeft left * actionLeft left)) p.left)
+                      (hAction p hp)))
+                  (of_eq_true
+                    (Eq.trans
+                      (congr
+                        (congrArg Eq
+                          (Eq.trans
+                            (Eq.trans
+                              (congr (congrArg HMul.hMul (Int.mul_comm (evalRight p.right) (evalLeft p.left)))
+                                (Eq.trans
+                                  (Eq.trans
+                                    (congr
+                                      (congrArg HMul.hMul (Int.mul_comm (proposalRight p.right) (proposalLeft p.left)))
+                                      (Int.mul_comm (actionRight p.right) (actionLeft p.left)))
+                                    (Int.mul_left_comm (proposalLeft p.left * proposalRight p.right) (actionLeft p.left)
+                                      (actionRight p.right)))
+                                  (Eq.trans
+                                    (congrArg (HMul.hMul (actionLeft p.left))
+                                      (Eq.trans
+                                        (Int.mul_comm (proposalLeft p.left * proposalRight p.right)
+                                          (actionRight p.right))
+                                        (Eq.trans
+                                          (Int.mul_left_comm (actionRight p.right) (proposalLeft p.left)
+                                            (proposalRight p.right))
+                                          (congrArg (HMul.hMul (proposalLeft p.left))
+                                            (Int.mul_comm (actionRight p.right) (proposalRight p.right))))))
+                                    (Int.mul_left_comm (actionLeft p.left) (proposalLeft p.left)
+                                      (proposalRight p.right * actionRight p.right)))))
+                              (Int.mul_left_comm (evalLeft p.left * evalRight p.right) (proposalLeft p.left)
+                                (actionLeft p.left * (proposalRight p.right * actionRight p.right))))
+                            (Eq.trans
+                              (Eq.trans
+                                (congrArg (HMul.hMul (proposalLeft p.left))
+                                  (Eq.trans
+                                    (Int.mul_left_comm (evalLeft p.left * evalRight p.right) (actionLeft p.left)
+                                      (proposalRight p.right * actionRight p.right))
+                                    (Eq.trans
+                                      (Eq.trans
+                                        (congrArg (HMul.hMul (actionLeft p.left))
+                                          (Eq.trans
+                                            (Int.mul_left_comm (evalLeft p.left * evalRight p.right)
+                                              (proposalRight p.right) (actionRight p.right))
+                                            (Eq.trans
+                                              (Eq.trans
+                                                (congrArg (HMul.hMul (proposalRight p.right))
+                                                  (Eq.trans
+                                                    (Int.mul_comm (evalLeft p.left * evalRight p.right)
+                                                      (actionRight p.right))
+                                                    (Eq.trans
+                                                      (Int.mul_left_comm (actionRight p.right) (evalLeft p.left)
+                                                        (evalRight p.right))
+                                                      (congrArg (HMul.hMul (evalLeft p.left))
+                                                        (Int.mul_comm (actionRight p.right) (evalRight p.right))))))
+                                                (Int.mul_left_comm (proposalRight p.right) (evalLeft p.left)
+                                                  (evalRight p.right * actionRight p.right)))
+                                              (congrArg (HMul.hMul (evalLeft p.left))
+                                                (Int.mul_left_comm (proposalRight p.right) (evalRight p.right)
+                                                  (actionRight p.right))))))
+                                        (Int.mul_left_comm (actionLeft p.left) (evalLeft p.left)
+                                          (evalRight p.right * (proposalRight p.right * actionRight p.right))))
+                                      (congrArg (HMul.hMul (evalLeft p.left))
+                                        (Int.mul_left_comm (actionLeft p.left) (evalRight p.right)
+                                          (proposalRight p.right * actionRight p.right))))))
+                                (Int.mul_left_comm (proposalLeft p.left) (evalLeft p.left)
+                                  (evalRight p.right *
+                                    (actionLeft p.left * (proposalRight p.right * actionRight p.right)))))
+                              (congrArg (HMul.hMul (evalLeft p.left))
+                                (Int.mul_left_comm (proposalLeft p.left) (evalRight p.right)
+                                  (actionLeft p.left * (proposalRight p.right * actionRight p.right)))))))
+                        (Eq.trans
+                          (Int.mul_comm (evalRight p.right * (proposalRight p.right * actionRight p.right))
+                            (evalLeft p.left * (proposalLeft p.left * actionLeft p.left)))
+                          (Eq.trans
+                            (Int.mul_left_comm (evalLeft p.left * (proposalLeft p.left * actionLeft p.left))
+                              (evalRight p.right) (proposalRight p.right * actionRight p.right))
+                            (Eq.trans
+                              (congrArg (HMul.hMul (evalRight p.right))
+                                (Eq.trans
+                                  (Int.mul_left_comm (evalLeft p.left * (proposalLeft p.left * actionLeft p.left))
+                                    (proposalRight p.right) (actionRight p.right))
+                                  (Eq.trans
+                                    (Eq.trans
+                                      (congrArg (HMul.hMul (proposalRight p.right))
+                                        (Eq.trans
+                                          (Int.mul_comm (evalLeft p.left * (proposalLeft p.left * actionLeft p.left))
+                                            (actionRight p.right))
+                                          (Eq.trans
+                                            (Int.mul_left_comm (actionRight p.right) (evalLeft p.left)
+                                              (proposalLeft p.left * actionLeft p.left))
+                                            (congrArg (HMul.hMul (evalLeft p.left))
+                                              (Eq.trans
+                                                (Int.mul_left_comm (actionRight p.right) (proposalLeft p.left)
+                                                  (actionLeft p.left))
+                                                (congrArg (HMul.hMul (proposalLeft p.left))
+                                                  (Int.mul_comm (actionRight p.right) (actionLeft p.left))))))))
+                                      (Int.mul_left_comm (proposalRight p.right) (evalLeft p.left)
+                                        (proposalLeft p.left * (actionLeft p.left * actionRight p.right))))
+                                    (congrArg (HMul.hMul (evalLeft p.left))
+                                      (Eq.trans
+                                        (Int.mul_left_comm (proposalRight p.right) (proposalLeft p.left)
+                                          (actionLeft p.left * actionRight p.right))
+                                        (congrArg (HMul.hMul (proposalLeft p.left))
+                                          (Int.mul_left_comm (proposalRight p.right) (actionLeft p.left)
+                                            (actionRight p.right))))))))
+                              (Int.mul_left_comm (evalRight p.right) (evalLeft p.left)
+                                (proposalLeft p.left *
+                                  (actionLeft p.left * (proposalRight p.right * actionRight p.right))))))))
+                      (eq_self
+                        (evalLeft p.left *
+                          (evalRight p.right *
+                            (proposalLeft p.left *
+                              (actionLeft p.left * (proposalRight p.right * actionRight p.right))))))))))))))
+    (matrix_factor_from_omega rows (fun left => evalLeft left * proposalActionWeight proposalLeft actionLeft left)
+      fun right => evalRight right * proposalActionWeight proposalRight actionRight right)
+theorem LggrProposalRecovery.recover_P5_independent_corpus : ∀ {State Boundary : Type} {toState : Boundary → State}
+  {a c : State} {Path : State → State → Type} [DecidableEq (Path a c)]
+  (g1 : G1_BoundarySliceDecomposition State Boundary toState a c Path) (global : Corpus (Path a c))
+  (bs : Corpus Boundary) (rights : (b : Boundary) → Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → Corpus (Path a (toState b))) (qg ag : Path a c → Int)
+  (qr ar : (b : Boundary) → Path (toState b) c → Int) (ql al : (b : Boundary) → Path a (toState b) → Int)
+  (eg : Path a c → Bool) (er : (b : Boundary) → Path (toState b) c → Bool)
+  (el : (b : Boundary) → Path a (toState b) → Bool),
+  (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), ag (g1.concat r l) = ar b r * al b l) →
+    (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), eg (g1.concat r l) = (er b r && el b l)) →
+      (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), qg (g1.concat r l) = qr b r * ql b l) →
+        (sum intAmps global.items fun p => evaluated intAmps (eg p) (qg p * ag p)) =
+          sum intAmps bs.items fun b =>
+            (sum intAmps (rights b).items fun r => evaluated intAmps (er b r) (qr b r * ar b r)) *
+              sum intAmps (lefts b).items fun l => evaluated intAmps (el b l) (ql b l * al b l) :=
+fun {State Boundary} {toState} {a c} {Path} [DecidableEq (Path a c)] g1 global bs rights lefts qg ag qr ar ql al eg er
+    el g2 g3 g4 =>
+  C1_evaluated_kernel_composition intAmps g1 global bs rights lefts (fun p => qg p * ag p) (fun b r => qr b r * ar b r)
+    (fun b l => ql b l * al b l) eg er el
+    (fun b r l =>
+      id
+        (Eq.mpr (id (congrArg (fun _a => qg (g1.concat r l) * _a = qr b r * ar b r * (ql b l * al b l)) (g2 b r l)))
+          (Eq.mpr (id (congrArg (fun _a => _a * (ar b r * al b l) = qr b r * ar b r * (ql b l * al b l)) (g4 b r l)))
+            (of_eq_true
+              (Eq.trans
+                (congr
+                  (congrArg Eq
+                    (Eq.trans (Int.mul_left_comm (qr b r * ql b l) (ar b r) (al b l))
+                      (Eq.trans
+                        (congrArg (HMul.hMul (ar b r))
+                          (Eq.trans (Int.mul_comm (qr b r * ql b l) (al b l))
+                            (Eq.trans (Int.mul_left_comm (al b l) (qr b r) (ql b l))
+                              (congrArg (HMul.hMul (qr b r)) (Int.mul_comm (al b l) (ql b l))))))
+                        (Int.mul_left_comm (ar b r) (qr b r) (ql b l * al b l)))))
+                  (Eq.trans (Int.mul_left_comm (qr b r * ar b r) (ql b l) (al b l))
+                    (Eq.trans
+                      (Eq.trans
+                        (congrArg (HMul.hMul (ql b l))
+                          (Eq.trans (Int.mul_comm (qr b r * ar b r) (al b l))
+                            (Eq.trans (Int.mul_left_comm (al b l) (qr b r) (ar b r))
+                              (congrArg (HMul.hMul (qr b r)) (Int.mul_comm (al b l) (ar b r))))))
+                        (Int.mul_left_comm (ql b l) (qr b r) (ar b r * al b l)))
+                      (congrArg (HMul.hMul (qr b r)) (Int.mul_left_comm (ql b l) (ar b r) (al b l))))))
+                (eq_self (qr b r * (ar b r * (ql b l * al b l)))))))))
+    g3
+
+ROWS 5670 SHA256 6c022d6f29d790baff2dc53202833163ffead3ff9f87bd7a5ec2e32aec444363 OMISSIONS [1232, 1224, 2016] MULTIPLICITY 256
+REJECTED proposal_premise_disconnected
+REJECTED action_premise_disconnected
+REJECTED evaluator_premise_disconnected
+REJECTED matrix_wrong_sign
+REJECTED independent_evaluator_or
+REJECTED independent_proposal_adds
+REJECTED independent_action_adds
+PASS: exact source P5 and independent-corpus recovery; 7 axiom audits; 5670 exact rows; 7 rejected controls
+test exact_proposal_source_and_independent_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 22.83s
+
