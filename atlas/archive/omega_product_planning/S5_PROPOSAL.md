@@ -17,7 +17,7 @@ experiment, not subsequent LLM integration or a general distributed engine.
 
 ## Sources and existing boundary
 
-- The S5 row and experiment design in [EXPERIMENTS.md](../../dag/derivations/integration/omega_products_2026-11-13/EXPERIMENTS.md): three
+- The S5 row and experiment design in [EXPERIMENTS.md](../../research/products/2026-11-13_omega_products/EXPERIMENTS.md): three
   task families, controlled workers, ablations, fair baselines; allowance
   **48 engineering hours including up to 7 hours of user participation**.
 - Inspected code at `f934db57784988958a2e562ec5646164a161c704`. Its tracked tree
@@ -28,8 +28,8 @@ experiment, not subsequent LLM integration or a general distributed engine.
   DER-342/338/339 provide exact edit minima and the hidden-chord read model.
 - S2 [contract](../../code/rust/autop_s2/contract.json), interpreter and
   [capability boundary](../../code/rust/autop_s2/src/bridge.rs); S3
-  [selected core](../../dag/derivations/integration/omega_products_2026-11-13/s3/README.md) and its query membership/evaluation results.
-- S4's [review](../../dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md): live evidence requires the exact binding
+  [selected core](../../research/products/2026-11-13_omega_products/s3/README.md) and its query membership/evaluation results.
+- S4's [review](../../research/products/2026-11-13_omega_products/s4/review/REVIEW.md): live evidence requires the exact binding
   and issuing ledger; replay is not a new authority. Its hardware path is
   not needed to run S5.
 - DER-39 [BehavioralQuotient.lean](../../lean4/WitnessedDifference/BehavioralQuotient.lean)

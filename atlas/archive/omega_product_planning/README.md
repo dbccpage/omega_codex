@@ -34,8 +34,8 @@ that a broad performance advantage has been demonstrated.
 An appropriate design artifact is a finite specification, a circuit diagram
 or netlist, a mapping between logical inputs and outputs, and explicit
 assumptions about realization. The existing C5 XOR
-[schematic](../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg)
-and [netlist](../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv)
+[schematic](../../research/products/2026-11-13_omega_products/atpu_c5_schematic.svg)
+and [netlist](../../research/products/2026-11-13_omega_products/atpu_c5_netlist.tsv)
 already illustrate what such a device could look like. They can be explained
 and reasoned about without assembling a breadboard.
 
@@ -55,11 +55,11 @@ unnecessary for the present theoretical support question.
 
 | Material | Reference and present role |
 |---|---|
-| Mathematical map, symbols and DAG connections | [Original product map](../../dag/derivations/integration/omega_products_2026-11-13/README.md) and [provenance](../../dag/derivations/integration/omega_products_2026-11-13/PROVENANCE.md); research possibilities with explicit admissions and gaps. |
-| Language design | [LANGUAGE.md](../../dag/derivations/integration/omega_products_2026-11-13/LANGUAGE.md), [S2 proposal](../../dag/derivations/integration/omega_products_2026-11-13/S2_PROPOSAL.md), [S3 proposal](../../dag/derivations/integration/omega_products_2026-11-13/S3_PROPOSAL.md); retained designs, not a compiler development schedule. |
-| Hardware design and physical plan | [HARDWARE.md](../../dag/derivations/integration/omega_products_2026-11-13/HARDWARE.md), [S4 proposal](../../dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md), [physical plan](../../dag/derivations/integration/omega_products_2026-11-13/s4/PHYSICAL_TEST_PLAN.md); reference material, with no buying, assembly or testing scheduled. |
-| Agent and performance experiments | [EXPERIMENTS.md](../../dag/derivations/integration/omega_products_2026-11-13/EXPERIMENTS.md) and [parked S5](S5_PROPOSAL.md); hypotheses and possible tests, not an active programme. |
-| Existing finite implementations and checks | [S1 review](../../dag/derivations/integration/omega_products_2026-11-13/s1/review/REPORT.md), [S2 profile](../../code/rust/autop_s2/README.md), [S3 proof boundary](../../dag/derivations/integration/omega_products_2026-11-13/s3/README.md), [S4 review](../../dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md); retain their exact scopes and historical results. |
+| Mathematical map, symbols and DAG connections | [Original product map](../../research/products/2026-11-13_omega_products/README.md) and [provenance](../../research/products/2026-11-13_omega_products/PROVENANCE.md); research possibilities with explicit admissions and gaps. |
+| Language design | [LANGUAGE.md](../../research/products/2026-11-13_omega_products/LANGUAGE.md), [S2 proposal](../../research/products/2026-11-13_omega_products/S2_PROPOSAL.md), [S3 proposal](../../research/products/2026-11-13_omega_products/S3_PROPOSAL.md); retained designs, not a compiler development schedule. |
+| Hardware design and physical plan | [HARDWARE.md](../../research/products/2026-11-13_omega_products/HARDWARE.md), [S4 proposal](../../research/products/2026-11-13_omega_products/S4_PROPOSAL.md), [physical plan](../../research/products/2026-11-13_omega_products/s4/PHYSICAL_TEST_PLAN.md); reference material, with no buying, assembly or testing scheduled. |
+| Agent and performance experiments | [EXPERIMENTS.md](../../research/products/2026-11-13_omega_products/EXPERIMENTS.md) and [parked S5](S5_PROPOSAL.md); hypotheses and possible tests, not an active programme. |
+| Existing finite implementations and checks | [S1 review](../../research/products/2026-11-13_omega_products/s1/review/REPORT.md), [S2 profile](../../code/rust/autop_s2/README.md), [S3 proof boundary](../../research/products/2026-11-13_omega_products/s3/README.md), [S4 review](../../research/products/2026-11-13_omega_products/s4/review/REVIEW.md); retain their exact scopes and historical results. |
 
 Any future work starts from a concrete Omega Engine need and an agreed small
 model or theorem that could help address it. This record starts no new slice.

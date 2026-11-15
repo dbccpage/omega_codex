@@ -75,5 +75,5 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 - `lean4/`: Root Lean 4 formalization directory (`AdmissionReplay.lean`, `PrimitiveDifference.lean`, `WitnessedDifference/`, etc.).
 - `dag/derivations/`: Structured prose derivation papers categorized by stage directories (`01_pregenesis/`, `03_finite_obstruction/`, `06_wdp/`, etc.).
 - `code/rust/`: the Rust workspace: the kernel crate (`src/`, `tests/{e2e,unit,integration,mutation,port}/`) and the check crates (`checks/`).
-- `scripts/`: the retired local CI files (`scripts/local_ci/`); the verification and audit automation is in `code/rust/checks/`.
+- `ci/`: the local gate catalog and retired container runner (`operations/cicd/local_ci/`); the verification and audit automation is in `code/rust/checks/`.
 - `atlas/`: Source deposits (`finite_obstruction_calculus/`, `projection_obstruction/`).

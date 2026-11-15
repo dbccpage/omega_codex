@@ -2,7 +2,7 @@
 
 **Current scope, 2026-11-14:** this product exploration is stopped and retained
 as planning reference. The user's priority is Omega Engine and understanding
-what Codex's theoretical models can support. The [planning home](../../../../plans/omega_products/README.md)
+what Codex's theoretical models can support. The [original planning record](https://github.com/dbccpage/omega_codex/blob/1649d8e876808c92e2251b5a35438ead2dc29954/plans/omega_products/README.md)
 records that decision and the parked S5 proposal. There is no active compiler,
 hardware or S5 build programme and no scheduled physical restart. The dated
 proposal and subsequent evidence below are preserved; their original next-step

@@ -5,7 +5,7 @@
 //! passes, as the Python tests were skipped. The build and the walk have a 60 second limit
 //! each, so the Lean library must already be built.
 
-use checks_g07::check_admission_replay::{run, WALK};
+use checks_g07::check_admission_replay::{run, run_walk};
 use checks_g09::admission_replay_checks::{mutation_controls, verify_walk};
 use checks_g09::pyjson::{parse, J};
 use std::sync::OnceLock;
@@ -26,9 +26,8 @@ fn walk(test: &str) -> Option<&'static J> {
         // Build is explicit so stale oleans cannot stand in for current source.
         let build = run(&["lake", "build", "AdmissionReplay"]).expect("lake build AdmissionReplay");
         assert_eq!(build.code, Some(0), "{}{}", build.stdout, build.stderr);
-        let ran = run(&["lake", "env", "lean", "--run", WALK]).expect("run the walk");
-        assert_eq!(ran.code, Some(0), "{}{}", ran.stdout, ran.stderr);
-        parse(&ran.stdout).expect("walk output is JSON")
+        let output = run_walk().expect("run the walk");
+        parse(&output).expect("walk output is JSON")
     }))
 }
 

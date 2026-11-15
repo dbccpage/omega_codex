@@ -55,11 +55,11 @@ By default only the checks a change reaches are run, and each one says why it wa
 A full sweep happens only with `-All`.
 
 ```powershell
-scripts/local_ci/run.ps1 -PlanOnly   # what would run and why; runs nothing
-scripts/local_ci/run.ps1             # HEAD vs origin/main, affected checks only
-scripts/local_ci/run.ps1 -Ref BRANCH # another branch, without checking it out
-scripts/local_ci/run.ps1 -All        # every check
-scripts/local_ci/run.ps1 -DiskReport # image and volume sizes
+operations/cicd/local_ci/run.ps1 -PlanOnly   # what would run and why; runs nothing
+operations/cicd/local_ci/run.ps1             # HEAD vs origin/main, affected checks only
+operations/cicd/local_ci/run.ps1 -Ref BRANCH # another branch, without checking it out
+operations/cicd/local_ci/run.ps1 -All        # every check
+operations/cicd/local_ci/run.ps1 -DiskReport # image and volume sizes
 ```
 
 ## Selection rule

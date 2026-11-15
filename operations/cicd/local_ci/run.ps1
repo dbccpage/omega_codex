@@ -13,12 +13,12 @@
   Only one run at a time: a second concurrent invocation is refused, not interleaved.
 
 .EXAMPLE
-  scripts/local_ci/run.ps1                          # HEAD vs origin/main, affected checks only
-  scripts/local_ci/run.ps1 -PlanOnly                # what would run and why; runs nothing
-  scripts/local_ci/run.ps1 -Ref my-branch           # another branch, without checking it out
-  scripts/local_ci/run.ps1 -Waive "research/*.json" # accept named unwatched paths (recorded)
-  scripts/local_ci/run.ps1 -All                     # full sweep (explicit only)
-  scripts/local_ci/run.ps1 -DiskReport              # sizes of the omega-ci images and volume
+  operations/cicd/local_ci/run.ps1                          # HEAD vs origin/main, affected checks only
+  operations/cicd/local_ci/run.ps1 -PlanOnly                # what would run and why; runs nothing
+  operations/cicd/local_ci/run.ps1 -Ref my-branch           # another branch, without checking it out
+  operations/cicd/local_ci/run.ps1 -Waive "research/*.json" # accept named unwatched paths (recorded)
+  operations/cicd/local_ci/run.ps1 -All                     # full sweep (explicit only)
+  operations/cicd/local_ci/run.ps1 -DiskReport              # sizes of the omega-ci images and volume
 #>
 param(
   [string]$Ref = "HEAD",
@@ -57,7 +57,7 @@ if ($freeGB -lt $MinFreeGB) {
 $repo = (git rev-parse --show-toplevel).Trim()
 # The common git dir holds the objects and refs for the main checkout and every linked worktree.
 $gitCommon = (git rev-parse --path-format=absolute --git-common-dir).Trim()
-$ctx = Join-Path $repo "scripts/local_ci"
+$ctx = Join-Path $repo "operations/cicd/local_ci"
 
 # One run at a time on this machine: the OS drops this lock if the process dies.
 $lockPath = Join-Path ([IO.Path]::GetTempPath()) "omega-ci.lock"
