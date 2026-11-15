@@ -494,3 +494,7 @@ any change of origins. The Atlas and ledger cover 593 DAG nodes.
 ### 2026-11-14 — F4 product of experts
 
 [DER-9128](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md) adds finite common-support normalization, exact hard veto and Gibbs normalization conditional on an explicit weight law. Thirty-two Lean theorems and the source log-domain Rust port are linked with 21,297 exact comparisons, twelve rejected Lean variants and sixteen rejected table corruptions. OWE-205 retains the missing real exponential realization. The published paper is unchanged; full F4 import and LGGR deletion eligibility remain false.
+
+### 2026-11-14 — F5 binary-decision companion
+
+Added [DER-9129](atlas_claim_ledger.md#der-9129): reused finite sum/scaling and count monotonicity proofs, source-faithful Rust helpers, an independent 7,770-case actual Lean comparison, and negative controls. Published F5 retains its positioning status. No empirical/ranking dominance claim and no LGGR deletion.

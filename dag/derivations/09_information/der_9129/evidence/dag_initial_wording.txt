@@ -1,0 +1,14 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g03)
+    Finished `dev` profile [unoptimized] target(s) in 0.97s
+     Running `code\rust\target\debug\validate_derivation_dag.exe`
+ValueError: Claim Hygiene forbidden term 'proved' in edge[DER-9128->DER-9129].note: 'Uses only proved finite total_nonnegative, total_scaled and scaled_ratio; no GibbsWeight or real exponential admission is used.'
+error: process didn't exit successfully: `code\rust\target\debug\validate_derivation_dag.exe` (exit code: 1)

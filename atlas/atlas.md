@@ -2282,6 +2282,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-384 · Finite clock synchronization and its cycle obstruction](atlas_claim_ledger.md#der-384) | DERIVED | Succession | Yes |
 | [DER-9128 · LGGR F4: common support, hard veto and conditional Gibbs normalization](atlas_claim_ledger.md#der-9128) | DERIVED | Outside models and analysis | Yes |
 | [OWE-205 · LGGR F4: real exponential realization of the Gibbs weight](atlas_claim_ledger.md#owe-205) | OWED | Outside models and analysis | Yes |
+| [DER-9129 · LGGR F5 companion: hard conjunction and weighted-vote error tradeoff](atlas_claim_ledger.md#der-9129) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2412,3 +2413,7 @@ analysis compatibility remain open.
 ### 2026-11-14 — F4 product of experts
 
 [DER-9128](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md) adds finite common-support normalization, exact hard veto and Gibbs normalization conditional on an explicit weight law. Thirty-two Lean theorems and the source log-domain Rust port are linked with 21,297 exact comparisons, twelve rejected Lean variants and sixteen rejected table corruptions. [OWE-205](atlas_claim_ledger.md#owe-205) retains the missing real exponential realization. The published paper is unchanged; full F4 import and LGGR deletion eligibility remain false.
+
+### F5: a companion to engineering positioning
+
+[DER-9129](atlas_claim_ledger.md#der-9129) derives the conditional false-accept/false-reject relation between the paper's binary hard and weighted decision helpers. The same disagreeing reports with opposite truth labels exclude uniform accuracy dominance. F5 stays positioning, and normalized-distribution ranking and empirical superiority are not asserted. The [derivation and evidence](../dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md) preserve exact source/API boundaries and keep LGGR deletion disabled.

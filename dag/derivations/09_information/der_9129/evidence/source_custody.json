@@ -1,0 +1,90 @@
+{
+  "schema": "omega_codex.lggr_f5_expert_aggregation_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "4fe6db17328268f06f276ab861f9006fd2b54af7",
+  "omega_remote_main_inspected": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "source_claim": "LGGR-PI-F5",
+  "source_claim_status": "Positioning",
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+      "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+      "sha256": "fc6f7afff4aee0589049dac0e250535cc541bd69da855df474e011ba233bebd4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean",
+      "sha256": "0ee05d7dc6bd071e511e2d44cc80925f172d955537dd8890ec5a153c21df7b14"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9129/evidence/comparison.tsv",
+      "sha256": "771d17194bb363e09774ae914744bffd71b35316b76e29d6d3e1099a57844a42"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9129/evidence/lean.json",
+      "sha256": "83551418482e852a716f2531f3a0bffba8d3a34a7df3f829cf63d4fce795bc04"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
+    }
+  ],
+  "source_reuse": "F5 has no archived Lean theorem. Reuse ProductOfExperts total_nonnegative, total_scaled and scaled_ratio, the existing ordered-field and rational-host lemmas, and Lean core List.countP_mono_left. New companion proofs formalize the two published binary decision helpers, not the broad engineering positioning statement.",
+  "source_helpers": [
+    "ReliabilityModels.product_of_experts_pass",
+    "ReliabilityModels.mixture_of_experts_pass",
+    "_validate_binary_verdict"
+  ],
+  "source_input_boundary": "Bool and exact integer 0/1 verdicts admitted; all float verdicts refused including 0.0/1.0. Integer inputs represented by i128; arbitrary Python-sized integers outside that range cannot be represented but are never valid verdicts. Rust weights/threshold are typed f64; arbitrary Python convertible object coercions are not an API promise. All verdicts validated before conjunction, all mixture verdicts before weights. Empty conjunction accepts, empty mixture is an error, zero weight total refuses even at threshold zero.",
+  "numerical_scope": "Max-scaled floating weighted threshold port with inclusive comparison; finite exact census and recreated source tests. Original Python runtime not replayed for this slice. No all-input floating arithmetic or cross-version summation equivalence theorem.",
+  "formal_scope": "Supplied decidably ordered field, nonnegative weights and strictly positive total, theta<=1. Exact acceptance inclusion yields false-accept monotonicity and false-reject antitonicity on any finite labeled list. Same reports with opposite truth labels refute uniform total-error dominance. No real exponential is used by these proofs.",
+  "empirical_dominance_claim": false,
+  "normalized_distribution_ranking_theorem": false,
+  "lggr_deletion_eligible": false
+}

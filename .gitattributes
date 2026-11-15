@@ -166,3 +166,10 @@ dag/derivations/09_information/der_9128/evidence/*.log -text -whitespace
 dag/derivations/09_information/der_9128/evidence/PoeOracle.lean -text
 dag/derivations/09_information/der_9128/evidence/comparison.tsv -text
 dag/derivations/09_information/der_9128/evidence/lean.json -text
+
+# F5 raw execution evidence retains exact bytes.
+dag/derivations/09_information/der_9129/evidence/*.txt -text -whitespace
+dag/derivations/09_information/der_9129/evidence/*.log -text -whitespace
+dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean -text
+dag/derivations/09_information/der_9129/evidence/comparison.tsv -text
+dag/derivations/09_information/der_9129/evidence/lean.json -text

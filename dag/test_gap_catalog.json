@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 597 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T05:58:00.026696+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 598 Derivation DAG Nodes",
+  "generated_at": "2026-11-15T06:06:04.325044+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 597 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 598 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 597,
-    "perfected_nodes": 471,
+    "total_nodes_audited": 598,
+    "perfected_nodes": 472,
     "conditionally_perfected_nodes": 8,
     "non_perfected_nodes": 118,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2392,
-    "total_missing_integration_tests": 1965,
-    "total_missing_end_to_end_tests": 1935,
-    "total_missing_mutation_tests": 2000,
-    "total_missing_test_items": 8292,
-    "existing_tests_with_sufficient_execution_evidence": 135,
+    "total_missing_unit_tests": 2394,
+    "total_missing_integration_tests": 1967,
+    "total_missing_end_to_end_tests": 1937,
+    "total_missing_mutation_tests": 2002,
+    "total_missing_test_items": 8300,
+    "existing_tests_with_sufficient_execution_evidence": 136,
     "existing_tests_with_insufficient_execution_evidence": 146
   },
   "nodes": {
@@ -37613,7 +37613,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -37624,7 +37624,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'f4_real_gibbs_weight_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -37708,6 +37708,67 @@
         "[Adversary 2 - Mechanization] Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope."
       ],
       "existing_tests_execution_evidence": []
+    },
+    "DER-9129": {
+      "id": "DER-9129",
+      "code": "LGGR-F5-EXPERT-AGGREGATION",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR F5 companion: hard conjunction and weighted-vote error tradeoff",
+      "current_coverage": {
+        "lean_theorems_count": 24,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Same-author review: F5 remains positioning. The companion theorem is conditional on nonnegative weights, positive total and theta<=1. Opposite truth-label countermodels refute uniform accuracy dominance.",
+        "prose_vs_code": "The two binary source helpers are formalized; normalized product distributions and empirical comparisons are not. Rust rejects every floating verdict, validates after refusals, and preserves zero-total and empty-input distinctions.",
+        "boundaries_and_assumptions": "Finite labeled lists retain multiplicity. Generic ordered field and exact rational fixtures reuse existing proofs; the F4 Gibbs admission is not used. Finite float comparison is not all-input numerical equivalence."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Same-author review: F5 remains positioning. The companion theorem is conditional on nonnegative weights, positive total and theta<=1. Opposite truth-label count...",
+        "Prose vs code gap: The two binary source helpers are formalized; normalized product distributions and empirical comparisons are not. Rust rejects every floating verdict, validates...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Source cases, overflow scaling, inclusive threshold and strict verdict-type boundaries are covered; Python arbitrary object coercions are outside the typed Rust API.",
+        "[Adversary 2 - Mechanization] No all-input floating summation equivalence or Python arbitrary object coercion claim."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] The actual Lean oracle independently reconstructs all 7770 cases and rejects 20 corrupted tables. Source Python runtime was not replayed for this slice.",
+        "[Adversary 2 - Mechanization] Source Python runtime was not replayed; exact census and source fixtures have explicit finite scope."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] All dependency receipts and repository gates must pass before remote verification. LGGR deletion remains disabled; no empirical deployment evaluation is claimed.",
+        "[Adversary 2 - Mechanization] Deployment and normalized-distribution ranking comparisons remain outside this positioning companion; preserve LGGR."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Ten altered Lean statements/definitions are compiled after a successful control. These test source-bound variants, not every possible numerical fault.",
+        "[Adversary 2 - Mechanization] Extend controls if the numerical API or declared input domain expands."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     }
   }
 }

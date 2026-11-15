@@ -1,0 +1,16 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1.71s
+     Running tests\test_expert_aggregation.rs (code\rust\target\debug\deps\test_expert_aggregation-6ce74dafc1648fb6.exe)
+
+running 5 tests
+test custody_retains_positioning_and_source_boundary ... ok
+test exact_census_matches_actual_lean_and_rejects_corruption ... F5 EXPERTS VERIFIED: 7770 exact cases; 7620 positive-total cases
+F5 TABLE MUTATIONS: 20 corruptions rejected
+ok
+test exact_source_input_types_and_validation_order ... ok
+test false_lean_variants_rejected_after_successful_control ... F5 LEAN MUTATIONS: 10 false variants rejected
+ok
+test published_examples_and_opposite_error_pressures ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 40.91s
+
