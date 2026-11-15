@@ -10,16 +10,16 @@ parents:
 children:
   - "TFQ-0542"
 ledger_rows:
-  - "WDP-CH03-P02"
+  - "WDP-CH03-O01"
 lean_module: "WitnessedDifference.BehavioralQuotient"
 lean_theorems:
   - "WitnessedDifference.BehavioralQuotient.greatest_invariant_relation"
-rust_oracle: "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs"
+rust_oracle: "code/rust/src/presentation/observers/behavioral.rs"
 test_tiers:
-  unit: "code/rust/tests/port/wdp/chapters.rs"
-  integration: "code/rust/tests/port/wdp.rs"
-  e2e: "code/rust/tests/port/wdp.rs"
-  mutation: "code/rust/tests/port/wdp/mutations.rs"
+  unit: "code/rust/tests/presentation/observers.rs"
+  integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+  e2e: "code/rust/tests/presentation/observers.rs"
+  mutation: "code/rust/tests/presentation/observers.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -29,29 +29,26 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **UUID**: `6a969a37-34b0-5ebb-afd4-2c1b3e6ae684`  
 > **Parent Derivation(s)**: TFQ-0540  
 > **Lean 4 Correspondence**: `WitnessedDifference.BehavioralQuotient` (`lean4/WitnessedDifference/BehavioralQuotient.lean`)  
-> **Python Mechanization**: `code/python/src/wdp/chapters/ch03_symmetry_retention.py` (`partition_refinement_congruence`)  
+> **Rust mirror**: [behavioral.rs](../../../code/rust/src/presentation/observers/behavioral.rs)
 
 ---
 
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Retaining behavioral distinctions across updates requires quotienting by update-congruent bisimulations.
+This source record maps the greatest-invariant-relation clause of WDP-CH03-O01 to `greatest_invariant_relation`. [Archived Appendix I.1](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
 
 ### 1.2 Formal Mathematical Statement
-For a finite automaton with states $S$, alphabet $\Sigma$, transition $\delta$, and readout $\gamma$, the coarsest bisimulation $\sim$ partitions $S$ such that $s_1 \sim s_2 \implies \gamma(s_1) = \gamma(s_2) \wedge \forall a \in \Sigma, \delta(s_1, a) \sim \delta(s_2, a)$.
+This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.
 
 ### 1.3 Admitted Structural Imports
 - **Admitted**: Finite transition systems and partition refinement algorithms.
 
 ### 1.4 Governing Obligation
-Compute coarsest behavioral quotient to establish minimal retention requirements.
+The source supplies total labelled updates and exact readout equality. Its greatest-relation claim compares every candidate action-invariant relation contained in the readout kernel.
 
 ### 1.5 Claim Hygiene Scope
-1. **What it supports**: Existence and uniqueness of maximal behavioral equivalence partition.
-2. **What it does not support**: Infinite-state dynamical attractors or non-computable transition semantics.
-3. **The narrowest defensible claim**: Hopcroft partition refinement computes the unique coarsest update-congruent quotient on finite systems.
-4. **The next test needed**: Stress-testing on cyclic automata with redundant clone states.
+The record covers the greatest relation. [DER-39](der_39_wdp_behavioral_quotient_finite_words.md) describes the rest of the checked quotient correspondence and the open proof clauses.
 
 ---
 
@@ -65,37 +62,33 @@ Compute coarsest behavioral quotient to establish minimal retention requirements
 - `WitnessedDifference.BehavioralQuotient.greatest_invariant_relation`
 
 ### 2.3 Axiom Audit & Proof Tactics
-All theorems compile cleanly under standard foundations (`propext`, `Quot.sound`, `Classical.choice`) with zero unproven placeholders (`sorry`). Proof tactics rely on constructive case analysis, discrete arithmetic (`omega`, `decide`), and induction over finite carriers.
+The [Lean verification receipt](lean_receipts/wdp_behavioral_quotient_verification.json) records the elaborated module in Lean 4.33.0 and its axiom dependencies. Both the greatest-relation theorem and the conditional stabilization theorem are axiom-free. The comparison-map uniqueness and surjectivity theorems use `Quot.sound`.
 
 ---
 
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Module**: `code/python/src/wdp/chapters/ch03_symmetry_retention.py`
-- **Function**: `partition_refinement_congruence`
+[The Rust Moore machine](../../../code/rust/src/presentation/observers/behavioral.rs) uses exact readouts and dense deterministic transition tables. It constructs the stable partition, quotient and comparison map.
 
 ### 3.2 Algorithmic Complexity
-Time $O(|\Sigma| \cdot |S| \log |S|)$; Space $O(|S|)$ partition blocks.
+Each implemented round groups states by their exact readout and the blocks of their successors under the supplied contexts. Strict refinements in the finite Rust table can only increase the block count. The Lean stabilization-correctness theorem takes one-step stability as a premise.
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
-Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Floating-point conversions are strictly barred by runtime type assertions. Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).
+The Rust constructor validates dimensions and target indices. The quotient operation requires a readout-respecting, action-invariant partition.
 
 ---
 
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-Exhibiting two bisimilar states with different observable traces refutes this derivation.
+An action-invariant relation contained in the readout kernel that pairs two states with different readouts after some finite word would refute the statement.
 
 ### 4.2 Concrete Negative Controls & Countermodels
-Testing distinct terminal states asserting they never merge into a common block.
+`der_39_mutation_non_congruence_refused` supplies a partition that merges different readouts and one without action stability. Both are refused.
 
 ### 4.3 Test Suite Integration
-- **Unit Test Tier**: `code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py`
-- **Integration Test Tier**: `code/python/tests/integration/test_canonical_chapters_lean_receipt_parity.py`
-- **E2E Test Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_chapter_mutations.py`
+`der_39_stabilized_partition_is_behavioral_and_greatest` compares a finite stable partition with the word-based relation and with every eligible relation on the fixture. Run `cargo test --offline --manifest-path code/rust/Cargo.toml --test presentation_observers der_39_stabilized_partition_is_behavioral_and_greatest`. [Direct suite](../../../code/rust/tests/presentation/observers.rs)
 
 ### 4.4 DAG Dependency Linkages
 - **Incoming Parent Nodes**: TFQ-0540

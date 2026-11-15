@@ -26,11 +26,9 @@
 //! anomalon@cdbd787a `omega_engine/crates_rs/omega_category_theory/src/finite_moore.rs`; it
 //! was located but not read, and no code is ported.
 //!
-//! Minimum stated by the Lean (`stabilization_horizon_le_card_sub_b0`, with
-//! `sharp_chain_general_witness` for attainment): task = reach the stable indistinguishability
-//! partition of a finite Moore machine; comparison class = the horizon-by-horizon refinement
-//! chain `R_0 ⊇ R_1 ⊇ ...`; cost measure = number of strict refinement steps `N`, bounded by
-//! `|S| - b_0` where `b_0` is the number of `R_0` classes.
+//! Lean bounds strict refinement counts from supplied class-count growth and an upper bound.
+//! The sharp-chain theorem exhibits a separating word. The Rust tests check the first stable
+//! horizon `N = |S| - b_0` for sizes 2 through 9, where `b_0` counts the `R_0` classes.
 //!
 //! `R_∞` / `BehavioralEq` quantify over all words in Lean; here they are the stable member of
 //! the chain, cross-checked against enumeration of words. A mirror, not a proof.
