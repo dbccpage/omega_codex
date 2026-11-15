@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 600 nodes: 369 on the seven rungs, 226 in bands off the ladder, 5 unsorted.
+The DAG has 601 nodes: 369 on the seven rungs, 227 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ The DAG has 600 nodes: 369 on the seven rungs, 226 in bands off the ladder, 5 un
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 68 | 3 | 8 |
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 29 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
-| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 17 | 3 | 0 |
+| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 18 | 3 | 0 |
 | Roads tried and not needed | Comparisons that test a rung or rebuild it under a different signature, with the assumptions stated. | 6 | 1 | 0 |
 
 ## Rung 1. Floor
@@ -138,11 +138,11 @@ Audit records, batch syntheses and bridges between source texts. Records about t
 
 DER-56, DER-19, DER-20, DER-33, OWE-12, DER-58, DER-72, DER-73, DER-74, DER-75, TFQ-0554, TFQ-0557, TFQ-0391, TFQ-0555, TFQ-0566, TFQ-0567, TFQ-0454, TFQ-0319, TFQ-0325
 
-### Outside models and analysis (20)
+### Outside models and analysis (21)
 
 Interval enclosures, extrapolation, routing and recurrence results. Tools that assume a host with rationals or reals.
 
-TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207, DER-9123, DER-9124, DER-9125, DER-9126, DER-9127, DER-9132, OWE-204, DER-9128, OWE-205, DER-9129, DER-9130, DER-9131
+TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207, DER-9123, DER-9124, DER-9125, DER-9126, DER-9127, DER-9132, OWE-204, DER-9128, OWE-205, DER-9129, DER-9130, DER-9131, DER-9133
 
 ### Roads tried and not needed (7)
 
