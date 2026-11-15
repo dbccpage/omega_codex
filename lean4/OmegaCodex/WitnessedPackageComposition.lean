@@ -2621,7 +2621,7 @@ theorem no_polySimulation_blankClean_to_clean :
   obtain ⟨p, _, hdec⟩ := inP_of_polySimulation sim allTrue_inP_blankCleanTm0
   exact cleanTM0_cannot_decide_allTrue ⟨p, hdec⟩
 
-/-- Restricted simulation lacking the input-reading `|x|` term; strictly weaker than `PolySimulation`. -/
+/-- Simulation with overhead bounded in source steps alone. The overhead budget has no input-length term. -/
 structure StepOnlySimulation (M1 M2 : CostModel) where
   compile : M1.Prog → M2.Prog
   compile_out : ∀ (p : M1.Prog) (x : List Bool), M2.out (compile p) x = M1.out p x
