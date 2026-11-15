@@ -1,0 +1,49 @@
+{
+  "schema": "lggr-transport-source-custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "files": [
+    {
+      "source_path": "code/rust/src/linear.rs",
+      "omega_path": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/linear.rs",
+      "sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2",
+      "bytes": 8069
+    },
+    {
+      "source_path": "code/rust/src/transport.rs",
+      "omega_path": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs",
+      "sha256": "7f0e886892e3f65bc813922eb50da238384ea78ea7f279a436bc6045078b7847",
+      "bytes": 2305
+    },
+    {
+      "source_path": "examples/faithful_transport.json",
+      "omega_path": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/faithful_transport.json",
+      "sha256": "8225b200e1337c4824a5a2a43e6ccac74fb27c35423b3d375c841c14cd7edbb7",
+      "bytes": 837
+    },
+    {
+      "source_path": "examples/lossy_transport.json",
+      "omega_path": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/lossy_transport.json",
+      "sha256": "588df99d4cf66b8f1f8e4f216ca3a31320d1a8970acb2ab37e753a9c8a59b51b",
+      "bytes": 320
+    },
+    {
+      "source_path": "lean4/LggrVII.lean",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "bytes": 13620
+    },
+    {
+      "source_path": "lean4/LggrVIII.lean",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "bytes": 429590
+    },
+    {
+      "source_path": "LICENSE",
+      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "bytes": 11366
+    }
+  ]
+}

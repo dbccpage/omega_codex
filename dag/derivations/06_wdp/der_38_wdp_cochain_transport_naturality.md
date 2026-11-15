@@ -28,87 +28,45 @@ lean_theorems:
   - "composed_square"
   - "retraction_reflects_repair"
   - "homotopy_agrees_on_closed_classes"
-rust_oracle: "NONE_YET"
-rust_oracle_gap: "no Rust check yet: the Python oracle code/python/src/wdp/standalone_calculi/cochain_transport.py was not ported because its function computed nothing (it returned its argument, a constant or a row count); this paper has no executable oracle"
+rust_oracle: "code/rust/src/wdp/linalg.rs"
+rust_oracle_gap: "Finite LGGR transport and retraction slice only; no executable coverage is asserted for all four generic declarations."
 test_tiers:
-  unit: "code/rust/tests/port/standalone_calculi.rs"
-  integration: "code/rust/tests/port/standalone_calculi.rs"
-  e2e: "code/rust/tests/port/standalone_calculi.rs"
-  mutation: "code/rust/tests/port/standalone_calculi.rs"
+  unit: "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
+  integration: "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
+  e2e: "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
+  mutation: "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-38: Witnessed-Difference Contravariant Cochain Pullback, Coboundary Commutation, and Repair-Relation Transport
+# DER-38: Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes
 
 ## §1. Mathematical Statement
 
-### 1.1 Context & Scope
-This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-38` (`WDP-COCHAIN-TRANSPORT-NATURALITY`) within stage `06_wdp`.
-
-### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/CochainTransport.lean, establishes contravariant cochain pullback along chain maps (pullback), commutation of coboundary maps with chain pullbacks under declared incidence compatibility (coboundary_pullback), preservation of coboundary differences under pullback (coboundary_diff_transport), and transport of the gauge-repair relation across chain maps (repair_transport).
-
-### 1.3 Admitted Structural Imports
-- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
-- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.CochainTransport`.
-
-### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.CochainTransport` (`lean4/WitnessedDifference/CochainTransport.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/cochain_transport.py`.
-
-### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `WitnessedDifference.CochainTransport` (`4` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/cochain_transport.py` within the declared finite discrete model.
-- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`.
-
----
+In lean4/WitnessedDifference/CochainTransport.lean, Repairs add d x y means there exists r with y = add x (d r). For arbitrary Type carriers and supplied binary operations, repair_transport sends repairs across maps preserving the operation and commuting with d; composed_square composes two commuting squares; retraction_reflects_repair pulls a target repair back when the backward map preserves the operation, commutes with d, and is a left inverse of the forward cochain map; homotopy_agrees_on_closed_classes gives a repair between two maps under the explicitly supplied filler, zero and right-unit laws on a closed input. These four declarations are the actual module inventory; no standalone pullback, coboundary_pullback or coboundary_diff_transport declaration is claimed. The LGGR C19/C20 package at dag/derivations/06_wdp/lggr_transport_recovery/recovery.json applies the retraction theorem to exact-image repair with right-projection operations, reuses the original generic collision lemma and DER-208 chord-drop results, and retains all source conjuncts. Noninjectivity excludes a left inverse but alone does not exclude reflection of exactness; the chord-drop fixture supplies that failure. Native Lean and exact rational Rust checks cover this transport slice, including the distinct original zero-projection JSON fixture. The Rust matrix checker requires both commuting squares and both degreewise left inverses, a stronger contract than the generic Lean reflection theorem. This is no claim of a full LGGR CLI migration, rational rank theorem, physical interpretation or LGGR retirement.
 
 ## §2. Formal Proof Correspondence
 
-### 2.1 Lean 4 Module
-- **Module**: `WitnessedDifference.CochainTransport`
-- **Source File**: `lean4/WitnessedDifference/CochainTransport.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_cochain_transport_verification.json`
+The canonical Lean module is unchanged. Its four theorems are:
 
-### 2.2 Primary Declarations & Theorems
-- `repair_transport`
-- `composed_square`
-- `retraction_reflects_repair`
-- `homotopy_agrees_on_closed_classes`
+- `repair_transport`: preservation of `Repairs` under an operation-preserving map and a commuting square.
+- `composed_square`: two commuting squares compose.
+- `retraction_reflects_repair`: a backward operation-preserving, commuting map that retracts the forward cochain map reflects a target repair.
+- `homotopy_agrees_on_closed_classes`: the supplied filler and zero/right-unit laws give a repair between the two maps on a closed input.
 
-### 2.3 Axiom Audit & Proof Tactics
-All declarations in `WitnessedDifference.CochainTransport` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`.
-
----
+Types, operations, differentials, maps and every displayed equation are hypotheses. The generic module does not construct a chain complex or a contravariant pullback. It does not contain the previously listed `pullback`, `coboundary_pullback` or `coboundary_diff_transport` declarations. That older prose has been corrected against the actual source. A supplied binary operation need not be a group operation. No norm, physical interpretation or unrestricted horn filling is inferred.
 
 ## §3. Computational Complexity / Mechanics
 
-### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `code/python/src/wdp/standalone_calculi/cochain_transport.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+The [C19/C20 recovery](lggr_transport_recovery/README.md) gives an exact-image specialisation by using right-projection operations in `Repairs`. It retains both source repair/nonrepairability conclusions. DER-208 supplies the chord-drop obstruction; the unchanged source supplies the general collision lemma. The new boundary theorem shows why noninjectivity alone is insufficient to assert failure of exactness reflection.
 
-### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
+The [native check](../../../code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs) exercises exact rational matrix operations, original JSON fixtures, unchanged source Rust, actual Lean statements and executions, and rejected mutations. Matrix verification checks a stronger contract than the minimal reflection theorem: both commuting squares and both degreewise left inverses. Shape failures never produce evidence. This finite check does not certify arbitrary Rust execution, formalize the rational rank criterion, or cover all generic DER-38 theorems.
 
-### 3.3 Exact Arithmetic & Refusal Semantics
-Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
-
----
+The [execution summary](lggr_transport_recovery/execution/summary.json), [source custody](lggr_transport_recovery/source_custody.json), and [bound inputs](lggr_transport_recovery/inputs.json) state the exact scope and replay. The [earlier canonical receipt](lean_receipts/wdp_cochain_transport_verification.json) is preserved as historical evidence; its contents are not replaced by current execution.
 
 ## §4. Falsification Criteria / Negative Controls
 
-### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.CochainTransport` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/cochain_transport.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_cochain_transport_verification.json`.
+The native replay rejects three changed Lean proofs (missing retraction, missing backward square, and replacing the obstructed chord with the exact chord) and a corrupted finite oracle verdict. Matrix checks separately refuse each broken law and malformed shapes. The generic hypotheses and finite comparison domain remain part of the claim.
 
-### 4.2 Concrete Negative Controls & Countermodels
-Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+### Remaining obligations
 
-### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_standalone_calculi_unit.py`
-- **Integration Tier**: `code/python/tests/integration/test_m5_standalone_calculi_pipeline.py`
-- **End-to-End Tier**: `code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`
-
-### 4.4 DAG Dependency Linkages
-- **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-13`, `DER-37`
-- **Downstream Children**: `DER-42`, `DER-47`, `DER-48`, `DER-51`, `DER-54`, `DER-71`
+No existing LGGR paper or file is removed. Full CLI and library API migration, general rational rank formalization, C15-C18 cochain recovery, and wider semantic reconciliation remain separate obligations. The Python oracle named by the earlier generated manuscript was not a valid executable counterpart; this page makes no current Python replay claim.

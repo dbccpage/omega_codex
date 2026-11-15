@@ -1,0 +1,5 @@
+'LggrTransportRecovery.recover_retraction' does not depend on any axioms
+'LggrTransportRecovery.recover_noninjective' depends on axioms: [propext]
+'LggrTransportRecovery.recover_streaming' does not depend on any axioms
+'LggrTransportRecovery.recover_exactness_collision' depends on axioms: [propext, Quot.sound]
+'LggrTransportRecovery.noninjective_can_reflect' depends on axioms: [propext]

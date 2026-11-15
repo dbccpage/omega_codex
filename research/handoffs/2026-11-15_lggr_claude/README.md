@@ -8,7 +8,7 @@ The user paused the migration goal on 2026-11-15 and requested a reviewed, merge
 - PR #222: scoped C15-C18 recovery through DER-51/114/214, including the arbitrary rational weighted single-cycle minimum. Its 13 result audits, 1719 native comparisons and 51 regressions are recorded in the cochain package.
 - The minimax family is already on main through PR #216; reuse DER-219 and its rational common-denominator helper.
 
-The final merge and remaining-record report will identify the remote commits. A PR label or the generic PERFECTED audit status is not semantic equivalence or deletion authorization.
+See [the remaining-DAG report](REMAINING.md) and its [machine-readable accounting](remaining_dag.json). PR #222 is merged at 4be88e5f7f4beb38c2b5242d09039f7bbedc7c9f; the final PR #220 integration records its accepted commit on GitHub. A PR label or the generic PERFECTED audit status is not semantic equivalence or deletion authorization.
 
 ## Unfinished forest extension
 

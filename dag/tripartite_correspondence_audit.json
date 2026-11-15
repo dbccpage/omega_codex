@@ -36,8 +36,8 @@
       "lean_missing": 94,
       "checks_present": 499,
       "checks_missing": 104,
-      "gated_nodes": 194,
-      "gated_execution_verified": 50,
+      "gated_nodes": 195,
+      "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 253,
       "prose_documented": 603,
@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10204,
     "lean_formalized_total_modules": 382,
-    "unique_rust_checks": 321,
+    "unique_rust_checks": 322,
     "nodes_with_rust_checks_count": 499,
     "rust_verified": true,
-    "rust_files_present": 822,
+    "rust_files_present": 823,
     "rust_mechanized_nodes_count": 253
   },
   "perfected_nodes": [
@@ -5227,7 +5227,7 @@
       "code": "WDP-COCHAIN-TRANSPORT-NATURALITY",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
-      "title": "Witnessed-Difference Contravariant Cochain Pullback, Coboundary Commutation, and Repair-Relation Transport",
+      "title": "Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -5258,18 +5258,35 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+            "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+            "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "NO_GATED_CHECKS",
-          "gated_execution_status": "NONE",
-          "gated_checks": [],
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+              "commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
+            }
+          ],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
@@ -5285,16 +5302,29 @@
               "code/rust/tests/integration/test_wdp_po_integration.rs",
               "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
               "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ],
+            "rust_modules": [
+              "code/rust/src/wdp/linalg.rs",
+              "code/rust/src/spine/succession/prefix_endpoint.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 12,
           "doc_files": [
             "docs/research_map.md",
             "dag/README.md",
-            "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md"
+            "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md",
+            "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
+            "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+            "dag/derivations/06_wdp/lggr_transport_recovery/Statements.lean",
+            "dag/derivations/06_wdp/lggr_transport_recovery/Oracle.lean",
+            "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json"
           ],
           "research_map_refs": [
             "N26",
@@ -46779,12 +46809,13 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 4,
+          "scripts_count": 5,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
             "code/rust/tests/spine/succession.rs",
-            "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs"
+            "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+            "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -46825,6 +46856,21 @@
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+              "commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
             }
           ],
           "ungated_checks": [
@@ -46835,13 +46881,14 @@
           "rust_mechanization": {
             "rust_modules": [
               "code/rust/src/spine/succession/prefix_endpoint.rs",
-              "code/rust/src/spine/succession/lggr_history.rs"
+              "code/rust/src/spine/succession/lggr_history.rs",
+              "code/rust/src/wdp/linalg.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 11,
+          "doc_files_count": 20,
           "doc_files": [
             "docs/research_map.md",
             "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
@@ -46853,7 +46900,16 @@
             "dag/derivations/08_succession/lggr_history_recovery/Statements.lean",
             "dag/derivations/08_succession/lggr_history_recovery/Oracle.lean",
             "dag/derivations/08_succession/lggr_history_recovery/inputs.json",
-            "dag/derivations/08_succession/lggr_history_recovery/execution/summary.json"
+            "dag/derivations/08_succession/lggr_history_recovery/execution/summary.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
+            "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+            "dag/derivations/06_wdp/lggr_transport_recovery/Statements.lean",
+            "dag/derivations/06_wdp/lggr_transport_recovery/Oracle.lean",
+            "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+            "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json"
           ],
           "research_map_refs": [
             "RT-07"
