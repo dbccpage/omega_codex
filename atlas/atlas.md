@@ -1219,6 +1219,8 @@ OBL-04 is closed for the declared finite scope. Anomalon's Lean evaluator and Ru
 
 ### Certificates: how a minimum is witnessed
 
+When a plan only needs a common admissible action, it can stop as soon as one action works across the remaining situations. Exact local Bellman checks determine the least worst-case total read price and distinguish impossibility from an insufficient budget. In the DER-117 three-way fixture one read at cost 1 suffices. Lean checks all seven nonempty rows and the pinned Anomalon and Codex solvers agree on those rows and on the larger finite replay [DER-9135]. [Derivation and replay](../dag/derivations/09_information/der_9135_common_action_bellman.md).
+
 A minimum over infinitely many potentials is witnessed from the other side. A dual witness is a vector $z$ on the edges that annihilates every coboundary, $\langle z, d_0 u\rangle = 0$, and lies in the weight box, $\lvert z_e \rvert \le w_e$. Then for every repair $u$,
 
 $$ \langle z, \varphi \rangle = \langle z, \varphi - d_0 u \rangle \le \lVert z \rVert_\infty \, \lVert \varphi - d_0 u \rVert_1 , $$
@@ -2291,6 +2293,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9131 · LGGR I P3: source-bound reference engine API with explicit Rust adaptations](atlas_claim_ledger.md#der-9131) | DERIVED | Outside models and analysis | Yes |
 | [DER-9133 · LGGR F2: local minima and Horner derivatives](atlas_claim_ledger.md#der-9133) | DERIVED | Outside models and analysis | Yes |
 | [DER-9134 · Actor report, priced inspection, and permission](atlas_claim_ledger.md#der-9134) | DERIVED | Authority and receipts | Yes |
+| [DER-9135 · Common-action Bellman certificate and Rust replay](atlas_claim_ledger.md#der-9135) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

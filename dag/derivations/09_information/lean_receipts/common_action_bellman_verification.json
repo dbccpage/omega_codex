@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CommonActionBellman.lean",
+  "source_sha256": "3007b561e8d9d471204d267e14a70e70f8b83c2c2e725bb2eaf6af9e4e1fc92e",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "worst_fits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "read_value_fits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_rows_checked": [
+      "propext",
+      "Quot.sound"
+    ],
+    "any_plan_bounds_row": [
+      "propext"
+    ],
+    "checked_row_constructs_plan": [
+      "propext"
+    ],
+    "checked_row_iff_budget": [
+      "propext"
+    ],
+    "checked_row_exact_minimum": [
+      "propext"
+    ],
+    "checked_row_none_iff": [
+      "propext"
+    ],
+    "bellman_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ThreeWay.table_exact": [
+      "propext"
+    ],
+    "ThreeWay.minimum_one": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "three_way_comparison": {
+    "masks_checked": 7,
+    "equivalent_rows": [
+      "0:a0",
+      "0:a1",
+      "0:a1",
+      "0:a0",
+      "0:a0",
+      "0:a2",
+      "1:t1"
+    ],
+    "rust_receipt": "dag/derivations/09_information/der_9135/rust_replay.json"
+  }
+}

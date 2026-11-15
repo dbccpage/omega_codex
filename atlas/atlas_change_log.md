@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Common-action Bellman certificate
+
+DER-9135 extends the DER-117 common-action criterion with a checked Bellman certificate. It records the exact three-way Lean rows and the comparison between the Codex solver and the source-pinned Anomalon module. [Claim](atlas_claim_ledger.md#der-9135).
+
 ## Actor/report experiment
 
 DER-9134 traces the constant report, priced inspection, and separate dispatch permission through the claim ledger, Lean proofs, and executed Rust comparison. [Claim](atlas_claim_ledger.md#der-9134).
