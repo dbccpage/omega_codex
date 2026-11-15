@@ -92,6 +92,8 @@ The [LGGR H2 adaptive policy replay](../dag/derivations/architecture_review/2026
 
 The [paper-run authorization replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#paper-run-authorization-and-the-institutional-mandate) connects the separate native receipt check and the pinned Lean admission model. The [DAG evidence receipt](../dag/derivations/architecture_review/2026-11-13/evidence/paper_run_authorization/receipt.json) records the tested wires, the exact proof references and the open teamwork-to-action edge.
 
+The [renamed Python definition dispositions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#ownership-of-the-remaining-renamed-python-definitions) trace 22 additional matching groups to pinned contexts and export decisions. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_rename_context/receipt.json) retains the 117 line comparisons and exact source bindings.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

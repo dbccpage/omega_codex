@@ -16,7 +16,7 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
-[ran] The [Python source census](../architecture_foundations_review_2026-11-13.md#python-definition-matches-and-ownership) found 30 matching definition groups with renamed functions. Eight reviewed pairs now carry proposed owners in the duplicate inventory.
+[ran] All 30 renamed groups in the [Python definition index](../architecture_foundations_review_2026-11-13.md#ownership-of-the-remaining-renamed-python-definitions) now have source dispositions. The follow-up measured 117 pairs across 77 paths and records which caller contracts and fixture domains must be preserved.
 
 [ran] The seven pinned trees are [Anomalon `063b897e`](https://github.com/dbccpage/anomalon/tree/063b897e8bd41368c808b0ea7af3033c87079144), [PFP `0e47e7fe`](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/tree/0e47e7fe9bdfa39815ee2a73e553f50a224f763f), [LGGR `0b026fac`](https://github.com/dbccpage/local_green_global_red_lggr/tree/0b026fac77076df047bcc77f2dfd6533d9e91f11), [Codex `368ce91b`](https://github.com/dbccpage/omega_codex/tree/368ce91b501b69ef8a09bab567e964514fc33a51), [Institutions `16e81caa`](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/tree/16e81caa5226b4b97bd4c92bcb55b2b85719d64d), [Genesis `217130a6`](https://github.com/dbccpage/19L57G1/tree/217130a61a1c591d42f746f7508ffa27b6f7b03b), [TFQ `99eeda8e`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/99eeda8e8f2bcacac60bac36c96c76513c066cae). `dual_homes.json` stores full pins, paths, blob hashes and comparison methods. LOC count nonblank lines. Test counts are declarations or attributes in the named scope.
 
