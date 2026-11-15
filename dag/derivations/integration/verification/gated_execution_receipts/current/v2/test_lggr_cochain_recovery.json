@@ -20,12 +20,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "545ba2b1ad4a195898d5e179e78d1d05669f1277",
+  "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.99.0",
   "platform": "windows-x86_64",
-  "recorded_at": "2026-11-15T22:07:56+00:00",
+  "recorded_at": "2026-11-15T22:26:51+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -33,7 +33,7 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs": "f0cefe95a2b0b59d97462259b4e09adcdd376295cbb5bc9509e95569b0b2f2e0",
+    "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs": "d374c17804b22df2be492ea894238a84f5ab1078691a400c2ab004297e51226f",
     "dag/derivations/06_wdp/lean_receipts/wdp_obstruction_verification.json": "9c17ce751b31a110772412cab0f07dc51716d5873d507ee0fb4b30f4e38e8d21",
     "dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json": "d85c22051ea03ac2bba3da1f2ccae2b3e37ec5f9b622ac7256f7fe4d770c1f59",
     "dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json": "f4dd35ee4225c511024bb93fe97f1080a110b4bb39f5773c21a10ac1041df140",

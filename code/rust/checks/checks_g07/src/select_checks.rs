@@ -38,7 +38,7 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 
 pub const REPO_DIRS: &[&str] =
-    &["lean4", "scripts", "docs", "dag", "code", "tests", "evidence", "audit", "atlas", "research", "education", "ci"];
+    &["lean4", "scripts", "docs", "dag", "code", "tests", "evidence", "audit", "atlas", "research", "education", "ci", "operations"];
 pub const PROSE_SUFFIXES: &[&str] = &[".md", ".txt", ".pdf", ".tex", ".bib", ".png", ".jpg", ".svg", ".html"];
 /// Directories that are bases for building paths, not dependencies on everything beneath.
 pub const BASE_DIRS: &[&str] = &["code/rust", "code/rust/checks"];
