@@ -1,0 +1,133 @@
+{
+  "schema": "omega.lggr_collision_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+  "canonical_node": "DER-153",
+  "canonical_runtime_functions": [
+    "verify_report_collision_obstruction",
+    "report_fiber_decoder",
+    "error_states"
+  ],
+  "claims": [
+    {
+      "id": "LGGR-C01",
+      "layer": "1_descent",
+      "title": "A collision refutes every decoder",
+      "statement": "If p(x) = p(y) and q(x) != q(y), no map D with D(p(z)) = q(z) for all z exists.",
+      "status": "PROVED_LEAN",
+      "scope": "general",
+      "sources": [
+        "lggr/descent.py",
+        "examples/report_collision.json"
+      ],
+      "lean_theorems": [
+        "LggrVII.collision_blocks_factorization"
+      ],
+      "rust_tests": [
+        "c01_collision_refutes_every_decoder"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C03",
+      "layer": "1_descent",
+      "title": "Postprocessing preserves collisions",
+      "statement": "For any deterministic f : A -> A', a collision of (p, q) is a collision of (f o p, q); postprocessing cannot restore a decoder.",
+      "status": "PROVED_LEAN",
+      "scope": "general",
+      "sources": [
+        "lggr/descent.py"
+      ],
+      "lean_theorems": [
+        "LggrVII.postprocessing_preserves_collision",
+        "LggrVIII.postprocessing_preserves_streaming_collision"
+      ],
+      "rust_tests": [
+        "c03_postprocessing_preserves_collision"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C01"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C04",
+      "layer": "1_descent",
+      "title": "Verdict ceiling on a colliding pair",
+      "statement": "Any report-only evaluator E : A -> B disagrees with q on at least one member of a colliding pair.",
+      "status": "PROVED_LEAN",
+      "scope": "general",
+      "sources": [
+        "lggr/descent.py"
+      ],
+      "lean_theorems": [
+        "LggrVII.verdict_ceiling_on_collision",
+        "LggrVIII.streaming_verdict_ceiling",
+        "LggrVIII.single_colliding_pair_error_lower_bound"
+      ],
+      "rust_tests": [
+        "c04_verdict_ceiling_on_collision"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C01"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    },
+    {
+      "id": "LGGR-C11",
+      "layer": "1_descent",
+      "title": "Online collision monotonicity",
+      "statement": "A report-fiber collision present in a trace persists in every extension of the trace; an online monitor's collision verdict never retracts.",
+      "status": "PROVED_LEAN",
+      "scope": "general",
+      "sources": [
+        "lggr/streaming.py",
+        "cookbooks/01_online_fiber_monitoring.py"
+      ],
+      "lean_theorems": [
+        "LggrVIII.collision_monotonicity"
+      ],
+      "rust_tests": [
+        "c11_online_collision_monotonicity",
+        "cookbook01_online_fiber_collision"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C01"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    }
+  ],
+  "new_derivation_nodes": 0,
+  "status": "LOCAL_RECOVERY_PASSED_PENDING_REMOTE",
+  "retirement_eligible": false,
+  "checks": {
+    "lean_bridges": 7,
+    "axiom_free": 7,
+    "lean_rust_rows": 15552,
+    "row_sha256": "c4ed970fb1dbe195b7aab6a7431030d68e7e4417a764e769b3d358a2d881450a",
+    "source_runtime_tables": 9331,
+    "prefix_updates": 44790,
+    "error_counts": 15552,
+    "postprocessing_equalities": 3645,
+    "typed_json_pairs": 100,
+    "rejected_controls": 4,
+    "execution": "dag/derivations/09_information/lggr_collision_recovery/execution/replay.txt",
+    "execution_sha256": "524ba60f5d1b70e0e133532c5f9550ede17a2731c1eb0bcd2b1c611315c61733"
+  },
+  "limits": [
+    "Scope is four core claims, not the other results contained in the preserved complete source modules.",
+    "Runtime labels may repeat. The theorem state is an occurrence or a supplied fixed state with functional reports, not automatically the label.",
+    "Preserved JSON equality is canonical text equality, including number spelling.",
+    "No decoder extraction theorem for C02 is claimed here.",
+    "No published paper or LGGR file is deleted."
+  ]
+}
