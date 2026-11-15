@@ -257,5 +257,11 @@
     "skipped": 0,
     "inputs": 24,
     "audited_declarations": 11
+  },
+  "latest_integration": {
+    "base": "8de3b2e5e6918138c32a29c2bdac34e83c8a0f19",
+    "evidence": "dag/derivations/08_succession/lggr_history_recovery/execution/integration_8de3b2e5.json",
+    "proof_and_runtime_inputs_unchanged": 24,
+    "native_receipt_unchanged": true
   }
 }

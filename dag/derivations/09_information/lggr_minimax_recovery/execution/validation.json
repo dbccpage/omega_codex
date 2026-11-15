@@ -1,0 +1,130 @@
+{
+  "schema": "omega.lggr_minimax_validation/1",
+  "base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "native_test_commit": "d1bd840bf4783e4adbf7c1390da0fc5502652499",
+  "checks": [
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/workspace.txt",
+      "sha256": "964ffb1899a26a158cb906f44ec083947b3876f124932f772cffc9075ddfefb4",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/dag.txt",
+      "sha256": "e08c4b1cfd6284d5a0905ed16898212e69baf264e7a512ebd7f53ca26ea54f04",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/atlas.txt",
+      "sha256": "6def1f36b2d76da87c35eafd3ded13cb093563a2e76f74c03fe0d76290f3d4b8",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/gated.txt",
+      "sha256": "65bdf6a280c70744133c156a252671f7bd464837bf91ffea6f8f4a83154190d6",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/audit.txt",
+      "sha256": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/catalog.txt",
+      "sha256": "95e39cb4a11812f2c179da09caf325c8cef53b8e12d1eec8af9827f685339703",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/fisher.txt",
+      "sha256": "88d6a1c9b433a8129621551b4ea952d1e3a9db3aebf9f43e4914b058cc7976ec",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/regressions.txt",
+      "sha256": "1149972952f05e41e2032a89dd4602250a067c3ad84fc6f7f3454d491d940355",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/existing-runtime.txt",
+      "sha256": "6fb685a085e5e7f42536131a206c1ca80c2e48e1e2f21cf34c495fde38c73bd6",
+      "result": "PASS"
+    }
+  ],
+  "native_outputs": [
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/corrupt.txt",
+      "sha256": "cecd49035253fea6238ee37134e19d64eda82751e90d44f16669a31185618452"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/double_lower_bound.txt",
+      "sha256": "6b30099e298bc50c3e01f4bfa0e5ceb296331ffb9d73ef5d6ac61e3a610caa7b"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/integer_floor_for_ceiling.txt",
+      "sha256": "01a7e82428c13f6112747c4c7019cf9c781d511db2b4f45d52b5e076ba4d0e67"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/midpoint_sign.txt",
+      "sha256": "b1ab00d7581bddac856c3d292a870b00e696ad3f4775c6e3809e8456aa9e0174"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/MinimaxRecovery.txt",
+      "sha256": "8a9c4090d67cb185757845b98196642bfed1cf5460405386f4d443b84d6510e3"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/oracle.txt",
+      "sha256": "7def221c9fcecaaf4c818db314e33b2c2cf1282982fb8c69639263ab9fd6fbf3"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/quarter_radius.txt",
+      "sha256": "6ce94e28d8caf57c5d5ee12dfc6178dda9851e3b357c135f6adb2953b2891074"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/execution/committed-run/SourceBridge.txt",
+      "sha256": "4994f69beef10efe3e987c26f6af5c06d1f5b701344a1f88265ac2a3aebd83fe"
+    }
+  ],
+  "regressions": [
+    23,
+    13,
+    6
+  ],
+  "existing_runtime_tests": 8,
+  "native_tests": 2,
+  "skipped": 0,
+  "axiom_audits": 11,
+  "corpus": {
+    "tables": 2113,
+    "rational_decoder_instances": 52825,
+    "integer_grid_pairs": 66,
+    "overflow_refusal_cases": 5,
+    "runtime_semantic_controls": 3,
+    "proof_mutants_rejected": 4,
+    "corrupt_oracle_outputs_rejected": 1
+  },
+  "review": {
+    "new_nodes": 0,
+    "new_edges": 2,
+    "changed_nodes": [
+      "DER-219"
+    ],
+    "acyclic": true,
+    "source_custody_files": 4,
+    "bound_inputs": 26,
+    "original_DER219_lean_and_receipt_unchanged": true,
+    "original_canonical_rust_unchanged": true,
+    "no_blocking_findings": true,
+    "mathematical_scope": "Attained least nonnegative uniform error bound over all rational report decoders on finite rational tables, including empty-table convention; integer ceiling and all source C21 conjuncts.",
+    "runtime_scope": "Checked i64 kernel after exact common scaling; explicit overflow refusals. Integer two-point adapter uses widened arithmetic. No general machine-code verification is asserted.",
+    "repairs": [
+      "Explicit type information repaired the initial Lean scaling inference and Rust BigInt multiplication; failed logs retained.",
+      "Restored pinned source Rust after recursive Rustfmt mutation and added rustfmt::skip; failed receipt retained, new receipt passed.",
+      "All eleven result axiom sets checked exactly; runtime negative controls calculate the rejected alternatives.",
+      "Generated catalog line endings normalized to LF without changing parsed content."
+    ]
+  },
+  "limits": [
+    "No full workspace test run or full default Lake build is claimed. Scoped proof/source/dependency builds and the path-required Rust workspace/Fisher compilation passed.",
+    "The unchanged canonical integer module has its own historical receipt; the new receipt establishes this extension. Coarse audit classifications stay unchanged.",
+    "No merge authorization, LGGR deletion, full publication custody, Python/CLI retirement or real-valued minimax claim."
+  ]
+}

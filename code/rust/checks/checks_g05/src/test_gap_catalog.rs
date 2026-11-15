@@ -450,16 +450,19 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         let non_meta = node_checks.iter().any(|c| !is_meta_check(c));
         let standalone = non_meta || rust;
         let meta_only = !node_checks.is_empty() && !standalone;
-        // A pending review has no authored edge census. Read its current graph
-        // instead of propagating the zero defaults from an earlier generation.
-        // Reviewed entries retain their historical review inputs.
-        let edge = |k: &str| {
+        // Coverage describes the current DAG. Keep the authored edge census
+        // in the review summary for entries with a completed review.
+        let edge_count = |endpoint: &str| {
+            J::i(inp.dag.g("edges").items().iter()
+                .filter(|edge| edge.g(endpoint).as_str() == Some(nid.as_str())).count())
+        };
+        let incoming = edge_count("to");
+        let outgoing = edge_count("from");
+        let reviewed_edge = |key: &str, current: &J| {
             if review_pending {
-                let endpoint = if k == "incoming_edge_count" { "to" } else { "from" };
-                J::i(inp.dag.g("edges").items().iter()
-                    .filter(|e| e.g(endpoint).as_str() == Some(nid.as_str())).count())
+                current.clone()
             } else {
-                cov2.get(k).cloned().unwrap_or_else(|| J::i(0))
+                cov2.get(key).cloned().unwrap_or_else(|| J::i(0))
             }
         };
         let strs = |v: &Vec<String>| J::arr(v.iter().map(|s| J::s(s.clone())));
@@ -479,8 +482,8 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                     ("rust_checks", artifacts.get("rust_checks").cloned().unwrap_or_else(|| J::Arr(vec![]))),
                     ("standalone_rust_mechanization", J::Bool(standalone)),
                     ("meta_validation_only", J::Bool(meta_only)),
-                    ("incoming_edge_count", edge("incoming_edge_count")),
-                    ("outgoing_edge_count", edge("outgoing_edge_count")),
+                    ("incoming_edge_count", incoming.clone()),
+                    ("outgoing_edge_count", outgoing.clone()),
                 ]),
             ),
             (
@@ -520,8 +523,8 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                         "integration_seams",
                         J::s(format!(
                             "Incoming edges: {}, Outgoing edges: {}.",
-                            py_str(&edge("incoming_edge_count")),
-                            py_str(&edge("outgoing_edge_count"))
+                            py_str(&reviewed_edge("incoming_edge_count", &incoming)),
+                            py_str(&reviewed_edge("outgoing_edge_count", &outgoing))
                         )),
                     ),
                     ("admission_traceability", if discharged_obligation {

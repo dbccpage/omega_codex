@@ -80,3 +80,12 @@ its digest is embedded in the Rust test. The [gated receipt](../../../../docs/ga
 binds that test to a Git commit. [Execution evidence](execution/summary.json) distinguishes the final
 native run, repository integration checks and preserved failed attempts. Earlier
 DER-208 and source receipts are unchanged. Hosted Actions are not used here.
+
+## Current-main integration
+
+[The later integration record](execution/integration_8de3b2e5.json) records main at
+`8de3b2e5`, the unchanged 24-input native proof/runtime closure, conflict resolution,
+and 51 passing combined regressions. Earlier execution evidence is preserved.
+The recovery changes only DER-208 and adds no nodes or edges to the 603-node,
+1,931-edge graph. The integration record also distinguishes externally merged
+PRs from actions performed by this recovery.

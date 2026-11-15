@@ -1,0 +1,162 @@
+{
+  "schema": "omega.lggr_proposal_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+  "claim": "LGGR-PI-P5",
+  "source_record": {
+    "kind": "CLAIM_LEDGER_ROW",
+    "source_id": "P5",
+    "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+    "start_line": 87,
+    "end_line": 87,
+    "sha256": "d91901cf38e8fcff26da7ee74111ca8f4d7b9b47bbb8326866b259fae413fb79",
+    "text": "| P5 | Conditional theorem | Proposal-weighted kernels compose under G1–G4. | Lean P5_proposal_weighted_composition_under_G1_G2_G3_G4; Python proposal/hybrid tests. |",
+    "fields": {
+      "ID": "P5",
+      "Status": "Conditional theorem",
+      "Statement": "Proposal-weighted kernels compose under G1–G4.",
+      "Evidence and limit": "Lean P5_proposal_weighted_composition_under_G1_G2_G3_G4; Python proposal/hybrid tests."
+    },
+    "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L87-L87"
+  },
+  "source_declarations": [
+    {
+      "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4",
+      "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4 : ∀\n  {Boundary Left Right : Type} (rows : List (PaperAE004.BoundaryRow Boundary Left Right)) (evalLeft : Left → Int)\n  (evalRight : Right → Int) (proposalLeft actionLeft : Left → Int) (proposalRight actionRight : Right → Int)\n  (globalEval globalProposal globalAction : PaperAE004.SegmentPair Boundary Left Right → Int),\n  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n      p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n        globalEval p = evalRight p.right * evalLeft p.left) →\n    (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n        p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n          globalProposal p = proposalRight p.right * proposalLeft p.left) →\n      (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n          p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n            globalAction p = actionRight p.right * actionLeft p.left) →\n        PaperAE004.flatKernel (List.map PaperAE004.BoundaryRow.pairs rows)\n            (PaperAE004.proposalWeightedContribution globalEval globalProposal globalAction) =\n          PaperAE004.matrixKernel rows\n            (fun left => evalLeft left * PaperAE004.proposalActionWeight proposalLeft actionLeft left) fun right =>\n            evalRight right * PaperAE004.proposalActionWeight proposalRight actionRight right",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "canonical_nodes": [
+    "DER-344",
+    "DER-9101"
+  ],
+  "recovered_theorems": [
+    "sum_transport",
+    "flatten_map_transport",
+    "cartesian_transport",
+    "row_factor_from_omega",
+    "matrix_factor_from_omega",
+    "recover_P5_source",
+    "recover_P5_independent_corpus"
+  ],
+  "raw_sources": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "same": true
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "same": true
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "sha256": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
+      "same": true
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean",
+      "sha256": "3142e58a5a550a60cec4a6ddafe59b5ab9e7e3be7958f8d5d7daf33f160ee465",
+      "same": true
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "sha256": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
+      "same": true
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean",
+      "sha256": "d6b20aa4594ff27c596eb1df431e944f624740bef794e56ad5a6f6bf84dbdeda",
+      "same": true
+    }
+  ],
+  "lf_inputs": [
+    [
+      "dag/derivations/09_information/lggr_proposal_recovery/ProposalRecovery.lean",
+      "f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04"
+    ],
+    [
+      "dag/derivations/09_information/lggr_proposal_recovery/Oracle.lean",
+      "b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee"
+    ],
+    [
+      "lean4/WitnessedDifference/PathSum.lean",
+      "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+    ],
+    [
+      "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
+    ],
+    [
+      "lean-toolchain",
+      "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    ],
+    [
+      "code/rust/checks/checks_g09/tests/test_lggr_epk.rs",
+      "e7dfe9bf0e27ea442a974a64465fc16e05bee8b0976107039e4f8f0f4d86aeb0"
+    ],
+    [
+      "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
+      "353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8"
+    ],
+    [
+      "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
+      "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"
+    ]
+  ],
+  "test_sha256_lf": "35ae31dd25fa7cb51373807acd72d6760e81697f8fbb7629da5db607101f7eb1",
+  "new_derivation_nodes": 0,
+  "retirement_eligible": false,
+  "status": "LOCAL_REPLAY_PASSED_PENDING_REMOTE_INTEGRATION",
+  "scope": "Exact original integer row statement and independent finite-corpus Boolean-evaluator specialization. Real exponential weights remain open. The published congruence helper is reused; canonical PathSum supplies product-of-sums, and canonical C1 supplies independent-corpus composition.",
+  "checks": {
+    "actual_lean": true,
+    "result": "PASS",
+    "rows": 5670,
+    "source_rows": 4374,
+    "independent_corpus_rows": 1296,
+    "row_sha256": "6c022d6f29d790baff2dc53202833163ffead3ff9f87bd7a5ec2e32aec444363",
+    "omitted_factor_counterexamples": [
+      1232,
+      1224,
+      2016
+    ],
+    "multiplicity_counterexamples": 256,
+    "rejected_controls": 7,
+    "audited_theorems": 7,
+    "axiom_free": 2,
+    "propext_only": 4,
+    "propext_and_quot_sound": 1,
+    "execution": "dag/derivations/09_information/lggr_proposal_recovery/execution/first-replay.txt",
+    "execution_sha256": "45e7313326a3d442fbd868703c0427511e8443219149fddcd93ec7fa305567ca",
+    "proof": {
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/proof.txt",
+      "sha256": "39de35a0624c97b624c4786471e31523fba38ea5a843a62e3337995bcadc2c07"
+    },
+    "controls": {
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/controls.json",
+      "sha256": "468c323e099544cb451422f95c9c62a948ff36766435f7352756c11c417236fa"
+    },
+    "existing_p3": {
+      "tests": 12,
+      "execution": "dag/derivations/09_information/lggr_proposal_recovery/execution/p3-existing.txt",
+      "sha256": "9d4c9162f0ea53f992b5bc5418168fc45c38f07b3bc3365ea43facf189a75ebd",
+      "scope": "Existing P3 runtime regression, including action/proposal/hybrid weights and 48 two-boundary composition cases; not real-exponential formalization."
+    },
+    "receipt": {
+      "path": "docs/gated_execution_receipts/test_lggr_proposal_recovery.json",
+      "sha256": "ecd3233b8eae011bddfd83a628f4a8c5f31faa519545b757ce2ce45dd5b125e8",
+      "commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5"
+    },
+    "receipt_binding": "The standard receipt binds the Rust test; its literal hashes bind recovery, oracle, source closure, canonical modules and reused P3 files."
+  }
+}

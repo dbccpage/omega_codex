@@ -1,0 +1,66 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_minimax_recovery\19504-1794745629597118800\midpoint_sign.lean:118:2: error: 'change' tactic failed, pattern
+  (a + b) / (1 + 1) + (b - a) / (1 + 1) = b
+is not definitionally equal to target
+  half (a - b) + half (b - a) = b
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_minimax_recovery\19504-1794745629597118800\midpoint_sign.lean:135:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  half (?a - ?b) + half (?b - ?a)
+in the target expression
+  half (a + b) + half (b - a) - t = b - t
+
+a b t : Rat
+ha : a ≤ t
+hb : t ≤ b
+⊢ half (a + b) + half (b - a) - t = b - t
+LggrMinimaxRecovery.finite_common_scale (qs : List Rat) :
+  ∃ d, 0 < d ∧ ∃ encode, ∀ (q : Rat), q ∈ qs → q * Q.ofInt d = Q.ofInt (encode q)
+LggrMinimaxRecovery.integer_pair_floor (a b z : Int) (hab : a ≤ b) : b - a ≤ 2 * integerError a b z
+LggrMinimaxRecovery.integer_optimum_is_ceiling (a b : Int) (hab : a ≤ b) :
+  integerError a b ((a + b) / 2) = (b - a + 1) / 2 ∧ ∀ (z : Int), (b - a + 1) / 2 ≤ integerError a b z
+LggrMinimaxRecovery.odd_sum_integer_gap (a b z : Int) (hab : a ≤ b) (hodd : (a + b) % 2 = 1) :
+  b - a < 2 * integerError a b z
+LggrMinimaxRecovery.rational_minimax {X A : Type} [DecidableEq A] (p : X → A) (f : X → Rat) (hs : List X) :
+  ∃ g w, Minimax p f hs g w
+LggrMinimaxRecovery.integer_decoder_bound {X A : Type} (p : X → A) (f : X → Rat) (hs : List X) (g : A → Rat) (w : Rat)
+  (h : Minimax p f hs g w) (z : A → Int) (e : Rat) (he : ErrorBound p f hs (fun a => Q.ofInt (z a)) e) : half w ≤ e
+def LggrMinimaxRecovery.ErrorBound : {X A : Type} → (X → A) → (X → Rat) → List X → (A → Rat) → Rat → Prop :=
+fun {X A} p f hs g e => 0 ≤ e ∧ ∀ (x : X), x ∈ hs → mag (f x - g (p x)) ≤ e
+structure LggrMinimaxRecovery.Minimax {X A : Type} (p : X → A) (f : X → Rat) (hs : List X) (g : A → Rat) (w : Rat) :
+  Prop
+number of parameters: 7
+fields:
+  LggrMinimaxRecovery.Minimax.width_nonneg : 0 ≤ w
+  LggrMinimaxRecovery.Minimax.empty_width : hs = [] → w = 0
+  LggrMinimaxRecovery.Minimax.gap_bound : ∀ (x y : X), x ∈ hs → y ∈ hs → p x = p y → mag (f y - f x) ≤ w
+  LggrMinimaxRecovery.Minimax.gap_attained : hs ≠ [] → ∃ x y, x ∈ hs ∧ y ∈ hs ∧ p x = p y ∧ f y - f x = w
+  LggrMinimaxRecovery.Minimax.fiber_midpoint : ∀ (x : X),
+      x ∈ hs →
+        ∃ l u,
+          l ∈ hs ∧
+            u ∈ hs ∧
+              p l = p x ∧
+                p u = p x ∧ (∀ (z : X), z ∈ hs → p z = p x → f l ≤ f z ∧ f z ≤ f u) ∧ g (p x) = half (f l + f u)
+  LggrMinimaxRecovery.Minimax.attains : ErrorBound p f hs g (half w)
+  LggrMinimaxRecovery.Minimax.optimal : ∀ (g' : A → Rat) (e : Rat), ErrorBound p f hs g' e → half w ≤ e
+constructor:
+  LggrMinimaxRecovery.Minimax.mk {X A : Type} {p : X → A} {f : X → Rat} {hs : List X} {g : A → Rat} {w : Rat}
+    (width_nonneg : 0 ≤ w) (empty_width : hs = [] → w = 0)
+    (gap_bound : ∀ (x y : X), x ∈ hs → y ∈ hs → p x = p y → mag (f y - f x) ≤ w)
+    (gap_attained : hs ≠ [] → ∃ x y, x ∈ hs ∧ y ∈ hs ∧ p x = p y ∧ f y - f x = w)
+    (fiber_midpoint :
+      ∀ (x : X),
+        x ∈ hs →
+          ∃ l u,
+            l ∈ hs ∧
+              u ∈ hs ∧
+                p l = p x ∧
+                  p u = p x ∧ (∀ (z : X), z ∈ hs → p z = p x → f l ≤ f z ∧ f z ≤ f u) ∧ g (p x) = half (f l + f u))
+    (attains : ErrorBound p f hs g (half w))
+    (optimal : ∀ (g' : A → Rat) (e : Rat), ErrorBound p f hs g' e → half w ≤ e) : Minimax p f hs g w
+'LggrMinimaxRecovery.rational_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.finite_common_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_pair_floor' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_optimum_is_ceiling' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.minimax_of_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrMinimaxRecovery.rational_minimax' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrMinimaxRecovery.odd_sum_integer_gap' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_decoder_bound' depends on axioms: [propext, Quot.sound]

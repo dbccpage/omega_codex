@@ -597,6 +597,8 @@ Fibres also define what a record settles. Say a proposition $p$ is determined at
 
 When the target is a number, the fibre has a width, and the width is the price. On a finite history set with an integer target $f$, the task is to predict $f(x)$ from the report, the comparison class is every report-only evaluator at every integer scale, and the cost is the worst absolute error over the listed states. The least worst error is half the maximal fibre width, attained by the midpoint decoder (`decoder_minimax`) [DER-219]. In the decided fixture two states share a report with values $112$ and $143$: the width is $31$, the midpoint is $255/2$, and the worst error is $31/2$. The pair floor behind this, with supplied bounds, is in the earlier module [DER-153].
 
+The [LGGR rational transport](../dag/derivations/09_information/lggr_minimax_recovery/README.md) derives common-denominator coverage and applies those computed extrema to arbitrary finite rational targets and every rational report decoder [DER-219, DER-9124, DER-9125]. It retains the empty-table convention and attains the least uniform error bound at the fiber midpoint. Integer predictions instead attain the ceiling of half the width; an odd endpoint sum gives a strict rounding gap. The source proofs, checked Rust adapter and native replay are linked in the package. Together with rational C14 under [DER-115], this addresses O02 mathematically; publication custody, interfaces and repository retirement remain separate.
+
 When the target is a profile, the price is paid in side bits. Let $C$ be a summary and $s$ a profile on a finite list, and let $\mathrm{maxMult}$ be the largest number of distinct profiles in any fibre of $C$. For the task of recovering $s(x)$ exactly from $C(x)$ and a side record, over every side encoder with values below $2^b$ together with any decoding table, with the side length $b$ as cost and the cost of the shared table excluded, a $b$-bit side record recovers the profile if and only if
 
 $$\mathrm{maxMult} \le 2^b,$$
@@ -1229,7 +1231,7 @@ which is weak $\ell_1$–$\ell_\infty$ duality, and when a repair and a witness 
 
 The legacy modules had assumed the weak-duality inequality as a field supplied by whoever built a certificate [TFQ-0326]. That debt is paid: for every discrete linear system with residual $K - M\gamma$, box feasibility together with the cocycle condition $\langle Y, M\gamma\rangle = 0$ gives dual objective at most primal objective for every $\gamma$, and a certificate is built with no weak-duality argument [DER-115] (`weak_duality_of_box_cocycle`). Countermodels show that weak duality fails without the box or without the cocycle condition. The node is a certificate-shaped inequality, not a solver and not an existence claim for witnesses.
 
-The [C14 rational extension](../dag/derivations/09_information/lggr_rational_duality/README.md) now proves this bound for arbitrary finite rational matrices, weights, duals and potentials, using the existing finite-sum, absolute-value and constructed-rational results [DER-344, DER-9125, DER-9124]. It also proves optimality of a supplied zero-gap potential and obstruction by a positive annihilating dual. The source-compatible typed Rust checker reuses the canonical matrix and zero-gap verifier. This extends [DER-115]; it does not settle LGGR-O02 minimax, strong duality or the Python/CLI/publication migration.
+The [C14 rational extension](../dag/derivations/09_information/lggr_rational_duality/README.md) now proves this bound for arbitrary finite rational matrices, weights, duals and potentials, using the existing finite-sum, absolute-value and constructed-rational results [DER-344, DER-9125, DER-9124]. It also proves optimality of a supplied zero-gap potential and obstruction by a positive annihilating dual. The source-compatible typed Rust checker reuses the canonical matrix and zero-gap verifier. This extends [DER-115]; its O02 minimax companion is under [DER-219]. Strong duality and the Python/CLI/publication migration remain separate.
 
 Weaker checks do not certify. On the filled triangle with claims $(1,2,3)$, the sign witness $(1,1,1)$ is box feasible and has zero gap at gauge 0 with value 6, yet another gauge has value 0: the witness is not a cocycle [DER-150] (`box_and_zero_gap_do_not_certify`). In a fixture of overlapping cycles the summed holonomies give 2 while the $\ell_1$ optimum is 1 [DER-150]. Integrality has its own gap: for $M g = 2g$, $K = 1$ over integer gauges, the primal minimum is 1 and no certificate exists [DER-150], whereas over rational gauges the gauge $1/2$ repairs exactly, the optimum is 0, and a certificate exists at scale 2 [DER-218].
 
@@ -2461,6 +2463,14 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR collision-family semantic recovery
 
 [Source-typed recovery](../dag/derivations/09_information/lggr_collision_recovery/README.md) connects C01/C03/C04/C11 to existing DER-153 with seven axiom-free Lean bridges. Existing Omega decoder/collision functions are reused with explicit JSON, witness-order and state-label adapters. Actual Lean/Rust and preserved-source runtime comparisons are required. No new derivation node or deletion authorization is introduced.
+
+## LGGR proposal composition recovered from existing sums
+
+[Exact P5 recovery](../dag/derivations/09_information/lggr_proposal_recovery/README.md) transports the original integer row/list statement through DER-344 and obtains the independent finite-corpus Boolean form by applying DER-9101 with proposal times action weights. G1, action, evaluator and proposal assumptions remain explicit. Actual Lean and independent Rust compare 5,670 ordered cases and reject seven broken-premise/conclusion controls. No new derivation node is added; real exponential realization remains open.
+
+## LGGR finite-table decoding through DER-11
+
+[The C02 recovery](../dag/derivations/09_information/lggr_finite_decoder_recovery/README.md) applies Omega's existing constructive decoder to Option-valued answers, giving exact occupied-image support and an exclusive collision alternative without assuming an inhabited output type. Two axiom-free statements and 27,993 actual Lean/source-Rust/target-Rust table comparisons are recorded. No new derivation node is added; this evidence is scoped to C02, not every DER-11 obligation.
 
 ## LGGR history recovery through DER-208
 

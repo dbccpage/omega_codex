@@ -1,0 +1,82 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 4.74s
+     Running tests\test_derivation_dag.rs (code\rust\target\debug\deps\test_derivation_dag-4c1232841d7393fa.exe)
+
+running 23 tests
+test missing_theorem_in_receipt_fails_closed ... ok
+test derived_without_s0_host_admission_fails_closed ... ok
+test missing_lean_module_fails_closed ... ok
+test derived_node_without_executable_artifacts_fails_closed ... ok
+test tfq_0609_conditional_short_time_bound_binding ... ok
+test three_digit_node_references_are_validated ... ok
+test missing_research_map_ref_fails_closed ... ok
+test removing_all_requires_admission_edges_fails_closed ... ok
+test derived_conditionally_without_bridge_provider_fails_closed ... ok
+test dangling_node_id_reference_in_statement_fails_closed ... ok
+test bucket_count_mismatch_fails_closed ... ok
+test cycle_detection_fails_closed ... ok
+test interval_registration_binds_transitive_imports ... ok
+test removing_single_requires_admission_edge_with_compensating_edge_fails_closed ... ok
+test missing_artifact_files_fail_closed ... ok
+test canonical_dag_validates ... ok
+test wrong_lean_module_fails_closed ... ok
+test wrong_existing_lean_file_fails_closed ... ok
+test unreferenced_theorem_in_module_fails_closed ... ok
+test unresolved_admission_identifier_fails_closed ... ok
+test epistemic_ordering_violations_fail_closed ... ok
+test self_loop_and_duplicate_edge_fail_closed ... ok
+test claim_hygiene_violations_fail_closed ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.20s
+
+     Running tests\test_test_gap_catalog.rs (code\rust\target\debug\deps\test_test_gap_catalog-7e23e65727374d07.exe)
+
+running 13 tests
+test artifacts_exist_and_non_empty ... ok
+test forbidden_term_scanner_matches_whole_words_only ... ok
+test systemic_vulnerabilities_coverage ... ok
+test node_schema_completeness ... ok
+test key_vulnerabilities_populated ... ok
+test top_level_metadata ... ok
+test all_gap_categories_contain_valid_items_or_execution_evidence ... ok
+test adversary_critique_text_non_empty ... ok
+test covers_all_derivation_dag_nodes ... ok
+test census_summary_arithmetic_consistency ... ok
+test both_adversaries_represented_in_test_categories ... ok
+test claim_hygiene_across_markdown_catalog ... ok
+test claim_hygiene_across_json_catalog ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.99s
+
+     Running tests\test_tripartite_correspondence_audit.rs (code\rust\target\debug\deps\test_tripartite_correspondence_audit-d296f0e104062acc.exe)
+
+running 6 tests
+test schema_and_summary_totals ... ok
+test non_perfected_derived_baseline ... ok
+test conditional_nodes_exact_enumeration ... ok
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test node_set_parity_with_dag ... ok
+test claim_hygiene_zero_forbidden_words ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

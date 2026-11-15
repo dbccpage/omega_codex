@@ -1,0 +1,78 @@
+{
+  "schema": "omega.lggr_proposal_validation/1",
+  "omega_base": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+  "tested_inputs_commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5",
+  "checks": [
+    {
+      "name": "workspace",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/workspace.txt",
+      "sha256": "51d9ddf6b3998d8180694e75ac465c04ec1475e1093b5fc849c4c3096a92ed72",
+      "result": "PASS"
+    },
+    {
+      "name": "fisher",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/fisher.txt",
+      "sha256": "d3a48e4fb3d293559774c44df715b8738819d4e78c1b8d79c1d54040b2a57a06",
+      "result": "PASS"
+    },
+    {
+      "name": "p3-existing",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/p3-existing.txt",
+      "sha256": "9d4c9162f0ea53f992b5bc5418168fc45c38f07b3bc3365ea43facf189a75ebd",
+      "result": "PASS"
+    },
+    {
+      "name": "gated",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/gated.txt",
+      "sha256": "917ca88ddbf7aeb63f7e333600c17580d7f5eab1faf7b5a6a41e2cae4bf6a554",
+      "result": "PASS"
+    },
+    {
+      "name": "audit",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/audit.txt",
+      "sha256": "3a288ced0bded9eb5a78448f9a403b01e3633bd835914c8441c03c660a7cf38c",
+      "result": "PASS"
+    },
+    {
+      "name": "catalog",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/catalog.txt",
+      "sha256": "ddc0be81fe15e233ebf94dc6e2f1ebb5d1434268aad5b5a1bb4eeef7bd0a37e2",
+      "result": "PASS"
+    },
+    {
+      "name": "dag",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/dag.txt",
+      "sha256": "bc390e44b74d0bffe3ac672eb205d59d2572e99cd4c28762327f9e47b3e28265",
+      "result": "PASS"
+    },
+    {
+      "name": "atlas",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/atlas.txt",
+      "sha256": "c8d63226272ad075240ed0d371c04287d546199c4958b221fec26c5fcb7c7d94",
+      "result": "PASS"
+    },
+    {
+      "name": "regressions",
+      "path": "dag/derivations/09_information/lggr_proposal_recovery/execution/regressions.txt",
+      "sha256": "992d014a5f4f887a8aa006df831dee39a63a94a37c624552b3c92d05913b695b",
+      "result": "PASS"
+    }
+  ],
+  "regression_counts": [
+    23,
+    13,
+    6
+  ],
+  "scope": "Targeted actual Lean/Rust replay, existing P3 runtime suite, required Rust workspace and Fisher compilation, structural DAG/Atlas validation and 42 focused regressions. No full workspace test execution or general real-exponential proof.",
+  "review": {
+    "same_node_ids": true,
+    "same_edges": true,
+    "changed_nodes": [
+      "DER-344",
+      "DER-9101"
+    ],
+    "node_changes": "Artifact references only; no statement, status, admission or dependency change.",
+    "source_files_changed": false,
+    "lggr_deletion": false
+  }
+}

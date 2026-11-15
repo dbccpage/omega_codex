@@ -54,8 +54,8 @@ fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
     assert_eq!(summary.total_nodes, 603);
-    // Current main includes DER-9134/9135; C06-C10 recovery adds no nodes or edges.
-    assert_eq!(summary.total_edges, 1929);
+    // Rational minimax transport adds constructed-Q and scalar-calculus dependencies.
+    assert_eq!(summary.total_edges, 1931);
     assert_eq!(summary.requires_admission_edges, 741);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
     assert_eq!(counts, vec![("DERIVED", 510), ("IMAGINED", 10), ("OWED", 83)]);

@@ -1,0 +1,93 @@
+{
+  "schema": "omega.lggr_history_integration/1",
+  "base": "8de3b2e5e6918138c32a29c2bdac34e83c8a0f19",
+  "prior_reviewed_head": "4bd7320771795185052281b4bf9fcf305aae263e",
+  "native_receipt_commit": "982d18032a3ac21759ccb52613a3644810f9b94e",
+  "bound_inputs_unchanged": 24,
+  "native_test_unchanged": true,
+  "canonical_lean_and_rust_unchanged": true,
+  "source_custody_files": 9,
+  "graph": {
+    "nodes": 603,
+    "edges": 1931,
+    "changed_nodes": [
+      "DER-208"
+    ],
+    "new_nodes": 0,
+    "new_edges": 0
+  },
+  "conflict_resolution": [
+    "Kept all current-main changes and appended the exact LGGR history Atlas sections and byte-preservation rules.",
+    "Retained current-main graph assertions and canonical claim records. Only DER-208 differs from main.",
+    "Regenerated the combined audit/catalog; no historical proof/source receipts were replaced."
+  ],
+  "external_state_changes": {
+    "202": {
+      "merged": true,
+      "merge_commit": "1c71c6c5d4798e656ddc8f99fa01d78576a74b01",
+      "merged_at": "2026-11-15T13:27:10Z",
+      "performed_in_this_chat": false,
+      "conflicts_with_requested_open_state": true
+    },
+    "216": {
+      "merged": true,
+      "merge_commit": "7ca08baa26f19ad9d406d57ca1129f0f9723224a",
+      "merged_at": "2026-11-15T13:23:49Z",
+      "performed_in_this_chat": false,
+      "reviewed_minimax_proof_and_runtime_files_unchanged": true
+    }
+  },
+  "checks": [
+    {
+      "name": "workspace",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-workspace.txt",
+      "result": "PASS",
+      "sha256": "874cbba5f16695acdbf599a9d6715b908694cb6f538e3e518f210d77e016c9d0"
+    },
+    {
+      "name": "audit",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-audit.txt",
+      "result": "PASS",
+      "sha256": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc"
+    },
+    {
+      "name": "catalog",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-catalog.txt",
+      "result": "PASS",
+      "sha256": "b7ec880e24efabb1e9742ba7459176993bd2cc658e80eae4fd39d0e477877d96"
+    },
+    {
+      "name": "dag",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-dag.txt",
+      "result": "PASS",
+      "sha256": "3adf797ce8408a855fd6e37384a6a4e00cce34268a5ede2c5fa79ec93e3a0ef1"
+    },
+    {
+      "name": "atlas",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-atlas.txt",
+      "result": "PASS",
+      "sha256": "ca6a4ca3bb263e741545a62ef0b80a85616f891135fba438567d352ee5ba4a53"
+    },
+    {
+      "name": "regressions",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-regressions.txt",
+      "result": "PASS",
+      "sha256": "3b5a9c32ae5d7517f6fbaac72eea50a3be4f804ff9ff88041d6661023cfadde9"
+    },
+    {
+      "name": "fisher",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-fisher.txt",
+      "result": "PASS",
+      "sha256": "a8bd0050ec61beeb316e51733cf09c7afab577af68d2d59511aa263c4a2d80a3"
+    }
+  ],
+  "retirement_eligible": false,
+  "regression_groups": [
+    9,
+    23,
+    13,
+    6
+  ],
+  "regressions": 51,
+  "no_blocking_review_findings": true
+}

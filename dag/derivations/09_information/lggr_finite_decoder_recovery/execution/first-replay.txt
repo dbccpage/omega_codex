@@ -1,0 +1,27 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 16.97s
+     Running tests\test_lggr_finite_decoder_recovery.rs (code\rust\target\debug\deps\test_lggr_finite_decoder_recovery-a840e5f1266980cb.exe)
+
+running 1 test
+'LggrFiniteDecoderRecovery.recover_finite_decoder_or_collision' does not depend on any axioms
+'LggrFiniteDecoderRecovery.decoder_excludes_collision' does not depend on any axioms
+
+PASS tables=27993 decodable=6573 collisions=21420 occupied_and_absent_lookups=26292 SHA256 ea611524b9696542f3f3a72f00067614a2c1a8f4f78aa95082d399af2e67b2e5
+REJECTED on_image_none
+REJECTED support_reversed
+REJECTED collision_branch_false
+REJECTED exclusivity_reversed
+test occupied_decoder_matches_lean_and_original_source ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.58s
+
