@@ -9926,3 +9926,13 @@ For a supplied decidably linearly ordered field, a differentiable function has d
 ## LGGR collision-family semantic recovery
 
 [Source-typed recovery](../dag/derivations/09_information/lggr_collision_recovery/README.md) connects C01/C03/C04/C11 to existing DER-153 with seven axiom-free Lean bridges. Existing Omega decoder/collision functions are reused with explicit JSON, witness-order and state-label adapters. Actual Lean/Rust and preserved-source runtime comparisons are required. No new derivation node or deletion authorization is introduced.
+
+<a id="der-9135"></a>
+
+## DER-9135 · Common-action Bellman certificate and Rust replay
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In a declared residual-family model, a plan may stop at a common admissible action. A priced read either has the same state as its only child or has at least two children of smaller natural rank. Under exact local Bellman row conditions, a row fits a budget exactly when a finite deterministic plan fits it. A finite value is the least feasible worst-case additive observation cost and a missing value denotes impossibility in the model. Lean checks these statements and the seven nonempty DER-117 three-way rows, with minimum cost 1 for choosing a common action. Rust runs the existing Codex solver and the unchanged source-pinned Anomalon module on identical action and observation tables. The solvers agree on value, selected observation and terminal action for 147,484 nonempty rows across 16,388 requests, and on the full-mask budget verdicts. The reference verifier rejects eight certificate corruptions. The seven three-way Lean row values and choices agree with both Rust solvers. The action tables, outcomes and prices are supplied. Dispatch authority, arbitrary-input Rust-to-Lean translation and empirical outcomes are outside the result.
+
+- [DAG entry](../dag/derivation_dag.json), [derivation](../dag/derivations/09_information/der_9135_common_action_bellman.md), [Lean](../lean4/WitnessedDifference/CommonActionBellman.lean), [Lean receipt](../dag/derivations/09_information/lean_receipts/common_action_bellman_verification.json), [Rust comparison](../code/rust/der117_bridge/src/main.rs), [pinned reference binding](../code/rust/der117_bridge/build.rs), [run](../dag/derivations/09_information/der_9135/rust_replay.json).

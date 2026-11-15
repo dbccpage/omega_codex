@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Common-action Bellman certificate
+
+DER-9135 extends the DER-117 common-action criterion with a checked Bellman certificate. It records the exact three-way Lean rows and the comparison between the Codex solver and the source-pinned Anomalon module. [Claim](atlas_claim_ledger.md#der-9135).
+
 ## PFP outer Rust custody checkpoint
 
 Recorded all 42 retained paths, the missing outer workspace member manifests, and the Rust source bindings for the 16 JSON fixtures. [Review and evidence](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-outer-rust-tree-and-active-consumers)

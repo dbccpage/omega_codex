@@ -1,0 +1,16 @@
+[package]
+name = "der117_bellman_bridge"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+checks_g06 = { path = "../checks/checks_g06", default-features = false, features = ["m_acquisition_minimax"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[build-dependencies]
+sha2 = "0.10"
