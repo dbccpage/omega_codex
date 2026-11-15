@@ -60,7 +60,7 @@ fn measure_allocs<F: FnOnce() -> R, R>(f: F) -> (R, AllocStats) {
     )
 }
 
-#[derive(Clone, Copy, Debug, Default)]
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 struct OpCounts {
     readout_evals: u64,
     transition_evals: u64,
@@ -654,6 +654,20 @@ enum DynamicUpdateTier {
     AcyclicConeSig,
     ReducedSuperNodeHopcroft,
     DirectFullHopcroft,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum ShrinkError {
+    TargetExceedsCurrent {
+        requested_n: usize,
+        current_n: usize,
+    },
+    NonClosedTail {
+        pred: usize,
+        ctx: usize,
+        target: usize,
+        new_n: usize,
+    },
 }
 
 const SIG_EMPTY: usize = usize::MAX;
@@ -1480,6 +1494,144 @@ impl DynamicHopcroftWorkspace {
             self.in_cone[v] = false;
         }
         (tier, self.k, ops)
+    }
+
+    fn shrink_closed_tail_adaptive(
+        &mut self,
+        new_n: usize,
+    ) -> Result<(DynamicUpdateTier, usize, OpCounts), ShrinkError> {
+        let old_n = self.n;
+        if new_n > old_n {
+            return Err(ShrinkError::TargetExceedsCurrent {
+                requested_n: new_n,
+                current_n: old_n,
+            });
+        }
+        if new_n == old_n {
+            return Ok((DynamicUpdateTier::WithinClassO1, self.k, OpCounts::default()));
+        }
+
+        let mut ops = OpCounts::default();
+        // Atomic closure pre-check: reject before mutating any state if any surviving
+        // vertex `p < new_n` transitions into the candidate dropped tail `new_n..old_n`.
+        for c_idx in 0..self.c {
+            let hbase = c_idx * self.max_states;
+            for t in new_n..old_n {
+                let mut p = self.pred_head[hbase + t];
+                while p != usize::MAX {
+                    ops.transition_evals += 1;
+                    ops.pair_checks += 1;
+                    if p < new_n {
+                        return Err(ShrinkError::NonClosedTail {
+                            pred: p,
+                            ctx: c_idx,
+                            target: t,
+                            new_n,
+                        });
+                    }
+                    p = self.pred_next[hbase + p];
+                }
+            }
+        }
+
+        for c_idx in 0..self.c {
+            let hbase = c_idx * self.max_states;
+            for u in new_n..old_n {
+                let old_tgt = self.act[c_idx][u];
+                self.remove_pred(c_idx, u, old_tgt);
+                ops.transition_evals += 2;
+            }
+            self.pred_head[hbase + new_n..hbase + old_n].fill(usize::MAX);
+            self.pred_prev[hbase + new_n..hbase + old_n].fill(usize::MAX);
+            self.pred_next[hbase + new_n..hbase + old_n].fill(usize::MAX);
+        }
+        self.in_cone[new_n..old_n].fill(false);
+
+        for u in new_n..old_n {
+            ops.readout_evals += 1;
+            if self.class_of[u] != usize::MAX {
+                self.detach_member(u);
+                self.class_of[u] = usize::MAX;
+            }
+        }
+
+        // Preserve the class-ID invariant `{0..new_n} = active_classes[0..k] ⊔ free_ids[0..free_top]`
+        // with zero allocations by discarding freed IDs `>= new_n` and relocating any surviving
+        // class whose ID was `>= new_n`.
+        let mut kept_free = 0usize;
+        for i in 0..self.free_top {
+            let id = self.free_ids[i];
+            if id < new_n {
+                self.free_ids[kept_free] = id;
+                kept_free += 1;
+            }
+        }
+        self.free_top = kept_free;
+
+        let mut relocated_any = false;
+        for pos in 0..self.k {
+            let old_cls = self.active_classes[pos];
+            if old_cls >= new_n {
+                relocated_any = true;
+                debug_assert!(self.free_top > 0, "no free class ID < new_n={new_n}");
+                self.free_top -= 1;
+                let dst_cls = self.free_ids[self.free_top];
+                debug_assert!(dst_cls < new_n);
+
+                let head = self.member_head[old_cls];
+                let cnt = self.member_count[old_cls];
+                self.member_head[dst_cls] = head;
+                self.member_count[dst_cls] = cnt;
+                self.member_head[old_cls] = usize::MAX;
+                self.member_count[old_cls] = 0;
+
+                let mut m = head;
+                while m != usize::MAX {
+                    self.class_of[m] = dst_cls;
+                    m = self.member_next[m];
+                }
+
+                let old_slot = self.cls_slot[old_cls];
+                if old_slot != usize::MAX {
+                    self.slots[old_slot] = SIG_TOMBSTONE;
+                    self.live_entries -= 1;
+                    self.tombstones += 1;
+                    self.cls_slot[old_cls] = usize::MAX;
+                }
+                self.cls_slot[dst_cls] = usize::MAX;
+                self.active_classes[pos] = dst_cls;
+                self.class_active_pos[dst_cls] = pos;
+                self.class_active_pos[old_cls] = usize::MAX;
+            }
+        }
+
+        self.member_head[new_n..old_n].fill(usize::MAX);
+        self.member_count[new_n..old_n].fill(0);
+        self.class_active_pos[new_n..old_n].fill(usize::MAX);
+        self.cls_slot[new_n..old_n].fill(usize::MAX);
+
+        if new_n == 0 {
+            self.slots.fill(SIG_EMPTY);
+            self.live_entries = 0;
+            self.tombstones = 0;
+        } else if relocated_any {
+            self.slots.fill(SIG_EMPTY);
+            self.live_entries = 0;
+            self.tombstones = 0;
+            for j in 0..self.k {
+                let cls = self.active_classes[j];
+                self.cls_slot[cls] = usize::MAX;
+            }
+            for j in 0..self.k {
+                let cls = self.active_classes[j];
+                let rep = self.member_head[cls];
+                let h = self.sig_hash_with_ops(rep, &mut ops);
+                self.sig_insert_unique(cls, h);
+            }
+        }
+
+        self.n = new_n;
+        Ok((DynamicUpdateTier::WithinClassO1, self.k, ops))
     }
 }
 
@@ -2921,6 +3073,435 @@ fn cfg_heterogeneous_rows_to_json(rows: &[CfgHeterogeneousRow]) -> Vec<Value> {
 }
 
 #[derive(Debug, Clone)]
+struct CfgLifecycleRow {
+    n_init: usize,
+    n_peak: usize,
+    n_final: usize,
+    c: usize,
+    steps: usize,
+    added_states: usize,
+    compacted_states: usize,
+    shrink_steps: usize,
+    init_classes: usize,
+    final_classes: usize,
+    tier0_count: usize,
+    tier1_count: usize,
+    tier2_count: usize,
+    tier3_direct_count: usize,
+    dyn_ops_total: u64,
+    scratch_hopcroft_ops_total: u64,
+    dyn_ns_total: u64,
+    scratch_hopcroft_ns_total: u64,
+    ratio_bps: u64,
+    dyn_max_allocs: usize,
+    all_oracle_matched: bool,
+}
+
+fn run_cfg_lifecycle_grid(
+    peak_sizes: &[usize],
+    steps: usize,
+    enforce_zero_alloc: bool,
+) -> Vec<CfgLifecycleRow> {
+    let c_len = 8usize;
+    let edits_per_step = 4usize;
+    let blocks = (steps / 4).max(1);
+    let actual_steps = blocks * 4;
+    let max_n = peak_sizes.iter().copied().max().unwrap_or(512).max(512);
+    let max_delta = (max_n / 32).max(8);
+
+    let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(max_n, c_len);
+    let mut hop_ws = HopcroftWorkspace::with_capacity(max_n, c_len, max_n);
+    let mut act = vec![vec![0usize; max_n]; c_len];
+    let mut observe = vec![0u64; max_n];
+    let mut ext_act = vec![vec![0usize; max_delta]; c_len];
+    let mut ext_obs = vec![0u64; max_delta];
+    let mut procs = Vec::with_capacity(max_n / 4);
+    let mut batch = [(0usize, 0usize, 0usize); 4];
+
+    let mut rows = Vec::with_capacity(peak_sizes.len());
+    for &n_peak in peak_sizes {
+        let delta_chunk = (n_peak / 32).max(8);
+        let net_needed = (blocks + 1) * delta_chunk;
+        assert!(n_peak >= net_needed + 32, "n_peak={n_peak} too small for lifecycle");
+        let n_init = n_peak - net_needed;
+        for row in &mut ext_act {
+            row.resize(delta_chunk, 0);
+        }
+
+        procs.clear();
+        for s in 0..8usize {
+            observe[s] = 10_000 + s as u64;
+            for row in &mut act {
+                row[s] = s;
+            }
+        }
+        fill_cfg_proc_range(
+            &mut act,
+            &mut observe,
+            &mut procs,
+            CfgProcRangeSpec {
+                global_start: 8,
+                len: n_init - 8,
+                proc_seq_start: 0,
+                allow_loops: true,
+                sink_clones_at_start: false,
+            },
+        );
+
+        let init_act_slice: Vec<Vec<usize>> = act.iter().map(|r| r[..n_init].to_vec()).collect();
+        let (init_classes, _) = dyn_ws.init_from_moore(&init_act_slice, &observe[..n_init]);
+        let _ = hop_ws.refine_prefix_in_place(n_init, c_len, &act, &observe);
+        let init_moore = Moore::new(init_act_slice, observe[..n_init].to_vec())
+            .expect("valid initial lifecycle Moore");
+        let (init_k_part, init_k_cnt, _) = kernel_partition_and_count(&init_moore);
+        let mut all_oracle_matched =
+            init_classes == init_k_cnt && partitions_equivalent(dyn_ws.classes(), &init_k_part);
+
+        let dag_procs: Vec<usize> = procs
+            .iter()
+            .enumerate()
+            .filter_map(|(idx, p)| {
+                if p.kind != CfgProcKind::LocalLoop && p.len >= 6 {
+                    Some(idx)
+                } else {
+                    None
+                }
+            })
+            .collect();
+        let loop_procs: Vec<usize> = procs
+            .iter()
+            .enumerate()
+            .filter_map(|(idx, p)| {
+                if p.kind == CfgProcKind::LocalLoop && p.len >= 8 {
+                    Some(idx)
+                } else {
+                    None
+                }
+            })
+            .collect();
+        assert!(
+            !dag_procs.is_empty() && !loop_procs.is_empty(),
+            "lifecycle CFG fixture requires both acyclic and local-loop procedures"
+        );
+
+        let mut cur_n = n_init;
+        let mut proc_seq = procs.len();
+        let mut added_states = 0usize;
+        let mut compacted_states = 0usize;
+        let mut shrink_steps = 0usize;
+        let mut observed_peak = n_init;
+        let mut dyn_ops_total = 0u64;
+        let mut scratch_hop_ops_total = 0u64;
+        let mut dyn_ns_total = 0u64;
+        let mut scratch_hop_ns_total = 0u64;
+        let mut tier0_count = 0usize;
+        let mut tier1_count = 0usize;
+        let mut tier2_count = 0usize;
+        let mut tier3_direct_count = 0usize;
+        let mut dyn_max_allocs = 0usize;
+        let mut final_classes = init_classes;
+        let mut wired_caller: Option<(usize, usize)> = None;
+
+        for step in 0..actual_steps {
+            let block_idx = step / 4;
+            let phase = step % 4;
+            let ((tier, dyn_classes, dyn_ops), dyn_alloc, dyn_ns) = match phase {
+                0 => {
+                    // Phase 0: grow closed chunk `+delta_chunk` and wire a live caller edge into it.
+                    let prev_n = cur_n;
+                    fill_cfg_proc_range(
+                        &mut act,
+                        &mut observe,
+                        &mut procs,
+                        CfgProcRangeSpec {
+                            global_start: prev_n,
+                            len: delta_chunk,
+                            proc_seq_start: proc_seq,
+                            allow_loops: false,
+                            sink_clones_at_start: true,
+                        },
+                    );
+                    proc_seq += delta_chunk / 8 + 1;
+                    ext_obs[..delta_chunk].copy_from_slice(&observe[prev_n..prev_n + delta_chunk]);
+                    for c_idx in 0..c_len {
+                        ext_act[c_idx][..delta_chunk]
+                            .copy_from_slice(&act[c_idx][prev_n..prev_n + delta_chunk]);
+                    }
+                    cur_n += delta_chunk;
+                    added_states += delta_chunk;
+                    observed_peak = observed_peak.max(cur_n);
+
+                    let p_caller = procs[dag_procs[block_idx % dag_procs.len()]];
+                    let caller_u = p_caller.base + 4;
+                    batch[0] = (caller_u, 7, prev_n);
+                    wired_caller = Some((caller_u, block_idx));
+                    for (j, slot) in batch.iter_mut().enumerate().skip(1) {
+                        let p = procs[dag_procs[(step * 3 + j) % dag_procs.len()]];
+                        let u = p.base + 4 + ((block_idx + j) % (p.len - 4)).min(1);
+                        let ctx0 = 5 + (j % 2);
+                        let new_tgt = (act[ctx0][u] + 1 + j) % 8;
+                        *slot = (u, ctx0, new_tgt);
+                    }
+                    for &(u, ctx0, new_tgt) in &batch[..edits_per_step] {
+                        act[ctx0][u] = new_tgt;
+                    }
+
+                    let t0 = Instant::now();
+                    let (res, alloc) = if enforce_zero_alloc {
+                        measure_allocs(|| {
+                            dyn_ws.extend_and_update_batch_adaptive(
+                                &ext_act,
+                                &ext_obs[..delta_chunk],
+                                &batch[..edits_per_step],
+                            )
+                        })
+                    } else {
+                        (
+                            dyn_ws.extend_and_update_batch_adaptive(
+                                &ext_act,
+                                &ext_obs[..delta_chunk],
+                                &batch[..edits_per_step],
+                            ),
+                            AllocStats::default(),
+                        )
+                    };
+                    (res, alloc, t0.elapsed().as_nanos() as u64)
+                }
+                1 => {
+                    // Phase 1: alternate within-class jump-threading (Tier 0) and natural-loop edits (Tier 2).
+                    if block_idx.is_multiple_of(2) {
+                        for (j, slot) in batch.iter_mut().enumerate() {
+                            let p = procs[dag_procs[(step * 5 + j) % dag_procs.len()]];
+                            let u = p.base + 2 + ((step / 4 + j) % 2);
+                            let ctx0 = (step + j) % 4;
+                            let alt = if act[ctx0][u] == p.base {
+                                p.base + 1
+                            } else {
+                                p.base
+                            };
+                            *slot = (u, ctx0, alt);
+                        }
+                    } else {
+                        for (j, slot) in batch.iter_mut().enumerate() {
+                            let p = procs[loop_procs[(step * 3 + j) % loop_procs.len()]];
+                            let u = p.base + 4 + ((step + j) % 4);
+                            let ctx0 = j % 4;
+                            let old_tgt = act[ctx0][u];
+                            let cand_a = p.base + 4 + ((u - p.base + 2) % 4);
+                            let cand_b = p.base + 4 + ((u - p.base + 3) % 4);
+                            let new_tgt = if old_tgt == cand_a { cand_b } else { cand_a };
+                            *slot = (u, ctx0, new_tgt);
+                        }
+                    }
+                    for &(u, ctx0, new_tgt) in &batch[..edits_per_step] {
+                        act[ctx0][u] = new_tgt;
+                    }
+
+                    let t0 = Instant::now();
+                    let (res, alloc) = if enforce_zero_alloc {
+                        measure_allocs(|| {
+                            dyn_ws.update_transitions_batch_adaptive(&batch[..edits_per_step])
+                        })
+                    } else {
+                        (
+                            dyn_ws.update_transitions_batch_adaptive(&batch[..edits_per_step]),
+                            AllocStats::default(),
+                        )
+                    };
+                    (res, alloc, t0.elapsed().as_nanos() as u64)
+                }
+                2 => {
+                    // Phase 2: grow to local peak `+delta_chunk` and disconnect temporary caller back to `0..8`.
+                    let prev_n = cur_n;
+                    fill_cfg_proc_range(
+                        &mut act,
+                        &mut observe,
+                        &mut procs,
+                        CfgProcRangeSpec {
+                            global_start: prev_n,
+                            len: delta_chunk,
+                            proc_seq_start: proc_seq,
+                            allow_loops: false,
+                            sink_clones_at_start: true,
+                        },
+                    );
+                    proc_seq += delta_chunk / 8 + 1;
+                    ext_obs[..delta_chunk].copy_from_slice(&observe[prev_n..prev_n + delta_chunk]);
+                    for c_idx in 0..c_len {
+                        ext_act[c_idx][..delta_chunk]
+                            .copy_from_slice(&act[c_idx][prev_n..prev_n + delta_chunk]);
+                    }
+                    cur_n += delta_chunk;
+                    added_states += delta_chunk;
+                    observed_peak = observed_peak.max(cur_n);
+
+                    let (caller_u, b_id) = wired_caller.take().expect("wired caller set in phase 0");
+                    batch[0] = (caller_u, 7, (b_id + 1) % 8);
+                    for (j, slot) in batch.iter_mut().enumerate().skip(1) {
+                        let p = procs[dag_procs[(step * 3 + j) % dag_procs.len()]];
+                        let u = p.base + 4 + ((block_idx + j) % (p.len - 4)).min(1);
+                        let ctx0 = 5 + (j % 2);
+                        let new_tgt = (act[ctx0][u] + 1 + j) % 8;
+                        *slot = (u, ctx0, new_tgt);
+                    }
+                    for &(u, ctx0, new_tgt) in &batch[..edits_per_step] {
+                        act[ctx0][u] = new_tgt;
+                    }
+
+                    let t0 = Instant::now();
+                    let (res, alloc) = if enforce_zero_alloc {
+                        measure_allocs(|| {
+                            dyn_ws.extend_and_update_batch_adaptive(
+                                &ext_act,
+                                &ext_obs[..delta_chunk],
+                                &batch[..edits_per_step],
+                            )
+                        })
+                    } else {
+                        (
+                            dyn_ws.extend_and_update_batch_adaptive(
+                                &ext_act,
+                                &ext_obs[..delta_chunk],
+                                &batch[..edits_per_step],
+                            ),
+                            AllocStats::default(),
+                        )
+                    };
+                    (res, alloc, t0.elapsed().as_nanos() as u64)
+                }
+                _ => {
+                    // Phase 3: compact the closed tail `[cur_n - delta_chunk, cur_n)`.
+                    cur_n -= delta_chunk;
+                    compacted_states += delta_chunk;
+                    shrink_steps += 1;
+                    while procs.last().is_some_and(|p| p.base >= cur_n) {
+                        procs.pop();
+                    }
+                    let t0 = Instant::now();
+                    let (res, alloc) = if enforce_zero_alloc {
+                        measure_allocs(|| {
+                            dyn_ws
+                                .shrink_closed_tail_adaptive(cur_n)
+                                .expect("closed tail shrink must succeed")
+                        })
+                    } else {
+                        (
+                            dyn_ws
+                                .shrink_closed_tail_adaptive(cur_n)
+                                .expect("closed tail shrink must succeed"),
+                            AllocStats::default(),
+                        )
+                    };
+                    (res, alloc, t0.elapsed().as_nanos() as u64)
+                }
+            };
+
+            dyn_ns_total += dyn_ns;
+            dyn_max_allocs = dyn_max_allocs.max(dyn_alloc.alloc_calls);
+            dyn_ops_total += dyn_ops.readout_evals + dyn_ops.transition_evals + dyn_ops.pair_checks;
+            final_classes = dyn_classes;
+
+            match tier {
+                DynamicUpdateTier::WithinClassO1 => tier0_count += 1,
+                DynamicUpdateTier::AcyclicConeSig => tier1_count += 1,
+                DynamicUpdateTier::ReducedSuperNodeHopcroft => tier2_count += 1,
+                DynamicUpdateTier::DirectFullHopcroft => tier3_direct_count += 1,
+            }
+
+            let ((hop_classes, hop_ops), hop_ns) = {
+                let t0 = Instant::now();
+                let res = hop_ws.refine_prefix_in_place(cur_n, c_len, &act, &observe);
+                (res, t0.elapsed().as_nanos() as u64)
+            };
+            scratch_hop_ns_total += hop_ns;
+            scratch_hop_ops_total +=
+                hop_ops.readout_evals + hop_ops.transition_evals + hop_ops.pair_checks;
+
+            if dyn_classes != hop_classes
+                || !partitions_equivalent(dyn_ws.classes(), &hop_ws.classes()[..cur_n])
+            {
+                all_oracle_matched = false;
+            }
+
+            let check_moore = cur_n <= 2048 || step + 1 == actual_steps;
+            if check_moore {
+                let step_act: Vec<Vec<usize>> = act.iter().map(|r| r[..cur_n].to_vec()).collect();
+                let step_moore = Moore::new(step_act, observe[..cur_n].to_vec())
+                    .expect("valid lifecycle step Moore");
+                let (k_part, k_cnt, _) = kernel_partition_and_count(&step_moore);
+                if dyn_classes != k_cnt
+                    || hop_classes != k_cnt
+                    || !partitions_equivalent(dyn_ws.classes(), &k_part)
+                {
+                    all_oracle_matched = false;
+                }
+            }
+        }
+        assert_eq!(observed_peak, n_peak);
+
+        let ratio_bps = (dyn_ops_total * 10_000)
+            .checked_div(scratch_hop_ops_total)
+            .unwrap_or(10_000);
+
+        rows.push(CfgLifecycleRow {
+            n_init,
+            n_peak,
+            n_final: cur_n,
+            c: c_len,
+            steps: actual_steps,
+            added_states,
+            compacted_states,
+            shrink_steps,
+            init_classes,
+            final_classes,
+            tier0_count,
+            tier1_count,
+            tier2_count,
+            tier3_direct_count,
+            dyn_ops_total,
+            scratch_hopcroft_ops_total: scratch_hop_ops_total,
+            dyn_ns_total,
+            scratch_hopcroft_ns_total: scratch_hop_ns_total,
+            ratio_bps,
+            dyn_max_allocs,
+            all_oracle_matched,
+        });
+    }
+
+    rows
+}
+
+fn cfg_lifecycle_rows_to_json(rows: &[CfgLifecycleRow]) -> Vec<Value> {
+    rows.iter()
+        .map(|r| {
+            json!({
+                "n_init": r.n_init,
+                "n_peak": r.n_peak,
+                "n_final": r.n_final,
+                "c": r.c,
+                "steps": r.steps,
+                "added_states": r.added_states,
+                "compacted_states": r.compacted_states,
+                "shrink_steps": r.shrink_steps,
+                "init_classes": r.init_classes,
+                "final_classes": r.final_classes,
+                "tier0_count": r.tier0_count,
+                "tier1_count": r.tier1_count,
+                "tier2_count": r.tier2_count,
+                "tier3_direct_count": r.tier3_direct_count,
+                "dyn_ops_total": r.dyn_ops_total,
+                "scratch_hopcroft_ops_total": r.scratch_hopcroft_ops_total,
+                "dyn_ns_total": r.dyn_ns_total,
+                "scratch_hopcroft_ns_total": r.scratch_hopcroft_ns_total,
+                "ratio_bps": r.ratio_bps,
+                "dyn_max_allocs": r.dyn_max_allocs,
+                "all_oracle_matched": r.all_oracle_matched,
+            })
+        })
+        .collect()
+}
+
+#[derive(Debug, Clone)]
 struct GridRow {
     n: usize,
     true_classes: usize,
@@ -3624,6 +4205,139 @@ fn run_adversarial_controls(enforce_zero_alloc: bool) -> Vec<ControlResult> {
         });
     }
 
+    // 13. Refusal control (`refusal:non_closed_tail_shrink_refused_atomically`):
+    // shrinking past a live cross-boundary transition `(3, 0, 20)` from `0..16` into `16..24`
+    // refuses atomically with `ShrinkError::NonClosedTail` leaving `n`, `k`, and canonical
+    // classes unchanged (`0` allocations); once rewired back into `0..16`, compaction succeeds
+    // (`0` allocations) and regrowing to `20` matches `Moore::behavioral_partition()`.
+    {
+        let c_len = 4usize;
+        let max_n = 32usize;
+        let mut obs = vec![0u64; 16];
+        let mut act = vec![vec![0usize; 16]; c_len];
+        for s in 0..4usize {
+            obs[s] = 10 + s as u64;
+            for row in &mut act {
+                row[s] = s;
+            }
+        }
+        for u in 4..16usize {
+            obs[u] = 20 + (u % 4) as u64;
+            for (c_idx, row) in act.iter_mut().enumerate() {
+                row[u] = (u + c_idx) % 4;
+            }
+        }
+
+        let mut ws = DynamicHopcroftWorkspace::with_capacity(max_n, c_len);
+        let _ = ws.init_from_moore(&act, &obs);
+
+        let ext_obs: Vec<u64> = (16..24usize).map(|u| 100 + u as u64).collect();
+        let ext_act: Vec<Vec<usize>> = (0..c_len)
+            .map(|c_idx| (0..8usize).map(|j| (j + c_idx) % 4).collect())
+            .collect();
+        let _ = ws.extend_states_adaptive(&ext_act, &ext_obs);
+        obs.extend_from_slice(&ext_obs);
+        for c_idx in 0..c_len {
+            act[c_idx].extend_from_slice(&ext_act[c_idx]);
+        }
+
+        act[0][3] = 20;
+        let _ = ws.update_transitions_batch_adaptive(&[(3, 0, 20)]);
+        let before_n = ws.n;
+        let before_k = ws.num_classes();
+        let before_canon = ws.canonical_classes().to_vec();
+
+        let (refused_res, alloc_refused) = if enforce_zero_alloc {
+            measure_allocs(|| ws.shrink_closed_tail_adaptive(16))
+        } else {
+            (ws.shrink_closed_tail_adaptive(16), AllocStats::default())
+        };
+        let (out_of_range_res, alloc_oor) = if enforce_zero_alloc {
+            measure_allocs(|| ws.shrink_closed_tail_adaptive(25))
+        } else {
+            (ws.shrink_closed_tail_adaptive(25), AllocStats::default())
+        };
+
+        let m24 = Moore::new(act.clone(), obs.clone()).expect("valid 24-state Moore");
+        let (k24_part, k24_cnt, _) = kernel_partition_and_count(&m24);
+        let unchanged_ok = refused_res
+            == Err(ShrinkError::NonClosedTail {
+                pred: 3,
+                ctx: 0,
+                target: 20,
+                new_n: 16,
+            })
+            && out_of_range_res
+                == Err(ShrinkError::TargetExceedsCurrent {
+                    requested_n: 25,
+                    current_n: 24,
+                })
+            && ws.n == before_n
+            && ws.num_classes() == before_k
+            && ws.canonical_classes() == before_canon.as_slice()
+            && before_k == k24_cnt
+            && partitions_equivalent(ws.classes(), &k24_part);
+
+        act[0][3] = 2;
+        let _ = ws.update_transitions_batch_adaptive(&[(3, 0, 2)]);
+        let (shrink_res, alloc_shrink) = if enforce_zero_alloc {
+            measure_allocs(|| ws.shrink_closed_tail_adaptive(16))
+        } else {
+            (ws.shrink_closed_tail_adaptive(16), AllocStats::default())
+        };
+        let m16 = Moore::new(
+            act.iter().map(|r| r[..16].to_vec()).collect(),
+            obs[..16].to_vec(),
+        )
+        .expect("valid 16-state shrunk Moore");
+        let (k16_part, k16_cnt, _) = kernel_partition_and_count(&m16);
+        let shrunk_ok = matches!(shrink_res, Ok((DynamicUpdateTier::WithinClassO1, k, _)) if k == k16_cnt)
+            && ws.n == 16
+            && partitions_equivalent(ws.classes(), &k16_part)
+            && partitions_equivalent(ws.canonical_classes(), &k16_part);
+
+        let regrow_obs = vec![200u64, 201, 202, 203];
+        let regrow_act = vec![vec![0usize, 1, 2, 3]; c_len];
+        let ((_, k_regrow, _), alloc_regrow) = if enforce_zero_alloc {
+            measure_allocs(|| ws.extend_states_adaptive(&regrow_act, &regrow_obs))
+        } else {
+            (
+                ws.extend_states_adaptive(&regrow_act, &regrow_obs),
+                AllocStats::default(),
+            )
+        };
+        let mut obs20 = obs[..16].to_vec();
+        obs20.extend_from_slice(&regrow_obs);
+        let mut act20: Vec<Vec<usize>> = act.iter().map(|r| r[..16].to_vec()).collect();
+        for c_idx in 0..c_len {
+            act20[c_idx].extend_from_slice(&regrow_act[c_idx]);
+        }
+        let m20 = Moore::new(act20, obs20).expect("valid 20-state regrown Moore");
+        let (k20_part, k20_cnt, _) = kernel_partition_and_count(&m20);
+        let regrow_ok = ws.n == 20
+            && k_regrow == k20_cnt
+            && partitions_equivalent(ws.classes(), &k20_part)
+            && partitions_equivalent(ws.canonical_classes(), &k20_part);
+
+        let zero_alloc_ok = !enforce_zero_alloc
+            || (alloc_refused.alloc_calls == 0
+                && alloc_oor.alloc_calls == 0
+                && alloc_shrink.alloc_calls == 0
+                && alloc_regrow.alloc_calls == 0);
+
+        results.push(ControlResult {
+            name: "refusal:non_closed_tail_shrink_refused_atomically",
+            passed: unchanged_ok && shrunk_ok && regrow_ok && zero_alloc_ok,
+            detail: format!(
+                "refused={refused_res:?} shrunk_k={k16_cnt} regrown_k={k_regrow}/{k20_cnt} allocs=({},{},{},{})",
+                alloc_refused.alloc_calls,
+                alloc_oor.alloc_calls,
+                alloc_shrink.alloc_calls,
+                alloc_regrow.alloc_calls
+            ),
+        });
+    }
+
     results
 }
 
@@ -3663,16 +4377,11 @@ fn build_report_with_alloc_enforcement(
     enforce_zero_alloc: bool,
 ) -> Value {
     let max_size = sizes.iter().copied().max().unwrap_or(0);
-    let (dyn_sizes, dyn_updates, batch_sizes, batches, batch_len, cfg_sizes, cfg_steps): (
-        &[usize],
-        usize,
-        &[usize],
-        usize,
-        usize,
-        &[usize],
-        usize,
-    ) = if max_size <= 128 {
-        (
+    if max_size <= 128 {
+        build_report_full(
+            sizes,
+            edit_sizes,
+            edits,
             &[64, 128, 256],
             16,
             &[128, 256, 512],
@@ -3680,9 +4389,15 @@ fn build_report_with_alloc_enforcement(
             4,
             &[256, 512, 1024],
             16,
+            &[512, 1024, 2048],
+            16,
+            enforce_zero_alloc,
         )
     } else {
-        (
+        build_report_full(
+            sizes,
+            edit_sizes,
+            edits,
             &[64, 128, 256, 512, 1024],
             64,
             &[256, 512, 1024, 2048, 4096],
@@ -3690,21 +4405,11 @@ fn build_report_with_alloc_enforcement(
             4,
             &[512, 1024, 2048, 4096, 8192],
             32,
+            &[1024, 2048, 4096, 8192, 16384],
+            32,
+            enforce_zero_alloc,
         )
-    };
-    build_report_full(
-        sizes,
-        edit_sizes,
-        edits,
-        dyn_sizes,
-        dyn_updates,
-        batch_sizes,
-        batches,
-        batch_len,
-        cfg_sizes,
-        cfg_steps,
-        enforce_zero_alloc,
-    )
+    }
 }
 
 #[allow(clippy::too_many_arguments)]
@@ -3719,6 +4424,8 @@ fn build_report_full(
     batch_size: usize,
     cfg_sizes: &[usize],
     cfg_steps: usize,
+    lifecycle_sizes: &[usize],
+    lifecycle_steps: usize,
     enforce_zero_alloc: bool,
 ) -> Value {
     let scaling = run_scaling_grid(sizes);
@@ -3740,6 +4447,8 @@ fn build_report_full(
     let batched_rows =
         run_batched_dynamic_grid(batch_sizes, batches, batch_size, enforce_zero_alloc);
     let cfg_rows = run_cfg_heterogeneous_grid(cfg_sizes, cfg_steps, enforce_zero_alloc);
+    let lifecycle_rows =
+        run_cfg_lifecycle_grid(lifecycle_sizes, lifecycle_steps, enforce_zero_alloc);
 
     let all_controls_passed = controls.iter().all(|c| c.passed);
     let hopcroft_zero_alloc = family_a
@@ -3749,6 +4458,7 @@ fn build_report_full(
     let dynamic_zero_alloc = dynamic_rows.iter().all(|r| r.dyn_max_allocs == 0);
     let batched_dynamic_zero_alloc = batched_rows.iter().all(|r| r.dyn_max_allocs == 0);
     let cfg_zero_alloc = cfg_rows.iter().all(|r| r.dyn_max_allocs == 0);
+    let lifecycle_zero_alloc = lifecycle_rows.iter().all(|r| r.dyn_max_allocs == 0);
     let all_zero_alloc = scaling
         .iter()
         .all(|r| r.refine_allocs == 0 && r.steady_check_allocs == 0)
@@ -3756,7 +4466,8 @@ fn build_report_full(
         && hopcroft_zero_alloc
         && dynamic_zero_alloc
         && batched_dynamic_zero_alloc
-        && cfg_zero_alloc;
+        && cfg_zero_alloc
+        && lifecycle_zero_alloc;
     let hopcroft_oracle_matched = family_a
         .iter()
         .chain(family_b.iter())
@@ -3764,12 +4475,14 @@ fn build_report_full(
     let dynamic_oracle_matched = dynamic_rows.iter().all(|r| r.all_oracle_matched);
     let batched_dynamic_oracle_matched = batched_rows.iter().all(|r| r.all_oracle_matched);
     let cfg_oracle_matched = cfg_rows.iter().all(|r| r.all_oracle_matched);
+    let lifecycle_oracle_matched = lifecycle_rows.iter().all(|r| r.all_oracle_matched);
     let all_agree = scaling.iter().all(|r| r.kernel_agree)
         && edit_repair.iter().all(|r| r.all_oracle_matched)
         && hopcroft_oracle_matched
         && dynamic_oracle_matched
         && batched_dynamic_oracle_matched
-        && cfg_oracle_matched;
+        && cfg_oracle_matched
+        && lifecycle_oracle_matched;
     let family_b_crossover_n = family_b
         .iter()
         .find(|r| r.hopcroft_ops.saturating_mul(5) < r.radix_ops)
@@ -3801,6 +4514,10 @@ fn build_report_full(
     let cfg_tail_beats_5x = cfg_rows
         .iter()
         .filter(|r| r.n_final >= 1024)
+        .all(|r| r.dyn_ops_total.saturating_mul(5) < r.scratch_hopcroft_ops_total);
+    let lifecycle_tail_beats_5x = lifecycle_rows
+        .iter()
+        .filter(|r| r.n_peak >= 1024)
         .all(|r| r.dyn_ops_total.saturating_mul(5) < r.scratch_hopcroft_ops_total);
     let crossover_n = scaling
         .iter()
@@ -3865,11 +4582,12 @@ fn build_report_full(
         && family_b_tail_beats_5x
         && dynamic_tail_beats_2x
         && batched_dynamic_tail_beats_5x
-        && cfg_tail_beats_5x;
+        && cfg_tail_beats_5x
+        && lifecycle_tail_beats_5x;
 
     json!({
         "ok": ok,
-        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair, |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B), |C|=8 single-edge dynamic transition updates (N<=1024), |C|=8 batched adaptive multi-edge updates (N<=4096), and |C|=8 heterogeneous CFG state-slot growth with interleaved batched edge edits (N_final<=8192).",
+        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair, |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B), |C|=8 single-edge dynamic transition updates (N<=1024), |C|=8 batched adaptive multi-edge updates (N<=4096), |C|=8 heterogeneous CFG state-slot growth with interleaved batched edge edits (N_final<=8192), and |C|=8 closed-subcarrier CFG lifecycle compaction with non-closed tail refusal (N_peak<=16384).",
         "summary": {
             "sizes": sizes,
             "edit_sizes": edit_sizes,
@@ -3881,6 +4599,8 @@ fn build_report_full(
             "batch_size": batch_size,
             "cfg_sizes": cfg_sizes,
             "cfg_steps_per_size": cfg_steps,
+            "lifecycle_peak_sizes": lifecycle_sizes,
+            "lifecycle_steps_per_size": lifecycle_steps,
             "all_controls_passed": all_controls_passed,
             "all_zero_alloc": all_zero_alloc,
             "all_oracle_matched": all_agree,
@@ -3896,6 +4616,8 @@ fn build_report_full(
             "batched_dynamic_oracle_matched": batched_dynamic_oracle_matched,
             "cfg_zero_alloc": cfg_zero_alloc,
             "cfg_oracle_matched": cfg_oracle_matched,
+            "lifecycle_zero_alloc": lifecycle_zero_alloc,
+            "lifecycle_oracle_matched": lifecycle_oracle_matched,
         },
         "scaling_grid": scaling_json,
         "edit_repair_grid": edit_json,
@@ -3909,6 +4631,7 @@ fn build_report_full(
         "dynamic_transition_updates": dynamic_rows_to_json(&dynamic_rows),
         "batched_dynamic_updates": batched_dynamic_rows_to_json(&batched_rows),
         "cfg_heterogeneous_updates": cfg_heterogeneous_rows_to_json(&cfg_rows),
+        "cfg_lifecycle_16k_updates": cfg_lifecycle_rows_to_json(&lifecycle_rows),
         "controls": controls_json,
     })
 }
@@ -4053,6 +4776,29 @@ fn main() {
                     r["n_init"],
                     r["n_final"],
                     r["added_states"],
+                    r["steps"],
+                    r["tier0_count"],
+                    r["tier1_count"],
+                    r["tier2_count"],
+                    r["tier3_direct_count"],
+                    r["dyn_ops_total"],
+                    r["scratch_hopcroft_ops_total"],
+                    r["ratio_bps"],
+                    r["dyn_max_allocs"],
+                    r["all_oracle_matched"],
+                );
+            }
+        }
+        if let Some(arr) = report["cfg_lifecycle_16k_updates"].as_array() {
+            for r in arr {
+                println!(
+                    "  lcycle N={}->peak {}->{} (+{}/-{}, shrink={}) steps={} tiers=({},{},{},{}) dyn_ops={:<7} hop_ops={:<9} ratio_bps={:<5} max_alloc={} oracle={}",
+                    r["n_init"],
+                    r["n_peak"],
+                    r["n_final"],
+                    r["added_states"],
+                    r["compacted_states"],
+                    r["shrink_steps"],
                     r["steps"],
                     r["tier0_count"],
                     r["tier1_count"],
@@ -4634,5 +5380,185 @@ mod tests {
         );
 
         assert!(saw_tier1 && (saw_tier0 || saw_tier2 || saw_tier3));
+    }
+
+    #[test]
+    fn closed_tail_shrink_and_regrow_fuzz_matches_kernel() {
+        let mut state = 0x517c_c1b7_2722_0a95u64;
+        let mut next_u64 = || {
+            state ^= state << 13;
+            state ^= state >> 7;
+            state ^= state << 17;
+            state
+        };
+
+        let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(64, 4);
+        let mut hop_ws = HopcroftWorkspace::with_capacity(64, 4, 16);
+
+        // 1. Targeted active-class ID relocation (`old_cls >= new_n`) during closed tail shrink.
+        {
+            let obs0 = vec![0u64, 1, 2, 3, 4, 5, 6, 7];
+            let mut act0 = vec![vec![0usize; 8]; 2];
+            for c_idx in 0..2 {
+                for u in 0..8 {
+                    act0[c_idx][u] = u;
+                }
+            }
+            let _ = dyn_ws.init_from_moore(&act0, &obs0);
+            // Force a free class ID < 8 by temporarily merging state 7 into 6's behavior, then grow 8 -> 12
+            // so `free_ids` has IDs `< 8` underneath `8..12`? Instead grow 8 -> 12 with unique obs on `8..12`
+            // (pops `8..12` class IDs), merge 7 into 6 via observation edit (pushes `< 8` class ID on top of
+            // `free_ids`), then grow? Wait: better yet, directly make `< 8` allocate a class ID `>= 8`!
+            // Re-init with `n = 8` identical sinks (1 active class `0`, `free_ids = [7..1]`).
+            let flat_obs = vec![42u64; 8];
+            let flat_act = vec![vec![0usize; 8]; 2];
+            let _ = dyn_ws.init_from_moore(&flat_act, &flat_obs);
+            // Push 7 distinct new states in `8..15` (`7` pops -> uses `free_ids` 1..=7!), so `< 8` free IDs
+            // are exhausted and `free_ids` only holds `8..15`.
+            let ext_obs: Vec<u64> = (100..107u64).collect();
+            let ext_act = vec![vec![0usize; 7]; 2];
+            let _ = dyn_ws.extend_states_adaptive(&ext_act, &ext_obs);
+            let mut f_obs = flat_obs;
+            f_obs.extend_from_slice(&ext_obs);
+            let mut f_act = flat_act;
+            for c_idx in 0..2 {
+                f_act[c_idx].extend_from_slice(&ext_act[c_idx]);
+            }
+            // Now split state `1` in `0..8` by observation edit! Since `1..8` were consumed by `8..15`,
+            // state `1` allocates a class ID `>= 8`!
+            f_obs[1] = 999;
+            let _ = dyn_ws.update_observation(1, 999);
+            assert!(
+                dyn_ws.active_classes[..dyn_ws.k].iter().any(|&cls| cls >= 8),
+                "expected surviving prefix state to hold class ID >= 8 prior to shrink"
+            );
+            let (shrunk_tier, shrunk_k, _) = dyn_ws
+                .shrink_closed_tail_adaptive(8)
+                .expect("closed tail shrink with class relocation must succeed");
+            assert_eq!(shrunk_tier, DynamicUpdateTier::WithinClassO1);
+            assert_eq!(shrunk_k, 2);
+            assert!(dyn_ws.active_classes[..dyn_ws.k].iter().all(|&cls| cls < 8));
+            assert!(dyn_ws.free_ids[..dyn_ws.free_top].iter().all(|&id| id < 8));
+            let m8 = Moore::new(
+                f_act.iter().map(|r| r[..8].to_vec()).collect(),
+                f_obs[..8].to_vec(),
+            )
+            .expect("valid shrunk prefix moore");
+            let (k_part, k_cnt, _) = kernel_partition_and_count(&m8);
+            assert_eq!(shrunk_k, k_cnt);
+            assert!(partitions_equivalent(dyn_ws.classes(), &k_part));
+            assert!(partitions_equivalent(dyn_ws.canonical_classes(), &k_part));
+
+            // Subsequent regrow `8 -> 11` after relocation must continue matching kernel oracle.
+            let reg_obs = vec![42u64, 555, 556];
+            let reg_act = vec![vec![0usize, 0, 1]; 2];
+            let (_, reg_k, _) = dyn_ws.extend_states_adaptive(&reg_act, &reg_obs);
+            let mut r_obs = f_obs[..8].to_vec();
+            r_obs.extend_from_slice(&reg_obs);
+            let mut r_act: Vec<Vec<usize>> = f_act.iter().map(|r| r[..8].to_vec()).collect();
+            for c_idx in 0..2 {
+                r_act[c_idx].extend_from_slice(&reg_act[c_idx]);
+            }
+            let m11 = Moore::new(r_act, r_obs).expect("valid regrown moore");
+            let (kr_part, kr_cnt, _) = kernel_partition_and_count(&m11);
+            assert_eq!(reg_k, kr_cnt);
+            assert!(partitions_equivalent(dyn_ws.classes(), &kr_part));
+        }
+
+        // 2. Multi-round randomized grow -> cross-boundary refusal -> isolate -> shrink -> regrow fuzz.
+        for trial in 0..16usize {
+            let n0 = 6 + (trial % 6);
+            let c = 1 + (trial % 4);
+            let mut obs: Vec<u64> = (0..n0).map(|_| next_u64() % 4).collect();
+            let mut act: Vec<Vec<usize>> = (0..c)
+                .map(|_| (0..n0).map(|_| (next_u64() as usize) % n0).collect())
+                .collect();
+            let _ = dyn_ws.init_from_moore(&act, &obs);
+
+            for round in 0..6usize {
+                let cur_n = obs.len();
+                let delta = 2 + ((next_u64() as usize) % 6);
+                if cur_n + delta > 64 {
+                    break;
+                }
+                let new_n = cur_n + delta;
+                let mut ext_obs = Vec::with_capacity(delta);
+                let mut ext_act = vec![vec![0usize; delta]; c];
+                for j in 0..delta {
+                    if j == 0 && round % 2 == 0 {
+                        ext_obs.push(obs[0]);
+                        for c_idx in 0..c {
+                            ext_act[c_idx][0] = act[c_idx][0];
+                        }
+                    } else {
+                        ext_obs.push(next_u64() % 5);
+                        for row in &mut ext_act {
+                            row[j] = (next_u64() as usize) % new_n;
+                        }
+                    }
+                }
+                obs.extend_from_slice(&ext_obs);
+                for c_idx in 0..c {
+                    act[c_idx].extend_from_slice(&ext_act[c_idx]);
+                }
+
+                // Wire an explicit cross-boundary edge `0 -> new_n - 1` so shrinking to `cur_n` refuses.
+                let leak_u = (next_u64() as usize) % cur_n;
+                let leak_c = (next_u64() as usize) % c;
+                let leak_tgt = cur_n + ((next_u64() as usize) % delta);
+                act[leak_c][leak_u] = leak_tgt;
+                let _ = dyn_ws.extend_and_update_batch_adaptive(
+                    &ext_act,
+                    &ext_obs,
+                    &[(leak_u, leak_c, leak_tgt)],
+                );
+
+                let snap_k = dyn_ws.num_classes();
+                let snap_canon = dyn_ws.canonical_classes().to_vec();
+                let refused = dyn_ws.shrink_closed_tail_adaptive(cur_n);
+                assert_eq!(
+                    refused,
+                    Err(ShrinkError::NonClosedTail {
+                        pred: leak_u,
+                        ctx: leak_c,
+                        target: leak_tgt,
+                        new_n: cur_n,
+                    })
+                );
+                assert_eq!(dyn_ws.n, new_n);
+                assert_eq!(dyn_ws.num_classes(), snap_k);
+                assert_eq!(dyn_ws.canonical_classes(), snap_canon.as_slice());
+
+                // Isolate `[cur_n, new_n)` by redirecting any prefix edge targeting `>= cur_n` back into `0..cur_n`.
+                let mut isolate_edits = Vec::new();
+                for c_idx in 0..c {
+                    for u in 0..cur_n {
+                        if act[c_idx][u] >= cur_n {
+                            let safe_tgt = (next_u64() as usize) % cur_n;
+                            act[c_idx][u] = safe_tgt;
+                            isolate_edits.push((u, c_idx, safe_tgt));
+                        }
+                    }
+                }
+                let _ = dyn_ws.update_transitions_batch_adaptive(&isolate_edits);
+                let (_, post_k, _) = dyn_ws
+                    .shrink_closed_tail_adaptive(cur_n)
+                    .expect("isolated tail must shrink cleanly");
+                obs.truncate(cur_n);
+                for row in &mut act {
+                    row.truncate(cur_n);
+                }
+
+                assert!(dyn_ws.active_classes[..dyn_ws.k].iter().all(|&cls| cls < cur_n));
+                assert!(dyn_ws.free_ids[..dyn_ws.free_top].iter().all(|&id| id < cur_n));
+                let m = Moore::new(act.clone(), obs.clone()).expect("valid post-shrink moore");
+                let (k_part, k_cnt, _) = kernel_partition_and_count(&m);
+                let (h_cnt, _) = hop_ws.refine_prefix_in_place(cur_n, c, &act, &obs);
+                assert_eq!(post_k, k_cnt);
+                assert_eq!(h_cnt, k_cnt);
+                assert!(partitions_equivalent(dyn_ws.classes(), &k_part));
+                assert!(partitions_equivalent(dyn_ws.canonical_classes(), &k_part));
+            }
+        }
     }
 }

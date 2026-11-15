@@ -26,11 +26,12 @@ fn assert_dynamic_and_controls(
     require_5x_tail: bool,
 ) {
     let controls = parsed["controls"].as_array().expect("controls array");
-    assert_eq!(controls.len(), 12, "expected 12 adversarial controls");
+    assert_eq!(controls.len(), 13, "expected 13 adversarial controls");
     for required_ctrl in [
         "falsification:dynamic_global_cone_saturation",
         "repair:adaptive_tier2_direct_hopcroft_switch",
         "falsification:hub_fanin_outgoing_edit_triggers_direct_hopcroft",
+        "refusal:non_closed_tail_shrink_refused_atomically",
     ] {
         let ctrl = controls
             .iter()
@@ -55,6 +56,8 @@ fn assert_dynamic_and_controls(
     );
     assert_eq!(parsed["summary"]["cfg_zero_alloc"].as_bool(), Some(true));
     assert_eq!(parsed["summary"]["cfg_oracle_matched"].as_bool(), Some(true));
+    assert_eq!(parsed["summary"]["lifecycle_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(parsed["summary"]["lifecycle_oracle_matched"].as_bool(), Some(true));
 
     let dyn_rows = parsed["dynamic_transition_updates"]
         .as_array()
@@ -168,6 +171,54 @@ fn assert_dynamic_and_controls(
     }
 }
 
+fn assert_cfg_lifecycle(
+    parsed: &Value,
+    expected_len: usize,
+    expected_steps: u64,
+    full_grid: bool,
+) {
+    let lifecycle = parsed["cfg_lifecycle_16k_updates"]
+        .as_array()
+        .expect("cfg_lifecycle_16k_updates array");
+    assert_eq!(lifecycle.len(), expected_len);
+    for row in lifecycle {
+        assert_eq!(row["steps"].as_u64(), Some(expected_steps));
+        assert_eq!(row["all_oracle_matched"].as_bool(), Some(true));
+        assert_eq!(row["dyn_max_allocs"].as_u64(), Some(0));
+        let n_init = row["n_init"].as_u64().unwrap();
+        let added = row["added_states"].as_u64().unwrap();
+        let compacted = row["compacted_states"].as_u64().unwrap();
+        let n_final = row["n_final"].as_u64().unwrap();
+        assert!(compacted > 0);
+        assert!(row["shrink_steps"].as_u64().unwrap() > 0);
+        assert_eq!(n_final, n_init + added - compacted);
+        let dyn_ops = row["dyn_ops_total"].as_u64().unwrap();
+        let scratch_ops = row["scratch_hopcroft_ops_total"].as_u64().unwrap();
+        assert!(
+            dyn_ops * 2 < scratch_ops,
+            "CFG lifecycle n_peak={}: expected dyn_ops ({dyn_ops}) * 2 < scratch_hopcroft_ops ({scratch_ops})",
+            row["n_peak"]
+        );
+    }
+    if full_grid {
+        assert_eq!(
+            parsed["summary"]["lifecycle_steps_per_size"].as_u64(),
+            Some(32)
+        );
+        let peak_sizes: Vec<u64> = parsed["summary"]["lifecycle_peak_sizes"]
+            .as_array()
+            .expect("lifecycle_peak_sizes array")
+            .iter()
+            .map(|v| v.as_u64().unwrap())
+            .collect();
+        assert_eq!(peak_sizes, vec![1024, 2048, 4096, 8192, 16384]);
+        let last = lifecycle.last().expect("16k lifecycle row");
+        assert_eq!(last["n_peak"].as_u64(), Some(16384));
+        assert_eq!(last["compacted_states"].as_u64(), Some(4096));
+        assert!(last["ratio_bps"].as_u64().unwrap() < 600);
+    }
+}
+
 #[test]
 fn bench_behavioral_quotient_quick_json_passes() {
     let bin = env!("CARGO_BIN_EXE_bench_behavioral_quotient");
@@ -230,6 +281,7 @@ fn bench_behavioral_quotient_quick_json_passes() {
         "Family B N=128 expected hopcroft_ops*5 < radix_ops"
     );
     assert_dynamic_and_controls(&parsed, 3, 16, 3, 8, 3, 16, false);
+    assert_cfg_lifecycle(&parsed, 3, 16, false);
 }
 
 #[test]
@@ -279,6 +331,7 @@ fn bench_behavioral_quotient_full_grid_json_passes() {
         );
     }
     assert_dynamic_and_controls(&parsed, 5, 64, 5, 32, 5, 32, true);
+    assert_cfg_lifecycle(&parsed, 5, 32, true);
 }
 
 #[test]
@@ -302,6 +355,7 @@ fn committed_hyp_b1_report_json_satisfies_hopcroft_invariants() {
         assert!(row["hopcroft_ops"].as_u64().unwrap() * 5 < row["radix_ops"].as_u64().unwrap());
     }
     assert_dynamic_and_controls(&parsed, 5, 64, 5, 32, 5, 32, true);
+    assert_cfg_lifecycle(&parsed, 5, 32, true);
 }
 
 #[test]
@@ -513,6 +567,12 @@ fn watched_hyp_b1_report_and_witnessed_package_composition_lean_anchors() {
         "theorem closedCarrier_behavioralEq_iff",
         "theorem sumLeftClosed_behavioralEq_iff",
         "theorem freshState_merges_into_existing_class",
+        "theorem guardMultiTapeTM0_out",
+        "theorem multiTape_np_preimage",
+        "theorem expClockMultiTapeTM0_steps_ge",
+        "theorem expClockMultiTapeTM0_not_polyProg",
+        "theorem closedSubcarrier_shrink_behavioralEq_iff",
+        "theorem nonClosedShrink_breaks_behavioralEq",
     ] {
         assert!(
             contains_lean_anchor(&lean_code, required),
