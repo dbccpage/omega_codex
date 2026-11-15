@@ -74,6 +74,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T3. Woland mechanisms and their mathematical scope
 
+[read] The [v4 workflow status and checker verdict](../architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) follow separate checks. [inferred] With a current check on unchanged artifacts, a subsequent blocked native gate can stop the workflow while the checker verdict stays `CHECK_PASSED`. The full v4 stop trace remains open.
+
 | Mechanism | Pinned behavior and remaining obligation |
 | --- | --- |
 | Seats and roles | [read] The v4 plan has 22 roles and typed host bindings. [inferred] A seat can supply a report coordinate. No mathematical basis yet for the number, roster, independence or witness grants. [Plan](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/brief.py#L245) |

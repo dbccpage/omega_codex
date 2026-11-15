@@ -80,6 +80,8 @@ The [remaining Rust body comparison](../dag/derivations/architecture_review/2026
 
 The [spine theorem replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#spine-theorem-replay-and-deliverable-check) binds fresh Lean output to the 58 missing transcript entries. The declared admissions and edge statuses retain their original scope.
 
+The [v4 workflow status and checker verdict](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) documents how a native-policy stop and a current original-check result can coexist under fixed bindings. The receipt records the pinned source and 24 scoped controls. The production post-check stop replay remains open.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
