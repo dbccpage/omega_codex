@@ -32,6 +32,7 @@ pub mod change_cost;
 pub mod triangle_blindness;
 pub mod record_and_fill_cost;
 pub mod functional_classification;
+/// DER-52 reuses the spine::information::local_observation mirror.
 pub mod local_observation;
 pub mod action_and_path_cost;
 pub mod accountability;
@@ -107,3 +108,4 @@ mod lggr_carrier_kernel;
 mod lggr_global_failure;
 
 #[path = "../../src/spine/information/ordered_field_calculus.rs"]
+mod ordered_field_calculus;
