@@ -1,0 +1,42 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g03)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 1m 17s
+     Running tests\test_lggr_rational_duality.rs (code\rust\target\debug\deps\test_lggr_rational_duality-352fe86f92fdf8fa.exe)
+
+running 2 tests
+RATIONAL_CASES 7294 valid=3109 invalid=4185 zero_gap=663 refused=731 SHA256 b1a169866f2ec32af181af7859f2e18f10a9a730f90ab1056a41ecd29f99ef4e
+REJECTED_RUNTIME missing_box missing_annihilation
+test runtime_parity_and_refusals ... ok
+'LggrRationalDuality.sum_mono' depends on axioms: [propext]
+'LggrRationalDuality.term_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.transpose_pairing' does not depend on any axioms
+'LggrRationalDuality.matrix_annihilation' does not depend on any axioms
+'LggrRationalDuality.weak_duality' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.zero_gap_optimal' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.positive_dual_obstructs_repair' depends on axioms: [propext]
+'LggrRationalDuality.rational_weak_duality' depends on axioms: [propext, Quot.sound]
+
+RATIONAL_CASES 7294 valid=3109 invalid=4185 zero_gap=663 refused=731 SHA256 b1a169866f2ec32af181af7859f2e18f10a9a730f90ab1056a41ecd29f99ef4e
+RATIONAL_DUALITY_VERIFIED 7294
+
+REJECTED residual_sign
+REJECTED term_box_weakened
+REJECTED zero_gap_weakened
+REJECTED nonpositive_obstruction
+REJECTED corrupted_exact_dual_value
+SCRATCH C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_rational_duality\38276-1794741920373814800
+test native_rational_proof_and_comparison ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.18s
+

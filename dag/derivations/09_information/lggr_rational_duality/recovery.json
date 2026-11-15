@@ -1,0 +1,140 @@
+{
+  "schema": "omega.lggr_rational_duality_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "c6322cb5f224c5a6b8e55c04a69c56bd1d2d3d9b",
+  "canonical_node": "DER-115",
+  "direct_proof_dependencies": [
+    "DER-344",
+    "DER-9125",
+    "DER-9124"
+  ],
+  "new_derivation_nodes": 0,
+  "new_dependency_edges": 3,
+  "status": "LOCAL_REPLAY_PASSED_PENDING_INTEGRATION_REVIEW_AND_REMOTE",
+  "retirement_eligible": false,
+  "source_records": [
+    {
+      "id": "LGGR-C14",
+      "layer": "3_linear_cochains",
+      "title": "Weighted-l1 weak duality certificate",
+      "statement": "If D^T z = 0 and |z_e| <= w_e, then z.h <= sum_e w_e |h_e - (Dx)_e| for every x; equality certifies the optimum, and z.h > 0 certifies that h is not repairable.",
+      "status": "TESTED_RUST",
+      "scope": "checked on the triangle over a grid of potentials; general statement is prose",
+      "sources": [
+        "lggr/linear.py"
+      ],
+      "lean_theorems": [],
+      "rust_tests": [
+        "c14_l1_weak_duality_on_triangle"
+      ],
+      "claim_correspondence": "NOT_APPLICABLE",
+      "depends_on": [],
+      "archive_refs": [],
+      "notes": "Weak duality holds in general (one-line triangle inequality); no general Lean theorem in this repository yet."
+    },
+    {
+      "id": "LGGR-O02",
+      "layer": "9_open",
+      "title": "General weak duality and multi-point minimax in Lean",
+      "statement": "Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.",
+      "status": "OPEN",
+      "scope": "goal",
+      "sources": [],
+      "lean_theorems": [],
+      "rust_tests": [],
+      "claim_correspondence": "NOT_APPLICABLE",
+      "depends_on": [
+        "LGGR-C14",
+        "LGGR-C22"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "dag/derivations/derivation_dag.json",
+      "git_blob": "5f2893138b6a8fc24e7b0e73f24eb11b3434b112",
+      "sha256": "6156481baf5e1b29bf408901101999165539875b36b7146e3ac22dcb53d0cc98",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/dag/derivations/derivation_dag.json"
+    },
+    {
+      "path": "lggr/linear.py",
+      "git_blob": "0b2e5429df5ec8ddb6ea633355872da89c285e42",
+      "sha256": "743a523ba8a2fdd36e840df86cb887592655e754bcad11761928920ecb15ddd9",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/lggr/linear.py"
+    },
+    {
+      "path": "code/rust/src/linear.rs",
+      "git_blob": "c43cfe5a1e6c2451c0ed9b5b6ea97e1be94fbfc7",
+      "sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/code/rust/src/linear.rs"
+    },
+    {
+      "path": "code/rust/tests/derivations.rs",
+      "git_blob": "796d87b929fdd57c7c97c1cc91e50d535bd86ec2",
+      "sha256": "64791942ea9c551b8c44badf988ed751372a4b66901eb88c49d55482e5c20961",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/code/rust/tests/derivations.rs"
+    }
+  ],
+  "correspondence": [
+    {
+      "source": "C14 lower bound for every x",
+      "theorem": "LggrRationalDuality.rational_weak_duality",
+      "scope": "All finite rational D/h/w/z/x, with coordinate box and transpose annihilation; uses constructed Q and full Fin enumeration."
+    },
+    {
+      "source": "C14 equality certifies optimum",
+      "theorem": "LggrRationalDuality.zero_gap_optimal",
+      "scope": "The generic ordered-field theorem instantiated to constructed Q. The comparison class is every rational potential for this supplied D/h/w; a supplied attaining xstar is required."
+    },
+    {
+      "source": "C14 positive certified lower bound obstructs exact repair",
+      "theorem": "LggrRationalDuality.positive_dual_obstructs_repair",
+      "scope": "The generic theorem instantiated to constructed Q. Transpose annihilation and positive z.h suffice; no box premise is needed for this stronger algebraic statement."
+    },
+    {
+      "source": "O02 formalize C14 and C22 for arbitrary finite rational data",
+      "status": "PARTIAL",
+      "scope": "C14 component proved; C22 multi-point minimax not addressed."
+    }
+  ],
+  "reuse": {
+    "mathematics": "New field-carrier extension of the existing weak-duality obligation, using existing finite-sum and absolute-value laws. Does not import or relabel the original integer theorem.",
+    "runtime": [
+      "RationalMatrix::from_rows",
+      "RationalMatrix::matvec",
+      "RationalMatrix::transpose",
+      "verify_dual_witness_certificate"
+    ],
+    "source_proof": "LGGR C14 has no general Lean proof to import."
+  },
+  "checks": {
+    "native_theorem_axiom_reports": 8,
+    "comparison_rows": 7294,
+    "feasible_math_cases": 3109,
+    "infeasible_math_cases": 4185,
+    "zero_gap_math_cases": 663,
+    "runtime_refusals": 731,
+    "table_sha256": "b1a169866f2ec32af181af7859f2e18f10a9a730f90ab1056a41ecd29f99ef4e",
+    "proof_mutants": 4,
+    "corrupt_value_control": 1,
+    "runtime_missing_hypothesis_counterexamples": 2,
+    "input_manifest": "dag/derivations/09_information/lggr_rational_duality/inputs.json",
+    "execution": "dag/derivations/09_information/lggr_rational_duality/execution/replay.txt",
+    "execution_sha256": "5917f99ab4a5d2591c40774fd00bb7628ca411525089f0fb46cc5261260c1704"
+  },
+  "remaining": [
+    "LGGR-O02/C22 minimax",
+    "Strong duality or general witness existence",
+    "Constructed real host and real-valued specialization",
+    "Python JSON wrapper, parser, CLI, full publication custody and consumer migration",
+    "Review, remote publication, authorized merge and remote-main verification"
+  ],
+  "limits": [
+    "The runtime preserves the typed source Rust API, including its stricter positive-weight/nonempty domain. It does not claim complete Python-wrapper equivalence.",
+    "Finite runtime/Lean replay is not a formal compiler or all-input implementation refinement proof.",
+    "C14 mathematical recovery does not authorize removal of any source file, shared module or publication.",
+    "Full LGGR semantic equivalence audit remains unfinished."
+  ]
+}

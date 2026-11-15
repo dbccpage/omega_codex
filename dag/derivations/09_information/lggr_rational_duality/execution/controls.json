@@ -1,0 +1,41 @@
+{
+  "schema": "omega.lggr_rational_duality_controls/1",
+  "controls": [
+    {
+      "name": "residual_sign",
+      "result": "REJECTED",
+      "diagnostic": "dag/derivations/09_information/lggr_rational_duality/execution/residual_sign.txt",
+      "sha256": "b353df4dc125cc25651186911176b5d1fabc8d3244124ab8b667873e083aa2a5"
+    },
+    {
+      "name": "term_box_weakened",
+      "result": "REJECTED",
+      "diagnostic": "dag/derivations/09_information/lggr_rational_duality/execution/term_box_weakened.txt",
+      "sha256": "ae9383f870f0c161df19b11875473f3675700f48d08b1fa0c0a52cc23d08191d"
+    },
+    {
+      "name": "zero_gap_weakened",
+      "result": "REJECTED",
+      "diagnostic": "dag/derivations/09_information/lggr_rational_duality/execution/zero_gap_weakened.txt",
+      "sha256": "c972718d3488a691849880c564966489fe2cfdee06e7fe6aa1b45dd78a7e33bc"
+    },
+    {
+      "name": "nonpositive_obstruction",
+      "result": "REJECTED",
+      "diagnostic": "dag/derivations/09_information/lggr_rational_duality/execution/nonpositive_obstruction.txt",
+      "sha256": "6011cd3262c7dc03840d8a8a0e5f80ac3355a54e3700540116499fa3466b7dbd"
+    },
+    {
+      "name": "corrupt",
+      "result": "REJECTED",
+      "diagnostic": "dag/derivations/09_information/lggr_rational_duality/execution/corrupt.txt",
+      "sha256": "943ff68a6c00d7ddf80539749625f00f234462ec4d2b20ac26cbeabc84711703"
+    }
+  ],
+  "runtime_counterexamples": [
+    "missing_box",
+    "missing_annihilation"
+  ],
+  "table_sha256": "b1a169866f2ec32af181af7859f2e18f10a9a730f90ab1056a41ecd29f99ef4e",
+  "native_rows": 7294
+}

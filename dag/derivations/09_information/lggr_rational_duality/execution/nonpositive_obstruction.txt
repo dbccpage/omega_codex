@@ -1,0 +1,20 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_rational_duality\38276-1794741920373814800\nonpositive_obstruction.lean:131:9: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field Nat
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_rational_duality\38276-1794741920373814800\nonpositive_obstruction.lean:131:60: error: Application type mismatch: The argument
+  positive
+has type
+  0 ≤ 0
+but is expected to have type
+  0 < 0
+in the application
+  not_lt_of_le (le_refl 0) positive
+'LggrRationalDuality.sum_mono' depends on axioms: [propext]
+'LggrRationalDuality.term_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.transpose_pairing' does not depend on any axioms
+'LggrRationalDuality.matrix_annihilation' does not depend on any axioms
+'LggrRationalDuality.weak_duality' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.zero_gap_optimal' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.positive_dual_obstructs_repair' depends on axioms: [sorryAx]
+'LggrRationalDuality.rational_weak_duality' depends on axioms: [propext, Quot.sound]

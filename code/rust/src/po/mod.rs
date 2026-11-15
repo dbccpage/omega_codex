@@ -14,6 +14,7 @@ pub mod core_types;
 pub mod covering_edge;
 pub mod dual_certifier;
 pub mod higher_cell;
+pub mod lggr_l1;
 pub mod receipts;
 pub mod relational_spacetime;
 pub mod simplicial;
