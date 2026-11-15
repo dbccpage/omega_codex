@@ -1,0 +1,14 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g07)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 18.86s
+  Executable tests\test_check_discrete_fisher.rs (code\rust\target\debug\deps\test_check_discrete_fisher-c03f3421f03897f7.exe)
+  Executable tests\test_discrete_fisher_mutations.rs (code\rust\target\debug\deps\test_discrete_fisher_mutations-3384e9bf874edaf6.exe)

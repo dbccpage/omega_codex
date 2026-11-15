@@ -1,0 +1,19 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 2.40s
+     Running tests\test_activation_density.rs (code\rust\target\debug\deps\test_activation_density-d0048af2f0cf8fc5.exe)
+
+running 6 tests
+test grid_ties_clipping_nan_and_unrestricted_parameters ... ok
+test lean_software_arithmetic_and_corruption_controls ... 'WitnessedDifference.SingleCrossing.SourceInteger.sign_positive_before_single_crossing' does not depend on any axioms
+'WitnessedDifference.SingleCrossing.SourceInteger.sign_negative_after_single_crossing' does not depend on any axioms
+'WitnessedDifference.SingleCrossing.SourceInteger.always_positive_derivative_has_no_negative_side' does not depend on any axioms
+F3 NUMERIC VERIFIED: 3003 grid rows; independent software binary64/sqrt; bounded rounding comparison
+ok
+test original_numpy_reference_and_exact_grid_choices ... NUMPY COMPARISON: 16336 rows; 16 exact grid choices; 4 differing value bit patterns; maximum normalized finite error 0 epsilon units
+ok
+test published_five_points_interior_and_endpoint_fixtures ... ok
+test reference_corruptions_are_rejected_semantically ... ok
+test source_custody_and_honest_scope ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.24s
+

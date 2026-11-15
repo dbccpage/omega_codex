@@ -1,0 +1,26 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 2.26s
+     Running tests\test_activation_density.rs (code\rust\target\debug\deps\test_activation_density-d0048af2f0cf8fc5.exe)
+
+running 4 tests
+test published_five_points_interior_and_endpoint_fixtures ... ok
+test grid_ties_clipping_nan_and_unrestricted_parameters ... ok
+
+thread 'original_numpy_reference_and_exact_grid_choices' (35940) panicked at checks\checks_g09\tests\test_activation_density.rs:167:52:
+called `Result::unwrap()` on an `Err` value: "numeric 0/1014/0: inf != NaN"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'reference_corruptions_are_rejected_semantically' (15772) panicked at checks\checks_g09\tests\test_activation_density.rs:191:5:
+assertion failed: check_reference(&raw).is_ok()
+test reference_corruptions_are_rejected_semantically ... FAILED
+test original_numpy_reference_and_exact_grid_choices ... FAILED
+
+failures:
+
+failures:
+    original_numpy_reference_and_exact_grid_choices
+    reference_corruptions_are_rejected_semantically
+
+test result: FAILED. 2 passed; 2 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_activation_density`
