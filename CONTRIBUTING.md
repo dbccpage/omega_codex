@@ -6,7 +6,7 @@ Omega Codex develops one reviewed piece at a time. Existing files remain in plac
 
 The user has stopped the separate language/compiler, hardware and S5 experiment
 programme. Its purpose is a theoretical support map for Omega Engine, which
-remains the priority. See the [planning home](plans/omega_products/README.md).
+remains the priority. The plans moved to `omega_engine_ppo/products_planned/omega_products/` in Anomalon. See the [original planning record](https://github.com/dbccpage/omega_codex/blob/1649d8e876808c92e2251b5a35438ead2dc29954/plans/omega_products/README.md).
 Existing S1–S4 work and checks below remain available as historical results and
 maintenance instructions. They do not authorize further product development or
 physical testing; S5 is parked and there is no scheduled hardware restart.
@@ -37,7 +37,7 @@ The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primiti
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `scripts/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/autop_s2/README.md). Other deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `ci/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `ci/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/autop_s2/README.md). Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 

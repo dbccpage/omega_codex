@@ -1,9 +1,9 @@
 # Local CI images for omega_codex. RETIRED runner (see README.md): not built since the
 # Python entry points were replaced by Rust binaries. Three targets:
 #
-#   docker build --target py   -t omega-ci:py   scripts/local_ci   # base: git, curl, zstd (old stage name)
-#   docker build --target lean -t omega-ci:lean scripts/local_ci   # + Lean 4.33.0 (~1.2 GB)
-#   docker build --target rust -t omega-ci:rust scripts/local_ci   # + Rust 1.99.0 minimal (~0.6 GB)
+#   docker build --target py   -t omega-ci:py   ci/local_ci   # base: git, curl, zstd (old stage name)
+#   docker build --target lean -t omega-ci:lean ci/local_ci   # + Lean 4.33.0 (~1.2 GB)
+#   docker build --target rust -t omega-ci:rust ci/local_ci   # + Rust 1.99.0 minimal (~0.6 GB)
 #
 # run.ps1 builds a target only the first time a change needs it. No Mathlib, no elan,
 # no GitHub runner agent: the repo pins Lean 4.33.0 and uses core Lean only.
