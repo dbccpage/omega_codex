@@ -162,6 +162,36 @@ const PACKAGE_MUTATIONS: &[Mutation] = &[
         "theorem batchedOutsideCone_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State) (observe : State → Readout)\n    (Edited : State → Prop)\n    (hagree : ∀ (c : Context) (s : State), ¬ Edited s → action' c s = action c s)\n    (x y : State)\n    (hx : ¬ ReachesEdited action Edited x) (hy : ¬ ReachesEdited action Edited y) :\n",
         "theorem batchedOutsideCone_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State) (observe : State → Readout)\n    (Edited : State → Prop)\n    (hagree : ∀ (c : Context) (s : State), ¬ Edited s → action' c s = action c s)\n    (x y : State)\n    (hx : ¬ ReachesEdited action Edited x) :\n",
     ),
+    (
+        "W15_multi_clocked_steps_strict_lt_false",
+        "theorem runMultiClocked_steps_le {k : Nat} (M : MultiMachine k) :\n    ∀ (fuel : Nat) (c : MultiCfg k), (runMultiClocked M fuel c).2 ≤ fuel\n",
+        "theorem runMultiClocked_steps_le {k : Nat} (M : MultiMachine k) :\n    ∀ (fuel : Nat) (c : MultiCfg k), (runMultiClocked M fuel c).2 < fuel\n",
+    ),
+    (
+        "W16_multi_clocked_size_law_drops_steps",
+        "theorem runMultiClocked_size_law {k : Nat} (M : MultiMachine k) (q0 fuel : Nat) (x : List Bool) :\n    (decodeCfg (runMultiClocked M fuel (initMultiCfg k q0 x)).1.io).length ≤\n      (runMultiClocked M fuel (initMultiCfg k q0 x)).2 + x.length := by\n",
+        "theorem runMultiClocked_size_law {k : Nat} (M : MultiMachine k) (q0 fuel : Nat) (x : List Bool) :\n    (decodeCfg (runMultiClocked M fuel (initMultiCfg k q0 x)).1.io).length ≤\n      x.length := by\n",
+    ),
+    (
+        "W17_multi_tape_const_budget_negation_dropped",
+        "theorem multiTape_no_const_budget_decides_allTrue :\n    ¬ ∃ (p : multiTapeTm0CostModel.Prog) (C : Nat),\n      Decides multiTapeTm0CostModel p allTrue ∧\n        ∀ x : List Bool, multiTapeTm0CostModel.steps p x ≤ C := by\n",
+        "theorem multiTape_no_const_budget_decides_allTrue :\n    ∃ (p : multiTapeTm0CostModel.Prog) (C : Nat),\n      Decides multiTapeTm0CostModel p allTrue ∧\n        ∀ x : List Bool, multiTapeTm0CostModel.steps p x ≤ C := by\n",
+    ),
+    (
+        "W18_fst_multi_tape_steps_wrong_coeff",
+        "theorem fstMultiTapeTM0_steps_le (w : List Bool) :\n    multiTapeTm0CostModel.steps fstMultiTapeTM0 w ≤ 3 * w.length + 2 := by\n",
+        "theorem fstMultiTapeTM0_steps_le (w : List Bool) :\n    multiTapeTm0CostModel.steps fstMultiTapeTM0 w ≤ 2 * w.length + 2 := by\n",
+    ),
+    (
+        "W19_multi_tape_p_sub_np_drops_hL",
+        "theorem multiTape_p_sub_np {L : List Bool → Prop} (hL : InP multiTapeTm0CostModel L) :\n    NP multiTapeTm0CostModel tpair L :=\n",
+        "theorem multiTape_p_sub_np {L : List Bool → Prop} :\n    NP multiTapeTm0CostModel tpair L :=\n",
+    ),
+    (
+        "W20_closed_carrier_drops_hclosed",
+        "theorem closedCarrier_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State)\n    (observe observe' : State → Readout)\n    (Active : State → Prop)\n    (hclosed : ClosedCarrier action Active)\n    (hact : ∀ (c : Context) (s : State), Active s → action' c s = action c s)\n",
+        "theorem closedCarrier_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State)\n    (observe observe' : State → Readout)\n    (Active : State → Prop)\n    (hact : ∀ (c : Context) (s : State), Active s → action' c s = action c s)\n",
+    ),
 ];
 
 #[test]
@@ -171,10 +201,10 @@ fn wave1_wave2_mutation_anchors() {
     assert!(PACKAGE_HARNESS.prebuild.is_none());
     assert_eq!(FERMAT_MUTATIONS.len(), 3);
     assert_eq!(REPAIR_MUTATIONS.len(), 5);
-    assert_eq!(PACKAGE_MUTATIONS.len(), 14);
+    assert_eq!(PACKAGE_MUTATIONS.len(), 20);
     assert_eq!(
         FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len(),
-        22
+        28
     );
 
     FERMAT_HARNESS.assert_table_well_formed(FERMAT_MUTATIONS);

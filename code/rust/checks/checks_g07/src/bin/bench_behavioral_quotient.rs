@@ -1148,6 +1148,117 @@ impl DynamicHopcroftWorkspace {
         self.repair_seeded_cone(ops, true)
     }
 
+    fn extend_states_adaptive(
+        &mut self,
+        new_act: &[Vec<usize>],
+        new_obs: &[u64],
+    ) -> (DynamicUpdateTier, usize, OpCounts) {
+        self.extend_and_update_batch_adaptive(new_act, new_obs, &[])
+    }
+
+    fn extend_and_update_batch_adaptive(
+        &mut self,
+        new_act: &[Vec<usize>],
+        new_obs: &[u64],
+        edits: &[(usize, usize, usize)],
+    ) -> (DynamicUpdateTier, usize, OpCounts) {
+        let delta = new_obs.len();
+        if delta == 0 {
+            return self.update_transitions_batch_adaptive(edits);
+        }
+        assert_eq!(
+            new_act.len(),
+            self.c,
+            "new_act context count {} != workspace c {}",
+            new_act.len(),
+            self.c
+        );
+        let old_n = self.n;
+        let new_n = old_n + delta;
+        assert!(
+            new_n <= self.max_states,
+            "new_n={new_n} > max_states={}",
+            self.max_states
+        );
+
+        let mut ops = OpCounts::default();
+
+        // Register fresh class ID slots `old_n..new_n` into the reusable free-ID stack and
+        // initialize fresh state slots `old_n..new_n` without reallocating.
+        self.member_head[old_n..new_n].fill(usize::MAX);
+        self.member_count[old_n..new_n].fill(0);
+        self.class_active_pos[old_n..new_n].fill(usize::MAX);
+        self.cls_slot[old_n..new_n].fill(usize::MAX);
+        for id in (old_n..new_n).rev() {
+            self.free_ids[self.free_top] = id;
+            self.free_top += 1;
+        }
+
+        self.obs[old_n..new_n].copy_from_slice(new_obs);
+        self.class_of[old_n..new_n].fill(usize::MAX);
+        self.member_prev[old_n..new_n].fill(usize::MAX);
+        self.member_next[old_n..new_n].fill(usize::MAX);
+        self.in_cone[old_n..new_n].fill(false);
+        ops.readout_evals += delta as u64;
+
+        for (c_idx, row) in new_act.iter().enumerate() {
+            assert_eq!(
+                row.len(),
+                delta,
+                "new_act[{c_idx}] len {} != delta {delta}",
+                row.len()
+            );
+            self.act[c_idx][old_n..new_n].copy_from_slice(row);
+            let hbase = c_idx * self.max_states;
+            self.pred_head[hbase + old_n..hbase + new_n].fill(usize::MAX);
+            self.pred_prev[hbase + old_n..hbase + new_n].fill(usize::MAX);
+            self.pred_next[hbase + old_n..hbase + new_n].fill(usize::MAX);
+        }
+        self.n = new_n;
+
+        for (c_idx, row) in new_act.iter().enumerate() {
+            for (off, &tgt) in row.iter().enumerate() {
+                debug_assert!(tgt < new_n);
+                self.push_pred(c_idx, old_n + off, tgt);
+                ops.transition_evals += 2;
+            }
+        }
+
+        self.cone.clear();
+        for v in old_n..new_n {
+            self.in_cone[v] = true;
+            self.cone_idx[v] = self.cone.len();
+            self.cone.push(v);
+        }
+
+        for &(u, ctx0, new_tgt) in edits {
+            debug_assert!(u < new_n && ctx0 < self.c && new_tgt < new_n);
+            let old_tgt = self.act[ctx0][u];
+            ops.transition_evals += 1;
+            if old_tgt == new_tgt {
+                continue;
+            }
+            let old_tgt_cls = self.class_of[old_tgt];
+            let new_tgt_cls = self.class_of[new_tgt];
+            self.act[ctx0][u] = new_tgt;
+            self.remove_pred(ctx0, u, old_tgt);
+            self.push_pred(ctx0, u, new_tgt);
+            ops.transition_evals += 4;
+            ops.pair_checks += 1;
+            if (old_tgt_cls == usize::MAX
+                || new_tgt_cls == usize::MAX
+                || old_tgt_cls != new_tgt_cls)
+                && !self.in_cone[u]
+            {
+                self.in_cone[u] = true;
+                self.cone_idx[u] = self.cone.len();
+                self.cone.push(u);
+            }
+        }
+
+        self.repair_seeded_cone(ops, true)
+    }
+
     fn update_observation(
         &mut self,
         u: usize,
@@ -1255,11 +1366,14 @@ impl DynamicHopcroftWorkspace {
             }
         }
 
-        // 3. Detach every node in `cone` from old equivalence classes; surviving active
-        //    classes hold only exterior states `z \notin cone`, whose signatures remain fixed.
+        // 3. Detach every pre-existing node in `cone` from old equivalence classes; surviving
+        //    active classes hold only exterior states `z \notin cone`, whose signatures remain fixed.
         for i in 0..self.cone.len() {
             let v = self.cone[i];
-            self.detach_member(v);
+            if self.class_of[v] != usize::MAX {
+                self.detach_member(v);
+                self.class_of[v] = usize::MAX;
+            }
         }
 
         let tier = if self.topo_order.len() == self.cone.len() {
@@ -2032,6 +2146,7 @@ fn dynamic_rows_to_json(rows: &[DynamicTransitionRow]) -> Vec<Value> {
         .collect()
 }
 
+
 fn pick_within_class_edit(
     act: &[Vec<usize>],
     dyn_ws: &DynamicHopcroftWorkspace,
@@ -2261,6 +2376,532 @@ fn batched_dynamic_rows_to_json(rows: &[BatchedDynamicRow]) -> Vec<Value> {
                 "batches": r.batches,
                 "batch_size": r.batch_size,
                 "total_edits": r.total_edits,
+                "init_classes": r.init_classes,
+                "final_classes": r.final_classes,
+                "tier0_count": r.tier0_count,
+                "tier1_count": r.tier1_count,
+                "tier2_count": r.tier2_count,
+                "tier3_direct_count": r.tier3_direct_count,
+                "dyn_ops_total": r.dyn_ops_total,
+                "scratch_hopcroft_ops_total": r.scratch_hopcroft_ops_total,
+                "dyn_ns_total": r.dyn_ns_total,
+                "scratch_hopcroft_ns_total": r.scratch_hopcroft_ns_total,
+                "ratio_bps": r.ratio_bps,
+                "dyn_max_allocs": r.dyn_max_allocs,
+                "all_oracle_matched": r.all_oracle_matched,
+            })
+        })
+        .collect()
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum CfgProcKind {
+    Diamond,
+    BranchTree,
+    CallMesh,
+    LocalLoop,
+}
+
+#[derive(Clone, Copy, Debug)]
+struct CfgProc {
+    base: usize,
+    len: usize,
+    kind: CfgProcKind,
+}
+
+#[derive(Clone, Copy, Debug)]
+struct CfgProcRangeSpec {
+    global_start: usize,
+    len: usize,
+    proc_seq_start: usize,
+    allow_loops: bool,
+    sink_clones_at_start: bool,
+}
+
+fn fill_cfg_proc_range(
+    act: &mut [Vec<usize>],
+    obs: &mut [u64],
+    procs: &mut Vec<CfgProc>,
+    spec: CfgProcRangeSpec,
+) {
+    let CfgProcRangeSpec {
+        global_start,
+        len,
+        proc_seq_start,
+        allow_loops,
+        sink_clones_at_start,
+    } = spec;
+    let mut proc_seq = proc_seq_start;
+    let mut off = 0usize;
+    if sink_clones_at_start && len >= 2 {
+        for s in 0..2usize {
+            let u = global_start + s;
+            obs[u] = 10_000 + s as u64;
+            for act_row in act.iter_mut() {
+                act_row[u] = s;
+            }
+        }
+        off = 2;
+    }
+
+    while off < len {
+        let rem = len - off;
+        let slot_kind = if allow_loops && rem >= 8 && proc_seq.is_multiple_of(4) && rem != 10 {
+            CfgProcKind::LocalLoop
+        } else if rem >= 16 {
+            CfgProcKind::CallMesh
+        } else if rem >= 12 {
+            CfgProcKind::BranchTree
+        } else {
+            CfgProcKind::Diamond
+        };
+        let blk_len = match slot_kind {
+            CfgProcKind::CallMesh => {
+                if rem == 16 || rem >= 24 {
+                    16
+                } else {
+                    rem.min(12)
+                }
+            }
+            CfgProcKind::BranchTree => {
+                if rem == 12 || rem >= 20 {
+                    12
+                } else {
+                    rem.min(8)
+                }
+            }
+            CfgProcKind::LocalLoop => {
+                if rem == 8 || rem >= 16 {
+                    8
+                } else {
+                    rem
+                }
+            }
+            CfgProcKind::Diamond => {
+                if rem >= 16 {
+                    8
+                } else {
+                    rem
+                }
+            }
+        };
+        let base = global_start + off;
+        let flavor = proc_seq % 4;
+        procs.push(CfgProc {
+            base,
+            len: blk_len,
+            kind: slot_kind,
+        });
+
+        for local in 0..blk_len {
+            let u = base + local;
+            match slot_kind {
+                CfgProcKind::LocalLoop if blk_len >= 8 => {
+                    if local < 2 {
+                        // Isomorphic exit stubs within this procedure flavor.
+                        obs[u] = 40 + flavor as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = (flavor + c_idx) % 8;
+                        }
+                    } else if local < 4 {
+                        // Dispatchers targeting the 4-state local natural loop `base+4..base+8`.
+                        obs[u] = 50 + flavor as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = if c_idx < 4 {
+                                base + 4 + (c_idx % 4)
+                            } else {
+                                base + (c_idx % 2)
+                            };
+                        }
+                    } else if local < 8 {
+                        // 4-state local natural loop (`local - 4` in `0..4`).
+                        let idx = local - 4;
+                        obs[u] = 60 + (flavor * 4 + idx) as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = match c_idx {
+                                0 | 1 => base + 4 + ((idx + 1) % 4),
+                                2 => base + 4 + ((idx + 2) % 4),
+                                3 => base + 4 + ((idx + 3) % 4),
+                                _ => (flavor + c_idx + idx) % 8,
+                            };
+                        }
+                    } else {
+                        // Acyclic helper tail slots (`>= 8`) exiting cleanly into `0..4` or sinks.
+                        obs[u] = 70 + (flavor * 4 + (local % 4)) as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = if c_idx < 4 {
+                                base + (c_idx % 2)
+                            } else {
+                                (flavor + c_idx) % 8
+                            };
+                        }
+                    }
+                }
+                _ => {
+                    if local < 2 {
+                        // Twin paired exit stubs: identical observation & successor signature ->
+                        // permanent within-class equivalence class targets for jump-threading.
+                        obs[u] = 100 + flavor as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = (flavor + c_idx) % 8;
+                        }
+                    } else if local < 4 && blk_len >= 4 {
+                        // Entry dispatchers targeting the twin stubs (`base` vs `base + 1`).
+                        obs[u] = 120 + flavor as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = if c_idx < 4 {
+                                base + (c_idx % 2)
+                            } else {
+                                (flavor + c_idx) % 8
+                            };
+                        }
+                    } else {
+                        // Strictly backward/sink-bound DAG basic blocks (`u` -> `< u` or `0..8`).
+                        let role = (local - 2) % 6;
+                        obs[u] = 140 + (flavor * 6 + role) as u64;
+                        for (c_idx, row) in act.iter_mut().enumerate() {
+                            row[u] = if c_idx < 4 && local >= 4 {
+                                base + (c_idx % 4)
+                            } else if c_idx == 4 && global_start >= 16 && local == 4 {
+                                // Cross-procedure call to an earlier runtime sink/leaf helper (`0..8`)
+                                // keeping total backward cone depth strictly bounded.
+                                (flavor + proc_seq + c_idx) % 8
+                            } else {
+                                (flavor + role + c_idx) % 8
+                            };
+                        }
+                    }
+                }
+            }
+        }
+
+        off += blk_len;
+        proc_seq += 1;
+    }
+}
+
+#[derive(Debug, Clone)]
+struct CfgHeterogeneousRow {
+    n_init: usize,
+    n_final: usize,
+    c: usize,
+    steps: usize,
+    added_states: usize,
+    edits_per_step: usize,
+    total_edge_edits: usize,
+    init_classes: usize,
+    final_classes: usize,
+    tier0_count: usize,
+    tier1_count: usize,
+    tier2_count: usize,
+    tier3_direct_count: usize,
+    dyn_ops_total: u64,
+    scratch_hopcroft_ops_total: u64,
+    dyn_ns_total: u64,
+    scratch_hopcroft_ns_total: u64,
+    ratio_bps: u64,
+    dyn_max_allocs: usize,
+    all_oracle_matched: bool,
+}
+
+fn run_cfg_heterogeneous_grid(
+    final_sizes: &[usize],
+    steps: usize,
+    enforce_zero_alloc: bool,
+) -> Vec<CfgHeterogeneousRow> {
+    let c_len = 8usize;
+    let edits_per_step = 4usize;
+    let growth_steps = (steps / 2).max(1);
+    let max_n = final_sizes.iter().copied().max().unwrap_or(256).max(256);
+    let max_delta = (max_n / (4 * growth_steps)).max(8);
+
+    let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(max_n, c_len);
+    let mut hop_ws = HopcroftWorkspace::with_capacity(max_n, c_len, max_n);
+    let mut act = vec![vec![0usize; max_n]; c_len];
+    let mut observe = vec![0u64; max_n];
+    let mut ext_act = vec![vec![0usize; max_delta]; c_len];
+    let mut ext_obs = vec![0u64; max_delta];
+    let empty_act = vec![Vec::<usize>::new(); c_len];
+    let mut procs = Vec::with_capacity(max_n / 6);
+    let mut batch = [(0usize, 0usize, 0usize); 4];
+
+    let mut rows = Vec::with_capacity(final_sizes.len());
+    for &n_final in final_sizes {
+        let delta_chunk = (n_final / (4 * growth_steps)).max(4);
+        let added_total = delta_chunk * growth_steps;
+        let n_init = n_final - added_total;
+        assert!(n_init >= 32, "n_init={n_init} too small for heterogeneous CFG");
+        for row in &mut ext_act {
+            row.resize(delta_chunk, 0);
+        }
+
+        procs.clear();
+        for s in 0..8usize {
+            observe[s] = 10_000 + s as u64;
+            for row in &mut act {
+                row[s] = s;
+            }
+        }
+        fill_cfg_proc_range(
+            &mut act,
+            &mut observe,
+            &mut procs,
+            CfgProcRangeSpec {
+                global_start: 8,
+                len: n_init - 8,
+                proc_seq_start: 0,
+                allow_loops: true,
+                sink_clones_at_start: false,
+            },
+        );
+
+        let init_act_slice: Vec<Vec<usize>> = act.iter().map(|r| r[..n_init].to_vec()).collect();
+        let (init_classes, _) = dyn_ws.init_from_moore(&init_act_slice, &observe[..n_init]);
+        let _ = hop_ws.refine_prefix_in_place(n_init, c_len, &act, &observe);
+        let init_moore =
+            Moore::new(init_act_slice, observe[..n_init].to_vec()).expect("valid initial CFG Moore");
+        let (init_k_part, init_k_cnt, _) = kernel_partition_and_count(&init_moore);
+        let mut all_oracle_matched =
+            init_classes == init_k_cnt && partitions_equivalent(dyn_ws.classes(), &init_k_part);
+
+        let mut cur_n = n_init;
+        let mut proc_seq = procs.len();
+        let mut dyn_ops_total = 0u64;
+        let mut scratch_hop_ops_total = 0u64;
+        let mut dyn_ns_total = 0u64;
+        let mut scratch_hop_ns_total = 0u64;
+        let mut tier0_count = 0usize;
+        let mut tier1_count = 0usize;
+        let mut tier2_count = 0usize;
+        let mut tier3_direct_count = 0usize;
+        let mut dyn_max_allocs = 0usize;
+        let mut final_classes = init_classes;
+
+        let dag_procs: Vec<usize> = procs
+            .iter()
+            .enumerate()
+            .filter_map(|(idx, p)| {
+                if p.kind != CfgProcKind::LocalLoop && p.len >= 6 {
+                    Some(idx)
+                } else {
+                    None
+                }
+            })
+            .collect();
+        let loop_procs: Vec<usize> = procs
+            .iter()
+            .enumerate()
+            .filter_map(|(idx, p)| {
+                if p.kind == CfgProcKind::LocalLoop && p.len >= 8 {
+                    Some(idx)
+                } else {
+                    None
+                }
+            })
+            .collect();
+        assert!(
+            !dag_procs.is_empty() && !loop_procs.is_empty(),
+            "CFG fixture requires both acyclic and local-loop procedures"
+        );
+
+        for step in 0..steps {
+            let is_growth = step % 2 == 0;
+            if is_growth {
+                // Fill pre-allocated global slices at `cur_n .. cur_n + delta_chunk`, then mirror
+                // relative indices into `ext_act` / `ext_obs` with zero heap allocation.
+                fill_cfg_proc_range(
+                    &mut act,
+                    &mut observe,
+                    &mut procs,
+                    CfgProcRangeSpec {
+                        global_start: cur_n,
+                        len: delta_chunk,
+                        proc_seq_start: proc_seq,
+                        allow_loops: false,
+                        sink_clones_at_start: true,
+                    },
+                );
+                proc_seq += delta_chunk / 8 + 1;
+                ext_obs[..delta_chunk].copy_from_slice(&observe[cur_n..cur_n + delta_chunk]);
+                for c_idx in 0..c_len {
+                    ext_act[c_idx][..delta_chunk]
+                        .copy_from_slice(&act[c_idx][cur_n..cur_n + delta_chunk]);
+                }
+                cur_n += delta_chunk;
+
+                // Acyclic exit rewiring across 4 distinct DAG procedures (cross-class sinks).
+                for (j, slot) in batch.iter_mut().enumerate() {
+                    let p = procs[dag_procs[(step * 3 + j) % dag_procs.len()]];
+                    let u = p.base + 4 + ((step / 2 + j) % (p.len - 4)).min(1);
+                    let ctx0 = 5 + (j % 3);
+                    let old_tgt = act[ctx0][u];
+                    let new_tgt = (old_tgt + 1 + j) % 8;
+                    *slot = (u, ctx0, new_tgt);
+                }
+            } else if step % 4 == 1 {
+                // Within-class local jump-threading across 4 twin-stub dispatchers (`Tier 0`).
+                for (j, slot) in batch.iter_mut().enumerate() {
+                    let p = procs[dag_procs[(step * 5 + j) % dag_procs.len()]];
+                    let u = p.base + 2 + ((step / 4 + j) % 2);
+                    let ctx0 = (step + j) % 4;
+                    let alt = if act[ctx0][u] == p.base {
+                        p.base + 1
+                    } else {
+                        p.base
+                    };
+                    *slot = (u, ctx0, alt);
+                }
+            } else {
+                // Cyclic local natural-loop edge re-targeting inside bounded `LocalLoop` modules (`Tier 2`).
+                for (j, slot) in batch.iter_mut().enumerate() {
+                    let p = procs[loop_procs[(step * 3 + j) % loop_procs.len()]];
+                    let u = p.base + 4 + ((step + j) % 4);
+                    let ctx0 = j % 4;
+                    let old_tgt = act[ctx0][u];
+                    let cand_a = p.base + 4 + ((u - p.base + 2) % 4);
+                    let cand_b = p.base + 4 + ((u - p.base + 3) % 4);
+                    let new_tgt = if old_tgt == cand_a { cand_b } else { cand_a };
+                    *slot = (u, ctx0, new_tgt);
+                }
+            }
+
+            for &(u, ctx0, new_tgt) in &batch[..edits_per_step] {
+                act[ctx0][u] = new_tgt;
+            }
+
+            let ((tier, dyn_classes, dyn_ops), dyn_alloc, dyn_ns) = {
+                let obs_slice: &[u64] = if is_growth {
+                    &ext_obs[..delta_chunk]
+                } else {
+                    &[]
+                };
+                let t0 = Instant::now();
+                let measured = if enforce_zero_alloc {
+                    if is_growth {
+                        measure_allocs(|| {
+                            dyn_ws.extend_and_update_batch_adaptive(
+                                &ext_act,
+                                obs_slice,
+                                &batch[..edits_per_step],
+                            )
+                        })
+                    } else {
+                        measure_allocs(|| {
+                            dyn_ws.extend_and_update_batch_adaptive(
+                                &empty_act,
+                                &[],
+                                &batch[..edits_per_step],
+                            )
+                        })
+                    }
+                } else if is_growth {
+                    (
+                        dyn_ws.extend_and_update_batch_adaptive(
+                            &ext_act,
+                            obs_slice,
+                            &batch[..edits_per_step],
+                        ),
+                        AllocStats::default(),
+                    )
+                } else {
+                    (
+                        dyn_ws.extend_and_update_batch_adaptive(
+                            &empty_act,
+                            &[],
+                            &batch[..edits_per_step],
+                        ),
+                        AllocStats::default(),
+                    )
+                };
+                let ns = t0.elapsed().as_nanos() as u64;
+                (measured.0, measured.1, ns)
+            };
+
+            dyn_ns_total += dyn_ns;
+            dyn_max_allocs = dyn_max_allocs.max(dyn_alloc.alloc_calls);
+            dyn_ops_total += dyn_ops.readout_evals + dyn_ops.transition_evals + dyn_ops.pair_checks;
+            final_classes = dyn_classes;
+
+            match tier {
+                DynamicUpdateTier::WithinClassO1 => tier0_count += 1,
+                DynamicUpdateTier::AcyclicConeSig => tier1_count += 1,
+                DynamicUpdateTier::ReducedSuperNodeHopcroft => tier2_count += 1,
+                DynamicUpdateTier::DirectFullHopcroft => tier3_direct_count += 1,
+            }
+
+            let ((hop_classes, hop_ops), hop_ns) = {
+                let t0 = Instant::now();
+                let res = hop_ws.refine_prefix_in_place(cur_n, c_len, &act, &observe);
+                (res, t0.elapsed().as_nanos() as u64)
+            };
+            scratch_hop_ns_total += hop_ns;
+            scratch_hop_ops_total +=
+                hop_ops.readout_evals + hop_ops.transition_evals + hop_ops.pair_checks;
+
+            if dyn_classes != hop_classes
+                || !partitions_equivalent(dyn_ws.classes(), &hop_ws.classes()[..cur_n])
+            {
+                all_oracle_matched = false;
+            }
+
+            let check_moore = cur_n <= 2048 || step + 1 == steps / 2 || step + 1 == steps;
+            if check_moore {
+                let step_act: Vec<Vec<usize>> = act.iter().map(|r| r[..cur_n].to_vec()).collect();
+                let step_moore =
+                    Moore::new(step_act, observe[..cur_n].to_vec()).expect("valid CFG step Moore");
+                let (k_part, k_cnt, _) = kernel_partition_and_count(&step_moore);
+                if dyn_classes != k_cnt
+                    || hop_classes != k_cnt
+                    || !partitions_equivalent(dyn_ws.classes(), &k_part)
+                {
+                    all_oracle_matched = false;
+                }
+            }
+        }
+        assert_eq!(cur_n, n_final);
+
+        let ratio_bps = (dyn_ops_total * 10_000)
+            .checked_div(scratch_hop_ops_total)
+            .unwrap_or(10_000);
+
+        rows.push(CfgHeterogeneousRow {
+            n_init,
+            n_final,
+            c: c_len,
+            steps,
+            added_states: n_final - n_init,
+            edits_per_step,
+            total_edge_edits: steps * edits_per_step,
+            init_classes,
+            final_classes,
+            tier0_count,
+            tier1_count,
+            tier2_count,
+            tier3_direct_count,
+            dyn_ops_total,
+            scratch_hopcroft_ops_total: scratch_hop_ops_total,
+            dyn_ns_total,
+            scratch_hopcroft_ns_total: scratch_hop_ns_total,
+            ratio_bps,
+            dyn_max_allocs,
+            all_oracle_matched,
+        });
+    }
+
+    rows
+}
+
+fn cfg_heterogeneous_rows_to_json(rows: &[CfgHeterogeneousRow]) -> Vec<Value> {
+    rows.iter()
+        .map(|r| {
+            json!({
+                "n_init": r.n_init,
+                "n_final": r.n_final,
+                "c": r.c,
+                "steps": r.steps,
+                "added_states": r.added_states,
+                "edits_per_step": r.edits_per_step,
+                "total_edge_edits": r.total_edge_edits,
                 "init_classes": r.init_classes,
                 "final_classes": r.final_classes,
                 "tier0_count": r.tier0_count,
@@ -2873,6 +3514,116 @@ fn run_adversarial_controls(enforce_zero_alloc: bool) -> Vec<ControlResult> {
         });
     }
 
+    // 12. Falsification control (`falsification:hub_fanin_outgoing_edit_triggers_direct_hopcroft`):
+    // a high fan-in 2-state hub (`48 <-> 49` fed by 48 callers `0..48`) with 14 exterior sinks
+    // (`50..64`) suffers cone explosion (`50` states, `2*(50+14) = 128 > 64`) upon a single outgoing
+    // edge edit `(48, 0, 50)`, triggering adaptive `DirectFullHopcroft` below non-adaptive
+    // supernode cost, followed by zero-alloc `ClosedCarrier` extension (`64 -> 68`) where two fresh
+    // states merge into existing sink classes and two form new acyclic DAG classes.
+    {
+        let n = 64usize;
+        let max_n = 68usize;
+        let c_len = 4usize;
+        let mut act = vec![vec![0usize; n]; c_len];
+        let mut obs = vec![0u64; n];
+        for x in 0..48 {
+            obs[x] = (x % 6) as u64;
+            act[0][x] = 50 + (x % 14);
+            act[1][x] = 50 + ((x + 1) % 14);
+            act[2][x] = 50 + ((x + 2) % 14);
+            act[3][x] = 48;
+        }
+        obs[48] = 200;
+        obs[49] = 201;
+        act[0][48] = 48;
+        act[1][48] = 49;
+        act[2][48] = 49;
+        act[3][48] = 49;
+        act[0][49] = 49;
+        act[1][49] = 48;
+        act[2][49] = 48;
+        act[3][49] = 48;
+        for s in 50..n {
+            obs[s] = 100 + (s - 50) as u64;
+            for row in &mut act {
+                row[s] = s;
+            }
+        }
+
+        let mut ws_adapt = DynamicHopcroftWorkspace::with_capacity(max_n, c_len);
+        let mut ws_non_adapt = DynamicHopcroftWorkspace::with_capacity(max_n, c_len);
+        let _ = ws_adapt.init_from_moore(&act, &obs);
+        let _ = ws_non_adapt.init_from_moore(&act, &obs);
+
+        act[0][48] = 50;
+        let (t_non, k_non, ops_non) = ws_non_adapt.update_transition(48, 0, 50);
+        let ((t_adapt, k_adapt, ops_adapt), alloc_hub) = if enforce_zero_alloc {
+            measure_allocs(|| ws_adapt.update_transitions_batch_adaptive(&[(48, 0, 50)]))
+        } else {
+            (
+                ws_adapt.update_transitions_batch_adaptive(&[(48, 0, 50)]),
+                AllocStats::default(),
+            )
+        };
+        let hub_cone = ws_adapt.cone.len();
+        let hub_m = Moore::new(act.clone(), obs.clone()).expect("valid hub edited Moore");
+        let (hub_kern_part, hub_kern_k, _) = kernel_partition_and_count(&hub_m);
+        let hub_kern_ok = partitions_equivalent(ws_adapt.classes(), &hub_kern_part)
+            && partitions_equivalent(ws_adapt.canonical_classes(), &hub_kern_part);
+        let non_ops = ops_non.readout_evals + ops_non.transition_evals + ops_non.pair_checks;
+        let adapt_ops = ops_adapt.readout_evals + ops_adapt.transition_evals + ops_adapt.pair_checks;
+
+        let ext_act = vec![
+            vec![50, 51, 50, 66],
+            vec![50, 51, 51, 51],
+            vec![50, 51, 52, 52],
+            vec![50, 51, 53, 53],
+        ];
+        let ext_obs = vec![100u64, 101, 300, 301];
+        let prev_k = ws_adapt.num_classes();
+        let ((t_ext, k_ext, _), alloc_ext) = if enforce_zero_alloc {
+            measure_allocs(|| ws_adapt.extend_states_adaptive(&ext_act, &ext_obs))
+        } else {
+            (
+                ws_adapt.extend_states_adaptive(&ext_act, &ext_obs),
+                AllocStats::default(),
+            )
+        };
+        for c_idx in 0..c_len {
+            act[c_idx].extend_from_slice(&ext_act[c_idx]);
+        }
+        obs.extend_from_slice(&ext_obs);
+        let ext_m = Moore::new(act, obs).expect("valid extended hub Moore");
+        let (ext_kern_part, ext_kern_k, _) = kernel_partition_and_count(&ext_m);
+
+        let hub_ok = t_non == DynamicUpdateTier::ReducedSuperNodeHopcroft
+            && t_adapt == DynamicUpdateTier::DirectFullHopcroft
+            && hub_cone == 50
+            && k_non == hub_kern_k
+            && k_adapt == hub_kern_k
+            && adapt_ops < non_ops
+            && hub_kern_ok
+            && t_ext == DynamicUpdateTier::AcyclicConeSig
+            && ws_adapt.n == max_n
+            && k_ext == prev_k + 2
+            && k_ext == ext_kern_k
+            && ws_adapt.classes()[64] == ws_adapt.classes()[50]
+            && ws_adapt.classes()[65] == ws_adapt.classes()[51]
+            && partitions_equivalent(ws_adapt.classes(), &ext_kern_part)
+            && partitions_equivalent(ws_adapt.canonical_classes(), &ext_kern_part)
+            && (!enforce_zero_alloc || (alloc_hub.alloc_calls == 0 && alloc_ext.alloc_calls == 0));
+
+        results.push(ControlResult {
+            name: "falsification:hub_fanin_outgoing_edit_triggers_direct_hopcroft",
+            passed: hub_ok,
+            detail: format!(
+                "hub(cone={hub_cone} k={k_adapt}/{hub_kern_k} adapt_ops={adapt_ops} non_ops={non_ops} alloc={}) ext(tier={t_ext:?} k={k_ext}/{ext_kern_k} alloc={})",
+                alloc_hub.alloc_calls,
+                alloc_ext.alloc_calls
+            ),
+        });
+    }
+
     results
 }
 
@@ -2904,6 +3655,7 @@ fn hopcroft_rows_to_json(rows: &[HopcroftCompareRow]) -> Vec<Value> {
         .collect()
 }
 
+
 fn build_report_with_alloc_enforcement(
     sizes: &[usize],
     edit_sizes: &[usize],
@@ -2911,14 +3663,24 @@ fn build_report_with_alloc_enforcement(
     enforce_zero_alloc: bool,
 ) -> Value {
     let max_size = sizes.iter().copied().max().unwrap_or(0);
-    let (dyn_sizes, dyn_updates, batch_sizes, batches, batch_len): (
+    let (dyn_sizes, dyn_updates, batch_sizes, batches, batch_len, cfg_sizes, cfg_steps): (
         &[usize],
         usize,
         &[usize],
         usize,
+        usize,
+        &[usize],
         usize,
     ) = if max_size <= 128 {
-        (&[64, 128, 256], 16, &[128, 256, 512], 8, 4)
+        (
+            &[64, 128, 256],
+            16,
+            &[128, 256, 512],
+            8,
+            4,
+            &[256, 512, 1024],
+            16,
+        )
     } else {
         (
             &[64, 128, 256, 512, 1024],
@@ -2926,6 +3688,8 @@ fn build_report_with_alloc_enforcement(
             &[256, 512, 1024, 2048, 4096],
             32,
             4,
+            &[512, 1024, 2048, 4096, 8192],
+            32,
         )
     };
     build_report_full(
@@ -2937,6 +3701,8 @@ fn build_report_with_alloc_enforcement(
         batch_sizes,
         batches,
         batch_len,
+        cfg_sizes,
+        cfg_steps,
         enforce_zero_alloc,
     )
 }
@@ -2951,6 +3717,8 @@ fn build_report_full(
     batch_sizes: &[usize],
     batches: usize,
     batch_size: usize,
+    cfg_sizes: &[usize],
+    cfg_steps: usize,
     enforce_zero_alloc: bool,
 ) -> Value {
     let scaling = run_scaling_grid(sizes);
@@ -2971,6 +3739,7 @@ fn build_report_full(
     let dynamic_rows = run_dynamic_transition_grid(dyn_sizes, dyn_updates, enforce_zero_alloc);
     let batched_rows =
         run_batched_dynamic_grid(batch_sizes, batches, batch_size, enforce_zero_alloc);
+    let cfg_rows = run_cfg_heterogeneous_grid(cfg_sizes, cfg_steps, enforce_zero_alloc);
 
     let all_controls_passed = controls.iter().all(|c| c.passed);
     let hopcroft_zero_alloc = family_a
@@ -2979,24 +3748,28 @@ fn build_report_full(
         .all(|r| r.radix_allocs == 0 && r.hopcroft_allocs == 0);
     let dynamic_zero_alloc = dynamic_rows.iter().all(|r| r.dyn_max_allocs == 0);
     let batched_dynamic_zero_alloc = batched_rows.iter().all(|r| r.dyn_max_allocs == 0);
+    let cfg_zero_alloc = cfg_rows.iter().all(|r| r.dyn_max_allocs == 0);
     let all_zero_alloc = scaling
         .iter()
         .all(|r| r.refine_allocs == 0 && r.steady_check_allocs == 0)
         && edit_repair.iter().all(|r| r.steady_zero_alloc)
         && hopcroft_zero_alloc
         && dynamic_zero_alloc
-        && batched_dynamic_zero_alloc;
+        && batched_dynamic_zero_alloc
+        && cfg_zero_alloc;
     let hopcroft_oracle_matched = family_a
         .iter()
         .chain(family_b.iter())
         .all(|r| r.oracle_matched);
     let dynamic_oracle_matched = dynamic_rows.iter().all(|r| r.all_oracle_matched);
     let batched_dynamic_oracle_matched = batched_rows.iter().all(|r| r.all_oracle_matched);
+    let cfg_oracle_matched = cfg_rows.iter().all(|r| r.all_oracle_matched);
     let all_agree = scaling.iter().all(|r| r.kernel_agree)
         && edit_repair.iter().all(|r| r.all_oracle_matched)
         && hopcroft_oracle_matched
         && dynamic_oracle_matched
-        && batched_dynamic_oracle_matched;
+        && batched_dynamic_oracle_matched
+        && cfg_oracle_matched;
     let family_b_crossover_n = family_b
         .iter()
         .find(|r| r.hopcroft_ops.saturating_mul(5) < r.radix_ops)
@@ -3025,6 +3798,10 @@ fn build_report_full(
             .filter(|r| r.n >= 256)
             .all(|r| r.dyn_ops_total.saturating_mul(2) < r.scratch_hopcroft_ops_total)
     };
+    let cfg_tail_beats_5x = cfg_rows
+        .iter()
+        .filter(|r| r.n_final >= 1024)
+        .all(|r| r.dyn_ops_total.saturating_mul(5) < r.scratch_hopcroft_ops_total);
     let crossover_n = scaling
         .iter()
         .find(|r| r.refiner_ops < r.bfs_ops)
@@ -3087,11 +3864,12 @@ fn build_report_full(
         && all_agree
         && family_b_tail_beats_5x
         && dynamic_tail_beats_2x
-        && batched_dynamic_tail_beats_5x;
+        && batched_dynamic_tail_beats_5x
+        && cfg_tail_beats_5x;
 
     json!({
         "ok": ok,
-        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair, |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B), |C|=8 single-edge dynamic transition updates (N<=1024), and |C|=8 batched adaptive multi-edge updates (N<=4096).",
+        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair, |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B), |C|=8 single-edge dynamic transition updates (N<=1024), |C|=8 batched adaptive multi-edge updates (N<=4096), and |C|=8 heterogeneous CFG state-slot growth with interleaved batched edge edits (N_final<=8192).",
         "summary": {
             "sizes": sizes,
             "edit_sizes": edit_sizes,
@@ -3101,6 +3879,8 @@ fn build_report_full(
             "batched_sizes": batch_sizes,
             "batches_per_size": batches,
             "batch_size": batch_size,
+            "cfg_sizes": cfg_sizes,
+            "cfg_steps_per_size": cfg_steps,
             "all_controls_passed": all_controls_passed,
             "all_zero_alloc": all_zero_alloc,
             "all_oracle_matched": all_agree,
@@ -3114,6 +3894,8 @@ fn build_report_full(
             "dynamic_crossover_n": dynamic_crossover_n,
             "batched_dynamic_zero_alloc": batched_dynamic_zero_alloc,
             "batched_dynamic_oracle_matched": batched_dynamic_oracle_matched,
+            "cfg_zero_alloc": cfg_zero_alloc,
+            "cfg_oracle_matched": cfg_oracle_matched,
         },
         "scaling_grid": scaling_json,
         "edit_repair_grid": edit_json,
@@ -3126,6 +3908,7 @@ fn build_report_full(
         },
         "dynamic_transition_updates": dynamic_rows_to_json(&dynamic_rows),
         "batched_dynamic_updates": batched_dynamic_rows_to_json(&batched_rows),
+        "cfg_heterogeneous_updates": cfg_heterogeneous_rows_to_json(&cfg_rows),
         "controls": controls_json,
     })
 }
@@ -3251,6 +4034,26 @@ fn main() {
                     r["n"],
                     r["batches"],
                     r["batch_size"],
+                    r["tier0_count"],
+                    r["tier1_count"],
+                    r["tier2_count"],
+                    r["tier3_direct_count"],
+                    r["dyn_ops_total"],
+                    r["scratch_hopcroft_ops_total"],
+                    r["ratio_bps"],
+                    r["dyn_max_allocs"],
+                    r["all_oracle_matched"],
+                );
+            }
+        }
+        if let Some(arr) = report["cfg_heterogeneous_updates"].as_array() {
+            for r in arr {
+                println!(
+                    "  cfg   N={}->{} (+{}) steps={} tiers=({},{},{},{}) dyn_ops={:<7} hop_ops={:<9} ratio_bps={:<5} max_alloc={} oracle={}",
+                    r["n_init"],
+                    r["n_final"],
+                    r["added_states"],
+                    r["steps"],
                     r["tier0_count"],
                     r["tier1_count"],
                     r["tier2_count"],
@@ -3636,5 +4439,200 @@ mod tests {
         assert!(partitions_equivalent(dyn_ws.classes(), &part_above));
 
         assert!(saw_tier0 && saw_tier1 && saw_tier2 && saw_tier3);
+    }
+
+    #[test]
+    fn closed_carrier_growth_and_interleaved_batch_fuzz_matches_kernel() {
+        let _guard = ALLOC_TEST_LOCK.lock().expect("alloc lock");
+        let mut state = 0x51a7_c0de_f00d_beefu64;
+        let mut next_u64 = || {
+            state ^= state << 13;
+            state ^= state >> 7;
+            state ^= state << 17;
+            state
+        };
+
+        let mut dyn_ws = DynamicHopcroftWorkspace::with_capacity(64, 4);
+        let mut hop_ws = HopcroftWorkspace::with_capacity(64, 4, 16);
+        let mut batch = Vec::new();
+        let mut saw_tier0 = false;
+        let mut saw_tier1 = false;
+        let mut saw_tier2 = false;
+        let mut saw_tier3 = false;
+
+        for trial in 0..20usize {
+            let n0 = 6 + (trial % 10);
+            let c = 1 + (trial % 4);
+            let mut obs: Vec<u64> = (0..n0).map(|_| next_u64() % 4).collect();
+            let mut act: Vec<Vec<usize>> = (0..c)
+                .map(|_| (0..n0).map(|_| (next_u64() as usize) % n0).collect())
+                .collect();
+
+            let (init_k, _) = dyn_ws.init_from_moore(&act, &obs);
+            let init_m = Moore::new(act.clone(), obs.clone()).expect("valid initial grow moore");
+            let (init_part, init_kk, _) = kernel_partition_and_count(&init_m);
+            assert_eq!(init_k, init_kk);
+            assert!(partitions_equivalent(dyn_ws.classes(), &init_part));
+
+            for step in 0..10usize {
+                let cur_n = obs.len();
+                let room = 64 - cur_n;
+                let delta = if step % 3 != 2 && room > 0 {
+                    (1 + ((next_u64() as usize) % 6)).min(room)
+                } else {
+                    0
+                };
+                let new_n = cur_n + delta;
+
+                let mut ext_act = vec![vec![0usize; delta]; c];
+                let mut ext_obs = Vec::with_capacity(delta);
+                if delta > 0 {
+                    // First fresh state clones state 0 (preserving sink-like/existing class merge
+                    // frequency when closed), remaining fresh states point anywhere in `0..new_n`.
+                    for j in 0..delta {
+                        if j == 0 && step % 2 == 0 {
+                            ext_obs.push(obs[0]);
+                            for c_idx in 0..c {
+                                ext_act[c_idx][0] = act[c_idx][0];
+                            }
+                        } else {
+                            ext_obs.push(next_u64() % 5);
+                            for act_row in &mut ext_act {
+                                act_row[j] = (next_u64() as usize) % new_n;
+                            }
+                        }
+                    }
+                    obs.extend_from_slice(&ext_obs);
+                    for c_idx in 0..c {
+                        act[c_idx].extend_from_slice(&ext_act[c_idx]);
+                    }
+                }
+
+                batch.clear();
+                let edit_cnt = if delta > 0 && step % 4 == 0 {
+                    0
+                } else {
+                    1 + (step % 5)
+                };
+                let dup_u = (next_u64() as usize) % new_n;
+                let dup_c = (next_u64() as usize) % c;
+                for j in 0..edit_cnt {
+                    let (u, ctx0) = if j == 1 && step % 3 == 1 {
+                        (dup_u, dup_c)
+                    } else {
+                        ((next_u64() as usize) % new_n, (next_u64() as usize) % c)
+                    };
+                    let new_tgt = if delta > 0 && j == 0 && new_n > cur_n {
+                        cur_n + ((next_u64() as usize) % delta)
+                    } else {
+                        (next_u64() as usize) % new_n
+                    };
+                    act[ctx0][u] = new_tgt;
+                    batch.push((u, ctx0, new_tgt));
+                }
+
+                let (tier, dyn_k, _) = if delta > 0 && batch.is_empty() {
+                    dyn_ws.extend_states_adaptive(&ext_act, &ext_obs)
+                } else {
+                    dyn_ws.extend_and_update_batch_adaptive(&ext_act, &ext_obs, &batch)
+                };
+                match tier {
+                    DynamicUpdateTier::WithinClassO1 => saw_tier0 = true,
+                    DynamicUpdateTier::AcyclicConeSig => saw_tier1 = true,
+                    DynamicUpdateTier::ReducedSuperNodeHopcroft => saw_tier2 = true,
+                    DynamicUpdateTier::DirectFullHopcroft => saw_tier3 = true,
+                }
+
+                let m = Moore::new(act.clone(), obs.clone()).expect("valid post-grow moore");
+                let (k_part, k_cnt, _) = kernel_partition_and_count(&m);
+                let (h_cnt, _) = hop_ws.refine_prefix_in_place(new_n, c, &act, &obs);
+                assert_eq!(dyn_k, k_cnt, "trial={trial} step={step} tier={tier:?}");
+                assert_eq!(h_cnt, k_cnt);
+                assert!(partitions_equivalent(dyn_ws.classes(), &k_part));
+                assert!(partitions_equivalent(dyn_ws.canonical_classes(), &k_part));
+
+                if step % 3 == 2 {
+                    let u_obs = (next_u64() as usize) % new_n;
+                    let new_o = next_u64() % 5;
+                    obs[u_obs] = new_o;
+                    let (_, obs_k, _) = dyn_ws.update_observation(u_obs, new_o);
+                    let m2 = Moore::new(act.clone(), obs.clone()).expect("valid obs moore");
+                    let (k2_part, k2_cnt, _) = kernel_partition_and_count(&m2);
+                    assert_eq!(obs_k, k2_cnt);
+                    assert!(partitions_equivalent(dyn_ws.classes(), &k2_part));
+                }
+            }
+        }
+
+        // Explicitly verify post-growth Tier 0/1/2/3 transitions on a modular 24 -> 28 -> 32 fixture.
+        let mut g_obs = vec![0u64; 24];
+        let mut g_act = vec![vec![0usize; 24]; 2];
+        for s in 0..4usize {
+            g_obs[s] = 10 + s as u64;
+            g_act[0][s] = s;
+            g_act[1][s] = s;
+        }
+        for x in 4..24usize {
+            g_obs[x] = 20;
+            g_act[0][x] = x % 2;
+            g_act[1][x] = (x + 1) % 2;
+        }
+        let _ = dyn_ws.init_from_moore(&g_act, &g_obs);
+        // Growth 24 -> 28 (`Tier 1`: acyclic nodes including clone of sink 0 and distinct DAG leaf).
+        let ext1_obs = vec![10u64, 50, 51, 52];
+        let ext1_act = vec![vec![0, 0, 25, 26], vec![0, 1, 2, 3]];
+        let (gt1, gk1, _) = dyn_ws.extend_states_adaptive(&ext1_act, &ext1_obs);
+        g_obs.extend_from_slice(&ext1_obs);
+        g_act[0].extend_from_slice(&ext1_act[0]);
+        g_act[1].extend_from_slice(&ext1_act[1]);
+        assert_eq!(gt1, DynamicUpdateTier::AcyclicConeSig);
+        assert_eq!(
+            gk1,
+            kernel_partition_and_count(&Moore::new(g_act.clone(), g_obs.clone()).unwrap()).1
+        );
+        // Post-growth `Tier 0` within-class swap (`24` merged into `0`'s existing class via
+        // `freshState_merges_into_existing_class`; swapping `25`'s target `0 -> 24` is `O(1)`).
+        assert_eq!(dyn_ws.classes()[24], dyn_ws.classes()[0]);
+        g_act[0][25] = 24;
+        let (gt0, gk0, _) =
+            dyn_ws.extend_and_update_batch_adaptive(&[vec![], vec![]], &[], &[(25, 0, 24)]);
+        assert_eq!(gt0, DynamicUpdateTier::WithinClassO1);
+        assert_eq!(
+            gk0,
+            kernel_partition_and_count(&Moore::new(g_act.clone(), g_obs.clone()).unwrap()).1
+        );
+        // Post-growth `Tier 2` bounded small-cycle edit (`cone = 2`, `k <= 10`, `2*(2+10) <= 32`).
+        let ext2_obs = vec![60u64, 61, 62, 63];
+        let ext2_act = vec![vec![29, 28, 28, 29], vec![0, 1, 2, 3]];
+        let _ = dyn_ws.extend_states_adaptive(&ext2_act, &ext2_obs);
+        g_obs.extend_from_slice(&ext2_obs);
+        g_act[0].extend_from_slice(&ext2_act[0]);
+        g_act[1].extend_from_slice(&ext2_act[1]);
+        g_act[1][28] = 2;
+        let (gt2, gk2, _) = dyn_ws.update_transitions_batch_adaptive(&[(28, 1, 2)]);
+        assert_eq!(gt2, DynamicUpdateTier::ReducedSuperNodeHopcroft);
+        assert_eq!(
+            gk2,
+            kernel_partition_and_count(&Moore::new(g_act.clone(), g_obs.clone()).unwrap()).1
+        );
+        // Post-growth `Tier 3` (`DirectFullHopcroft`): link states `4..24` into a 20-cycle feeding `28`,
+        // then edit `28` so `cone` covers `>= 22` states and `2*(22+k) > 32`.
+        let mut cyc_batch = Vec::new();
+        for (x, slot) in g_act[0].iter_mut().enumerate().take(23).skip(4) {
+            *slot = x + 1;
+            cyc_batch.push((x, 0, x + 1));
+        }
+        g_act[0][23] = 28;
+        cyc_batch.push((23, 0, 28));
+        let _ = dyn_ws.update_transitions_batch_adaptive(&cyc_batch);
+        g_act[1][28] = 3;
+        let (gt3, gk3, _) = dyn_ws.update_transitions_batch_adaptive(&[(28, 1, 3)]);
+        assert_eq!(gt3, DynamicUpdateTier::DirectFullHopcroft);
+        assert_eq!(
+            gk3,
+            kernel_partition_and_count(&Moore::new(g_act, g_obs).unwrap()).1
+        );
+
+        assert!(saw_tier1 && (saw_tier0 || saw_tier2 || saw_tier3));
     }
 }
