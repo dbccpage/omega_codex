@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 584);
-    assert_eq!(summary["perfected_count"], 459);
+    assert_eq!(summary["total_nodes"], 585);
+    assert_eq!(summary["perfected_count"], 460);
     assert_eq!(summary["conditionally_perfected_count"], 8);
     assert_eq!(summary["non_perfected_count"], 117);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 491, "OWED": 83, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 10100);
-    assert_eq!(summary["lean_formalized_total_modules"], 374);
-    assert_eq!(summary["unique_rust_checks"], 300);
-    assert_eq!(summary["facet_counts"]["gated_nodes"], 188);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 44);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 492, "OWED": 83, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 10124);
+    assert_eq!(summary["lean_formalized_total_modules"], 375);
+    assert_eq!(summary["unique_rust_checks"], 301);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 189);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 45);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 773);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 245);
+    assert_eq!(summary["rust_files_present"], 775);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 246);
 }
 
 #[test]
@@ -81,7 +81,7 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 459);
+    assert_eq!(perfected.len(), 460);
     assert_eq!(cond_perfected.len(), 8);
     assert_eq!(non_perfected.len(), 117);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();

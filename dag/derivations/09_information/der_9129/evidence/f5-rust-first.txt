@@ -1,0 +1,24 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 4.50s
+     Running tests\test_expert_aggregation.rs (code\rust\target\debug\deps\test_expert_aggregation-6ce74dafc1648fb6.exe)
+
+running 4 tests
+test exact_census_matches_actual_lean_and_rejects_corruption ... F5 EXPERTS VERIFIED: 7770 exact cases; 7620 positive-total cases
+F5 TABLE MUTATIONS: 20 corruptions rejected
+ok
+test exact_source_input_types_and_validation_order ... ok
+
+thread 'false_lean_variants_rejected_after_successful_control' (31004) panicked at checks\checks_g09\src\lean_mutation.rs:142:9:
+reversed_mass: anchor occurs 2 times in lean4/WitnessedDifference/ExpertAggregation.lean
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test false_lean_variants_rejected_after_successful_control ... FAILED
+test published_examples_and_opposite_error_pressures ... ok
+
+failures:
+
+failures:
+    false_lean_variants_rejected_after_successful_control
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 1 filtered out; finished in 28.49s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_expert_aggregation`

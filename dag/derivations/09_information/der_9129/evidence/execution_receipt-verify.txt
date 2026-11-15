@@ -1,0 +1,128 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g02 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g02)
+    Finished `dev` profile [unoptimized] target(s) in 0.95s
+     Running `code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.ExpertAggregation --verify-receipt`
+Verified reviewed receipt: C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\dag/derivations/09_information/der_9129/evidence/lean.json
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ExpertAggregation.lean",
+  "source_sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ProductOfExperts.lean": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/ProductOfExperts.lean": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "hard_empty": [],
+    "hard_iff_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hard_refusal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "accepted_mass_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "accepted_mass_le_total": [
+      "propext"
+    ],
+    "score_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_accept_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_accept_score": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hard_accept_implies_vote": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_threshold_accepts_supported": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_weight_scaled": [
+      "propext"
+    ],
+    "accepted_mass_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "false_accept_monotone": [
+      "propext"
+    ],
+    "false_reject_antitone": [
+      "propext"
+    ],
+    "expert_false_accept_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expert_false_reject_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source_asymmetric_disagreement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negative_truth_prefers_hard": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_truth_prefers_vote": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_weights_break_acceptance_inclusion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threshold_above_one_breaks_acceptance_inclusion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_weight_refusal_is_ignored_by_vote": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

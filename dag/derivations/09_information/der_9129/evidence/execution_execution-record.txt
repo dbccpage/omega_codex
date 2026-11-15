@@ -1,0 +1,12 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 0.14s
+     Running `code\rust\target\debug\gated_execution.exe record code/rust/checks/checks_g09/tests/test_expert_aggregation.rs`
+{"check": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs", "result": "PASS", "tests_run": 5, "skipped": 0, "failures": 0, "errors": 0}

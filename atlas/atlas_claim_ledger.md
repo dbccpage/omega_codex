@@ -9579,3 +9579,13 @@ For arbitrary finite lists of nonnegative scores over a supplied decidably order
 Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.
 
 - [Derivation](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md).
+
+<a id="der-9129"></a>
+
+## DER-9129 · LGGR F5 companion: hard conjunction and weighted-vote error tradeoff
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+The published F5 statement remains engineering positioning. For the actual binary decision helpers, arbitrary finite reports with nonnegative weights and positive total over a supplied decidably ordered field have score in [0,1]; all-hard-accept implies weighted-vote accept for threshold at most one. Consequently hard conjunction has no more false accepts and no fewer false rejects than the vote on any finite labeled sample with those premises. Positive common weight scaling preserves exact score. The same asymmetric source reports with opposite truth labels give strict opposite total-error preferences, excluding uniform accuracy dominance. Twenty-four Lean declarations reuse finite sum/scaling lemmas and Lean core countP monotonicity. Rust preserves exact verdict types, validation order, empty/zero-total distinctions and inclusive threshold; its bounded census agrees with actual Lean on 7770 cases. This is neither an empirical superiority claim nor a comparison theorem for normalized PoE distribution ranking. No LGGR deletion is authorized.
+
+- [Derivation](../dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md), [Lean](../lean4/WitnessedDifference/ExpertAggregation.lean), [receipt](../dag/derivations/09_information/der_9129/evidence/lean.json).

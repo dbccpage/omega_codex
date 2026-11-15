@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 584 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 585 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 584 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 585 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 584 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 585 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 584 | 100.0% |
-| Unconditionally Perfected Nodes | 459 | 78.6% |
+| Total Derivation DAG Nodes Audited | 585 | 100.0% |
+| Unconditionally Perfected Nodes | 460 | 78.6% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.4% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 117 | 20.0% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2392 | N/A |
-| Total Missing Integration Test Prescriptions | 1965 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1935 | N/A |
-| Total Missing Mutation Test Prescriptions | 1999 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8291** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
+| Total Missing Unit Test Prescriptions | 2394 | N/A |
+| Total Missing Integration Test Prescriptions | 1967 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1937 | N/A |
+| Total Missing Mutation Test Prescriptions | 2001 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8299** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 136 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -21867,7 +21867,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (76 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (77 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -25328,7 +25328,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'f4_real_gibbs_weight_admission'].
 
 **Missing Unit Tests**:
@@ -25349,6 +25349,47 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_product_of_experts.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
+#### `DER-9129` — LGGR-F5-EXPERT-AGGREGATION: LGGR F5 companion: hard conjunction and weighted-vote error tradeoff
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_expert_aggregation.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Same-author review: F5 remains positioning. The companion theorem is conditional on nonnegative weights, positive total and theta<=1. Opposite truth-label count...
+- Prose vs code gap: The two binary source helpers are formalized; normalized product distributions and empirical comparisons are not. Rust rejects every floating verdict, validates...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Same-author review: F5 remains positioning. The companion theorem is conditional on nonnegative weights, positive total and theta<=1. Opposite truth-label countermodels refute uniform accuracy dominance.
+- *Prose vs Code*: The two binary source helpers are formalized; normalized product distributions and empirical comparisons are not. Rust rejects every floating verdict, validates after refusals, and preserves zero-total and empty-input distinctions.
+- *Boundaries & Assumptions*: Finite labeled lists retain multiplicity. Generic ordered field and exact rational fixtures reuse existing proofs; the F4 Gibbs admission is not used. Finite float comparison is not all-input numerical equivalence.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Source cases, overflow scaling, inclusive threshold and strict verdict-type boundaries are covered; Python arbitrary object coercions are outside the typed Rust API.
+- [Adversary 2 - Mechanization] No all-input floating summation equivalence or Python arbitrary object coercion claim.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] The actual Lean oracle independently reconstructs all 7770 cases and rejects 20 corrupted tables. Source Python runtime was not replayed for this slice.
+- [Adversary 2 - Mechanization] Source Python runtime was not replayed; exact census and source fixtures have explicit finite scope.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] All dependency receipts and repository gates must pass before remote verification. LGGR deletion remains disabled; no empirical deployment evaluation is claimed.
+- [Adversary 2 - Mechanization] Deployment and normalized-distribution ranking comparisons remain outside this positioning companion; preserve LGGR.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Ten altered Lean statements/definitions are compiled after a successful control. These test source-bound variants, not every possible numerical fault.
+- [Adversary 2 - Mechanization] Extend controls if the numerical API or declared input domain expands.
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_expert_aggregation.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -27300,6 +27341,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-204` | `LGGR-F3-MEAN-VALUE-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9128` | `LGGR-F4-PRODUCT-OF-EXPERTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `CONDITIONALLY_PERFECTED` | 32 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-205` | `LGGR-F4-REAL-GIBBS-WEIGHT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9129` | `LGGR-F5-EXPERT-AGGREGATION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 24 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

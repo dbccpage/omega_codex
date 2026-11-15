@@ -73,14 +73,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 491 derived results (checked by 10100 constructive Lean 4.33.0 theorems across 374 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 492 derived results (checked by 10124 constructive Lean 4.33.0 theorems across 375 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 584-node derivation DAG is explicitly typed as DERIVED (491), OWED (83), or IMAGINED (10), all 10100 theorems across 374 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 585-node derivation DAG is explicitly typed as DERIVED (492), OWED (83), or IMAGINED (10), all 10124 theorems across 375 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root."
   },
   "buckets": {
     "DERIVED": {
-      "count": 491,
+      "count": 492,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3828,6 +3828,16 @@
       "source": "lean4/WitnessedDifference/ProductOfExperts.lean",
       "receipt": "dag/derivations/09_information/der_9128/evidence/lean.json",
       "theorems_checked": 32,
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ExpertAggregation",
+      "source": "lean4/WitnessedDifference/ExpertAggregation.lean",
+      "receipt": "dag/derivations/09_information/der_9129/evidence/lean.json",
+      "theorems_checked": 24,
       "allowed_axioms": [
         "propext",
         "Quot.sound"
@@ -40708,6 +40718,66 @@
           "dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md"
         ]
       }
+    },
+    {
+      "id": "DER-9129",
+      "code": "LGGR-F5-EXPERT-AGGREGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F5 companion: hard conjunction and weighted-vote error tradeoff",
+      "statement": "The published F5 statement remains engineering positioning. For the actual binary decision helpers, arbitrary finite reports with nonnegative weights and positive total over a supplied decidably ordered field have score in [0,1]; all-hard-accept implies weighted-vote accept for threshold at most one. Consequently hard conjunction has no more false accepts and no fewer false rejects than the vote on any finite labeled sample with those premises. Positive common weight scaling preserves exact score. The same asymmetric source reports with opposite truth labels give strict opposite total-error preferences, excluding uniform accuracy dominance. Twenty-four Lean declarations reuse finite sum/scaling lemmas and Lean core countP monotonicity. Rust preserves exact verdict types, validation order, empty/zero-total distinctions and inclusive threshold; its bounded census agrees with actual Lean on 7770 cases. This is neither an empirical superiority claim nor a comparison theorem for normalized PoE distribution ranking. No LGGR deletion is authorized.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "lean_module": "WitnessedDifference.ExpertAggregation",
+        "receipt_json": "dag/derivations/09_information/der_9129/evidence/lean.json",
+        "lean_theorems": [
+          "hard_empty",
+          "hard_iff_all",
+          "hard_refusal",
+          "accepted_mass_nonnegative",
+          "accepted_mass_le_total",
+          "score_nonnegative",
+          "score_le_one",
+          "all_accept_mass",
+          "all_accept_score",
+          "hard_accept_implies_vote",
+          "zero_threshold_accepts_supported",
+          "total_weight_scaled",
+          "accepted_mass_scaled",
+          "score_scaled",
+          "false_accept_monotone",
+          "false_reject_antitone",
+          "expert_false_accept_bound",
+          "expert_false_reject_bound",
+          "source_asymmetric_disagreement",
+          "negative_truth_prefers_hard",
+          "positive_truth_prefers_vote",
+          "zero_weights_break_acceptance_inclusion",
+          "threshold_above_one_breaks_acceptance_inclusion",
+          "zero_weight_refusal_is_ignored_by_vote"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/expert_aggregation.rs"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md",
+          "dag/derivations/09_information/der_9129/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9129/evidence/validation.json",
+          "dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean"
+        ]
+      }
     }
   ],
   "edges": [
@@ -51906,6 +51976,30 @@
       "to": "DER-9128",
       "kind": "derives",
       "note": "Reuses ConstructiveOrderedField nonnegativity, reciprocal positivity and quotient additivity."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9129",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host and decidably ordered field."
+    },
+    {
+      "from": "DER-9128",
+      "to": "DER-9129",
+      "kind": "derives",
+      "note": "Uses only checked finite total_nonnegative, total_scaled and scaled_ratio; no GibbsWeight or real exponential admission is used."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-9129",
+      "kind": "derives",
+      "note": "Existing exact rational host instantiates source fixtures and opposite-truth countermodels."
+    },
+    {
+      "from": "DER-9123",
+      "to": "DER-9129",
+      "kind": "derives",
+      "note": "Nonnegative multiplication, reciprocal positivity and order bounds."
     }
   ],
   "admissions_catalog": {

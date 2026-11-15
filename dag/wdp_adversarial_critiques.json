@@ -4553,6 +4553,15 @@
       "missing_integration": "Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.",
       "missing_e2e": "Full F4 migration remains open while OWE-205 lacks a real exponential realization.",
       "missing_mutation": "The twelve finite proof controls do not cover mutations of a future real exponential construction."
+    },
+    "DER-9129": {
+      "soundness": "Same-author review: F5 remains positioning. The companion theorem is conditional on nonnegative weights, positive total and theta<=1. Opposite truth-label countermodels refute uniform accuracy dominance.",
+      "prose_vs_code": "The two binary source helpers are formalized; normalized product distributions and empirical comparisons are not. Rust rejects every floating verdict, validates after refusals, and preserves zero-total and empty-input distinctions.",
+      "boundaries_assumptions": "Finite labeled lists retain multiplicity. Generic ordered field and exact rational fixtures reuse existing proofs; the F4 Gibbs admission is not used. Finite float comparison is not all-input numerical equivalence.",
+      "missing_unit": "Source cases, overflow scaling, inclusive threshold and strict verdict-type boundaries are covered; Python arbitrary object coercions are outside the typed Rust API.",
+      "missing_integration": "The actual Lean oracle independently reconstructs all 7770 cases and rejects 20 corrupted tables. Source Python runtime was not replayed for this slice.",
+      "missing_e2e": "All dependency receipts and repository gates must pass before remote verification. LGGR deletion remains disabled; no empirical deployment evaluation is claimed.",
+      "missing_mutation": "Ten altered Lean statements/definitions are compiled after a successful control. These test source-bound variants, not every possible numerical fault."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22576,7 +22585,7 @@
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
         "Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice."
@@ -22618,6 +22627,40 @@
       ],
       "missing_mutation_tests": [
         "Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope."
+      ]
+    },
+    "DER-9129": {
+      "id": "DER-9129",
+      "code": "LGGR-F5-EXPERT-AGGREGATION",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "LGGR F5 companion: hard conjunction and weighted-vote error tradeoff",
+      "review_provenance": "Implementation author supplied both formal and mechanization categories; no second person or independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 24,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/expert_aggregation.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "No all-input floating summation equivalence or Python arbitrary object coercion claim."
+      ],
+      "missing_integration_tests": [
+        "Source Python runtime was not replayed; exact census and source fixtures have explicit finite scope."
+      ],
+      "missing_end_to_end_tests": [
+        "Deployment and normalized-distribution ranking comparisons remain outside this positioning companion; preserve LGGR."
+      ],
+      "missing_mutation_tests": [
+        "Extend controls if the numerical API or declared input domain expands."
       ]
     }
   }
