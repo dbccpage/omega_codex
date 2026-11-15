@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "788c1d1a649b83f447d560330098fb1aae7e20fae6c7e4e207d4289753cd4047"
+          "sha256": "9cc13d95c56099300459127eecb02ac56933f02b6a92c335f6ee87030f5e2b6c"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,9 +29,9 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "f851e7f3a1d25301b88653c03c5a8e1814af812610d4012bb3e620841da8b887",
+          "sha256": "e8bd3b18a8afee00d7fd7ca6ff4e4bfaaa3f6566b34f6dc36921d9208e838bb7",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "ff206ad69d7e87acf54fa129a40a4eb25d887ea4c2d0c25cb061726aa5660533"
+          "uncompressed_sha256": "a7c4c715a0b65f6e7d802504703ade2cef5c13e6c057fb75c4fd1661d1065ade"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "221122cf5bb52fdd7cd1b2f50efa6dad1966085177e7bebe2c3bcdc1898b57d5"
+          "sha256": "787ddcf94283946e687a0cae92a0f76a45e16a576b273f098c8269f6d434f2d6"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -276,12 +276,16 @@
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/index.json.gz",
           "sha256": "16bccf89d34ae75568dfb0be712a8882f03f58bdf52aa4f0a77ec1077d53474a",
           "uncompressed_sha256": "c3694ae4473591cff66b0804d2eff4a6bd2e8eba81729db46838852d5c9a2266"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/genesis_context_receipt.json",
+          "sha256": "48b3dcab9bb10a6f2e68eb467789fad2cc4bba890f8fba24e9f305bd52d3da53"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1680,
+        "inventory_records": 1683,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
