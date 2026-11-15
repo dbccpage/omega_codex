@@ -1,0 +1,20 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\drop_minimum_weight.lean:105:24: error: Function expected at
+  hmin
+but this term has type
+  True
+
+Note: Expected a function because this term is being applied to the argument
+  e
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_cochain_recovery\12868-1794754402333543300\drop_minimum_weight.lean:175:71: error: Application type mismatch: The argument
+  fun x x_1 => le_refl (?m.41 x x_1)
+has type
+  ∀ (x : ?m.31) (x_1 : ?m.37 x), ?m.41 x x_1 ≤ ?m.41 x x_1
+but is expected to have type
+  True
+in the application
+  rational_lower_bound k (fun x => 1) c 0 hk ?m.30 fun x x_1 => le_refl (?m.41 x x_1)
+'LggrRationalCycle.rational_lower_bound' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.rational_attained' depends on axioms: [propext, Quot.sound]
+'LggrRationalCycle.rational_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.oriented_cycle_minimum' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalCycle.nonzero_circulation_obstructs' depends on axioms: [propext, sorryAx, Quot.sound]

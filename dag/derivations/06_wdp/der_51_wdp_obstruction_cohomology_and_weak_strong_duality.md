@@ -173,3 +173,7 @@ Negative controls perturb sign conventions, boundary incidences, or admission ca
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-13`, `DER-30`, `DER-38`, `DER-48`, `DER-50`
 - **Downstream Children**: `DER-52`, `DER-53`, `DER-54`, `DER-55`, `DER-60`, `DER-83`, `DER-85`, `DER-82`
+
+## LGGR C15-C18 correspondence (2026-11-15)
+
+The [scoped recovery](lggr_cochain_recovery/README.md) applies the existing certificate and nilpotence theorems to the exact LGGR fixtures. The canonical `(1,1,0)` example has minimum two; the source `(1,1,1)` example has minimum one with dual `(1,1,-1)`. See the [claim map](lggr_cochain_recovery/recovery.json) and [native execution evidence](lggr_cochain_recovery/execution/summary.json). Historical receipts above are retained; no new canonical node or solver is introduced.

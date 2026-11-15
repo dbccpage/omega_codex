@@ -95,6 +95,21 @@ fn a_valid_v1_receipt_is_recorded_under_python_not_verified() {
 }
 
 #[test]
+fn a_current_receipt_is_checked_without_replacing_the_original() {
+    let tmp = fixture();
+    let root = tmp.0.as_path();
+    let original = ge::receipt_path(RS, root);
+    let bytes = std::fs::read(&original).unwrap();
+    let current = format!("{}/current/test_fx_mutations.json", ge::RECEIPT_DIR);
+    write(root, &current, "{}");
+
+    let active = status(root);
+    assert_eq!(active["receipt"], json!(current));
+    assert_eq!(active["status"], json!(ge::MALFORMED));
+    assert_eq!(std::fs::read(original).unwrap(), bytes);
+}
+
+#[test]
 fn stale_lean_bytes_or_a_changed_python_suite_are_stale() {
     let tmp = fixture();
     let root = tmp.0.as_path();

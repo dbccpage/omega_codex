@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T14:13:15.821600+00:00",
+  "generated_at": "2026-11-15T15:41:17.512842+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 603,
-    "perfected_nodes": 476,
+    "perfected_nodes": 477,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 119,
+    "non_perfected_nodes": 118,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2394,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 150,
-    "existing_tests_with_insufficient_execution_evidence": 156
+    "existing_tests_with_sufficient_execution_evidence": 155,
+    "existing_tests_with_insufficient_execution_evidence": 154
   },
   "nodes": {
     "DER-52": {
@@ -4010,7 +4010,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
-          "code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs"
+          "code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -4060,7 +4061,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-51 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-51 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     },
     "OWE-05": {
       "id": "OWE-05",
@@ -19558,11 +19566,12 @@
         "lean_theorems_count": 43,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 5,
+        "incoming_edge_count": 8,
         "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
@@ -19613,6 +19622,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -19634,7 +19649,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 5
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -28916,7 +28931,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -29345,11 +29360,12 @@
         "lean_theorems_count": 55,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 12,
+        "incoming_edge_count": 13,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -29400,6 +29416,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -29703,7 +29725,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -37450,7 +37472,7 @@
       "code": "LGGR-F2-INTERVAL-DOMAIN",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "current_coverage": {
@@ -37501,14 +37523,14 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

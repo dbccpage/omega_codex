@@ -239,3 +239,11 @@ dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -white
 # Preserve LGGR transport source bytes and raw execution diagnostics.
 dag/derivations/06_wdp/lggr_transport_recovery/source/** -text -whitespace
 dag/derivations/06_wdp/lggr_transport_recovery/execution/*.txt -text -whitespace
+# Preserve exact cochain fixtures and execution diagnostics.
+dag/derivations/06_wdp/lggr_cochain_recovery/source/** -text -whitespace
+dag/derivations/06_wdp/lggr_cochain_recovery/execution/*.txt -text -whitespace
+
+# Preserve unfinished handoff diagnostics without altering original evidence.
+research/handoffs/2026-11-15_lggr_claude/forest_draft/*.txt -text -whitespace
+
+research/handoffs/2026-11-15_lggr_claude/integration/*.txt -text -whitespace
