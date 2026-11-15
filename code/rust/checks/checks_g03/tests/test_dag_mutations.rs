@@ -244,7 +244,7 @@ fn top_level_bucket_count_mismatch_fails_and_recovers() {
             saved
         },
         |d, saved| derived(d).set("count", saved),
-        &["Bucket count mismatch for DERIVED: declared=999, actual=505"],
+        &["Bucket count mismatch for DERIVED: declared=999, actual=506"],
     );
 }
 
@@ -331,13 +331,13 @@ fn unearned_promotion_of_conditional_derivations_fails_closed() {
 #[test]
 fn all_admission_edges_come_from_owed_providers() {
     let data = canonical();
-    assert_eq!(validate(&data).unwrap().requires_admission_edges, 734);
+    assert_eq!(validate(&data).unwrap().requires_admission_edges, 735);
     let bucket = |id: &str| {
         data.g("nodes").items().iter().find(|n| n.g("id").as_str() == Some(id)).unwrap().g("bucket").as_str().unwrap().to_string()
     };
     let admission_edges: Vec<&J> =
         data.g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("requires_admission")).collect();
-    assert_eq!(admission_edges.len(), 734);
+    assert_eq!(admission_edges.len(), 735);
     for e in admission_edges {
         assert_eq!(bucket(e.g("from").as_str().unwrap()), "OWED");
         assert!(["DERIVED", "OWED"].contains(&bucket(e.g("to").as_str().unwrap()).as_str()));
