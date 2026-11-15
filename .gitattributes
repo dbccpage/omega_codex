@@ -27,8 +27,17 @@ code/rust/** -text
 dag/derivations/09_information/f2_fundamental_calculus/** -text
 dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespace=cr-at-eol,-blank-at-eof
 
+# Keep F2 dyadic proof, custody and replay fixtures byte-exact.
+/dag/derivations/09_information/f2_dyadic_schedules/** -text
+
 docs/*.json -text
 docs/**/*.json -text
+
+# Keep M1 evidence inputs byte-exact.
+/dag/derivations/06_wdp/clock_comparison/README.md -text
+/dag/derivations/06_wdp/clock_comparison/rust_verification.json -text
+/docs/incidence_identity.md -text
+/docs/rational_lorentz_boost.md -text
 dag/derivation_dag.json -text
 
 # The existing Lake manifest is committed with CRLF; retain that formatting.

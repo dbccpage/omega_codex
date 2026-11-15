@@ -1,0 +1,272 @@
+{
+  "schema": "omega_codex.m1_starting_point_receipt/1",
+  "verified": true,
+  "authority_effect": "None",
+  "milestone": "M1_STARTING_POINT_AUDIT_AND_PREMISE_LEDGER",
+  "base_commit": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+  "branch": "codex/m1-starting-point",
+  "recorded_at": "2026-11-15T11:45:30Z",
+  "environment": {
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "kernel": "Linux 6.12.105+ x86_64",
+    "lean_toolchain": "leanprover/lean4:v4.33.0",
+    "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lake_version": "Lake version 5.0.0-src+d8b1897 (Lean version 4.33.0)",
+    "rustc_version": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "cargo_version": "cargo 1.99.1 (5f94df478 2026-08-27)"
+  },
+  "pr197_audit": {
+    "number": 197,
+    "state": "MERGED",
+    "head_commit": "77f58231f430068a7d3674ed1e7051a71e8b7aef",
+    "merge_commit": "75febc8e5a9997f1c16413f587fcf29f426e295d",
+    "merged_at": "2026-11-15T09:11:03Z",
+    "reviews_total": 0,
+    "comments_total": 0,
+    "review_threads_total": 0
+  },
+  "live_lean_axiom_census": {
+    "WitnessedDifference.ClockComparison.tick_retained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.Tick.readout_advances": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.EventMatch.equalized_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.matched_readouts_iff_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.sum_of_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.potential_iff_closed_sums_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.finite_connected_potential_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.nonzero_cycle_obstructs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.potentials_differ_by_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.origin_shift_of_readouts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.potential_add_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.sum_shiftOrigin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.closed_sum_shiftOrigin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.potential_shiftOrigin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.exactness_shiftOrigin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.triangle_cycle_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.each_pair_satisfiable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.ClockComparison.triangle_inconsistent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RationalLorentzBoost.boost_preserves_interval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RationalLorentzBoost.three_fifths_boost_preserves_interval": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "executed_checks": [
+    {
+      "id": "der384_lean_receipt_replay",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ClockComparison --verify-receipt",
+      "exit_status": 0,
+      "passed": 18,
+      "failed": 0
+    },
+    {
+      "id": "der384_rust_port_tests",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_wdp clock_comparison::",
+      "exit_status": 0,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "id": "pr197_lean_direct_replay",
+      "command": "lake env lean lean4/WitnessedDifference/RationalLorentzBoost.lean",
+      "exit_status": 0,
+      "passed": 2,
+      "failed": 0
+    },
+    {
+      "id": "pr197_rust_tests",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test rational_lorentz_boost",
+      "exit_status": 0,
+      "passed": 2,
+      "failed": 0
+    },
+    {
+      "id": "m1_starting_point_audit_ungated",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test m1_starting_point_audit",
+      "exit_status": 0,
+      "passed": 15,
+      "failed": 0
+    },
+    {
+      "id": "m1_starting_point_audit_with_live_lean",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test m1_starting_point_audit -- --include-ignored --nocapture",
+      "exit_status": 0,
+      "passed": 16,
+      "failed": 0
+    },
+    {
+      "id": "verify_genesis_record",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --bin verify_genesis_record --",
+      "exit_status": 0,
+      "passed": 76,
+      "failed": 0
+    },
+    {
+      "id": "validate_derivation_dag",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+      "exit_status": 0,
+      "passed": 601,
+      "failed": 0
+    },
+    {
+      "id": "test_e2e_wdp_suite",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --test test_e2e_wdp_suite",
+      "exit_status": 0,
+      "passed": 126,
+      "failed": 0
+    },
+    {
+      "id": "gated_execution_node_status",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- status --node DER-384",
+      "exit_status": 0,
+      "passed": 0,
+      "failed": 0
+    },
+    {
+      "id": "gated_execution_global_check_baseline",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- check",
+      "exit_status": 1,
+      "passed": 0,
+      "failed": 2,
+      "note": "Baseline state on untouched main 9a6199e6: 137 schema /1 Python-recorded checks and 2 pre-existing GATED_NO_RECEIPT entries (test_f2_interval_domain.rs, test_f2_registration.rs); zero stale or failed receipts."
+    },
+    {
+      "id": "autop_s3_conformance",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+      "exit_status": 0,
+      "passed": 3,
+      "failed": 0
+    },
+    {
+      "id": "atpu_s4_conformance",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+      "exit_status": 0,
+      "passed": 16,
+      "failed": 0
+    },
+    {
+      "id": "atlas_receipts_check",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "exit_status": 0,
+      "passed": 601,
+      "failed": 0
+    }
+  ],
+  "bound_sha256": {
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/src/lib.rs": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
+    "code/rust/src/wdp/chapters/ch07_duration_clocks.rs": "467d8c57944172db791add2aa97916e6c11a78c5caeaf178f10c9af32549623e",
+    "code/rust/src/wdp/chapters/mod.rs": "911d03ebde58a102aacb6da2ef9dbdbf50a5b78670f6880d43bc4113e27e3393",
+    "code/rust/src/wdp/clock_comparison.rs": "a8c19f38aeab802ec511d8632ee56210f601418cb961a40b76b3743eb9e718f1",
+    "code/rust/src/wdp/core_types.rs": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7",
+    "code/rust/src/wdp/mod.rs": "3f6af8de02aed16eacea2fe6b5ec09b89c64c7f595a7470b7205c7e20fffe46f",
+    "code/rust/tests/m1_starting_point_audit.rs": "1c3bac5b17e86732e49d63bee9ea8dc2ef0fff46fe51db7aa4debd7ec1082294",
+    "code/rust/tests/port/wdp.rs": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
+    "code/rust/tests/port/wdp/clock_comparison.rs": "8b8849f1da1a78bb3508779d7b5dfa8285569618dd327bab07f9bf89eac636f5",
+    "code/rust/tests/rational_lorentz_boost.rs": "3fef2539b41047c85196ddb83846c77fe897686a575445ac2bebe7fa58408edb",
+    "dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_regge_bianchi_verification.json": "6e399bb28aae1e0381890fe804ea39753f3933e45103f62121aa412d1380e5e5",
+    "dag/derivations/06_wdp/clock_comparison/README.md": "59d0d429e6ec2b0bacb4d376110007a7de04756dcb1a9aa2c46138887351b094",
+    "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json": "5b852f1611580ff4f484430ec13cdae662291dd229348e617cf034076acf7157",
+    "dag/derivations/06_wdp/clock_comparison/rust_verification.json": "f2343d525f4d1599c07c7e5fe0003544a1ba4c680dccbec28dff2ef08e79ec28",
+    "dag/derivations/06_wdp/lean_receipts/wdp_discrete_gauss_bonnet_verification.json": "c9fcda87cbebb93566620674db439de9c58dd58a737f2a6424b9b82f7e58949a",
+    "dag/derivations/06_wdp/lean_receipts/wdp_finite_hermitianization_verification.json": "e0e254dd65728f9127583e1329f8b0380161a0ebb2c7017479993e3c94ccea59",
+    "dag/derivations/06_wdp/lean_receipts/wdp_observer_descent_verification.json": "68ddf61216a0856573968d11bcd4eefebf4020347d53edadef364e7b3c05681d",
+    "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json": "e81bfa69ddfc8595aff330b142d44f3a0b06f742d25f9de936b62e02846c5bfa",
+    "dag/derivations/06_wdp/lean_receipts/wdp_root_gauge_normalization_verification.json": "e7d288aabcdd84ccde24ddeef44b9999e0c47eb05bdf73647b368c58075b778f",
+    "dag/derivations/06_wdp/lean_receipts/wdp_succession_verification.json": "58a8c5d0cb6b2d10582098c0002222768069fd458cd91aa279c060e5d762b11d",
+    "dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json": "af3eeed1db2363f83803bdc51b79853760c019b92fc80c472332027179fcc89a",
+    "dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json": "7d62d63e9a4f94017563893cd4501a24c1a02c32160f3e7f3ab42a2144a88ed6",
+    "dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json": "e63e79ee39dc4c8b8a7a5463af7c28ed26c33d945572807dbbef568529016f99",
+    "dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json": "380438f5a997db65ce0cd4d79a10621478ba3a4ef509d612e76946486a10cd00",
+    "dag/derivations/integration/lean_receipts/incidence_identity_verification.json": "8a64cfb91b08104495c20b50b358edd8bedae7aeee50582f0bdb9e40d5a38599",
+    "dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json": "2817b66b82e8f84cd4201a9f360f5bd7bd9c50f534f1842b0dc40d935b9be2fa",
+    "docs/incidence_identity.md": "c29de4eb44a3f30bab5ef08e9796394e45d8401b28100dbb3dab7ad2a0976ba8",
+    "docs/rational_lorentz_boost.md": "1f58c07b4680cc6f863460d5c893714f6dcf4861eb26d0933f41b726b10361ff",
+    "docs/u0_to_clock_starting_point.md": "ff3486c0d159ce03c4353e1a98617c2add813243bbf10e9d6636064a84a9d79e",
+    "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
+    "lakefile.toml": "c78a8082baf6b8317a797ed36b049f469c7d3acf47169a07b378941d89f1c37b",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "lean4/IncidenceIdentity.lean": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd",
+    "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ClockComparison.lean": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/Difference.lean": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653",
+    "lean4/WitnessedDifference/DiscreteGaussBonnet.lean": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+    "lean4/WitnessedDifference/Observer.lean": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de",
+    "lean4/WitnessedDifference/ObserverDescent.lean": "e87541ca9f994dad560b8d0fa28d5e987cd018fd37eb833b7f83d8def472ad70",
+    "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+    "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+    "lean4/WitnessedDifference/RationalLorentzBoost.lean": "e9f5a0d7fac5cb42d046a2c1c58ad736b3ad173e8daf7aed27ab437c204a5521",
+    "lean4/WitnessedDifference/RootGaugeNormalization.lean": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223",
+    "research/unnamed_structure/C2/Presentations.lean": "84d2341a8708d1419a2bb01ca3247ed2d59dd2e711a986b08c46c704bb1da356",
+    "research/unnamed_structure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+    "research/unnamed_structure/C4/ContextualModels.lean": "f9aed16b55e533408895671c014ad6880d1db40edabf5c19a722c148d3c3bb36",
+    "research/unnamed_structure/C4/LocalDifference.lean": "251674472dde484698fc19630a998c136d76fd0cb3b68fad170b0407c4817559",
+    "research/unnamed_structure/C6/OrientationPrice.lean": "51bd37ea3629b057d07eea476eb0d81de7eaf11c2a0a122d44229299095ff0e0",
+    "research/unnamed_structure/REGISTRATION.md": "de3e0947493de4e21e4c4c0528b760ae23f7348e04ac5301cdfabb825ae27bca"
+  },
+  "scope": "Milestone 1 starting-point audit and source-hash binding over finite constructive Lean 4.33.0 and exact rational Rust artifacts; no physical clock or gravitational experiment is executed."
+}

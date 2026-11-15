@@ -1,0 +1,107 @@
+{
+  "schema": "omega_codex.f2_dyadic_schedules_sources/1",
+  "omega_parent_commit": "6897e1c890f20d57ab2577ff92bbebae36cea1b4",
+  "lggr_i_source_revision": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "claim": "Cofinal dyadic partition schedules under explicit Archimedean R, constructive MeshFamily Q, and quantitative dyadic error bounds without Cauchy completion",
+  "hash_mode": "SHA256 of raw bytes",
+  "formal_imports": [
+    "dag.derivations.09_information.f2_fundamental_calculus.FundamentalCalculus",
+    "WitnessedDifference.DyadicPresentation"
+  ],
+  "theorem_count": 92,
+  "inputs": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/textscan.rs",
+      "sha256": "4f53992bdb0bf74032cc6be89a64c0168276ce7468b39470df9ca6502dfdd367"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+      "sha256": "daad5e15e6931e1492be8f892062b822b5988066a96417cf69c4c24d4da1f6f1"
+    },
+    {
+      "path": "code/rust/checks/common/src/lib.rs",
+      "sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean",
+      "sha256": "9e721b91a732ad054191062ca45652f57411cb7168691ff54f991c506bbbd126"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/OracleSuffix.lean",
+      "sha256": "cfb4272e2a1f7988a7473982906c86464b359865043f69f8fa3c0e7d14de08e9"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/axioms.txt",
+      "sha256": "d42486bf014a60bb9a877621b513f93fac4c29d48ed329b91ea17896e7d37fa2"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/comparison.tsv",
+      "sha256": "4278708c602decc26b7767bfb188829fad534eaa16d37b07b1a2215bb3bf196d"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/theorem_types.txt",
+      "sha256": "80c00791c7fc5ccd5b7bc5e03dad156be817af307f8e10e6acd72e7bb5e7b50c"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
+      "sha256": "0e0b8c9b343c86844fa18895d06e410f2bec4d81dff8cc4991bfe3e7c83e771f"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
+      "sha256": "d31bf1b4565d06d2a0efc8f8d26918a4e5cc83e9aacaaa98d5192154c6388a3f"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    }
+  ],
+  "cofinal_rat_schedule_constructed": true,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "real_host_constructed": false,
+  "completion_constructed": false
+}

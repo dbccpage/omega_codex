@@ -853,7 +853,7 @@ In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, It
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
 
-In lean4/WitnessedDifference/FiniteDistinction.lean, establishes finite-horizon Moore-machine indistinguishability relations R_n and word-kernel agreement (related_refl, related_symm, related_trans, related_mono, related_stable, word_kernel_agreement, poly_word_kernel_agreement), the partition-cardinality pigeonhole bound N &lt;= |S| - b_0 and sharp chain witness (strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0, sharp_m5_bound, sharp_chain_general_witness), the four-way no-escape equivalence between R_0 update congruence, R_1 = R_0, R_n = R_0 for all n, and absence of separating words (isUpdateCongruence_iff_r1_eq_r0, r1_eq_r0_iff_forall_rn_eq_r0, forall_rn_eq_r0_iff_no_separating_word, no_escape_equivalence), recursive shortest separating word construction for pairs in R_n \ R_{n+1} (shortest_separating_word), endpoint-factored report preservation vs. unfactored report splitting (factored_report_preserves_polyRelated, factored_report_preserves_related, unfactored_report_splits_r0), and the minimal deterministic quotient S / R_infinity factorization (rInfinity_iff_word_kernel, rInfinity_coarsest_congruence, stabilized_polyRelated_iff_rInfinity, minimal_deterministic_quotient_factorization).
+Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.
 
 - Admissions: `S0_lean_core_host`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
 - Derivation: [dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md](../dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md)
@@ -937,14 +937,14 @@ In lean4/WitnessedDifference/CochainTransport.lean, establishes contravariant co
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Presentation
 
-In lean4/WitnessedDifference/BehavioralQuotient.lean, establishes finite-word behavioral equivalence BehavioralEq as the greatest context-invariant relation inside readout equality (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation), bounded-depth behavioral refinement and stabilization (bounded_zero_iff_observation, bounded_succ_iff, behavioral_eq_implies_bounded, stabilized_bounded_relation_iff_behavioral), quotient transition and observation descent (quotient_run, quotient_word_observation, quotient_eq_iff_behavioral_eq, unequal_classes_have_distinguishing_word), and unique comparison factorization from any readout-respecting transition congruence onto the observable behavioral quotient (comparison_preserves_readout, comparison_intertwines_action, comparison_commutes, comparison_surjective, comparison_unique, quotient_is_observable).
+For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.
 
 - Admissions: `S0_lean_core_host`, `S4_retention_state_bit`, `M3_step_history_dynamics`
 - Derivation: [dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md](../dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md)
 - Lean: [lean4/WitnessedDifference/BehavioralQuotient.lean](../lean4/WitnessedDifference/BehavioralQuotient.lean) · `WitnessedDifference.BehavioralQuotient`
 - Lean declarations: `behavioral_eq_observation`, `behavioral_eq_action`, `greatest_invariant_relation`, `bounded_zero_iff_observation`, `bounded_succ_iff`, `behavioral_eq_implies_bounded`, `stabilized_bounded_relation_iff_behavioral`, `quotient_run`, `quotient_word_observation`, `quotient_eq_iff_behavioral_eq`, `unequal_classes_have_distinguishing_word`, `comparison_preserves_readout`, `comparison_intertwines_action`, `comparison_commutes`, `comparison_surjective`, `comparison_unique`, `quotient_is_observable`
 - Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_behavioral_quotient_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_behavioral_quotient_verification.json)
-- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g07/src/bin/check_admission_replay.rs](../code/rust/checks/checks_g07/src/bin/check_admission_replay.rs), [code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs](../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs)
+- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g07/src/bin/check_admission_replay.rs](../code/rust/checks/checks_g07/src/bin/check_admission_replay.rs), [code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs](../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs), [code/rust/tests/presentation/observers.rs](../code/rust/tests/presentation/observers.rs)
 - Rust modules: [code/rust/src/presentation/observers/behavioral.rs](../code/rust/src/presentation/observers/behavioral.rs)
 - Document references: [docs/research_map.md](../docs/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md](../dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md)
 
@@ -2051,15 +2051,15 @@ Action of Sym(n) on n distinct items contains no fully invariant point, obstruct
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
 
-The behavioral quotient admits a unique greatest invariant equivalence relation compatible with all admitted observations.
+This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md](../dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md)
 - Lean: [lean4/WitnessedDifference/BehavioralQuotient.lean](../lean4/WitnessedDifference/BehavioralQuotient.lean) · `WitnessedDifference.BehavioralQuotient`
 - Lean declarations: `behavioral_eq_observation`, `behavioral_eq_action`, `greatest_invariant_relation`, `bounded_zero_iff_observation`, `bounded_succ_iff`, `behavioral_eq_implies_bounded`, `stabilized_bounded_relation_iff_behavioral`, `quotient_run`, `quotient_word_observation`, `quotient_eq_iff_behavioral_eq`, `unequal_classes_have_distinguishing_word`, `comparison_preserves_readout`, `comparison_intertwines_action`, `comparison_commutes`, `comparison_surjective`, `comparison_unique`, `quotient_is_observable`
 - Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_behavioral_quotient_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_behavioral_quotient_verification.json)
-- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
-- Rust modules: [code/rust/src/spine/succession/finite_distinction.rs](../code/rust/src/spine/succession/finite_distinction.rs)
+- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/presentation/observers.rs](../code/rust/tests/presentation/observers.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
+- Rust modules: [code/rust/src/presentation/observers/behavioral.rs](../code/rust/src/presentation/observers/behavioral.rs), [code/rust/src/spine/succession/finite_distinction.rs](../code/rust/src/spine/succession/finite_distinction.rs)
 - Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md](../dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md)
 
 <a id="tfq-0542"></a>
@@ -9926,6 +9926,16 @@ For a supplied decidably linearly ordered field, a differentiable function has d
 ## LGGR collision-family semantic recovery
 
 [Source-typed recovery](../dag/derivations/09_information/lggr_collision_recovery/README.md) connects C01/C03/C04/C11 to existing DER-153 with seven axiom-free Lean bridges. Existing Omega decoder/collision functions are reused with explicit JSON, witness-order and state-label adapters. Actual Lean/Rust and preserved-source runtime comparisons are required. No new derivation node or deletion authorization is introduced.
+
+<a id="der-9134"></a>
+
+## DER-9134 · Actor report, priced inspection, and permission
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+In the supplied two-situation routing model the public report is constant, the required recommendation is the situation bit, rereading yields one outcome for price 1, and inspection returns the situation bit for price 3 without changing it. Actions are free. No decoder on the report image recovers the action, and every responder satisfying DER-349's Correct contract asks. Among all finite deterministic plans formed from answers, rereading and inspection, each correct plan pays at least 3 on each situation and inspecting once attains worst-case cost 3. Holding the routing situation fixed while varying the supplied permission gives the same recommendation, so no decoder of the recommendation recovers permission. Modeled dispatch yields an action exactly on a supplied grant. Rust enumerates 5,552 plans through observation depth three, evaluates both situations per plan, finds 1,386 correct plans with one minimum-cost plan, and finds no correct plan among the eight without inspection. It executes all six situation and permission cases. The world table, observations, cost rules and permission are supplied inputs. The experiment does not authenticate permission, establish sensor reliability in a real system, or demonstrate blind discovery or cross-domain transfer.
+
+- [DAG entry](../dag/derivation_dag.json), [derivation](../dag/derivations/integration/der_9134_actor_report_observation.md), [Lean](../lean4/WitnessedDifference/ActorReport.lean), [axiom and source receipt](../dag/derivations/integration/lean_receipts/wdp_actor_report_verification.json), [Rust check](../code/rust/checks/checks_g09/src/bin/check_actor_report.rs), [run](../dag/derivations/integration/der_9134/actor_report_run.json).
 
 <a id="der-9135"></a>
 

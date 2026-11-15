@@ -1,0 +1,342 @@
+F2DyadicSchedules.natCast_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : ↑0 = 0
+F2DyadicSchedules.natCast_one.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : ↑1 = 1
+F2DyadicSchedules.natCast_succ.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (n : Nat) : ↑(n + 1) = ↑n + 1
+F2DyadicSchedules.natCast_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (m k : Nat) : ↑(m + k) = ↑m + ↑k
+F2DyadicSchedules.natCast_mul_two.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (m : Nat) : ↑(2 * m) = (1 + 1) * ↑m
+F2DyadicSchedules.natCast_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (n : Nat) : 0 ≤ ↑n
+F2DyadicSchedules.natCast_mono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {m k : Nat} (h : m ≤ k) : ↑m ≤ ↑k
+F2DyadicSchedules.natCast_strictMono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {m k : Nat} (h : m < k) : ↑m < ↑k
+F2DyadicSchedules.lt_order (n : Nat) : n < WitnessedDifference.DyadicPresentation.order n
+F2DyadicSchedules.order_cast_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] :
+  ↑(WitnessedDifference.DyadicPresentation.order 0) = 1
+F2DyadicSchedules.order_cast_succ.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (n : Nat) :
+  ↑(WitnessedDifference.DyadicPresentation.order (n + 1)) = (1 + 1) * ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.order_cast_pos.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (n : Nat) :
+  0 < ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.order_cast_ne_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (n : Nat) :
+  ↑(WitnessedDifference.DyadicPresentation.order n) ≠ 0
+F2DyadicSchedules.natCast_lt_order.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (n : Nat) :
+  ↑n < ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.div_two_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x b : R) (hb : b ≠ 0) :
+  WitnessedDifference.LocalCalculus.half (x / b) = x / ((1 + 1) * b)
+F2DyadicSchedules.half_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : WitnessedDifference.LocalCalculus.half 0 = 0
+F2DyadicSchedules.half_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x : R} (hx : 0 ≤ x) :
+  0 ≤ WitnessedDifference.LocalCalculus.half x
+F2DyadicSchedules.half_mono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x y : R} (hxy : x ≤ y) :
+  WitnessedDifference.LocalCalculus.half x ≤ WitnessedDifference.LocalCalculus.half y
+F2DyadicSchedules.sub_half.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  x - WitnessedDifference.LocalCalculus.half x = WitnessedDifference.LocalCalculus.half x
+F2DyadicSchedules.two_mul_half.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  (1 + 1) * WitnessedDifference.LocalCalculus.half x = x
+F2DyadicSchedules.midVal_left_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  F2DyadicSchedules.midVal x y - x = WitnessedDifference.LocalCalculus.half (y - x)
+F2DyadicSchedules.midVal_right_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  y - F2DyadicSchedules.midVal x y = WitnessedDifference.LocalCalculus.half (y - x)
+F2DyadicSchedules.midVal_gt_left.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x y : R} (hxy : x < y) :
+  x < F2DyadicSchedules.midVal x y
+F2DyadicSchedules.midVal_lt_right.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x y : R} (hxy : x < y) :
+  F2DyadicSchedules.midVal x y < y
+F2DyadicSchedules.dyadicGrid_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : R) (n : Nat) :
+  F2DyadicSchedules.dyadicGrid a b n 0 = a
+F2DyadicSchedules.dyadicGrid_end.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : R) (n : Nat) :
+  F2DyadicSchedules.dyadicGrid a b n (WitnessedDifference.DyadicPresentation.order n) = b
+F2DyadicSchedules.dyadicGrid_step.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : R) (n k : Nat) :
+  F2DyadicSchedules.dyadicGrid a b n (k + 1) - F2DyadicSchedules.dyadicGrid a b n k =
+    (b - a) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadicGrid_mono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : R} (hab : a ≤ b) (n : Nat) {j k : Nat}
+  (hjk : j ≤ k) : F2DyadicSchedules.dyadicGrid a b n j ≤ F2DyadicSchedules.dyadicGrid a b n k
+F2DyadicSchedules.dyadicGrid_strictMono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : R} (hab : a < b) (n : Nat) {j k : Nat}
+  (hjk : j < k) : F2DyadicSchedules.dyadicGrid a b n j < F2DyadicSchedules.dyadicGrid a b n k
+F2DyadicSchedules.dyadicGrid_inUnit.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R)
+  (hab : a.val ≤ b.val) (n : Nat) {k : Nat} (hk : k ≤ WitnessedDifference.DyadicPresentation.order n) :
+  F2IntervalDomain.InUnit (F2DyadicSchedules.dyadicGrid a.val b.val n k)
+F2DyadicSchedules.dyadicGrid_even.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : R) (n k : Nat) :
+  F2DyadicSchedules.dyadicGrid a b (n + 1) (2 * k) = F2DyadicSchedules.dyadicGrid a b n k
+F2DyadicSchedules.dyadicGrid_odd.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : R) (n k : Nat) :
+  F2DyadicSchedules.dyadicGrid a b (n + 1) (2 * k + 1) =
+    F2DyadicSchedules.midVal (F2DyadicSchedules.dyadicGrid a b n k) (F2DyadicSchedules.dyadicGrid a b n (k + 1))
+F2DyadicSchedules.bisect_size.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) : (F2DyadicSchedules.bisect p).size = 2 * p.size
+F2DyadicSchedules.bisect_refines.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) : F2FundamentalCalculus.Refines (F2DyadicSchedules.bisect p) p
+F2DyadicSchedules.max_half.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (u v : R) :
+  (if WitnessedDifference.LocalCalculus.half u ≤ WitnessedDifference.LocalCalculus.half v then
+      WitnessedDifference.LocalCalculus.half v
+    else WitnessedDifference.LocalCalculus.half u) =
+    WitnessedDifference.LocalCalculus.half (if u ≤ v then v else u)
+F2DyadicSchedules.bisect_mesh.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) :
+  (F2DyadicSchedules.bisect p).mesh = WitnessedDifference.LocalCalculus.half p.mesh
+F2DyadicSchedules.iterateBisect_nil.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  F2DyadicSchedules.iterateBisect n (F2FundamentalCalculus.Partition.nil a) = F2FundamentalCalculus.Partition.nil a
+F2DyadicSchedules.basePartition_eq_nil.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (hEq : a = b) :
+  F2DyadicSchedules.basePartition a b hle = hEq ▸ F2FundamentalCalculus.Partition.nil a
+F2DyadicSchedules.basePartition_of_lt.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (hab : a.val < b.val) :
+  F2DyadicSchedules.basePartition a b hle =
+    F2FundamentalCalculus.Partition.cons hab (F2FundamentalCalculus.Partition.nil b)
+F2DyadicSchedules.dyadicPartition_self.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  F2DyadicSchedules.dyadicPartition a a ⋯ n = F2FundamentalCalculus.Partition.nil a
+F2DyadicSchedules.dyadicPartition_size_eq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (hEq : a.val = b.val) (n : Nat) : (F2DyadicSchedules.dyadicPartition a b hle n).size = 0
+F2DyadicSchedules.dyadicPartition_size_lt.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (hab : a.val < b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).size = WitnessedDifference.DyadicPresentation.order n
+F2DyadicSchedules.dyadic_refines.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R)
+  (hle : a.val ≤ b.val) (n : Nat) :
+  F2FundamentalCalculus.Refines (F2DyadicSchedules.dyadicPartition a b hle (n + 1))
+    (F2DyadicSchedules.dyadicPartition a b hle n)
+F2DyadicSchedules.basePartition_mesh.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R)
+  (hle : a.val ≤ b.val) : (F2DyadicSchedules.basePartition a b hle).mesh = b.val - a.val
+F2DyadicSchedules.dyadic_mesh.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R)
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).mesh =
+    (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadic_fine.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R)
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).Fine
+    ((b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2DyadicSchedules.cuts_head_tail.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) : ∃ rest, F2DyadicSchedules.partitionCuts p = a.val :: rest
+F2DyadicSchedules.bisect_cuts.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) :
+  F2DyadicSchedules.partitionCuts (F2DyadicSchedules.bisect p) =
+    F2DyadicSchedules.bisectCuts (F2DyadicSchedules.partitionCuts p)
+F2DyadicSchedules.gridCuts_append_last.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (f : Nat → R) (start m : Nat) :
+  F2DyadicSchedules.gridCuts f start (m + 1) = F2DyadicSchedules.gridCuts f start m ++ [f (start + m + 1)]
+F2DyadicSchedules.gridCuts_eq_range.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (f : Nat → R) (start m : Nat) :
+  F2DyadicSchedules.gridCuts f start m = List.map (fun j => f (start + j)) (List.range (m + 1))
+F2DyadicSchedules.bisectCuts_dyadicGrid.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (u v : R) (n k m : Nat) :
+  F2DyadicSchedules.bisectCuts (F2DyadicSchedules.gridCuts (F2DyadicSchedules.dyadicGrid u v n) k m) =
+    F2DyadicSchedules.gridCuts (F2DyadicSchedules.dyadicGrid u v (n + 1)) (2 * k) (2 * m)
+F2DyadicSchedules.dyadicPartition_cuts_self.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  F2DyadicSchedules.partitionCuts (F2DyadicSchedules.dyadicPartition a a ⋯ n) = [a.val]
+F2DyadicSchedules.dyadicPartition_cuts_lt.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (hab : a.val < b.val) (n : Nat) :
+  F2DyadicSchedules.partitionCuts (F2DyadicSchedules.dyadicPartition a b hle n) =
+    List.map (F2DyadicSchedules.dyadicGrid a.val b.val n)
+      (List.range (WitnessedDifference.DyadicPresentation.order n + 1))
+F2DyadicSchedules.dyadicPartition_endpoints.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  F2DyadicSchedules.dyadicGrid a.val b.val n 0 = a.val ∧
+    F2DyadicSchedules.dyadicGrid a.val b.val n (WitnessedDifference.DyadicPresentation.order n) = b.val
+F2DyadicSchedules.orientedDyadicSum_self.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (g : F2IntervalDomain.UnitPoint R → R)
+  (x : F2IntervalDomain.UnitPoint R) (n : Nat) : F2DyadicSchedules.orientedDyadicSum g x x n = 0
+F2DyadicSchedules.orientedDyadicSum_forward.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (g : F2IntervalDomain.UnitPoint R → R)
+  {x y : F2IntervalDomain.UnitPoint R} (hxy : x.val ≤ y.val) (n : Nat) :
+  F2DyadicSchedules.orientedDyadicSum g x y n =
+    (F2DyadicSchedules.dyadicPartition x y hxy n).sum (F2FundamentalCalculus.linear g)
+F2DyadicSchedules.orientedDyadicSum_reverse.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (g : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  F2DyadicSchedules.orientedDyadicSum g y x n = -F2DyadicSchedules.orientedDyadicSum g x y n
+F2DyadicSchedules.selector_archimedean.{u} {S : Type u} [Lean.Grind.Field S] [LT S]
+  (sel : F2DyadicSchedules.ArchimedeanSelector S) : F2DyadicSchedules.Archimedean S
+F2DyadicSchedules.dyadic_step_lt.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R) {L d : R}
+  (hd : 0 < d) : ∃ N, ∀ (n : Nat), N ≤ n → L / ↑(WitnessedDifference.DyadicPresentation.order n) < d
+F2DyadicSchedules.dyadic_cofinal.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R)
+  (a b : F2IntervalDomain.UnitPoint R) (hle : a.val ≤ b.val) (d : R) :
+  0 < d → ∃ N, ∀ (n : Nat), N ≤ n → (F2DyadicSchedules.dyadicPartition a b hle n).Fine d
+F2DyadicSchedules.fixed_partition_not_cofinal.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hab : a.val < b.val) (p : F2FundamentalCalculus.Partition a b) :
+  ¬∀ (d : R), 0 < d → ∃ N, ∀ (n : Nat), N ≤ n → p.Fine d
+F2DyadicSchedules.dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F b - F a - (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear g)) ≤
+    (b.val - a.val) * w.value ((b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2DyadicSchedules.oriented_dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  (x y : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2FundamentalCalculus.increment F x y - F2DyadicSchedules.orientedDyadicSum g x y n) ≤
+    WitnessedDifference.LocalCalculus.mag (y.val - x.val) *
+      w.value
+        (WitnessedDifference.LocalCalculus.mag (y.val - x.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2DyadicSchedules.dyadic_affine_exact.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c k : R) {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear fun x => c) =
+    F2FundamentalCalculus.increment (fun t => c * t.val + k) a b
+F2DyadicSchedules.oriented_dyadic_affine_exact.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c k : R) (x y : F2IntervalDomain.UnitPoint R)
+  (n : Nat) :
+  F2DyadicSchedules.orientedDyadicSum (fun x => c) x y n = F2FundamentalCalculus.increment (fun t => c * t.val + k) x y
+F2DyadicSchedules.two_half_sq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (w : R) :
+  WitnessedDifference.LocalCalculus.half w * WitnessedDifference.LocalCalculus.half w +
+      WitnessedDifference.LocalCalculus.half w * WitnessedDifference.LocalCalculus.half w =
+    WitnessedDifference.LocalCalculus.half (w * w)
+F2DyadicSchedules.bisect_sum_sq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) :
+  (F2DyadicSchedules.bisect p).sum F2DyadicSchedules.cellSq =
+    WitnessedDifference.LocalCalculus.half (p.sum F2DyadicSchedules.cellSq)
+F2DyadicSchedules.dyadic_sum_sq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R)
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).sum F2DyadicSchedules.cellSq =
+    (b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.sum_congr_cells.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (A B : F2IntervalDomain.UnitPoint R → F2IntervalDomain.UnitPoint R → R)
+  (hAB : ∀ (x y : F2IntervalDomain.UnitPoint R), A x y = B x y) : p.sum A = p.sum B
+F2DyadicSchedules.sum_neg_cells.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (A : F2IntervalDomain.UnitPoint R → F2IntervalDomain.UnitPoint R → R) :
+  (p.sum fun x y => -A x y) = -p.sum A
+F2DyadicSchedules.dyadic_square_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).sum
+      (F2FundamentalCalculus.remainder F2FundamentalCalculus.squareCurve F2FundamentalCalculus.squareSlope) =
+    (b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadic_bowl_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).sum
+      (F2FundamentalCalculus.remainder (F2FundamentalCalculus.bowlCurve c) (F2FundamentalCalculus.bowlSlope c)) =
+    (b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadic_peak_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  (F2DyadicSchedules.dyadicPartition a b hle n).sum
+      (F2FundamentalCalculus.remainder F2FundamentalCalculus.peakCurve F2FundamentalCalculus.peakSlope) =
+    -((b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2DyadicSchedules.mul_div_right_assoc.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y z : R) : x * (y / z) = x * y / z
+F2DyadicSchedules.dyadic_square_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2FundamentalCalculus.squareCurve b - F2FundamentalCalculus.squareCurve a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear F2FundamentalCalculus.squareSlope)) ≤
+    (b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadic_bowl_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2FundamentalCalculus.bowlCurve c b - F2FundamentalCalculus.bowlCurve c a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear (F2FundamentalCalculus.bowlSlope c))) ≤
+    (b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadic_peak_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2FundamentalCalculus.peakCurve b - F2FundamentalCalculus.peakCurve a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear F2FundamentalCalculus.peakSlope)) ≤
+    (b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n)
+F2DyadicSchedules.dyadic_converges_to_increment.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (hArch : F2DyadicSchedules.Archimedean R) (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n => (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear g)) (F b - F a)
+F2DyadicSchedules.seq_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {s : Nat → R} {l : R}
+  (hl : F2FundamentalCalculus.SeqLimit s l) : F2FundamentalCalculus.SeqLimit (fun n => -s n) (-l)
+F2DyadicSchedules.oriented_dyadic_converges.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R)
+  (F g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hF : F2FundamentalCalculus.LinearControl F g w) (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.SeqLimit (fun n => F2DyadicSchedules.orientedDyadicSum g x y n) (F y - F x)
+F2DyadicSchedules.dyadic_accumulation_eq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R)
+  (K : F2FundamentalCalculus.Completion R) (F g : F2IntervalDomain.UnitPoint R → R)
+  (w v : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w)
+  (hF : F2FundamentalCalculus.LinearControl F g v) {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.accumulation K (F2DyadicSchedules.dyadicSchedule hArch a b hle) g w hg = F b - F a
+F2DyadicSchedules.raw_ediv_invariant {a b : WitnessedDifference.FiniteHermitianization.RawRat} (hab : a.equiv b) :
+  a.num / a.den = b.num / b.den
+F2DyadicSchedules.rawUpperNat_resp {a b : WitnessedDifference.FiniteHermitianization.RawRat} (hab : a.equiv b) :
+  F2DyadicSchedules.rawUpperNat a = F2DyadicSchedules.rawUpperNat b
+F2DyadicSchedules.int_le_ofNat_toNat (z : Int) : z ≤ Int.ofNat z.toNat
+F2DyadicSchedules.ratUpperNat_spec (x : Rat) : x < ↑(F2DyadicSchedules.ratUpperNat x)
+F2DyadicSchedules.rat_archimedean : F2DyadicSchedules.Archimedean Rat
+F2DyadicSchedules.rat_dyadic_converges (F g : F2IntervalDomain.UnitPoint Rat → Rat)
+  (w : F2FundamentalCalculus.Modulus Rat) (hF : F2FundamentalCalculus.LinearControl F g w)
+  {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n => (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear g)) (F b - F a)
+F2DyadicSchedules.rat_oriented_dyadic_converges (F g : F2IntervalDomain.UnitPoint Rat → Rat)
+  (w : F2FundamentalCalculus.Modulus Rat) (hF : F2FundamentalCalculus.LinearControl F g w)
+  (x y : F2IntervalDomain.UnitPoint Rat) :
+  F2FundamentalCalculus.SeqLimit (fun n => F2DyadicSchedules.orientedDyadicSum g x y n) (F y - F x)
+F2DyadicSchedules.rat_peak_dyadic_converges {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n =>
+      (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear F2FundamentalCalculus.peakSlope))
+    (F2FundamentalCalculus.peakCurve b - F2FundamentalCalculus.peakCurve a)
+F2DyadicSchedules.dyadicMeshFamily_cofinal.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R)
+  (a b : F2IntervalDomain.UnitPoint R) (hle : a.val ≤ b.val) {d : R} (hd : 0 < d) :
+  ∃ N, ∀ (n : Nat), N ≤ n → (((F2DyadicSchedules.dyadicMeshFamily hArch).schedule a b hle).partition n).Fine d
+F2DyadicSchedules.ratDyadicSchedule_cofinal (a b : F2IntervalDomain.UnitPoint Rat) (hle : a.val ≤ b.val) {d : Rat}
+  (hd : 0 < d) : ∃ N, ∀ (n : Nat), N ≤ n → ((F2DyadicSchedules.ratDyadicSchedule a b hle).partition n).Fine d
+F2DyadicSchedules.ratMeshFamily_cofinal (a b : F2IntervalDomain.UnitPoint Rat) (hle : a.val ≤ b.val) {d : Rat}
+  (hd : 0 < d) : ∃ N, ∀ (n : Nat), N ≤ n → ((F2DyadicSchedules.ratMeshFamily.schedule a b hle).partition n).Fine d
