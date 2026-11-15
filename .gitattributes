@@ -128,6 +128,11 @@ dag/derivations/09_information/der_9127/evidence/*execution.txt -whitespace
 
 research/products/2026-11-13_omega_products/s4/review/f3_single_crossing/** -text
 
+# Preserve source-bound F3 numerical fixtures and raw execution logs.
+dag/derivations/09_information/der_9127/numerical_port/** -text
+dag/derivations/09_information/der_9127/numerical_port/*.txt -whitespace
+dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json whitespace=cr-at-eol
+
 # Preserve source-bound real-host audit fixtures and fresh execution evidence.
 dag/derivations/09_information/f2_real_host_audit/** -text
 dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-blank-at-eof
@@ -144,3 +149,4 @@ dag/derivations/06_wdp/effect_ack_crash/replay_* -text
 
 # Preserve F2 correspondence execution logs at their tested bytes.
 dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f3_numeric_main_integration/execution/** -text -whitespace

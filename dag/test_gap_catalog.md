@@ -25386,10 +25386,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9132` — LGGR-F3-CONDITIONAL-SINGLE-CROSSING: LGGR F3: strict reversal with an explicit mean-value premise
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
-- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_activation_density.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f3_mean_value_witness_admission'].
 
 **Independent adversarial review pending.**

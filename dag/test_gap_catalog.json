@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 594 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T04:51:43.011240+00:00",
+  "generated_at": "2026-11-15T05:10:08.446752+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -37465,7 +37465,8 @@
         "lean_theorems_count": 20,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_activation_density.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -37485,7 +37486,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'f3_mean_value_witness_admission']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f3_mean_value_witness_admission']."
       ],
       "missing_unit_tests": [],

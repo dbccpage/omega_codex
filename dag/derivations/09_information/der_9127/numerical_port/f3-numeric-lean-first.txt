@@ -1,0 +1,29 @@
+    Finished `test` profile [unoptimized] target(s) in 0.07s
+     Running tests\test_activation_density.rs (code\rust\target\debug\deps\test_activation_density-d0048af2f0cf8fc5.exe)
+
+running 1 test
+
+thread 'lean_software_arithmetic_and_corruption_controls' (23748) panicked at checks\checks_g09\tests\test_activation_density.rs:266:5:
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:10:13: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofNat`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:11:13: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofNat`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:12:16: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofBits`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:13:17: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofBits`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:14:17: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofBits`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:16:48: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofNat`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:16:65: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofNat`
+dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean:52:37: error(lean.unknownIdentifier): Unknown constant `F3Numeric.F.ofBits`
+'WitnessedDifference.SingleCrossing.SourceInteger.sign_positive_before_single_crossing' does not depend on any axioms
+'WitnessedDifference.SingleCrossing.SourceInteger.sign_negative_after_single_crossing' does not depend on any axioms
+'WitnessedDifference.SingleCrossing.SourceInteger.always_positive_derivative_has_no_negative_side' does not depend on any axioms
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test lean_software_arithmetic_and_corruption_controls ... FAILED
+
+failures:
+
+failures:
+    lean_software_arithmetic_and_corruption_controls
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 5 filtered out; finished in 1.20s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_activation_density`
