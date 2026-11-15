@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "e0e5157ad7248063a9df56983097ae5eccdae818151b9ae27d1ffbdf0ddcd21d"
+          "sha256": "0033804ed2a0e5aab788f777a450e5cf789ebfa7f678156f42e9de09ce9c2155"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "93ce39a0da7a6a52a2525924c50cdef4554f5902b5c0aa96362cc92513e108c5"
+          "sha256": "fe10f23349d872b650e19ccdb470c795c49788be6e26c0a2708d368b6149e77d"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -97,6 +97,10 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/spine_edge_audit/receipt.json",
           "sha256": "77df0e38869355619c30afc61f868ac1a78c466fafc852415235ce5ce93fb0fe"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/component_scope_census/receipt.json",
+          "sha256": "05e4e621a7bad45adcd93a1ba6e033c2f2064c808806143eadbcf0c9f371fd07"
         }
       ],
       "coverage": {

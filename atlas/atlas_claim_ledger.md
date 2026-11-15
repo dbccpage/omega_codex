@@ -58,6 +58,8 @@ The [declared-source census and horizon review](../dag/derivations/architecture_
 
 The [spine edge audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts) records the two exact proof applications and a separate check for each remaining connection in the graph.
 
+The [component source census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#component-counts-across-the-seven-pins) gives exact counts by repository role and links fresh scoped PFP, LGGR and Institutions test evidence.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

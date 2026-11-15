@@ -40,6 +40,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 [ran] The [declared-source census](../architecture_foundations_review_2026-11-13.md#declared-source-links-and-the-horizon-claim) found 313 cross-repository Markdown pointer pairs outside the paragraph index. It traced ten archived or relocated source paths and isolated a TFQ-0575 prose mismatch. Both Lean copies support the bounded count-vector claim, and Rust matched 508,077 direct comparisons.
 
+[ran] The [component census](../architecture_foundations_review_2026-11-13.md#component-counts-across-the-seven-pins) gives exact source counts and implementation roles in all seven repositories. Fresh scoped checks passed for the PFP vocabulary generator, the LGGR guard and the Institutions inquiry package.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](../architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts)

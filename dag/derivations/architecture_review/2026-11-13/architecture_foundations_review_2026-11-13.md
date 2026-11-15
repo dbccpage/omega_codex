@@ -40,6 +40,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 [ran] The [declared-source census](#declared-source-links-and-the-horizon-claim) found 313 cross-repository Markdown pointer pairs outside the paragraph index. It traced ten archived or relocated source paths and isolated a TFQ-0575 prose mismatch. Both Lean copies support the bounded count-vector claim, and Rust matched 508,077 direct comparisons.
 
+[ran] The [component census](#component-counts-across-the-seven-pins) gives exact source counts and implementation roles in all seven repositories. Fresh scoped checks passed for the PFP vocabulary generator, the LGGR guard and the Institutions inquiry package.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](#what-each-spine-arrow-asserts)
@@ -136,6 +138,219 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 | Cognitive warfare | [ran] Institutional reference 3,953 LOC and 89 test markers. Core Lean 165 LOC and 18 declarations. Paper packages include executable research and a separate research agenda. [Institutions@16e81caa:documentation/programme/claims.md:46](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/claims.md#L46) [Institutions@16e81caa:lean4/Institution.lean:1](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L1) | [ran] 38 institution and longitudinal tests passed. Institution and InquiryBoundary elaborated. |
 | 19L57G1 | [ran] Sealed Genesis and later research. Lean 29,087 LOC and 1,676 declarations in the derivation scope. Derivation code and tests 14,523 LOC and 794 test markers. [Genesis@217130a6:CLAUDE.md:1](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L1) [Genesis@217130a6:research/actor_institution/README.md:23](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/actor_institution/README.md#L23) | [ran] PrimDiff and Inertia elaborated. Later actor results use separate receipts. |
 | TFQ | [ran] 1,759 Lean files including imports and contract files. Its 1,017 active Rust paths include 277,736 nonblank `src/` lines and 4,530 test attributes across the workspace. It also vendors a separate engine. [TFQ@99eeda8e:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:36](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md#L36) [TFQ@99eeda8e:vendor/engine/Cargo.toml:1](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/Cargo.toml#L1) | [read] TFQ-2621 records a theorem and finite replay. Fresh full build OPEN. |
+
+### Component counts across the seven pins
+
+[ran] The table adds 37 component and declared sub-scope counts for the six repositories beyond Anomalon. The earlier Anomalon census covers its named components and 58 Rust manifest entries. Scope paths, tracked file counts and source revisions are in the receipt. The table includes test and archived source lines when they lie under a named path. It reports nonblank Rust and Python lines with test markers, Lean lines with theorem or lemma heads, and Markdown lines. Counts in parentheses are source markers. The two PFP receipt and fixture rows are subsets of their wider rows. [Component receipts](evidence/component_scope_census/receipt.json) [Anomalon counts](#anomalon-component-counts-at-both-pins)
+
+| Component | Role at the pin | Rust | Python | Lean | Markdown | Source |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| PFP · PFP envelope and workflow implementation | [read] Executable protocol, registry and adapters | — | 475,128 (7,003) | 14,198 (2,144) | 46,762 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L1) |
+| PFP · Native PFP packet and runtime crates | [read] Executable Rust workspace members | 64,164 (664) | — | — | — | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) |
+| PFP · PCIV reference and native crate | [read] Executable prompt-evolution and lineage code | 13,453 (154) | 13,238 (207) | — | 1,663 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pciv/documentation/README.md#L1) |
+| PFP · EIS reference and native crate | [read] Executable screening and admission code | 5,508 (24) | 16,721 (413) | — | 489 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/eis/antiskills/README.md#L1) |
+| PFP · Operads, theory and vocabulary generator | [read] Executable code and generated consumers | 13,541 (97) | 93,946 (1,403) | — | 42,064 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/Cargo.toml#L1) |
+| PFP · Governance and contract declarations | [read] Executable and generated contract material | 36,333 (450) | 12,462 (65) | — | 63 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/governance/README.md#L1) |
+| PFP · Industry-replacement benchmark and graders | [read] Executable benchmark package | — | 3,241 (60) | — | 627 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L1) |
+| PFP · Outer ops engine Rust paths | [read] Separate Rust tree and duplicate custody | 19,396 (207) | — | — | — | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/Cargo.toml#L1) |
+| PFP · Lean proof and supporting components | [read] Lean proof code | — | — | 3,121 (212) | 36 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/lean4/FidelityAdequacy.lean#L1) |
+| PFP · PFP fixture and receipt subtree | [read] Retained fixtures and source snapshots | — | 664 (0) | — | 37 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/README.md#L1) |
+| PFP · Operads retained receipts | [read] Retained receipts and source snapshots | 51 (2) | 8,705 (100) | — | 3,194 | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/operads/canon/operad_canon.json#L1) |
+| LGGR · LGGR reference implementation | [read] Executable reference code and selected tests | — | 56,745 (94) | — | — | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/README.md#L1) |
+| LGGR · Composition guard, replay and ledger | [read] Executable pre-merge guard | — | 1,537 (28) | — | 198 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lggr_guard/README.md#L1) |
+| LGGR · Standalone Lean modules | [read] Lean proof code | — | — | 7,867 (235) | 34 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/lean4/LggrVII.lean#L1) |
+| LGGR · Swarm experiments and exact grader | [read] Executable research and retained results | — | 37,124 (96) | — | 1,535 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L1) |
+| LGGR · Paper packages and bundled implementations | [read] Paper packages with executable evidence | — | 46,801 (777) | 12,494 (874) | 16,380 | [Pinned source](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/papers/README.md#L1) |
+| Omega Codex · Active Lean library | [read] Lean proof code | — | — | 122,782 (9,501) | — | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lakefile.toml#L1) |
+| Omega Codex · Rust kernels and their workspace tests | [read] Executable Rust mirrors | 55,893 (1,204) | — | — | — | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/Cargo.toml#L1) |
+| Omega Codex · Repository and finite-model Rust check crates | [read] Executable checks and finite fixtures | 104,705 (1,859) | — | — | — | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/CONTRIBUTING.md#L1) |
+| Omega Codex · Atlas, retained source and derivation prose | [read] Claim ledger and archived evidence | 17,061 (227) | 277,851 (5,441) | 118,523 (8,024) | 163,183 | [Pinned source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/claims/README.md#L1) |
+| Institutions · Witnessed decision reference | [read] Executable reference | — | 4,676 (49) | — | — | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/institution.md#L1) |
+| Institutions · Independent inquiry implementation | [read] Executable boundary fixture | — | 211 (13) | — | — | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/InquiryBoundary.lean#L1) |
+| Institutions · Institution and inquiry Lean source | [read] Lean proof code | — | — | 165 (18) | 8 | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/lean4/Institution.lean#L1) |
+| Institutions · Standalone Rust directory | [read] Scaffold | — | — | — | — | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/code/rust/tests/.gitkeep) |
+| Institutions · Paper packages, including 004 and 005 | [read] Paper packages with executable evidence | 4,285 (47) | 24,649 (361) | 14,709 (1,165) | 21,811 | [Pinned source](https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/blob/16e81caa5226b4b97bd4c92bcb55b2b85719d64d/documentation/programme/research_core.md#L1) |
+| Genesis · Sealed derivation engine and Lean core | [read] Executable seed derivation and formalization | — | 14,523 (0) | 28,817 (1,674) | — | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L1) |
+| Genesis · Top-level sealed derivation tests | [read] Executable tests and custody fixtures | — | 13,295 (794) | — | — | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L1) |
+| Genesis · Actor, institutional and observer follow-up | [read] Executable follow-up research and Lean | — | 7,547 (214) | 2,767 (176) | 2,890 | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/actor_institution/README.md#L1) |
+| Genesis · Research package scaffold | [read] Scaffold and verification templates | — | 506 (0) | — | 193 | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/README.md#L1) |
+| Genesis · Sealed paper and claim ledger | [read] Paper and claim ledger | — | — | — | 12,598 | [Pinned source](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/paper/paper_claim_ledger.md#L1) |
+| TFQ · Imported WitnessedDifference Lean package | [read] Imported Lean proof code | — | — | 11,698 (729) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/lean-toolchain#L1) |
+| TFQ · CHSH Lean and Rust check | [read] Lean statement and finite Rust checks | 579 (10) | — | 2,035 (114) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/CHSHNormAdmission.lean#L1) |
+| TFQ · Lean challenge stubs | [read] Scaffold for submitted proofs | — | — | 13,619 (1,492) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/lean-toolchain#L1) |
+| TFQ · Lean solution and group surfaces | [read] Executable proof wrappers | — | — | 14,249 (1,492) | — | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/lean-toolchain#L1) |
+| TFQ · Active Rust paths | [read] Executable Rust verification | 310,266 (4,527) | 186 (0) | 5,697 (833) | 1,452 | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/Cargo.toml#L1) |
+| TFQ · Vendored engine | [read] Vendored runtime and evidence | 812,806 (11,013) | 701 (0) | — | 4,394 | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/Cargo.toml#L1) |
+| TFQ · Derivation ledger and documented proof targets | [read] Derivative claim prose and scoped evidence | — | — | — | 16,724 | [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/README.md#L1) |
+
+[ran] The independent Git count agreed on all 37 scopes when it included binary-marked text. At the PFP pin, Git grep -I omits 58 matching Python or Markdown paths under the operads receipt tree that Git grep -a counts. The Rust census read the regular blobs and decoded them as UTF-8. The retained receipt subtree has 8,705 Python lines and 100 test definitions. Those counts describe received evidence and source snapshots. [Pinned scope and commands](evidence/component_scope_census/receipt.json)
+
+[ran] The Institutions top-level Rust path has one tracked placeholder and zero Rust source files. Its paper tree has ten Rust files and 47 standalone test markers. The independent inquiry package passed all 13 finite tests in scratch. LGGR’s declared guard scope has 28 test definitions, and all 28 selected tests passed, including the temporary local Git fixtures. The isolated PFP vocabulary generator passed its four integration tests. The generated Python and JSON checks normalize CRLF before comparing text. [Pinned test inputs and scopes](evidence/component_scope_census/receipt.json)
+
+[ran] At the TFQ pin, all 301 challenge files contain standalone sorry lines, 1,492 in total. The solution directory has zero standalone sorry lines under the same marker filter. These lexical counts distinguish the challenge scaffold from the solutions. [read] The imported WDP package remains a distinct executable proof source with its own correspondence evidence. [Horizon audit](#declared-source-links-and-the-horizon-claim) [Source census](evidence/component_scope_census/receipt.json)
+
+<details>
+<summary>Component counting replay</summary>
+
+[ran] Rust 1.99.0 compiled the listing with rustc --edition=2021 -O -C debuginfo=0 census.rs -o census.exe. Pass the pinned repository path, its commit, and a TSV with one component ID and its pipe-delimited scope paths per row. Git 2.54.0.windows.1 provided regular tracked blobs. The independent Node v25.3.0 check aggregated counts from git grep -a and rehashed the 36 fixture source blobs. The three existing test suites used scoped scratch exports. [Command records](evidence/component_scope_census/receipt.json)
+
+```rust
+use std::collections::BTreeMap;
+use std::env;
+use std::fs;
+use std::io::{BufRead, BufReader, Read, Write};
+use std::process::{Command, Stdio};
+use std::thread;
+
+#[derive(Clone, Copy)]
+enum Language {
+    Rust,
+    Python,
+    Lean,
+    Markdown,
+}
+
+impl Language {
+    fn from_path(path: &str) -> Option<Self> {
+        match path.rsplit('.').next()? {
+            "rs" => Some(Self::Rust),
+            "py" => Some(Self::Python),
+            "lean" => Some(Self::Lean),
+            "md" => Some(Self::Markdown),
+            _ => None,
+        }
+    }
+}
+
+#[derive(Default)]
+struct Row {
+    tracked_files: usize,
+    rust: [usize; 3],
+    python: [usize; 3],
+    lean: [usize; 3],
+    markdown: [usize; 2],
+    non_utf8: usize,
+}
+
+fn run_git(repo: &str, args: &[&str]) -> Vec<u8> {
+    let result = Command::new("git").arg("-C").arg(repo).args(args).output().unwrap();
+    assert!(result.status.success(), "{:?}", String::from_utf8_lossy(&result.stderr));
+    result.stdout
+}
+
+fn count_lines(lang: Language, contents: &[u8]) -> [usize; 3] {
+    let mut selected = 0;
+    let mut nonblank = 0;
+    let contents = String::from_utf8_lossy(contents);
+    for line in contents.lines().map(str::trim).filter(|s| !s.is_empty()) {
+        nonblank += 1;
+        let marked = match lang {
+            Language::Rust => line == "#[test]",
+            Language::Python => line.starts_with("def test_") || line.starts_with("async def test_"),
+            Language::Lean => {
+                let mut words = line.split_whitespace();
+                let head = words.find(|w| !matches!(*w, "private" | "protected" | "local" | "noncomputable"));
+                matches!(head, Some("theorem" | "lemma"))
+            }
+            Language::Markdown => false,
+        };
+        selected += usize::from(marked);
+    }
+    [1, nonblank, selected]
+}
+
+impl Row {
+    fn add(&mut self, lang: Language, contents: &[u8]) {
+        let by_file = count_lines(lang, contents);
+        self.non_utf8 += usize::from(str::from_utf8(contents).is_err());
+        let counter = match lang {
+            Language::Rust => self.rust.as_mut_slice(),
+            Language::Python => self.python.as_mut_slice(),
+            Language::Lean => self.lean.as_mut_slice(),
+            Language::Markdown => self.markdown.as_mut_slice(),
+        };
+        for (target, increment) in counter.iter_mut().zip(by_file) {
+            *target += increment;
+        }
+    }
+}
+
+fn in_scope(path: &str, root: &str) -> bool {
+    path == root || path.strip_prefix(root).is_some_and(|rest| rest.starts_with('/'))
+}
+
+fn main() {
+    let args: Vec<_> = env::args().collect();
+    let [_, repo, pin, config] = args.as_slice() else { panic!("usage: census REPO PIN SCOPE_TSV") };
+    let text = fs::read_to_string(config).unwrap();
+    let scope: Vec<_> = text.lines().map(|l| {
+        let (name, path) = l.split_once('\t').unwrap();
+        (name, path.split('|').collect::<Vec<_>>())
+    }).collect();
+    let mut rows: BTreeMap<_, Row> = scope.iter().map(|(name, _)| (*name, Row::default())).collect();
+    assert_eq!(scope.len(), rows.len());
+    assert_eq!(run_git(repo, &["rev-parse", "--verify", &format!("{pin}^{{commit}}")]), format!("{pin}\n").as_bytes());
+    let tree = run_git(repo, &["ls-tree", "-r", "-z", pin]);
+    let mut jobs = Vec::new();
+    for entry in String::from_utf8(tree).unwrap().split_terminator('\0') {
+        let (record, path) = entry.split_once('\t').unwrap();
+        let fields: Vec<_> = record.split_ascii_whitespace().collect();
+        if !matches!(fields[0], "100644" | "100755") {
+            continue;
+        }
+        assert_eq!(fields[1], "blob");
+        let names: Vec<_> = scope.iter()
+            .filter(|(_, roots)| roots.iter().any(|r| in_scope(path, r)))
+            .map(|(name, _)| *name).collect();
+        for name in &names {
+            rows.get_mut(name).unwrap().tracked_files += 1;
+        }
+        if let Some(language) = Language::from_path(path).filter(|_| !names.is_empty()) {
+            jobs.push((fields[2].to_owned(), language, names));
+        }
+    }
+
+    let requests = jobs.iter().map(|(id, _, _)| id.as_str()).collect::<Vec<_>>().join("\n") + "\n";
+    let mut child = Command::new("git").arg("-C").arg(repo).args(["cat-file", "--batch"])
+        .stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+    let mut sink = child.stdin.take().unwrap();
+    let writer = thread::spawn(move || sink.write_all(requests.as_bytes()).unwrap());
+    let mut result = BufReader::new(child.stdout.take().unwrap());
+    let mut header = String::new();
+    let mut bytes = Vec::new();
+    for (id, lang, names) in jobs {
+        header.clear();
+        result.read_line(&mut header).unwrap();
+        let fields: Vec<_> = header.split_ascii_whitespace().collect();
+        assert_eq!(fields[0], id);
+        assert_eq!(fields[1], "blob");
+        bytes.resize(fields[2].parse().unwrap(), 0);
+        result.read_exact(&mut bytes).unwrap();
+        let mut delimiter = [0];
+        result.read_exact(&mut delimiter).unwrap();
+        assert_eq!(delimiter, [b'\n']);
+        for name in names {
+            rows.get_mut(name).unwrap().add(lang, &bytes);
+        }
+    }
+    writer.join().unwrap();
+    assert_eq!(result.read(&mut [0]).unwrap(), 0);
+    assert!(child.wait().unwrap().success());
+
+    for (name, row) in rows {
+        assert!(row.tracked_files > 0, "{name}");
+        let metrics = [row.tracked_files].into_iter().chain(row.rust).chain(row.python)
+            .chain(row.lean).chain(row.markdown).chain([row.non_utf8]);
+        print!("{name}");
+        for value in metrics {
+            print!("\t{value}");
+        }
+        println!();
+    }
+}
+```
+
+</details>
 
 **Source and ownership findings**
 
@@ -6965,6 +7180,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] The [component census](#component-counts-across-the-seven-pins) matched independent Git counts in all 37 new scopes. Four PFP vocabulary tests, 28 LGGR guard tests and 13 Institutions inquiry tests passed offline on the listed Git blobs, with the command and tool versions in the [receipt](evidence/component_scope_census/receipt.json).
 
 - [ran] The [spine edge audit](#what-each-spine-arrow-asserts) re-read 200 top-level locators in 131 pinned files, checked the 47 diagram edges and elaborated nine unchanged Lean modules. Lean 4.33.0 printed axioms for the two exact application targets and three neighboring statements. The [source receipt](evidence/spine_edge_audit/receipt.json) records the commands, source bindings and scope.
 
