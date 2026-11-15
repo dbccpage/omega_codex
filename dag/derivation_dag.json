@@ -70,6 +70,29 @@
         }
       ],
       "open": "Prospective held-out experiment with justified evaluators and frozen features remains absent from the assessed evidence. No F1 derivation or predictive improvement is asserted; no LGGR deletion is enabled."
+    },
+    {
+      "id": "LGGR-I-P1-2026-11-14",
+      "status": "EMPIRICAL_OPEN",
+      "authority_effect": "None",
+      "source_claim": "LGGR-PI-P1",
+      "atlas": "atlas/atlas.md#lggr-volume-i-p1-instrumentation-assessment",
+      "atlas_ledger": "atlas/atlas_claim_ledger.md#lggr-volume-i-p1-instrumentation-assessment",
+      "pinned_sources": {
+        "local_green_global_red_lggr": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+        "omega_codex": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521"
+      },
+      "artifacts": [
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.md",
+          "sha256": "48502a82c2277bd6fbf6d7a05774a8b6ae1585645f3b77157def1dc1a1806b0e"
+        },
+        {
+          "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.json",
+          "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2"
+        }
+      ],
+      "open": "Benchmark-specific evaluator split, reproducible Rust instrumentation and complete prospective held-out traces remain absent from the assessed evidence. No P1 derivation, experiment or LGGR deletion is asserted."
     }
   ],
   "claim_hygiene_scope": {

@@ -446,3 +446,7 @@ A source-compatible real host and mean-value existence theorem remain open (OWE-
 ### 2026-11-14 — F5 binary-decision companion
 
 Added [DER-9129](atlas_claim_ledger.md#der-9129): reused finite sum/scaling and count monotonicity proofs, source-faithful Rust helpers, an independent 7,770-case actual Lean comparison, and negative controls. Published F5 retains its positioning status. No empirical/ranking dominance claim and no LGGR deletion.
+
+### 2026-11-14 — P1 instrumentation assessment
+
+[P1](atlas_claim_ledger.md#lggr-volume-i-p1-instrumentation-assessment) is matched to current remote main and the existing F1 protocol, with eight explicit missing evidence/Rust-check pairs. It remains EMPIRICAL_OPEN; no derived node or experiment result is added and no LGGR deletion is enabled.

@@ -2362,3 +2362,7 @@ A source-compatible real host and mean-value existence theorem remain open (OWE-
 ### F5: a companion to engineering positioning
 
 [DER-9129](atlas_claim_ledger.md#der-9129) derives the conditional false-accept/false-reject relation between the paper's binary hard and weighted decision helpers. The same disagreeing reports with opposite truth labels exclude uniform accuracy dominance. F5 stays positioning, and normalized-distribution ranking and empirical superiority are not asserted. The [derivation and evidence](../dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md) preserve exact source/API boundaries and keep LGGR deletion disabled.
+
+## LGGR Volume I P1 instrumentation assessment
+
+P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_review/lggr_volume_i_p1/assessment.md) reuses the existing F1 protocol and current finite count proofs, records all eight missing evidence/Rust-check pairs, and distinguishes supplied Boolean verdicts from a justified benchmark evaluator split. No named P1 Lean theorem, benchmark adapter or performed experiment is imported. Published papers and deletion eligibility remain unchanged.
