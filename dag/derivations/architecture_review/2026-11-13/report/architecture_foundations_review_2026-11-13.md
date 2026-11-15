@@ -16,6 +16,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [LLM-turn consumer audit](../architecture_foundations_review_2026-11-13.md#llm-turn-schema-consumers-and-historical-custody) traces typed CLI and persistence admission alongside the packet-schema conformance checks and dates the retired Anomalon normal-form copy. Both pinned value objects agree on acceptance across 23 cases. The native digests differ on all 20 accepted cases. [Receipt](../evidence/json_schema_identity/consumer_receipt.json)
+
 [ran] The [packet schema review](../architecture_foundations_review_2026-11-13.md#packet-schema-identity-and-llm-turn-admission) found 12 host namespace pairs and a same-ID PFP LLM-turn schema mismatch. The 23-case replay also measures the wire and typed value list bounds. [Receipt](../evidence/json_schema_identity/receipt.json)
 
 [ran] The [Python module binding audit](../architecture_foundations_review_2026-11-13.md#shared-python-bodies-and-their-module-bindings) traced the 956 remaining package-context candidates and 54 same-name comparisons within rename groups. It found 380 of the 956 with differing declarations for globally referenced body names.

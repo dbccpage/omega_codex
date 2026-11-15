@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "bc2ec19ad8792316bc6ca695e04e50688fff9c5ceb337660e1e717b48b0afd8e"
+          "sha256": "8a0a12f82fc8bc6fa7900650612d20d1f84cca1cdce00cd7a57d6fa060dd23f9"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,9 +29,9 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "7f8f940562db1a1c2b59413257093cae43686686f39c399022b93fa67a0ada14",
+          "sha256": "749b69793cf0c34417189791f9df691aeb5aa50274eac46228c785dbd6af01ef",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "f472c997c903e449a159c874678e062eebc3af30eadfe99d8aff12813a9c6abf"
+          "uncompressed_sha256": "616642ce09c3ab4dd7bff6e24f57987a0b6951796fbb519916b4dc1b0a14c216"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "2521ba27a96a40ad54a6d51591457e9cda0e6b980dc6809df1eaab4ebbe4b3e8"
+          "sha256": "1d28640debb150b5995a2c26b752d805fd009e25b15529dc46c17ef81430ed00"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -259,12 +259,20 @@
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/schema_id_index.json.gz",
           "sha256": "abbd6adf85a04ed46d7395a712abab0a1b7772c09aaa281476ab43d6c6b09ad2",
           "uncompressed_sha256": "6b79ac7ddbbda9a2743b24e3463576e80ab04e7e932e934d8f476fc4a8e568ca"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/consumer_receipt.json",
+          "sha256": "78e882caa6f614889b537a2b2c9d117cda9526208e9b2b33706457d6717f83b6"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/anomalon_former_normal_form.json",
+          "sha256": "9a6015d89eb9c461de63e44c63058066e48bb5eb9f1de2f77d6f964e34aabf40"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1674,
+        "inventory_records": 1676,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,

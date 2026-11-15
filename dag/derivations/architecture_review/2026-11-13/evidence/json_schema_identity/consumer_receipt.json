@@ -1,0 +1,1931 @@
+{
+  "schema": "omega_codex.architecture_review.llm_turn_schema_routes.v1",
+  "task": "T1",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "inputs": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/receipt.json",
+      "sha256": "87e329329a2e9c60d6307668d6a67ec98c6e190caf1f8899b13acf5afdc233d2"
+    }
+  ],
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "replay_tools": {
+    "python": "3.13.11",
+    "jsonschema": "4.26.0",
+    "pyyaml": "6.0.3"
+  },
+  "result": {
+    "fixture_cases": 23,
+    "new_layer_observations": 46,
+    "compared_layers": 8,
+    "total_layer_observations": 184,
+    "typed_accepted_in_both": 20,
+    "typed_rejected_in_both": 3,
+    "accepted_projected_roundtrips_equal": 20,
+    "former_normal_form_matches_pfp_normal_form": true,
+    "native_task_packet_digest_differences": 20,
+    "same_wire_domain_control_differences": 20
+  },
+  "lookup": {
+    "command": "git grep --full-name -n -I -F -e <each term> <pin>",
+    "git_version": "git version 2.54.0.windows.1",
+    "terms": [
+      "llm_turn_v1.schema.json",
+      "llm_turn_v1.schema.yaml",
+      "core.symbol-game.llm-turn.v1",
+      "omega.symbol-game.llm-turn.v1",
+      "LLM_TURN_V1"
+    ],
+    "scopes": {
+      "anomalon": {
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "grep_exit": 0,
+        "matched_lines": 27,
+        "by_kind": {
+          "data_or_documentation": 16,
+          "configuration_or_schema": 7,
+          "code": 4
+        }
+      },
+      "proposal_fidelity_protocol_pfp": {
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "grep_exit": 0,
+        "matched_lines": 54,
+        "by_kind": {
+          "data_or_documentation": 41,
+          "code": 5,
+          "configuration_or_schema": 8
+        }
+      },
+      "local_green_global_red_lggr": {
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "grep_exit": 1,
+        "matched_lines": 0,
+        "by_kind": {}
+      },
+      "omega_codex": {
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "grep_exit": 0,
+        "matched_lines": 4,
+        "by_kind": {
+          "data_or_documentation": 4
+        }
+      },
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": {
+        "pin": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "grep_exit": 1,
+        "matched_lines": 0,
+        "by_kind": {}
+      },
+      "19L57G1": {
+        "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "grep_exit": 1,
+        "matched_lines": 0,
+        "by_kind": {}
+      },
+      "theory_of_finite_quantum_mechanics": {
+        "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "grep_exit": 0,
+        "matched_lines": 1,
+        "by_kind": {
+          "data_or_documentation": 1
+        }
+      }
+    },
+    "rows": {
+      "anomalon": [
+        {
+          "path": "omega_engine_applications/prompt_workbench_bench/evidence/v4/build.provenance.json",
+          "line": 1,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_applications/prompt_workbench_bench/evidence/v5/build.provenance.json",
+          "line": 1,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_applications/prompt_workbench_bench/evidence/v6/build.provenance.json",
+          "line": 1,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_applications/prompt_workbench_bench/validation/v7/build-integration.json",
+          "line": 1,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_education/documentation/019_oeops/_design_docs/omega_engine_components.md",
+          "line": 1233,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_operads/documentation/audits/2026-11-02-normal-forms-inventory.json",
+          "line": 121,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/CLEAN_ARCHITECTURE_AUDIT.md",
+          "line": 5271,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/CLEAN_ARCHITECTURE_AUDIT.md",
+          "line": 5441,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/CLEAN_ARCHITECTURE_AUDIT.md",
+          "line": 5487,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/documentation/oepfp_v1_1_rc_evidence/source_manifest.json",
+          "line": 23205,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/documentation/oepfp_v1_1_rc_evidence/source_manifest.json",
+          "line": 23865,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/documentation/rust_migration/file_map.json",
+          "line": 77771,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/documentation/rust_migration/file_map.json",
+          "line": 79787,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/documentation/rust_migration/file_map.json",
+          "line": 80370,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/domain/aggregates/llm_turn_run_root.py",
+          "line": 32,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "omega_engine_pfp/domain/shared_kernel/llm_payload.py",
+          "line": 26,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/schemas/README.md",
+          "line": 14,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/schemas/llm_turn_v1.schema.yaml",
+          "line": 2,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/schemas/llm_turn_v1.schema.yaml",
+          "line": 24,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/schemas/schema_register.yaml",
+          "line": 17,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/schemas/schema_register.yaml",
+          "line": 19,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_pfp/packet_schemas/README.md",
+          "line": 27,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "omega_engine_pfp/packet_schemas/__init__.py",
+          "line": 18,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "LLM_TURN_V1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "omega_engine_pfp/packet_schemas/__init__.py",
+          "line": 37,
+          "matches": [
+            "LLM_TURN_V1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "omega_engine_pfp/packet_schemas/llm_turn_v1.schema.json",
+          "line": 3,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_pfp/packet_schemas/llm_turn_v1.schema.json",
+          "line": 26,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "omega_engine_ppo/plans/epics/oegov/source_specs/03_master_contract_taxonomy_and_inventory.md",
+          "line": 219,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        }
+      ],
+      "proposal_fidelity_protocol_pfp": [
+        {
+          "path": "dag/file_inventory.json",
+          "line": 253089,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/file_inventory.json",
+          "line": 255455,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/file_inventory.json",
+          "line": 256099,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining.json",
+          "line": 3044,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_population.json",
+          "line": 35632,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_population.json",
+          "line": 36622,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_population.json",
+          "line": 72909,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_population.json",
+          "line": 73977,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_population.json",
+          "line": 74253,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_preparation.json",
+          "line": 2059,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_read_ledger.json",
+          "line": 1296,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_application_remaining_scope.json",
+          "line": 565,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining.json",
+          "line": 8311,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining.json",
+          "line": 10691,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_preparation.json",
+          "line": 9948,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_preparation.json",
+          "line": 11308,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_read_ledger.json",
+          "line": 3416,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_read_ledger.json",
+          "line": 3417,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_read_ledger.json",
+          "line": 7694,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_read_ledger.json",
+          "line": 7695,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_scope.json",
+          "line": 1941,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_pfp_infrastructure_remaining_scope.json",
+          "line": 2791,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_structured_evidence_structural.jsonl",
+          "line": 6625,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_structured_evidence_structural.jsonl",
+          "line": 6784,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_structured_evidence_structural.jsonl",
+          "line": 6826,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_structured_evidence_unsupported.jsonl",
+          "line": 5500,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_structured_evidence_unsupported.jsonl",
+          "line": 5659,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/additional_structured_evidence_unsupported.jsonl",
+          "line": 5701,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/coverage.json",
+          "line": 340500,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/coverage.json",
+          "line": 343390,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/reviews/coverage.json",
+          "line": 344166,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/structural_review.json",
+          "line": 595812,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/structural_review.json",
+          "line": 598745,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "dag/structural_review.json",
+          "line": 599456,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/documentation/oepfp_v1_1_rc_evidence/source_manifest.json",
+          "line": 23205,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/documentation/oepfp_v1_1_rc_evidence/source_manifest.json",
+          "line": 23865,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/documentation/rust_migration/file_map.json",
+          "line": 70929,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/documentation/rust_migration/file_map.json",
+          "line": 73065,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/documentation/rust_migration/file_map.json",
+          "line": 73731,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/domain/aggregates/llm_turn_run_root.py",
+          "line": 33,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "pfp/domain/shared_kernel/llm_payload.py",
+          "line": 26,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/normal_forms/llm_turn_v1.schema.json",
+          "line": 3,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/normal_forms/llm_turn_v1.schema.json",
+          "line": 26,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/schemas/README.md",
+          "line": 14,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/schemas/llm_turn_v1.schema.yaml",
+          "line": 2,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/schemas/llm_turn_v1.schema.yaml",
+          "line": 24,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/schemas/schema_register.yaml",
+          "line": 17,
+          "matches": [
+            "llm_turn_v1.schema.yaml"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/infrastructure/yaml/schemas/schema_register.yaml",
+          "line": 19,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/packet_schemas/README.md",
+          "line": 27,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "pfp/packet_schemas/__init__.py",
+          "line": 18,
+          "matches": [
+            "llm_turn_v1.schema.json",
+            "LLM_TURN_V1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "pfp/packet_schemas/__init__.py",
+          "line": 37,
+          "matches": [
+            "LLM_TURN_V1"
+          ],
+          "kind": "code"
+        },
+        {
+          "path": "pfp/packet_schemas/llm_turn_v1.schema.json",
+          "line": 3,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pfp/packet_schemas/llm_turn_v1.schema.json",
+          "line": 26,
+          "matches": [
+            "core.symbol-game.llm-turn.v1"
+          ],
+          "kind": "configuration_or_schema"
+        },
+        {
+          "path": "pilots/education/track_a/scenes/eight_stages.py",
+          "line": 38,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "code"
+        }
+      ],
+      "local_green_global_red_lggr": [],
+      "omega_codex": [
+        {
+          "path": "research/source_relevance_audit_2026_11_09/remaining_review_queue.json",
+          "line": 84,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/review.json",
+          "line": 621,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/review.json",
+          "line": 622,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        },
+        {
+          "path": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/review.json",
+          "line": 628,
+          "matches": [
+            "omega.symbol-game.llm-turn.v1"
+          ],
+          "kind": "data_or_documentation"
+        }
+      ],
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": [],
+      "19L57G1": [],
+      "theory_of_finite_quantum_mechanics": [
+        {
+          "path": "normal_forms/contracts/PROVENANCE.json",
+          "line": 1303,
+          "matches": [
+            "llm_turn_v1.schema.json"
+          ],
+          "kind": "data_or_documentation"
+        }
+      ]
+    }
+  },
+  "routes": {
+    "proposal_fidelity_protocol_pfp": {
+      "explicit_packet_path": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/__init__.py",
+        "blob": "a55567f33001abedf5ecfa492ff94a9a284c8cfa",
+        "sha256": "3dd3863c3c6379deb37b9cde6232dd4250e2cfa6548d9a3ac95f3fd57d657d6c",
+        "line": 18,
+        "line_end": 18
+      },
+      "yaml_register": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/infrastructure/yaml/schemas/schema_register.yaml",
+        "blob": "5beed12d82203ee4c172bc3f418354a89a3ff119",
+        "sha256": "1f063cc1ec3197549fc5e1b82add956557157d93cd84320fc46759d52dd9a693",
+        "line": 17,
+        "line_end": 19
+      },
+      "schema_catalog": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/infrastructure/storage.py",
+        "blob": "5cc05bc3a89caa77175663100f539b3648ce022e",
+        "sha256": "2e38cbbaabc4dcfbac4fd930780e9095db901dd24affe585dac7d0744f781a44",
+        "line": 98,
+        "line_end": 110
+      },
+      "normal_form_contracts": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/infrastructure/storage.py",
+        "blob": "5cc05bc3a89caa77175663100f539b3648ce022e",
+        "sha256": "2e38cbbaabc4dcfbac4fd930780e9095db901dd24affe585dac7d0744f781a44",
+        "line": 112,
+        "line_end": 132
+      },
+      "conformance_paths": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/tests/test_packet_schema_conformance.py",
+        "blob": "72f2288ee3c51a551285786a7e46a6d1ff5139df",
+        "sha256": "d18efdf418f3a297636e253ec09dfffa507f3d74defe7cc1cddf96bc8b84fc50",
+        "line": 100,
+        "line_end": 113
+      },
+      "typed_cli": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/entrypoints/cli/turn_commands.py",
+        "blob": "ee1576b2b15e4e274cd2e0161812357e5915da82",
+        "sha256": "9c6be5e7b662cbde7e5bbb6c4286c9993c3d778d40890b2e73ef7e50575c5dfd",
+        "line": 33,
+        "line_end": 37
+      },
+      "persisted_payload": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/infrastructure/persistence/repositories.py",
+        "blob": "4bb6e0c0ca578f5c7ce79f8328d535514fb53289",
+        "sha256": "6d586f1a7aa27b2ac5cf5fe94b99476544f2746e0a5e32fc6b0b64d71fc738f8",
+        "line": 124,
+        "line_end": 129
+      },
+      "create_producer": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/use_cases/llm_turn.py",
+        "blob": "1ad44a64efd4eb8d8df619f5566230620601d2a6",
+        "sha256": "755c25de3af85f54d643cc768aa9e60ec97bfd9175ae619858e4ea3d4d76e978",
+        "line": 95,
+        "line_end": 104
+      },
+      "task_packet_digest": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/domain/aggregates/llm_turn_run_root.py",
+        "blob": "dc1bf4c0e185e9da6c8e739f6b52635681832560",
+        "sha256": "bec5ef97c0717292cb4aa1a262b5ccb1716123aa567e65a7dda3ea7cd39fcad1",
+        "line": 1047,
+        "line_end": 1061
+      },
+      "task_packet_domain": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/domain/aggregates/llm_turn_run_root.py",
+        "blob": "dc1bf4c0e185e9da6c8e739f6b52635681832560",
+        "sha256": "bec5ef97c0717292cb4aa1a262b5ccb1716123aa567e65a7dda3ea7cd39fcad1",
+        "line": 41,
+        "line_end": 41
+      },
+      "canonical_digest": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/domain/shared_kernel/canonical.py",
+        "blob": "25dc1924effd3a2a99137ec893dd6161dbd8960a",
+        "sha256": "d7170c6f8f37d12489843dccd63162b471afea062d3df6b8bce1119e99ab7918",
+        "line": 479,
+        "line_end": 489
+      },
+      "education": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pilots/education/track_a/scenes/eight_stages.py",
+        "blob": "31e93e835da7a471d60db73a255c3e0060c64d0f",
+        "sha256": "b6665c9d68de91f338a504def25be46beb19c8ff6c3f07a239f12808e6522b5d",
+        "line": 31,
+        "line_end": 50
+      },
+      "education_validation": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pilots/education/track_a/scenes/eight_stages.py",
+        "blob": "31e93e835da7a471d60db73a255c3e0060c64d0f",
+        "sha256": "b6665c9d68de91f338a504def25be46beb19c8ff6c3f07a239f12808e6522b5d",
+        "line": 88,
+        "line_end": 104
+      }
+    },
+    "anomalon": {
+      "explicit_packet_path": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/__init__.py",
+        "blob": "1f952240cf8f64b48fa71d3b9bc628b760ead054",
+        "sha256": "eca8a5341346f7800b221c654ba90eb115b7ac224bc91599b3c4a374bf4cda30",
+        "line": 18,
+        "line_end": 18
+      },
+      "yaml_register": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/infrastructure/yaml/schemas/schema_register.yaml",
+        "blob": "bf9d1fcb47116c67b20c7ad91fdfe8b8287f6f55",
+        "sha256": "d59e3db5c109dbd88770eae294da349e8a5d05e937c750b7acfc5ce3af5d6312",
+        "line": 17,
+        "line_end": 19
+      },
+      "schema_catalog": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/infrastructure/storage.py",
+        "blob": "959521f098a6bfea4c59015aea9b037a1d82ef32",
+        "sha256": "e26ea46b5eafe7fde52cc319816d02edcb2d46bdae42f581d838dc00bfc4d2d9",
+        "line": 98,
+        "line_end": 110
+      },
+      "normal_form_contracts": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/infrastructure/storage.py",
+        "blob": "959521f098a6bfea4c59015aea9b037a1d82ef32",
+        "sha256": "e26ea46b5eafe7fde52cc319816d02edcb2d46bdae42f581d838dc00bfc4d2d9",
+        "line": 112,
+        "line_end": 132
+      },
+      "conformance_paths": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/tests/test_packet_schema_conformance.py",
+        "blob": "e368e9429fabc251198317aa64f6386513e25592",
+        "sha256": "0719055e1cd8fc5f40f81bf0f7046e219158adb8f26c80fdb981cabdaf6d695c",
+        "line": 100,
+        "line_end": 113
+      },
+      "typed_cli": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/entrypoints/cli/turn_commands.py",
+        "blob": "bfb65e1afbf993165a2214ea5d60672629964549",
+        "sha256": "b0b470633ef335af60c3cd388e73e7fbe0a6d8c2441d6efad7bb1eeeec4d433f",
+        "line": 35,
+        "line_end": 39
+      },
+      "persisted_payload": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/infrastructure/persistence/repositories.py",
+        "blob": "4bb6e0c0ca578f5c7ce79f8328d535514fb53289",
+        "sha256": "6d586f1a7aa27b2ac5cf5fe94b99476544f2746e0a5e32fc6b0b64d71fc738f8",
+        "line": 124,
+        "line_end": 129
+      },
+      "create_producer": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/use_cases/llm_turn.py",
+        "blob": "6703d9542db1a129431a8753d45c9f55706b6dff",
+        "sha256": "5b716217c037f8f96d841d9836f32d5601441b732b4847ed7908b3fc0e168bdc",
+        "line": 95,
+        "line_end": 104
+      },
+      "task_packet_digest": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/domain/aggregates/llm_turn_run_root.py",
+        "blob": "09893c0dcdbbcf5f32275906c57d2283b6ac7fc9",
+        "sha256": "34807c2a8817048c9741b40586f4c400a429dad2cf8d2c8bc52b9af7d744d296",
+        "line": 928,
+        "line_end": 942
+      },
+      "task_packet_domain": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/domain/aggregates/llm_turn_run_root.py",
+        "blob": "09893c0dcdbbcf5f32275906c57d2283b6ac7fc9",
+        "sha256": "34807c2a8817048c9741b40586f4c400a429dad2cf8d2c8bc52b9af7d744d296",
+        "line": 40,
+        "line_end": 40
+      },
+      "canonical_digest": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/domain/shared_kernel/canonical.py",
+        "blob": "957d649f2a6d3970c9e748d31e21f6bd4c7243b2",
+        "sha256": "52ae02f562b592957c638429dde11fa9d5505bea5b9a0f297387b4850be5639f",
+        "line": 479,
+        "line_end": 489
+      }
+    }
+  },
+  "declared_custody": {
+    "codex_topic_queue": {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/review.json",
+      "blob": "0e289465a731a7c6ebd82131dee43c9ec5c20bd6",
+      "sha256": "d740b2790a74c1507afac6965ccab3767eed67e6eccc2fcdbfcaaf372473c6f1",
+      "line": 622,
+      "line_end": 629
+    },
+    "tfq_excluded": {
+      "repo": "theory_of_finite_quantum_mechanics",
+      "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+      "path": "normal_forms/contracts/PROVENANCE.json",
+      "blob": "50f96ff4a970c0829f8ae75ece4732c3ffc1a7d0",
+      "sha256": "942def471ae03a8325e9be5b8cffdb3530d633ec6e2c9be05ddfd993e3b9c267",
+      "line": 1298,
+      "line_end": 1306
+    }
+  },
+  "digest_aggregate_sources": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/aggregates/llm_turn_run_root.py",
+      "sha256": "bec5ef97c0717292cb4aa1a262b5ccb1716123aa567e65a7dda3ea7cd39fcad1"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/aggregates/llm_turn_run_root.py",
+      "sha256": "34807c2a8817048c9741b40586f4c400a429dad2cf8d2c8bc52b9af7d744d296"
+    }
+  ],
+  "digest_domain_tags": {
+    "pfp": "core.symbol-game.llm-turn-payload.v1",
+    "anomalon": "omega.symbol-game.llm-turn-payload.v1"
+  },
+  "model_runtime_sources": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/llm_payload.py",
+      "sha256": "118daa94f3f1f42540b5c2099a0c77177163b5a3780f8270c97a926c2384eaad"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/exceptions.py",
+      "sha256": "c0f7d4b1e65275d7604192e6cc8294d123a6f360e88c314a3eb63c3439429c69"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/authority_effect.py",
+      "sha256": "48a51a1cf08a0a446473582e391e813589c5f87a99ebbbd192e2d362d68199b7"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/budget.py",
+      "sha256": "1113d4b9160454325b8b2cb1c75f7524fd8c592b9249c8bcb5e6b307ca36655c"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/bytes.py",
+      "sha256": "78d4611542d572b0953be28d2c4b097a179218bccf707be8cecf047a9dfee7ae"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/code.py",
+      "sha256": "7d870f2db4e4d1bfb2e0f700c92073c1f3c3addadf699fc6d5be6f6fb3c4864e"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/content_digest.py",
+      "sha256": "16d572bb281c31ae25486a0cd12f06104b293822faa4875c2eb71233914cb07f"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/id.py",
+      "sha256": "031d40063a492d3b744a43705e9ec682abcd6a6c77ca62a446525c0e79af886f"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/kind.py",
+      "sha256": "526bf1cb99195b43e11c4f4553048346007fb6e7766df1b83be6f99c5c437f0a"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/required_reply_fields.py",
+      "sha256": "d87550772bd12d92d2e2cfecf6ef9f63d9bfbb6cbb92b23c5216173aae985428"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/field.py",
+      "sha256": "e10ff39daca6255b22e90973879d43092e1ac68c84c6c08382632bed3b2aa3d4"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/schema.py",
+      "sha256": "65b16da4dbcfc8036b322d01b6ae795b62ee8afab3d9389a37ba729091d24eb2"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/task_objective.py",
+      "sha256": "b5923c43978aaed63629a0469011b3d7c2f8ed22d7c7fc4b00b25673e173f0cf"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/turn.py",
+      "sha256": "667e440124d4c8af94688b6404bf6fab5535fcbdb8fc2e35752fd6326f4c48b9"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/llm_payload.py",
+      "sha256": "a9df71ff95c58c3873df40c3a41bbe58ba2aaa032bce165a294eb7a1e3af9143"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/exceptions.py",
+      "sha256": "08ed81a1b25dccf2d4aefdd274523ff7dac158bdb32cb37540a9e4260295c775"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/errors/exceptions.py",
+      "sha256": "547e0aeaf1ea308421852d3a77407f1847348f7c2fb08a7303dd73f8ea022319"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/authority_effect.py",
+      "sha256": "48a51a1cf08a0a446473582e391e813589c5f87a99ebbbd192e2d362d68199b7"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/budget.py",
+      "sha256": "1113d4b9160454325b8b2cb1c75f7524fd8c592b9249c8bcb5e6b307ca36655c"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/bytes.py",
+      "sha256": "78d4611542d572b0953be28d2c4b097a179218bccf707be8cecf047a9dfee7ae"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/code.py",
+      "sha256": "7d870f2db4e4d1bfb2e0f700c92073c1f3c3addadf699fc6d5be6f6fb3c4864e"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/content_digest.py",
+      "sha256": "fd7892e9258027140bd5ec4577652ca41a03de9512f56f76f5955032f4934d4f"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/id.py",
+      "sha256": "031d40063a492d3b744a43705e9ec682abcd6a6c77ca62a446525c0e79af886f"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/kind.py",
+      "sha256": "526bf1cb99195b43e11c4f4553048346007fb6e7766df1b83be6f99c5c437f0a"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/required_reply_fields.py",
+      "sha256": "d87550772bd12d92d2e2cfecf6ef9f63d9bfbb6cbb92b23c5216173aae985428"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/field.py",
+      "sha256": "e10ff39daca6255b22e90973879d43092e1ac68c84c6c08382632bed3b2aa3d4"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/schema.py",
+      "sha256": "65b16da4dbcfc8036b322d01b6ae795b62ee8afab3d9389a37ba729091d24eb2"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/task_objective.py",
+      "sha256": "b5923c43978aaed63629a0469011b3d7c2f8ed22d7c7fc4b00b25673e173f0cf"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/turn.py",
+      "sha256": "667e440124d4c8af94688b6404bf6fab5535fcbdb8fc2e35752fd6326f4c48b9"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/canonical.py",
+      "sha256": "d7170c6f8f37d12489843dccd63162b471afea062d3df6b8bce1119e99ab7918"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/canonical.py",
+      "sha256": "52ae02f562b592957c638429dde11fa9d5505bea5b9a0f297387b4850be5639f"
+    }
+  ],
+  "typed_model_sources": {
+    "proposal_fidelity_protocol_pfp": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/llm_payload.py",
+      "blob": "9c6a5adeb6d27d926b0a372977c400b327d809e9",
+      "sha256": "118daa94f3f1f42540b5c2099a0c77177163b5a3780f8270c97a926c2384eaad"
+    },
+    "anomalon": {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/domain/shared_kernel/llm_payload.py",
+      "blob": "0a4b0383055b49e4fe1507133d9eea98244092bb",
+      "sha256": "a9df71ff95c58c3873df40c3a41bbe58ba2aaa032bce165a294eb7a1e3af9143"
+    }
+  },
+  "typed_model_drift": {
+    "left_bytes": 22248,
+    "right_bytes": 22245,
+    "shortest_line_edit_counts": {
+      "left": 3,
+      "right": 3
+    },
+    "differing_same_index_line_numbers": [
+      26,
+      29,
+      30
+    ],
+    "source_bytes_equal_after_three_tag_changes": true
+  },
+  "former_normal_form": {
+    "repo": "anomalon",
+    "pin": "2e465434f070cfcbf7c3f44cb57a75e122c382f2",
+    "path": "omega_engine_pfp/infrastructure/yaml/normal_forms/llm_turn_v1.schema.json",
+    "sha256": "9a6015d89eb9c461de63e44c63058066e48bb5eb9f1de2f77d6f964e34aabf40",
+    "delta_after_prefix_projection": [],
+    "blob": "1e5b3a015662c59a58f4a7cdc93db4955baaebcc",
+    "removal_commit": "e0c4bfee7c8e0cc17cbaca8358c3c9ce44711f93",
+    "removal_status": "D",
+    "current_pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "pinned_custody_audit": {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_operads/documentation/audits/2026-11-02-normal-forms-inventory.json",
+      "blob": "8aae558cfff65928f2dd36a875d8d6b7a5381034",
+      "sha256": "df095867e1553f92ac348e071f95ba7fa1f1eecf16cdb9d9032a27f83f976915",
+      "line": 121,
+      "line_end": 124
+    },
+    "retained_pfp_counterpart": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/infrastructure/yaml/normal_forms/llm_turn_v1.schema.json",
+      "blob": "0daad1b0d249299dba623b54df2c25395dd5cfbd",
+      "sha256": "e169e6b79c2d9168357f89dd9168236f710bab7e8fc5b59419b07b9bb33dc996"
+    },
+    "drift": {
+      "left_bytes": 2416,
+      "right_bytes": 2414,
+      "shortest_line_edit_counts": {
+        "left": 2,
+        "right": 2
+      }
+    },
+    "archived_copy": {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/anomalon_former_normal_form.json",
+      "sha256": "9a6015d89eb9c461de63e44c63058066e48bb5eb9f1de2f77d6f964e34aabf40"
+    }
+  },
+  "fixtures": [
+    {
+      "name": "default_optional_fields_mask_0",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_1",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_2",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_3",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_4",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_5",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_6",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_7",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon": "9464d49b52bd5072a4a327f0e34bf56c74338aa562e5dac2fcf5ec768cefec5c"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "9a31d50d346fa5a671818268436f2c738d092cbe1c2f9f4a3cfa738729c4c7f0",
+          "anomalon_domain": "bc0ac81bb4b78c5ceab763fab3d41303e92f3590e8f24416cc0ff568217775a4"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties",
+          "enum"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_0",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": true,
+        "keywords": []
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_1",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_2",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_3",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_4",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_5",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_6",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_7",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon": "b56a8c4d7bad0872c0921082e5ab3ea3e9a5e6902d3c2d85daa591e00814afa4"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "cd6fc42391f39d9c97729ce4e09a47a86e5e521d2211433666d6cb4db3f3b749",
+          "anomalon_domain": "e34f7d509d1a8875791f85192509358ac02e38ddc81105a400f27adbf7bc0ce0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "kill_condition_count_0",
+      "pfp_value_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "anomalon_value_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "kill_condition_count_1",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "437c1e6b6fde46fa43f28f0b52844b37b88771bb8324d43280f5097d1f6139bc",
+          "anomalon": "e96d8dd6d35e7a4fe6c96edd1dd177a0ffed322515135162fd657799ca147684"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "437c1e6b6fde46fa43f28f0b52844b37b88771bb8324d43280f5097d1f6139bc",
+          "anomalon_domain": "aefe636b660a9d0fce7010508152ae1be4f9fa287c7efcfb980d7e1ff357e3b0"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "kill_condition_count_32",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "ccb00469e2cc7b3db1df729cabd6582a9d10a08d0691d19955bde44c0877d4d4",
+          "anomalon": "5b1ca80e8c4225893e8c47e16aeacd7dd54325ef7a29520e65efca88221dbacb"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "ccb00469e2cc7b3db1df729cabd6582a9d10a08d0691d19955bde44c0877d4d4",
+          "anomalon_domain": "812e5b2543ac275f03886ab92df98fa4201880fcb21e0e9dbe2caf5f3f580fc6"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "kill_condition_count_33",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "570683aee7fb731d336ad217e4f1f2ecff3aaff0adbc695b1bffb4ca4490d7c1",
+          "anomalon": "36dee5e1d9e55600a5526a23e00bafe456bb6ecd93895cc6ef8488c6e7dd69df"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "570683aee7fb731d336ad217e4f1f2ecff3aaff0adbc695b1bffb4ca4490d7c1",
+          "anomalon_domain": "91e9b7a7c2f4bee633a2b6c53b2ef94deb2f86bfa2d32926a36f7a16bf7775a6"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "kill_condition_count_256",
+      "pfp_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "anomalon_value_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose",
+        "roundtrip_delta_after_prefix_projection": [],
+        "native_task_packet_digests": {
+          "pfp": "3e5e9c39b5cb157cacdb2ff24178fdca6d8e2a6c12f812b86e08ba47ac4a6d7c",
+          "anomalon": "49bb6c7b36519ff4e89d4600e70daf5316e9ae3eed769387329d4022bfc95731"
+        },
+        "same_pfp_wire_different_domain_control": {
+          "pfp_domain": "3e5e9c39b5cb157cacdb2ff24178fdca6d8e2a6c12f812b86e08ba47ac4a6d7c",
+          "anomalon_domain": "53367064fb8ee71da449e3b44d526e0c7c50e2382b6d0c2e6971c3428e3dfb5e"
+        }
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "kill_condition_count_257",
+      "pfp_value_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "anomalon_value_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    },
+    {
+      "name": "undeclared_field",
+      "pfp_value_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "anomalon_value_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "anomalon_former_normal_form_json": {
+        "accepted": false,
+        "keywords": [
+          "additionalProperties"
+        ]
+      }
+    }
+  ],
+  "limits": "Source-selected normal form and packet paths plus direct value-type execution against the prior finite fixtures. Deployment configuration, out-of-tree consumers and equivalence beyond the tested values remain open.",
+  "review_base": "080ee3129b330d3762f1e4fc47a9d4105b2e6e63",
+  "commands": [
+    {
+      "command": "git grep --full-name -n -I -F <specified terms> <pin>; git show <pin>:<path>; git merge-base --is-ancestor <removal> <pin>",
+      "tool": "git version 2.54.0.windows.1",
+      "exit": 0,
+      "scope": "Reconcile seven pinned tracked text trees, inspect named routes, and bind and check the removal commit and its parent."
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B - <pinned value-object and former schema replay>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "scope": "Replay the upstream receipt case construction, the Anomalon value object, and the retired Anomalon schema. Compare acceptance and serializations after the schema_version and leading host prefix projections. Execute the pinned digest function with its canonicalization helper and the domain tag from each repository."
+    },
+    {
+      "command": "node <independent fixture and byte readback>",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "scope": "Recheck all 23 case names, both original and new layer outcomes, 31 imported module hashes and two aggregate-source hashes, and exact former schema and current tree presence."
+    }
+  ]
+}
