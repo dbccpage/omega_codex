@@ -1,0 +1,335 @@
+{
+  "schema": "omega_codex.architecture_review.python_lazy_export_custody.v1",
+  "task": "T1",
+  "evidence_tag": "ran",
+  "authority_effect": "None",
+  "review_base": "51c036d246d0fe0224bb918ae7c612279da0a430",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "source_inputs": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+      "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329",
+      "uncompressed_name": "candidates.json",
+      "uncompressed_sha256": "25ff3e9406acc087a180fca2493379382102c2f6c42aeba70bc5ff7283246e9c"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/prior_path_links.json.gz",
+      "sha256": "c856b49638bab0d520e6f41dcfd8382e440e7fc08a768772f3aa526518e6b1af",
+      "uncompressed_sha256": "ebaed9da0c8fff1022c1e94d89b5827aa63f6fbc4962592a0fb7bc6bbddd7c04"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/tower_file_pairs.json.gz",
+      "sha256": "8ef3faf4851db0105c883096a2af91cddc81e3a38e4a7f536318fbef1d8b93c8",
+      "uncompressed_sha256": "239d2bd1af6a96398b5ae67b35ffb21382534bde03a6699752b188f28f49b98d"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/pair_attachments.json.gz",
+      "sha256": "1d6977eb416ae27543fd0fc3c5ad0f93f358569697410355ffbdf88dc9302271",
+      "uncompressed_sha256": "9d40eb8b7f2226ce170cb2ec3cbdc3e244070395d1f584f3c465ca804646ecdb"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/file_pairs.json.gz",
+      "sha256": "f7bf672b1da08bc01831721051f0dd66b0658ded6a00723760329c7bcff44c93",
+      "uncompressed_sha256": "b31684fe94605750a5fad8eeefe49e4d3c741cddee92296308b1fccd3ca9b84a"
+    }
+  ],
+  "index_units": {
+    "projection": "Alias path comparisons for the 7,081 groups with no renamed pair.",
+    "precedence": [
+      "prior exact and equal suffix inventories",
+      "direct Tower package correspondence",
+      "Tower stage attachment",
+      "release tooling families",
+      "lazy export table comparison",
+      "other open"
+    ],
+    "interpretation": "A prior evidence bucket identifies recorded work scope. Tower cases with missing level bindings and release files lacking publication metadata retain their local open obligations."
+  },
+  "coverage_before": {
+    "open": 17481,
+    "tower.direct": 351,
+    "prior.same_suffix": 1236,
+    "prior.exact": 1111,
+    "tower.same_single_level": 876,
+    "tower.no_pair_of_attested_levels": 96,
+    "release": 9135,
+    "tower.disjoint_levels": 23416
+  },
+  "coverage_after": {
+    "open": 6898,
+    "tower.direct": 351,
+    "prior.same_suffix": 1236,
+    "prior.exact": 1111,
+    "tower.same_single_level": 876,
+    "tower.no_pair_of_attested_levels": 96,
+    "release": 9135,
+    "tower.disjoint_levels": 23416,
+    "lazy_export_tables": 10583
+  },
+  "remaining_repo_names": [
+    "19L57G1",
+    "anomalon",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+    "local_green_global_red_lggr",
+    "omega_codex",
+    "proposal_fidelity_protocol_pfp",
+    "theory_of_finite_quantum_mechanics"
+  ],
+  "scan": {
+    "group": "cb9307521e92459b7b7f4f3e7b3f3e8be1e83931f8d10b3da439111a896786ba",
+    "files": 208,
+    "pairs": 10583,
+    "indexed_source_blobs": 199,
+    "matching_all_and_lazy_names": 195,
+    "literal_target_bindings_with_one_pinned_file_candidate": 5218,
+    "counts": {
+      "disjoint_export_names": 10304,
+      "overlapping_export_names": 265,
+      "same_names_different_routes": 13,
+      "same_literal_routes": 1
+    },
+    "shared_bound_target_names_over_pairs": {
+      "disjoint_export_names": 0,
+      "overlapping_export_names": 373,
+      "same_names_different_routes": 54,
+      "same_literal_routes": 6
+    },
+    "unique_ordered_blob_pair_diffs": 9773,
+    "total_alias_line_edits": {
+      "added": 449182,
+      "removed": 432439
+    },
+    "examples": {
+      "disjoint_export_names": [
+        {
+          "repo": "anomalon",
+          "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": ".agents/skills/techne-code-python-code-reviewer/scripts/python_development_office/domain/__init__.py",
+          "line": 35,
+          "line_end": 43
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "eis/domain/__init__.py",
+          "line": 80,
+          "line_end": 88
+        }
+      ],
+      "overlapping_export_names": [
+        {
+          "repo": "anomalon",
+          "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": ".agents/skills/techne-code-python-code-reviewer/scripts/python_development_office/domain/__init__.py",
+          "line": 35,
+          "line_end": 43
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "operads/domain/python_development_office/__init__.py",
+          "line": 44,
+          "line_end": 52
+        }
+      ],
+      "same_names_different_routes": [
+        {
+          "repo": "anomalon",
+          "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": ".agents/skills/techne-code-python-code-reviewer/scripts/python_development_office/use_cases/rules/__init__.py",
+          "line": 31,
+          "line_end": 39
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "operads/application/python_development_office/rules/__init__.py",
+          "line": 31,
+          "line_end": 39
+        }
+      ],
+      "same_literal_routes": [
+        {
+          "repo": "anomalon",
+          "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/__init__.py",
+          "line": 25,
+          "line_end": 33
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "ops/applications/wdp_products/reference/certified_progress/__init__.py",
+          "line": 25,
+          "line_end": 33
+        }
+      ]
+    }
+  },
+  "reference_package": {
+    "left": {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_applications/wdp_products/reference/certified_progress/__init__.py",
+      "line": 25,
+      "line_end": 33
+    },
+    "right": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "ops/applications/wdp_products/reference/certified_progress/__init__.py",
+      "line": 25,
+      "line_end": 33
+    },
+    "pairs": [
+      {
+        "relative": "__init__.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/__init__.py",
+          "mode": "100644",
+          "blob": "fb693fe4d38b24eaa9eb27e900824a7b74b3c36d"
+        },
+        "right": {
+          "path": "ops/applications/wdp_products/reference/certified_progress/__init__.py",
+          "mode": "100644",
+          "blob": "9a67b3f94ee4286ade6f117a7ee4d696068c3cc6"
+        },
+        "state": "changed"
+      },
+      {
+        "relative": "checker.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/checker.py",
+          "mode": "100644",
+          "blob": "3b5c9d99d03705b06296e21a48e014d2a35bc331"
+        },
+        "right": {
+          "path": "ops/applications/wdp_products/reference/certified_progress/checker.py",
+          "mode": "100644",
+          "blob": "3b5c9d99d03705b06296e21a48e014d2a35bc331"
+        },
+        "state": "identical"
+      },
+      {
+        "relative": "evidence/records.json",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/evidence/records.json",
+          "mode": "100644",
+          "blob": "7b2da8c56e9cfdb9c2cf0010b8b064ad56db255e"
+        },
+        "right": null,
+        "state": "left_only"
+      },
+      {
+        "relative": "fixtures.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/fixtures.py",
+          "mode": "100644",
+          "blob": "abc477e30d87b2b9785c0efe62c9599d2935685d"
+        },
+        "right": null,
+        "state": "left_only"
+      },
+      {
+        "relative": "model.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/model.py",
+          "mode": "100644",
+          "blob": "7609dbb102f1debc187fab8fdbcedd48fcec4deb"
+        },
+        "right": {
+          "path": "ops/applications/wdp_products/reference/certified_progress/model.py",
+          "mode": "100644",
+          "blob": "7609dbb102f1debc187fab8fdbcedd48fcec4deb"
+        },
+        "state": "identical"
+      },
+      {
+        "relative": "observation.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/observation.py",
+          "mode": "100644",
+          "blob": "778953a8dd959c92b8c459344fe812acf6b91bc0"
+        },
+        "right": {
+          "path": "ops/applications/wdp_products/reference/certified_progress/observation.py",
+          "mode": "100644",
+          "blob": "778953a8dd959c92b8c459344fe812acf6b91bc0"
+        },
+        "state": "identical"
+      },
+      {
+        "relative": "producer.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/producer.py",
+          "mode": "100644",
+          "blob": "56502ff7929cedca86d88876fef3b24a92fcaaae"
+        },
+        "right": {
+          "path": "ops/applications/wdp_products/reference/certified_progress/producer.py",
+          "mode": "100644",
+          "blob": "56502ff7929cedca86d88876fef3b24a92fcaaae"
+        },
+        "state": "identical"
+      },
+      {
+        "relative": "reporting.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/reporting.py",
+          "mode": "100644",
+          "blob": "32fa6bf90f2e07e6584f730fc66721faf65bc594"
+        },
+        "right": null,
+        "state": "left_only"
+      },
+      {
+        "relative": "structural.py",
+        "left": {
+          "path": "omega_engine_applications/wdp_products/reference/certified_progress/structural.py",
+          "mode": "100644",
+          "blob": "3ff9cade3ca0d562cb54040881a9b6025297a65f"
+        },
+        "right": {
+          "path": "ops/applications/wdp_products/reference/certified_progress/structural.py",
+          "mode": "100644",
+          "blob": "3ff9cade3ca0d562cb54040881a9b6025297a65f"
+        },
+        "state": "identical"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "command": "node <disjoint archive-evidence join>",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "scope": "Rejoin the prior pinned inventories to the original candidate-index coordinates and count the remainder."
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B - <literal export-table AST audit>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "scope": "Parse pinned initializers as data, reconstruct the retained function fingerprint, extract literal route and __all__ bindings, and locate candidate Git files for import paths."
+    },
+    {
+      "command": "node <independent export-binding and line-edit check>; git ls-tree -rz <package pins>",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "scope": "Recompute pair categories, shared target blob identities and minimal normalized line edits. Compare both Certified Progress package trees."
+    }
+  ],
+  "detail": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/export_pairs.json.gz",
+    "sha256": "271837b32ce8fb37a4c5356d77c9f9f6950e1ce39e1f3a535f05c9563ab34289",
+    "uncompressed_sha256": "b82e2ae768aaefd75ce5359fc2e5dc766b6ee0fa57ea23744252f837ff2ee2f5"
+  },
+  "limits": "The scan checks literal source tables and Git-path candidates. Runtime import roots, packaging, side effects and exported object behavior are separate. The open count excludes the same-name pairs in the 30 groups that contain a rename, and definitions outside the original scan."
+}
