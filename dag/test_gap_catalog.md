@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1939 | N/A |
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 137 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 140 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 156 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -1384,7 +1384,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-162` — LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING: Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 56 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs', 'code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs']`
+- **Current Coverage**: 56 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs', 'code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 56 Lean theorems in WitnessedDifference.EvaluatorGluingDefect under propext and Quot.sound, no Classical.choice (axiom tally {"none": 42, "{Quot...
@@ -1428,6 +1428,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5606,7 +5607,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-05` — N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
 
 - **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/spine/distinction.rs']`
+- **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/spine/distinction.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 62 Lean theorems in ZeroEquivalence.lean with propext and Quot.sound. Formalizes kernels, zeroSetoid, and residual quotients. Vulnerability: The...
@@ -5649,6 +5650,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-05).
 - [Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-05 inputs).
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-05 causes check failure).
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -23901,7 +23905,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-153` — CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR: Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs', 'code/rust/tests/spine/information.rs']`
+- **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs', 'code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 35 Lean theorems in WitnessedDifference.FiberMinimaxAcceptor under propext and Quot.sound, no Classical.choice (axiom tally {"none": 18, "{Quot....
@@ -23945,6 +23949,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 

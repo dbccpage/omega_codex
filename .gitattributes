@@ -197,3 +197,6 @@ dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.jso
 
 # Preserve raw execution logs for LGGR source-to-canonical recovery.
 dag/derivations/09_information/lggr_semantic_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve raw carrier-recovery execution evidence.
+dag/derivations/09_information/lggr_carrier_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof

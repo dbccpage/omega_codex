@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 601 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T07:43:00.907989+00:00",
+  "generated_at": "2026-11-15T08:45:08.071139+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 137,
+    "existing_tests_with_sufficient_execution_evidence": 140,
     "existing_tests_with_insufficient_execution_evidence": 156
   },
   "nodes": {
@@ -1001,7 +1001,8 @@
         "lean_theorems_count": 62,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/tests/spine/distinction.rs"
+          "code/rust/tests/spine/distinction.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -1052,7 +1053,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-05 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-05 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     },
     "DER-06": {
       "id": "DER-06",
@@ -22285,7 +22293,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
-          "code/rust/tests/spine/information.rs"
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -22340,6 +22349,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -22920,7 +22935,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
-          "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs"
+          "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -22975,6 +22991,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
