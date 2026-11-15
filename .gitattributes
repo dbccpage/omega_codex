@@ -223,3 +223,4 @@ dag/derivations/09_information/lggr_rational_duality/source/** -text -whitespace
 dag/derivations/09_information/lggr_rational_duality/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
 /dag/derivations/09_information/lggr_minimax_recovery/source/** -text
 /dag/derivations/09_information/lggr_minimax_recovery/execution/*.txt -text -whitespace
+/dag/derivations/09_information/lggr_minimax_recovery/execution/pre-integration-gated-receipt.json -text

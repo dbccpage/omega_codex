@@ -55,7 +55,7 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["perfected_count"], 475);
     assert_eq!(summary["conditionally_perfected_count"], 8);
     assert_eq!(summary["non_perfected_count"], 120);
-    assert_eq!(summary["bucket_counts"], json!({510, "OWED": 83, "IMAGINED": 10}));
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 510, "OWED": 83, "IMAGINED": 10}));
     assert_eq!(summary["lean_formalized_total_theorems"], 10204);
     assert_eq!(summary["lean_formalized_total_modules"], 382);
     assert_eq!(summary["unique_rust_checks"], 317);
