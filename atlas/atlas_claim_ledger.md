@@ -106,6 +106,8 @@ The [Python export-boundary comparison](../dag/derivations/architecture_review/2
 
 The [Python package and challenge correspondence audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#python-module-correspondence-and-challenge-package-identity) records exact file drift, role-specific ownership proposals and the [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/receipt.json).
 
+The [Python module context audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-python-bodies-and-their-module-bindings) links the remaining syntax candidates to source roles and exact declarations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/receipt.json) records compiler, package and PCIV import boundaries.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

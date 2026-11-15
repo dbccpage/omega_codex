@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "2e417d0b4e96bc0916cfdbe15cc9788f4822616371cf8c9b2088aac87b9e305b"
+          "sha256": "748f48676ced1ac6b6cd09a2bc6384c2dde0e0135b8031e99042ca6c0d1ae5b4"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,9 +29,9 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "e7c9e73ebfa062ab4cfcaf47ec268478c556e3ab01bbda7c6f401b9632379c85",
+          "sha256": "d4d12bc7c84dfab6a8ec6361b9c794cc6853c6530f343469cd505f7603d3fbb9",
           "uncompressed_name": "dual_homes.json",
-          "uncompressed_sha256": "a119c983c0b4fda10f506fc4cd7d4ac2d4aa0e947e2a50b65eba2b9269409efe"
+          "uncompressed_sha256": "725d13b56e24a5eea6c6c26bc15f841b52de67697113089cc936b95c3f4a3e42"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "1599b0bd1aae88e0c3abfc878ce4ee002f1c102f344d5f3ef22a7f21e5d436a1"
+          "sha256": "27b5d8402b7d5fd0eb6924d8f273d99b2e07b444ac630ce18342cdccae989b1c"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -241,12 +241,21 @@
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/file_context_pairs.json.gz",
           "sha256": "56d30eaccf7e98da57fd9c4b4b45b86d6b473f57cab574c2fc619d3aa0aa1aea",
           "uncompressed_sha256": "987bafc5d5d32b0eeab912ecc19792341e7a32e8dacf3368c6d6c44f2252648e"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/receipt.json",
+          "sha256": "75a8f83d5e69ab99a9a66a5785967746e7e157a7e9827482e050f6e60f4d285c"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/context_comparisons.json.gz",
+          "sha256": "4f3b92e5707ca8209faa13e948ab5eb07489c5145770398302ca72d4fe493b12",
+          "uncompressed_sha256": "bd28b4199dc88331610d3aeadf1c1ac9897458dd77fe03163e3ac30afb3c7b58"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1669,
+        "inventory_records": 1671,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,
