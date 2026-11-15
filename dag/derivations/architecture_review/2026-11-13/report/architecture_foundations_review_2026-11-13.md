@@ -46,6 +46,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 [ran] The [PFP migration map audit](../architecture_foundations_review_2026-11-13.md#pfp-migration-map-baseline-and-remaining-targets) traced all eight unresolved workspace references to six paths at the map’s Anomalon baseline. Two paths were later deleted. Four have registered Anomalon and TFQ source copies with measured drift.
 
+[ran] The [renamed Rust body audit](../architecture_foundations_review_2026-11-13.md#renamed-rust-body-index) covers all 131 groups in the retained multi-name index. A matrix helper keeps its body text but reorders four arguments of the same type. The old call order compiled and selected a different entry in a finite control.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](../architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts)

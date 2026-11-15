@@ -46,6 +46,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 [ran] The [PFP migration map audit](#pfp-migration-map-baseline-and-remaining-targets) traced all eight unresolved workspace references to six paths at the map’s Anomalon baseline. Two paths were later deleted. Four have registered Anomalon and TFQ source copies with measured drift.
 
+[ran] The [renamed Rust body audit](#renamed-rust-body-index) covers all 131 groups in the retained multi-name index. A matrix helper keeps its body text but reorders four arguments of the same type. The old call order compiled and selected a different entry in a finite control.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](#what-each-spine-arrow-asserts)
@@ -522,6 +524,16 @@ fn main() {
 | Research claim binding | [ran] TFQ diff +2/−2 against Anomalon. [Anomalon](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_state/src/research_claim_binding.rs#L260) [TFQ registration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/vendor/engine/engine_state/src/lib.rs#L17) [Map 208367](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/documentation/rust_migration/file_map.json#L208367) | [read] The current Rust file diff is one AuthorityEffect import change and one Origin comment rewrite. The PFP use case raises ResearchClaimVerifierUnavailable. Source-bound custody and claim verification remain distinct. [PFP source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/use_cases/research.py#L83) |
 
 [inferred] Bind migration provenance to the Anomalon baseline and give current consumers their own versioned links. Preserve both finite checker variants and the PFP packet and receipt contracts pending explicit adapter checks. The registered module paths establish custody and source reachability. Runtime use and behavioral parity remain OPEN. [Resolution receipt](evidence/pfp_migration_map/receipt.json)
+
+### Renamed Rust body index
+
+[ran] The prior Woland audit covered 21 multi-name body groups. This pass re-read 522 sites in 420 pinned Rust files for the other 110 groups, bringing dispositions to all 131 indexed groups. Of the 110, 93 have identical body text after normalizing line endings and 17 retain differences in that text despite matching normalized tokens. 26 have multiple normalized scanner signatures. The receipt preserves per-site Git blobs, declaration spans, complete signatures and per-site line drift. [Index dispositions](evidence/renamed_rust_body_index/receipt.json) [Prior groups](evidence/woland_gate_rename/receipt.json)
+
+[read] The four copies of the augmented refusal-grid helper use the same body. Anomalon, PFP and the TFQ vendor copy take rows, cols, i, r after the matrix and right-hand side. TFQ’s native version takes i, r, rows, cols. The pinned native call site uses that order. All four arguments have type usize. [Anomalon declaration](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_linear_algebra/src/exact_field/elimination.rs#L460) [Anomalon caller](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_linear_algebra/src/exact_field/elimination.rs#L442) [TFQ native declaration](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/src/linear_algebra/elimination.rs#L356) [TFQ native caller](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/code/rust/src/linear_algebra/elimination.rs#L382)
+
+[ran] Compiled the four exact declaration spans in a scratch Rust harness using local matrix lookup, cloning, zero and one. All four matched a directly constructed augmented grid for 784 comparisons across row and column sizes one through four. A second test passed the old argument order to the TFQ native function. The call compiled and returned 32 where both version-correct calls returned 2. The receipt retains the negative fixture, commands and hashes. [Finite replay](evidence/renamed_rust_body_index/receipt.json)
+
+[inferred] Preserve each host’s typed call boundary on export. For this helper, a versioned adapter or explicit argument structure can make the required parameter correspondence checkable. Shared fixture assertions retain the owner and scope of the test they serve. The source review covers this index. Differently written implementations, indirect caller equivalence, and discovery outside the index remain open. [Source and export decisions](evidence/renamed_rust_body_index/receipt.json)
 
 ### Next source comparison batch
 
@@ -7750,6 +7762,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] Read pinned Rust sites for 110 remaining multi-name body groups and compiled four exact matrix-entry declaration spans in a standalone test harness. Both tests passed, including 784 direct entry comparisons and a same-type argument-order negative control. [Renamed Rust body index](evidence/renamed_rust_body_index/receipt.json)
 
 - [ran] Rechecked 21 renamed Rust body groups and ran 117 paired evaluator cases plus 50 cross-estate dispatch lookups. The receipt records the corrected summary admission fixture, both pinned builds and the slot 5 diagnostics difference. [Gate rename replay](evidence/woland_gate_rename/receipt.json)
 
