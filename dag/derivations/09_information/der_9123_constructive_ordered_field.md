@@ -20,7 +20,7 @@ The [Lean module](../../../lean4/WitnessedDifference/ConstructiveOrderedField.le
 
 The [Rust suite](../../../code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs) implements normalized exact fractions independently in a private bounded test oracle. Its seven inputs are -2,-1,-1/2,0,1/2,1,2. It checks all applicable order/sign laws and all product/quotient decompositions, and exhibits failures when positivity or strictness premises are dropped. The zero inverse is explicitly zero; no nonzero cancellation is asserted at zero. Every arithmetic intermediate is within i128 on this fixed domain. This is independent numerical evidence and not an executable Lean-versus-Rust table comparison.
 
-The same suite compiles the original and all six instances, then checks 22 altered theorem statements, one for each theorem. Failed elaboration establishes rejection by the current proof, not universal mutation adequacy. [Execution receipt](../../../docs/gated_execution_receipts/test_constructive_ordered_field.json), [validation](der_9123/evidence/validation.json) and [author review](der_9123/evidence/author_review.md) record actual results and remaining limits.
+The same suite compiles the original and all six instances, then checks 22 altered theorem statements, one for each theorem. Failed elaboration establishes rejection by the current proof, not universal mutation adequacy. [Execution receipt](../integration/verification/gated_execution_receipts/test_constructive_ordered_field.json), [validation](der_9123/evidence/validation.json) and [author review](der_9123/evidence/author_review.md) record actual results and remaining limits.
 
 ## Continuation
 

@@ -1,6 +1,6 @@
 # First nontrivial difference: zero-equivalence, descent, and refusal
 
-This implements the approved quotient bridge on Omega Codex baseline `b8acbe0ccef33a83f41cafd37b9fe943a3414e5e`. The [Lean module](../lean4/ZeroEquivalence.lean) contains 62 checked theorem declarations under `OmegaCodex.ZeroEquivalence`; the [dependency receipt](../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json) binds every declaration to its source and direct import. No legacy project was built or bulk-imported.
+This implements the approved quotient bridge on Omega Codex baseline `b8acbe0ccef33a83f41cafd37b9fe943a3414e5e`. The [Lean module](../../../../lean4/ZeroEquivalence.lean) contains 62 checked theorem declarations under `OmegaCodex.ZeroEquivalence`; the [dependency receipt](../lean_receipts/zero_equivalence_verification.json) binds every declaration to its source and direct import. No legacy project was built or bulk-imported.
 
 The central result is task-specific: **E is the largest equivalence relation on the given carrier through whose quotient the declared zero-status descends.** Exact values and separately named readouts can require finer identifications. At the level of E, this is a reformulation of equivalence and inequality of quotient classes. It is not a derivation of nontriviality from fewer assumptions, nor a universal weakest structure joining all existing developments.
 
@@ -169,7 +169,7 @@ The referenced files were checked locally against these exact repository heads; 
 | 19L57G1 [`PrimDiff.lean`](https://github.com/dbccpage/19L57G1/blob/45bb09864f9b52ed5ecf66e977ca81f0ed623de7/lean4/Derivation/PrimDiff.lean), commit `45bb09864f9b52ed5ecf66e977ca81f0ed623de7` | Bare assertions, collapse, `FidelityObstruction`, and the three comparison anchors. These legacy declarations were inspected, not rebuilt in this slice. |
 | Same revision, [`Bridge.lean`](https://github.com/dbccpage/19L57G1/blob/45bb09864f9b52ed5ecf66e977ca81f0ed623de7/lean4/Derivation/Bridge.lean) | Admission-policy dependence, `irrefl_law_not_entailed`, and conditional `equivariant_witness_is_S2`. Comparison only. |
 | Same revision, [`SymmetryFloor.lean`](https://github.com/dbccpage/19L57G1/blob/45bb09864f9b52ed5ecf66e977ca81f0ed623de7/research/symmetry_floor/lean/SymmetryFloor.lean) | Fixed-input equivariance floor and iteration. Comparison only. |
-| Omega Codex baseline `b8acbe0ccef33a83f41cafd37b9fe943a3414e5e`, [PrimitiveDifference](../lean4/PrimitiveDifference.lean) | Sole direct import. Reuses irreflexive-witness inequality and the collapse obstruction; adds the exact Boolean S2 crosswalk. Existing source bytes remain unchanged. |
+| Omega Codex baseline `b8acbe0ccef33a83f41cafd37b9fe943a3414e5e`, [PrimitiveDifference](../../../../lean4/PrimitiveDifference.lean) | Sole direct import. Reuses irreflexive-witness inequality and the collapse obstruction; adds the exact Boolean S2 crosswalk. Existing source bytes remain unchanged. |
 
 `fromSetoid`, the coarsest-identification theorem, the isolated-edge counterexample, the richer fixture, relabeling proofs, and the static continuation comparison are reconstructed here for the approved investigation. Their mathematical statements are the evidence; no historical priority claim is made.
 

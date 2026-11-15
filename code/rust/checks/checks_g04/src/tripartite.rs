@@ -38,7 +38,7 @@ pub const REQUIRED_RUST_FILES: [&str; 6] = [
 pub const REQUIRED_RUST_SYMBOLS: [&str; 6] =
     ["struct ExactRat", "struct FiniteComplex2D", "struct DualCirculationWitness", "struct FourStateTable", "struct PrimeTriadResidue", "fn replay_admission_ledger"];
 
-pub const RUST_RECEIPT_REL: &str = "docs/rust_kernels_verification.json";
+pub const RUST_RECEIPT_REL: &str = "dag/derivations/integration/verification/rust_kernels_verification.json";
 
 /// What PERFECTED and CONDITIONALLY_PERFECTED certify, and what they do not. Presence of a
 /// check is not its execution, and a gated receipt is an attestation by whoever recorded it.
@@ -515,7 +515,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                     .map(|r| format!("{} ({})", text(r.at("check")), text(r.at("status"))))
                     .collect();
                 reasons.push(format!(
-                    "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: {}. An ungated run skips them and exits 0, so presence is not execution evidence.",
+                    "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: {}. An ungated run skips them and exits 0, so presence is not execution evidence.",
                     unverified.join(", ")
                 ));
             }

@@ -18,7 +18,7 @@ use std::path::Path;
 use std::process::Command;
 
 /// Where the module table lives, relative to the repository root.
-pub const MODULE_TABLE: &str = "docs/lean_receipt_modules.json";
+pub const MODULE_TABLE: &str = "dag/derivations/integration/verification/lean_receipt_modules.json";
 const PINNED_TOOLCHAIN: &str = "leanprover/lean4:v4.33.0";
 const PINNED_VERSION: &str = "4.33.0";
 const SCOPE: &str = "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.";
