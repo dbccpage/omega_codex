@@ -1743,6 +1743,991 @@ theorem tm0_no_const_budget_decides_allTrue :
 
 end CleanTM0CostModel
 
+/-! ### Part 10: `BlankCleanTM0`, Linear-Scan `allTrue` Decider, and `CostModel` Polynomial Simulations (`OWE-54` / `OWE-62`) -/
+
+section BlankCleanTM0Simulation
+
+open OmegaCodex.Computation.TuringRewriting
+open OmegaCodex.Computation.PolyTimeClasses
+
+def tapeCells {Λ : Type} (c : Cfg TmCell Λ) : Nat :=
+  c.left.length + c.right.length
+
+theorem step_tapeCells_mono {Λ : Type} (M : Machine TmCell Λ) (c c' : Cfg TmCell Λ)
+    (hs : step M c = some c') :
+    tapeCells c ≤ tapeCells c' := by
+  dsimp only [step] at hs
+  cases hM : M c.q c.head with
+  | none => rw [hM] at hs; cases hs
+  | some trans =>
+    rcases trans with ⟨q', stmt⟩
+    rw [hM] at hs
+    cases stmt with
+    | write _ =>
+      dsimp only at hs
+      cases hs
+      exact Nat.le_refl _
+    | moveLeft =>
+      cases hl : c.left with
+      | nil =>
+        rw [hl] at hs
+        dsimp only at hs
+        cases hs
+        dsimp only [tapeCells]
+        rw [hl]
+        simp only [List.tail_nil, List.length_nil, List.length_cons]
+        omega
+      | cons l ls =>
+        rw [hl] at hs
+        dsimp only at hs
+        cases hs
+        dsimp only [tapeCells]
+        rw [hl]
+        simp only [List.tail_cons, List.length_cons]
+        omega
+    | moveRight =>
+      cases hr : c.right with
+      | nil =>
+        rw [hr] at hs
+        dsimp only at hs
+        cases hs
+        dsimp only [tapeCells]
+        rw [hr]
+        simp only [List.tail_nil, List.length_nil, List.length_cons]
+        omega
+      | cons r rs =>
+        rw [hr] at hs
+        dsimp only at hs
+        cases hs
+        dsimp only [tapeCells]
+        rw [hr]
+        simp only [List.tail_cons, List.length_cons]
+        omega
+
+theorem runClocked_tapeCells_mono {Λ : Type} (M : Machine TmCell Λ) :
+    ∀ (k : Nat) (c : Cfg TmCell Λ), tapeCells c ≤ tapeCells (runClocked M k c).1
+  | 0, _ => Nat.le_refl _
+  | k + 1, c => by
+    cases hs : step M c with
+    | none =>
+      have hr : (runClocked M (k + 1) c).1 = c := by
+        dsimp only [runClocked]
+        rw [hs]
+      rw [hr]
+      exact Nat.le_refl _
+    | some c' =>
+      have hr : (runClocked M (k + 1) c).1 = (runClocked M k c').1 := by
+        dsimp only [runClocked]
+        rw [hs]
+      rw [hr]
+      exact Nat.le_trans (step_tapeCells_mono M c c' hs) (runClocked_tapeCells_mono M k c')
+
+theorem cleanTM0_cannot_decide_allTrue :
+    ¬ ∃ p : CleanTM0, Decides cleanTm0CostModel p allTrue := by
+  rintro ⟨p, hdec⟩
+  have hx : allTrue [true, true] := ⟨rfl, rfl, trivial⟩
+  have hout : cleanTm0CostModel.out p [true, true] = [true] := (hdec [true, true]).mp hx
+  let fin := (runClocked p.mach (p.fuel [true, true]) (initCfg p.start [true, true])).1
+  have hclean : fin = initCfg fin.q [true] := by
+    have hc := p.clean [true, true]
+    change fin = initCfg fin.q (decodeCfg fin) at hc
+    have hd : decodeCfg fin = [true] := hout
+    rw [hd] at hc
+    exact hc
+  have hmono : tapeCells (initCfg p.start [true, true]) ≤ tapeCells fin :=
+    runClocked_tapeCells_mono p.mach (p.fuel [true, true]) (initCfg p.start [true, true])
+  rw [hclean] at hmono
+  have h0 : tapeCells (initCfg p.start [true, true]) = 1 := rfl
+  have h1 : tapeCells (initCfg fin.q [true]) = 0 := rfl
+  omega
+
+private theorem readBits_append_replicate_none (cs : List TmCell) (n : Nat) :
+    readBits (cs ++ List.replicate n (none : TmCell)) = readBits cs := by
+  induction cs with
+  | nil =>
+    dsimp only [List.nil_append]
+    cases n with
+    | zero => rfl
+    | succ _ => rfl
+  | cons cell rest ih =>
+    cases cell with
+    | none => rfl
+    | some b =>
+      dsimp only [List.cons_append, readBits]
+      rw [ih]
+
+private theorem readBits_blankEq {r1 r2 : List TmCell} (h : BlankEq r1 r2) :
+    readBits r1 = readBits r2 := by
+  obtain ⟨n, m, heq⟩ := h
+  have hdef : (default : TmCell) = none := rfl
+  rw [hdef] at heq
+  have h1 := readBits_append_replicate_none r1 n
+  have h2 := readBits_append_replicate_none r2 m
+  rw [← h1, heq, h2]
+
+theorem decodeCfg_congr {Λ : Type} {c d : Cfg TmCell Λ} (h : CfgEq c d) :
+    decodeCfg c = decodeCfg d := by
+  rcases h with ⟨_, hhd, _, hrgt⟩
+  dsimp only [decodeCfg]
+  rw [hhd]
+  cases d.head with
+  | none => rfl
+  | some b => exact congrArg (b :: ·) (readBits_blankEq hrgt)
+
+theorem runClocked_congr {Γ Λ : Type} [Inhabited Γ] (M : Machine Γ Λ) :
+    ∀ (k : Nat) {c d : Cfg Γ Λ}, CfgEq c d →
+      CfgEq (runClocked M k c).1 (runClocked M k d).1 ∧
+        (runClocked M k c).2 = (runClocked M k d).2
+  | 0, _, _, h => ⟨h, rfl⟩
+  | k + 1, c, d, h => by
+    cases hs : step M c with
+    | none =>
+      have hsd : step M d = none := step_congr_none h hs
+      have hrc : runClocked M (k + 1) c = (c, 0) := by
+        dsimp only [runClocked]; rw [hs]
+      have hrd : runClocked M (k + 1) d = (d, 0) := by
+        dsimp only [runClocked]; rw [hsd]
+      rw [hrc, hrd]
+      exact ⟨h, rfl⟩
+    | some c' =>
+      obtain ⟨d', hsd, hcd'⟩ := step_congr h hs
+      have hrc : runClocked M (k + 1) c =
+          ((runClocked M k c').1, (runClocked M k c').2 + 1) := by
+        dsimp only [runClocked]; rw [hs]
+      have hrd : runClocked M (k + 1) d =
+          ((runClocked M k d').1, (runClocked M k d').2 + 1) := by
+        dsimp only [runClocked]; rw [hsd]
+      rw [hrc, hrd]
+      obtain ⟨ih1, ih2⟩ := runClocked_congr M k hcd'
+      exact ⟨ih1, congrArg (· + 1) ih2⟩
+
+structure BlankCleanTM0 where
+  start : Nat
+  mach : Machine TmCell Nat
+  fuel : List Bool → Nat
+  halted : ∀ x : List Bool,
+    step mach (runClocked mach (fuel x) (initCfg start x)).1 = none
+  clean : ∀ x : List Bool,
+    let c := (runClocked mach (fuel x) (initCfg start x)).1
+    CfgEq c (initCfg c.q (decodeCfg c))
+
+def CleanTM0.toBlankClean (p : CleanTM0) : BlankCleanTM0 where
+  start := p.start
+  mach := p.mach
+  fuel := p.fuel
+  halted := p.halted
+  clean := fun x => by
+    dsimp only
+    rw [← p.clean x]
+    exact CfgEq.rfl_of _
+
+def blankCleanRun (p : BlankCleanTM0) (x : List Bool) : List Bool × Nat :=
+  let res := runClocked p.mach (p.fuel x) (initCfg p.start x)
+  (decodeCfg res.1, res.2)
+
+private theorem withQ_cfgEq {Γ Λ : Type} [Inhabited Γ] (q' : Λ) {c d : Cfg Γ Λ}
+    (h : CfgEq c d) :
+    CfgEq (withQ q' c) (withQ q' d) :=
+  ⟨rfl, h.2.1, h.2.2.1, h.2.2.2⟩
+
+private theorem cfg_with_q_cfgEq_init {q' q0 : Nat} {c : Cfg TmCell Nat} {w : List Bool}
+    (h : CfgEq c (initCfg q0 w)) :
+    CfgEq (withQ q' c) (initCfg q' w) := by
+  have h1 := withQ_cfgEq q' h
+  have h2 : withQ q' (initCfg q0 w) = initCfg q' w := by cases w <;> rfl
+  rw [h2] at h1
+  exact h1
+
+private theorem liftR_cfgEq {c d : Cfg TmCell Nat} (h : CfgEq c d) :
+    CfgEq (liftR c) (liftR d) :=
+  ⟨congrArg (fun q => 2 * q + 1) h.1, h.2.1, h.2.2.1, h.2.2.2⟩
+
+private theorem blankCleanTM0_handoff (q p : BlankCleanTM0) (x : List Bool) :
+    CfgEq (withQ q.start (runClocked p.mach (p.fuel x) (initCfg p.start x)).1)
+      (initCfg q.start (blankCleanRun p x).1) :=
+  cfg_with_q_cfgEq_init (p.clean x)
+
+private theorem seqBlankCleanTM0_run_eq (q p : BlankCleanTM0) (x : List Bool) :
+    let mid := withQ q.start (runClocked p.mach (p.fuel x) (initCfg p.start x)).1
+    let fuelQ := q.fuel (blankCleanRun p x).1
+    runClocked (seqMachine p.mach q.mach q.start) (p.fuel x + 1 + fuelQ)
+        (initCfg (2 * p.start) x) =
+      (liftR (runClocked q.mach fuelQ mid).1,
+        (runClocked p.mach (p.fuel x) (initCfg p.start x)).2 + 1 +
+          (runClocked q.mach fuelQ mid).2) := by
+  intro mid fuelQ
+  have hmid : CfgEq mid (initCfg q.start (blankCleanRun p x).1) :=
+    blankCleanTM0_handoff q p x
+  have hrc := runClocked_congr q.mach fuelQ hmid
+  have hhaltQ : step q.mach (runClocked q.mach fuelQ mid).1 = none :=
+    step_congr_none (CfgEq.symm_of hrc.1) (q.halted (blankCleanRun p x).1)
+  have hsteps := runClocked_steps_le q.mach fuelQ (initCfg q.start (blankCleanRun p x).1)
+  have hr1 := runClocked_steps_le p.mach (p.fuel x) (initCfg p.start x)
+  have hseq := runClocked_seqMachine_liftL p.mach q.mach q.start
+    (p.fuel x) (initCfg p.start x) (p.fuel x + 1 + fuelQ) fuelQ
+    (p.halted x) hhaltQ (by change _ + 1 + (runClocked q.mach fuelQ mid).2 ≤ _; rw [hrc.2]; omega)
+  rw [liftL_initCfg] at hseq
+  exact hseq
+
+private theorem clean_liftR_cfgEq {c : Cfg TmCell Nat}
+    (h : CfgEq c (initCfg c.q (decodeCfg c))) :
+    CfgEq (liftR c) (initCfg (liftR c).q (decodeCfg (liftR c))) := by
+  have hlr := liftR_cfgEq h
+  have hlri : liftR (initCfg c.q (decodeCfg c)) = initCfg (liftR c).q (decodeCfg (liftR c)) :=
+    liftR_initCfg c.q (decodeCfg c)
+  rw [hlri] at hlr
+  exact hlr
+
+def seqBlankCleanTM0 (q p : BlankCleanTM0) : BlankCleanTM0 where
+  start := 2 * p.start
+  mach := seqMachine p.mach q.mach q.start
+  fuel := fun x => p.fuel x + 1 + q.fuel (blankCleanRun p x).1
+  halted := fun x => by
+    change step (seqMachine p.mach q.mach q.start)
+      (runClocked (seqMachine p.mach q.mach q.start)
+        (p.fuel x + 1 + q.fuel (blankCleanRun p x).1)
+        (initCfg (2 * p.start) x)).1 = none
+    rw [seqBlankCleanTM0_run_eq q p x]
+    dsimp only
+    rw [step_seqMachine_liftR]
+    have hmid := blankCleanTM0_handoff q p x
+    have hrc := runClocked_congr q.mach (q.fuel (blankCleanRun p x).1) hmid
+    have hhalt := step_congr_none (CfgEq.symm_of hrc.1) (q.halted (blankCleanRun p x).1)
+    rw [hhalt]
+  clean := fun x => by
+    change let c := (runClocked (seqMachine p.mach q.mach q.start)
+        (p.fuel x + 1 + q.fuel (blankCleanRun p x).1)
+        (initCfg (2 * p.start) x)).1
+      CfgEq c (initCfg c.q (decodeCfg c))
+    rw [seqBlankCleanTM0_run_eq q p x]
+    dsimp only
+    apply clean_liftR_cfgEq
+    have hmid := blankCleanTM0_handoff q p x
+    have hrc := runClocked_congr q.mach (q.fuel (blankCleanRun p x).1) hmid
+    have hdec := decodeCfg_congr hrc.1
+    have hqclean := q.clean (blankCleanRun p x).1
+    dsimp only at hqclean
+    have hqeq :
+        (runClocked q.mach (q.fuel (blankCleanRun p x).1)
+          (withQ q.start (runClocked p.mach (p.fuel x) (initCfg p.start x)).1)).1.q =
+        (runClocked q.mach (q.fuel (blankCleanRun p x).1)
+          (initCfg q.start (blankCleanRun p x).1)).1.q := hrc.1.1
+    have hfin := CfgEq.trans_of hrc.1 hqclean
+    rw [← hqeq, ← hdec] at hfin
+    exact hfin
+
+theorem seqBlankCleanTM0_out (q p : BlankCleanTM0) (x : List Bool) :
+    (blankCleanRun (seqBlankCleanTM0 q p) x).1 =
+      (blankCleanRun q (blankCleanRun p x).1).1 := by
+  change decodeCfg (runClocked (seqMachine p.mach q.mach q.start)
+      (p.fuel x + 1 + q.fuel (blankCleanRun p x).1)
+      (initCfg (2 * p.start) x)).1 = (blankCleanRun q (blankCleanRun p x).1).1
+  rw [seqBlankCleanTM0_run_eq q p x]
+  dsimp only
+  have hdecR : ∀ c : Cfg TmCell Nat, decodeCfg (liftR c) = decodeCfg c := fun _ => rfl
+  rw [hdecR]
+  have hmid := blankCleanTM0_handoff q p x
+  exact decodeCfg_congr (runClocked_congr q.mach (q.fuel (blankCleanRun p x).1) hmid).1
+
+theorem seqBlankCleanTM0_steps (q p : BlankCleanTM0) (x : List Bool) :
+    (blankCleanRun (seqBlankCleanTM0 q p) x).2 =
+      (blankCleanRun p x).2 + 1 + (blankCleanRun q (blankCleanRun p x).1).2 := by
+  change (runClocked (seqMachine p.mach q.mach q.start)
+      (p.fuel x + 1 + q.fuel (blankCleanRun p x).1)
+      (initCfg (2 * p.start) x)).2 =
+    (blankCleanRun p x).2 + 1 + (blankCleanRun q (blankCleanRun p x).1).2
+  rw [seqBlankCleanTM0_run_eq q p x]
+  dsimp only
+  have hmid := blankCleanTM0_handoff q p x
+  have hsteps := (runClocked_congr q.mach (q.fuel (blankCleanRun p x).1) hmid).2
+  change _ + 1 + (runClocked q.mach (q.fuel (blankCleanRun p x).1)
+      (withQ q.start (runClocked p.mach (p.fuel x) (initCfg p.start x)).1)).2 = _
+  rw [hsteps]
+  rfl
+
+def blankCleanTm0CostModel : CostModel where
+  Prog := BlankCleanTM0
+  run := blankCleanRun
+  comp := seqBlankCleanTM0
+  κ := 1
+  comp_out := seqBlankCleanTM0_out
+  comp_cost := fun q p x => by
+    rw [seqBlankCleanTM0_steps q p x]
+    omega
+  size_law := fun p x => runClocked_size_law p.mach p.start (p.fuel x) x
+
+theorem blankCleanTm0_no_const_budget_decides_allTrue :
+    ¬ ∃ (p : blankCleanTm0CostModel.Prog) (C : Nat),
+      Decides blankCleanTm0CostModel p allTrue ∧
+        ∀ x : List Bool, blankCleanTm0CostModel.steps p x ≤ C := by
+  rintro ⟨p, C, hdec, hbound⟩
+  let x1 : List Bool := List.replicate (C + 2) true
+  let x2 : List Bool := List.replicate (C + 2) true ++ [false]
+  have hx1_true : allTrue x1 := allTrue_replicate (C + 2)
+  have hx2_false : ¬ allTrue x2 := not_allTrue_append_false (List.replicate (C + 2) true)
+  have hout1 : blankCleanTm0CostModel.out p x1 = [true] := (hdec x1).mp hx1_true
+  have hout2_ne : blankCleanTm0CostModel.out p x2 ≠ [true] := fun h => hx2_false ((hdec x2).mpr h)
+  let c1 := initCfg p.start x1
+  let c2 := initCfg p.start x2
+  have hx1_eq : x1 = true :: List.replicate (C + 1) true := rfl
+  have hx2_eq : x2 = true :: (List.replicate (C + 1) true ++ [false]) := rfl
+  have hag_init : CfgPrefixAgree (C + 1) c1 c2 := by
+    dsimp only [c1, c2]
+    rw [hx1_eq, hx2_eq]
+    refine ⟨rfl, rfl, rfl, ?_⟩
+    dsimp only [initCfg]
+    rw [encodeRight_append]
+    have hlen : (encodeRight (List.replicate (C + 1) true)).length = C + 1 := by
+      rw [encodeRight_length, List.length_replicate]
+    have ht1 : (encodeRight (List.replicate (C + 1) true)).take (C + 1) =
+        encodeRight (List.replicate (C + 1) true) := by
+      have ht := @List.take_length TmCell (encodeRight (List.replicate (C + 1) true))
+      rw [hlen] at ht
+      exact ht
+    have ht2 : (encodeRight (List.replicate (C + 1) true) ++ encodeRight [false]).take (C + 1) =
+        encodeRight (List.replicate (C + 1) true) := by
+      have ht := list_take_append_left (encodeRight (List.replicate (C + 1) true)) (encodeRight [false])
+      rw [hlen] at ht
+      exact ht
+    exact ht1.trans ht2.symm
+  let fin1 := (runClocked p.mach (p.fuel x1) c1).1
+  let fin2 := (runClocked p.mach (p.fuel x2) c2).1
+  have hag_fin : CfgPrefixAgree 1 fin1 fin2 :=
+    runClocked_prefix_agree p.mach C 1 (p.fuel x1) (p.fuel x2) c1 c2
+      hag_init (p.halted x1) (p.halted x2) (hbound x1)
+  have hhd : fin1.head = fin2.head := hag_fin.2.1
+  have hrgt : fin1.right.take 1 = fin2.right.take 1 := hag_fin.2.2.2
+  have hclean1 : CfgEq fin1 (initCfg fin1.q [true]) := by
+    have hc1 := p.clean x1
+    change CfgEq fin1 (initCfg fin1.q (decodeCfg fin1)) at hc1
+    have hdec1 : decodeCfg fin1 = [true] := hout1
+    rw [hdec1] at hc1
+    exact hc1
+  have hhd1 : fin1.head = some true := hclean1.2.1
+  have hbr1 : BlankEq fin1.right [] := hclean1.2.2.2
+  have hhdR1 : fin1.right.headD (default : TmCell) = none := by
+    have hdt := hbr1.headD_tail.1
+    exact hdt
+  have hhd2 : fin2.head = some true := by rw [← hhd]; exact hhd1
+  have hread2 : readBits fin2.right = [] := by
+    cases hr2eq : fin2.right with
+    | nil => rfl
+    | cons c2 rest2 =>
+      rw [hr2eq] at hrgt
+      dsimp only [List.take] at hrgt
+      cases hr1eq : fin1.right with
+      | nil =>
+        rw [hr1eq] at hrgt
+        dsimp only [List.take] at hrgt
+        cases hrgt
+      | cons c1 rest1 =>
+        rw [hr1eq] at hrgt hhdR1
+        dsimp only [List.take] at hrgt
+        have hc1none : c1 = none := hhdR1
+        rw [hc1none] at hrgt
+        injection hrgt with hc2
+        rw [← hc2]
+        rfl
+  have hdec2 : decodeCfg fin2 = [true] := by
+    dsimp only [decodeCfg]
+    rw [hhd2, hread2]
+  exact hout2_ne hdec2
+
+def allTrueMach : Machine TmCell Nat := fun q hd =>
+  match q, hd with
+  | 0, none => some (9, .write (some true))
+  | 0, some true => some (1, .write none)
+  | 0, some false => some (3, .write none)
+  | 1, _ => some (2, .moveRight)
+  | 2, some true => some (1, .write (some true))
+  | 2, some false => some (3, .write (some true))
+  | 2, none => some (5, .moveLeft)
+  | 3, _ => some (4, .moveRight)
+  | 4, some _ => some (3, .write (some true))
+  | 4, none => some (6, .moveLeft)
+  | 5, some _ => some (7, .write none)
+  | 5, none => some (9, .write (some true))
+  | 7, _ => some (5, .moveLeft)
+  | 6, some _ => some (8, .write none)
+  | 6, none => some (9, .write (some false))
+  | 8, _ => some (6, .moveLeft)
+  | _, _ => none
+
+private def crumbHead : Nat → TmCell
+  | 0 => none
+  | _ + 1 => some true
+
+private def crumbLeft : Nat → List TmCell
+  | 0 => []
+  | k + 1 => List.replicate k (some true) ++ [none]
+
+private theorem crumbHead_cons_crumbLeft (k : Nat) :
+    crumbHead k :: crumbLeft k = crumbLeft (k + 1) := by
+  cases k <;> rfl
+
+private def scanSt (acc : Bool) : Nat :=
+  if acc then 1 else 3
+
+private def rewSt (acc : Bool) : Nat :=
+  if acc then 5 else 6
+
+private theorem allTrueMach_rewind :
+    ∀ (k r : Nat) (acc : Bool) (fuel : Nat), 2 * k + 1 ≤ fuel →
+      runClocked allTrueMach fuel
+        { q := rewSt acc, head := crumbHead k, left := crumbLeft k,
+          right := List.replicate r none } =
+        ({ q := 9, head := some acc, left := [], right := List.replicate (r + k) none },
+          2 * k + 1)
+  | 0, r, acc, fuel, hfuel => by
+    cases fuel with
+    | zero => exfalso; omega
+    | succ fuel' =>
+      cases acc with
+      | false =>
+        have hs1 : step allTrueMach
+            { q := rewSt false, head := crumbHead 0, left := crumbLeft 0,
+              right := List.replicate r none } =
+            some
+              { q := 9, head := some false, left := [],
+                right := List.replicate r none } := rfl
+        have hhalt : step allTrueMach
+            { q := 9, head := some false, left := [],
+              right := List.replicate r none } = none := rfl
+        dsimp only [runClocked]
+        rw [hs1]
+        dsimp only
+        have hr0 : runClocked allTrueMach fuel'
+            { q := 9, head := some false, left := [], right := List.replicate r none } =
+            ({ q := 9, head := some false, left := [], right := List.replicate r none }, 0) := by
+          cases fuel' with
+          | zero => rfl
+          | succ _ => dsimp only [runClocked]; rw [hhalt]
+        rw [hr0]
+        rfl
+      | true =>
+        have hs1 : step allTrueMach
+            { q := rewSt true, head := crumbHead 0, left := crumbLeft 0,
+              right := List.replicate r none } =
+            some
+              { q := 9, head := some true, left := [],
+                right := List.replicate r none } := rfl
+        have hhalt : step allTrueMach
+            { q := 9, head := some true, left := [],
+              right := List.replicate r none } = none := rfl
+        dsimp only [runClocked]
+        rw [hs1]
+        dsimp only
+        have hr0 : runClocked allTrueMach fuel'
+            { q := 9, head := some true, left := [], right := List.replicate r none } =
+            ({ q := 9, head := some true, left := [], right := List.replicate r none }, 0) := by
+          cases fuel' with
+          | zero => rfl
+          | succ _ => dsimp only [runClocked]; rw [hhalt]
+        rw [hr0]
+        rfl
+  | k + 1, r, acc, fuel, hfuel => by
+    rcases fuel with _ | _ | fuel'
+    · exfalso; omega
+    · exfalso; omega
+    · have hlcons : crumbLeft (k + 1) = crumbHead k :: crumbLeft k :=
+        (crumbHead_cons_crumbLeft k).symm
+      have hrsucc : (none : TmCell) :: List.replicate r none = List.replicate (r + 1) none :=
+        (List.replicate_succ).symm
+      cases acc with
+      | false =>
+        have hs1 : step allTrueMach
+            (Cfg.mk (rewSt false) (crumbHead (k + 1)) (crumbLeft (k + 1))
+              (List.replicate r none)) =
+            some
+              (Cfg.mk 8 none (crumbLeft (k + 1))
+                (List.replicate r none)) := rfl
+        have hs2 : step allTrueMach
+            (Cfg.mk 8 none (crumbLeft (k + 1))
+              (List.replicate r none)) =
+            some
+              (Cfg.mk (rewSt false) (crumbHead k) (crumbLeft k)
+                (List.replicate (r + 1) none)) := by
+          dsimp only [step, allTrueMach, rewSt]
+          rw [hlcons]
+          change some (Cfg.mk (rewSt false) (crumbHead k) (crumbLeft k)
+              ((none : TmCell) :: List.replicate r none)) =
+            some (Cfg.mk (rewSt false) (crumbHead k) (crumbLeft k)
+              (List.replicate (r + 1) none))
+          rw [hrsucc]
+        dsimp only [runClocked]
+        rw [hs1]
+        dsimp only [runClocked]
+        rw [hs2]
+        dsimp only
+        have ih := allTrueMach_rewind k (r + 1) false fuel' (by omega)
+        rw [ih]
+        dsimp only
+        have hfst : Cfg.mk 9 (some false) ([] : List TmCell)
+            (List.replicate (r + 1 + k) none) =
+            Cfg.mk 9 (some false) ([] : List TmCell)
+              (List.replicate (r + (k + 1)) none) :=
+          congrArg
+            (fun m => Cfg.mk 9 (some false) ([] : List TmCell) (List.replicate m none))
+            (by omega)
+        exact Prod.ext hfst (by omega)
+      | true =>
+        have hs1 : step allTrueMach
+            (Cfg.mk (rewSt true) (crumbHead (k + 1)) (crumbLeft (k + 1))
+              (List.replicate r none)) =
+            some
+              (Cfg.mk 7 none (crumbLeft (k + 1))
+                (List.replicate r none)) := rfl
+        have hs2 : step allTrueMach
+            (Cfg.mk 7 none (crumbLeft (k + 1))
+              (List.replicate r none)) =
+            some
+              (Cfg.mk (rewSt true) (crumbHead k) (crumbLeft k)
+                (List.replicate (r + 1) none)) := by
+          dsimp only [step, allTrueMach, rewSt]
+          rw [hlcons]
+          change some (Cfg.mk (rewSt true) (crumbHead k) (crumbLeft k)
+              ((none : TmCell) :: List.replicate r none)) =
+            some (Cfg.mk (rewSt true) (crumbHead k) (crumbLeft k)
+              (List.replicate (r + 1) none))
+          rw [hrsucc]
+        dsimp only [runClocked]
+        rw [hs1]
+        dsimp only [runClocked]
+        rw [hs2]
+        dsimp only
+        have ih := allTrueMach_rewind k (r + 1) true fuel' (by omega)
+        rw [ih]
+        dsimp only
+        have hfst : Cfg.mk 9 (some true) ([] : List TmCell)
+            (List.replicate (r + 1 + k) none) =
+            Cfg.mk 9 (some true) ([] : List TmCell)
+              (List.replicate (r + (k + 1)) none) :=
+          congrArg
+            (fun m => Cfg.mk 9 (some true) ([] : List TmCell) (List.replicate m none))
+            (by omega)
+        exact Prod.ext hfst (by omega)
+
+private theorem allTrueMach_scan :
+    ∀ (bs : List Bool) (acc : Bool) (k fuel : Nat),
+      2 * bs.length + 2 + (2 * (k + bs.length) + 1) ≤ fuel →
+      runClocked allTrueMach fuel
+        { q := scanSt acc, head := crumbHead k, left := crumbLeft k,
+          right := encodeRight bs } =
+        ({ q := 9, head := some (acc && allTrueBool bs), left := [],
+            right := List.replicate (1 + (k + bs.length)) none },
+          2 * bs.length + 2 + (2 * (k + bs.length) + 1))
+  | [], acc, k, fuel, hfuel => by
+    rcases fuel with _ | _ | fuel'
+    · exfalso; omega
+    · exfalso; omega
+    · have hlcons : crumbHead k :: crumbLeft k = crumbLeft (k + 1) :=
+        crumbHead_cons_crumbLeft k
+      have hlcons2 : crumbLeft (k + 1) = crumbHead k :: crumbLeft k := hlcons.symm
+      cases acc with
+      | false =>
+        have hs1 : step allTrueMach
+            { q := scanSt false, head := crumbHead k, left := crumbLeft k,
+              right := encodeRight [] } =
+            some { q := 4, head := none, left := crumbLeft (k + 1), right := [] } := by
+          dsimp only [step, allTrueMach, scanSt, encodeRight]
+          rw [hlcons]
+          rfl
+        have hs2 : step allTrueMach
+            { q := 4, head := none, left := crumbLeft (k + 1), right := [] } =
+            some
+              { q := rewSt false, head := crumbHead k, left := crumbLeft k,
+                right := List.replicate 1 none } := by
+          dsimp only [step, allTrueMach, rewSt]
+          rw [hlcons2]
+          rfl
+        dsimp only [runClocked]
+        rw [hs1]
+        dsimp only [runClocked]
+        rw [hs2]
+        dsimp only
+        have hrew := allTrueMach_rewind k 1 false fuel' (by dsimp only [List.length_nil] at hfuel; omega)
+        rw [hrew]
+        dsimp only [allTrueBool, Bool.and_true, List.length_nil, Nat.add_zero]
+        exact Prod.ext rfl (by omega)
+      | true =>
+        have hs1 : step allTrueMach
+            { q := scanSt true, head := crumbHead k, left := crumbLeft k,
+              right := encodeRight [] } =
+            some { q := 2, head := none, left := crumbLeft (k + 1), right := [] } := by
+          dsimp only [step, allTrueMach, scanSt, encodeRight]
+          rw [hlcons]
+          rfl
+        have hs2 : step allTrueMach
+            { q := 2, head := none, left := crumbLeft (k + 1), right := [] } =
+            some
+              { q := rewSt true, head := crumbHead k, left := crumbLeft k,
+                right := List.replicate 1 none } := by
+          dsimp only [step, allTrueMach, rewSt]
+          rw [hlcons2]
+          rfl
+        dsimp only [runClocked]
+        rw [hs1]
+        dsimp only [runClocked]
+        rw [hs2]
+        dsimp only
+        have hrew := allTrueMach_rewind k 1 true fuel' (by dsimp only [List.length_nil] at hfuel; omega)
+        rw [hrew]
+        dsimp only [allTrueBool, Bool.and_true, List.length_nil, Nat.add_zero]
+        exact Prod.ext rfl (by omega)
+  | b :: rest, acc, k, fuel, hfuel => by
+    rcases fuel with _ | _ | fuel'
+    · exfalso; dsimp only [List.length_cons] at hfuel; omega
+    · exfalso; dsimp only [List.length_cons] at hfuel; omega
+    · have hlcons : crumbHead k :: crumbLeft k = crumbLeft (k + 1) :=
+        crumbHead_cons_crumbLeft k
+      have hs_step12 : ∃ mid,
+          step allTrueMach
+            { q := scanSt acc, head := crumbHead k, left := crumbLeft k,
+              right := encodeRight (b :: rest) } = some mid ∧
+          step allTrueMach mid =
+            some
+              { q := scanSt (acc && b), head := crumbHead (k + 1), left := crumbLeft (k + 1),
+                right := encodeRight rest } := by
+        cases acc <;> cases b
+        · refine ⟨({ q := 4, head := some false, left := crumbLeft (k + 1),
+                      right := encodeRight rest } : Cfg TmCell Nat), ?_, rfl⟩
+          dsimp only [step, allTrueMach, scanSt, encodeRight]
+          rw [hlcons]
+          rfl
+        · refine ⟨({ q := 4, head := some true, left := crumbLeft (k + 1),
+                      right := encodeRight rest } : Cfg TmCell Nat), ?_, rfl⟩
+          dsimp only [step, allTrueMach, scanSt, encodeRight]
+          rw [hlcons]
+          rfl
+        · refine ⟨({ q := 2, head := some false, left := crumbLeft (k + 1),
+                      right := encodeRight rest } : Cfg TmCell Nat), ?_, rfl⟩
+          dsimp only [step, allTrueMach, scanSt, encodeRight]
+          rw [hlcons]
+          rfl
+        · refine ⟨({ q := 2, head := some true, left := crumbLeft (k + 1),
+                      right := encodeRight rest } : Cfg TmCell Nat), ?_, rfl⟩
+          dsimp only [step, allTrueMach, scanSt, encodeRight]
+          rw [hlcons]
+          rfl
+      obtain ⟨mid, hs1, hs2⟩ := hs_step12
+      dsimp only [runClocked]
+      rw [hs1]
+      dsimp only [runClocked]
+      rw [hs2]
+      dsimp only
+      have ih := allTrueMach_scan rest (acc && b) (k + 1) fuel'
+        (by dsimp only [List.length_cons] at hfuel; omega)
+      rw [ih]
+      dsimp only [allTrueBool, List.length_cons]
+      have hbool : ((acc && b) && allTrueBool rest) = (acc && (b && allTrueBool rest)) :=
+        Bool.and_assoc acc b (allTrueBool rest)
+      rw [hbool]
+      have hfst : Cfg.mk 9 (some (acc && (b && allTrueBool rest))) ([] : List TmCell)
+          (List.replicate (1 + (k + 1 + rest.length)) none) =
+          Cfg.mk 9 (some (acc && (b && allTrueBool rest))) ([] : List TmCell)
+            (List.replicate (1 + (k + (rest.length + 1))) none) :=
+        congrArg
+          (fun m => Cfg.mk 9 (some (acc && (b && allTrueBool rest))) ([] : List TmCell)
+            (List.replicate m none))
+          (by omega)
+      exact Prod.ext hfst (by omega)
+
+private theorem allTrueMach_run_nil :
+    runClocked allTrueMach (4 * ([] : List Bool).length + 1) (initCfg 0 []) =
+      ({ q := 9, head := some true, left := [], right := [] }, 1) := rfl
+
+private theorem allTrueMach_run_cons (b : Bool) (bs : List Bool) :
+    runClocked allTrueMach (4 * (b :: bs).length + 1) (initCfg 0 (b :: bs)) =
+      ({ q := 9, head := some (b && allTrueBool bs), left := [],
+          right := List.replicate (1 + bs.length) none },
+        4 * (b :: bs).length) := by
+  have hs1 : step allTrueMach (initCfg 0 (b :: bs)) =
+      some { q := scanSt b, head := crumbHead 0, left := crumbLeft 0, right := encodeRight bs } := by
+    cases b <;> rfl
+  dsimp only [runClocked]
+  rw [hs1]
+  dsimp only
+  have hscan := allTrueMach_scan bs b 0 (4 * (b :: bs).length)
+    (by dsimp only [List.length_cons]; omega)
+  rw [hscan]
+  dsimp only [List.length_cons]
+  have hfst : Cfg.mk 9 (some (b && allTrueBool bs)) ([] : List TmCell)
+      (List.replicate (1 + (0 + bs.length)) none) =
+      Cfg.mk 9 (some (b && allTrueBool bs)) ([] : List TmCell)
+        (List.replicate (1 + bs.length) none) :=
+    congrArg
+      (fun m => Cfg.mk 9 (some (b && allTrueBool bs)) ([] : List TmCell)
+        (List.replicate m none))
+      (by omega)
+  exact Prod.ext hfst (by omega)
+
+private theorem blankEq_replicate_none_nil (m : Nat) :
+    BlankEq (List.replicate m (none : TmCell)) [] :=
+  (blankEq_pad ([] : List TmCell) m).symm_of
+
+private theorem decodeCfg_replicate_none (q : Nat) (res : Bool) (m : Nat) :
+    decodeCfg { q := q, head := some res, left := [], right := List.replicate m (none : TmCell) } =
+      [res] := by
+  dsimp only [decodeCfg]
+  congr 1
+  cases m with
+  | zero => rfl
+  | succ _ => rfl
+
+def allTrueBlankCleanTM0 : BlankCleanTM0 where
+  start := 0
+  mach := allTrueMach
+  fuel := fun x => 4 * x.length + 1
+  halted := fun x => by
+    cases x with
+    | nil => rfl
+    | cons b bs =>
+      rw [allTrueMach_run_cons]
+      rfl
+  clean := fun x => by
+    cases x with
+    | nil =>
+      rw [allTrueMach_run_nil]
+      exact CfgEq.rfl_of _
+    | cons b bs =>
+      rw [allTrueMach_run_cons]
+      dsimp only
+      rw [decodeCfg_replicate_none]
+      exact ⟨rfl, rfl, BlankEq.rfl_of _, blankEq_replicate_none_nil (1 + bs.length)⟩
+
+theorem allTrueBlankCleanTM0_steps_nil :
+    blankCleanTm0CostModel.steps allTrueBlankCleanTM0 [] = 1 := rfl
+
+theorem allTrueBlankCleanTM0_steps (b : Bool) (bs : List Bool) :
+    blankCleanTm0CostModel.steps allTrueBlankCleanTM0 (b :: bs) = 4 * (b :: bs).length := by
+  change (runClocked allTrueMach (4 * (b :: bs).length + 1) (initCfg 0 (b :: bs))).2 =
+    4 * (b :: bs).length
+  rw [allTrueMach_run_cons]
+
+theorem allTrue_inP_blankCleanTm0 : InP blankCleanTm0CostModel allTrue := by
+  refine ⟨allTrueBlankCleanTM0, ⟨4, 1, fun w => ?_⟩, fun w => ?_⟩
+  · cases w with
+    | nil =>
+      rw [allTrueBlankCleanTM0_steps_nil]
+      decide
+    | cons b bs =>
+      rw [allTrueBlankCleanTM0_steps b bs, Nat.pow_one]
+      omega
+  · show allTrue w ↔ (blankCleanRun allTrueBlankCleanTM0 w).1 = [true]
+    rw [← allTrueBool_eq_true_iff w]
+    cases w with
+    | nil =>
+      exact ⟨fun _ => rfl, fun _ => rfl⟩
+    | cons b bs =>
+      change (b && allTrueBool bs) = true ↔
+        decodeCfg (runClocked allTrueMach (4 * (b :: bs).length + 1)
+          (initCfg 0 (b :: bs))).1 = [true]
+      rw [allTrueMach_run_cons, decodeCfg_replicate_none]
+      constructor
+      · intro h; rw [h]
+      · intro h; exact (List.cons.inj h).1
+
+/-- Polynomial-time simulation between two declared cost models with input-reading allowance. -/
+structure PolySimulation (M1 M2 : CostModel) where
+  compile : M1.Prog → M2.Prog
+  compile_out : ∀ (p : M1.Prog) (x : List Bool), M2.out (compile p) x = M1.out p x
+  overhead_c : Nat
+  overhead_k : Nat
+  compile_steps : ∀ (p : M1.Prog) (x : List Bool),
+    M2.steps (compile p) x ≤ overhead_c * (M1.steps p x + x.length + 1) ^ overhead_k
+
+def PolySimulation.refl (M : CostModel) : PolySimulation M M where
+  compile := id
+  compile_out := fun _ _ => rfl
+  overhead_c := 1
+  overhead_k := 1
+  compile_steps := fun p x => by
+    rw [Nat.pow_one, Nat.one_mul]
+    dsimp only [id]
+    omega
+
+def PolySimulation.trans {M1 M2 M3 : CostModel}
+    (s12 : PolySimulation M1 M2) (s23 : PolySimulation M2 M3) : PolySimulation M1 M3 where
+  compile := fun p => s23.compile (s12.compile p)
+  compile_out := fun p x => (s23.compile_out (s12.compile p) x).trans (s12.compile_out p x)
+  overhead_c := s23.overhead_c * (s12.overhead_c + 1) ^ s23.overhead_k
+  overhead_k := (s12.overhead_k + 1) * s23.overhead_k
+  compile_steps := fun p x => by
+    let a := M1.steps p x + x.length + 1
+    have hapos : 1 ≤ a := by omega
+    have h1 : M2.steps (s12.compile p) x ≤ s12.overhead_c * a ^ s12.overhead_k :=
+      s12.compile_steps p x
+    have hpow1 : a ^ s12.overhead_k ≤ a ^ (s12.overhead_k + 1) :=
+      Nat.pow_le_pow_right hapos (Nat.le_succ s12.overhead_k)
+    have hxlen : x.length + 1 ≤ a ^ (s12.overhead_k + 1) := by
+      have ha1 : x.length + 1 ≤ a ^ 1 := by rw [Nat.pow_one]; omega
+      exact Nat.le_trans ha1 (Nat.pow_le_pow_right hapos (by omega))
+    have hmid : M2.steps (s12.compile p) x + x.length + 1 ≤
+        (s12.overhead_c + 1) * a ^ (s12.overhead_k + 1) := by
+      have hmul : s12.overhead_c * a ^ s12.overhead_k ≤ s12.overhead_c * a ^ (s12.overhead_k + 1) :=
+        Nat.mul_le_mul_left s12.overhead_c hpow1
+      have hadd : (s12.overhead_c + 1) * a ^ (s12.overhead_k + 1) =
+          s12.overhead_c * a ^ (s12.overhead_k + 1) + a ^ (s12.overhead_k + 1) :=
+        Nat.succ_mul s12.overhead_c _
+      omega
+    calc M3.steps (s23.compile (s12.compile p)) x
+        ≤ s23.overhead_c * (M2.steps (s12.compile p) x + x.length + 1) ^ s23.overhead_k :=
+          s23.compile_steps (s12.compile p) x
+      _ ≤ s23.overhead_c * ((s12.overhead_c + 1) * a ^ (s12.overhead_k + 1)) ^ s23.overhead_k :=
+          Nat.mul_le_mul_left s23.overhead_c (Nat.pow_le_pow_left hmid s23.overhead_k)
+      _ = s23.overhead_c * (s12.overhead_c + 1) ^ s23.overhead_k *
+            a ^ ((s12.overhead_k + 1) * s23.overhead_k) := by
+          rw [Nat.mul_pow, Nat.pow_mul, Nat.mul_assoc]
+
+theorem polyProg_of_polySimulation {M1 M2 : CostModel} (sim : PolySimulation M1 M2)
+    {p : M1.Prog} (hp : PolyProg M1 p) : PolyProg M2 (sim.compile p) := by
+  obtain ⟨cp, kp, hbp⟩ := hp
+  have hG : PolyBounded (fun n => cp * (n + 1) ^ kp + n) :=
+    polyBounded_add (polyBounded_powBound cp kp) polyBounded_id
+  obtain ⟨c', k', hF⟩ := polyBounded_comp
+    (f := fun m => sim.overhead_c * (m + 1) ^ sim.overhead_k)
+    (polyBounded_powBound sim.overhead_c sim.overhead_k) hG
+  refine ⟨c', k', fun w => Nat.le_trans (sim.compile_steps p w) (Nat.le_trans ?_ (hF w.length))⟩
+  apply Nat.mul_le_mul_left
+  apply Nat.pow_le_pow_left
+  have hw := hbp w
+  omega
+
+theorem inP_of_polySimulation {M1 M2 : CostModel} (sim : PolySimulation M1 M2)
+    {L : List Bool → Prop} (hL : InP M1 L) : InP M2 L := by
+  obtain ⟨p, hp, hdec⟩ := hL
+  refine ⟨sim.compile p, polyProg_of_polySimulation sim hp, fun w => ?_⟩
+  rw [hdec w, sim.compile_out p w]
+
+theorem np_of_polySimulation {M1 M2 : CostModel} (sim : PolySimulation M1 M2)
+    {pair : List Bool → List Bool → List Bool}
+    {L : List Bool → Prop} (hL : NP M1 pair L) : NP M2 pair L := by
+  obtain ⟨c, k, V, hV, hx⟩ := hL
+  exact ⟨c, k, V, inP_of_polySimulation sim hV, hx⟩
+
+def cleanToBlankPolySimulation : PolySimulation cleanTm0CostModel blankCleanTm0CostModel where
+  compile := CleanTM0.toBlankClean
+  compile_out := fun _ _ => rfl
+  overhead_c := 1
+  overhead_k := 1
+  compile_steps := fun p x => by
+    rw [Nat.pow_one, Nat.one_mul]
+    change cleanTm0CostModel.steps p x ≤ cleanTm0CostModel.steps p x + x.length + 1
+    omega
+
+theorem no_polySimulation_blankClean_to_clean :
+    ¬ Nonempty (PolySimulation blankCleanTm0CostModel cleanTm0CostModel) := by
+  rintro ⟨sim⟩
+  obtain ⟨p, _, hdec⟩ := inP_of_polySimulation sim allTrue_inP_blankCleanTm0
+  exact cleanTM0_cannot_decide_allTrue ⟨p, hdec⟩
+
+/-- Simulation with overhead bounded in source steps alone. The overhead budget has no input-length term. -/
+structure StepOnlySimulation (M1 M2 : CostModel) where
+  compile : M1.Prog → M2.Prog
+  compile_out : ∀ (p : M1.Prog) (x : List Bool), M2.out (compile p) x = M1.out p x
+  overhead_c : Nat
+  overhead_k : Nat
+  compile_steps : ∀ (p : M1.Prog) (x : List Bool),
+    M2.steps (compile p) x ≤ overhead_c * (M1.steps p x + 1) ^ overhead_k
+
+theorem no_stepOnlySimulation_fnModel_to_blankCleanTm0 :
+    ¬ Nonempty (StepOnlySimulation fnModel blankCleanTm0CostModel) := by
+  rintro ⟨sim⟩
+  obtain ⟨e, hdec, hsteps⟩ := fnModel_allTrue_const_budget
+  apply blankCleanTm0_no_const_budget_decides_allTrue
+  refine ⟨sim.compile e, sim.overhead_c * 2 ^ sim.overhead_k, fun w => ?_, fun w => ?_⟩
+  · rw [hdec w, sim.compile_out e w]
+  · have hs := sim.compile_steps e w
+    rw [hsteps w] at hs
+    exact hs
+
+end BlankCleanTM0Simulation
+
+/-! ### Part 11: Batched Dynamic Behavioral Quotient Perturbations (`HYP-B1`) -/
+
+section BatchedDynamicBehavioralQuotient
+
+open WitnessedDifference.BehavioralQuotient
+
+theorem batchedWithinClass_run_observe_eq {State Context Readout : Type _}
+    (action action' : Context → State → State) (observe : State → Readout)
+    (hsim : ∀ (c : Context) (s : State),
+      BehavioralEq action observe (action' c s) (action c s)) :
+    ∀ (w : List Context) (s : State),
+      observe (run action' w s) = observe (run action w s) := by
+  intro w
+  induction w with
+  | nil =>
+    intro s
+    rfl
+  | cons c rest ih =>
+    intro s
+    change observe (run action' rest (action' c s)) = observe (run action rest (action c s))
+    exact (ih (action' c s)).trans (hsim c s rest)
+
+theorem batchedWithinClass_behavioralEq_iff {State Context Readout : Type _}
+    (action action' : Context → State → State) (observe : State → Readout)
+    (hsim : ∀ (c : Context) (s : State),
+      BehavioralEq action observe (action' c s) (action c s))
+    (x y : State) :
+    BehavioralEq action' observe x y ↔ BehavioralEq action observe x y := by
+  constructor
+  · intro h w
+    have hx := batchedWithinClass_run_observe_eq action action' observe hsim w x
+    have hy := batchedWithinClass_run_observe_eq action action' observe hsim w y
+    exact hx.symm.trans ((h w).trans hy)
+  · intro h w
+    have hx := batchedWithinClass_run_observe_eq action action' observe hsim w x
+    have hy := batchedWithinClass_run_observe_eq action action' observe hsim w y
+    exact hx.trans ((h w).trans hy.symm)
+
+def ReachesEdited {State Context : Type _}
+    (action : Context → State → State) (Edited : State → Prop) (x : State) : Prop :=
+  ∃ u : State, Edited u ∧ ReachesState action x u
+
+theorem batchedOutsideCone_run_eq {State Context : Type _}
+    (action action' : Context → State → State)
+    (Edited : State → Prop)
+    (hagree : ∀ (c : Context) (s : State), ¬ Edited s → action' c s = action c s) :
+    ∀ (w : List Context) (s : State), ¬ ReachesEdited action Edited s →
+      run action' w s = run action w s := by
+  intro w
+  induction w with
+  | nil =>
+    intro s _
+    rfl
+  | cons c rest ih =>
+    intro s hno
+    have hnotEd : ¬ Edited s := fun hed => hno ⟨s, hed, ⟨[], rfl⟩⟩
+    have hnoNext : ¬ ReachesEdited action Edited (action c s) := by
+      rintro ⟨u, hed, v, hv⟩
+      exact hno ⟨u, hed, ⟨c :: v, hv⟩⟩
+    change run action' rest (action' c s) = run action rest (action c s)
+    rw [hagree c s hnotEd]
+    exact ih (action c s) hnoNext
+
+theorem batchedOutsideCone_behavioralEq_iff {State Context Readout : Type _}
+    (action action' : Context → State → State) (observe : State → Readout)
+    (Edited : State → Prop)
+    (hagree : ∀ (c : Context) (s : State), ¬ Edited s → action' c s = action c s)
+    (x y : State)
+    (hx : ¬ ReachesEdited action Edited x) (hy : ¬ ReachesEdited action Edited y) :
+    BehavioralEq action' observe x y ↔ BehavioralEq action observe x y := by
+  constructor
+  · intro h w
+    have hrx := batchedOutsideCone_run_eq action action' Edited hagree w x hx
+    have hry := batchedOutsideCone_run_eq action action' Edited hagree w y hy
+    have hxy := h w
+    rw [hrx, hry] at hxy
+    exact hxy
+  · intro h w
+    have hrx := batchedOutsideCone_run_eq action action' Edited hagree w x hx
+    have hry := batchedOutsideCone_run_eq action action' Edited hagree w y hy
+    rw [hrx, hry]
+    exact h w
+
+end BatchedDynamicBehavioralQuotient
+
 end OmegaCodex.WitnessedPackageComposition
 
 #print axioms OmegaCodex.WitnessedPackageComposition.WitnessedPackage.same
@@ -1790,3 +2775,23 @@ end OmegaCodex.WitnessedPackageComposition
 #print axioms OmegaCodex.WitnessedPackageComposition.seqCleanTM0_steps
 #print axioms OmegaCodex.WitnessedPackageComposition.fnModel_allTrue_const_budget
 #print axioms OmegaCodex.WitnessedPackageComposition.tm0_no_const_budget_decides_allTrue
+#print axioms OmegaCodex.WitnessedPackageComposition.step_tapeCells_mono
+#print axioms OmegaCodex.WitnessedPackageComposition.runClocked_tapeCells_mono
+#print axioms OmegaCodex.WitnessedPackageComposition.cleanTM0_cannot_decide_allTrue
+#print axioms OmegaCodex.WitnessedPackageComposition.decodeCfg_congr
+#print axioms OmegaCodex.WitnessedPackageComposition.runClocked_congr
+#print axioms OmegaCodex.WitnessedPackageComposition.seqBlankCleanTM0_out
+#print axioms OmegaCodex.WitnessedPackageComposition.seqBlankCleanTM0_steps
+#print axioms OmegaCodex.WitnessedPackageComposition.blankCleanTm0_no_const_budget_decides_allTrue
+#print axioms OmegaCodex.WitnessedPackageComposition.allTrueBlankCleanTM0_steps_nil
+#print axioms OmegaCodex.WitnessedPackageComposition.allTrueBlankCleanTM0_steps
+#print axioms OmegaCodex.WitnessedPackageComposition.allTrue_inP_blankCleanTm0
+#print axioms OmegaCodex.WitnessedPackageComposition.polyProg_of_polySimulation
+#print axioms OmegaCodex.WitnessedPackageComposition.inP_of_polySimulation
+#print axioms OmegaCodex.WitnessedPackageComposition.np_of_polySimulation
+#print axioms OmegaCodex.WitnessedPackageComposition.no_polySimulation_blankClean_to_clean
+#print axioms OmegaCodex.WitnessedPackageComposition.no_stepOnlySimulation_fnModel_to_blankCleanTm0
+#print axioms OmegaCodex.WitnessedPackageComposition.batchedWithinClass_run_observe_eq
+#print axioms OmegaCodex.WitnessedPackageComposition.batchedWithinClass_behavioralEq_iff
+#print axioms OmegaCodex.WitnessedPackageComposition.batchedOutsideCone_run_eq
+#print axioms OmegaCodex.WitnessedPackageComposition.batchedOutsideCone_behavioralEq_iff

@@ -1,11 +1,14 @@
-//! Clocked `TM0` / `CleanTM0` cost-model semantics and `allTrue` prefix-locality separation (`HYP-N1-M0` / Partial `OWE-54` Part (a)).
+//! Clocked `TM0` / `CleanTM0` / `BlankCleanTM0` cost-model semantics, tape-cell monotonicity,
+//! linear-scan `allTrue` decider, `PolySimulation` vs `StepOnlySimulation`, and prefix-locality
+//! separations (`HYP-N1-M0` / `OWE-54` / `OWE-62`).
 //!
-//! Executable witness companion for `lean4/OmegaCodex/WitnessedPackageComposition.lean` (Part 9)
-//! and `lean4/Computation/TuringRewriting.lean` (`runner`).
+//! Executable witness companion for `lean4/OmegaCodex/WitnessedPackageComposition.lean` (Parts 9,
+//! 10 & 11) and `lean4/Computation/TuringRewriting.lean` (`runner`, `BlankEq`, `CfgEq`).
 //!
 //! Layer: operational specification (Rust simulation of the core Lean `TM0` machine model,
-//! `runClocked`, `seqMachine` / `seqCleanTM0`, exact size-law inequalities, `CfgPrefixAgree`
-//! locality separation from `fnModel` on `allTrue`, and bounded non-halting `runner` bounds).
+//! `runClocked`, `seqMachine`, strict `seqCleanTM0` vs blank-equivalent `seqBlankCleanTM0`, exact
+//! size-law inequalities, `CfgPrefixAgree` locality separation from `fnModel` on `allTrue`,
+//! `PolySimulation` vs `StepOnlySimulation` witnesses, and bounded non-halting `runner` bounds).
 
 use std::rc::Rc;
 
@@ -187,6 +190,103 @@ fn seq_clean_tm0(q: &CleanTm0, p: &CleanTm0) -> CleanTm0 {
             let (mid_out, _) = clean_run_strict(&p_clone, x);
             (p_clone.fuel)(x) + 1 + (q_clone.fuel)(&mid_out)
         }),
+    }
+}
+
+#[derive(Clone)]
+struct BlankCleanTm0 {
+    start: usize,
+    mach: Machine,
+    fuel: FuelFn,
+}
+
+fn trim_trailing_blanks(cells: &[TmCell]) -> &[TmCell] {
+    let end = cells
+        .iter()
+        .rposition(|c| c.is_some())
+        .map_or(0, |idx| idx + 1);
+    &cells[..end]
+}
+
+fn blank_eq(a: &[TmCell], b: &[TmCell]) -> bool {
+    trim_trailing_blanks(a) == trim_trailing_blanks(b)
+}
+
+fn cfg_blank_eq(c1: &Cfg, c2: &Cfg) -> bool {
+    c1.q == c2.q
+        && c1.head == c2.head
+        && blank_eq(&c1.left, &c2.left)
+        && blank_eq(&c1.right, &c2.right)
+}
+
+fn tape_cells(c: &Cfg) -> usize {
+    c.left.len() + c.right.len()
+}
+
+impl CleanTm0 {
+    fn to_blank_clean(&self) -> BlankCleanTm0 {
+        BlankCleanTm0 {
+            start: self.start,
+            mach: Rc::clone(&self.mach),
+            fuel: Rc::clone(&self.fuel),
+        }
+    }
+}
+
+fn blank_clean_run(p: &BlankCleanTm0, x: &[bool]) -> (Vec<bool>, usize) {
+    let (fin, steps) = run_clocked(&p.mach, (p.fuel)(x), &init_cfg(p.start, x));
+    assert!(
+        step(&p.mach, &fin).is_none(),
+        "BlankCleanTm0 machine failed to halt within declared fuel"
+    );
+    let out = decode_cfg(&fin);
+    assert!(
+        cfg_blank_eq(&fin, &init_cfg(fin.q, &out)),
+        "BlankCleanTm0 blank-equivalent tape cleanliness violated"
+    );
+    (out, steps)
+}
+
+fn seq_blank_clean_tm0(q: &BlankCleanTm0, p: &BlankCleanTm0) -> BlankCleanTm0 {
+    let p_clone = p.clone();
+    let q_clone = q.clone();
+    BlankCleanTm0 {
+        start: 2 * p.start,
+        mach: seq_machine(Rc::clone(&p.mach), Rc::clone(&q.mach), q.start),
+        fuel: Rc::new(move |x| {
+            let (mid_out, _) = blank_clean_run(&p_clone, x);
+            (p_clone.fuel)(x) + 1 + (q_clone.fuel)(&mid_out)
+        }),
+    }
+}
+
+fn all_true_mach() -> Machine {
+    Rc::new(|q, hd| match (q, hd) {
+        (0, None) => Some((9, Stmt::Write(Some(true)))),
+        (0, Some(true)) => Some((1, Stmt::Write(None))),
+        (0, Some(false)) => Some((3, Stmt::Write(None))),
+        (1, _) => Some((2, Stmt::MoveRight)),
+        (2, Some(true)) => Some((1, Stmt::Write(Some(true)))),
+        (2, Some(false)) => Some((3, Stmt::Write(Some(true)))),
+        (2, None) => Some((5, Stmt::MoveLeft)),
+        (3, _) => Some((4, Stmt::MoveRight)),
+        (4, Some(_)) => Some((3, Stmt::Write(Some(true)))),
+        (4, None) => Some((6, Stmt::MoveLeft)),
+        (5, Some(_)) => Some((7, Stmt::Write(None))),
+        (5, None) => Some((9, Stmt::Write(Some(true)))),
+        (7, _) => Some((5, Stmt::MoveLeft)),
+        (6, Some(_)) => Some((8, Stmt::Write(None))),
+        (6, None) => Some((9, Stmt::Write(Some(false)))),
+        (8, _) => Some((6, Stmt::MoveLeft)),
+        _ => None,
+    })
+}
+
+fn all_true_blank_clean_tm0() -> BlankCleanTm0 {
+    BlankCleanTm0 {
+        start: 0,
+        mach: all_true_mach(),
+        fuel: Rc::new(|x| 4 * x.len() + 1),
     }
 }
 
@@ -383,6 +483,48 @@ fn tm0_cost_model_lean_anchors_present_and_clean() {
             "WitnessedPackageComposition.lean missing Part 9 anchor `{anchor}`"
         );
     }
+
+    for anchor in [
+        "def tapeCells",
+        "theorem step_tapeCells_mono",
+        "theorem runClocked_tapeCells_mono",
+        "theorem cleanTM0_cannot_decide_allTrue",
+        "theorem decodeCfg_congr",
+        "theorem runClocked_congr",
+        "structure BlankCleanTM0",
+        "def CleanTM0.toBlankClean",
+        "def blankCleanRun",
+        "def seqBlankCleanTM0",
+        "theorem seqBlankCleanTM0_out",
+        "theorem seqBlankCleanTM0_steps",
+        "def blankCleanTm0CostModel",
+        "theorem blankCleanTm0_no_const_budget_decides_allTrue",
+        "def allTrueMach",
+        "def allTrueBlankCleanTM0",
+        "theorem allTrueBlankCleanTM0_steps_nil",
+        "theorem allTrueBlankCleanTM0_steps",
+        "theorem allTrue_inP_blankCleanTm0",
+        "structure PolySimulation",
+        "def PolySimulation.refl",
+        "def PolySimulation.trans",
+        "theorem polyProg_of_polySimulation",
+        "theorem inP_of_polySimulation",
+        "theorem np_of_polySimulation",
+        "def cleanToBlankPolySimulation",
+        "theorem no_polySimulation_blankClean_to_clean",
+        "structure StepOnlySimulation",
+        "theorem no_stepOnlySimulation_fnModel_to_blankCleanTm0",
+        "theorem batchedWithinClass_run_observe_eq",
+        "theorem batchedWithinClass_behavioralEq_iff",
+        "def ReachesEdited",
+        "theorem batchedOutsideCone_run_eq",
+        "theorem batchedOutsideCone_behavioralEq_iff",
+    ] {
+        assert!(
+            contains_lean_anchor(&lean_code, anchor),
+            "WitnessedPackageComposition.lean missing Part 10/11 anchor `{anchor}`"
+        );
+    }
 }
 
 #[test]
@@ -513,25 +655,7 @@ fn tm0_prefix_locality_separates_from_fn_model() {
     // Rewrites index 0 to None sentinel, scans right across x marking visited cells with Some(true)
     // breadcrumbs until hitting right None, rewinds left erasing breadcrumbs until hitting index-0
     // None, and writes final Some(all_true) at left == [] (BlankEq to initCfg q [all_true]).
-    let all_true_mach: Machine = Rc::new(|q, hd| match (q, hd) {
-        (0, None) => Some((9, Stmt::Write(Some(true)))),
-        (0, Some(true)) => Some((1, Stmt::Write(None))),
-        (0, Some(false)) => Some((3, Stmt::Write(None))),
-        (1, _) => Some((2, Stmt::MoveRight)),
-        (2, Some(true)) => Some((1, Stmt::Write(Some(true)))),
-        (2, Some(false)) => Some((3, Stmt::Write(Some(true)))),
-        (2, None) => Some((5, Stmt::MoveLeft)),
-        (3, _) => Some((4, Stmt::MoveRight)),
-        (4, Some(_)) => Some((3, Stmt::Write(Some(true)))),
-        (4, None) => Some((6, Stmt::MoveLeft)),
-        (5, Some(_)) => Some((7, Stmt::Write(None))),
-        (5, None) => Some((9, Stmt::Write(Some(true)))),
-        (7, _) => Some((5, Stmt::MoveLeft)),
-        (6, Some(_)) => Some((8, Stmt::Write(None))),
-        (6, None) => Some((9, Stmt::Write(Some(false)))),
-        (8, _) => Some((6, Stmt::MoveLeft)),
-        _ => None,
-    });
+    let all_true_mach = all_true_mach();
 
     // Test across all 2^0 + ... + 2^6 = 127 Boolean words (`x` length 0..=6).
     let inputs = all_bool_inputs(6);
@@ -579,5 +703,186 @@ fn unclocked_right_runner_bounded_by_fuel_and_size_law() {
             assert!(count_some_cfg(&fin) <= x.len());
             assert!(decode_cfg(&fin).len() <= steps + x.len());
         }
+    }
+}
+
+#[test]
+fn strict_clean_tape_monotonicity_and_blank_clean_composition() {
+    let inputs = all_bool_inputs(6);
+    assert_eq!(inputs.len(), 127);
+
+    // 1. Step-by-step `tape_cells` monotonicity across strict/blank-clean/non-halting machines.
+    let runner_mach: Machine = Rc::new(|_, _| Some((0, Stmt::MoveRight)));
+    let flip = flip_head_clean_tm0();
+    let shift_flip = shift_flip_clean_tm0();
+    let all_true_prog = all_true_blank_clean_tm0();
+    let sample_machs: [(&Machine, usize); 4] = [
+        (&all_true_prog.mach, 0),
+        (&flip.mach, flip.start),
+        (&shift_flip.mach, shift_flip.start),
+        (&runner_mach, 0),
+    ];
+    for (mach, start) in sample_machs {
+        for x in &inputs {
+            let mut cur = init_cfg(start, x);
+            for _ in 0..=4 * x.len() + 2 {
+                let prev_cells = tape_cells(&cur);
+                if let Some(next) = step(mach, &cur) {
+                    assert!(
+                        tape_cells(&next) >= prev_cells,
+                        "step_tapeCells_mono failed: prev={prev_cells} next={}",
+                        tape_cells(&next)
+                    );
+                    cur = next;
+                } else {
+                    break;
+                }
+            }
+        }
+    }
+
+    // 2. Concrete strict `CleanTM0` obstruction witness on `[true, true]` vs `BlankCleanTM0`:
+    // Starting with `tape_cells == 1` (`[Some(true)]` on `right`), any halting strict `CleanTM0`
+    // output `[true]` would need `tape_cells == 0` (`right == []`), conflicting with monotonicity.
+    let x_two = [true, true];
+    let c0_two = init_cfg(all_true_prog.start, &x_two);
+    assert_eq!(tape_cells(&c0_two), 1);
+    let (fin_two, steps_two) = run_clocked(&all_true_prog.mach, (all_true_prog.fuel)(&x_two), &c0_two);
+    assert!(step(&all_true_prog.mach, &fin_two).is_none());
+    assert_eq!(steps_two, 8);
+    assert_eq!(tape_cells(&fin_two), 2);
+    assert_eq!(decode_cfg(&fin_two), vec![true]);
+    assert!(cfg_blank_eq(&fin_two, &init_cfg(fin_two.q, &[true])));
+    assert_ne!(
+        fin_two,
+        init_cfg(fin_two.q, &[true]),
+        "allTrueMach leaves trailing None cells so strict Cfg equality does not hold"
+    );
+
+    // 3. `allTrueBlankCleanTM0` exact step laws and `seqBlankCleanTM0` composition over all 127 words.
+    let flip_bc = flip.to_blank_clean();
+    let set_true_bc = set_head_true_clean_tm0().to_blank_clean();
+    let shift_flip_bc = shift_flip.to_blank_clean();
+    let composed_flip_after = seq_blank_clean_tm0(&flip_bc, &all_true_prog);
+    let composed_set_true_after = seq_blank_clean_tm0(&set_true_bc, &all_true_prog);
+    let composed_alltrue_after_flip = seq_blank_clean_tm0(&all_true_prog, &flip_bc);
+    let composed_alltrue_after_shift = seq_blank_clean_tm0(&all_true_prog, &shift_flip_bc);
+
+    for x in &inputs {
+        let expected_all_true = vec![x.iter().all(|&b| b)];
+        let (out, steps) = blank_clean_run(&all_true_prog, x);
+        assert_eq!(out, expected_all_true);
+        if x.is_empty() {
+            assert_eq!(steps, 1);
+        } else {
+            assert_eq!(steps, 4 * x.len());
+        }
+        assert!(steps <= 4 * (x.len() + 1));
+
+        // Verify `decodeCfg_congr` and `runClocked_congr` under trailing `None` padding.
+        let base_cfg = init_cfg(all_true_prog.start, x);
+        for pad in 0..=4usize {
+            let mut padded = base_cfg.clone();
+            padded.left.extend(std::iter::repeat_n(None, pad));
+            padded.right.extend(std::iter::repeat_n(None, pad));
+            assert!(cfg_blank_eq(&base_cfg, &padded));
+            assert_eq!(decode_cfg(&base_cfg), decode_cfg(&padded));
+
+            let (fin_base, s_base) = run_clocked(&all_true_prog.mach, (all_true_prog.fuel)(x), &base_cfg);
+            let (fin_pad, s_pad) = run_clocked(&all_true_prog.mach, (all_true_prog.fuel)(x), &padded);
+            assert_eq!(s_base, s_pad);
+            assert!(cfg_blank_eq(&fin_base, &fin_pad));
+            assert_eq!(decode_cfg(&fin_base), decode_cfg(&fin_pad));
+        }
+
+        // Verify sequential composition laws: output preservation and exact `steps1 + 1 + steps2`.
+        let (mid_out, mid_steps) = blank_clean_run(&all_true_prog, x);
+        let (flip_out, flip_steps) = blank_clean_run(&flip_bc, &mid_out);
+        let (c1_out, c1_steps) = blank_clean_run(&composed_flip_after, x);
+        assert_eq!(c1_out, flip_out);
+        assert_eq!(c1_steps, mid_steps + 1 + flip_steps);
+
+        let (st_out, st_steps) = blank_clean_run(&set_true_bc, &mid_out);
+        let (c2_out, c2_steps) = blank_clean_run(&composed_set_true_after, x);
+        assert_eq!(c2_out, st_out);
+        assert_eq!(c2_steps, mid_steps + 1 + st_steps);
+
+        let (f_out, f_steps) = blank_clean_run(&flip_bc, x);
+        let (a_out, a_steps) = blank_clean_run(&all_true_prog, &f_out);
+        let (c3_out, c3_steps) = blank_clean_run(&composed_alltrue_after_flip, x);
+        assert_eq!(c3_out, a_out);
+        assert_eq!(c3_steps, f_steps + 1 + a_steps);
+
+        if x.len() >= 2 {
+            let (sf_out, sf_steps) = blank_clean_run(&shift_flip_bc, x);
+            let (a2_out, a2_steps) = blank_clean_run(&all_true_prog, &sf_out);
+            let (c4_out, c4_steps) = blank_clean_run(&composed_alltrue_after_shift, x);
+            assert_eq!(c4_out, a2_out);
+            assert_eq!(c4_steps, sf_steps + 1 + a2_steps);
+        }
+    }
+}
+
+#[test]
+fn poly_simulation_embed_and_step_only_separation() {
+    let inputs = all_bool_inputs(6);
+    let global_strict_progs = [
+        ("id", id_clean_tm0()),
+        ("flip_head", flip_head_clean_tm0()),
+        ("set_head_true", set_head_true_clean_tm0()),
+    ];
+
+    // 1. `cleanToBlankPolySimulation` witness: exact embedding with `c = 1, k = 1` overhead.
+    for (name, p) in &global_strict_progs {
+        let p_bc = p.to_blank_clean();
+        for x in &inputs {
+            let (out_s, steps_s) = clean_run_strict(p, x);
+            let (out_b, steps_b) = blank_clean_run(&p_bc, x);
+            assert_eq!(out_b, out_s, "{name} output mismatch on x={x:?}");
+            assert_eq!(steps_b, steps_s, "{name} steps mismatch on x={x:?}");
+            assert!(steps_b <= steps_s + x.len() + 1);
+        }
+    }
+    let shift_flip = shift_flip_clean_tm0();
+    let shift_flip_bc = shift_flip.to_blank_clean();
+    for x in inputs.iter().filter(|x| x.len() >= 2) {
+        let (out_s, steps_s) = clean_run_strict(&shift_flip, x);
+        let (out_b, steps_b) = blank_clean_run(&shift_flip_bc, x);
+        assert_eq!(out_b, out_s);
+        assert_eq!(steps_b, steps_s);
+        assert!(steps_b <= steps_s + x.len() + 1);
+    }
+
+    // 2. Contrast `PolySimulation` (has `+ |x| + 1`) vs `StepOnlySimulation` (lacks `|x|`):
+    // `allTrueBlankCleanTM0` satisfies `steps <= 4 * (1 + |x| + 1)` relative to `fnModel` (1 step),
+    // yet no constant budget `C <= 24` can hold for `BlankCleanTM0` (matching
+    // `blankCleanTm0_no_const_budget_decides_allTrue`).
+    let all_true_prog = all_true_blank_clean_tm0();
+    for x in &inputs {
+        let (out, steps) = blank_clean_run(&all_true_prog, x);
+        assert_eq!(out, vec![x.iter().all(|&b| b)]);
+        let fn_steps = 1usize;
+        assert!(
+            steps <= 4 * (fn_steps + x.len() + 1),
+            "PolySimulation linear-scan bound violated at x={x:?}: steps={steps}"
+        );
+    }
+
+    // Adversarially refute candidate constant budgets `C in 0..=8` on `all_true_prog`:
+    // Any prefix-local TM0 program running in `<= C` steps agrees on `x1 = true^(C+2)` and
+    // `x2 = true^(C+2) ++ [false]`, whereas a true decider must use `> C` steps.
+    for budget_c in 0..=8usize {
+        let n = budget_c + 2;
+        let x1 = vec![true; n];
+        let mut x2 = vec![true; n];
+        x2.push(false);
+        let (out1, steps1) = blank_clean_run(&all_true_prog, &x1);
+        let (out2, steps2) = blank_clean_run(&all_true_prog, &x2);
+        assert_eq!(out1, vec![true]);
+        assert_eq!(out2, vec![false]);
+        assert_eq!(steps1, 4 * n);
+        assert_eq!(steps2, 4 * (n + 1));
+        assert!(steps1 > budget_c && steps2 > budget_c);
+        assert!(steps1 > 2usize.saturating_pow(1).max(budget_c));
     }
 }
