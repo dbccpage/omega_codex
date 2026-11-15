@@ -96,6 +96,8 @@ The [renamed Python definition dispositions](../dag/derivations/architecture_rev
 
 The [Tower custody comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#matching-python-definitions-and-tower-custody) binds the six role-specific file maps and the [same-name Python ownership receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/receipt.json) to the seven review pins.
 
+The [paper release custody audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-release-tooling-and-frozen-package-custody) records the exact frozen ZIP and pinned Git tree observations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/receipt.json) binds six source families and their per-file drift to the review pins.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

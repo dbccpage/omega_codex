@@ -16,6 +16,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [release-tool custody audit](../architecture_foundations_review_2026-11-13.md#shared-release-tooling-and-frozen-package-custody) traced 4,034 file pairs and checked five paper manifests against pinned trees. The LGGR and PFP Authority Firewall copies share a manifest-valid 33-member ZIP, while their source trees differ.
+
 [ran] All 30 renamed groups in the [Python definition index](../architecture_foundations_review_2026-11-13.md#ownership-of-the-remaining-renamed-python-definitions) now have source dispositions. The follow-up measured 117 pairs across 77 paths and records which caller contracts and fixture domains must be preserved.
 
 [ran] The [same-name Python census and Tower comparison](../architecture_foundations_review_2026-11-13.md#matching-python-definitions-and-tower-custody) checked 53,702 alias path pairs against the ownership inventory. The Tower file map records 3,808 file pairs and their exact drift. It adds 351 source links and preserves the separate v1, v2 and receiving-side evidence roles.
