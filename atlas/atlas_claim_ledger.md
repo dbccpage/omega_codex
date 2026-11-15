@@ -116,6 +116,8 @@ The [Lean binder correspondence review](../dag/derivations/architecture_review/2
 
 The [Genesis correspondence replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#genesis-footprints-family-closure-and-interpreter-replay) links DER-128, DER-130 and DER-143 to their sealed-source counterparts, exact Lean checks and Rust mutation tables. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/genesis_context_receipt.json) records 28 additional candidate groups and the scope of each correspondence.
 
+The [core proposition audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#core-propositions-across-lean-candidate-groups) records the common Lean propositions and exact source coordinates of 17 further groups. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/core_propositions_receipt.json) links the scoped derivations, axiom reports and Rust checks.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
