@@ -14,6 +14,63 @@ fn workspace_root() -> PathBuf {
         .to_path_buf()
 }
 
+fn assert_dynamic_and_controls(
+    parsed: &Value,
+    expected_rows: usize,
+    expected_updates: u64,
+    require_5x_tail: bool,
+) {
+    let controls = parsed["controls"].as_array().expect("controls array");
+    assert_eq!(controls.len(), 10, "expected 10 adversarial controls");
+    let sat = controls
+        .iter()
+        .find(|c| c["name"].as_str() == Some("falsification:dynamic_global_cone_saturation"))
+        .expect("falsification:dynamic_global_cone_saturation present");
+    assert_eq!(sat["passed"].as_bool(), Some(true), "saturation control must pass");
+
+    assert_eq!(parsed["summary"]["dynamic_zero_alloc"].as_bool(), Some(true));
+    assert_eq!(parsed["summary"]["dynamic_oracle_matched"].as_bool(), Some(true));
+
+    let dyn_rows = parsed["dynamic_transition_updates"]
+        .as_array()
+        .expect("dynamic_transition_updates array");
+    assert_eq!(dyn_rows.len(), expected_rows);
+    for row in dyn_rows {
+        assert_eq!(row["dyn_max_allocs"].as_u64(), Some(0));
+        assert_eq!(row["all_oracle_matched"].as_bool(), Some(true));
+        assert_eq!(row["updates"].as_u64(), Some(expected_updates));
+        assert!(row["tier0_count"].as_u64().unwrap() > 0);
+        assert!(row["tier1_count"].as_u64().unwrap() > 0);
+        assert!(row["tier2_count"].as_u64().unwrap() > 0);
+    }
+
+    let r256 = dyn_rows
+        .iter()
+        .find(|r| r["n"].as_u64() == Some(256))
+        .expect("N=256 dynamic row");
+    assert!(
+        r256["dyn_ops_total"].as_u64().unwrap() * 2
+            < r256["scratch_hopcroft_ops_total"].as_u64().unwrap(),
+        "N=256 expected dyn_ops_total*2 < scratch_hopcroft_ops_total"
+    );
+
+    if require_5x_tail {
+        for target_n in [512u64, 1024u64] {
+            let row = dyn_rows
+                .iter()
+                .find(|r| r["n"].as_u64() == Some(target_n))
+                .expect("target N dynamic row");
+            let dyn_ops = row["dyn_ops_total"].as_u64().unwrap();
+            let hop_ops = row["scratch_hopcroft_ops_total"].as_u64().unwrap();
+            assert!(
+                dyn_ops * 5 < hop_ops,
+                "Dynamic N={target_n}: expected dyn_ops*5 ({}) < scratch_hopcroft_ops ({hop_ops})",
+                dyn_ops * 5
+            );
+        }
+    }
+}
+
 #[test]
 fn bench_behavioral_quotient_quick_json_passes() {
     let bin = env!("CARGO_BIN_EXE_bench_behavioral_quotient");
@@ -75,6 +132,7 @@ fn bench_behavioral_quotient_quick_json_passes() {
         fb_128["hopcroft_ops"].as_u64().unwrap() * 5 < fb_128["radix_ops"].as_u64().unwrap(),
         "Family B N=128 expected hopcroft_ops*5 < radix_ops"
     );
+    assert_dynamic_and_controls(&parsed, 3, 16, false);
 }
 
 #[test]
@@ -123,6 +181,7 @@ fn bench_behavioral_quotient_full_grid_json_passes() {
             hop * 5
         );
     }
+    assert_dynamic_and_controls(&parsed, 5, 64, true);
 }
 
 #[test]
@@ -145,6 +204,7 @@ fn committed_hyp_b1_report_json_satisfies_hopcroft_invariants() {
             .expect("target N row in committed report.json");
         assert!(row["hopcroft_ops"].as_u64().unwrap() * 5 < row["radix_ops"].as_u64().unwrap());
     }
+    assert_dynamic_and_controls(&parsed, 5, 64, true);
 }
 
 #[test]
@@ -320,6 +380,12 @@ fn watched_hyp_b1_report_and_witnessed_package_composition_lean_anchors() {
         "theorem five_input_fn_needs_six",
         "def boolFnPointed",
         "theorem five_input_package_obstruction",
+        "def updateTransition",
+        "def ReachesState",
+        "theorem behavioralEq_iff_obs_and_succ",
+        "theorem withinClassUpdate_behavioralEq_iff",
+        "theorem outsideCone_behavioralEq_iff",
+        "theorem crossClassUpdate_splits_and_merges",
     ] {
         assert!(
             contains_lean_anchor(&lean_code, required),
