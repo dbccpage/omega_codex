@@ -1,0 +1,57 @@
+{
+  "census": [
+    {
+      "coverage_only": 0,
+      "free_involutions": 1,
+      "free_single_orbits": 0,
+      "functions": 1,
+      "relations": 1,
+      "size": 0,
+      "symmetric_covering_edges": 0
+    },
+    {
+      "coverage_only": 1,
+      "free_involutions": 0,
+      "free_single_orbits": 0,
+      "functions": 1,
+      "relations": 2,
+      "size": 1,
+      "symmetric_covering_edges": 0
+    },
+    {
+      "coverage_only": 3,
+      "free_involutions": 1,
+      "free_single_orbits": 1,
+      "functions": 4,
+      "relations": 16,
+      "size": 2,
+      "symmetric_covering_edges": 1
+    },
+    {
+      "coverage_only": 0,
+      "free_involutions": 0,
+      "free_single_orbits": 0,
+      "functions": 27,
+      "relations": 512,
+      "size": 3,
+      "symmetric_covering_edges": 0
+    },
+    {
+      "coverage_only": 0,
+      "free_involutions": 3,
+      "free_single_orbits": 0,
+      "functions": 256,
+      "relations": 65536,
+      "size": 4,
+      "symmetric_covering_edges": 0
+    }
+  ],
+  "distinct_raw_spellings_rejected": 4,
+  "free_two_orbits_rejected": true,
+  "functions_checked": 289,
+  "relations_checked": 66067,
+  "same_tag_singleton_rejected": true,
+  "same_tag_two_ends_accepted": true,
+  "schema": "omega-codex.first-things-floor/1",
+  "tag": "<>"
+}

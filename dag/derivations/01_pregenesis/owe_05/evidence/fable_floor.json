@@ -1,0 +1,31 @@
+{
+  "finish": "end_turn",
+  "output_token_limit": 128000,
+  "provider": "anthropic",
+  "reasoning_effort": "medium",
+  "request_sha256": "28dc955268c0f8c44549d1f204d08a5ed21854f5beeb9da6ef402ec4dd0169ac",
+  "requested_model": "claude-fable-5-2",
+  "response_id": "msg_011Ch4wsTSyqypAV1d4khGEr",
+  "response_model": "claude-fable-5-2",
+  "scenario_sha256": "1a73874fa069137bcaf8861888b169ab12a0ccb06dd340d727445c87a06d8528",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 875,
+    "output_tokens": 10983,
+    "output_tokens_details": {
+      "thinking_tokens": 6778
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "answer_file": "fable_floor.md",
+  "answer_sha256": "118cc478add19df72d6fd290495ab606bcd9db6aee1f991e32e69ca7245d9ef0",
+  "scenario_file": "../floor_review_prompt.md"
+}

@@ -236,6 +236,11 @@ dag/derivations/08_succession/lggr_history_recovery/source/** -text -whitespace
 
 dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -whitespace
 
+# Preserve exact provider prompt and answer bytes for the first-things review.
+dag/derivations/01_pregenesis/owe_05/*prompt.md -text
+dag/derivations/01_pregenesis/owe_05/*scenario.md -text
+dag/derivations/01_pregenesis/owe_05/evidence/*.md -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+
 # The DER-364/365 execution receipt binds these exact LF bytes.
 dag/derivations/09_information/der_364/evidence/lean_adapter.json text eol=lf
 dag/derivations/09_information/der_364/evidence/lean_source.json text eol=lf
