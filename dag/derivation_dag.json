@@ -4176,6 +4176,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "IncidenceIdentity",
+      "source": "lean4/IncidenceIdentity.lean",
+      "receipt": "dag/derivations/integration/lean_receipts/incidence_identity_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.EnergySlopeExperiment",
+      "source": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MultiplicityNormalization",
+      "source": "lean4/WitnessedDifference/MultiplicityNormalization.lean",
+      "receipt": "dag/derivations/09_information/lean_receipts/rational_multiplicity_normalization_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -7222,8 +7252,8 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
-      "title": "Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition",
-      "statement": "In lean4/WitnessedDifference/SparseChainTransportBounds.lean, establishes exact integer/natural L1 and Linfinity norm bounds for sparse chain and cochain operators, shows that the L1 operator norm is bounded by maximum column L1 weight and the Linfinity operator norm by maximum row L1 weight, shows submultiplicativity under operator composition, and verifies tightness on explicit unit-basis and filled-triangle boundary matrices.",
+      "title": "Sparse transport recurrence, coefficient-mass, and degree bounds",
+      "statement": "Over Nat, WitnessedDifference.SparseChainTransportBounds bounds geometric sums, ranked branching recurrences, support by coefficient mass, sums of column costs under per-column bounds, and map and homotopy growth under supplied degree bounds. The Rust finite check evaluates the geometric sum, rank and branching majorants, and a signed coefficient-vector fixture. Matrix operator norms and tightness lie outside these declarations.",
       "research_map_refs": [
         "N26",
         "N27",
@@ -10789,8 +10819,8 @@
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Finite Valuations and Normalized Multiplicity Bounds",
-      "statement": "Normalized multiplicities on finite state carriers are non-negative and sum to 1. Review 2026-11-13 (PR #77, item 77-B), qualification: sum_normalizedMultiplicity rewrites with sumUniv_div, which projects the Fintype field sum_div of WitnessedDifference.Core; no carrier with two or more elements satisfies that field (see TFQ-0689). So the sum-to-one statement is established only for carriers of at most one element, and with integer division it fails on two outcomes of count 1 each (1/2 + 1/2 = 0). normalizedMultiplicity_nonnegative does not use sum_div. The Rust mirror in code/rust/src/spine/information/local_observation.rs checks the cleared-denominator form (numerators sum to the total), which is not the Lean statement.",
+      "title": "Legacy integer multiplicity quotients under the supplied finite-carrier class",
+      "statement": "The Lean module uses Int quotients. Under the supplied Core.Fintype class it establishes nonnegativity of each quotient. Its sum-to-one declaration additionally requires a nonzero total and projects the class field sum_div, which has no instance on carriers with two or more elements. At counts 1 and 1 the integer quotients sum to 0. The Rust bridge returns reduced rational pairs and checks numerator conservation at a common denominator. DER-9142 establishes exact rational list normalization separately.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -41876,6 +41906,134 @@
         ],
         "rust_correspondence": "The registry check executes the existing Codex minimax solver. The recorded differential replay runs the separate pinned-source bridge at code/rust/der117_bridge/Cargo.toml with OMEGA_ANOMALON_ACTION_OBSERVATION set, as documented in the derivation."
       }
+    },
+    {
+      "id": "DER-9140",
+      "code": "INCIDENCE-IDENTITY-COMPLETION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Local distinction and cross-incidence identity",
+      "statement": "For supplied incidences with two poles and declared links, agreement on local equality leaves cross-incidence recurrence underdetermined. A locally distinct filling respecting the links exists exactly when the generated equivalence keeps each local pair distinct. Every respecting filling factors uniquely through the quotient, which records the forced equalities. Adding a proposed equality tests its possibility. The Rust finite cases exercise the shared and fresh fillings, link completion, and the three-link obstruction.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/IncidenceIdentity.lean",
+        "lean_module": "IncidenceIdentity",
+        "receipt_json": "dag/derivations/integration/lean_receipts/incidence_identity_verification.json",
+        "lean_theorems": [
+          "local_identity_iff",
+          "filling_gives_partial_matching",
+          "partial_matching_iff_realizable",
+          "same_local_identity_different_recurrence",
+          "respects_generated_identity",
+          "quotient_fill_eq_iff",
+          "quotient_fill_respects",
+          "quotient_fill_locally_distinct",
+          "completion_iff_no_local_collapse",
+          "quotient_factorization",
+          "forced_identity_iff",
+          "possible_identity_iff",
+          "three_links_force_collapse",
+          "three_links_have_no_completion",
+          "fill_after_omitting_locally_distinct",
+          "fill_after_omitting_respects_kept_edges",
+          "each_two_links_have_completion"
+        ],
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "rust_modules": [],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9140_incidence_identity.md",
+          "docs/incidence_identity.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9141",
+      "code": "ENERGY-SLOPE-PRESENTATION-COMPARISON",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Energy compression and momentum-slope recovery",
+      "statement": "With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+        "lean_module": "WitnessedDifference.EnergySlopeExperiment",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
+        "lean_theorems": [
+          "fixture_polynomial_slope",
+          "fixture_values_at_q0_m1_k1",
+          "fixture_two_slot_energy_collapse",
+          "fixture_slope_not_recoverable_from_energy_quotient",
+          "fixture_pair_obstruction_H_vs_HS",
+          "fixture_identity_never_separates",
+          "fixture_one_shift_separates_shortest",
+          "compression_pullback_behavioralEq_iff"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/energy_slope_harness/src/main.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9141_energy_slope_recovery.md",
+          "dag/derivations/09_information/der_9141/evidence/linux_scaling_receipt.json",
+          "dag/derivations/09_information/der_9141/evidence/lean_axioms.txt",
+          "dag/derivations/09_information/der_9141/evidence/finite_replay.json"
+        ],
+        "rust_correspondence": "The independent harness in code/rust/energy_slope_harness/Cargo.toml runs the finite comparison. The historical scaling receipt and the fresh finite replay have separate scopes."
+      }
+    },
+    {
+      "id": "DER-9142",
+      "code": "RATIONAL-LIST-MULTIPLICITY-NORMALIZATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rational list normalization with a nonzero total",
+      "statement": "For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MultiplicityNormalization.lean",
+        "lean_module": "WitnessedDifference.MultiplicityNormalization",
+        "receipt_json": "dag/derivations/09_information/lean_receipts/rational_multiplicity_normalization_verification.json",
+        "lean_theorems": [
+          "divided_total",
+          "normalize_total",
+          "two_unit_weights",
+          "integer_quotients_fail"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/spine/information/local_observation.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md"
+        ],
+        "rust_correspondence": "The embedded Rust target normalised_multiplicities is executed with cargo test --offline --manifest-path code/rust/Cargo.toml --lib normalised_multiplicities."
+      }
     }
   ],
   "edges": [
@@ -53464,6 +53622,66 @@
       "to": "DER-219",
       "kind": "derives",
       "note": "Existing absolute-value and half/order laws used by the rational midpoint and error-bound transport."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9140",
+      "kind": "requires_admission",
+      "note": "Uses the supplied constructive host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9141",
+      "kind": "requires_admission",
+      "note": "Uses the supplied constructive host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9142",
+      "kind": "requires_admission",
+      "note": "Uses the supplied constructive host."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-9140",
+      "kind": "motivates_bridge",
+      "note": "The local exchangeable pair motivates the question; the incidence family and cross-links are additional data."
+    },
+    {
+      "from": "DER-04",
+      "to": "DER-9140",
+      "kind": "motivates_bridge",
+      "note": "The two-model observational obstruction motivates the shared versus fresh fillings."
+    },
+    {
+      "from": "DER-9140",
+      "to": "DER-346",
+      "kind": "derives",
+      "note": "The occupant-budget proof imports IncidenceIdentity and uses its generated quotient."
+    },
+    {
+      "from": "DER-600",
+      "to": "DER-9141",
+      "kind": "derives",
+      "note": "The compression comparison uses the canonical presentation and behavioral relation."
+    },
+    {
+      "from": "DER-9133",
+      "to": "DER-9141",
+      "kind": "derives",
+      "note": "The slope uses the polynomial derivative on the constructed rational field."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9142",
+      "kind": "derives",
+      "note": "Uses the constructed rational field and its checked arithmetic."
+    },
+    {
+      "from": "TFQ-0552",
+      "to": "DER-9142",
+      "kind": "motivates_bridge",
+      "note": "The legacy integer-quotient limit motivates the exact rational sum instead."
     }
   ],
   "admissions_catalog": {
@@ -53564,7 +53782,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 510,
+      "count": 513,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {

@@ -32,6 +32,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ## §1. Mathematical Statement
 
+The historical `Core.Fintype` class carries `sum_div` as a supplied field. `sumUniv_div` projects that field. With two unit counts and divisor two, the sum of the integer quotients is zero and the quotient of the sum is one. The field therefore cannot be instantiated on a carrier with two or more elements. The legacy declarations remain bound to their original Lean source. [Rational list normalization, DER-9142](../09_information/der_9142_rational_multiplicity_normalization.md).
+
 ### 1.1 Context & Scope
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `TFQ-0689` (`WDP-CORE-FINITE-CARRIER-PRIMITIVES`) within stage `06_wdp`.
 

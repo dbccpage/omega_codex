@@ -1,0 +1,387 @@
+{
+  "experiment": "omega_codex_energy_compression_momentum_slope_recovery",
+  "finite_execution_only_steps": [
+    "Every finite grid scaling run (N = 25 up through largest completed scaling grid), Moore refinement timing, RSS measurements, and per-state partition agreement between the compression route and full recomputation.",
+    "Exact rational-to-u64 readout interning via BTreeMap<Q, u64> for the tested finite grids.",
+    "Exhaustive pair-wise BFS check across all N*(N-1)/2 state pairs on small grids (25, 81, 121 states) and decide_same product-table equivalence checks.",
+    "Direct Moore::quotient_by and Moore::comparison_map calls on moderate grids where O(N^2) congruence checks remain inside the 30-minute time cap."
+  ],
+  "harness_supplied_assumptions": [
+    "Form of the Hamiltonian H(q, p) = p^2/(2m) + k*q^2/2 over ordered rationals with supplied positive mass m > 0 and stiffness k.",
+    "Interpretation of S = dH/dp = p/m as a momentum slope rather than an independently derived dynamical law.",
+    "Finite state grids: 1D 5-state fixture p in {-2,-1,0,1,2} at q=0, m=1, k=1; and 2D (q, p) grids for exhaustive small-grid and large-grid scaling tests.",
+    "Observers H and (H, S), identity update id, and bounded clamped momentum shift p -> min(p + delta, p_max) holding q fixed.",
+    "Scalar compression map (q, p) -> (k*q^2/2, p) as a supplied DER-600 Compression candidate (checked on every state and context transition in Rust)."
+  ],
+  "mode": "fixtures",
+  "repository_head": "9a620f238297f02bc03b96c72775a26ddec8db12",
+  "stage1_fixture": {
+    "cpu_seconds": null,
+    "der01_der05_static_obstruction": {
+      "factor_through_H_to_S_error": "not constant on a fibre: no factorisation",
+      "fiber_constant_H_to_S": false,
+      "push_s2_violates_irrefl": true,
+      "static_HS_class_count": 5,
+      "static_H_class_count": 3,
+      "unary_congruent_S_on_H_kernel": false,
+      "unary_factor_S_on_H_kernel_is_none": true
+    },
+    "identity_update_only": {
+      "HS_behavioral_classes": 5,
+      "HS_distinguishing_word_m1_p1": [],
+      "HS_stabilization_depth": 0,
+      "H_behavioral_classes": 3,
+      "H_distinguishing_word_m1_p1": null,
+      "H_stabilization_depth": 0,
+      "all_words_agree_len_le_8": true,
+      "bounded_eq_len_le_6": true,
+      "decide_same_m1_p1": true,
+      "quotient_by_energy_states": 3
+    },
+    "peak_rss_kib": null,
+    "polynomial_coeffs_ascending": [
+      "0/1",
+      "0/1",
+      "1/2"
+    ],
+    "shift_admitted": {
+      "H_behavioral_classes": 5,
+      "H_behavioral_equals_HS_every_state": true,
+      "H_stabilization_depth": 1,
+      "decide_same_m1_p1": false,
+      "shifted_H_m1": "0/1",
+      "shifted_H_p1": "2/1",
+      "shifted_p_m1": "0/1",
+      "shifted_p_p1": "2/1",
+      "shortest_separating_word_id_shift_indices": [
+        1
+      ],
+      "shortest_separating_word_id_shift_labels": [
+        "shift"
+      ],
+      "shortest_separating_word_shift_only_indices": [
+        0
+      ],
+      "shortest_separating_word_shift_only_labels": [
+        "shift"
+      ],
+      "shortest_word_length": 1,
+      "slope_factors_through_H_behavioral_quotient": true,
+      "static_energy_is_congruence_shift_only": false,
+      "static_energy_quotient_error": "not a readout-respecting transition congruence: refused"
+    },
+    "slope_coeffs_ascending": [
+      "0/1",
+      "1/1"
+    ],
+    "supplied_inputs": {
+      "H_formula": "p^2/(2m) + k*q^2/2",
+      "k": "1/1",
+      "m": "1/1",
+      "observers": [
+        "H",
+        "(H, S)"
+      ],
+      "p_grid": [
+        "-2/1",
+        "-1/1",
+        "0/1",
+        "1/1",
+        "2/1"
+      ],
+      "q": "0/1",
+      "shift_rule": "p -> min(p + 1, 2)"
+    },
+    "wall_seconds": 0.0010292,
+    "witness_pair": {
+      "H_equal": true,
+      "H_left": "1/2",
+      "H_right": "1/2",
+      "S_left": "-1/1",
+      "S_opposite": true,
+      "S_right": "1/1",
+      "p_left": "-1/1",
+      "p_right": "1/1"
+    }
+  },
+  "stage2_scaling_ladder": [],
+  "stage2_small_grids_exhaustive_pairs": [
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 15,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 15,
+        "observe_mismatches": 0,
+        "source_states": 25,
+        "surjective": true
+      },
+      "cpu_seconds": null,
+      "equivalent_pairs": 10,
+      "exhaustive_pairs_checked": 300,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 1,
+        "y": 3
+      },
+      "full_moore_classes": 15,
+      "full_moore_stabilization_depth": 1,
+      "k": "1/1",
+      "m": "1/1",
+      "max_distinguishing_word_length": 1,
+      "n_states": 25,
+      "name": "small_int_5x5_m1_k1",
+      "p_count": 5,
+      "peak_rss_kib": null,
+      "q_count": 5,
+      "separated_pairs": 290,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 6,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 15,
+      "wall_seconds": 0.0131462
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 45,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 45,
+        "observe_mismatches": 0,
+        "source_states": 81,
+        "surjective": true
+      },
+      "cpu_seconds": null,
+      "equivalent_pairs": 36,
+      "exhaustive_pairs_checked": 3240,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 3,
+        "y": 5
+      },
+      "full_moore_classes": 45,
+      "full_moore_stabilization_depth": 2,
+      "k": "1/1",
+      "m": "1/1",
+      "max_distinguishing_word_length": 2,
+      "n_states": 81,
+      "name": "small_dyadic_9x9_m1_k1",
+      "p_count": 9,
+      "peak_rss_kib": null,
+      "q_count": 9,
+      "separated_pairs": 3204,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 15,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 45,
+      "wall_seconds": 1.0837349
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 66,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 66,
+        "observe_mismatches": 0,
+        "source_states": 121,
+        "surjective": true
+      },
+      "cpu_seconds": null,
+      "equivalent_pairs": 55,
+      "exhaustive_pairs_checked": 7260,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 4,
+        "y": 6
+      },
+      "full_moore_classes": 66,
+      "full_moore_stabilization_depth": 1,
+      "k": "1/1",
+      "m": "1/1",
+      "max_distinguishing_word_length": 1,
+      "n_states": 121,
+      "name": "small_int_11x11_m1_k1",
+      "p_count": 11,
+      "peak_rss_kib": null,
+      "q_count": 11,
+      "separated_pairs": 7205,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 20,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 66,
+      "wall_seconds": 6.2847625
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 45,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 45,
+        "observe_mismatches": 0,
+        "source_states": 81,
+        "surjective": true
+      },
+      "cpu_seconds": null,
+      "equivalent_pairs": 36,
+      "exhaustive_pairs_checked": 3240,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 3,
+        "y": 5
+      },
+      "full_moore_classes": 45,
+      "full_moore_stabilization_depth": 1,
+      "k": "5/3",
+      "m": "3/2",
+      "max_distinguishing_word_length": 1,
+      "n_states": 81,
+      "name": "small_int_9x9_asym_m3_2_k5_3",
+      "p_count": 9,
+      "peak_rss_kib": null,
+      "q_count": 9,
+      "separated_pairs": 3204,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 25,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 45,
+      "wall_seconds": 1.5764505
+    }
+  ],
+  "totals": {
+    "rust_peak_rss_kib": null,
+    "rust_peak_rss_mib": null,
+    "rust_total_cpu_seconds": null,
+    "rust_total_wall_seconds": 9.0287814,
+    "scaling_cases_completed": 0,
+    "small_grid_cases": 4
+  },
+  "traceability": [
+    {
+      "atlas_heading": "## DER-01 · Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "N03-N09-PRIMITIVE-DIFFERENCE",
+      "derivation_path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+      "lean_declarations_used": [
+        "OmegaCodex.PrimitiveDifference.S2",
+        "OmegaCodex.PrimitiveDifference.Irrefl",
+        "OmegaCodex.PrimitiveDifference.Push",
+        "OmegaCodex.PrimitiveDifference.identified_witness_violates_irrefl",
+        "OmegaCodexExperiment.fixture_two_slot_energy_collapse"
+      ],
+      "lean_file": "lean4/PrimitiveDifference.lean",
+      "node": "DER-01",
+      "note": "DER-01 in dag/derivation_dag.json binds code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs; spine/distinction.rs is in the same DER-01..05 rung-2 module.",
+      "rust_module_and_functions_used": [
+        "code/rust/src/spine/distinction.rs::Rel::from_fn",
+        "code/rust/src/spine/distinction.rs::Rel::is_irreflexive",
+        "code/rust/src/spine/distinction.rs::push_rel"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-05 · Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT",
+      "derivation_path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
+      "lean_declarations_used": [
+        "OmegaCodex.ZeroEquivalence.Kernel",
+        "OmegaCodex.ZeroEquivalence.zeroSetoid",
+        "OmegaCodex.ZeroEquivalence.UnaryDescends",
+        "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness",
+        "OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction",
+        "OmegaCodexExperiment.fixture_slope_not_recoverable_from_energy_quotient",
+        "OmegaCodexExperiment.fixture_pair_obstruction_H_vs_HS"
+      ],
+      "lean_file": "lean4/ZeroEquivalence.lean",
+      "node": "DER-05",
+      "rust_module_and_functions_used": [
+        "code/rust/src/spine/distinction.rs::{FinKernel, unary_congruent, unary_factor}",
+        "code/rust/src/presentation/observers/finite.rs::{canonical, fiber_constant, same_kernel, factor_through}"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-9133 · LGGR F2: local minima and Horner derivatives",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "LGGR-F2-MINIMUM-POLYNOMIAL",
+      "derivation_path": "dag/derivations/09_information/f2_minimum_polynomial/README.md",
+      "lean_declarations_used": [
+        "F2MinimumPolynomial.polynomial",
+        "F2MinimumPolynomial.polynomialDerivative",
+        "F2MinimumPolynomial.polynomial_derivative",
+        "OmegaCodexExperiment.fixture_polynomial_slope",
+        "OmegaCodexExperiment.fixture_values_at_q0_m1_k1"
+      ],
+      "lean_file": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+      "node": "DER-9133",
+      "rust_module_and_functions_used": [
+        "code/rust/src/spine/information/ordered_field_calculus.rs::{Q, rational, Polynomial::value, Polynomial::derivative}"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-39 · Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS",
+      "derivation_path": "dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md",
+      "lean_declarations_used": [
+        "WitnessedDifference.BehavioralQuotient.run",
+        "WitnessedDifference.BehavioralQuotient.BehavioralEq",
+        "OmegaCodexExperiment.fixture_identity_never_separates"
+      ],
+      "lean_file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "node": "DER-39",
+      "rust_module_and_functions_used": [
+        "code/rust/src/presentation/observers/behavioral.rs::Moore::{new, observe, step, behavioral_partition, distinguishing_word, bounded_eq_by_words, is_readout_congruence, quotient_by, behavioral_quotient, comparison_map}"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-600 · One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "derivation_path": "dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md",
+      "lean_declarations_used": [
+        "OmegaCodex.Presentation.Presentation",
+        "OmegaCodex.Presentation.Pointed",
+        "OmegaCodex.Presentation.emit",
+        "OmegaCodex.Presentation.Same",
+        "OmegaCodex.Presentation.Compression",
+        "OmegaCodex.Presentation.Compression.preserves_same",
+        "OmegaCodex.Presentation.same_iff_behavioralEq",
+        "OmegaCodexExperiment.fixture_one_shift_separates_shortest",
+        "OmegaCodexExperiment.compression_pullback_behavioralEq_iff"
+      ],
+      "lean_file": "lean4/OmegaCodex/Presentation.lean",
+      "node": "DER-600",
+      "note": "In dag/derivation_dag.json at 4f1dcb24, DER-600.artifacts.doc_refs lists docs/codex_spine.md while dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md is also present; BehavioralQuotient/behavioral.rs is linked as a rust_adapter.",
+      "rust_module_and_functions_used": [
+        "code/rust/src/presentation/sameness.rs::{FinPres::new, decide_same, brute_force_distinguish, all_words_agree, rounds, lookup_budget}"
+      ]
+    }
+  ],
+  "verdict": {
+    "der600_compression_matches_full_moore_all_tested_grids": true,
+    "first_counterexample_or_mismatch": null,
+    "identity_only_separates_signed_momentum": false,
+    "last_completed_grid": null,
+    "resource_limit_hit": null,
+    "shift_admitted_separates_by_energy": true,
+    "shortest_separating_word_for_p_m1_vs_p_p1": [
+      "shift"
+    ],
+    "static_energy_recovers_slope": false
+  }
+}

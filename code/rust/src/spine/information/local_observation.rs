@@ -12,9 +12,8 @@
 //!   `corrected_triangle_gradient`, `actual_exchange_product`,
 //!   `six_negative_hops_do_not_exchange`, `local_section_compatibility_necessary`,
 //!   `three_window_frustrated_parity_obstruction`.
-//! * `WitnessedDifference.Probability` (TFQ-0552): `totalMultiplicity`,
-//!   `normalizedMultiplicity`, `normalizedMultiplicity_nonnegative`,
-//!   `sum_normalizedMultiplicity`.
+//! * Rational multiplicity arithmetic (DER-9142). TFQ-0552 records the
+//!   historical Lean integer-quotient statements.
 //! * `WitnessedDifference.ObserverResolution` (TFQ-0553): `KernelLe`, `SameKernel`,
 //!   `identity_observer_finest`, `zero_observer_coarsest`, `finest_iff_injective`,
 //!   `coarsest_iff_constant`, `pigeonhole_resolution_limit`, `visible_classes_le_grammar`,
@@ -76,15 +75,18 @@ pub fn global_section_exists(n: usize, windows: &[&dyn Fn(&[bool]) -> bool]) -> 
     })
 }
 
-/// Lean `normalizedMultiplicity`, as the reduced fraction `count / total`
-/// (`None` when the total is zero).
+/// Return the reduced fraction `count / total` for a valid index and a
+/// positive total that fits in `u64`.
 pub fn normalized_multiplicity(counts: &[u64], i: usize) -> Option<(u64, u64)> {
-    let total: u64 = counts.iter().sum();
+    let count = *counts.get(i)?;
+    let total = counts
+        .iter()
+        .try_fold(0u64, |sum, &entry| sum.checked_add(entry))?;
     if total == 0 {
         return None;
     }
-    let g = crate::gcd_u128(u128::from(counts[i]), u128::from(total)) as u64;
-    Some((counts[i] / g, total / g))
+    let g = crate::gcd_u128(u128::from(count), u128::from(total)) as u64;
+    Some((count / g, total / g))
 }
 
 /// Lean `KernelLe O P` for observers given as report tables on the states `0..len`.
@@ -217,9 +219,8 @@ mod tests {
 
     #[test]
     fn normalised_multiplicities() {
-        // TFQ-0552: nonnegative (unsigned by construction) and summing to 1: with the
-        // common denominator `total`, the numerators sum to `total`.
-        for counts in [vec![1u64, 2, 3], vec![0, 0, 5], vec![4], vec![2, 2, 2, 2], vec![7, 0, 1]] {
+        // DER-9142: with the common denominator `total`, the numerators sum to `total`.
+        for counts in [vec![1u64, 1], vec![1, 2, 3], vec![0, 0, 5], vec![4], vec![2, 2, 2, 2], vec![7, 0, 1]] {
             let total: u64 = counts.iter().sum();
             let mut acc = 0u64;
             for i in 0..counts.len() {
@@ -231,6 +232,9 @@ mod tests {
         }
         // the hypothesis total != 0 is needed
         assert_eq!(normalized_multiplicity(&[0, 0], 0), None);
+        assert_eq!(normalized_multiplicity(&[u64::MAX, 1], 0), None);
+        assert_eq!(normalized_multiplicity(&[1, 1], 2), None);
+        assert_eq!(normalized_multiplicity(&[1, 1], 0), Some((1, 2)));
         assert_eq!(normalized_multiplicity(&[1, 2, 3], 1), Some((1, 3)));
     }
 

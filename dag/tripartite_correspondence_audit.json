@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 603 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 477 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 118 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 606 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 474 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 124 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 477 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 253 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 474 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 255 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 603,
-    "perfected_count": 477,
+    "total_nodes": 606,
+    "perfected_count": 474,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 118,
+    "non_perfected_count": 124,
     "bucket_counts": {
-      "DERIVED": 510,
+      "DERIVED": 513,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 506,
+      "lean_verified": 509,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 499,
-      "checks_missing": 104,
+      "checks_present": 500,
+      "checks_missing": 106,
       "gated_nodes": 193,
-      "gated_execution_verified": 49,
-      "gated_recorded_under_python": 144,
-      "rust_mechanized": 253,
-      "prose_documented": 603,
+      "gated_execution_verified": 46,
+      "gated_recorded_under_python": 143,
+      "rust_mechanized": 255,
+      "prose_documented": 606,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 495
+      "nodes_with_ungated_checks": 496
     },
-    "lean_formalized_total_theorems": 10204,
-    "lean_formalized_total_modules": 382,
+    "lean_formalized_total_theorems": 10233,
+    "lean_formalized_total_modules": 385,
     "unique_rust_checks": 320,
-    "nodes_with_rust_checks_count": 499,
+    "nodes_with_rust_checks_count": 500,
     "rust_verified": true,
-    "rust_files_present": 821,
-    "rust_mechanized_nodes_count": 253
+    "rust_files_present": 823,
+    "rust_mechanized_nodes_count": 255
   },
   "perfected_nodes": [
     "DER-52",
@@ -366,7 +366,6 @@
     "DER-150",
     "DER-151",
     "DER-152",
-    "DER-153",
     "DER-154",
     "DER-155",
     "DER-156",
@@ -477,8 +476,6 @@
     "DER-361",
     "DER-362",
     "DER-348",
-    "DER-364",
-    "DER-365",
     "DER-366",
     "DER-349",
     "DER-367",
@@ -523,13 +520,13 @@
     "DER-380",
     "DER-381",
     "DER-382",
-    "DER-9127",
     "DER-383",
     "DER-384",
     "DER-9129",
     "DER-9133",
     "DER-9134",
-    "DER-9135"
+    "DER-9135",
+    "DER-9140"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -576,6 +573,7 @@
     "OWE-14",
     "OWE-15",
     "OWE-16",
+    "DER-153",
     "OWE-18",
     "OWE-19",
     "OWE-20",
@@ -641,6 +639,8 @@
     "OWE-120",
     "DER-363",
     "OWE-119",
+    "DER-364",
+    "DER-365",
     "OWE-121",
     "DER-800",
     "DER-801",
@@ -656,10 +656,13 @@
     "DER-811",
     "DER-812",
     "OWE-203",
+    "DER-9127",
     "OWE-204",
     "OWE-205",
     "DER-9130",
-    "DER-9131"
+    "DER-9131",
+    "DER-9141",
+    "DER-9142"
   ],
   "nodes": [
     {
@@ -6182,7 +6185,7 @@
       "code": "WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS",
       "bucket": "DERIVED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
-      "title": "Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition",
+      "title": "Sparse transport recurrence, coefficient-mass, and degree bounds",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -12250,7 +12253,7 @@
       "code": "PGW-WDP-FINITE-VALUATIONS",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_CHAPTER",
-      "title": "Finite Valuations and Normalized Multiplicity Bounds",
+      "title": "Legacy integer multiplicity quotients under the supplied finite-carrier class",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -36311,10 +36314,12 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs (GATED_RECEIPT_RECORDED_UNDER_PYTHON), code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -36383,8 +36388,8 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_RECORDED_UNDER_PYTHON",
-          "gated_execution_status": "RECORDED_UNDER_PYTHON",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
@@ -36421,19 +36426,12 @@
               "tests_run": 1
             },
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
-              "commit": "4a6e993b9452216f97eb088a742f55e8a661769b",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "docs/gated_execution_receipts/current/test_lggr_collision_recovery.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "receipt": "docs/gated_execution_receipts/test_lggr_collision_recovery.json",
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -55459,10 +55457,12 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR I B2: exact five-trace fixture with reused source proofs and rational rates",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -55506,23 +55506,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
-              "commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "docs/gated_execution_receipts/test_lggr_five_trace.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 4
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -55567,10 +55560,12 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR I source leaf: retained Boolean witness and exact five-trace count proofs",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -55605,23 +55600,16 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
-              "commit": "d7c2964ef936a5a4d3e03c2bc0e0de2010e8cb5c",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "docs/gated_execution_receipts/test_lggr_five_trace.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 4
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -61103,10 +61091,12 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs (GATED_RECEIPT_MALFORMED), code/rust/checks/checks_g09/tests/test_f2_registration.rs (GATED_RECEIPT_MALFORMED). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -61161,38 +61151,30 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
-              "commit": "e0783debb165836e5783b1e567ae046e5075ca70",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "problems": [
+                "command"
               ],
               "receipt": "docs/gated_execution_receipts/test_f2_interval_domain.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 5
+              "status": "GATED_RECEIPT_MALFORMED"
             },
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
-              "commit": "e0783debb165836e5783b1e567ae046e5075ca70",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
+              "problems": [
+                "command"
+              ],
               "receipt": "docs/gated_execution_receipts/test_f2_registration.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_MALFORMED"
             }
           ],
           "ungated_checks": [],
@@ -62324,6 +62306,253 @@
         "unpriced_inputs_or_admissions": [
           "S0_lean_core_host",
           "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9140",
+      "code": "INCIDENCE-IDENTITY-COMPLETION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Local distinction and cross-incidence identity",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "IncidenceIdentity",
+          "source_file": "lean4/IncidenceIdentity.lean",
+          "receipt_file": "dag/derivations/integration/lean_receipts/incidence_identity_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "local_identity_iff",
+            "filling_gives_partial_matching",
+            "partial_matching_iff_realizable",
+            "same_local_identity_different_recurrence",
+            "respects_generated_identity",
+            "quotient_fill_eq_iff",
+            "quotient_fill_respects",
+            "quotient_fill_locally_distinct",
+            "completion_iff_no_local_collapse",
+            "quotient_factorization",
+            "forced_identity_iff",
+            "possible_identity_iff",
+            "three_links_force_collapse",
+            "three_links_have_no_completion",
+            "fill_after_omitting_locally_distinct",
+            "fill_after_omitting_respects_kept_edges",
+            "each_two_links_have_completion"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/spine/distinction.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/spine/distinction.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/09_information/der_9140_incidence_identity.md",
+            "docs/incidence_identity.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9141",
+      "code": "ENERGY-SLOPE-PRESENTATION-COMPARISON",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Energy compression and momentum-slope recovery",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.EnergySlopeExperiment",
+          "source_file": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "fixture_polynomial_slope",
+            "fixture_values_at_q0_m1_k1",
+            "fixture_two_slot_energy_collapse",
+            "fixture_slope_not_recoverable_from_energy_quotient",
+            "fixture_pair_obstruction_H_vs_HS",
+            "fixture_identity_never_separates",
+            "fixture_one_shift_separates_shortest",
+            "compression_pullback_behavioralEq_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/energy_slope_harness/src/main.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/09_information/der_9141_energy_slope_recovery.md",
+            "dag/derivations/09_information/der_9141/evidence/linux_scaling_receipt.json",
+            "dag/derivations/09_information/der_9141/evidence/lean_axioms.txt",
+            "dag/derivations/09_information/der_9141/evidence/finite_replay.json"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9142",
+      "code": "RATIONAL-LIST-MULTIPLICITY-NORMALIZATION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Rational list normalization with a nonzero total",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.MultiplicityNormalization",
+          "source_file": "lean4/WitnessedDifference/MultiplicityNormalization.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/rational_multiplicity_normalization_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "divided_total",
+            "normalize_total",
+            "two_unit_weights",
+            "integer_quotients_fail"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": "rust",
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/local_observation.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []

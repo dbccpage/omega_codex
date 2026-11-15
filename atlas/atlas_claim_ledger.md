@@ -1083,11 +1083,11 @@ In lean4/WitnessedDifference/RootGaugeNormalization.lean, on complete tables e :
 
 <a id="der-48"></a>
 
-## DER-48 · Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition
+## DER-48 · Sparse transport recurrence, coefficient-mass, and degree bounds
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
 
-In lean4/WitnessedDifference/SparseChainTransportBounds.lean, establishes exact integer/natural L1 and Linfinity norm bounds for sparse chain and cochain operators, shows that the L1 operator norm is bounded by maximum column L1 weight and the Linfinity operator norm by maximum row L1 weight, shows submultiplicativity under operator composition, and verifies tightness on explicit unit-basis and filled-triangle boundary matrices.
+Over Nat, WitnessedDifference.SparseChainTransportBounds bounds geometric sums, ranked branching recurrences, support by coefficient mass, sums of column costs under per-column bounds, and map and homotopy growth under supplied degree bounds. The Rust finite check evaluates the geometric sum, rank and branching majorants, and a signed coefficient-vector fixture. Matrix operator norms and tightness lie outside these declarations.
 
 - Admissions: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
 - Derivation: [dag/derivations/06_wdp/der_48_wdp_sparse_chain_transport_operator_bounds.md](../dag/derivations/06_wdp/der_48_wdp_sparse_chain_transport_operator_bounds.md)
@@ -2162,11 +2162,11 @@ Exact path duration is path-independent under a 0-cochain clock potential d0 t.
 
 <a id="tfq-0552"></a>
 
-## TFQ-0552 · Finite Valuations and Normalized Multiplicity Bounds
+## TFQ-0552 · Legacy integer multiplicity quotients under the supplied finite-carrier class
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
 
-Normalized multiplicities on finite state carriers are non-negative and sum to 1. Review 2026-11-13 (PR #77, item 77-B), qualification: sum_normalizedMultiplicity rewrites with sumUniv_div, which projects the Fintype field sum_div of WitnessedDifference.Core; no carrier with two or more elements satisfies that field (see TFQ-0689). So the sum-to-one statement is established only for carriers of at most one element, and with integer division it fails on two outcomes of count 1 each (1/2 + 1/2 = 0). normalizedMultiplicity_nonnegative does not use sum_div. The Rust mirror in code/rust/src/spine/information/local_observation.rs checks the cleared-denominator form (numerators sum to the total), which is not the Lean statement.
+The Lean module uses Int quotients. Under the supplied Core.Fintype class it establishes nonnegativity of each quotient. Its sum-to-one declaration additionally requires a nonzero total and projects the class field sum_div, which has no instance on carriers with two or more elements. At counts 1 and 1 the integer quotients sum to 0. The Rust bridge returns reduced rational pairs and checks numerator conservation at a common denominator. DER-9142 establishes exact rational list normalization separately.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md](../dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md)
@@ -9957,3 +9957,33 @@ In a declared residual-family model, a plan may stop at a common admissible acti
 ## LGGR finite-table decoding through DER-11
 
 [The C02 recovery](../dag/derivations/09_information/lggr_finite_decoder_recovery/README.md) applies Omega's existing constructive decoder to Option-valued answers, giving exact occupied-image support and an exclusive collision alternative without assuming an inhabited output type. Two axiom-free statements and 27,993 actual Lean/source-Rust/target-Rust table comparisons are recorded. No new derivation node is added; this evidence is scoped to C02, not every DER-11 obligation.
+
+<a id="der-9140"></a>
+
+## DER-9140 · Local distinction and cross-incidence identity
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Distinction
+
+For supplied incidences with two poles and declared links, agreement on local equality leaves cross-incidence recurrence underdetermined. A locally distinct filling respecting the links exists exactly when the generated equivalence keeps each local pair distinct. Every respecting filling factors uniquely through the quotient, which records the forced equalities. Adding a proposed equality tests its possibility. The Rust finite cases exercise the shared and fresh fillings, link completion, and the three-link obstruction.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_9140_incidence_identity.md) · [Lean](../lean4/IncidenceIdentity.lean) · [Lean receipt](../dag/derivations/integration/lean_receipts/incidence_identity_verification.json) · [Rust](../code/rust/tests/spine/distinction.rs) · [Evidence](../docs/incidence_identity.md).
+
+<a id="der-9141"></a>
+
+## DER-9141 · Energy compression and momentum-slope recovery
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_9141_energy_slope_recovery.md) · [Lean](../lean4/WitnessedDifference/EnergySlopeExperiment.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json) · [Rust](../code/rust/energy_slope_harness/src/main.rs) · [Evidence](../dag/derivations/09_information/der_9141/evidence/linux_scaling_receipt.json) · [Evidence](../dag/derivations/09_information/der_9141/evidence/lean_axioms.txt) · [Evidence](../dag/derivations/09_information/der_9141/evidence/finite_replay.json).
+
+<a id="der-9142"></a>
+
+## DER-9142 · Rational list normalization with a nonzero total
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md) · [Lean](../lean4/WitnessedDifference/MultiplicityNormalization.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/rational_multiplicity_normalization_verification.json) · [Rust](../code/rust/src/spine/information/local_observation.rs).
