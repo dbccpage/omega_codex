@@ -60,6 +60,35 @@ fn assert_benchmark_report(args: &[&str], expected_trials: i64, expected_ns: &[i
     }
     assert!(matches!(doc.at("woodbury_crossover_n"), J::Int(_)));
 
+    assert_eq!(doc.at("coupled_zero_alloc").as_bool(), Some(true));
+    assert_eq!(doc.at("coupled_controls_ok").as_bool(), Some(true));
+    assert!(matches!(doc.at("coupled_crossover_n"), J::Int(_)));
+    let coupled = doc.at("coupled_d0_d1_runs").arr();
+    let coupled_ns: Vec<i64> = coupled.iter().map(|c| c.at("n").as_i64().unwrap()).collect();
+    assert_eq!(coupled_ns, vec![16, 32, 64, 128, 256, 512]);
+    for c in coupled {
+        let n = c.at("n").as_i64().unwrap();
+        assert_eq!(c.at("n_vertices").as_i64(), Some(n));
+        assert_eq!(c.at("n_edges").as_i64(), Some(2 * n));
+        assert_eq!(c.at("n_faces").as_i64(), Some(n));
+        assert_eq!(c.at("inc_alloc_calls").as_i64(), Some(0));
+        assert_eq!(c.at("inc_alloc_bytes").as_i64(), Some(0));
+        assert_eq!(c.at("chain_law_failures").as_i64(), Some(0));
+        assert_eq!(c.at("verdict_mismatches").as_i64(), Some(0));
+        assert_eq!(c.at("witness_failures").as_i64(), Some(0));
+        assert!(c.at("flat_steps").as_i64().unwrap() > 0);
+        assert!(c.at("obstructed_steps").as_i64().unwrap() > 0);
+        assert_eq!(c.at("uncoupled_refused_and_rolled_back").as_bool(), Some(true));
+        if n >= 128 {
+            assert!(
+                c.at("ratio_bps").as_i64().unwrap() < 2000,
+                "coupled N={n} exceeded 2000 bps: {}",
+                c.at("ratio_bps").as_i64().unwrap()
+            );
+            assert_eq!(c.at("passes_20pct_gate").as_bool(), Some(true));
+        }
+    }
+
     let controls = doc.at("adversarial_controls").arr();
     assert_eq!(controls.len(), 9);
     for c in controls {
@@ -145,6 +174,23 @@ fn committed_hyp_b2_report_json_satisfies_invariants() {
     for row in report.at("woodbury_d0_updates").arr() {
         assert_eq!(row.at("rref_failures"), &J::Int(0));
         assert_eq!(row.at("solve_mismatches"), &J::Int(0));
+    }
+    assert_eq!(report.at("coupled_zero_alloc"), &J::Bool(true));
+    assert_eq!(report.at("coupled_controls_ok"), &J::Bool(true));
+    let coupled = report.at("coupled_d0_d1_runs").arr();
+    let coupled_ns: Vec<i64> = coupled.iter().map(|c| c.at("n").as_i64().unwrap()).collect();
+    assert_eq!(coupled_ns, vec![16, 32, 64, 128, 256, 512]);
+    for c in coupled {
+        let n = c.at("n").as_i64().unwrap();
+        assert_eq!(c.at("chain_law_failures"), &J::Int(0));
+        assert_eq!(c.at("verdict_mismatches"), &J::Int(0));
+        assert_eq!(c.at("witness_failures"), &J::Int(0));
+        assert_eq!(c.at("inc_alloc_calls"), &J::Int(0));
+        assert_eq!(c.at("inc_alloc_bytes"), &J::Int(0));
+        assert_eq!(c.at("uncoupled_refused_and_rolled_back"), &J::Bool(true));
+        if n >= 128 {
+            assert!(c.at("ratio_bps").as_i64().unwrap() < 2000);
+        }
     }
     for ctrl in report.at("adversarial_controls").arr() {
         assert_eq!(ctrl.at("ok"), &J::Bool(true));
@@ -306,6 +352,28 @@ fn watched_incremental_f2_repair_lean_source_anchors_and_hygiene() {
         "theorem diamond_cocycle1_ok",
         "theorem diamond_cocycle2_ok",
         "theorem diamond_toggle_vadd_repaired",
+        "abbrev F2Vec",
+        "abbrev F2Mat",
+        "def zeroVec",
+        "def zeroMat",
+        "def matVec",
+        "def matMul",
+        "def rowAdd",
+        "def colAdd",
+        "def vecAddBit",
+        "def ChainLaw",
+        "theorem colAdd_self_cancel",
+        "theorem vecAddBit_self_cancel",
+        "theorem rowAdd_self_cancel",
+        "theorem coupled_colAdd_rowAdd_mul",
+        "theorem coupled_preserves_chainLaw",
+        "theorem coupled_chainLaw_iff",
+        "theorem coupled_cocycle_transport",
+        "theorem coupled_flat_transport",
+        "def diamondD1",
+        "theorem diamond_chainLaw",
+        "theorem uncoupled_diamond_breaks_chainLaw",
+        "theorem coupled_diamond_preserves_chainLaw",
     ] {
         assert!(
             contains_lean_anchor(&code, decl),

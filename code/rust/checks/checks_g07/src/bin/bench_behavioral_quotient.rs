@@ -359,6 +359,281 @@ struct RefinementWorkspace {
     q_act: Vec<Vec<usize>>,
 }
 
+type RadixWorkspace = RefinementWorkspace;
+
+/// Pre-allocated Hopcroft `O(|C| N log N)` block-splitting workspace (`with_capacity`).
+/// All buffers (inverse transition CSR, `elems`/`pos`/`block_first`/`block_len`/`class_of`,
+/// touched tracking, `(block, context)` worklist, and canonical remap) are allocated once in
+/// `with_capacity`; `refine_in_place` executes with zero heap allocations.
+struct HopcroftWorkspace {
+    max_states: usize,
+    max_contexts: usize,
+    #[allow(dead_code)]
+    max_obs: usize,
+    inv_head: Vec<usize>,
+    inv_write: Vec<usize>,
+    inv_preds: Vec<usize>,
+    elems: Vec<usize>,
+    pos: Vec<usize>,
+    class_of: Vec<usize>,
+    canon_out: Vec<usize>,
+    remap: Vec<usize>,
+    block_first: Vec<usize>,
+    block_len: Vec<usize>,
+    splitter_buf: Vec<usize>,
+    split_count: Vec<usize>,
+    block_touched: Vec<bool>,
+    touched_blocks: Vec<usize>,
+    worklist_b: Vec<usize>,
+    worklist_c: Vec<usize>,
+    last_n: usize,
+}
+
+impl HopcroftWorkspace {
+    fn with_capacity(max_states: usize, max_contexts: usize, max_obs: usize) -> Self {
+        let cap_n = max_states.max(1);
+        let cap_c = max_contexts.max(1);
+        Self {
+            max_states,
+            max_contexts,
+            max_obs,
+            inv_head: vec![0; cap_c * (cap_n + 1)],
+            inv_write: vec![0; cap_n],
+            inv_preds: vec![0; cap_c * cap_n],
+            elems: vec![0; cap_n],
+            pos: vec![0; cap_n],
+            class_of: vec![0; cap_n],
+            canon_out: vec![0; cap_n],
+            remap: vec![0; cap_n],
+            block_first: vec![0; cap_n],
+            block_len: vec![0; cap_n],
+            splitter_buf: vec![0; cap_n],
+            split_count: vec![0; cap_n],
+            block_touched: vec![false; cap_n],
+            touched_blocks: Vec::with_capacity(cap_n),
+            worklist_b: vec![0; cap_n * cap_c],
+            worklist_c: vec![0; cap_n * cap_c],
+            last_n: 0,
+        }
+    }
+
+    fn classes(&self) -> &[usize] {
+        &self.class_of[..self.last_n]
+    }
+
+    fn refine_in_place(&mut self, act: &[Vec<usize>], observe: &[u64]) -> (usize, OpCounts) {
+        let n = observe.len();
+        let c = act.len();
+        assert!(n <= self.max_states, "n={n} > max_states={}", self.max_states);
+        assert!(
+            c <= self.max_contexts,
+            "c={c} > max_contexts={}",
+            self.max_contexts
+        );
+        self.last_n = n;
+        if n == 0 {
+            return (0, OpCounts::default());
+        }
+
+        let mut ops = OpCounts::default();
+
+        // 1. Initial partition by output observation (`sort_unstable_by_key` allocates 0 bytes).
+        for i in 0..n {
+            self.elems[i] = i;
+        }
+        self.elems[..n].sort_unstable_by_key(|&x| observe[x]);
+        ops.readout_evals += n as u64;
+
+        let mut num_blocks = 0usize;
+        let mut prev_obs = observe[self.elems[0]];
+        let mut cur_start = 0usize;
+        let mut largest_block = 0usize;
+        let mut largest_len = 0usize;
+
+        for i in 0..n {
+            let x = self.elems[i];
+            let obs = observe[x];
+            if i > 0 {
+                ops.readout_evals += 1;
+            }
+            if i > 0 && obs != prev_obs {
+                let len = i - cur_start;
+                self.block_first[num_blocks] = cur_start;
+                self.block_len[num_blocks] = len;
+                if len > largest_len {
+                    largest_len = len;
+                    largest_block = num_blocks;
+                }
+                num_blocks += 1;
+                cur_start = i;
+                prev_obs = obs;
+            }
+            self.pos[x] = i;
+            self.class_of[x] = num_blocks;
+        }
+        let last_len = n - cur_start;
+        self.block_first[num_blocks] = cur_start;
+        self.block_len[num_blocks] = last_len;
+        if last_len > largest_len {
+            largest_block = num_blocks;
+        }
+        num_blocks += 1;
+        ops.signature_passes += 1;
+
+        if num_blocks == 1 || num_blocks == n || c == 0 {
+            let k = canonicalize_partition(
+                &self.class_of[..n],
+                &mut self.canon_out[..n],
+                &mut self.remap[..num_blocks],
+            );
+            self.class_of[..n].copy_from_slice(&self.canon_out[..n]);
+            return (k, ops);
+        }
+
+        // 2. Build inverse transition CSR in-place across all `c` contexts.
+        for (c_idx, act_row) in act.iter().enumerate() {
+            debug_assert_eq!(act_row.len(), n);
+            let hbase = c_idx * (n + 1);
+            let ebase = c_idx * n;
+            self.inv_head[hbase..hbase + n + 1].fill(0);
+            for &y in act_row.iter().take(n) {
+                self.inv_head[hbase + y + 1] += 1;
+                ops.transition_evals += 1;
+            }
+            for y in 0..n {
+                self.inv_head[hbase + y + 1] += self.inv_head[hbase + y];
+            }
+            self.inv_write[..n].copy_from_slice(&self.inv_head[hbase..hbase + n]);
+            for (x, &y) in act_row.iter().enumerate().take(n) {
+                let dst = self.inv_write[y];
+                self.inv_write[y] = dst + 1;
+                self.inv_preds[ebase + dst] = x;
+                ops.transition_evals += 1;
+            }
+        }
+
+        // 3. Seed `(block, context)` worklist, omitting the single largest initial block.
+        self.block_touched[..n].fill(false);
+        self.split_count[..n].fill(0);
+        self.touched_blocks.clear();
+
+        let mut wl_head = 0usize;
+        let mut wl_tail = 0usize;
+        for b in 0..num_blocks {
+            if b == largest_block {
+                continue;
+            }
+            for c_idx in 0..c {
+                self.worklist_b[wl_tail] = b;
+                self.worklist_c[wl_tail] = c_idx;
+                wl_tail += 1;
+            }
+        }
+
+        // 4. Process `(splitter, context)` pairs using smaller-half pushing.
+        while wl_head < wl_tail {
+            let s_block = self.worklist_b[wl_head];
+            let c_idx = self.worklist_c[wl_head];
+            wl_head += 1;
+            ops.signature_passes += 1;
+
+            let s_first = self.block_first[s_block];
+            let s_len = self.block_len[s_block];
+            self.splitter_buf[..s_len].copy_from_slice(&self.elems[s_first..s_first + s_len]);
+
+            let hbase = c_idx * (n + 1);
+            let ebase = c_idx * n;
+
+            for idx in 0..s_len {
+                let y = self.splitter_buf[idx];
+                let p_start = self.inv_head[hbase + y];
+                let p_end = self.inv_head[hbase + y + 1];
+                ops.transition_evals += 1;
+                for p_ptr in p_start..p_end {
+                    let p = self.inv_preds[ebase + p_ptr];
+                    let b = self.class_of[p];
+                    ops.transition_evals += 1;
+                    ops.pair_checks += 1;
+
+                    let cnt = self.split_count[b];
+                    let cur_pos = self.pos[p];
+                    let target_pos = self.block_first[b] + cnt;
+                    if cur_pos != target_pos {
+                        let other = self.elems[target_pos];
+                        self.elems[cur_pos] = other;
+                        self.elems[target_pos] = p;
+                        self.pos[p] = target_pos;
+                        self.pos[other] = cur_pos;
+                    }
+                    self.split_count[b] = cnt + 1;
+                    if !self.block_touched[b] {
+                        self.block_touched[b] = true;
+                        self.touched_blocks.push(b);
+                    }
+                }
+            }
+
+            for t_idx in 0..self.touched_blocks.len() {
+                let b = self.touched_blocks[t_idx];
+                let k = self.split_count[b];
+                let m = self.block_len[b];
+                let first = self.block_first[b];
+                self.split_count[b] = 0;
+                self.block_touched[b] = false;
+                ops.pair_checks += 1;
+
+                if k == 0 || k == m {
+                    continue;
+                }
+
+                let b_new = num_blocks;
+                num_blocks += 1;
+                // Keep larger half in `b`, assign smaller half to `b_new` (minimizing relabel & push work).
+                if k <= m - k {
+                    self.block_first[b] = first + k;
+                    self.block_len[b] = m - k;
+                    self.block_first[b_new] = first;
+                    self.block_len[b_new] = k;
+                } else {
+                    self.block_len[b] = k;
+                    self.block_first[b_new] = first + k;
+                    self.block_len[b_new] = m - k;
+                }
+
+                let new_first = self.block_first[b_new];
+                let new_len = self.block_len[b_new];
+                for pos_i in new_first..new_first + new_len {
+                    let st = self.elems[pos_i];
+                    self.class_of[st] = b_new;
+                }
+                ops.pair_checks += new_len as u64;
+
+                // Enqueue smaller half `b_new` across all contexts; if `(b, ctx)` is already queued,
+                // both sub-blocks end up queued (`b` and `b_new`); otherwise `b_new` alone suffices.
+                for ctx in 0..c {
+                    self.worklist_b[wl_tail] = b_new;
+                    self.worklist_c[wl_tail] = ctx;
+                    wl_tail += 1;
+                }
+                ops.pair_checks += c as u64;
+            }
+            self.touched_blocks.clear();
+
+            if num_blocks == n {
+                break;
+            }
+        }
+
+        let k = canonicalize_partition(
+            &self.class_of[..n],
+            &mut self.canon_out[..n],
+            &mut self.remap[..num_blocks],
+        );
+        self.class_of[..n].copy_from_slice(&self.canon_out[..n]);
+        (k, ops)
+    }
+}
+
 impl RefinementWorkspace {
     fn new(n: usize, c: usize) -> Self {
         Self {
@@ -384,7 +659,7 @@ impl RefinementWorkspace {
         self.core.refine_prefix_in_place(self.n, act, observe)
     }
 
-    /// Zero-allocation check whether `part` is a readout-respecting Moore congruence.
+    /// Pre-allocated check whether `part` is a readout-respecting Moore congruence.
     fn check_congruence_in_place(
         &mut self,
         act: &[Vec<usize>],
@@ -590,6 +865,212 @@ fn build_aliased_moore(n: usize, seed: u64) -> (Vec<Vec<usize>>, Vec<u64>) {
     }
 
     (act, observe)
+}
+
+/// Family A (`|C| = 8`): K <= 16 bursty depth-aliased Moore family (`log K` diameter).
+fn build_aliased_bursty_k16(n: usize, seed: u64) -> (Vec<Vec<usize>>, Vec<u64>) {
+    let c_len = 8usize;
+    let num_classes = 16usize.min(n).max(2);
+    let mut perm: Vec<usize> = (0..n).collect();
+    let mut rng = seed ^ 0xA5A5_1357_2468_9ABC;
+    for i in (1..n).rev() {
+        rng = rng.wrapping_mul(6364136223846793005).wrapping_add(1442695040888963407);
+        let j = (rng as usize) % (i + 1);
+        perm.swap(i, j);
+    }
+
+    let mut class_of = vec![0usize; n];
+    for (idx, &x) in perm.iter().enumerate() {
+        class_of[x] = idx % num_classes;
+    }
+
+    let mut buckets = vec![Vec::<usize>::new(); num_classes];
+    for (x, &q) in class_of.iter().enumerate() {
+        buckets[q].push(x);
+    }
+
+    let mut observe = vec![0u64; n];
+    for x in 0..n {
+        observe[x] = if class_of[x] == 0 { 1 } else { 0 };
+    }
+
+    let mut act = vec![vec![0usize; n]; c_len];
+    for x in 0..n {
+        let q = class_of[x];
+        let next_qs = [
+            (q + 1) % num_classes,
+            if q == 0 { 1 % num_classes } else { q },
+            if q == 0 {
+                1 % num_classes
+            } else if q < num_classes - 1 {
+                q + (num_classes - q) / 2
+            } else {
+                1 % num_classes
+            },
+            if q == 0 { 0 } else { q.saturating_sub(1).max(1) },
+            if q == 0 { 0 } else { (q + 2).min(num_classes - 1) },
+            if q == 0 { 2 % num_classes } else { q },
+            (q + (num_classes / 2).max(1)) % num_classes,
+            if q == 0 { 1 % num_classes } else { q },
+        ];
+        for (c_idx, &nq) in next_qs.iter().enumerate() {
+            let b = &buckets[nq];
+            let slot = (x + c_idx * 11 + (seed as usize)) % b.len();
+            act[c_idx][x] = b[slot];
+        }
+    }
+
+    (act, observe)
+}
+
+/// Family B (`|C| = 8`): deterministic Theta(N)-depth delay-chain Moore machine (`L = N/2`
+/// rungs of 2 equivalent microstates each; shortest distinguishing word for the top pair
+/// has length `N/2 - 1`), forcing Radix into `Theta(N)` full scans (`Theta(|C| * N^2)` ops)
+/// while Hopcroft processes each peeled rung along bounded predecessors (`O(|C| * N)` ops).
+fn build_deep_chain_splitter(n: usize, seed: u64) -> (Vec<Vec<usize>>, Vec<u64>) {
+    assert!(n >= 4 && n.is_multiple_of(2), "deep_chain_splitter expects even n >= 4");
+    let c_len = 8usize;
+    let rungs = n / 2;
+    let mut perm: Vec<usize> = (0..n).collect();
+    let mut rng = seed ^ 0x517C_C1B7_2722_0A95;
+    for i in (1..n).rev() {
+        rng = rng.wrapping_mul(6364136223846793005).wrapping_add(1442695040888963407);
+        let j = (rng as usize) % (i + 1);
+        perm.swap(i, j);
+    }
+
+    let mut class_of = vec![0usize; n];
+    let mut buckets = vec![Vec::<usize>::with_capacity(2); rungs];
+    for (idx, &x) in perm.iter().enumerate() {
+        let q = idx / 2;
+        class_of[x] = q;
+        buckets[q].push(x);
+    }
+
+    let mut observe = vec![0u64; n];
+    for x in 0..n {
+        observe[x] = if class_of[x] == 0 { 1 } else { 0 };
+    }
+
+    let mut act = vec![vec![0usize; n]; c_len];
+    for x in 0..n {
+        let q = class_of[x];
+        let next_qs = [
+            q.saturating_sub(1),
+            q,
+            if q == 0 { 0 } else { (q + 1).min(rungs - 1) },
+            if q == 0 { 0 } else { (q + 2).min(rungs - 1) },
+            if q == 0 { 0 } else { (q + 3).min(rungs - 1) },
+            if q == 0 { 0 } else { (q + 4).min(rungs - 1) },
+            if q == 0 { 0 } else { (q + 5).min(rungs - 1) },
+            q,
+        ];
+        for (c_idx, &nq) in next_qs.iter().enumerate() {
+            let b = &buckets[nq];
+            let slot = (x + c_idx) % b.len();
+            act[c_idx][x] = b[slot];
+        }
+    }
+
+    (act, observe)
+}
+
+#[derive(Debug, Clone)]
+struct HopcroftCompareRow {
+    family: &'static str,
+    n: usize,
+    c: usize,
+    true_classes: usize,
+    radix_ops: u64,
+    radix_passes: u64,
+    radix_ns: u64,
+    radix_allocs: usize,
+    hopcroft_ops: u64,
+    hopcroft_worklist_pops: u64,
+    hopcroft_ns: u64,
+    hopcroft_allocs: usize,
+    ratio_bps: u64,
+    oracle_matched: bool,
+}
+
+type MooreFamilyBuilder = fn(usize, u64) -> (Vec<Vec<usize>>, Vec<u64>);
+
+fn run_hopcroft_family_grid(
+    family: &'static str,
+    sizes: &[usize],
+    builder: MooreFamilyBuilder,
+    enforce_zero_alloc: bool,
+) -> Vec<HopcroftCompareRow> {
+    let c_len = 8usize;
+    let max_n = sizes.iter().copied().max().unwrap_or(16).max(16);
+    let mut radix_ws = RadixWorkspace::new(max_n, c_len);
+    let mut hopcroft_ws = HopcroftWorkspace::with_capacity(max_n, c_len, 16);
+
+    let mut rows = Vec::with_capacity(sizes.len());
+    for &n in sizes {
+        let (act, observe) = builder(n, 42);
+        let moore = Moore::new(act.clone(), observe.clone()).expect("valid Moore instance");
+        let (kernel_part, kernel_classes, _depth) = kernel_partition_and_count(&moore);
+
+        // Allocate single-size `RadixWorkspace` or run `refine_prefix_in_place` via exact `n`:
+        let _ = radix_ws.core.refine_prefix_in_place(n, &act, &observe);
+        let _ = hopcroft_ws.refine_in_place(&act, &observe);
+
+        let (((r_classes, r_ops), r_alloc), radix_ns) = {
+            let t0 = Instant::now();
+            let measured = if enforce_zero_alloc {
+                measure_allocs(|| radix_ws.core.refine_prefix_in_place(n, &act, &observe))
+            } else {
+                (
+                    radix_ws.core.refine_prefix_in_place(n, &act, &observe),
+                    AllocStats::default(),
+                )
+            };
+            (measured, t0.elapsed().as_nanos() as u64)
+        };
+
+        let (((h_classes, h_ops), h_alloc), hopcroft_ns) = {
+            let t0 = Instant::now();
+            let measured = if enforce_zero_alloc {
+                measure_allocs(|| hopcroft_ws.refine_in_place(&act, &observe))
+            } else {
+                (
+                    hopcroft_ws.refine_in_place(&act, &observe),
+                    AllocStats::default(),
+                )
+            };
+            (measured, t0.elapsed().as_nanos() as u64)
+        };
+
+        let oracle_matched = r_classes == kernel_classes
+            && h_classes == kernel_classes
+            && partitions_equivalent(&radix_ws.core.classes[..n], &kernel_part)
+            && partitions_equivalent(hopcroft_ws.classes(), &kernel_part);
+
+        let radix_total = r_ops.readout_evals + r_ops.transition_evals + r_ops.pair_checks;
+        let hopcroft_total = h_ops.readout_evals + h_ops.transition_evals + h_ops.pair_checks;
+        let ratio_bps = (hopcroft_total * 10_000)
+            .checked_div(radix_total)
+            .unwrap_or(10_000);
+
+        rows.push(HopcroftCompareRow {
+            family,
+            n,
+            c: c_len,
+            true_classes: kernel_classes,
+            radix_ops: radix_total,
+            radix_passes: r_ops.signature_passes,
+            radix_ns,
+            radix_allocs: r_alloc.alloc_calls,
+            hopcroft_ops: hopcroft_total,
+            hopcroft_worklist_pops: h_ops.signature_passes,
+            hopcroft_ns,
+            hopcroft_allocs: h_alloc.alloc_calls,
+            ratio_bps,
+            oracle_matched,
+        });
+    }
+    rows
 }
 
 #[derive(Debug, Clone)]
@@ -1019,6 +1500,30 @@ fn build_report(sizes: &[usize], edit_sizes: &[usize], edits: usize) -> Value {
     build_report_with_alloc_enforcement(sizes, edit_sizes, edits, true)
 }
 
+fn hopcroft_rows_to_json(rows: &[HopcroftCompareRow]) -> Vec<Value> {
+    rows.iter()
+        .map(|r| {
+            json!({
+                "family": r.family,
+                "n": r.n,
+                "c": r.c,
+                "true_classes": r.true_classes,
+                "radix_ops": r.radix_ops,
+                "radix_passes": r.radix_passes,
+                "radix_ns": r.radix_ns,
+                "radix_allocs": r.radix_allocs,
+                "hopcroft_ops": r.hopcroft_ops,
+                "hopcroft_worklist_pops": r.hopcroft_worklist_pops,
+                "hopcroft_ns": r.hopcroft_ns,
+                "hopcroft_allocs": r.hopcroft_allocs,
+                "ratio_bps": r.ratio_bps,
+                "hopcroft_lt_fifth_radix": r.hopcroft_ops.saturating_mul(5) < r.radix_ops,
+                "oracle_matched": r.oracle_matched,
+            })
+        })
+        .collect()
+}
+
 fn build_report_with_alloc_enforcement(
     sizes: &[usize],
     edit_sizes: &[usize],
@@ -1028,14 +1533,44 @@ fn build_report_with_alloc_enforcement(
     let scaling = run_scaling_grid(sizes);
     let edit_repair = run_edit_repair_grid(edit_sizes, edits);
     let controls = run_adversarial_controls(enforce_zero_alloc);
+    let family_a = run_hopcroft_family_grid(
+        "aliased_bursty_k16",
+        sizes,
+        build_aliased_bursty_k16,
+        enforce_zero_alloc,
+    );
+    let family_b = run_hopcroft_family_grid(
+        "deep_chain_splitter",
+        sizes,
+        build_deep_chain_splitter,
+        enforce_zero_alloc,
+    );
 
     let all_controls_passed = controls.iter().all(|c| c.passed);
+    let hopcroft_zero_alloc = family_a
+        .iter()
+        .chain(family_b.iter())
+        .all(|r| r.radix_allocs == 0 && r.hopcroft_allocs == 0);
     let all_zero_alloc = scaling
         .iter()
         .all(|r| r.refine_allocs == 0 && r.steady_check_allocs == 0)
-        && edit_repair.iter().all(|r| r.steady_zero_alloc);
+        && edit_repair.iter().all(|r| r.steady_zero_alloc)
+        && hopcroft_zero_alloc;
+    let hopcroft_oracle_matched = family_a
+        .iter()
+        .chain(family_b.iter())
+        .all(|r| r.oracle_matched);
     let all_agree = scaling.iter().all(|r| r.kernel_agree)
-        && edit_repair.iter().all(|r| r.all_oracle_matched);
+        && edit_repair.iter().all(|r| r.all_oracle_matched)
+        && hopcroft_oracle_matched;
+    let family_b_crossover_n = family_b
+        .iter()
+        .find(|r| r.hopcroft_ops.saturating_mul(5) < r.radix_ops)
+        .map(|r| r.n);
+    let family_b_tail_beats_5x = family_b
+        .iter()
+        .filter(|r| r.n >= 128)
+        .all(|r| r.hopcroft_ops.saturating_mul(5) < r.radix_ops);
     let crossover_n = scaling
         .iter()
         .find(|r| r.refiner_ops < r.bfs_ops)
@@ -1093,11 +1628,14 @@ fn build_report_with_alloc_enforcement(
         })
         .collect();
 
-    let ok = all_controls_passed && (!enforce_zero_alloc || all_zero_alloc) && all_agree;
+    let ok = all_controls_passed
+        && (!enforce_zero_alloc || all_zero_alloc)
+        && all_agree
+        && family_b_tail_beats_5x;
 
     json!({
         "ok": ok,
-        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances; bounded to parameterized C=3 aliased Moore family.",
+        "claim_scope": "HYP-B1 and Finding B-4 behavioral quotient refinement benchmark across finite Moore instances: C=3 aliased Moore scaling/edit repair plus |C|=8 RadixWorkspace vs HopcroftWorkspace across aliased_bursty_k16 (Family A) and deep_chain_splitter (Family B).",
         "summary": {
             "sizes": sizes,
             "edit_sizes": edit_sizes,
@@ -1107,9 +1645,19 @@ fn build_report_with_alloc_enforcement(
             "all_oracle_matched": all_agree,
             "crossover_n": crossover_n,
             "edit_crossover_n": edit_crossover_n,
+            "hopcroft_zero_alloc": hopcroft_zero_alloc,
+            "hopcroft_oracle_matched": hopcroft_oracle_matched,
+            "family_b_hopcroft_crossover_n": family_b_crossover_n,
         },
         "scaling_grid": scaling_json,
         "edit_repair_grid": edit_json,
+        "hopcroft_comparison": {
+            "aliased_bursty_k16": hopcroft_rows_to_json(&family_a),
+            "deep_chain_splitter": hopcroft_rows_to_json(&family_b),
+            "all_zero_alloc": hopcroft_zero_alloc,
+            "all_oracle_matched": hopcroft_oracle_matched,
+            "family_b_hopcroft_crossover_n": family_b_crossover_n,
+        },
         "controls": controls_json,
     })
 }
@@ -1194,6 +1742,22 @@ fn main() {
                 );
             }
         }
+        for key in ["aliased_bursty_k16", "deep_chain_splitter"] {
+            if let Some(arr) = report["hopcroft_comparison"][key].as_array() {
+                for r in arr {
+                    println!(
+                        "  hopcroft[{key}] N={:<4} k={:<4} radix_ops={:<8} hop_ops={:<6} ratio_bps={:<5} allocs=({},{})",
+                        r["n"],
+                        r["true_classes"],
+                        r["radix_ops"],
+                        r["hopcroft_ops"],
+                        r["ratio_bps"],
+                        r["radix_allocs"],
+                        r["hopcroft_allocs"],
+                    );
+                }
+            }
+        }
         if let Some(arr) = report["controls"].as_array() {
             for c in arr {
                 println!("  [{}] {} ({})", if c["passed"].as_bool() == Some(true) { "PASS" } else { "FAIL" }, c["name"], c["detail"]);
@@ -1251,10 +1815,63 @@ mod tests {
             let (b_part, b_classes, _) = product_bfs_partition(&act, &obs);
             let mut ws = RefinementWorkspace::new(n, c);
             let (r_classes, _) = ws.refine_in_place(&act, &obs);
+            let mut hws = HopcroftWorkspace::with_capacity(n, c, 3);
+            let (h_classes, _) = hws.refine_in_place(&act, &obs);
             assert_eq!(r_classes, k_classes, "trial={trial} r vs k");
+            assert_eq!(h_classes, k_classes, "trial={trial} h vs k");
             assert_eq!(b_classes, k_classes, "trial={trial} b vs k");
             assert!(partitions_equivalent(ws.classes(), &k_part), "trial={trial} partition r vs k");
+            assert!(partitions_equivalent(hws.classes(), &k_part), "trial={trial} partition h vs k");
             assert!(partitions_equivalent(&b_part, &k_part), "trial={trial} partition b vs k");
+        }
+    }
+
+    #[test]
+    fn hopcroft_edge_cases_and_workspace_reuse_match_kernel() {
+        let mut hws = HopcroftWorkspace::with_capacity(64, 8, 16);
+
+        // 0. Empty state set (`n = 0`) and zero-context Moore machine (`c = 0`)
+        let (k0, _) = hws.refine_in_place(&vec![vec![]; 2], &[]);
+        assert_eq!(k0, 0);
+        assert!(hws.classes().is_empty());
+
+        let act_c0: Vec<Vec<usize>> = Vec::new();
+        let obs_c0 = vec![10u64, 20, 10, 30];
+        let m_c0 = Moore::new(act_c0.clone(), obs_c0.clone()).expect("c=0 moore");
+        let (k_part_c0, k_c0, _) = kernel_partition_and_count(&m_c0);
+        let (h_c0, _) = hws.refine_in_place(&act_c0, &obs_c0);
+        assert_eq!(h_c0, k_c0);
+        assert!(partitions_equivalent(hws.classes(), &k_part_c0));
+
+        // 1. Single-state Moore machine
+        let act1 = vec![vec![0]; 3];
+        let obs1 = vec![7u64];
+        let (k1, _) = hws.refine_in_place(&act1, &obs1);
+        assert_eq!(k1, 1);
+        assert_eq!(hws.classes(), &[0]);
+
+        // 2. Uniform observations (all equivalent)
+        let act_u = vec![vec![1, 2, 0, 3], vec![2, 0, 3, 1]];
+        let obs_u = vec![42u64; 4];
+        let (ku, _) = hws.refine_in_place(&act_u, &obs_u);
+        assert_eq!(ku, 1);
+        assert_eq!(hws.classes(), &[0, 0, 0, 0]);
+
+        // 3. Discrete observations (already singletons)
+        let (kd, _) = hws.refine_in_place(&act_u, &[10, 20, 30, 40]);
+        assert_eq!(kd, 4);
+        assert!(partitions_equivalent(hws.classes(), &[0, 1, 2, 3]));
+
+        // 4. Reuse same workspace on Family A (k=16) and Family B (n=32)
+        for (act, obs) in [
+            build_aliased_bursty_k16(64, 99),
+            build_deep_chain_splitter(32, 99),
+        ] {
+            let m = Moore::new(act.clone(), obs.clone()).unwrap();
+            let (k_part, k_classes, _) = kernel_partition_and_count(&m);
+            let (h_classes, _) = hws.refine_in_place(&act, &obs);
+            assert_eq!(h_classes, k_classes);
+            assert!(partitions_equivalent(hws.classes(), &k_part));
         }
     }
 

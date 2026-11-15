@@ -327,3 +327,276 @@ end WitnessedDifference.IncrementalF2Repair
 #print axioms WitnessedDifference.IncrementalF2Repair.matMulRow_rowUpdate
 #print axioms WitnessedDifference.IncrementalF2Repair.rowAdd_preserves_mul
 #print axioms WitnessedDifference.IncrementalF2Repair.tri_toggle_breaks_static_cocycle
+
+/-! ### Part 6: Coupled `(D0, D1)` Chain-Law Preservation and Transport
+
+Notice that Parts 1-3 above operate on unbounded `Mat := Nat → Nat → Bool` with `4 × 3`
+`diamondD0 : Mat`. For finite coupled 2-complexes `(D1 : F2Mat nC nE, D0 : F2Mat nE nV)`,
+this section defines dimension-indexed `F2Mat`, `F2Vec`, `zeroMat`, `zeroVec`, `matMul`,
+`matVec`, `rowAdd`, `colAdd`, `vecAddBit`, and `ChainLaw`, keeping Part 3 declarations
+unchanged.
+
+Parameter convention for `rowAdd`, `colAdd`, and `vecAddBit`:
+- `rowAdd M dst src`: overwrites row `dst` with `(row dst) xor (row src)` (adds `src` into `dst`).
+- `colAdd M target addend`: overwrites column `target` with `(col target) xor (col addend)`
+  (adds `addend` into `target`). Thus the adjoint companion of `rowAdd D0 dst src` is
+  `colAdd D1 src dst`, which adds column `dst` of `D1` into column `src` of `D1`.
+- `vecAddBit v dst src`: overwrites entry `dst` with `(v dst) xor (v src)` (adds bit `src` into `dst`).
+-/
+namespace WitnessedDifference.IncrementalF2Repair.CoupledChain
+
+abbrev F2Vec (n : Nat) : Type := Fin n → Bool
+abbrev F2Mat (R C : Nat) : Type := Fin R → Fin C → Bool
+
+def zeroVec {n : Nat} : F2Vec n := fun _ => false
+def zeroMat {R C : Nat} : F2Mat R C := fun _ _ => false
+
+private def xorFin : {n : Nat} → (Fin n → Bool) → Bool
+  | 0, _ => false
+  | _ + 1, f => xor (f 0) (xorFin (fun i => f i.succ))
+
+private theorem xor_false_r (a : Bool) : xor a false = a := by
+  cases a <;> rfl
+
+private theorem false_xor_l (a : Bool) : xor false a = a := by
+  cases a <;> rfl
+
+private theorem xor_self_f (a : Bool) : xor a a = false := by
+  cases a <;> rfl
+
+private theorem xor_comm_f (a b : Bool) : xor a b = xor b a := by
+  cases a <;> cases b <;> rfl
+
+private theorem xor_assoc_f (a b c : Bool) : xor (xor a b) c = xor a (xor b c) := by
+  cases a <;> cases b <;> cases c <;> rfl
+
+private theorem and_xor_left_f (a b c : Bool) : ((xor a b) && c) = xor (a && c) (b && c) := by
+  cases a <;> cases b <;> cases c <;> rfl
+
+private theorem and_xor_right_f (a b c : Bool) : (a && (xor b c)) = xor (a && b) (a && c) := by
+  cases a <;> cases b <;> cases c <;> rfl
+
+private theorem xorFin_add {n : Nat} (f g : Fin n → Bool) :
+    xorFin (fun i => xor (f i) (g i)) = xor (xorFin f) (xorFin g) := by
+  induction n with
+  | zero => rfl
+  | succ k ih =>
+    simp only [xorFin]
+    rw [ih (fun i => f i.succ) (fun i => g i.succ)]
+    rw [xor_assoc_f, xor_assoc_f]
+    congr 1
+    rw [← xor_assoc_f, ← xor_assoc_f, xor_comm_f (g 0) (xorFin (fun i => f i.succ))]
+
+private theorem xorFin_zero (n : Nat) : xorFin (n := n) (fun _ => false) = false := by
+  induction n with
+  | zero => rfl
+  | succ m ihm =>
+    simp only [xorFin]
+    rw [ihm]
+    rfl
+
+private theorem xorFin_single {n : Nat} (j : Fin n) (w : Bool) :
+    xorFin (fun i => if i = j then w else false) = w := by
+  induction n with
+  | zero => exact Fin.elim0 j
+  | succ k ih =>
+    simp only [xorFin]
+    cases j using Fin.cases with
+    | zero =>
+      have hsucc : (fun i : Fin k => if i.succ = (0 : Fin (k + 1)) then w else false) =
+          fun _ => false := by
+        funext i
+        rw [if_neg (Fin.succ_ne_zero i)]
+      rw [if_pos rfl, hsucc, xorFin_zero k, xor_false_r]
+    | succ j0 =>
+      have hne0 : (0 : Fin (k + 1)) ≠ j0.succ := (Fin.succ_ne_zero j0).symm
+      have hsub : (fun i : Fin k => if i.succ = j0.succ then w else false) =
+          (fun i : Fin k => if i = j0 then w else false) := by
+        funext i
+        by_cases h : i = j0
+        · rw [if_pos (congrArg Fin.succ h), if_pos h]
+        · rw [if_neg (fun h' => h (Fin.succ_inj.mp h')), if_neg h]
+      rw [if_neg hne0, hsub, ih j0, false_xor_l]
+
+private def decForallFin : {n : Nat} → (P : Fin n → Prop) → [DecidablePred P] → Decidable (∀ i, P i)
+  | 0, _, _ => isTrue (fun i => Fin.elim0 i)
+  | _ + 1, P, h =>
+    match h 0, decForallFin (fun i => P i.succ) with
+    | isTrue h0, isTrue ht => isTrue (Fin.cases h0 ht)
+    | isFalse h0, _ => isFalse (fun hall => h0 (hall 0))
+    | _, isFalse ht => isFalse (fun hall => ht (fun i => hall i.succ))
+
+instance instDecidableEqFinFun {n : Nat} {α : Type} [DecidableEq α] : DecidableEq (Fin n → α) :=
+  fun f g =>
+    match decForallFin (fun i => f i = g i) with
+    | isTrue h => isTrue (funext h)
+    | isFalse h => isFalse (fun hfg => h (fun i => congrFun hfg i))
+
+def matVec {R C : Nat} (M : F2Mat R C) (x : F2Vec C) : F2Vec R :=
+  fun r => xorFin (fun c => M r c && x c)
+
+def matMul {A B C : Nat} (M : F2Mat A B) (N : F2Mat B C) : F2Mat A C :=
+  fun a c => xorFin (fun b => M a b && N b c)
+
+def rowAdd {R C : Nat} (M : F2Mat R C) (dst src : Fin R) : F2Mat R C :=
+  fun r c => if r = dst then xor (M dst c) (M src c) else M r c
+
+def colAdd {R C : Nat} (M : F2Mat R C) (dst src : Fin C) : F2Mat R C :=
+  fun r c => if c = dst then xor (M r dst) (M r src) else M r c
+
+def vecAddBit {n : Nat} (v : F2Vec n) (dst src : Fin n) : F2Vec n :=
+  fun i => if i = dst then xor (v dst) (v src) else v i
+
+def ChainLaw {nC nE nV : Nat} (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) : Prop :=
+  matMul D1 D0 = zeroMat
+
+instance {nC nE nV : Nat} (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) : Decidable (ChainLaw D1 D0) :=
+  inferInstanceAs (Decidable (matMul D1 D0 = zeroMat))
+
+theorem colAdd_self_cancel {R C : Nat} (M : F2Mat R C) (dst src : Fin C) (hne : dst ≠ src) :
+    colAdd (colAdd M dst src) dst src = M := by
+  funext r c
+  dsimp only [colAdd]
+  by_cases hcd : c = dst
+  · rw [if_pos hcd, if_pos rfl, if_neg hne.symm, hcd, xor_assoc_f, xor_self_f, xor_false_r]
+  · rw [if_neg hcd, if_neg hcd]
+
+theorem vecAddBit_self_cancel {n : Nat} (v : F2Vec n) (dst src : Fin n) (hne : dst ≠ src) :
+    vecAddBit (vecAddBit v dst src) dst src = v := by
+  funext i
+  dsimp only [vecAddBit]
+  by_cases hid : i = dst
+  · rw [if_pos hid, if_pos rfl, if_neg hne.symm, hid, xor_assoc_f, xor_self_f, xor_false_r]
+  · rw [if_neg hid, if_neg hid]
+
+theorem rowAdd_self_cancel {R C : Nat} (M : F2Mat R C) (dst src : Fin R) (hne : dst ≠ src) :
+    rowAdd (rowAdd M dst src) dst src = M := by
+  funext r c
+  dsimp only [rowAdd]
+  by_cases hrd : r = dst
+  · rw [if_pos hrd, if_pos rfl, if_neg hne.symm, hrd, xor_assoc_f, xor_self_f, xor_false_r]
+  · rw [if_neg hrd, if_neg hrd]
+
+private theorem coupled_entry_decomp {nE : Nat}
+    (a b : Fin nE → Bool) (dst src : Fin nE) (hne : dst ≠ src) :
+    xorFin (fun e => (if e = src then xor (a src) (a dst) else a e) &&
+        (if e = dst then xor (b dst) (b src) else b e)) =
+      xorFin (fun e => a e && b e) := by
+  let K : Bool := a dst && b src
+  have hpoint :
+      (fun e : Fin nE =>
+          (if e = src then xor (a src) (a dst) else a e) &&
+          (if e = dst then xor (b dst) (b src) else b e)) =
+      (fun e : Fin nE =>
+          xor (a e && b e)
+            (xor (if e = src then K else false) (if e = dst then K else false))) := by
+    funext e
+    by_cases hes : e = src
+    · subst hes
+      rw [if_pos rfl, if_neg hne.symm, if_pos rfl, if_neg hne.symm]
+      rw [and_xor_left_f, xor_false_r]
+    · by_cases hed : e = dst
+      · subst hed
+        rw [if_neg hne, if_pos rfl, if_neg hne, if_pos rfl]
+        rw [and_xor_right_f, false_xor_l]
+      · rw [if_neg hes, if_neg hed, if_neg hes, if_neg hed, xor_self_f, xor_false_r]
+  rw [hpoint, xorFin_add, xorFin_add, xorFin_single src K, xorFin_single dst K, xor_self_f,
+    xor_false_r]
+
+/-- Coupled `(D1, D0)` shear preserves `matMul`: adding row `src` into row `dst` (`dst ≠ src`)
+of `D0` via `rowAdd D0 dst src`, paired with adding column `dst` into column `src` of `D1` via
+`colAdd D1 src dst`, leaves `matMul D1 D0` unchanged. -/
+theorem coupled_colAdd_rowAdd_mul {nC nE nV : Nat}
+    (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) (dst src : Fin nE) (hne : dst ≠ src) :
+    matMul (colAdd D1 src dst) (rowAdd D0 dst src) = matMul D1 D0 := by
+  funext f v
+  exact coupled_entry_decomp (fun e => D1 f e) (fun e => D0 e v) dst src hne
+
+theorem coupled_preserves_chainLaw {nC nE nV : Nat}
+    (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) (dst src : Fin nE) (hne : dst ≠ src)
+    (hchain : ChainLaw D1 D0) :
+    ChainLaw (colAdd D1 src dst) (rowAdd D0 dst src) := by
+  unfold ChainLaw at hchain ⊢
+  rw [coupled_colAdd_rowAdd_mul D1 D0 dst src hne, hchain]
+
+theorem coupled_chainLaw_iff {nC nE nV : Nat}
+    (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) (dst src : Fin nE) (hne : dst ≠ src) :
+    ChainLaw (colAdd D1 src dst) (rowAdd D0 dst src) ↔ ChainLaw D1 D0 := by
+  unfold ChainLaw
+  rw [coupled_colAdd_rowAdd_mul D1 D0 dst src hne]
+
+/-- Cocycle/boundary transport under the coupled adjoint shear: modifying column `src` of `D1`
+by column `dst` (`colAdd D1 src dst`) pairs with modifying bit `dst` of `z` by bit `src`
+(`vecAddBit z dst src`) so `matVec (colAdd D1 src dst) (vecAddBit z dst src) = matVec D1 z`. -/
+theorem coupled_cocycle_transport {nC nE : Nat}
+    (D1 : F2Mat nC nE) (z : F2Vec nE) (dst src : Fin nE) (hne : dst ≠ src) :
+    matVec (colAdd D1 src dst) (vecAddBit z dst src) = matVec D1 z := by
+  funext f
+  exact coupled_entry_decomp (fun e => D1 f e) z dst src hne
+
+/-- Flat coboundary transport under row addition on `D0`: adding row `src` into row `dst` of `D0`
+transforms `matVec D0 x` by `vecAddBit (matVec D0 x) dst src`. -/
+theorem coupled_flat_transport {nE nV : Nat}
+    (D0 : F2Mat nE nV) (x : F2Vec nV) (dst src : Fin nE) :
+    matVec (rowAdd D0 dst src) x = vecAddBit (matVec D0 x) dst src := by
+  funext e
+  dsimp only [matVec, rowAdd, vecAddBit]
+  by_cases hed : e = dst
+  · rw [if_pos hed]
+    have hfun : (fun c => (if e = dst then xor (D0 dst c) (D0 src c) else D0 e c) && x c) =
+        fun c => xor (D0 dst c && x c) (D0 src c && x c) := by
+      funext c
+      rw [if_pos hed, and_xor_left_f]
+    rw [hfun, xorFin_add]
+  · rw [if_neg hed]
+    have hfun : (fun c => (if e = dst then xor (D0 dst c) (D0 src c) else D0 e c) && x c) =
+        fun c => D0 e c && x c := by
+      funext c
+      rw [if_neg hed]
+    rw [hfun]
+
+private def listToVec {n : Nat} (xs : List Bool) : F2Vec n :=
+  fun i => xs.getD i.val false
+
+private def listsToMat {R C : Nat} (rows : List (List Bool)) : F2Mat R C :=
+  fun r c => (rows.getD r.val []).getD c.val false
+
+/-- Concrete 4-vertex, 5-edge diamond graph incidence `D0 : F2Mat 5 4` (`K_4` minus one edge):
+`e0=(0,1)`, `e1=(1,2)`, `e2=(0,2)`, `e3=(0,3)`, `e4=(2,3)`. -/
+def diamondD0 : F2Mat 5 4 :=
+  listsToMat
+    [ [true, true, false, false]
+    , [false, true, true, false]
+    , [true, false, true, false]
+    , [true, false, false, true]
+    , [false, false, true, true]
+    ]
+
+/-- Two triangular 2-cells closing `diamondD0`: `t0=(e0,e1,e2)` and `t1=(e2,e3,e4)`. -/
+def diamondD1 : F2Mat 2 5 :=
+  listsToMat
+    [ [true, true, true, false, false]
+    , [false, false, true, true, true]
+    ]
+
+theorem diamond_chainLaw : ChainLaw diamondD1 diamondD0 := by decide
+
+theorem uncoupled_diamond_breaks_chainLaw :
+    ¬ ChainLaw diamondD1 (rowAdd diamondD0 0 3) := by decide
+
+theorem coupled_diamond_preserves_chainLaw :
+    ChainLaw (colAdd diamondD1 3 0) (rowAdd diamondD0 0 3) := by decide
+
+end WitnessedDifference.IncrementalF2Repair.CoupledChain
+
+#print axioms WitnessedDifference.IncrementalF2Repair.tri_toggle_breaks_static_cocycle
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.colAdd_self_cancel
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.vecAddBit_self_cancel
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_colAdd_rowAdd_mul
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_preserves_chainLaw
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_chainLaw_iff
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_cocycle_transport
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_flat_transport
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.diamond_chainLaw
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.uncoupled_diamond_breaks_chainLaw
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_diamond_preserves_chainLaw
