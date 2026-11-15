@@ -1,0 +1,69 @@
+{
+  "schema": "omega_codex.f3_numerical_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "ebac995de81a772340efd08600f2eb8695b2fae6",
+  "verified_remote_main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "inputs": [
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_density.rs",
+      "sha256": "b6ee51280b4906324aa0ff025c4024de5618a8ecdaae92e643a8c0f96903adfa"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/corpus.json",
+      "sha256": "2823891978ea5672a522b6cb18954f74d32eb1e1e8627dba0b4847225307c989"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json",
+      "sha256": "1a2d33884420ee51e400aba0ef4e0aecfe02360c30d5b26820bf810908003a22"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.bin",
+      "sha256": "492988c7cace87dea17d83a32ea3340e3a5da90368c4c10a7f9dd5a8f42b4a73"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean",
+      "sha256": "91b6fb6c28c1679f2f7091cbc4ac0490b6b77cf9e2ec8effb5cbcef50a74d896"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/lean_comparison.tsv",
+      "sha256": "e4ea0052090da1e07aec52990af27fb5e2fb7a6ce408a362c69f62c90441abc5"
+    },
+    {
+      "path": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/evidence/lean.json",
+      "sha256": "36481c06e580dd26070add3c1136db258094e769f73aed84ba1011ee35a8fe58"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    }
+  ],
+  "reused_lean_theorems": 20,
+  "new_lean_theorems": 0,
+  "complete_f3_import": false,
+  "lggr_deletion_eligible": false,
+  "all_input_numpy_bitwise_equivalence": false
+}

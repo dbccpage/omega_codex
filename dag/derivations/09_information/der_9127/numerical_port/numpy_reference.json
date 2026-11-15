@@ -1,0 +1,347 @@
+{
+  "schema": "omega_codex.f3_numpy_reference/1",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.4.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+  "corpus_sha256": "2823891978ea5672a522b6cb18954f74d32eb1e1e8627dba0b4847225307c989",
+  "driver_sha256": "2289f039270393943e2a9bd992163a2313011664493c8a39e9db863d6542ff65",
+  "reference_sha256": "492988c7cace87dea17d83a32ea3340e3a5da90368c4c10a7f9dd5a8f42b4a73",
+  "layout": "model order; each model has grid 1001, probes 15, source points 5; each row is 4 little-endian binary64 values: alpha, C, D, S",
+  "models": 16,
+  "rows": 16336,
+  "bytes": 522752,
+  "maxima": [
+    {
+      "name": "default",
+      "alpha_bits": "4598175219545276416",
+      "score_bits": "4604255079042226586",
+      "index": 250
+    },
+    {
+      "name": "low_defect",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607092346807469998",
+      "index": 1000
+    },
+    {
+      "name": "zero_defect",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607182418800017408",
+      "index": 1000
+    },
+    {
+      "name": "linear_peak",
+      "alpha_bits": "4602678819172646912",
+      "score_bits": "4598175219545276416",
+      "index": 500
+    },
+    {
+      "name": "constant",
+      "alpha_bits": "0",
+      "score_bits": "4604930618986332160",
+      "index": 0
+    },
+    {
+      "name": "zero_tie",
+      "alpha_bits": "0",
+      "score_bits": "0",
+      "index": 0
+    },
+    {
+      "name": "clipped_high",
+      "alpha_bits": "0",
+      "score_bits": "0",
+      "index": 0
+    },
+    {
+      "name": "clipped_low",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607182418800017408",
+      "index": 1000
+    },
+    {
+      "name": "fractional",
+      "alpha_bits": "4603291308721969300",
+      "score_bits": "4603074770162417267",
+      "index": 568
+    },
+    {
+      "name": "unclipped_capability",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4602678819172646912",
+      "index": 1000
+    },
+    {
+      "name": "negative_kappa",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607182418800017408",
+      "index": 1000
+    },
+    {
+      "name": "negative_gamma_c",
+      "alpha_bits": "0",
+      "score_bits": "9218868437227405312",
+      "index": 0
+    },
+    {
+      "name": "negative_gamma_d",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4596373779694328216",
+      "index": 1000
+    },
+    {
+      "name": "zero_exponents",
+      "alpha_bits": "0",
+      "score_bits": "4596373779694328216",
+      "index": 0
+    },
+    {
+      "name": "nan_capability",
+      "alpha_bits": "0",
+      "score_bits": "9221120237041090560",
+      "index": 0
+    },
+    {
+      "name": "infinite_kappa",
+      "alpha_bits": "0",
+      "score_bits": "18444492273895866368",
+      "index": 0
+    }
+  ],
+  "warnings": [
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in power",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in sqrt",
+      "line": 1023
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in power",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1025
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1024
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in multiply",
+      "line": 1024
+    }
+  ],
+  "source_unchanged": true
+}

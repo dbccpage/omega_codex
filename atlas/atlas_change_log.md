@@ -434,3 +434,7 @@ Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits
 The [derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md) proves strict rise, strict fall and a unique maximum under an explicit mean-value premise, reusing current Omega derivative proofs and three archived integer proofs. Twenty checked declarations include constructed rational quadratic witnesses and an endpoint counterexample. Independent Rust and actual Lean compare 606 records with 33 corrupted-table controls and sixteen false proof variants. The paper and source fixtures are preserved.
 
 A source-compatible real host and mean-value existence theorem remain open (OWE-204). The original fractional-power/clipped curve and 1001-point grid optimizer Rust checks also remain pending. The conditional rational proof does not complete real-valued F3; no LGGR deletion is eligible.
+
+### 2026-11-14 — DER-9127 published numerical helper port
+
+[The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9127 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.

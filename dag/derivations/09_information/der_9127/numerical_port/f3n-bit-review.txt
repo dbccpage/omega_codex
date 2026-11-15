@@ -1,0 +1,5 @@
+model=14 row=1001 field=2 rust=9221120237041090560 numpy=18444492273895866368 rust_nan=true numpy_nan=true
+model=14 row=1002 field=2 rust=9221120237041090560 numpy=18444492273895866368 rust_nan=true numpy_nan=true
+model=14 row=1014 field=0 rust=9221120237041090560 numpy=18444492273895866368 rust_nan=true numpy_nan=true
+model=14 row=1014 field=2 rust=9221120237041090560 numpy=18444492273895866368 rust_nan=true numpy_nan=true
+BIT REVIEW: zero finite bit differences; four NaN representation differences

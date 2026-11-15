@@ -25234,7 +25234,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9127` — LGGR-F3-CONDITIONAL-SINGLE-CROSSING: LGGR F3: strict reversal with an explicit mean-value premise
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
-- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_single_crossing.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_single_crossing.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_activation_density.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit inte...

@@ -127,3 +127,8 @@ dag/derivations/09_information/der_9127/evidence/** -text
 dag/derivations/09_information/der_9127/evidence/*execution.txt -whitespace
 
 research/products/2026-11-13_omega_products/s4/review/f3_single_crossing/** -text
+
+# Preserve source-bound F3 numerical fixtures and raw execution logs.
+dag/derivations/09_information/der_9127/numerical_port/** -text
+dag/derivations/09_information/der_9127/numerical_port/*.txt -whitespace
+dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json whitespace=cr-at-eol

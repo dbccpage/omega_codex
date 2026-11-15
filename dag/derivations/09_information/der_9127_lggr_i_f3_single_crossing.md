@@ -25,7 +25,7 @@ The endpointSpike curve agrees with the peak below 1 but is 1 at the endpoint. L
 
 Controls distinguish identity/no crossing/boundary maximum, constant/zero derivative, opposite crossing at a bowl, three sign changes, and the endpoint spike. The cubic sign-control is an explicitly declared slope example, not a claim about the source capability model.
 
-The original Python curve uses fractional powers and clipping; its optimizer uses a 1001-point grid and first-maximum tie behavior. That numeric port remains a separate missing check. This rational witness is not substituted for the published five-point curve fixture or grid-search behavior.
+The original Python curve uses fractional powers and clipping; its optimizer uses a 1001-point grid and first-maximum tie behavior. The [source-bound Rust supplement](f3_activation_numerics.md) now supplies that port with explicit floating-point and API limits. The rational witness is not substituted for the published five-point curve fixture or grid-search behavior.
 
 ## Reproduction and custody
 Use the pinned local Lean toolchain and warm offline Cargo cache:
