@@ -20,11 +20,7 @@ pub fn fiber_spreads(table: &[(i64, i64)]) -> BTreeMap<i64, i64> {
 
 /// Worst doubled error of a predictor g(y) over the table: max 2|f(h) - g(O(h))|.
 pub fn worst_doubled_error<G: Fn(i64) -> i64>(table: &[(i64, i64)], g: G) -> i64 {
-    table
-        .iter()
-        .map(|(y, f)| 2 * (f - g(*y)).abs())
-        .max()
-        .unwrap_or(0)
+    table.iter().map(|(y, f)| 2 * (f - g(*y)).abs()).max().unwrap_or(0)
 }
 
 /// The doubled minimax value: max over fibers of W_f(y).

@@ -10,6 +10,7 @@ use std::{
     time::{SystemTime, UNIX_EPOCH},
 };
 #[allow(dead_code)]
+#[rustfmt::skip]
 #[path = "../../../../../dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs"]
 mod source;
 const DIR: &str = "dag/derivations/09_information/lggr_minimax_recovery";
@@ -342,9 +343,8 @@ fn native_proofs_source_bridges_and_rational_oracle() {
                 "source_streaming",
             ] {
                 assert!(
-                    output
-                        .lines()
-                        .any(|l| l == format!(
+                    output.lines().any(|l| l
+                        == format!(
                             "'LggrMinimaxRecovery.{name}' depends on axioms: [propext, Quot.sound]"
                         )),
                     "missing axiom report {name}"
