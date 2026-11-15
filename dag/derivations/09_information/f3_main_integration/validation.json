@@ -1,0 +1,613 @@
+{
+  "schema": "omega.lggr.main_integration/1",
+  "pr": 174,
+  "base": "bc63c8707b54d93cf05c54ca6444547be3dc56e3",
+  "source_head": "87a8f232b6d5e5bec02ac724a4861864df090d57",
+  "verification_revision": "959c6d5bbd1bad0e4205ae9f5ef1e34eb275d26d",
+  "notes": {
+    "dag": {
+      "nodes": 594,
+      "derived": 502,
+      "owed": 82,
+      "imagined": 10,
+      "modules": 376,
+      "theorems": 10107,
+      "edges": 1875,
+      "admissions": 729,
+      "open": 69,
+      "der": 329,
+      "wdp": 284
+    },
+    "regression_final": [
+      {
+        "target": "wdp_adversarial_critiques",
+        "status": "ok",
+        "passed": 11,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions.log"
+      },
+      {
+        "target": "test_adversarial_dag_stress",
+        "status": "ok",
+        "passed": 21,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions.log"
+      },
+      {
+        "target": "test_build_dag",
+        "status": "ok",
+        "passed": 3,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions.log"
+      },
+      {
+        "target": "test_dag_mutations",
+        "status": "ok",
+        "passed": 32,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-fixed.log"
+      },
+      {
+        "target": "test_e2e_wdp_suite",
+        "status": "ok",
+        "passed": 126,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-finish.log"
+      },
+      {
+        "target": "test_derivation_dag",
+        "status": "ok",
+        "passed": 23,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-finish.log"
+      },
+      {
+        "target": "test_test_gap_catalog",
+        "status": "ok",
+        "passed": 13,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-finish.log"
+      },
+      {
+        "target": "test_codex_spine",
+        "status": "ok",
+        "passed": 7,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-finish.log"
+      },
+      {
+        "target": "test_dag_scope_counts",
+        "status": "ok",
+        "passed": 5,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-finish.log"
+      },
+      {
+        "target": "test_tripartite_correspondence_audit",
+        "status": "ok",
+        "passed": 6,
+        "failed": 0,
+        "ignored": 0,
+        "log": ".lake/pr174-audit-retry-regressions-finish.log"
+      }
+    ],
+    "regression_total": 247,
+    "id_mapping": {
+      "historical_f3": "DER-9127",
+      "current_f3": "DER-9132",
+      "current_f2": "DER-9127"
+    },
+    "historical_f3_proof_and_gated_receipt_byte_preserved": true,
+    "linker_retry_environment": {
+      "_LINK_": "/DEBUG:NONE"
+    },
+    "linker_reference": "https://learn.microsoft.com/en-us/cpp/build/reference/debug-generate-debug-info?view=msvc-170",
+    "gates_reused": "Full Lake and S1-S4 passed before the documentation/ID/F2-registration integration. Their source files and registered Lean roots are unchanged; the separately registered F2 module was replayed directly."
+  },
+  "execution": [
+    {
+      "label": "full-lake",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-full-lake.txt",
+      "sha256": "966888312827afc9b56af3698f00be48e2299cfe9ada1015324722e52af86ea9",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "s1",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-s1.txt",
+      "sha256": "e633f0afd742d59cbdfe36822a650e39eab270f894f138eb9a0d5aa8bf2876a3",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 2,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 1,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 11,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 1,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "s2",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-s2.txt",
+      "sha256": "4d27bf134efdb692f3accf760a92df43ec5fa47c59d586517130a7946f4aa7bb",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 1,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 4,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 2,
+          "failed": 0,
+          "ignored": 1
+        },
+        {
+          "result": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 1,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "s3",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-s3.txt",
+      "sha256": "ed03a8664bb5ab741e5528dd671e16dfc9e410ed4276853ca0614fc0a47e51ac",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "s4",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-s4.txt",
+      "sha256": "6766d7b1623e5b2e9288e0ade18bab8ecbdf053ba13d16bdf8ac193a97266173",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 1,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 1,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 4,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 0,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "rust-build",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-main-refresh-rust-build.txt",
+      "sha256": "b8868f18727ae6e50a7ce9a1763fb2a8d075e10c506821ef8bcb91304a6bb86d",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "fisher-compile",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-main-refresh-fisher-compile.txt",
+      "sha256": "8adcbc0bdebff03734b56e269aad04d4a7667c2487cf0275a035eea11d8cc426",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "registered-f3",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-main-refresh-registered-f3.txt",
+      "sha256": "81654d22656d2d066099b8f00158cbd5be7c81255b265eb80185f8617d7b2871",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "f2-registration",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-main-refresh-f2-registration.txt",
+      "sha256": "688f7f79fa4390cf474531bf44b667044d114a9134ca40b1e6c24f311cc3aa09",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 2,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "dag",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-main-refresh-dag.txt",
+      "sha256": "0f742336b6db586209af6bfcdd9893b416b7fa12b476b88e3dacfb24adf12c60",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "ftc-replay",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-ftc-replay.txt",
+      "sha256": "ec1e4e95778d980b792b2919af5fd3312c1de01adee0451b8ef1875e06b43d94",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 14,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "audit",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-audit.txt",
+      "sha256": "646d7845cc8e865677675abcb5ed1344e4055b5f61ea11795357799b0313c4cc",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "catalog",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-catalog.txt",
+      "sha256": "da7b046183960f15897c95756a2f15d880d3f0438226d812fe2009bf3652f57a",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "spine",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-spine.txt",
+      "sha256": "331d54c78abd196e98073665e3e35fd5fce13fc9af44bf76a2663f097709ef0e",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "atlas-generate",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-atlas-generate.txt",
+      "sha256": "784232e46c4caec535db125f1625f68506ff720712aefdc61f6331e35a9f85af",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "atlas",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-atlas.txt",
+      "sha256": "9fd71c86d02015850d8fbad3fc60b57b1713fcc81ab7bf333a827a7f3f42d9ac",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "initial-audit-storage-failure",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-main-refresh-audit.txt",
+      "sha256": "d32d188f1c3adba6bf4ffc41cb8adef37b391d46e7b18d16b12ea049580479f2",
+      "status": "FAIL_STORAGE",
+      "test_results": []
+    },
+    {
+      "label": "earlier-ledger-order-failure",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-atlas-generate.txt",
+      "sha256": "30ee47b4dfdfe6b969cf7554f4211f59756286695499f9521894ef537bec7a5b",
+      "status": "FAIL_REPAIRED",
+      "test_results": []
+    },
+    {
+      "label": "earlier-census-failure",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-integration-regressions.txt",
+      "sha256": "a62611ae315f2cbdd26723baabf6191c86ce0a912b3d7e32858bfbc8b8ea6137",
+      "status": "FAIL_REPAIRED",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 11,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 21,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 32,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "FAILED",
+          "passed": 125,
+          "failed": 1,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "regressions-attempt-1",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-regressions.txt",
+      "sha256": "2ba2291592742b6499f1faffb714c8589df3ea2c751f644d186f64b34dd25451",
+      "status": "PARTIAL_REPAIRED",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 11,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 21,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "FAILED",
+          "passed": 31,
+          "failed": 1,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "regressions-attempt-2",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-regressions-fixed.txt",
+      "sha256": "668af6144d9d76d623c4cdb85f8a631f305e4998814bc6342921f5936cbfd6cf",
+      "status": "PARTIAL_REPAIRED",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 32,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "FAILED",
+          "passed": 122,
+          "failed": 4,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "regressions-attempt-3",
+      "path": "dag/derivations/09_information/f3_main_integration/execution/pr174-audit-retry-regressions-finish.txt",
+      "sha256": "752f1364733db9b369da85a59d41796068deab1adbddd815a6679d939421d0b1",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 126,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 23,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 13,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 5,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 6,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    }
+  ],
+  "checked_sources": [
+    {
+      "path": "code/rust/atpu_c5/tests/lean.rs",
+      "sha256": "4b606f31fb26c2049d3208b9d561e35aadf073a9ca7268e7e842bdc5337348ed"
+    },
+    {
+      "path": "code/rust/autop_s2/tests/s3_support/mod.rs",
+      "sha256": "cb97d445e4c6075dd78be3e88cc3e2aec5b40c74e8537490288f12e32c48aabb"
+    },
+    {
+      "path": "code/rust/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+      "sha256": "098f21f76a4e0d82dbf6eb32da870a453b38d5d2ef4115009eb88d5bd0ff1b07"
+    },
+    {
+      "path": "code/rust/checks/checks_g03/tests/common/mod.rs",
+      "sha256": "95d3edb60361159af30219e3de9f2d29e4f1a9ff257db057a98b71fd0fdf66fe"
+    },
+    {
+      "path": "code/rust/checks/checks_g03/tests/test_adversarial_dag_stress.rs",
+      "sha256": "beb4a5a39a467fe0f25839a5c916e51e0acacfc8ece5b23065e40bad268d84ce"
+    },
+    {
+      "path": "code/rust/checks/checks_g03/tests/test_build_dag.rs",
+      "sha256": "e0e2c8d111b82708c9884e01950291da06812587d719432f0e5a74f6f51bc8fb"
+    },
+    {
+      "path": "code/rust/checks/checks_g03/tests/test_dag_mutations.rs",
+      "sha256": "2207c7e26e2b1dfd5146c4e53b0a44423dad8dbeff5cee6f37851430c50ccb82"
+    },
+    {
+      "path": "code/rust/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+      "sha256": "c42b61632f837f000127acc5cc62340b6deab0c4c399e8ab81ab3e40c0db6534"
+    },
+    {
+      "path": "code/rust/checks/checks_g05/tests/test_derivation_dag.rs",
+      "sha256": "b3243e137581e8f891c116e24563199d944f32ce5602a97f3a24cad09aae15e0"
+    },
+    {
+      "path": "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs",
+      "sha256": "519ddbde73ec259971d4d9208b032300f75065ff1b120274f9968df207c83722"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
+      "sha256": "174c803a61efc4e6454a45a5f0495ff8e79d7f909de12eb8564bab88aad6711e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
+      "sha256": "174c803a61efc4e6454a45a5f0495ff8e79d7f909de12eb8564bab88aad6711e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+      "sha256": "777a14ced028030bf1f4f8cb0f8d9ba581abf12b828049cbbcdccd8de928b031"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/evidence/CrossingOracle.lean",
+      "sha256": "09749119076d1a18775cea59ef71de7f681bb8cf7144261d141914952d44cae3"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "04cffe33aaad3845ecae1ea724ed55bcaeaeb203e3ec330c9a5f08835881bf33"
+    },
+    {
+      "path": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e"
+    }
+  ],
+  "published_lggr_source_modified": false,
+  "lggr_deletion_eligible": false,
+  "verification_limits": [
+    "Local direct gates; no hosted Actions claimed.",
+    "Author integration review; no independent review claimed.",
+    "Historical source manifests and receipts remain byte-preserved."
+  ]
+}

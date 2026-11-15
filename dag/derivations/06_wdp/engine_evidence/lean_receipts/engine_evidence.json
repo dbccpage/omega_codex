@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/EngineEvidence.lean",
+  "source_sha256": "3d0cb9b4aeec8e2da952fafb509050347081a8b48b6a6e7cb1b7058e306a14d1",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "strict_prefix_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_partial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_pin_unverifiable": [],
+    "reservations_preserve_limits": [
+      "propext"
+    ],
+    "settlement_preserves_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pending_recovery_refuses_extra": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guard_admission_evidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "acknowledged_replay_stays_stored": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changed_parent_refuses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expired_attestation_stays_expired": [
+      "propext",
+      "Quot.sound"
+    ],
+    "missing_negatives_change_fpr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pooling_preserves_discovery_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

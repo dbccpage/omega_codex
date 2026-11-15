@@ -1,0 +1,16 @@
+[package]
+name = "lggr_arm_freeze"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[[bin]]
+name = "replay_lggr_arm_freeze"
+path = "../../code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs"
+
+[dependencies]
+codex_check_common = { path = "../../code/rust/checks/common" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

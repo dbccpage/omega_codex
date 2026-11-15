@@ -1,0 +1,938 @@
+PR #184 review execution. Earlier records remain unchanged.
+OMEGA_TEST_LEAN_MUTATIONS=1; CARGO_BUILD_JOBS=1; LEAN_NUM_THREADS=2.
+OMEGA_CODEX_ROOT=current checkout; shared warm CARGO_TARGET_DIR; writable TEMP/TMP.
+The initial graph run was interrupted by disk exhaustion and is not a pass.
+The expected catalog regression failure below is a negative control.
+
+=== Rust build after repairs ===
+cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g05)
+   Compiling checks_g02 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g02)
+   Compiling checks_g01 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g01)
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g03)
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g07)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g09)
+   Compiling checks_g08 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g08)
+    Finished `dev` profile [unoptimized] target(s) in 36.21s
+
+=== Default Lean build (tail only) ===
+lake build
+info: lean4/NumberTheory/FermatPrimes.lean:1458:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_sufficient' depends on axioms: [propext, Quot.sound]
+info: lean4/NumberTheory/FermatPrimes.lean:1459:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_necessary' depends on axioms: [propext, Quot.sound]
+info: lean4/NumberTheory/FermatPrimes.lean:1460:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_iff' depends on axioms: [propext, Quot.sound]
+info: lean4/NumberTheory/FermatPrimes.lean:1461:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_fermat_1' depends on axioms: [propext, Quot.sound]
+Build completed successfully (434 jobs).
+
+=== F2 registration ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_registration -- --include-ignored --test-threads=1
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1.19s
+     Running tests\test_f2_registration.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_registration-c77114a9f78fbe6e.exe)
+
+running 2 tests
+test registered_types_and_axioms_replay ... ok
+test registration_custody_and_graph_binding ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.53s
+
+=== F2 interval ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_interval_domain -- --include-ignored --test-threads=1
+    Finished `test` profile [unoptimized] target(s) in 0.10s
+     Running tests\test_f2_interval_domain.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_interval_domain-803a17c9336d68f5.exe)
+
+running 5 tests
+test exact_controls ... ok
+test executable_agreement_and_corruptions ... ok
+test proof_receipt ... ok
+test source_custody_and_anchors ... ok
+test statement_mutations ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 76.66s
+
+=== Existing F2 ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_calculus -- --test-threads=1
+    Finished `test` profile [unoptimized] target(s) in 0.22s
+     Running tests\test_f2_calculus.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_calculus-ad7b44579464fb33.exe)
+
+running 5 tests
+test anchors ... ok
+test compiling_originals_and_false_variants ... ok
+test exact_controls ... ok
+test executable_lean_agreement_and_corruptions ... ok
+test source_custody_and_claim_ceiling ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 88.38s
+
+=== LocalCalculus receipt ===
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.LocalCalculus --verify-receipt
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g05)
+   Compiling checks_g02 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g02)
+    Finished `dev` profile [unoptimized] target(s) in 18.63s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.LocalCalculus --verify-receipt`
+Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\dag/derivations/09_information/der_9125/evidence/lean.json
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LocalCalculus.lean",
+  "source_sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 44,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "meet_pos": [],
+    "meet_le_left": [
+      "propext"
+    ],
+    "meet_le_right": [
+      "propext"
+    ],
+    "mag_nonneg": [
+      "propext"
+    ],
+    "le_mag": [
+      "propext"
+    ],
+    "neg_le_mag": [
+      "propext"
+    ],
+    "mag_le": [],
+    "mag_zero": [
+      "propext"
+    ],
+    "mag_of_nonneg": [
+      "propext"
+    ],
+    "mag_neg": [
+      "propext"
+    ],
+    "mag_add": [
+      "propext"
+    ],
+    "mag_sub_swap": [
+      "propext"
+    ],
+    "mag_sub_bound": [
+      "propext"
+    ],
+    "mag_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mag_lt_iff": [
+      "propext"
+    ],
+    "mag_pos": [
+      "propext"
+    ],
+    "two_pos": [
+      "propext"
+    ],
+    "half_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_add": [
+      "propext"
+    ],
+    "half_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_div": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "limit_congr": [],
+    "limit_const": [
+      "propext"
+    ],
+    "limit_id": [
+      "propext"
+    ],
+    "limit_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "limit_neg": [
+      "propext"
+    ],
+    "limit_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mag_plus_one_pos": [
+      "propext"
+    ],
+    "mag_le_plus_one": [
+      "propext"
+    ],
+    "limit_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "limit_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_const": [
+      "propext"
+    ],
+    "deriv_id": [
+      "propext"
+    ],
+    "deriv_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_continuous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deriv_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inv_neg_of_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_max_deriv_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interior_local_max": [
+      "propext"
+    ],
+    "interior_max_deriv_zero": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
+
+=== ActivationScore receipt ===
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ActivationScore --verify-receipt
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 0.23s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.ActivationScore --verify-receipt`
+Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\dag/derivations/09_information/der_9126/evidence/lean.json
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ActivationScore.lean",
+  "source_sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+  "direct_imports": {
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "activation_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "activation_interior_condition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "activation_derivative_formula": [],
+    "activation_first_order_condition": [
+      "propext"
+    ],
+    "mid_interior": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peak_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peak_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peak_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peak_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peak_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bowl_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bowl_not_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cusp_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cusp_no_derivative": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
+
+=== Engine receipt ===
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.EngineEvidence --verify-receipt
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 0.15s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.EngineEvidence --verify-receipt`
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/EngineEvidence.lean",
+  "source_sha256": "3d0cb9b4aeec8e2da952fafb509050347081a8b48b6a6e7cb1b7058e306a14d1",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "strict_prefix_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_partial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_pin_unverifiable": [],
+    "reservations_preserve_limits": [
+      "propext"
+    ],
+    "settlement_preserves_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pending_recovery_refuses_extra": [
+      "propext",
+Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json
+      "Quot.sound"
+    ],
+    "guard_admission_evidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "acknowledged_replay_stays_stored": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changed_parent_refuses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expired_attestation_stays_expired": [
+      "propext",
+      "Quot.sound"
+    ],
+    "missing_negatives_change_fpr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pooling_preserves_discovery_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
+
+=== Engine tests ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_engine_evidence
+   Compiling checks_g08 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g08)
+    Finished `test` profile [unoptimized] target(s) in 5.68s
+     Running tests\test_engine_evidence.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_engine_evidence-d072c70812782e30.exe)
+
+running 10 tests
+test acknowledged_replay_selects_stored_answer ... ok
+test pending_charge_survives_and_non_overrun_settlement_fits ... ok
+test truncated_prefix_never_completes ... ok
+test any_missing_or_changed_parent_invalidates_child ... ok
+test every_accepted_reservation_prefix_fits ... ok
+test recovery_requires_the_exact_one_record_tail ... ok
+test positive_false_count_cannot_fix_fpr_without_true_negatives ... ok
+test expired_evidence_stays_expired ... ok
+test only_current_scoped_guard_evidence_activates ... ok
+test pooling_preserves_a_common_exact_discovery_bound ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== Crash receipt ===
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.EffectAckCrash --verify-receipt
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 0.18s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.EffectAckCrash --verify-receipt`
+Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/EffectAckCrash.lean",
+  "source_sha256": "29d2598ece1e0a0211e71909867cf1589747d1e7a2960124c39cdb9b6f720d72",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "indistinguishable_cuts_no_exactly_once": [],
+    "retry_after_effect_counts_twice": [],
+    "observed_cut_suffices": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
+
+=== Crash tests ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_effect_ack_crash
+    Finished `test` profile [unoptimized] target(s) in 0.12s
+     Running tests\test_effect_ack_crash.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_effect_ack_crash-858f9b627719682d.exe)
+
+running 2 tests
+test equal_recovery_evidence_precludes_exactly_once_for_both_cuts ... ok
+test trustworthy_readback_supplies_the_missing_choice ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== Fisher test compilation ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g07)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 11.90s
+  Executable tests\test_check_discrete_fisher.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_check_discrete_fisher-c03f3421f03897f7.exe)
+  Executable tests\test_discrete_fisher_mutations.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_discrete_fisher_mutations-3384e9bf874edaf6.exe)
+
+=== DAG ===
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g03)
+    Finished `dev` profile [unoptimized] target(s) in 1.08s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\validate_derivation_dag.exe`
+{
+  "valid": true,
+  "schema_version": "1.0.0",
+  "total_nodes": 592,
+  "bucket_counts": {
+    "DERIVED": 501,
+    "OWED": 81,
+    "IMAGINED": 10
+  },
+  "total_edges": 1870,
+  "requires_admission_edges": 726,
+  "lean_modules_verified": 375,
+  "total_lean_theorems": 10087,
+  "rust_checks_executed": 0,
+  "rust_checks_with_skipped_tests": {},
+  "rust_checks_executed_without_skips": 0
+}
+
+=== Atlas ===
+cargo run --offline --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\atlas_receipts.exe --root . --check`
+Atlas and claim ledger match all 592 DAG nodes. Change log links verified.
+
+=== Expected pre-repair catalog rejection ===
+test_test_gap_catalog-7e23e65727374d07.exe both_adversaries_represented_in_test_categories --exact --nocapture
+
+running 1 test
+
+thread 'both_adversaries_represented_in_test_categories' (18768) panicked at checks\checks_g07\tests\test_test_gap_catalog.rs:186:17:
+assertion `left == right` failed: Pending node DER-373: incoming_edge_count
+  left: Number(0)
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test both_adversaries_represented_in_test_categories ... FAILED
+
+failures:
+
+failures:
+    both_adversaries_represented_in_test_categories
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.08s
+
+=== Catalog regeneration ===
+generate_test_gap_catalog.exe
+Synthesizing test gap catalog from Adversary 1 and Adversary 2...
+Validating JSON claim hygiene...
+Writing C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\dag\test_gap_catalog.json...
+Generating markdown summary...
+Validating Markdown claim hygiene...
+Writing C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\dag\test_gap_catalog.md...
+Synthesis complete:
+  Total nodes: 592
+  Perfected: 470
+  Conditionally Perfected: 6
+  Non-Perfected: 116
+  Total test prescriptions: 8259
+    Unit: 2384
+    Integration: 1957
+    End-to-End: 1927
+    Mutation: 1991
+
+=== Final graph regressions ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g01 -p checks_g03 -p checks_g05 -p checks_g07 -p checks_g08 -p checks_g09 --test wdp_adversarial_critiques --test test_adversarial_dag_stress --test test_build_dag --test test_dag_mutations --test test_e2e_wdp_suite --test test_derivation_dag --test test_test_gap_catalog --test test_tripartite_correspondence_audit --test test_dag_scope_counts --test test_codex_spine -- --test-threads=2
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g01 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g01)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g05)
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g03)
+   Compiling checks_g08 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g08)
+    Finished `test` profile [unoptimized] target(s) in 10.17s
+     Running tests\wdp_adversarial_critiques.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\wdp_adversarial_critiques-dd3bb746419ed941.exe)
+
+running 11 tests
+test dag_cross_checks_on_a_small_dag ... ok
+test data_file_has_documented_shape ... ok
+test data_file_bytes_match_the_conversion ... ok
+test entry_counts_match_the_catalog ... ok
+test forbidden_matcher_follows_the_generator_pattern ... ok
+test every_id_is_a_dag_node ... ok
+test shape_checker_accepts_a_well_formed_table ... ok
+test shape_checker_rejects_each_kind_of_damage ... ok
+test spot_values_survived_the_conversion ... ok
+test top_level_must_be_exactly_the_two_tables ... ok
+test no_forbidden_words_in_the_data ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests\test_adversarial_dag_stress.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_adversarial_dag_stress-fb3728a28da117a1.exe)
+
+running 21 tests
+test a_mutated_copy_does_not_leak_into_a_fresh_read ... ok
+test cycle_across_four_layers_fails_and_recovers ... ok
+test cycle_across_three_layers_fails_and_recovers ... ok
+test deep_six_node_cycle_fails_and_recovers ... ok
+test disk_file_is_not_changed_by_validation_of_mutated_copies ... ok
+test duplicate_derives_edge_fails ... ok
+test duplicate_requires_admission_edge_fails ... ok
+test imagined_bucket_count_tampering_fails ... ok
+test epistemic_ordering_preempts_imagined_cycle ... ok
+test lean_inventory_theorems_checked_tampering_fails ... ok
+test multi_hop_cross_bucket_cycle_fails ... ok
+test owed_bucket_count_tampering_fails ... ok
+test partial_bridge_debt_token_drop_on_multi_debt_node_fails ... ok
+test self_loop_on_derived_node_fails ... ok
+test self_loop_on_imagined_node_fails ... ok
+test self_loop_on_owed_node_fails ... ok
+test stealth_debt_stripping_on_conditional_derivation_fails ... ok
+test swap_provider_nodes_in_catalog_fails ... ok
+test swap_providers_in_both_catalog_and_defines_fails_downstream_edges ... ok
+test three_node_cycle_within_imagined_bucket_fails ... ok
+test two_node_cross_bucket_cycle_owed_derived_fails ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.85s
+
+     Running tests\test_build_dag.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_build_dag-cf4352760f2d8269.exe)
+
+running 3 tests
+test rust_modules_survive_a_rebuild ... ok
+test rebuild_is_idempotent_and_keeps_the_node_set ... ok
+test validator_accepts_existing_rust_modules_and_refuses_others ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+
+     Running tests\test_dag_mutations.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_dag_mutations-c63922ef0861c22f.exe)
+
+running 32 tests
+test admission_edge_drop_path_amplitude_fails_and_recovers ... ok
+test admission_edge_drop_s0_host_fails_and_recovers ... ok
+test admission_edge_drop_with_compensating_edge_fails_and_recovers ... ok
+test admissions_catalog_provider_bucket_tampering_fails_and_recovers ... ok
+test admission_edge_drop_bridge_debts_fails_and_recovers ... ok
+test all_admission_edges_come_from_owed_providers ... ok
+test bridge_obligation_status_revocation_fails_and_recovers ... ok
+test cycle_injection_2node_fails_and_recovers ... ok
+test cycle_injection_layer4_to_layer6_fails_and_recovers ... ok
+test cycle_injection_layer6_cross_depth_fails_and_recovers ... ok
+test cycle_injection_multihop_fails_and_recovers ... ok
+test cycle_injection_terminal_sinks_reports_exactly_those_nodes ... ok
+test dangling_node_reference_in_edge_note_fails_and_recovers ... ok
+test dangling_node_reference_in_node_statement_fails_and_recovers ... ok
+test dangling_node_reference_in_node_title_fails_and_recovers ... ok
+test discharged_obligation_needs_a_checked_result ... ok
+test disconnected_bridge_node_deletion_fails_and_recovers ... ok
+test epistemic_ordering_imagined_to_derived_fails_and_recovers ... ok
+test epistemic_ordering_imagined_to_owed_fails_and_recovers ... ok
+test invalid_edge_kind_fails_and_recovers ... ok
+test invalid_node_bucket_label_fails_and_recovers ... ok
+test nonexistent_child_node_fails_and_recovers ... ok
+test nonexistent_parent_node_fails_and_recovers ... ok
+test s0_host_removal_fails_and_recovers ... ok
+test self_loop_fails_and_recovers ... ok
+test spurious_admission_edge_fails_and_recovers ... ok
+test substrate_admission_token_removal_fails_and_recovers ... ok
+test top_level_bucket_count_mismatch_fails_and_recovers ... ok
+test unearned_promotion_of_conditional_derivations_fails_closed ... ok
+test unpriced_debt_injection_fails_and_recovers ... ok
+test unresolved_admission_token_fails_and_recovers ... ok
+test unearned_promotion_of_open_bridge_obligations_fails_closed ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 33.89s
+
+     Running tests\test_e2e_wdp_suite.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_e2e_wdp_suite-912b9a6a0b57908f.exe)
+
+running 126 tests
+test tier1_f01_trotter_closed_form_m1 ... ok
+test tier1_f01_trotter_closed_form_m2 ... ok
+test tier1_f01_trotter_calculator_dimension_and_trace ... ok
+test tier1_f01_trotter_response_matrix_is_symmetric ... ok
+test tier1_f01_trotter_staggered_rayleigh_quotient ... ok
+test tier1_f03_auxiliary_cost_linear_scaling ... ok
+test tier1_f03_budget_compensation_identity ... ok
+test tier1_f03_budget_inequality_saturation ... ok
+test tier1_f03_positive_cost_trace_admissibility ... ok
+test tier1_f03_zero_cost_baseline_equivalence ... ok
+test tier1_f04_event_trace_projection_preservation ... ok
+test tier1_f04_hworld_to_represented_commutation ... ok
+test tier1_f04_multi_round_step_invariance ... ok
+test tier1_f04_projection_keeps_the_data_count ... ok
+test tier1_f04_refusal_sequence_exact_agreement ... ok
+test tier1_f05_capacity_decrement_safety ... ok
+test tier1_f05_five_gate_guard_schedule_execution ... ok
+test tier1_f05_prefix_safe_criterion_evaluation ... ok
+test tier1_f05_schedule_endpoint_ordering ... ok
+test tier1_f05_two_state_retention_automaton ... ok
+test tier1_f06_cancellation_property_simulation ... ok
+test tier1_f06_embedding_of_positive_elements ... ok
+test tier1_f06_formal_inverse_addition ... ok
+test tier1_f06_grothendieck_group_equivalence_classes ... ok
+test tier1_f07_conjugate_symmetry_property ... ok
+test tier1_f07_dagger_involution_identity ... ok
+test tier1_f07_gram_matrix_of_an_orthonormal_pair ... ok
+test tier1_f07_sesquilinear_pairing_additivity ... ok
+test tier1_f07_zero_vector_pairs_to_zero ... ok
+test tier1_f08_discrete_bianchi_identity ... ok
+test tier1_f08_discrete_gauss_bonnet_tetrahedron ... ok
+test tier1_f08_exactness_d1_circ_d0_eq_zero ... ok
+test tier1_f08_regge_deficit_equilateral_formula ... ok
+test tier1_f09_batch_transport_composition_associativity ... ok
+test tier1_f09_identity_transport_preservation ... ok
+test tier1_f09_thirteen_steps_scale_the_total_by_the_column_sum ... ok
+test tier1_f09_transport_norm_contraction_bound ... ok
+test tier1_f02_m1_characteristic_polynomial_roots ... ok
+test tier1_f10_bucket_counts_exact_partition ... ok
+test tier1_f10_admission_edges_exact_count ... ok
+test tier1_f10_total_edges_exact_count ... ok
+test tier1_f11_allowed_axioms_within_propext_and_quot_sound ... ok
+test tier1_f11_direct_imports_hash_validation ... ok
+test tier1_f10_canonical_dag_is_acyclic ... ok
+test tier1_f11_every_inventory_receipt_is_marked_verified ... ok
+test tier1_f11_theorem_census_exact_enumeration ... ok
+test tier1_f11_source_to_receipt_sha256_binding ... ok
+test tier1_f12_conditional_nodes_exact_enumeration ... ok
+test tier1_f12_non_perfected_nodes_exact_count ... ok
+test tier1_f12_owed_nodes_exact_enumeration ... ok
+test tier1_f12_perfected_nodes_exact_count ... ok
+test tier1_f12_dag_and_audit_hold_the_same_nodes ... ok
+test tier1_f13_audit_theorem_total ... ok
+test tier1_f13_module_receipt_census ... ok
+test tier1_f13_no_classical_choice_in_any_receipt ... ok
+test tier1_f13_no_sorry_axiom_in_any_receipt ... ok
+test tier1_f14_eight_open_bridge_obligations_are_not_perfected ... ok
+test tier1_f14_narrowest_defensible_claim_presence ... ok
+test tier1_f14_no_forbidden_terms_in_audit_text ... ok
+test tier1_f14_no_forbidden_terms_in_dag_text ... ok
+test tier1_f14_no_forbidden_terms_in_gap_catalog ... ok
+test tier2_f01_trotter_boundary_singular_coupling ... ok
+test tier2_f01_trotter_boundary_zero_and_negative_m ... ok
+test tier2_f01_trotter_boundary_zero_coupling_limit ... ok
+test tier2_f02_negative_variance_decays_from_m1_to_m2 ... ok
+test tier2_f02_number_operator_trace_on_fock_space ... ok
+test tier2_f02_staggered_rayleigh_quotient_is_negative ... ok
+test tier2_f03_boundary_budget_exhaustion_at_exact_step ... ok
+test tier2_f03_boundary_empty_trace_preservation ... ok
+test tier2_f03_boundary_extreme_large_costs ... ok
+test tier2_f03_boundary_negative_cost_rejection ... ok
+test tier2_f03_boundary_zero_budget_rejection ... ok
+test tier2_f04_boundary_alternating_accept_refuse ... ok
+test tier2_f04_boundary_empty_world_projection ... ok
+test tier2_f04_boundary_hundred_rounds ... ok
+test tier2_f04_boundary_instance_without_forms_is_refused ... ok
+test tier2_f04_boundary_single_event_spends_the_whole_budget ... ok
+test tier2_f05_boundary_capacity_overflow_refusal ... ok
+test tier2_f05_boundary_illegal_bypass_attempt ... ok
+test tier2_f05_boundary_negative_capacity_refusal ... ok
+test tier2_f05_boundary_zero_initial_supply ... ok
+test tier2_f06_boundary_adding_zero_changes_nothing ... ok
+test tier2_f06_boundary_distinct_differences_are_not_equivalent ... ok
+test tier2_f06_boundary_equal_sides_cancel ... ok
+test tier2_f06_boundary_fifty_distinct_words_do_not_cancel ... ok
+test tier2_f06_boundary_zero_plus_zero ... ok
+test tier2_f07_boundary_anti_linear_scalar_scaling ... ok
+test tier2_f07_boundary_orthogonal_vectors ... ok
+test tier2_f07_boundary_squared_norm_of_the_identity ... ok
+test tier2_f08_boundary_constant_potential_has_zero_differences ... ok
+test tier2_f08_boundary_single_vertex_potential_is_closed ... ok
+test tier2_f09_boundary_composition_does_not_commute ... ok
+test tier2_f09_boundary_identity_step ... ok
+test tier2_f09_boundary_norm_of_a_permutation_is_one ... ok
+test tier2_f09_boundary_singular_transport_operator ... ok
+test tier2_f09_boundary_swap_squared_is_the_identity ... ok
+test tier2_f10_mutation_back_edge_and_self_loop_are_cycles ... ok
+test tier2_f11_unregistered_module_is_not_in_the_inventory ... ok
+test tier2_f12_boundary_admissions_catalog_providers_are_owe_or_img ... ok
+test tier2_f12_boundary_audit_summary_total ... ok
+test tier2_f12_boundary_no_node_named_owe_99 ... ok
+test tier2_f12_boundary_perfected_and_conditional_lists_are_disjoint ... ok
+test tier2_f13_boundary_corrupted_json_is_refused ... ok
+test tier2_f13_boundary_every_module_has_at_least_one_theorem ... ok
+test tier2_f13_boundary_missing_receipt_file ... ok
+test tier2_f14_boundary_case_insensitive_forbidden_terms ... ok
+test tier2_f14_boundary_continuum_claim_refusal ... ok
+test tier2_f14_boundary_owe_12_is_not_perfected ... ok
+test tier2_f14_boundary_unhedged_claim_fails_closed ... ok
+test tier2_f14_boundary_word_boundary_detection ... ok
+test tier3_cross01_trotter_matrix_feeds_its_characteristic_polynomial ... ok
+test tier3_cross02_compensated_budget_under_step_transitions ... ok
+test tier3_cross03_schedule_state_and_one_transport_step ... ok
+test tier3_cross04_simplified_pair_sizes_a_gram_entry ... ok
+test tier3_cross06_acyclic_dag_matches_the_audit_node_census ... ok
+test tier3_cross07_first_ten_receipts_count_and_axioms ... ok
+test tier1_f13_all_receipt_files_marked_verified ... ok
+test tier3_cross09_owe_12_is_owed_and_non_perfected_in_the_audit ... ok
+test tier3_cross08_audit_node_titles_pass_claim_hygiene ... ok
+test tier3_cross10_scope_says_constructive_and_refuses_the_continuum ... ok
+test tier4_scenario02_budget_compensated_replay ... ok
+test tier4_scenario01_dag_and_tripartite_audit_census ... ok
+test tier4_scenario04_transport_composition_and_cochain_identities ... ok
+test tier4_scenario05_claim_hygiene_and_receipt_gate ... ok
+test tier4_scenario03_trotter_zero_modes_and_closed_forms ... ok
+test tier4_scenario06_wdp_lean_files_and_education_levels ... ok
+
+test result: ok. 126 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests\test_derivation_dag.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_derivation_dag-4c1232841d7393fa.exe)
+
+running 23 tests
+test bucket_count_mismatch_fails_closed ... ok
+test canonical_dag_validates ... ok
+test cycle_detection_fails_closed ... ok
+test dangling_node_id_reference_in_statement_fails_closed ... ok
+test derived_conditionally_without_bridge_provider_fails_closed ... ok
+test derived_node_without_executable_artifacts_fails_closed ... ok
+test derived_without_s0_host_admission_fails_closed ... ok
+test claim_hygiene_violations_fail_closed ... ok
+test interval_registration_binds_transitive_imports ... ok
+test epistemic_ordering_violations_fail_closed ... ok
+test missing_lean_module_fails_closed ... ok
+test missing_artifact_files_fail_closed ... ok
+test missing_research_map_ref_fails_closed ... ok
+test missing_theorem_in_receipt_fails_closed ... ok
+test removing_all_requires_admission_edges_fails_closed ... ok
+test removing_single_requires_admission_edge_with_compensating_edge_fails_closed ... ok
+test tfq_0609_conditional_short_time_bound_binding ... ok
+test three_digit_node_references_are_validated ... ok
+test unreferenced_theorem_in_module_fails_closed ... ok
+test unresolved_admission_identifier_fails_closed ... ok
+test self_loop_and_duplicate_edge_fail_closed ... ok
+test wrong_existing_lean_file_fails_closed ... ok
+test wrong_lean_module_fails_closed ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.00s
+
+     Running tests\test_test_gap_catalog.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_test_gap_catalog-7e23e65727374d07.exe)
+
+running 13 tests
+test adversary_critique_text_non_empty ... ok
+test artifacts_exist_and_non_empty ... ok
+test all_gap_categories_contain_valid_items_or_execution_evidence ... ok
+test census_summary_arithmetic_consistency ... ok
+test both_adversaries_represented_in_test_categories ... ok
+test claim_hygiene_across_markdown_catalog ... ok
+test covers_all_derivation_dag_nodes ... ok
+test forbidden_term_scanner_matches_whole_words_only ... ok
+test key_vulnerabilities_populated ... ok
+test node_schema_completeness ... ok
+test systemic_vulnerabilities_coverage ... ok
+test top_level_metadata ... ok
+test claim_hygiene_across_json_catalog ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.86s
+
+     Running tests\test_codex_spine.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_codex_spine-d7bb4bcafc77846c.exe)
+
+running 7 tests
+test test_assignment_to_a_missing_node_is_a_defect ... ok
+test test_every_node_id_named_in_a_rung_text_exists ... ok
+test test_check_mode_passes ... ok
+test test_seven_rungs_each_with_an_exit_test ... ok
+test test_page_is_current ... ok
+test test_spine_file_has_no_defects ... ok
+test test_unsorted_node_is_listed_not_refused ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.65s
+
+     Running tests\test_dag_scope_counts.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_dag_scope_counts-fbbbfaa242032f4a.exe)
+
+running 5 tests
+test buckets_block ... ok
+test claim_hygiene_scope ... ok
+test readme_conditional_bridges ... ok
+test readme_conditional_list ... ok
+test readme_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests\test_tripartite_correspondence_audit.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_tripartite_correspondence_audit-b8bff4f92ab9f549.exe)
+
+running 6 tests
+test conditional_nodes_exact_enumeration ... ok
+test claim_hygiene_zero_forbidden_words ... ok
+test node_set_parity_with_dag ... ok
+test non_perfected_derived_baseline ... ok
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test schema_and_summary_totals ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+
+=== Catalog generator regressions ===
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_audit_and_gap_catalog -- --test-threads=1
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-unnamed-c1\omega_codex\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 1.91s
+     Running tests\test_audit_and_gap_catalog.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_audit_and_gap_catalog-92803716f37e0ec0.exe)
+
+running 9 tests
+test adversary_one_items_are_split_on_numbering ... ok
+test audit_structure_and_hygiene_controls ... ok
+test catalog_of_the_current_dag_is_consistent ... ok
+test execution_evidence_reads_gated_status ... ok
+test execution_only_items_are_not_missing_tests ... ok
+test hygiene_percent_and_timestamp_helpers ... ok
+test rust_modules_count_as_code_only_when_the_path_exists ... ok
+test unit_reference_rules_for_python_and_rust_oracles ... ok
+test wdp_derivation_papers_audit_and_negative_controls ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.23s

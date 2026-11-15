@@ -1,0 +1,92 @@
+{
+  "schema": "omega_codex.f2_pr_review/1",
+  "recorded_at": "2026-11-14T23:01:34.324Z",
+  "pr": 165,
+  "reviewed_original_head": "6a101ecee5233ceb881ce18bf50ced73e39ec257",
+  "integrated_main": "9262b75c23ce3fd12315f6fb8117e0bebab42ca9",
+  "review_provenance": "Fresh review by the implementation agent; no independent human review asserted",
+  "result": "PASS",
+  "findings": [
+    "No defect found in the epsilon-delta definitions, product rule, necessary interior condition or hypothesis counterexamples.",
+    "Main advanced with PR166 during validation. Reconciled the U0 and F2 registrations, preserving both sets of nodes and historical evidence; regenerated the combined audit, gap catalog, spine and Atlas index."
+  ],
+  "repair_scope": "Registration and integration metadata, plus the stale OWED=80 expectation in test_adversarial_dag_stress (updated to 81);  F2 Lean code, Rust oracle suite and original proof and execution receipts remain unchanged.",
+  "preserved_f2_bindings": {
+    "code/rust/checks/checks_g09/tests/test_f2_calculus.rs": "4755da22240f6469af422a8ee4afa61dfbe0f22ce82505ecaebe357175a3ea77",
+    "dag/derivations/09_information/der_9125/evidence/lean.json": "ba449aec3f6913a5465c942a9310b74a5bf80b5ff96140fdc9f157ed8318a81c",
+    "dag/derivations/09_information/der_9126/evidence/lean.json": "6b579b99bd4a52c06e9af7128076784897da1865347acdbb743d42af172a5d6f",
+    "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+  },
+  "checks": {
+    "full_lean_build": "PASS; same Lean sources and Lake roots before and after integration",
+    "registered_f2_receipts": "PASS; both checked afresh",
+    "f2_replay": {
+      "check": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+      "receipt_status": "MUTATION_EXECUTION_VERIFIED",
+      "replay_result": "PASS",
+      "replay_tests_run": 5,
+      "replay_skipped": 0,
+      "attestation": "INDEPENDENTLY_REPLAYED",
+      "agrees": true
+    },
+    "workspace_build": "PASS on integrated tree",
+    "dag_regressions": [
+      246,
+      0,
+      0
+    ],
+    "dag_regression_scope": "All ten targets passed: eight in the combined batch, then the two scope/audit targets after correcting the stale 578-node prose to 580. The earlier failed attempts are not counted as passes.",
+    "axiom_census": [
+      14,
+      0,
+      0
+    ],
+    "s1": [
+      15,
+      0,
+      0
+    ],
+    "s2": [
+      25,
+      0,
+      1
+    ],
+    "s3": [
+      3,
+      0,
+      0
+    ],
+    "s4": [
+      16,
+      0,
+      0
+    ],
+    "s3_s4_scope": "Fresh runs passed; all receipt-bound source hashes were checked unchanged after the metadata merge.",
+    "fisher": "Both test targets compiled",
+    "dag_atlas_and_generators": "PASS"
+  },
+  "combined_census": {
+    "nodes": 580,
+    "edges": 1856,
+    "admission_edges": 714,
+    "theorems": 10048,
+    "modules": 372
+  },
+  "run_notes": [
+    "An initial Windows shared executable-file lock interrupted the workspace build; retried sequentially and passed.",
+    "The initial validation helper was stopped to honor another task's shared build lock; only this task's processes were stopped. Its completed F2 replay passed, and remaining checks were run after reserving the lock."
+  ],
+  "limitations": [
+    "No full Rust workspace test rerun; full workspace build and listed targeted suites ran.",
+    "No hosted Actions checks are configured.",
+    "Real-valued F2 specialization remains open; F3, optimum existence/uniqueness and empirical validation are separate claims."
+  ],
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}

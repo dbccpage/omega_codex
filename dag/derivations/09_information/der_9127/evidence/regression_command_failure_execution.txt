@@ -1,0 +1,3 @@
+error: no test target named `test_test_gap_catalog` in `checks_g03`, ... packages
+help: available test in `checks_g07` package:
+    test_test_gap_catalog

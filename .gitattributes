@@ -95,6 +95,7 @@ dag/derivations/09_information/der_9121/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9122/evidence/lean.json -text -whitespace
 
 dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json -text
+dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json -text
 
 # Raw-byte-bound LGGR comparison fixtures.
 dag/derivations/09_information/der_9106/evidence/comparison.tsv -text -whitespace
@@ -107,3 +108,39 @@ dag/derivations/09_information/der_9120/evidence/comparison.tsv -text -whitespac
 dag/derivations/09_information/der_9121/evidence/comparison.tsv -text -whitespace
 
 dag/derivations/09_information/der_9123/evidence/lean.json -text -whitespace
+
+# Preserve rational-host evidence bytes.
+dag/derivations/09_information/der_9124/evidence/** -text
+dag/derivations/09_information/der_9124/evidence/initial_execution.txt -whitespace
+
+dag/derivations/09_information/der_9124/evidence/main_integration_*execution.txt -whitespace
+dag/derivations/09_information/der_9124/evidence/*.txt -whitespace
+
+# Preserve the new F2 local-calculus evidence bytes.
+dag/derivations/09_information/der_9125/evidence/** -text
+dag/derivations/09_information/der_9126/evidence/** -text
+dag/derivations/09_information/der_9125/evidence/theorem_types.txt whitespace=cr-at-eol
+dag/derivations/09_information/der_9126/evidence/theorem_types.txt whitespace=cr-at-eol
+
+# Preserve new F3 proof, oracle and execution evidence.
+dag/derivations/09_information/der_9127/evidence/** -text
+dag/derivations/09_information/der_9127/evidence/*execution.txt -whitespace
+
+research/products/2026-11-13_omega_products/s4/review/f3_single_crossing/** -text
+
+# Preserve source-bound real-host audit fixtures and fresh execution evidence.
+dag/derivations/09_information/f2_real_host_audit/** -text
+dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the scoped interval-domain proof, oracle and receipt bytes.
+dag/derivations/09_information/f2_interval_domain/** -text
+dag/derivations/09_information/f2_interval_domain/*.txt whitespace=cr-at-eol,-blank-at-eof
+# Preserve the separate registration receipt and exact theorem-type census.
+dag/derivations/09_information/f2_interval_registration/** -text
+
+# Process replay inputs kept at the exact tested bytes.
+dag/derivations/06_wdp/effect_ack_crash/replay_* -text
+/dag/derivations/09_information/f3_main_integration/execution/** -text -whitespace
+
+# Preserve F2 correspondence execution logs at their tested bytes.
+dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespace=cr-at-eol,-blank-at-eof

@@ -1,0 +1,187 @@
+WitnessedDifference.LocalCalculus.meet_pos.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x y : R} (hx : 0 < x) (hy : 0 < y) :
+  0 < WitnessedDifference.LocalCalculus.meet x y
+'WitnessedDifference.LocalCalculus.meet_pos' does not depend on any axioms
+WitnessedDifference.LocalCalculus.meet_le_left.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  WitnessedDifference.LocalCalculus.meet x y ≤ x
+'WitnessedDifference.LocalCalculus.meet_le_left' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.meet_le_right.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  WitnessedDifference.LocalCalculus.meet x y ≤ y
+'WitnessedDifference.LocalCalculus.meet_le_right' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) : 0 ≤ WitnessedDifference.LocalCalculus.mag x
+'WitnessedDifference.LocalCalculus.mag_nonneg' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.le_mag.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) : x ≤ WitnessedDifference.LocalCalculus.mag x
+'WitnessedDifference.LocalCalculus.le_mag' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.neg_le_mag.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  -x ≤ WitnessedDifference.LocalCalculus.mag x
+'WitnessedDifference.LocalCalculus.neg_le_mag' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_le.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x b : R} (h : x ≤ b) (hn : -x ≤ b) :
+  WitnessedDifference.LocalCalculus.mag x ≤ b
+'WitnessedDifference.LocalCalculus.mag_le' does not depend on any axioms
+WitnessedDifference.LocalCalculus.mag_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : WitnessedDifference.LocalCalculus.mag 0 = 0
+'WitnessedDifference.LocalCalculus.mag_zero' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_of_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x : R} (h : 0 ≤ x) :
+  WitnessedDifference.LocalCalculus.mag x = x
+'WitnessedDifference.LocalCalculus.mag_of_nonneg' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  WitnessedDifference.LocalCalculus.mag (-x) = WitnessedDifference.LocalCalculus.mag x
+'WitnessedDifference.LocalCalculus.mag_neg' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  WitnessedDifference.LocalCalculus.mag (x + y) ≤
+    WitnessedDifference.LocalCalculus.mag x + WitnessedDifference.LocalCalculus.mag y
+'WitnessedDifference.LocalCalculus.mag_add' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_sub_swap.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  WitnessedDifference.LocalCalculus.mag (x - y) = WitnessedDifference.LocalCalculus.mag (y - x)
+'WitnessedDifference.LocalCalculus.mag_sub_swap' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_sub_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  WitnessedDifference.LocalCalculus.mag x ≤
+    WitnessedDifference.LocalCalculus.mag (x - y) + WitnessedDifference.LocalCalculus.mag y
+'WitnessedDifference.LocalCalculus.mag_sub_bound' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : R) :
+  WitnessedDifference.LocalCalculus.mag (x * y) =
+    WitnessedDifference.LocalCalculus.mag x * WitnessedDifference.LocalCalculus.mag y
+'WitnessedDifference.LocalCalculus.mag_mul' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.mag_lt_iff.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x e : R) :
+  WitnessedDifference.LocalCalculus.mag x < e ↔ -e < x ∧ x < e
+'WitnessedDifference.LocalCalculus.mag_lt_iff' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_pos.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x : R} (hx : x ≠ 0) :
+  0 < WitnessedDifference.LocalCalculus.mag x
+'WitnessedDifference.LocalCalculus.mag_pos' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.two_pos.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : 0 < 1 + 1
+'WitnessedDifference.LocalCalculus.two_pos' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.half_pos.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x : R} (hx : 0 < x) :
+  0 < WitnessedDifference.LocalCalculus.half x
+'WitnessedDifference.LocalCalculus.half_pos' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.half_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  WitnessedDifference.LocalCalculus.half x + WitnessedDifference.LocalCalculus.half x = x
+'WitnessedDifference.LocalCalculus.half_add' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.half_lt.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x : R} (hx : 0 < x) :
+  WitnessedDifference.LocalCalculus.half x < x
+'WitnessedDifference.LocalCalculus.half_lt' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.positive_div.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x y : R} (hx : 0 < x) (hy : 0 < y) : 0 < x / y
+'WitnessedDifference.LocalCalculus.positive_div' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.bounded_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x y e b : R} (hb : 0 < b)
+  (hx : WitnessedDifference.LocalCalculus.mag x < e / b) (hy : WitnessedDifference.LocalCalculus.mag y ≤ b) :
+  WitnessedDifference.LocalCalculus.mag (x * y) < e
+'WitnessedDifference.LocalCalculus.bounded_mul' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.limit_congr.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {l : R}
+  (hf : WitnessedDifference.LocalCalculus.Limit f l) (he : ∀ (h : R), h ≠ 0 → g h = f h) :
+  WitnessedDifference.LocalCalculus.Limit g l
+'WitnessedDifference.LocalCalculus.limit_congr' does not depend on any axioms
+WitnessedDifference.LocalCalculus.limit_const.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) :
+  WitnessedDifference.LocalCalculus.Limit (fun x => c) c
+'WitnessedDifference.LocalCalculus.limit_const' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.limit_id.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] :
+  WitnessedDifference.LocalCalculus.Limit (fun h => h) 0
+'WitnessedDifference.LocalCalculus.limit_id' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.limit_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {l m : R}
+  (hf : WitnessedDifference.LocalCalculus.Limit f l) (hg : WitnessedDifference.LocalCalculus.Limit g m) :
+  WitnessedDifference.LocalCalculus.Limit (fun h => f h + g h) (l + m)
+'WitnessedDifference.LocalCalculus.limit_add' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.limit_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {l : R}
+  (hf : WitnessedDifference.LocalCalculus.Limit f l) : WitnessedDifference.LocalCalculus.Limit (fun h => -f h) (-l)
+'WitnessedDifference.LocalCalculus.limit_neg' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.limit_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {l m : R}
+  (hf : WitnessedDifference.LocalCalculus.Limit f l) (hg : WitnessedDifference.LocalCalculus.Limit g m) :
+  WitnessedDifference.LocalCalculus.Limit (fun h => f h - g h) (l - m)
+'WitnessedDifference.LocalCalculus.limit_sub' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.mag_plus_one_pos.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  0 < WitnessedDifference.LocalCalculus.mag x + 1
+'WitnessedDifference.LocalCalculus.mag_plus_one_pos' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.mag_le_plus_one.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : R) :
+  WitnessedDifference.LocalCalculus.mag x ≤ WitnessedDifference.LocalCalculus.mag x + 1
+'WitnessedDifference.LocalCalculus.mag_le_plus_one' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.limit_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {l m : R}
+  (hf : WitnessedDifference.LocalCalculus.Limit f l) (hg : WitnessedDifference.LocalCalculus.Limit g m) :
+  WitnessedDifference.LocalCalculus.Limit (fun h => f h * g h) (l * m)
+'WitnessedDifference.LocalCalculus.limit_mul' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.limit_unique.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {l m : R}
+  (hl : WitnessedDifference.LocalCalculus.Limit f l) (hm : WitnessedDifference.LocalCalculus.Limit f m) : l = m
+'WitnessedDifference.LocalCalculus.limit_unique' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.deriv_unique.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {a v w : R}
+  (hv : WitnessedDifference.LocalCalculus.HasDerivAt f a v) (hw : WitnessedDifference.LocalCalculus.HasDerivAt f a w) :
+  v = w
+'WitnessedDifference.LocalCalculus.deriv_unique' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.deriv_const.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c a : R) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (fun x => c) a 0
+'WitnessedDifference.LocalCalculus.deriv_const' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.deriv_id.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a : R) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (fun x => x) a 1
+'WitnessedDifference.LocalCalculus.deriv_id' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.deriv_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {a v w : R}
+  (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v) (hg : WitnessedDifference.LocalCalculus.HasDerivAt g a w) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (fun x => f x + g x) a (v + w)
+'WitnessedDifference.LocalCalculus.deriv_add' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.deriv_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {a v : R}
+  (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (fun x => -f x) a (-v)
+'WitnessedDifference.LocalCalculus.deriv_neg' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.deriv_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {a v w : R}
+  (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v) (hg : WitnessedDifference.LocalCalculus.HasDerivAt g a w) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (fun x => f x - g x) a (v - w)
+'WitnessedDifference.LocalCalculus.deriv_sub' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.deriv_continuous.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {a v : R}
+  (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v) :
+  WitnessedDifference.LocalCalculus.Limit (fun h => f (a + h)) (f a)
+'WitnessedDifference.LocalCalculus.deriv_continuous' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.deriv_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : R → R} {a v w : R}
+  (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v) (hg : WitnessedDifference.LocalCalculus.HasDerivAt g a w) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (fun x => f x * g x) a (v * g a + f a * w)
+'WitnessedDifference.LocalCalculus.deriv_mul' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.inv_neg_of_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {x : R} (hx : x < 0) : x⁻¹ < 0
+'WitnessedDifference.LocalCalculus.inv_neg_of_neg' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.local_max_deriv_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {a v : R}
+  (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v) (hm : WitnessedDifference.LocalCalculus.LocalMax f a) :
+  v = 0
+'WitnessedDifference.LocalCalculus.local_max_deriv_zero' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LocalCalculus.interior_local_max.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {a : R}
+  (ha : 0 < a) (ha1 : a < 1) (hm : WitnessedDifference.LocalCalculus.UnitLocalMax f a) :
+  WitnessedDifference.LocalCalculus.LocalMax f a
+'WitnessedDifference.LocalCalculus.interior_local_max' depends on axioms: [propext]
+WitnessedDifference.LocalCalculus.interior_max_deriv_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : R → R} {a v : R}
+  (ha : 0 < a) (ha1 : a < 1) (hf : WitnessedDifference.LocalCalculus.HasDerivAt f a v)
+  (hm : WitnessedDifference.LocalCalculus.UnitLocalMax f a) : v = 0
+'WitnessedDifference.LocalCalculus.interior_max_deriv_zero' depends on axioms: [propext, Quot.sound]

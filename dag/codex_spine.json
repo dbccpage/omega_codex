@@ -1,25 +1,25 @@
 {
   "schema": "omega_codex.codex_spine/1",
-  "basis": "First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place.",
+  "basis": "First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.",
   "rungs": [
     {
       "key": "R1",
       "name": "Floor",
-      "about": "One occurrence with unglued ends; the host, the pointing and the asserted pair.",
-      "exit_test": "The beginning is stated as one object with a bill of what was supplied, and no smaller bill is known.",
+      "about": "U0 is a supplied free single orbit with no chosen end. Selecting an end gives the oriented floor comparison.",
+      "exit_test": "State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison.",
       "status": "MET_WITH_BORROWED_TWO",
-      "forced": "Given the supplied pair: the least relation on it, a != b, initiality of the oriented two-point object, and which of 32 classes of maps keep it initial (DER-102, DER-331, DER-333, DER-335). The floor supply is one proposition in five forms (an irreflexive related pair is an embedded Bool), and it is not created by maps, by properties kept along the DER-102 morphisms, or by Unit, Empty, product, function, subtype, quotient and dependent formers (DER-401). The pointing of a single-edge relation is free from a one-occurrence quiver or an enumerated table (DER-402).",
-      "admitted": "The host logic (OWE-01) and the off-diagonal mark (OWE-02). Two-ness comes from the host's false != true and is not derived.",
-      "missing": "Two-ness outside the three comparison classes of DER-401 (OWE-201); it stays borrowed from the host. Extracting the pointing as data from a Prop-valued single edge is priced as unique choice (DER-402); the unordered case is open (OWE-202)."
+      "forced": "U0 gives a unique occurrence modulo exchange, and freeness and coverage force the involution law (DER-800, DER-801). With the stated equality decisions, the pair quotient and full-support symmetric relation recover the orbit, and equivariant maps are unique modulo post-swap. The raw swap obstructs invariant pointing (DER-800, DER-801). After selection, the oriented comparison recovers the local bill and pointed initiality with decidable carrier equality (DER-802, DER-102, DER-331, DER-333, DER-335). Per-object existence in Prop costs UniqueChoiceBool (DER-803). The uniform unordered extraction schema costs BinarySelection (DER-800, OWE-202), alongside DER-402’s ordered UniqueChoice price. DER-401 gives the supply equivalence and the limits of its three comparison classes.",
+      "admitted": "Lean’s host logic (OWE-01), a carrier and free single orbit with propositional coverage (OWE-203). The original oriented route supplies an off-diagonal witness (OWE-02). An end and equality decisions are extra inputs wherever the oriented or presentation theorem uses them.",
+      "missing": "Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200)."
     },
     {
       "key": "R2",
       "name": "Distinction",
-      "about": "Apartness, sameness, the both-ways pair, the bit, and the logic that follows.",
+      "about": "Apartness, sameness, the bit, and the logic that follows a supplied orbit.",
       "exit_test": "Boolean logic recovered from the difference, with the price of excluded middle stated.",
       "status": "MET_WITH_PRICED_EXCLUDED_MIDDLE",
-      "forced": "The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403).",
-      "admitted": "The symmetry extension S2 inside OWE-03; excluded middle with unique choice into Bool wherever a located reading is used (the price, DER-400).",
+      "forced": "The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403). The apartness-first branch records tightness and the scope of catalogue-relative forcing (DER-805, DER-806). The quantum and contextual comparisons supply their carrier or cover (DER-807, DER-808, DER-809, DER-810).",
+      "admitted": "The historical oriented route supplies the symmetry extension S2 inside OWE-03. The U0 partner law already gives symmetry (DER-800). Located readings use excluded middle with unique choice into Bool where specified (DER-400).",
       "missing": "Whether the pricing principles are provable in the host is not carried (OWE-200). The exchange-sign items OWE-20 and OWE-110 stay open; OWE-110 needs an agreed observation type."
     },
     {
@@ -68,7 +68,7 @@
       "about": "Syntax, rewriting, computation, self-description, a checker and a compiler.",
       "exit_test": "The Omega engine builds from the Codex alone.",
       "status": "NOT_MET",
-      "forced": "Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16), and a checker of the Codex's own for the reach judgement, sound and complete, reading its whole input as one word over marks (DER-702, DER-703).",
+      "forced": "Word rewriting and Turing simulation both ways (DER-182, DER-187), diagonal obstructions (DER-108, DER-188), class-relative self-description (DER-16), and a checker of the Codex's own for the reach judgement, sound and complete, reading its whole input as one word over marks (DER-702, DER-703). The reflection branch supplies a verdict orbit on the actual image of the Reach checker, with encoded acceptance and refusal (DER-811, DER-812).",
       "admitted": "A fixed interpreter (OWE-55), unbounded fresh marks (OWE-56), the cost model (OWE-54). Everything is checked by Lean, an outside host; the reach checker also runs outside Lean, in Rust.",
       "missing": "The checker written as a rule system of the Codex, so that checking is itself a reach; checkers for judgements other than reach; a checker of its own encoding; and the Omega engine built from these. IMG-10 names the self-hosting stage."
     }
@@ -107,8 +107,8 @@
     {
       "key": "B-BRANCH",
       "name": "Roads tried and not needed",
-      "about": "Side branches off the main line: an admission tested against a rung and shown unnecessary for it, kept with its price.",
-      "note": "Evidence that an alternative was tried. These nodes are not on the one line through the ladder. DER-337 and OWE-117 test the external witness (a mandatory third place) against Rung 1."
+      "about": "Comparisons that test a rung or rebuild it under a different signature, with the assumptions stated.",
+      "note": "Evidence that an alternative was tried. These nodes are not on the one line through the ladder. DER-337 and OWE-117 test the external witness against R1. The bill, apartness and reflection branches connect to R1, R2 and R7."
     }
   ],
   "assignments": {
@@ -668,6 +668,38 @@
     "DER-9122": "R4",
     "DER-370": "B-GOV",
     "DER-371": "B-GOV",
-    "DER-9123": "B-EXT"
+    "DER-9123": "B-EXT",
+    "DER-9124": "B-EXT",
+    "DER-373": "B-GOV",
+    "DER-374": "B-GOV",
+    "DER-375": "B-GOV",
+    "DER-376": "B-GOV",
+    "DER-377": "B-GOV",
+    "DER-378": "B-GOV",
+    "DER-379": "B-GOV",
+    "DER-380": "B-GOV",
+    "DER-381": "B-GOV",
+    "DER-382": "B-GOV",
+    "DER-383": "B-GOV",
+    "DER-372": "B-GOV",
+    "DER-800": "R1",
+    "DER-801": "R1",
+    "DER-802": "R1",
+    "DER-803": "R1",
+    "DER-804": "B-BRANCH",
+    "DER-805": "B-BRANCH",
+    "DER-806": "B-BRANCH",
+    "DER-807": "B-PHYS",
+    "DER-808": "B-PHYS",
+    "DER-809": "B-PHYS",
+    "DER-810": "B-PHYS",
+    "DER-811": "B-BRANCH",
+    "DER-812": "B-BRANCH",
+    "OWE-203": "R1",
+    "DER-9125": "B-EXT",
+    "DER-9126": "B-EXT",
+    "DER-9127": "B-EXT",
+    "DER-9132": "B-EXT",
+    "OWE-204": "B-EXT"
   }
 }

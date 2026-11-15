@@ -21,5 +21,14 @@ The presheaf's support-level classical predicate and the positive empirical
 extension property are likewise different. C4 records each separately.
 
 C1 was present on GitHub when the integration began. Its dependency receipt
-binds the same C2 revision as the other branches. No duplicate C1
-implementation was needed.
+binds the same C2 revision as the other branches. C1’s historical files are preserved. The prompt review starts from the merge of
+PR #136 at `3a321bc8ac73828e20c49252af9baa6d4dfae227`.
+
+The additional C2 and C5 bridges give a sharper comparison. A map into the
+Boolean object needs decidable equality on its source, and the proposition
+pair’s separating readout is exactly unique choice into Bool. In C6 this gives
+the exact price for existence in Prop of a pointed-initial orientation at each
+object. The uniform extractor of C2 still costs binary selection. The C3
+apartness signature is kept separate from the host equality recovered by that
+individual orientation. The C4 PR diagram uses the same Boolean presentation
+for all local outcomes and prescribes its overlap maps explicitly.

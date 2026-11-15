@@ -1,0 +1,36 @@
+{
+  "schema": "omega_codex.rational_host_comparison/1",
+  "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_constructive_rational_host -- --test-threads=1",
+  "exit_code": 0,
+  "tests_passed": 6,
+  "actual_lean_execution": true,
+  "oracle": "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean",
+  "fixture": "dag/derivations/09_information/der_9124/evidence/comparison.tsv",
+  "fixture_rows": 805,
+  "raw_inputs": 21,
+  "scaled_representative_checks": 42,
+  "pairs": 441,
+  "triples": 343,
+  "natural_powers": 105,
+  "integer_powers": 147,
+  "rejected_corrupted_tables": 19,
+  "rejected_lean_mutations": 17,
+  "source_hashes": {
+    "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs": "bc14e941da42e24701a48e6277d1ac3739e3804c0ec00bb93fc4d7d30530f7ad",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean": "69c79f6c63e08ce31c57604470c9c1950e446c807521202647b5bc2c632a8c28",
+    "dag/derivations/09_information/der_9124/evidence/comparison.tsv": "fe8d8205aa8fd2a99a79f17d1f28956c05a4a41fdc87822b4582026647c261bc",
+    "dag/derivations/09_information/der_9124/evidence/source_custody.json": "75b3ed9e6640163bf40c52ce3d51e1591f3c4c648042b0590b4aa09641bf2cdc"
+  },
+  "log": "dag/derivations/09_information/der_9124/evidence/initial_execution.txt",
+  "log_sha256": "8db5ec144dfdc91305281abb4593ac7b0e40fdd7e1d805e3a85d01dac11a8c68",
+  "scope": "Fixed exact comparison domain and actual Lean execution, separate from the general rational field/order proofs; no derivative, real completion or complete F2 import.",
+  "direct_lean_replay": {
+    "command": "lake env lean --run dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean dag/derivations/09_information/der_9124/evidence/comparison.tsv",
+    "exit_code": 0,
+    "output": "dag/derivations/09_information/der_9124/evidence/oracle_execution.txt",
+    "output_sha256": "a55698fdb8cc060a6c23d47660dafe17229876adddb89d90d33db2c1ad9efb27"
+  }
+}

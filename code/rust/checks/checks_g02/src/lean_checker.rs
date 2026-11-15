@@ -3,7 +3,7 @@
 //! The module table (namespace prefix, allowed axioms, expected direct imports, receipt
 //! path) is data: `docs/lean_receipt_modules.json`.
 //!
-//! [`check`] runs `lake build <module>`, then elaborates a copy of the source followed by
+//! [`check`] builds Lake targets first, then elaborates a copy of the source followed by
 //! one `#print axioms` per theorem, and returns the receipt. [`verify_receipt`] compares a
 //! receipt with a reviewed one. A matching receipt says the source bytes, import closure,
 //! theorem names and per-theorem axiom sets are the reviewed ones; it does not say that a
@@ -34,6 +34,8 @@ pub struct ModuleConfig {
     pub imports: Vec<String>,
     /// Reviewed receipt, relative to the repository root.
     pub receipt: String,
+    /// A self-contained proof with only Lean toolchain imports.
+    pub standalone: bool,
 }
 
 /// Parse a module table (the JSON text of `docs/lean_receipt_modules.json`).
@@ -61,12 +63,18 @@ pub fn parse_modules(table: &Value) -> Result<Vec<ModuleConfig>, String> {
         if allowed_axioms.len() != axioms.len() {
             return Err(format!("module table: duplicate axiom for {module}"));
         }
+        let standalone = match e.get("standalone") {
+            None => false,
+            Some(Value::Bool(standalone)) => *standalone,
+            Some(_) => return Err(format!("module table: {module} standalone flag must be Boolean")),
+        };
         out.push(ModuleConfig {
             module,
             namespace: text("namespace")?,
             allowed_axioms,
             imports: strings(&e["imports"], "imports")?,
             receipt: text("receipt")?,
+            standalone,
         });
     }
     Ok(out)
@@ -435,9 +443,15 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     // during the build or the census cannot be certified with the hashes of other bytes.
     let source_before = sha256_hex(&read_source()?);
     let closure_before = import_closure(root, module);
-    let (ok, stdout, stderr) = run(root, "lake", &["build", module])?;
-    if !ok {
-        return Err(stdout + &stderr);
+    if config.standalone {
+        if !closure_before.is_empty() {
+            return Err("A standalone proof must use only Lean toolchain imports".into());
+        }
+    } else {
+        let (ok, stdout, stderr) = run(root, "lake", &["build", module])?;
+        if !ok {
+            return Err(stdout + &stderr);
+        }
     }
     let raw = read_source()?;
     let source = String::from_utf8(raw.clone()).map_err(|e| format!("{source_rel}: {e}"))?;
@@ -458,7 +472,9 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     let prints: Vec<String> = pairs.iter().map(|(_, full)| format!("#print axioms {full}")).collect();
     census.push_str(&prints.join("\n"));
     let (ok, stdout, stderr) = {
-        let tmp = TempDir::new_in(&root.join(".lake"), "omega-lean-")?;
+        let scratch = root.join(".lake");
+        std::fs::create_dir_all(&scratch).map_err(|e| format!("{}: {e}", scratch.display()))?;
+        let tmp = TempDir::new_in(&scratch, "omega-lean-")?;
         let path = tmp.path().join(format!("{}Census.lean", module.replace('.', "_")));
         std::fs::write(&path, census.as_bytes()).map_err(|e| format!("{}: {e}", path.display()))?;
         run(root, "lake", &["env", "lean", &path.to_string_lossy()])?

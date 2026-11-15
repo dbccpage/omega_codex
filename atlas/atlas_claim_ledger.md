@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 449 | 447 | 441 | 378 |
+| DERIVED | 474 | 472 | 466 | 403 |
 | OWED | 80 | 3 | 9 | 25 |
 | IMAGINED | 10 | 0 | 0 | 0 |
 
-Among the 449 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+Among the 474 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## Architecture review checkpoint
 
@@ -200,11 +200,11 @@ The dependent type theory of Lean 4.33.0 (types, functions, inductive types, equ
 
 <a id="owe-02"></a>
 
-## OWE-02 · Inhabited Off-Diagonal Mark Witness (S1)
+## OWE-02 · Oriented Off-Diagonal Mark Witness (S1)
 
 **OWED** · `SUPPLIED_HOST_ADMISSION` · Floor
 
-To instantiate a concrete mark from the initial inscription '&lt;&gt;', one must supply a type alpha, a binary relation R, and an inhabited off-diagonal witness (a, b) with R a b and a != b. An empty or singleton carrier admits no such witness.
+The original oriented construction from the inscription '&lt;&gt;' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the U0 route (OWE-203, DER-802).
 
 - Admissions: `S1_off_diagonal_pair_witness`
 - Defines admissions: `S1_off_diagonal_pair_witness`
@@ -222,7 +222,7 @@ To instantiate a concrete mark from the initial inscription '&lt;&gt;', one must
 
 **OWED** · `SUPPLIED_HOST_ADMISSION` · Distinction
 
-Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions.
+Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions. The symmetry extension is specific to the oriented comparison. For R1’s U0, symmetry follows from the partner law (DER-800). The composition, retention and cost admissions concern later rungs.
 
 - Admissions: `S2_symmetric_closure`, `S3_endomorphism_composition`, `S4_retention_state_bit`, `S5_additive_cost_target`
 - Defines admissions: `S2_symmetric_closure`, `S3_endomorphism_composition`, `S4_retention_state_bit`, `S5_additive_cost_target`
@@ -1129,7 +1129,7 @@ In lean4/WitnessedDifference/Obstruction.lean, constructs the Classical.choice-f
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Floor
 
-OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '&lt;&gt;'), no single binary relation rUU or indexed multi-channel family R : I -&gt; Unit -&gt; Unit -&gt; Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -&gt; Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission.
+OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '&lt;&gt;'), no single binary relation rUU or indexed multi-channel family R : I -&gt; Unit -&gt; Unit -&gt; Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -&gt; Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection.
 
 - Admissions: `pg_r_gap_diamond_to_root_admission`
 - Defines admissions: `pg_r_gap_diamond_to_root_admission`
@@ -8333,13 +8333,13 @@ In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction onl
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Distinction
 
-OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then "priced" means "equivalent to the named principle" and nothing more.
+OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then "priced" means "equivalent to the named principle" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/codex_spine.md](../docs/codex_spine.md)
+- Document references: [docs/codex_spine.md](../docs/codex_spine.md), [OWE-200 comparison](../research/owe_200/README.md)
 
 <a id="owe-201"></a>
 
@@ -8357,11 +8357,11 @@ OWED: DER-401 shows, in Lean core, that two-ness (a pair a != b, equivalently an
 
 <a id="owe-202"></a>
 
-## OWE-202 · Pointing extraction for an unordered single pair: the price of producing the two ends of a symmetric single-edge relation as data
+## OWE-202 · Pointing Extraction for an Unordered Single Pair
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Floor
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Floor
 
-OWED: DER-402 prices the ordered case: producing the pointing (a, b) of a Prop-valued relation that holds exactly at (a, b) with a != b is equivalent to UniqueChoice, and costs nothing from a one-occurrence quiver or a Boolean table on an enumerated carrier. Not carried: the unordered case, where the relation holds exactly at (a, b) and (b, a); there the pair is determined only up to the exchange, and producing an ordered pair is a selection, not a unique choice. Discharge: a Lean statement of the price of the unordered extraction (for example as unique choice into the two-element quotient together with a selection principle), or a recorded obstruction.
+Discharged by DER-800 (extraction_iff_binary_selection). For each fixed carrier X, supplying a symmetric single-pair relation to a uniform extractor returns an ordered edge through the existence in Prop of a function from PairInput X to X × X. The schema over X is equivalent to BinarySelection. DER-402 retains the ordered UniqueChoice comparison. BinarySelection implies UniqueChoice, and OWE-200 records the open converse or separation question.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
@@ -9428,3 +9428,374 @@ Under a supplied Lean core linearly ordered field with explicit decidable compar
 - Admission: S0_lean_core_host; explicitly quantified field and lawful decidable order.
 - [Derivation](../dag/derivations/09_information/der_9123_constructive_ordered_field.md), [DAG](../dag/derivation_dag.json), [Lean](../lean4/WitnessedDifference/ConstructiveOrderedField.lean), [receipt](../dag/derivations/09_information/der_9123/evidence/lean.json), [full types](../dag/derivations/09_information/der_9123/evidence/theorem_types.txt).
 - [Rust checks](../code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs), [custody](../dag/derivations/09_information/der_9123/evidence/source_custody.json), [validation](../dag/derivations/09_information/der_9123/evidence/validation.json). F2 is still incomplete.
+
+<a id="der-9124"></a>
+
+## DER-9124 · Constructive rational host: existing quotient with checked field and order instances
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+The existing constructive rational quotient Q of positive-denominator integer pairs carries Lean core Field, lawful linear order, ordered addition and OrderedRing instances, with an explicit decidable non-strict order. Eleven new theorems and six named instances reuse the unchanged arithmetic, inverse, quotient and order proofs from FiniteHermitianization. All 17 declarations use only propext and Quot.sound, with no Classical.choice or sorryAx. Rust and executable Lean agree on 805 ordered rows: 21 raw rational inputs, 42 scaled representatives, 441 pairs, 343 triples, 105 natural powers and 147 integer powers. Nineteen corrupted tables are rejected; seventeen altered proofs or instance operations fail Lean elaboration with a compiling original. Exact arithmetic checks include zero inverse, negative powers, noncanonical representatives, casts and signed scalar action. This constructs an inhabited rational ordered-field host for the later F2 analysis, not the real numbers, real completeness, a derivative or an extremum theorem. Standard field totalization sets the inverse of zero to zero; no nonzero cancellation is asserted there. Published LGGR sources remain intact and complete F2 import and deletion eligibility remain false.
+
+- Admission: S0_lean_core_host. Existing rational quotient and proofs: TFQ-0617.
+- [Derivation](../dag/derivations/09_information/der_9124_constructive_rational_host.md), [DAG](../dag/derivation_dag.json), [Lean](../lean4/WitnessedDifference/ConstructiveRationalHost.lean), [receipt](../dag/derivations/09_information/der_9124/evidence/lean.json), [full types](../dag/derivations/09_information/der_9124/evidence/theorem_types.txt).
+- [Rust checks](../code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs), [Lean comparison](../dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean), [fixture](../dag/derivations/09_information/der_9124/evidence/comparison.tsv), [custody](../dag/derivations/09_information/der_9124/evidence/source_custody.json), [execution](../dag/derivations/09_information/der_9124/evidence/numerical_execution.json), [validation](../dag/derivations/09_information/der_9124/evidence/validation.json). F2 remains incomplete.
+
+<a id="der-372"></a>
+
+## DER-372 · Woland first mismatched binding field
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Woland reports the first mismatched binding field. Current acceptance uses CHECKER_ID, COMMAND, SOURCE in that order, comparing an absent source as the empty string. Receipt binding uses CHECKER_ID, COMMAND, INITIAL_TASK, SOURCE in that order, and checks source only when the action binds a nonempty source. Each returned field differs and every earlier applicable field agrees. No mismatch is returned exactly when all applicable comparisons agree.
+
+- [Written derivation](../dag/derivations/06_wdp/woland_first_binding_mismatch/README.md)
+- [Lean source](../lean4/WitnessedDifference/WolandFirstBindingMismatch.lean) and [Lean verification receipt](../dag/derivations/06_wdp/woland_first_binding_mismatch/lean_receipts/woland_first_binding_mismatch_verification.json)
+- [Rust check](../code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs) and [Rust execution receipt](../dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json)
+
+<a id="der-800"></a>
+
+## DER-800 · A Free Single Orbit and the Price of Unordered Pointing
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C2/UnnamedStructure.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_UnnamedStructure.json).
+
+<a id="der-801"></a>
+
+## DER-801 · Presentations of U0 and Equivariant Map Classes
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C2/Presentations.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C2_Presentations.json).
+
+<a id="der-802"></a>
+
+## DER-802 · The Oriented Floor from a Selected End of U0
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C6/Rebuild.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_Rebuild.json).
+
+<a id="der-803"></a>
+
+## DER-803 · The Price of Per-Object Orientation in Prop
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C6/OrientationPrice.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C6_OrientationPrice.json).
+
+<a id="der-804"></a>
+
+## DER-804 · The Oriented Atom Test in the Declared Build Grammar
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C1/Yardstick.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C1_Yardstick.json).
+
+<a id="der-805"></a>
+
+## DER-805 · Apartness-First Orbit, Tightness and Restricted Forcing
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+Cotransitivity gives transitivity of sameness defined as absence of apartness. Tightness supplies the bridge into host equality for recovering a partner presentation. The DER-90 observer cotransitivity schema has the WLEM price. A declared catalogue can strengthen what its listed models force, and the map-class result restricts to a catalogue. Unit and Empty also supply a pair of types at the next universe level. The host-former inventory remains open under OWE-201.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C3/ApartFirst.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartFirst.json).
+
+<a id="der-806"></a>
+
+## DER-806 · A Cotransitive Apartness Pair Can Fail Tightness
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+A cotransitive apartness presentation of a single pair can have two host-distinct elements that are not apart, so the complement of apartness can identify more than host equality.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C3/ApartnessFibres.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C3_ApartnessFibres.json).
+
+<a id="der-807"></a>
+
+## DER-807 · Half-Exchange and Coherence in Declared Carrier Models
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+For the set-map square-root task, the carrier contains the two specified ends and the cost is its number of places. Four places are necessary. For two-by-two scalar matrices over a field in which 2 is invertible, a square root of the swap exists exactly when the field has a square root of minus one. The declared finite Hermitian model exhibits a distinction erased by diagonal readout. A physical regime selector remains open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/QuantumFork.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_QuantumFork.json).
+
+<a id="der-808"></a>
+
+## DER-808 · Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/HalfExchangeExtension.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_HalfExchangeExtension.json).
+
+<a id="der-809"></a>
+
+## DER-809 · Local Difference, Specker Obstruction and Two-Table Gluing
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+The presentation supplies a cover, restrictions to overlaps and compatible local supports. The declared Specker support model has no global section and its uniform tables lack a nonnegative global extension. Two nonnegative integer binary tables agreeing on their common singleton marginal admit an integer gluing.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/LocalDifference.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_LocalDifference.json).
+
+<a id="der-810"></a>
+
+## DER-810 · PR Support and Uniform Matching Marginals
+
+**DERIVED** · `LEAN4_VERIFIED` · Physics and quantum comparisons
+
+The declared PR support model has no global section. The uniform two-cell tables induce matching singleton marginals on the actual overlaps. A general positivity-preserving translation from the Codex weighted models remains open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C4/ContextualModels.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C4_ContextualModels.json).
+
+<a id="der-811"></a>
+
+## DER-811 · Host Presentations of U0 and the Reach Verdict Pair
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+The sum and option presentations use supplied constructor distinctions. The two-proposition presentation uses the supplied proposition subtype and its partner by negation. A separating Boolean readout exactly supplies the relevant equivariant isomorphism. The Reach checker realizes a verdict pair on its declared input words.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C5/Reflective.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_Reflective.json).
+
+<a id="der-812"></a>
+
+## DER-812 · The Proposition Readout Price and the Actual Reach Image
+
+**DERIVED** · `LEAN4_VERIFIED` · Roads tried and not needed
+
+The Boolean readout of the two-proposition presentation is equivalent to UniqueChoiceBool. The actual verdict image of the Reach checker is equivariantly isomorphic to Bool, with explicit accepted and refused encoded inputs. Encoding and verifying the checker in its own rules and a host-general reflection theorem remain open.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md), [Lean source](../research/unnamed_structure/C5/ReflectionBridges.lean), [Lean receipt](../dag/derivations/08_spine/unnamed_structure/lean_receipts/C5_ReflectionBridges.json).
+
+<a id="owe-203"></a>
+
+## OWE-203 · Supplied U0 Carrier and Free Single Orbit
+
+**OWED** · `SUPPLIED_HOST_ADMISSION` · Floor
+
+R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
+
+- [Registration](../research/unnamed_structure/REGISTRATION.md).
+
+<a id="der-9125"></a>
+
+## DER-9125 · Local epsilon-delta calculus over an ordered field
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0&lt;a&lt;1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.
+
+- [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/LocalCalculus.lean), [receipt](../dag/derivations/09_information/der_9125/evidence/lean.json).
+- Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+<a id="der-9126"></a>
+
+## DER-9126 · LGGR F2: derivative and necessary interior condition
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.
+
+- [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
+- Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+
+<a id="der-373"></a>
+
+## DER-373 · External journal pins reject shorter histories
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Given a separately retained head pin, a journal whose record count is strictly shorter fails exact head verification even if the reported head token equals the pinned token.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_373/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-374"></a>
+
+## DER-374 · Single-segment journal recovery separates an unacknowledged tail
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+With a pin at a nonempty position in the current segment, recovery returns a partial result exactly when there is one extra record and its verified predecessor is the pinned head. An absent pin yields unverifiable.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_374/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-375"></a>
+
+## DER-375 · Accepted dispatch reservations preserve three resource limits
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+From a spend vector within its call, token and cost limits, every successful finite run of fresh reservations returns a vector within all three limits.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_375/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-376"></a>
+
+## DER-376 · Pending charges and settlement without overrun
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+A pending reservation continues to consume its reserved amount. Replacing that charge with actual usage at most the reserved amount preserves a previously satisfied limit. An extra reservation that would exceed the pending total is inadmissible.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_376/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-377"></a>
+
+## DER-377 · Learned guard activation requires scoped host evidence
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+After validation of the guard, scope and profile, the projected activation decision is positive exactly when external admission is present, suspension is absent, host health is positive and both observations match the requested subject.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_377/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-378"></a>
+
+## DER-378 · Acknowledged requests replay the stored outcome
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If the first matching key in an acknowledged prefix has outcome a, then appending any suffix preserves the stored-a decision for that key and the replay selects no execution.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_378/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-379"></a>
+
+## DER-379 · Child receipts require every bound parent
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If a child lists a required parent key and digest, and current lookup for that key is missing or differs, then the child's parent binding check fails.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_379/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-380"></a>
+
+## DER-380 · Expired attestations remain expired as time advances
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+The verifier's issue window uses inclusive issuance and exclusive expiry. If the expiry has been reached, the time check refuses at every later supplied time.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_380/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-381"></a>
+
+## DER-381 · False-positive rates require true-negative counts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a fixed positive false-positive count, distinct true-negative counts give unequal false-positive rates by exact cross multiplication. Fixing the reported true-positive and false-positive totals therefore leaves the false-positive rate undetermined without true-negative information.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_381/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-382"></a>
+
+## DER-382 · Pooling preserves a shared false-discovery bound
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If two count panels meet the same upper bound by exact cross multiplication, the summed panel meets it too. With a positive threshold denominator and nonempty panels, this is a bound on the pooled false-discovery proportion.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_382/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+<a id="der-9127"></a>
+
+## DER-9127 · LGGR F2: interval curves and extension-independent interior derivatives
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 &lt; a &lt; 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.
+
+- [Registration](../dag/derivations/09_information/f2_interval_registration/README.md), [Lean](../dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean), [receipt](../dag/derivations/09_information/f2_interval_registration/lean.json).
+
+<a id="der-383"></a>
+
+## DER-383 · Equal crash evidence blocks exactly-once retry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.
+
+
+<a id="der-9132"></a>
+
+## DER-9132 · LGGR F3: strict reversal with an explicit mean-value premise
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Outside models and analysis
+
+For a supplied decidably ordered field and lo&lt;=star&lt;=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not port the original floating-point curve/grid optimizer. Full F3 import and LGGR deletion eligibility remain false.
+
+- [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
+
+Current registration: [F3 identifier reconciliation and preserved evidence](../dag/derivations/09_information/f3_main_integration/README.md).
+
+
+<a id="owe-204"></a>
+
+## OWE-204 · LGGR F3: real-host and mean-value existence obligation
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
+
+Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9132 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
+
+- [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md).

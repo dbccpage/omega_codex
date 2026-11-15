@@ -95,7 +95,15 @@ pub fn check_node_id_references(text: &str, valid_ids: &HashSet<String>, context
 }
 
 fn module_rel(module: &str) -> String {
-    format!("lean4/{}.lean", module.replace('.', "/"))
+    let path = module.replace('.', "/");
+    // Explicitly registered scoped modules live outside the default Lake roots.
+    if module.starts_with("research.unnamed_structure.")
+        || module == "dag.derivations.09_information.f2_interval_domain.IntervalDomain"
+    {
+        format!("{path}.lean")
+    } else {
+        format!("lean4/{path}.lean")
+    }
 }
 
 /// Repository Lean sources in the transitive import closure of `module` (module excluded),

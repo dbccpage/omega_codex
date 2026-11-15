@@ -1,0 +1,80 @@
+{
+  "schema": "omega_codex.f2_interval_domain_validation/1",
+  "recorded_at": "2026-11-15T02:25:51.9945550Z",
+  "base_commit": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "provenance": "Local implementation-agent verification; no independent reviewer asserted",
+  "result": "PASS within the scoped interval-domain claim",
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "full_default_build_jobs": 434,
+    "scoped_theorems": 24,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "axiom_receipt": "axioms.txt",
+    "receipt_test": "proof_receipt",
+    "all_scoped_axiom_reports_recomputed": true,
+    "existing_LocalCalculus_receipt": "PASS --verify-receipt",
+    "existing_ActivationScore_receipt": "PASS --verify-receipt"
+  },
+  "rust": {
+    "offline_locked_workspace_build": "PASS",
+    "interval_suite": {
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0
+    },
+    "interval_command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_interval_domain -- --include-ignored --test-threads=1",
+    "interval_mutants_rejected": 8,
+    "comparison_rows": 40,
+    "corrupted_tables_rejected": 19,
+    "existing_f2_suite": {
+      "passed": 5,
+      "failed": 0,
+      "ignored": 0
+    },
+    "existing_f2_lean_gate": "OMEGA_TEST_LEAN_MUTATIONS=1",
+    "fisher": "Both test targets compiled; not executed",
+    "graph_regression_targets": 10,
+    "graph_regressions_passed": 246,
+    "s2_maintenance": {
+      "passed": 25,
+      "failed": 0,
+      "ignored": 1
+    },
+    "s3_restored": {
+      "passed": 3,
+      "failed": 0,
+      "ignored": 0
+    }
+  },
+  "repository": {
+    "dag": "PASS, 580 nodes, 372 registered modules, 10048 registered theorems; no Rust suites executed by validator",
+    "atlas": "PASS, 580 nodes and change-log links",
+    "tripartite_generation": "PASS, only source-file census changes: 768 to 769",
+    "registered_der_node": null,
+    "default_lean_root_added": false,
+    "shared_gate_catalog_changed": false,
+    "source_custody": "PASS, checked by the always-on new Rust test"
+  },
+  "evidence": {
+    "execution": "execution.txt",
+    "execution_sha256": "e2d775103f572a28027accc207e43bcba103f00b5dcbc2be5e8c60d5bbd9e508",
+    "sources_sha256": "2f09d31b4841920bfb0d83ce37425c4c6496200ddf18ba2ecef5d7e5534595c2",
+    "axioms_sha256": "2f2bf039781b8541fb01d8419296947f2b6db4892d9525cc6cb5b6726cad6d97"
+  },
+  "run_notes": [
+    "Initial S3 maintenance replay rejected a proposed addition to ci/gates.toml because that catalog is bound into the historical product receipt. The catalog addition was reverted byte-for-byte after LF normalization; the original receipt hash matches, and all three S3 tests passed on rerun. No historical receipt was refreshed.",
+    "The F2 command is required explicitly by CONTRIBUTING.md, but is not automatically selected by ci/gates.toml.",
+    "The final interval suite reran after adding explicit axiom allowlist enforcement and nonzero endpoint-value controls."
+  ],
+  "not_run": [
+    "Full Rust workspace test sweep: full workspace build and listed targeted tests ran.",
+    "S1, S4 and firmware gates: no final changes to their watched sources or shared catalog. No physical testing.",
+    "Real-host construction, native real-topology/derivative compatibility, default-Lake or DAG promotion, optimum existence, sufficiency/uniqueness or F3."
+  ],
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "next_slice_started": false
+}

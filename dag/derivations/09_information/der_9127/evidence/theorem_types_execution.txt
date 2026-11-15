@@ -1,0 +1,120 @@
+@WitnessedDifference.SingleCrossing.secant_from_derivative.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {lo hi x y : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f lo hi →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d lo hi →
+      LE.le.{u_1} lo x →
+        LT.lt.{u_1} x y →
+          LE.le.{u_1} y hi →
+            Exists.{u_1 + 1} fun c =>
+              LT.lt.{u_1} x c ∧
+                LT.lt.{u_1} c y ∧
+                  Eq.{u_1 + 1} (HSub.hSub.{u_1, u_1, u_1} (f y) (f x))
+                    (HMul.hMul.{u_1, u_1, u_1} (d c) (HSub.hSub.{u_1, u_1, u_1} y x))
+@WitnessedDifference.SingleCrossing.increasing_before.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {lo star hi x y : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f lo hi →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d lo hi →
+      WitnessedDifference.SingleCrossing.CrossesOn.{u_1} d lo star hi →
+        LE.le.{u_1} star hi → LE.le.{u_1} lo x → LT.lt.{u_1} x y → LE.le.{u_1} y star → LT.lt.{u_1} (f x) (f y)
+@WitnessedDifference.SingleCrossing.decreasing_after.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {lo star hi x y : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f lo hi →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d lo hi →
+      WitnessedDifference.SingleCrossing.CrossesOn.{u_1} d lo star hi →
+        LE.le.{u_1} lo star → LE.le.{u_1} star x → LT.lt.{u_1} x y → LE.le.{u_1} y hi → LT.lt.{u_1} (f y) (f x)
+@WitnessedDifference.SingleCrossing.strict_maximum.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {lo star hi x : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f lo hi →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d lo hi →
+      WitnessedDifference.SingleCrossing.CrossesOn.{u_1} d lo star hi →
+        LE.le.{u_1} lo star →
+          LE.le.{u_1} star hi → LE.le.{u_1} lo x → LE.le.{u_1} x hi → Ne.{u_1 + 1} x star → LT.lt.{u_1} (f x) (f star)
+@WitnessedDifference.SingleCrossing.maximum_unique.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {lo star hi x : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f lo hi →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d lo hi →
+      WitnessedDifference.SingleCrossing.CrossesOn.{u_1} d lo star hi →
+        LE.le.{u_1} lo star →
+          LE.le.{u_1} star hi → LE.le.{u_1} lo x → LE.le.{u_1} x hi → Eq.{u_1 + 1} (f x) (f star) → Eq.{u_1 + 1} x star
+@WitnessedDifference.SingleCrossing.unit_maximum.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {star : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f 0 1 →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d 0 1 →
+      WitnessedDifference.SingleCrossing.CrossesOn.{u_1} d 0 star 1 →
+        LE.le.{u_1} 0 star → LE.le.{u_1} star 1 → WitnessedDifference.LocalCalculus.UnitLocalMax.{u_1} f star
+@WitnessedDifference.SingleCrossing.unit_crossing_stationary.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f d : R → R} {star : R},
+  WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} f 0 1 →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} f d 0 1 →
+      WitnessedDifference.SingleCrossing.CrossesOn.{u_1} d 0 star 1 →
+        LT.lt.{u_1} 0 star → LT.lt.{u_1} star 1 → Eq.{u_1 + 1} (d star) 0
+@WitnessedDifference.SingleCrossing.derivative_of_nearby_agreement.{u_1} : ∀ {R : Type u_1}
+  [inst : Lean.Grind.Field.{u_1} R] [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R]
+  [inst_4 : Std.IsLinearOrder.{u_1} R] [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {f g : R → R}
+  {a v r : R},
+  WitnessedDifference.LocalCalculus.HasDerivAt.{u_1} f a v →
+    LT.lt.{u_1} 0 r →
+      Eq.{u_1 + 1} (g a) (f a) →
+        (∀ (h : R),
+            LT.lt.{u_1} (WitnessedDifference.LocalCalculus.mag.{u_1} h) r →
+              Eq.{u_1 + 1} (g (HAdd.hAdd.{u_1, u_1, u_1} a h)) (f (HAdd.hAdd.{u_1, u_1, u_1} a h))) →
+          WitnessedDifference.LocalCalculus.HasDerivAt.{u_1} g a v
+@WitnessedDifference.SingleCrossing.activation_reversal.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [Std.LawfulOrderLT.{u_1} R] [inst_4 : Std.IsLinearOrder.{u_1} R]
+  [Lean.Grind.OrderedRing.{u_1} R] [inst_6 : DecidableLE.{u_1} R] {C D c d : R → R} {lo star hi : R},
+  WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} C c lo hi →
+    WitnessedDifference.SingleCrossing.DerivativeOn.{u_1} D d lo hi →
+      WitnessedDifference.SingleCrossing.MeanValueOn.{u_1} (WitnessedDifference.ActivationScore.score.{u_1} C D) lo hi →
+        WitnessedDifference.SingleCrossing.CrossesOn.{u_1}
+            (fun x => WitnessedDifference.ActivationScore.slope.{u_1} C D x (c x) (d x)) lo star hi →
+          LE.le.{u_1} lo star →
+            LE.le.{u_1} star hi →
+              ∀ (x : R),
+                LE.le.{u_1} lo x →
+                  LE.le.{u_1} x hi →
+                    Ne.{u_1 + 1} x star →
+                      LT.lt.{u_1} (WitnessedDifference.ActivationScore.score.{u_1} C D x)
+                        (WitnessedDifference.ActivationScore.score.{u_1} C D star)
+WitnessedDifference.SingleCrossing.SourceInteger.sign_positive_before_single_crossing : ∀ (derivative : Int → Int)
+  (alphaStar alpha : Int),
+  WitnessedDifference.SingleCrossing.SourceInteger.SingleCrossing derivative alphaStar →
+    LT.lt.{0} alpha alphaStar → LT.lt.{0} 0 (derivative alpha)
+WitnessedDifference.SingleCrossing.SourceInteger.sign_negative_after_single_crossing : ∀ (derivative : Int → Int)
+  (alphaStar alpha : Int),
+  WitnessedDifference.SingleCrossing.SourceInteger.SingleCrossing derivative alphaStar →
+    LT.lt.{0} alphaStar alpha → LT.lt.{0} (derivative alpha) 0
+WitnessedDifference.SingleCrossing.SourceInteger.always_positive_derivative_has_no_negative_side : ¬Exists.{1}
+    fun alpha => LT.lt.{0} (WitnessedDifference.SingleCrossing.SourceInteger.alwaysPositiveDerivative alpha) 0
+WitnessedDifference.SingleCrossing.peak_derivative_on : ∀ (lo hi : Rat),
+  WitnessedDifference.SingleCrossing.DerivativeOn.{0} WitnessedDifference.ActivationScore.peak
+    WitnessedDifference.SingleCrossing.peakSlope lo hi
+WitnessedDifference.SingleCrossing.peak_mean_value : ∀ (lo hi : Rat),
+  WitnessedDifference.SingleCrossing.MeanValueOn.{0} WitnessedDifference.ActivationScore.peak lo hi
+WitnessedDifference.SingleCrossing.peak_strict_crossing : WitnessedDifference.SingleCrossing.CrossesOn.{0}
+  WitnessedDifference.SingleCrossing.peakSlope 0 WitnessedDifference.ActivationScore.mid 1
+WitnessedDifference.SingleCrossing.peak_strict_global_maximum : ∀ (x : Rat),
+  LE.le.{0} 0 x →
+    LE.le.{0} x 1 →
+      Ne.{1} x WitnessedDifference.ActivationScore.mid →
+        LT.lt.{0} (WitnessedDifference.ActivationScore.peak x)
+          (WitnessedDifference.ActivationScore.peak WitnessedDifference.ActivationScore.mid)
+WitnessedDifference.SingleCrossing.peak_unique_maximizer : ∀ (x : Rat),
+  LE.le.{0} 0 x →
+    LE.le.{0} x 1 →
+      Eq.{1} (WitnessedDifference.ActivationScore.peak x)
+          (WitnessedDifference.ActivationScore.peak WitnessedDifference.ActivationScore.mid) →
+        Eq.{1} x WitnessedDifference.ActivationScore.mid
+WitnessedDifference.SingleCrossing.endpoint_spike_derivative : WitnessedDifference.SingleCrossing.DerivativeOn.{0}
+  WitnessedDifference.SingleCrossing.endpointSpike WitnessedDifference.SingleCrossing.peakSlope 0 1
+WitnessedDifference.SingleCrossing.endpoint_spike_wins : LT.lt.{0}
+  (WitnessedDifference.SingleCrossing.endpointSpike WitnessedDifference.ActivationScore.mid)
+  (WitnessedDifference.SingleCrossing.endpointSpike 1)
+WitnessedDifference.SingleCrossing.endpoint_spike_not_mean_value : ¬WitnessedDifference.SingleCrossing.MeanValueOn.{0}
+    WitnessedDifference.SingleCrossing.endpointSpike 0 1

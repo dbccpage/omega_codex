@@ -2,10 +2,23 @@
 name = "checks_g09"
 version = "0.1.0"
 edition = "2021"
+autobins = false
 description = "Omega Codex repository checks, group 09: Lean statement-mutation tests, the claim registry, DAG scope counts, admission-replay oracle, statement digests"
+
+# The architecture replay has its own workspace and lockfile under tools/.
+[[bin]]
+name = "build_registry"
+path = "src/bin/build_registry.rs"
+
+[[bin]]
+name = "priced_observation_digests"
+path = "src/bin/priced_observation_digests.rs"
+
+[[bin]]
+name = "register_m5_dag_nodes"
+path = "src/bin/register_m5_dag_nodes.rs"
 
 [dependencies]
 codex_check_common = { path = "../common" }
-serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"

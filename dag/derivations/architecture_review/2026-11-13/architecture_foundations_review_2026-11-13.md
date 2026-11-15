@@ -5842,7 +5842,7 @@ $empty = New-Item -ItemType Directory -Path (Join-Path $scratch 'empty') -Force
 $corpus = Join-Path $scratch 'development.jsonl'
 node -e "const fs=require('node:fs'),z=require('node:zlib');fs.writeFileSync(process.argv[2],z.gunzipSync(fs.readFileSync(process.argv[1])))" "$evidence/development_snapshots.jsonl.gz" $corpus
 $env:OMEGA_ARCH_PRIVATE_SENTINEL = 'development-host-private-6aeb09bc'
-cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --bin replay_lggr_arm_freeze -- $corpus $empty.FullName
+cargo run --offline --locked --manifest-path tools/lggr_arm_freeze/Cargo.toml -- $corpus $empty.FullName
 ```
 
 ### Benchmark grader visibility and execution boundaries

@@ -1,0 +1,36 @@
+✖ [9/9] Building WitnessedDifference.SingleCrossing (1.0s)
+trace: .> LEAN_PATH=C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean c:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\lean4\WitnessedDifference\SingleCrossing.lean -o C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.olean -i C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\lib\lean\WitnessedDifference\SingleCrossing.ilean -c C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.c --setup C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake\build\ir\WitnessedDifference\SingleCrossing.setup.json --json
+error: lean4/WitnessedDifference/SingleCrossing.lean:107:6: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  g (a + h)
+in the target expression
+error: build failed
+  mag ((fun h => (g (a + h) - g a) / h) h - v) < e
+
+R : Type u
+inst✝⁶ : Field R
+inst✝⁵ : LE R
+inst✝⁴ : LT R
+inst✝³ : LawfulOrderLT R
+inst✝² : IsLinearOrder R
+inst✝¹ : OrderedRing R
+inst✝ : DecidableLE R
+f g : R → R
+a v r : R
+hf : HasDerivAt f a v
+hr : 0 < r
+ha : g a = f a
+hg : ∀ (h : R), mag h < r → g (a + h) = f (a + h)
+e : R
+he : 0 < e
+d : R
+hd : 0 < d
+hh : ∀ (h : R), h ≠ 0 → mag h < d → mag ((fun h => (f (a + h) - f a) / h) h - v) < e
+h : R
+hn : h ≠ 0
+hb : mag h < meet d r
+hbd : mag h < d
+hbr : mag h < r
+⊢ mag ((fun h => (g (a + h) - g a) / h) h - v) < e
+error: Lean exited with code 1
+Some required targets logged failures:
+- WitnessedDifference.SingleCrossing
