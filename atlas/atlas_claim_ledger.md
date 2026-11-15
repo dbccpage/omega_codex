@@ -9663,3 +9663,15 @@ If two count panels meet the same upper bound by exact cross multiplication, the
 - [Derivation](../dag/derivations/06_wdp/engine_evidence/der_382/README.md).
 - [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
 - [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+<a id="der-383"></a>
+
+## DER-383 · Equal crash evidence blocks exactly-once retry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
