@@ -1,0 +1,405 @@
+{
+  "schema": "omega_codex.f2_fundamental_calculus_validation/1",
+  "verified_at_utc": "2026-11-15T05:28:41.0556965Z",
+  "construction_base_commit": "bc63c8707b54d93cf05c54ca6444547be3dc56e3",
+  "integrated_base_commit": "763ced20af01ada5e7c3a9604e3a8d52e731e46f",
+  "implementation_commit": "2adcbf28db664cdd58c3036748e7c11ff93855c1",
+  "source_manifest_path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
+  "source_manifest_sha256": "d31bf1b4565d06d2a0efc8f8d26918a4e5cc83e9aacaaa98d5192154c6388a3f",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "scope": "Finite partitions and uniform-control conditional FTC on the unit interval over a supplied decidably linearly ordered field",
+  "theorem_audit": {
+    "count": 70,
+    "no_axioms": 5,
+    "propext_only": 16,
+    "propext_and_quot_sound": 49,
+    "classical_choice": 0,
+    "sorry_ax": 0,
+    "completion_is_supplied_data": true,
+    "cofinal_schedules_are_supplied_data": true
+  },
+  "finite_execution": {
+    "rows": 787,
+    "partitions": 68,
+    "partition_rows": 340,
+    "signed_endpoint_rows": 125,
+    "defect_rows": 50,
+    "refinement_rows": 272,
+    "rejected_table_corruptions": 20,
+    "rejected_source_variants": 15,
+    "real_host_or_infinite_limit_executed": false
+  },
+  "results": {
+    "rust_workspace_build": "PASS",
+    "default_lake_build_jobs": 435,
+    "fisher_test_compilation": "PASS",
+    "f2_tests_passed": 17,
+    "f2_tests_ignored": 0,
+    "registered_f2_receipts_verified": 2,
+    "graph_regression_tests_passed": 247,
+    "dag_validation": "PASS",
+    "atlas_check": "PASS",
+    "all_checks_local": true
+  },
+  "current_slice_census": {
+    "registered_nodes": 594,
+    "registered_modules": 376,
+    "registered_theorems": 10107,
+    "scoped_ftc_theorems": 70,
+    "preserved_audit_rust_files": 776,
+    "observed_rust_files": 777,
+    "historical_audit_refreshed": false
+  },
+  "checks": [
+    {
+      "name": "integration-rust-build",
+      "program": "cargo",
+      "arguments": [
+        "build",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 50.48,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-rust-build.txt",
+      "sha256": "ab69c87607aadc998ac1e709df981bd07ac705a526fdbc7e5a4858360ec7ff51",
+      "test_results": []
+    },
+    {
+      "name": "integration-lake-build",
+      "program": "lake",
+      "arguments": [
+        "build"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.27,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-lake-build.txt",
+      "sha256": "7718324e2ee76a171762fb8780f60982e669717d197ffcf56220c65264165c49",
+      "test_results": []
+    },
+    {
+      "name": "integration-fisher-build",
+      "program": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_check_discrete_fisher",
+        "--test",
+        "test_discrete_fisher_mutations",
+        "--no-run"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 24.23,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-fisher-build.txt",
+      "sha256": "45b96b595cce6a0e4cc4505caecdbd76aeb29d3d103c1eb1364884789a7622da",
+      "test_results": []
+    },
+    {
+      "name": "integration-f2",
+      "program": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_f2_fundamental_calculus",
+        "--test",
+        "test_f2_registration",
+        "--test",
+        "test_f2_interval_domain",
+        "--test",
+        "test_f2_calculus",
+        "--",
+        "--include-ignored",
+        "--test-threads=1",
+        "--nocapture"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 321.85,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-f2.txt",
+      "sha256": "04ef2649b1fd2b27810aab7dbccccf48953eb6c01fbddc1b13ad08fa3ea5eb24",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 5,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 5,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 5,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 2,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        }
+      ]
+    },
+    {
+      "name": "integration-calculus-receipt",
+      "program": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.LocalCalculus",
+        "--verify-receipt"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.45,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-calculus-receipt.txt",
+      "sha256": "1e51dac5823dd7749bb5f38964039b86b0884c7b7f67f9b142df7bccdc386dbb",
+      "test_results": []
+    },
+    {
+      "name": "integration-activation-receipt",
+      "program": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--bin",
+        "check_primitive_difference",
+        "--",
+        "--module",
+        "WitnessedDifference.ActivationScore",
+        "--verify-receipt"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.34,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-activation-receipt.txt",
+      "sha256": "a6399494cc3707e3860dfd5ed771705aa8d4aa5b7c2e2ddaa3b1a0eb02659cb9",
+      "test_results": []
+    },
+    {
+      "name": "integration-graphs",
+      "program": "cargo",
+      "arguments": [
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g01",
+        "-p",
+        "checks_g03",
+        "-p",
+        "checks_g05",
+        "-p",
+        "checks_g07",
+        "-p",
+        "checks_g08",
+        "-p",
+        "checks_g09",
+        "--test",
+        "wdp_adversarial_critiques",
+        "--test",
+        "test_adversarial_dag_stress",
+        "--test",
+        "test_build_dag",
+        "--test",
+        "test_dag_mutations",
+        "--test",
+        "test_e2e_wdp_suite",
+        "--test",
+        "test_derivation_dag",
+        "--test",
+        "test_test_gap_catalog",
+        "--test",
+        "test_tripartite_correspondence_audit",
+        "--test",
+        "test_dag_scope_counts",
+        "--test",
+        "test_codex_spine",
+        "--",
+        "--test-threads=2"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 96.21,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-graphs.txt",
+      "sha256": "674a5002e70c006d7c7e236ea8fa2d4c1b8934354b174abb8cd3f43e75a12202",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 11,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 21,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 32,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 126,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 23,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 13,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 5,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        },
+        {
+          "result": "ok",
+          "passed": 6,
+          "failed": 0,
+          "ignored": 0,
+          "filtered_out": 0
+        }
+      ]
+    },
+    {
+      "name": "integration-dag",
+      "program": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g03",
+        "--bin",
+        "validate_derivation_dag"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.56,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-dag.txt",
+      "sha256": "016802b797eb140214517e53493f29a5f916608943aa0934ca8b6fa96aebe3c9",
+      "test_results": []
+    },
+    {
+      "name": "integration-atlas",
+      "program": "cargo",
+      "arguments": [
+        "run",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "tools/atlas_receipts/Cargo.toml",
+        "--",
+        "--root",
+        ".",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.26,
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/execution/integration-atlas.txt",
+      "sha256": "81fd04e4faf2e9b9b1577cc95a847e322d11a40a32bcd26ab71d67624adaebca",
+      "test_results": []
+    }
+  ],
+  "preservation": {
+    "existing_dag_receipts_manifests_and_audit_unchanged": true,
+    "shared_product_gate_catalog_unchanged": true,
+    "only_new_slice_evidence_written": true
+  },
+  "implementation_findings": [
+    "A grind-based draft introduced Classical.choice through arithmetic certificates; explicit ring and order proofs replaced it before the recorded verification.",
+    "The original finite-path defect is identically zero for exact increments; the varying-slope defect belongs to the frozen local linear model.",
+    "Automatic approval review rejected a proposed historical census update. No such edit ran; the existing snapshot and its tests are preserved, and this slice records its count separately."
+  ],
+  "remaining_gaps": [
+    "No constructed real host or native topology/norm/derivative bridge.",
+    "Completion and a cofinal mesh family are supplied inputs, not constructed witnesses.",
+    "The reverse theorem requires uniform local remainder control; no general pointwise-differentiable FTC is claimed.",
+    "No DAG/default-Lake registration or independent authored review of the new scoped theorems.",
+    "No optimum existence, uniqueness, sufficiency or empirical capability/defect identification.",
+    "Complete F2 import and LGGR deletion eligibility remain false."
+  ],
+  "verification_limits": [
+    "The listed suites passed; a full cargo test --workspace sweep was not run.",
+    "Hosted Actions are not used by this repository; no hosted CI success is asserted.",
+    "Finite rational execution does not instantiate Completion or evaluate an infinite limit.",
+    "Mutation results mean the specified edits failed elaboration; they are not exhaustive coverage.",
+    "No shared audit regeneration, compiler/hardware development or physical testing was performed."
+  ],
+  "registered_der_node": null,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}

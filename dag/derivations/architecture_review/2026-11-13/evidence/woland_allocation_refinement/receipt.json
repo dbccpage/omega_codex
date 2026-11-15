@@ -1,0 +1,966 @@
+{
+  "status": "VERIFIED_FINITE",
+  "evidence_tag": "ran",
+  "scope": "Frozen clean allocation instance and admitted exact observations. Scratch Lean covers the mathematical adapter, while Rust compares it to the frozen task; the production observation service is outside the replay.",
+  "corpus": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
+    "sha256": "491d7205c477d1055a86f0c1fe8e81659246d7a9af1ee4f87612b706e84607aa",
+    "uncompressed_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47",
+    "selected_row_sha256": "de198a4e1815b4b3c289806227a543006a7f937b408d84d463d58c8a4d59118c"
+  },
+  "lggr_pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+  "lggr_sources": [
+    {
+      "path": "code/operations/swarm/__init__.py",
+      "blob": "c683b0004b1cda3b6e83c93106e8bd82bff83c6d",
+      "sha256": "2180b46f9559af7cfa4560fe418199abf8f3d9d6ff8ae77fce5be748d47df60c"
+    },
+    {
+      "path": "code/operations/swarm/domain.py",
+      "blob": "6264eb0728d1c3ff5659510bdb2ed9a21b64fbae",
+      "sha256": "a871d50a88e54a8230bbd64a5c12cd79ea11a75d92742c3d1105eba8ce1dc005"
+    }
+  ],
+  "lean_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+      "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+      "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/WolandFinalCandidate.lean",
+      "sha256": "d614bc3e24a6ce413b0285f25ad2c7bba100862cf4012c50a98c9de7701a93ce",
+      "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c",
+      "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/WolandSuccessorRecheck.lean",
+      "sha256": "65f46fded45c32ed611a4f89816346d88632979b92240d7c7bcc81294ccc3397",
+      "revision": "5f764a66a6e5fb462480d09c4eb1c26ed8b5ae7e"
+    }
+  ],
+  "lean_axioms": {
+    "AllocationFixture.check_decodes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AllocationFixture.no_local_total_decoder": [
+      "propext"
+    ],
+    "AllocationFixture.no_read_refuses": [],
+    "AllocationFixture.mismatched_manifest_refuses": [
+      "propext"
+    ],
+    "AllocationFixture.legal_read_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AllocationFixture.current_bound_check_matches_target": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AllocationFixture.flipped_value_admitted": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scratch_sha256": {
+    "AllocationFixture.lean": "75033a7b151ae2be8d20334579479b5717ddd3e39c300f640e8ebf9d71de5165",
+    "Cargo.toml": "6c6400647cf9ba458fd6b62e4dbc84bfb37a1a0ab432fd405065345b58473041",
+    "Cargo.lock": "4015bc8fc96c32dcde2ff5d426231b88ceffc2bc0d9e793472d10c4e9e6db063",
+    "src/main.rs": "fcfa06d3366d3eee6d24f082ac497daeeed3de30c23ef41cdfd116d813a085ba",
+    "reference.py": "13bacc455fbd4f5608cc355d0e42cff5156ca81357b501a7f5f3cc54519a97a1"
+  },
+  "rust_binary_sha256": "6ede1d25a4090ac32c5a05a89afabb1d7c289f4c4889a272c7436c87cd65420b",
+  "commands": [
+    {
+      "command": "lean -o WitnessedDifference/ComponentReports.olean WitnessedDifference/ComponentReports.lean",
+      "tool": "Lean 4.35.0",
+      "exit_code": 0
+    },
+    {
+      "command": "lean -o WitnessedDifference/FiberMinimaxAcceptor.olean WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "tool": "Lean 4.35.0",
+      "exit_code": 0
+    },
+    {
+      "command": "lean -o WitnessedDifference/WolandFinalCandidate.olean WitnessedDifference/WolandFinalCandidate.lean",
+      "tool": "Lean 4.35.0",
+      "exit_code": 0
+    },
+    {
+      "command": "lean -o WitnessedDifference/WolandAcceptanceSuccessor.olean WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "tool": "Lean 4.35.0",
+      "exit_code": 0
+    },
+    {
+      "command": "lean -o WitnessedDifference/WolandSuccessorRecheck.olean WitnessedDifference/WolandSuccessorRecheck.lean",
+      "tool": "Lean 4.35.0",
+      "exit_code": 0
+    },
+    {
+      "command": "lean AllocationFixture.lean",
+      "tool": "Lean 4.35.0",
+      "exit_code": 0
+    },
+    {
+      "command": "cargo build --locked --offline",
+      "tool": "Rust 1.99.0",
+      "exit_code": 0
+    },
+    {
+      "command": "allocation_fixture.exe CORPUS.jsonl",
+      "tool": "Rust 1.99.0",
+      "exit_code": 0
+    },
+    {
+      "command": "python -I -B reference.py LGGR_EXPORT CORPUS.jsonl RUST_RESULT.json",
+      "tool": "Python 3.13.11",
+      "exit_code": 0
+    }
+  ],
+  "comparisons": {
+    "pinned_world_rows": 27,
+    "pinned_menu_rows": 16,
+    "observation_comparisons": 432
+  },
+  "results": {
+    "bound_fixture_snapshot_sha256": "68e955ee10c53492a593fe8a98173088c06272e544b22dd28b069e39c2c99c6c",
+    "candidate_manifest_sha256": "36f12a2eaca73c5b33d3c4eddab8415490f0f7d56b6a1f29363c29e8bc3ddab2",
+    "fixture": "allocation/H1/clean/49",
+    "forged_valid_value_counterexamples": 27,
+    "menu": [
+      {
+        "check": "K01",
+        "cost": 1,
+        "mixed_pairs": 90
+      },
+      {
+        "check": "K02",
+        "cost": 4,
+        "mixed_pairs": 180
+      },
+      {
+        "check": "K03",
+        "cost": 4,
+        "mixed_pairs": 0
+      },
+      {
+        "check": "K04",
+        "cost": 2,
+        "mixed_pairs": 85
+      },
+      {
+        "check": "K05",
+        "cost": 1,
+        "mixed_pairs": 180
+      },
+      {
+        "check": "K06",
+        "cost": 1,
+        "mixed_pairs": 180
+      },
+      {
+        "check": "K07",
+        "cost": 2,
+        "mixed_pairs": 88
+      },
+      {
+        "check": "K08",
+        "cost": 2,
+        "mixed_pairs": 18
+      },
+      {
+        "check": "K09",
+        "cost": 2,
+        "mixed_pairs": 60
+      },
+      {
+        "check": "K10",
+        "cost": 1,
+        "mixed_pairs": 100
+      },
+      {
+        "check": "K11",
+        "cost": 1,
+        "mixed_pairs": 45
+      },
+      {
+        "check": "K12",
+        "cost": 1,
+        "mixed_pairs": 72
+      },
+      {
+        "check": "K13",
+        "cost": 1,
+        "mixed_pairs": 100
+      },
+      {
+        "check": "K14",
+        "cost": 1,
+        "mixed_pairs": 99
+      },
+      {
+        "check": "K15",
+        "cost": 2,
+        "mixed_pairs": 90
+      },
+      {
+        "check": "K16",
+        "cost": 2,
+        "mixed_pairs": 54
+      }
+    ],
+    "negative_controls": {
+      "malformed_value": 27,
+      "missing_read": 27,
+      "stale_manifest": 27,
+      "unaffordable": 27,
+      "wrong_charge": 27,
+      "wrong_check": 27,
+      "wrong_snapshot": 27
+    },
+    "targets_accept": 12,
+    "truth_table": [
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 0,
+          "K09": 7,
+          "K10": 0,
+          "K11": 0,
+          "K12": 0,
+          "K13": 0,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 7,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 0,
+          "K09": 9,
+          "K10": 1,
+          "K11": 0,
+          "K12": 0,
+          "K13": 0,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 9,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 1,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 0,
+          "K09": 11,
+          "K10": 1,
+          "K11": 0,
+          "K12": 0,
+          "K13": 1,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 11,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 1,
+          "K09": 7,
+          "K10": 0,
+          "K11": 1,
+          "K12": 0,
+          "K13": 0,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 7,
+          "ovh": 1
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 1,
+          "K09": 9,
+          "K10": 1,
+          "K11": 1,
+          "K12": 0,
+          "K13": 0,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 9,
+          "ovh": 1
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 1,
+          "K09": 11,
+          "K10": 1,
+          "K11": 1,
+          "K12": 0,
+          "K13": 1,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 11,
+          "ovh": 1
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 2,
+          "K09": 7,
+          "K10": 0,
+          "K11": 1,
+          "K12": 1,
+          "K13": 0,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 7,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 2,
+          "K09": 9,
+          "K10": 1,
+          "K11": 1,
+          "K12": 1,
+          "K13": 0,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 9,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 2,
+          "K09": 11,
+          "K10": 1,
+          "K11": 1,
+          "K12": 1,
+          "K13": 1,
+          "K14": 0,
+          "K15": 0,
+          "K16": 16
+        },
+        "state": {
+          "cap": 16,
+          "node": 11,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 0,
+          "K09": 7,
+          "K10": 0,
+          "K11": 0,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 0,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 7,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 0,
+          "K09": 9,
+          "K10": 1,
+          "K11": 0,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 0,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 9,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 1,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 0,
+          "K09": 11,
+          "K10": 1,
+          "K11": 0,
+          "K12": 0,
+          "K13": 1,
+          "K14": 1,
+          "K15": 0,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 11,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 1,
+          "K09": 7,
+          "K10": 0,
+          "K11": 1,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 7,
+          "ovh": 1
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 1,
+          "K09": 9,
+          "K10": 1,
+          "K11": 1,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 9,
+          "ovh": 1
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 1,
+          "K09": 11,
+          "K10": 1,
+          "K11": 1,
+          "K12": 0,
+          "K13": 1,
+          "K14": 1,
+          "K15": 1,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 11,
+          "ovh": 1
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 0,
+          "K08": 2,
+          "K09": 7,
+          "K10": 0,
+          "K11": 1,
+          "K12": 1,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 7,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 2,
+          "K09": 9,
+          "K10": 1,
+          "K11": 1,
+          "K12": 1,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 9,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 0,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 2,
+          "K09": 11,
+          "K10": 1,
+          "K11": 1,
+          "K12": 1,
+          "K13": 1,
+          "K14": 1,
+          "K15": 1,
+          "K16": 19
+        },
+        "state": {
+          "cap": 19,
+          "node": 11,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 0,
+          "K09": 7,
+          "K10": 0,
+          "K11": 0,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 7,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 0,
+          "K09": 9,
+          "K10": 1,
+          "K11": 0,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 9,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 1,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 0,
+          "K09": 11,
+          "K10": 1,
+          "K11": 0,
+          "K12": 0,
+          "K13": 1,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 11,
+          "ovh": 0
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 1,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 1,
+          "K09": 7,
+          "K10": 0,
+          "K11": 1,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 7,
+          "ovh": 1
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 1,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 1,
+          "K09": 9,
+          "K10": 1,
+          "K11": 1,
+          "K12": 0,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 9,
+          "ovh": 1
+        },
+        "target": true
+      },
+      {
+        "k03": 1,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 1,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 1,
+          "K09": 11,
+          "K10": 1,
+          "K11": 1,
+          "K12": 0,
+          "K13": 1,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 11,
+          "ovh": 1
+        },
+        "target": true
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 0,
+          "K04": 0,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 2,
+          "K09": 7,
+          "K10": 0,
+          "K11": 1,
+          "K12": 1,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 7,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 2,
+          "K09": 9,
+          "K10": 1,
+          "K11": 1,
+          "K12": 1,
+          "K13": 0,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 9,
+          "ovh": 2
+        },
+        "target": false
+      },
+      {
+        "k03": 0,
+        "responses": {
+          "K01": 1,
+          "K02": 1,
+          "K03": 0,
+          "K04": 1,
+          "K05": 1,
+          "K06": 1,
+          "K07": 1,
+          "K08": 2,
+          "K09": 11,
+          "K10": 1,
+          "K11": 1,
+          "K12": 1,
+          "K13": 1,
+          "K14": 1,
+          "K15": 1,
+          "K16": 22
+        },
+        "state": {
+          "cap": 22,
+          "node": 11,
+          "ovh": 2
+        },
+        "target": false
+      }
+    ],
+    "worlds": 27
+  }
+}

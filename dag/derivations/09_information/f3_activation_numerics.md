@@ -30,7 +30,7 @@ Six unconditional Rust tests cover the published fixtures, input semantics, all 
 
 ## Derivation boundary
 
-The Rust implementation/checks and this evidence are attached to DER-9127. Its status stays DERIVED_CONDITIONALLY. OWE-204 still requires a compatible real host and mean-value existence for the intended source curves; the current graph does not derive those assumptions from this grid. There is no all-input NumPy equivalence theorem, no native-warning/dtype compatibility claim, no general continuous optimum, and no primitive derivation of the single-crossing signs. Full F3 import and LGGR deletion eligibility remain false.
+The Rust implementation/checks and this evidence are attached to DER-9132. Its status stays DERIVED_CONDITIONALLY. OWE-204 still requires a compatible real host and mean-value existence for the intended source curves; the current graph does not derive those assumptions from this grid. There is no all-input NumPy equivalence theorem, no native-warning/dtype compatibility claim, no general continuous optimum, and no primitive derivation of the single-crossing signs. Full F3 import and LGGR deletion eligibility remain false.
 
 ## Reproduction
 

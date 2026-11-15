@@ -1,0 +1,13 @@
+{
+  "schema": "omega.lggr.documentation_integration/1",
+  "verified_runtime_revision": "160df621b64cb1ddd4a6b38f9973b5e40eb69152",
+  "incoming_main": "93bf9b98264b3f0ec11ee17115472d2d34fd8d6a",
+  "runtime_lean_and_dag_changes": [],
+  "atlas_check": {
+    "exit_code": 0,
+    "path": "dag/derivations/09_information/f3_main_integration/execution/documentation-atlas.txt",
+    "sha256": "45a4165dfbc8bfd29a22b9e6f94397eb58f72f990634ac01ddac9c717e35ff00"
+  },
+  "historical_receipts_unchanged": true,
+  "lggr_deletion_eligible": false
+}

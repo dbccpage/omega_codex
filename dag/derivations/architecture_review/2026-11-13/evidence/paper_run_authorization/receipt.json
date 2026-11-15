@@ -1,0 +1,188 @@
+{
+  "schema": "omega_codex.architecture_review.paper_run_authorization.v1",
+  "authority_effect": "None",
+  "compiled_rust_sources": [
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_woland/src/research_policy.rs",
+      "sha256": "64083eb2996b43d866302dbbf6cf8b9121610380021411756fcb23cbc1854648"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_woland/src/residual_licensing.rs",
+      "sha256": "e1e7d0b8d2132d079015661330fa3fb31dd73f2cabd1866a7ab295ea8addfbf9"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_woland/src/stage/exact.rs",
+      "sha256": "21bd98f022898547d2f88e053816c35d40700722e1bf78fee6539e30fc9da6e2"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_types/src/python_unicode.rs",
+      "sha256": "405572d81af9f38143baf00aa5199f0cdc83638a19b5f64e5be22f0b11e40365"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_types/src/python_unicode_v1.rs",
+      "sha256": "9ee297881688f88460f153126747a84769ed9710f02cc8a26e9092195dd12d6a"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_types/src/python_case_v1.rs",
+      "sha256": "bc1f0e1151f7de91a0272e7702779e20e9a2ac47c29e220a3639bb0eba212158"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_types/src/python_alnum_v1.rs",
+      "sha256": "513ede2d8c8d8ffa27de303b5f7dfb68e9651aafbf455f6c8b40cb768504c7b2"
+    }
+  ],
+  "source_read_only": [
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_woland/domain/research/authorization.py",
+      "sha256": "2eb13f65790f307923e0201f6547b937a6a0715dbf5eea1f34d04c42b3978bb9"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_woland/domain/domain_laws.py",
+      "sha256": "eebf676bbec4851b58b47990a857db9a08296d9b9e170fee6d7e15a3d0396129"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine/crates_rs/omega_symbol_game/src/invoke/woland_domain.rs",
+      "sha256": "4e7e636e892d6b420c4b8f64ea23218c1662bfa731796b5579ab6690511f2837"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_woland/use_cases/research/live_residual.py",
+      "sha256": "857f796a0e026c47cb07a0df8ba59fc27ee7864f7a134cd9e645378ca66d711e"
+    },
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_woland/use_cases/teamwork/verdict.py",
+      "sha256": "3337cf892b20f1cd21d59062552ad4e13369112bd3de711bec0255156426091f"
+    }
+  ],
+  "commands": [
+    {
+      "tag": "ran",
+      "command": "cargo run --offline --manifest-path <scratch>/Cargo.toml --quiet",
+      "tool": "cargo 1.99.0 (5f94df478 2026-08-27); rustc 1.99.0 (b940084d7 2026-09-28)",
+      "exit": 0,
+      "result": {
+        "malformed_cases": 4,
+        "results": {
+          "AUTHORIZATION_ACCEPT_FENCED": 24,
+          "AUTHORIZATION_AGENT_OPERATOR": 16,
+          "AUTHORIZATION_AUTHORITY_EFFECT": 192,
+          "AUTHORIZATION_DECISION": 24,
+          "AUTHORIZATION_GLOBAL_GREEN": 96,
+          "AUTHORIZATION_HASH_LENGTH": 12,
+          "AUTHORIZATION_OPERATOR_REQUIRED": 16,
+          "AWAITING_HUMAN_PROMOTION": 1,
+          "HUMAN_PROMOTION_REFUSED": 1,
+          "fixture-note": 2
+        },
+        "scope": "Pinned native research_policy dispatch, synthetic receipt wires",
+        "well_shaped_cases": 384
+      }
+    },
+    {
+      "tag": "ran",
+      "command": "cargo test --offline --manifest-path <scratch>/Cargo.toml --quiet research_policy::tests",
+      "exit": 0,
+      "passed": 5,
+      "failed": 0,
+      "filtered_for_other_modules": 8
+    },
+    {
+      "tag": "ran",
+      "command": "git show <institution pin>:lean4/Institution.lean | lean --stdin",
+      "tool": "Lean 4.33.0 (d8b18978322de05a8f3dba51ef03cf5461676c17)",
+      "exit": 0,
+      "axiom_lines": [
+        "'Institution.witness_states' does not depend on any axioms",
+        "'Institution.ambiguity' does not depend on any axioms",
+        "'Institution.total_threshold' depends on axioms: [propext, Quot.sound]",
+        "'Institution.no_total_readout' does not depend on any axioms",
+        "'Institution.bit_suffices' depends on axioms: [propext]",
+        "'Institution.transmission_no_promotion' does not depend on any axioms",
+        "'Institution.revision_no_promotion' does not depend on any axioms",
+        "'Institution.authorization_requires_both' depends on axioms: [propext]"
+      ]
+    }
+  ],
+  "fixture_matrix": {
+    "operation": "research_policy::dispatch(\"authorization_check\", &wire)",
+    "axes": {
+      "decision": [
+        "HOLD",
+        "REJECT",
+        "ACCEPT",
+        "OTHER"
+      ],
+      "authority_effect": [
+        "None",
+        "Other"
+      ],
+      "claims_global_green": [
+        false,
+        true
+      ],
+      "operator_id": [
+        "fixture-human",
+        " ",
+        "  Bot  "
+      ],
+      "proposal_hash_length": [
+        63,
+        64
+      ],
+      "pre_tree_hash_length": [
+        63,
+        64
+      ],
+      "result_token": [
+        "",
+        "fixture-note"
+      ]
+    },
+    "fixed_hash_characters": {
+      "proposal": "a",
+      "pre_tree": "b"
+    },
+    "reference": "First refusal in the order effect, global-green assertion, decision vocabulary, ACCEPT fence, empty operator, operator sentinel, either hash width. Otherwise echo a supplied fixture note, or return the HOLD or REJECT token for that decision.",
+    "compare": "Check exact success JSON; check refusal code and null token on refusal. Remove proposal_hash, decision or operator_id one at a time from a valid HOLD and add an unexpected field in a separate control; WOLAND_DOMAIN_INPUT_INVALID in all four."
+  },
+  "lean": {
+    "repo": "dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+    "pin": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "path": "lean4/Institution.lean",
+    "source_sha256": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+    "declarations": [
+      {
+        "line": 30,
+        "theorem": "Institution.transmission_no_promotion",
+        "statement": "authorized (transmit s) = false",
+        "axioms": []
+      },
+      {
+        "line": 31,
+        "theorem": "Institution.revision_no_promotion",
+        "statement": "authorized (revise s) = false",
+        "axioms": []
+      },
+      {
+        "line": 32,
+        "theorem": "Institution.authorization_requires_both",
+        "statement": "authorized s = true → s.evaluated = true ∧ s.mandate = true",
+        "axioms": [
+          "propext"
+        ]
+      }
+    ]
+  },
+  "boundary": "Native module dispatch was executed with synthetic wires. The production action, adapters and apply route were read at the pin. The Lean declarations concern the declared two-bit model. A source-bound interpretation of a successful checker and a separately issued mandate for a Woland action remains open."
+}

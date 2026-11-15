@@ -1,0 +1,354 @@
+{
+  "status": "VERIFIED_FINITE",
+  "evidence_tag": "ran",
+  "scope": "One frozen public allocation fixture, 54 real local child processes, and the pinned Rust PFP-15/EIS verifier. Fixture-only public signing seeds and policy. No production trust provisioning or sandbox.",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11"
+  },
+  "dependencies": {
+    "prior_allocation": {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_refinement/receipt.json",
+      "sha256": "6e1547432e33f45e4403a37f6ce7cce0b5e1c3f91fae3792440a487dd78df4c8"
+    },
+    "native_source_manifest": {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_predicate_replay/receipt.json",
+      "sha256": "b58b6dda109eab4654d2d3085582b64a7ca0817b52d282449d8649a8b0a5f178",
+      "manifest_index": 0
+    },
+    "lggr_sources": [
+      {
+        "path": "code/operations/swarm/__init__.py",
+        "blob": "c683b0004b1cda3b6e83c93106e8bd82bff83c6d",
+        "sha256": "2180b46f9559af7cfa4560fe418199abf8f3d9d6ff8ae77fce5be748d47df60c"
+      },
+      {
+        "path": "code/operations/swarm/domain.py",
+        "blob": "6264eb0728d1c3ff5659510bdb2ed9a21b64fbae",
+        "sha256": "a871d50a88e54a8230bbd64a5c12cd79ea11a75d92742c3d1105eba8ce1dc005"
+      },
+      {
+        "path": "code/operations/swarm/evidence_access.py",
+        "blob": "2fd004f0de4c55c6507127b83467fab011609e19",
+        "sha256": "57f997758446c9dee84c94198d30d285b3e7645b93b1d0d646ea4572a8479377"
+      }
+    ],
+    "corpus": {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lggr_arm_freeze/development_snapshots.jsonl.gz",
+      "sha256": "491d7205c477d1055a86f0c1fe8e81659246d7a9af1ee4f87612b706e84607aa",
+      "uncompressed_sha256": "82705ac788ee7ea3496fd2f0b74523fd3f8ac511afe54f667dafe410028ddf47",
+      "selected_row_sha256": "de198a4e1815b4b3c289806227a543006a7f937b408d84d463d58c8a4d59118c"
+    }
+  },
+  "sources": {
+    "rust_listing_sha256": "179ddc2885bed44db7a48dbb03658fa2ac1aa15d9827931999141aefdc94d43a",
+    "gateway_listing_sha256": "63406d4048a4f54acc9cd6fbfdaf8dabdbc8e622c61646dafebc37e726a38a67",
+    "fixture_cargo_toml_sha256": "777629c7a48510f4f9f4f9daf40235969a20d00ca2d02e7c4d7f5bb53140cd21",
+    "fixture_cargo_lock_sha256": "7a1b4a8bcdd73fd37c5686803ed7f2819561b8f2be09863ac5e3e71daae100db"
+  },
+  "commands": [
+    {
+      "command": "cargo build --offline --locked --bin signed_allocation",
+      "tool": "Rust 1.99.0",
+      "exit_code": 0
+    },
+    {
+      "command": "signed_allocation.exe PYTHON_EXE GATEWAY_CHILD.py LGGR_EXPORT CORPUS.jsonl BASELINE_RESULT.json",
+      "tool": "Rust 1.99.0 / Python 3.13.11",
+      "exit_code": 0
+    }
+  ],
+  "harness_binary_sha256": "cc42ac3fa9cd9fe2c778fb96fbca877b747d815454951001d663362037d463bd",
+  "counts": {
+    "direct_child_processes": 54,
+    "exact_matches": 27,
+    "refusal_controls": 135,
+    "wrong_command_refusals": 27,
+    "faulty_allowed_contract_wrong_results": 27
+  },
+  "results": {
+    "cases": [
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 16,
+          "node": 7,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 16,
+          "node": 9,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 16,
+          "node": 11,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 16,
+          "node": 7,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 16,
+          "node": 9,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 16,
+          "node": 11,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 16,
+          "node": 7,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 16,
+          "node": 9,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 16,
+          "node": 11,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 19,
+          "node": 7,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 19,
+          "node": 9,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 19,
+          "node": 11,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 19,
+          "node": 7,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 19,
+          "node": 9,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 19,
+          "node": 11,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 19,
+          "node": 7,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 19,
+          "node": 9,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 19,
+          "node": 11,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 22,
+          "node": 7,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 22,
+          "node": 9,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 22,
+          "node": 11,
+          "ovh": 0
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 22,
+          "node": 7,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 22,
+          "node": 9,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": true,
+        "signed_exact": true,
+        "signed_faulty": false,
+        "world": {
+          "cap": 22,
+          "node": 11,
+          "ovh": 1
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 22,
+          "node": 7,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 22,
+          "node": 9,
+          "ovh": 2
+        }
+      },
+      {
+        "expected": false,
+        "signed_exact": false,
+        "signed_faulty": true,
+        "world": {
+          "cap": 22,
+          "node": 11,
+          "ovh": 2
+        }
+      }
+    ],
+    "controls": {
+      "changed_output": 27,
+      "expired_statement": 27,
+      "other_action": 27,
+      "stale_candidate": 27,
+      "wrong_signer": 27
+    },
+    "executable_sha256": "sha256:46d92dfbb547b4ccfcd19a9e50fcb452011fa9929bc86019aa9b1557a4788407",
+    "faulty_command_refused_under_exact_binding": true,
+    "native_gate_specification_sha256": "sha256:c809df9776608847ce0b50ebad378fe9bc79c96c51ec0bc762e61929ee026dbf",
+    "observer_source_sha256": "sha256:179ddc2885bed44db7a48dbb03658fa2ac1aa15d9827931999141aefdc94d43a"
+  }
+}

@@ -1,0 +1,13 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 0.87s
+     Running tests\test_f2_calculus.rs (code\rust\target\debug\deps\test_f2_calculus-ad7b44579464fb33.exe)
+
+running 5 tests
+test anchors ... ok
+test compiling_originals_and_false_variants ... ok
+test exact_controls ... ok
+test executable_lean_agreement_and_corruptions ... ok
+test source_custody_and_claim_ceiling ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 37.66s
+

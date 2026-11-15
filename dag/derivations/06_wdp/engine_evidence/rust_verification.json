@@ -1,0 +1,45 @@
+{
+  "schema": "omega_codex.engine_evidence_rust_verification/1",
+  "source_commit": "087f9e028fa1285058d04fa638c1cb2c89f3029f",
+  "check": "code/rust/checks/checks_g08/tests/test_engine_evidence.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_engine_evidence"
+  ],
+  "toolchains": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "ignored": 0,
+    "passed": [
+      "truncated_prefix_never_completes",
+      "recovery_requires_the_exact_one_record_tail",
+      "every_accepted_reservation_prefix_fits",
+      "pending_charge_survives_and_non_overrun_settlement_fits",
+      "only_current_scoped_guard_evidence_activates",
+      "acknowledged_replay_selects_stored_answer",
+      "any_missing_or_changed_parent_invalidates_child",
+      "expired_evidence_stays_expired",
+      "positive_false_count_cannot_fix_fpr_without_true_negatives",
+      "pooling_preserves_a_common_exact_discovery_bound"
+    ],
+    "failed": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_engine_evidence.rs": "be1ef8fc0e05da717cb54f66e494ae6290f4786519a8ba936a49111274d30dad",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "Ten finite Rust controls for the abstract Lean contracts. The checked operational sources are in the linked Anomalon repository."
+}

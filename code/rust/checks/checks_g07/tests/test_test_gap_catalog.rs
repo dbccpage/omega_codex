@@ -1,13 +1,13 @@
 //! Validation of dag/test_gap_catalog.json and dag/test_gap_catalog.md against the derivation
-//! DAG (584 nodes).
+//! DAG (595 nodes).
 //!
 //! Checked: both artifacts exist and exceed 50 kB; top-level metadata; the catalog's node ids
 //! are the DAG's node ids; per-node fields and sub-fields are present; the four gap lists of
-//! every node are non-empty lists of strings longer than 10 characters and carry an item of
+//! each reviewed node are non-empty lists of strings longer than 10 characters and carry an item of
 //! each adversary (counting items moved to existing_tests_execution_evidence); critique texts
 //! exceed a minimum length; the systemic-vulnerability list names seven topics and its files
 //! exist; the census numbers equal the sums over the nodes; no forbidden term occurs in either
-//! artifact. Lengths are counted in characters, as the Python original did.
+//! artifact. Pending entries carry no adversarial test prescriptions or formal critique text.
 //!
 //! Not checked: that any listed gap is real or that any critique is correct.
 
@@ -100,6 +100,10 @@ fn len(v: &Value) -> usize {
     v.as_array().map_or(0, Vec::len)
 }
 
+fn review_pending(node: &Value) -> bool {
+    node["adversarial_review"] == "PENDING"
+}
+
 #[test]
 fn forbidden_term_scanner_matches_whole_words_only() {
     assert_eq!(forbidden_terms("It Proves x; mathematically \n verifies; improves; universally; GPT."),
@@ -130,10 +134,10 @@ fn top_level_metadata() {
 fn covers_all_derivation_dag_nodes() {
     let dag = codex_check_common::dag().unwrap();
     let dag_ids: Vec<&str> = codex_check_common::dag_nodes(&dag).iter().filter_map(|n| n["id"].as_str()).collect();
-    assert_eq!(dag_ids.len(), 584);
+    assert_eq!(dag_ids.len(), 595);
     let c = catalog();
     let catalog_ids: BTreeSet<&str> = nodes(&c).keys().map(String::as_str).collect();
-    assert_eq!(catalog_ids.len(), 584);
+    assert_eq!(catalog_ids.len(), 595);
     assert_eq!(dag_ids.into_iter().collect::<BTreeSet<_>>(), catalog_ids);
 }
 
@@ -155,7 +159,9 @@ fn all_gap_categories_contain_valid_items_or_execution_evidence() {
         for cat in GAP_LISTS {
             let list = node[*cat].as_array().unwrap_or_else(|| panic!("Node {nid} {cat} is not a list"));
             // Execution-only requests move to evidence; a completed category may be empty.
-            if list.is_empty() {
+            if review_pending(node) {
+                assert!(list.is_empty(), "Pending node {nid} already carries items for {cat}");
+            } else if list.is_empty() {
                 assert!(len(&node["existing_tests_execution_evidence"]) > 0,
                     "Node {nid} has neither missing tests nor execution evidence for {cat}");
             }
@@ -170,7 +176,35 @@ fn all_gap_categories_contain_valid_items_or_execution_evidence() {
 #[test]
 fn both_adversaries_represented_in_test_categories() {
     let c = catalog();
+    let audit = read_json("dag/tripartite_correspondence_audit.json").expect("audit JSON");
+    let dag = codex_check_common::dag().unwrap();
     for (nid, node) in nodes(&c) {
+        if review_pending(node) {
+            for (field, endpoint) in [("incoming_edge_count", "to"), ("outgoing_edge_count", "from")] {
+                let count = dag["edges"].as_array().unwrap().iter()
+                    .filter(|edge| edge[endpoint] == nid.as_str()).count();
+                assert_eq!(node["current_coverage"][field], count, "Pending node {nid}: {field}");
+            }
+            assert_eq!(node["adversary_2_findings"]["mechanization_assessment"],
+                "Independent adversarial assessment is pending; execution status is reported separately.");
+            // Machine execution state is independent of authored adversarial review.
+            // Pending nodes may carry automatic gated-status rows, never invented critique.
+            let audited = audit["nodes"].as_array().unwrap().iter()
+                .find(|n| n["id"] == nid.as_str()).unwrap();
+            let gated = audited["facets"]["mechanization"]["gated_checks"].as_array().unwrap();
+            let evidence = node["existing_tests_execution_evidence"].as_array().unwrap();
+            let expected: BTreeSet<_> = gated.iter().map(|r| r["check"].as_str().unwrap()).collect();
+            let actual: BTreeSet<_> = evidence.iter().map(|r| r["check"].as_str().unwrap()).collect();
+            assert_eq!(actual, expected, "Pending node {nid}");
+            assert_eq!(actual.len(), evidence.len(), "Duplicate status for {nid}");
+            for row in evidence {
+                let rec = gated.iter().find(|r| r["check"] == row["check"]).unwrap();
+                assert_eq!(row["item"], "Gated suite execution evidence.", "Pending node {nid}");
+                assert_eq!(row["execution_status"], rec["status"], "Pending node {nid}");
+                assert_eq!(row["sufficient"], rec["status"] == "MUTATION_EXECUTION_VERIFIED", "Pending node {nid}");
+            }
+            continue;
+        }
         // an execution request for an existing check moves to
         // existing_tests_execution_evidence; it still counts for its adversary
         let moved: Vec<&str> = node["existing_tests_execution_evidence"].as_array().into_iter().flatten().filter_map(|r| r["item"].as_str()).collect();
@@ -187,7 +221,12 @@ fn adversary_critique_text_non_empty() {
     let c = catalog();
     for (nid, node) in nodes(&c) {
         for field in &ADV1_FIELDS[1..] {
-            assert!(chars_trimmed(&node["adversary_1_findings"][*field]) > 20, "Node {nid} {field}");
+            let chars = chars_trimmed(&node["adversary_1_findings"][*field]);
+            if review_pending(node) {
+                assert_eq!(chars, 0, "Pending node {nid} already carries {field}");
+            } else {
+                assert!(chars > 20, "Node {nid} {field}");
+            }
         }
         for field in &ADV2_FIELDS[1..] {
             assert!(chars_trimmed(&node["adversary_2_findings"][*field]) > 10, "Node {nid} {field}");
@@ -232,12 +271,12 @@ fn census_summary_arithmetic_consistency() {
     let status = |s: &str| nodes.values().filter(|x| x["tripartite_status"] == s).count();
 
     assert_eq!(n("total_nodes_audited"), nodes.len());
-    assert_eq!(n("total_nodes_audited"), 584);
+    assert_eq!(n("total_nodes_audited"), 595);
     let (perfected, cond, non) = (status("PERFECTED"), status("CONDITIONALLY_PERFECTED"), status("NON_PERFECTED"));
     assert_eq!(n("perfected_nodes"), perfected);
     assert_eq!(n("conditionally_perfected_nodes"), cond);
     assert_eq!(n("non_perfected_nodes"), non);
-    assert_eq!(perfected + cond + non, 584);
+    assert_eq!(perfected + cond + non, 595);
 
     let meta_only = nodes.values().filter(|x| x["current_coverage"]["meta_validation_only"] == true).count();
     assert_eq!(n("nodes_missing_standalone_rust_mechanization"), meta_only);

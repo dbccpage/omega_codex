@@ -1,0 +1,37 @@
+{
+  "schema": "omega_codex.effect_ack_crash_rust_verification/1",
+  "source_commit": "dfb013677604c51cb735a3df4f3a7a10dc642a14",
+  "check": "code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g08",
+    "--test",
+    "test_effect_ack_crash"
+  ],
+  "toolchains": {
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  },
+  "exit_status": 0,
+  "tests": {
+    "failed": 0,
+    "passed": [
+      "equal_recovery_evidence_precludes_exactly_once_for_both_cuts",
+      "trustworthy_readback_supplies_the_missing_choice"
+    ],
+    "ignored": 0
+  },
+  "file_sha256": {
+    "code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs": "95a788006befa050605f184d16cae27837145f1b70967ccca699ca4ded2ea195",
+    "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
+    "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+    "code/rust/checks/checks_g08/Cargo.toml": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
+  },
+  "scope": "Finite hold-or-retry choices and correct-readback control. The separate replay.json records the process crash on pinned Anomalon journal sources."
+}

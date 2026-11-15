@@ -139,6 +139,7 @@ roots = [
   "WitnessedDifference.FaithfulRepresentation",
   "WitnessedDifference.GuardedHistoryCoherence",
   "WitnessedDifference.ObserverDescent",
+  "WitnessedDifference.ClockComparison",
   "WitnessedDifference.OriginalGenesisObserver",
   "WitnessedDifference.PrimitiveAdmissionFloor",
   "WitnessedDifference.PrimitiveContextFloor",
