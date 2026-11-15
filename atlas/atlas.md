@@ -1569,6 +1569,8 @@ The last entry concerns games: a belief game quotient over declared finite carri
 
 One entry writes the fibre criterion out for four situations that the governance repositories name separately, and adds no criterion of its own [DER-349]. Local green with global red is three situations: a wrong rule with nothing lost, where one red all-green presentation makes every all-green presentation red (`lggr_all_green_red`); lost information, where a red and a green presentation share the all-green report and no decoder exists (`lggr_mixed_green_no_decoder`); and a report that no presentation gives, which earlier nodes hold [DER-15, DER-117].
 
+In a two-situation routing experiment the same public report requires two different actions. A correct actor must request more information. Repeating the report costs 1 and leaves the obstruction in place. Inspecting the route costs 3 and is optimal among the declared finite plans. A separate grant still governs dispatch. The experiment records which inputs are supplied and where both inferences fail [DER-9134]. [Derivation and replay](../dag/derivations/integration/der_9134_actor_report_observation.md).
+
 A response is an action or a request for more observation. With $Q$ the report and $f$ the needed action, a responder $\rho$ is correct when
 
 $$ \rho(Q(p)) = \mathrm{act}(a) \Rightarrow a = f(p), \qquad \rho(Q(p)) = \mathrm{ask} \Rightarrow \exists q,\; Q(q) = Q(p) \wedge f(q) \ne f(p). $$
@@ -2288,6 +2290,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9130 · LGGR I P2: synthetic figure and notebook reproduction with preserved originals](atlas_claim_ledger.md#der-9130) | DERIVED | Outside models and analysis | Yes |
 | [DER-9131 · LGGR I P3: source-bound reference engine API with explicit Rust adaptations](atlas_claim_ledger.md#der-9131) | DERIVED | Outside models and analysis | Yes |
 | [DER-9133 · LGGR F2: local minima and Horner derivatives](atlas_claim_ledger.md#der-9133) | DERIVED | Outside models and analysis | Yes |
+| [DER-9134 · Actor report, priced inspection, and permission](atlas_claim_ledger.md#der-9134) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
