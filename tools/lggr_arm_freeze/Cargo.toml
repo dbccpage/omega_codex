@@ -8,7 +8,7 @@ publish = false
 
 [[bin]]
 name = "replay_lggr_arm_freeze"
-path = "../../code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs"
+path = "src/main.rs"
 
 [dependencies]
 codex_check_common = { path = "../../code/rust/checks/common" }

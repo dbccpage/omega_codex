@@ -43,7 +43,7 @@
           "sha256": "c61cd02a3684e76217bced2c7e89f6dc9cad2d21b24cc3089b1f52273f3920ab"
         },
         {
-          "path": "code/rust/checks/checks_g09/src/bin/replay_lggr_arm_freeze.rs",
+          "path": "tools/lggr_arm_freeze/src/main.rs",
           "sha256": "add557c86643ce5b2bad63e57bd717af4a4302762ddf65aedad7fb19f737fd5c"
         },
         {
