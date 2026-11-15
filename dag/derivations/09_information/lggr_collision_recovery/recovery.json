@@ -121,7 +121,14 @@
     "typed_json_pairs": 100,
     "rejected_controls": 4,
     "execution": "dag/derivations/09_information/lggr_collision_recovery/execution/replay.txt",
-    "execution_sha256": "524ba60f5d1b70e0e133532c5f9550ede17a2731c1eb0bcd2b1c611315c61733"
+    "execution_sha256": "524ba60f5d1b70e0e133532c5f9550ede17a2731c1eb0bcd2b1c611315c61733",
+    "receipt": {
+      "path": "docs/gated_execution_receipts/test_lggr_collision_recovery.json",
+      "sha256": "df903c434e3ce8a92cd66e7d0a8a49f91b5ed4b7b0e64fc30780f52ca6f47b47",
+      "commit": "4be6a1d1b7c34833af603a294f6d809921205411",
+      "tests_run": 2,
+      "result": "PASS"
+    }
   },
   "limits": [
     "Scope is four core claims, not the other results contained in the preserved complete source modules.",
