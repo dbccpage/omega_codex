@@ -336,8 +336,8 @@ fn bench_behavioral_quotient_full_grid_json_passes() {
 
 #[test]
 fn committed_hyp_b1_report_json_satisfies_hopcroft_invariants() {
-    let path = workspace_root().join("research/benchmarks/2026-11-14_hyp_b1_quotient/report.json");
-    let raw = std::fs::read_to_string(&path).expect("read research/benchmarks/2026-11-14_hyp_b1_quotient/report.json");
+    let path = workspace_root().join("research/benchmarks/2026-11-14_hyp_b1_quotient/wave6-report.json");
+    let raw = std::fs::read_to_string(&path).expect("read research/benchmarks/2026-11-14_hyp_b1_quotient/wave6-report.json");
     let parsed: Value = serde_json::from_str(&raw).expect("parse committed HYP-B1 report.json");
     assert_eq!(parsed["ok"].as_bool(), Some(true));
     assert_eq!(parsed["summary"]["all_zero_alloc"].as_bool(), Some(true));
