@@ -1,0 +1,334 @@
+{
+  "schema": "omega_codex.architecture_review.lean_binder_correspondence.v1",
+  "task": "T1/T2",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "review_base": "6926498cffe0fd3e9d3fd15975aab31413dbfef0",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "result": {
+    "scanned": {
+      "tracked_lean": 5042,
+      "path_scope": 4289,
+      "unique_blobs": 4016,
+      "too_large": 0,
+      "bad_utf8": 0,
+      "declarations": 53429,
+      "headers": 43169,
+      "normalized_headers": 23622,
+      "repeated_context_key": 0
+    },
+    "candidate_groups": 86,
+    "cross_repo_distinct_header_pairs": 244,
+    "declaration_coordinates": 301,
+    "groups_checked_in_lean": 5,
+    "selected_families": 4,
+    "other_candidate_groups": 81
+  },
+  "method": {
+    "source": "Unique ordinary tracked Lean blobs per repository, excluding the designated source archive and package directories.",
+    "observed": "Line-start theorem or lemma with a balanced header and an explicit assignment. Minimum 12 tokens. Normalize explicit leading named binders in scope and ignore later syntactical contexts with internal binders.",
+    "grouping": "Same normalized token sequence, different raw header sequences, distinct blobs, cross-repository."
+  },
+  "commands": [
+    {
+      "command": "git ls-tree -r -l -z <pin>; git cat-file --batch; node <bounded theorem header scan>",
+      "tool": "v25.3.0 / git version 2.54.0.windows.1",
+      "exit": 0,
+      "scope": "Read the recorded Lean paths and verify Git object hashes. Compare normalized leading binder names while retaining literal global tokens."
+    },
+    {
+      "command": "lean +leanprover/lean4:v4.33.0 -o <module>.olean <module>.lean",
+      "tool": "Lean 4.33.0",
+      "exit": 1,
+      "scope": "Initial joint import pass. The five Codex modules and LGGR VIII compile. LGGR VI stops on ite_eq_left and ite_eq_right. Its pinned version is 4.35.0."
+    },
+    {
+      "command": "lean +leanprover/lean4:v4.35.0 -o <module>.olean <module>.lean; lean +leanprover/lean4:v4.35.0 Probe.lean",
+      "tool": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+      "exit": 0,
+      "scope": "Compile the eight exact inputs in order with LEAN_PATH set to the output root, then replay the stored probe and its 19 axiom queries. The final rational checks use kernel decision."
+    }
+  ],
+  "index": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/index.json.gz",
+    "sha256": "16bccf89d34ae75568dfb0be712a8882f03f58bdf52aa4f0a77ec1077d53474a",
+    "uncompressed_sha256": "c3694ae4473591cff66b0804d2eff4a6bd2e8eba81729db46838852d5c9a2266"
+  },
+  "selected": {
+    "prefix": [
+      {
+        "repo": "local_green_global_red_lggr",
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "lean4/LggrVIII.lean",
+        "blob": "2cc19f21d69dae4714f801dd544294b33516e3ab",
+        "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+        "line": 184,
+        "line_end": 186,
+        "theorem": "prefix_violation_monotonicity",
+        "normal_digest": "f856ce059907822b349d1b2c89340b47709ef67748403d3ca73466aaff4d4973"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662",
+        "sha256": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e",
+        "line": 204,
+        "line_end": 205,
+        "theorem": "prefix_breach_persists",
+        "normal_digest": "f856ce059907822b349d1b2c89340b47709ef67748403d3ca73466aaff4d4973"
+      }
+    ],
+    "gram": [
+      {
+        "repo": "local_green_global_red_lggr",
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
+        "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+        "line": 227,
+        "line_end": 228,
+        "theorem": "gram_comm",
+        "normal_digest": "000115c7725647ee02ba48da27fe839b2630de99485f89e6c6acf54a77b7606a"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/AdjointProbing.lean",
+        "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
+        "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f",
+        "line": 214,
+        "line_end": 214,
+        "theorem": "gram_symm",
+        "normal_digest": "000115c7725647ee02ba48da27fe839b2630de99485f89e6c6acf54a77b7606a"
+      },
+      {
+        "repo": "local_green_global_red_lggr",
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
+        "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+        "line": 252,
+        "line_end": 253,
+        "theorem": "dot_apply_eq_obs",
+        "normal_digest": "42394216cf6954fdd1484fb32300c5e087ebf71dc1a7afccbda11b6a8f21bb3f"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/AdjointProbing.lean",
+        "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
+        "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f",
+        "line": 251,
+        "line_end": 252,
+        "theorem": "dot_applyGram_self",
+        "normal_digest": "42394216cf6954fdd1484fb32300c5e087ebf71dc1a7afccbda11b6a8f21bb3f"
+      }
+    ],
+    "pair": [
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "blob": "f152b33bcdb7c550dacb3267a3e54283b7d5e940",
+        "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e",
+        "line": 214,
+        "line_end": 218,
+        "theorem": "joint_report_kernel_iff",
+        "normal_digest": "761b828205fe3d96a6399315cf45fe8befb0001a81b531670a4c0782c523fa8e"
+      },
+      {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean",
+        "blob": "663158ca5d6043560e5e1cd9d4303cd6ef318466",
+        "sha256": "96cc6757237ae9cfcc72783b985ad3f8b77e0452928dc43cf0a2f653475248a2",
+        "line": 87,
+        "line_end": 91,
+        "theorem": "joint_report_equality_iff",
+        "normal_digest": "761b828205fe3d96a6399315cf45fe8befb0001a81b531670a4c0782c523fa8e"
+      }
+    ],
+    "postprocess": [
+      {
+        "repo": "local_green_global_red_lggr",
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
+        "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+        "line": 9,
+        "line_end": 15,
+        "theorem": "postprocessing_invariance",
+        "normal_digest": "db988887ca148dea88c47db907e47ae5becfd10e073cf4e43d45176d430bc330"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+        "blob": "6ee6e0615d44b491afa653fb6b7a75445aed937e",
+        "sha256": "17a743ceee1a52899612613ad7d5f10ed098cd074da044ee0582adbdd82c636d",
+        "line": 138,
+        "line_end": 140,
+        "theorem": "processing_preserves_collision",
+        "normal_digest": "db988887ca148dea88c47db907e47ae5becfd10e073cf4e43d45176d430bc330"
+      }
+    ]
+  },
+  "lean_cross_environment": {
+    "modules_in_order": [
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/ComponentReports.lean",
+        "filename": "WitnessedDifference/ComponentReports.lean",
+        "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+        "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "filename": "WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662",
+        "sha256": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/AdjointProbing.lean",
+        "filename": "WitnessedDifference/AdjointProbing.lean",
+        "blob": "afe721a57c3d62604115fa1df96e9c2756813276",
+        "sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "filename": "WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "blob": "f152b33bcdb7c550dacb3267a3e54283b7d5e940",
+        "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+        "filename": "WitnessedDifference/WitnessedReasoning.lean",
+        "blob": "6ee6e0615d44b491afa653fb6b7a75445aed937e",
+        "sha256": "17a743ceee1a52899612613ad7d5f10ed098cd074da044ee0582adbdd82c636d"
+      },
+      {
+        "repo": "local_green_global_red_lggr",
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "lean4/LggrVIII.lean",
+        "filename": "PinnedLggrVIII.lean",
+        "blob": "2cc19f21d69dae4714f801dd544294b33516e3ab",
+        "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
+      },
+      {
+        "repo": "local_green_global_red_lggr",
+        "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+        "filename": "PinnedLggrVI.lean",
+        "blob": "0a01b57c6c9766bfe1620a6fd1b046b1987290d3",
+        "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494"
+      },
+      {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean",
+        "filename": "PinnedTfqProposalAdmissionBridge.lean",
+        "blob": "663158ca5d6043560e5e1cd9d4303cd6ef318466",
+        "sha256": "96cc6757237ae9cfcc72783b985ad3f8b77e0452928dc43cf0a2f653475248a2"
+      }
+    ],
+    "probe_text": "import WitnessedDifference.PrefixEndpointAdmissibility\nimport WitnessedDifference.AdjointProbing\nimport WitnessedDifference.ObserverAdapterCompleteness\nimport WitnessedDifference.WitnessedReasoning\nimport PinnedLggrVIII\nimport PinnedLggrVI\nimport PinnedTfqProposalAdmissionBridge\n\nnamespace ArchitectureStatementProbe\n\nopen WitnessedDifference in\ntheorem samePrefixPredicate (B : Int) (H : List Int) :\n    LggrVIII.PrefixBounded B H ↔ PrefixEndpointAdmissibility.PrefixBounded B H := by\n  have sameAbs (z : Int) :\n      LggrVIII.absInt z = ComponentReports.qabs z := by\n    by_cases hz : z < 0\n    · have hn : ¬ 0 ≤ z := by omega\n      simp [LggrVIII.absInt, ComponentReports.qabs, hz, hn]\n    · have hp : 0 ≤ z := by omega\n      simp [LggrVIII.absInt, ComponentReports.qabs, hz, hp]\n  cases H with\n  | nil => rfl\n  | cons a tail =>\n    simp only [LggrVIII.PrefixBounded, PrefixEndpointAdmissibility.PrefixBounded, sameAbs]\n\nopen WitnessedDifference in\ntheorem lggrPrefixInCodex (B : Int) (H tail : List Int)\n    (breach : ¬ PrefixEndpointAdmissibility.PrefixBounded B H) :\n    ¬ PrefixEndpointAdmissibility.PrefixBounded B (H ++ tail) :=\n  fun hext =>\n    LggrVIII.prefix_violation_monotonicity B H tail\n      (fun h => breach ((samePrefixPredicate B H).mp h))\n      ((samePrefixPredicate B (H ++ tail)).mpr hext)\n\nopen WitnessedDifference in\ntheorem codexPrefixInLggr (B : Int) (H tail : List Int)\n    (breach : ¬ LggrVIII.PrefixBounded B H) :\n    ¬ LggrVIII.PrefixBounded B (H ++ tail) :=\n  fun hext =>\n    PrefixEndpointAdmissibility.prefix_breach_persists B H tail\n      (fun h => breach ((samePrefixPredicate B H).mpr h))\n      ((samePrefixPredicate B (H ++ tail)).mp hext)\n\nuniverse u v w\n\ndef PairReportClaim :=\n  ∀ {A : Type u} {P : Type v} {Q : Type w} (left : A → P) (right : A → Q) (x y : A),\n    (left x, right x) = (left y, right y) ↔ left x = left y ∧ right x = right y\n\ntheorem pairCodex : PairReportClaim :=\n  @WitnessedDifference.ObserverAdapterCompleteness.joint_report_kernel_iff\ntheorem pairTfq : PairReportClaim :=\n  @WitnessedDifference.ProposalAdmissionBridge.joint_report_equality_iff\n\ndef PostprocessClaim :=\n  ∀ {X R V : Type} (report : X → R) (finish : R → V) {x y : X},\n    report x = report y → finish (report x) = finish (report y)\n\ntheorem postprocessCodex : PostprocessClaim :=\n  @WitnessedDifference.WitnessedReasoning.processing_preserves_collision\ntheorem postprocessLggr : PostprocessClaim :=\n  @LGGRVI.postprocessing_invariance\n\ntheorem rationalGramAtHalf :\n    LGGRVI.gram (r := 1) (c := 1) (fun _ _ => (1 : Rat) / 2) 0 0 = (1 : Rat) / 4 := by\n  simp only [LGGRVI.gram, LGGRVI.vsum]\n  decide +kernel\n\ntheorem quarterNotInteger (z : Int) : (z : Rat) ≠ (1 : Rat) / 4 := by\n  intro h\n  have hden : (1 : Nat) = 4 := calc\n    1 = (z : Rat).den := by simp\n    _ = ((1 : Rat) / 4).den := congrArg Rat.den h\n    _ = 4 := by decide +kernel\n  exact (by decide : ¬ (1 : Nat) = 4) hden\n\n#print axioms LggrVIII.prefix_violation_monotonicity\n#print axioms WitnessedDifference.PrefixEndpointAdmissibility.prefix_breach_persists\n#print axioms samePrefixPredicate\n#print axioms lggrPrefixInCodex\n#print axioms codexPrefixInLggr\n#print axioms WitnessedDifference.ObserverAdapterCompleteness.joint_report_kernel_iff\n#print axioms WitnessedDifference.ProposalAdmissionBridge.joint_report_equality_iff\n#print axioms pairCodex\n#print axioms pairTfq\n#print axioms WitnessedDifference.WitnessedReasoning.processing_preserves_collision\n#print axioms LGGRVI.postprocessing_invariance\n#print axioms postprocessCodex\n#print axioms postprocessLggr\n#print axioms LGGRVI.gram_comm\n#print axioms WitnessedDifference.AdjointProbing.gram_symm\n#print axioms LGGRVI.dot_apply_eq_obs\n#print axioms WitnessedDifference.AdjointProbing.dot_applyGram_self\n#print axioms rationalGramAtHalf\n#print axioms quarterNotInteger\n\nend ArchitectureStatementProbe\n",
+    "probe_sha256": "59e03186fe8bfddc05dc224b0c92bc9d22f453f6292881fc2677c61e28f7e9b6",
+    "axioms": {
+      "LggrVIII.prefix_violation_monotonicity": [],
+      "WitnessedDifference.PrefixEndpointAdmissibility.prefix_breach_persists": [],
+      "ArchitectureStatementProbe.samePrefixPredicate": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ArchitectureStatementProbe.lggrPrefixInCodex": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ArchitectureStatementProbe.codexPrefixInLggr": [
+        "propext",
+        "Quot.sound"
+      ],
+      "WitnessedDifference.ObserverAdapterCompleteness.joint_report_kernel_iff": [],
+      "WitnessedDifference.ProposalAdmissionBridge.joint_report_equality_iff": [],
+      "ArchitectureStatementProbe.pairCodex": [],
+      "ArchitectureStatementProbe.pairTfq": [],
+      "WitnessedDifference.WitnessedReasoning.processing_preserves_collision": [],
+      "LGGRVI.postprocessing_invariance": [],
+      "ArchitectureStatementProbe.postprocessCodex": [],
+      "ArchitectureStatementProbe.postprocessLggr": [],
+      "LGGRVI.gram_comm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WitnessedDifference.AdjointProbing.gram_symm": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LGGRVI.dot_apply_eq_obs": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WitnessedDifference.AdjointProbing.dot_applyGram_self": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ArchitectureStatementProbe.rationalGramAtHalf": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ArchitectureStatementProbe.quarterNotInteger": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "transcript": "'LggrVIII.prefix_violation_monotonicity' does not depend on any axioms\n'WitnessedDifference.PrefixEndpointAdmissibility.prefix_breach_persists' does not depend on any axioms\n'ArchitectureStatementProbe.samePrefixPredicate' depends on axioms: [propext, Quot.sound]\n'ArchitectureStatementProbe.lggrPrefixInCodex' depends on axioms: [propext, Quot.sound]\n'ArchitectureStatementProbe.codexPrefixInLggr' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.ObserverAdapterCompleteness.joint_report_kernel_iff' does not depend on any axioms\n'WitnessedDifference.ProposalAdmissionBridge.joint_report_equality_iff' does not depend on any axioms\n'ArchitectureStatementProbe.pairCodex' does not depend on any axioms\n'ArchitectureStatementProbe.pairTfq' does not depend on any axioms\n'WitnessedDifference.WitnessedReasoning.processing_preserves_collision' does not depend on any axioms\n'LGGRVI.postprocessing_invariance' does not depend on any axioms\n'ArchitectureStatementProbe.postprocessCodex' does not depend on any axioms\n'ArchitectureStatementProbe.postprocessLggr' does not depend on any axioms\n'LGGRVI.gram_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WitnessedDifference.AdjointProbing.gram_symm' depends on axioms: [propext, Quot.sound]\n'LGGRVI.dot_apply_eq_obs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WitnessedDifference.AdjointProbing.dot_applyGram_self' depends on axioms: [propext, Quot.sound]\n'ArchitectureStatementProbe.rationalGramAtHalf' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ArchitectureStatementProbe.quarterNotInteger' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "rust_finite": {
+    "version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "checked": [
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+        "sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa",
+        "command": "rustc --edition=2024 --test prefix_endpoint.rs -o prefix_endpoint.rs.exe",
+        "compile_exit": 0,
+        "test_exit": 0,
+        "test_stdout": "\nrunning 5 tests\ntest tests::chord_drop_has_no_left_inverse_on_a_box ... ok\ntest tests::decided_fixtures ... ok\ntest tests::prefix_and_endpoint_laws_on_all_short_histories ... ok\ntest tests::ramp_attains_the_step_bound ... ok\ntest tests::signed_report_decides_the_endpoint_query_and_unsigned_does_not ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.72s\n\n"
+      },
+      {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/src/spine/information/adjoint_probing.rs",
+        "sha256": "b6f5cc05b3fd405465ed1d85af35fb3bb2269622fed364e9af3ac2937f036750",
+        "command": "rustc --edition=2024 --test adjoint_probing.rs -o adjoint_probing.rs.exe",
+        "compile_exit": 0,
+        "test_exit": 0,
+        "test_stdout": "\nrunning 5 tests\ntest tests::centred_probe_and_recovery ... ok\ntest tests::fixtures ... ok\ntest tests::gram_identities ... ok\ntest tests::negative_fixtures ... ok\ntest tests::sign_cube_laws ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s\n\n"
+      }
+    ]
+  },
+  "limits": "The syntax index cannot settle free-name scope, implicit context, imported definitions or theorems that need other statement normalizations. These 86 candidate groups do not establish an exhaustive semantic inventory."
+}
