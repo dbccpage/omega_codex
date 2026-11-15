@@ -6,25 +6,25 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 603 nodes: 370 on the seven rungs, 228 in bands off the ladder, 5 unsorted.
+The DAG has 619 nodes: 373 on the seven rungs, 241 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 19 | 6 |
-| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 28 | 6 |
+| 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 20 | 6 |
+| 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 29 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 61 | 16 |
-| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 77 | 9 |
+| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 78 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 48 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 21 | 15 |
 
 | Band off the ladder | What it holds | Derived | Owed | Imagined |
 | --- | --- | --- | --- | --- |
-| Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 67 | 3 | 1 |
+| Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 70 | 3 | 1 |
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 68 | 3 | 8 |
 | Authority and receipts | Authorization boundaries, evaluators, policies. | 30 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
-| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 18 | 3 | 0 |
+| Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 28 | 3 | 0 |
 | Roads tried and not needed | Comparisons that test a rung or rebuild it under a different signature, with the assumptions stated. | 6 | 1 | 0 |
 
 ## Rung 1. Floor
@@ -36,7 +36,7 @@ U0 is a supplied free single orbit with no chosen end. Selecting an end gives th
 - Forced, given the admissions: U0 gives a unique occurrence modulo exchange, and freeness and coverage force the involution law (DER-800, DER-801). With the stated equality decisions, the pair quotient and full-support symmetric relation recover the orbit, and equivariant maps are unique modulo post-swap. The raw swap obstructs invariant pointing (DER-800, DER-801). After selection, the oriented comparison recovers the local bill and pointed initiality with decidable carrier equality (DER-802, DER-102, DER-331, DER-333, DER-335). Per-object existence in Prop costs UniqueChoiceBool (DER-803). The uniform unordered extraction schema costs BinarySelection (DER-800, OWE-202), alongside DER-402’s ordered UniqueChoice price. DER-401 gives the supply equivalence and the limits of its three comparison classes.
 - Admitted: Lean’s host logic (OWE-01), a carrier and free single orbit with propositional coverage (OWE-203). The original oriented route supplies an off-diagonal witness (OWE-02). An end and equality decisions are extra inputs wherever the oriented or presentation theorem uses them.
 - Missing: Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200).
-- Derived nodes (19): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402, DER-800, DER-801, DER-802, DER-803
+- Derived nodes (20): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402, DER-800, DER-801, DER-802, DER-803, DER-9143
 - Owed nodes (6): OWE-01, OWE-02, OWE-05, OWE-201, OWE-202, OWE-203
 
 ## Rung 2. Distinction
@@ -48,7 +48,7 @@ Apartness, sameness, the bit, and the logic that follows a supplied orbit.
 - Forced, given the admissions: The nine readings and their implication matrix (DER-103), apartness schema prices (DER-90), Boole from the two-slot carrier with NAND completeness (DER-183), exactly two characters of the exchange (DER-330). Each of the four cells into the located reading is Boolean comprehension, that is excluded middle plus unique choice into Bool, and the locatedness schema is the weak law plus unique choice into Bool (DER-400). The Horn above-point converse holds on every carrier without decidable equality (DER-403). The apartness-first branch records tightness and the scope of catalogue-relative forcing (DER-805, DER-806). The quantum and contextual comparisons supply their carrier or cover (DER-807, DER-808, DER-809, DER-810).
 - Admitted: The historical oriented route supplies the symmetry extension S2 inside OWE-03. The U0 partner law already gives symmetry (DER-800). Located readings use excluded middle with unique choice into Bool where specified (DER-400).
 - Missing: Whether the pricing principles are provable in the host is not carried (OWE-200). The exchange-sign items OWE-20 and OWE-110 stay open; OWE-110 needs an agreed observation type.
-- Derived nodes (28): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330, DER-400, DER-403, DER-9121
+- Derived nodes (29): DER-02, DER-04, DER-05, DER-06, DER-21, DER-46, TFQ-0538, TFQ-0536, TFQ-0452, TFQ-0321, TFQ-0627, TFQ-0631, TFQ-0691, TFQ-0700, TFQ-0702, DER-90, DER-103, DER-104, DER-112, DER-124, DER-138, DER-140, DER-166, DER-183, DER-330, DER-400, DER-403, DER-9121, DER-9140
 - Owed nodes (6): OWE-03, OWE-20, OWE-44, OWE-45, OWE-110, OWE-200
 
 ## Rung 3. Succession
@@ -72,7 +72,7 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 - Forced, given the admissions: Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76); Kraft's inequality and its converse for prefix codes (DER-501); the single-shot source coding bound for integer-count sources, n^n <= 2^(sum n_i l_i) * prod n_i^n_i, met within one bit per symbol by Shannon lengths, with no real host (DER-502).
 - Admitted: The cost target (OWE-03), reciprocity and capacity conservation (OWE-14, OWE-15), a real-number host for entropy (OWE-59).
 - Missing: Rates and limits: real-valued entropy, irrational probabilities, block coding and the asymptotic theorem, McMillan's extension to uniquely decodable codes, and the noisy channel theorem (OWE-59). The exact minimum (Huffman) is not carried.
-- Derived nodes (77): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365, DER-9101, DER-9102, DER-9103, DER-9104, DER-9105, DER-9106, DER-9107, DER-9108, DER-9109, DER-9110, DER-9111, DER-9112, DER-9113, DER-9114, DER-9115, DER-9116, DER-9117, DER-9118, DER-9119, DER-9120, DER-9122, DER-9135
+- Derived nodes (78): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365, DER-9101, DER-9102, DER-9103, DER-9104, DER-9105, DER-9106, DER-9107, DER-9108, DER-9109, DER-9110, DER-9111, DER-9112, DER-9113, DER-9114, DER-9115, DER-9116, DER-9117, DER-9118, DER-9119, DER-9120, DER-9122, DER-9135, DER-9142
 - Owed nodes (9): OWE-17, OWE-14, OWE-15, OWE-16, OWE-18, OWE-19, OWE-43, OWE-59, OWE-116
 
 ## Rung 5. Presentation
@@ -114,11 +114,11 @@ Syntax, rewriting, computation, self-description, a checker and a compiler.
 
 ## Bands off the ladder
 
-### Obstruction geometry (71)
+### Obstruction geometry (74)
 
 Cochains, coboundaries, l1 repair minima and duality certificates. The largest group without a rung. The ladder does not yet say where cost geometry enters; it could be a rung between Information and Presentation.
 
-DER-53, DER-54, DER-55, DER-13, DER-14, DER-27, DER-30, DER-38, DER-47, DER-48, DER-49, DER-50, DER-51, OWE-09, IMG-01, DER-71, TFQ-0542, TFQ-0545, TFQ-0546, TFQ-0548, TFQ-0547, TFQ-0549, TFQ-0544, TFQ-0543, TFQ-0558, TFQ-0357, TFQ-0581, TFQ-0516, TFQ-0520, TFQ-0353, TFQ-0003, TFQ-0326, TFQ-0600, TFQ-0602, TFQ-0603, TFQ-0604, TFQ-0607, TFQ-0614, TFQ-0632, TFQ-0659, TFQ-0665, TFQ-0667, TFQ-0671, TFQ-0672, TFQ-0673, TFQ-0685, TFQ-0692, DER-91, DER-114, DER-115, DER-120, DER-150, DER-155, DER-159, DER-161, OWE-37, DER-178, OWE-58, DER-199, DER-202, DER-203, DER-204, DER-212, DER-214, DER-215, DER-216, DER-217, DER-218, DER-253, DER-254, DER-255
+DER-53, DER-54, DER-55, DER-13, DER-14, DER-27, DER-30, DER-38, DER-47, DER-48, DER-49, DER-50, DER-51, OWE-09, IMG-01, DER-71, TFQ-0542, TFQ-0545, TFQ-0546, TFQ-0548, TFQ-0547, TFQ-0549, TFQ-0544, TFQ-0543, TFQ-0558, TFQ-0357, TFQ-0581, TFQ-0516, TFQ-0520, TFQ-0353, TFQ-0003, TFQ-0326, TFQ-0600, TFQ-0602, TFQ-0603, TFQ-0604, TFQ-0607, TFQ-0614, TFQ-0632, TFQ-0659, TFQ-0665, TFQ-0667, TFQ-0671, TFQ-0672, TFQ-0673, TFQ-0685, TFQ-0692, DER-91, DER-114, DER-115, DER-120, DER-150, DER-155, DER-159, DER-161, OWE-37, DER-178, OWE-58, DER-199, DER-202, DER-203, DER-204, DER-212, DER-214, DER-215, DER-216, DER-217, DER-218, DER-253, DER-254, DER-255, DER-9137, DER-9138, DER-9139
 
 ### Physics and quantum comparisons (79)
 
@@ -138,11 +138,11 @@ Audit records, batch syntheses and bridges between source texts. Records about t
 
 DER-56, DER-19, DER-20, DER-33, OWE-12, DER-58, DER-72, DER-73, DER-74, DER-75, TFQ-0554, TFQ-0557, TFQ-0391, TFQ-0555, TFQ-0566, TFQ-0567, TFQ-0454, TFQ-0319, TFQ-0325
 
-### Outside models and analysis (21)
+### Outside models and analysis (31)
 
 Interval enclosures, extrapolation, routing and recurrence results. Tools that assume a host with rationals or reals.
 
-TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207, DER-9123, DER-9124, DER-9125, DER-9126, DER-9127, DER-9132, OWE-204, DER-9128, OWE-205, DER-9129, DER-9130, DER-9131, DER-9133
+TFQ-0674, TFQ-0698, DER-179, DER-180, DER-181, OWE-50, DER-194, DER-207, DER-9123, DER-9124, DER-9125, DER-9126, DER-9127, DER-9132, OWE-204, DER-9128, OWE-205, DER-9129, DER-9130, DER-9131, DER-9133, DER-9141, DER-9136, DER-9200, DER-9201, DER-9202, DER-9203, DER-9144, DER-9145, DER-9146, DER-9147
 
 ### Roads tried and not needed (7)
 

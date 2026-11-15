@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+  "source_sha256": "fa1fa05cd5bf9dff23a727c60f311035d020e2333b5f9184563d5c0a6b6b3393",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GaussianWeightWidth.lean": "75f97de7c1966d40d768a35178b115a5d5a63b5a6568b146251e49251eaebf4b"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/GaussianWeightWidth.lean": "75f97de7c1966d40d768a35178b115a5d5a63b5a6568b146251e49251eaebf4b",
+    "lean4/WitnessedDifference/RationalWeightBlocks.lean": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "WitnessedDifference.RelativePhasePairing.axis_readouts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.common_quarter_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.two_comparisons_determine_cross_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.relative_quarter_turn_iff_diagonal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.neither_comparison_alone_suffices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.coupled_rival_is_sum_of_squares": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.coupled_rival_disagrees_on_joint_state": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedDifference.RelativePhasePairing.normalized_thirds_allow_distinct_couplings": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Hermitian two-coordinate cross-term tests, common and relative quarter turns, and a joint readout counterexample on the normalized thirds. A false joint readout was rejected."
+}

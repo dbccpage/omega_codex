@@ -713,6 +713,18 @@
     "DER-9140": "R2",
     "DER-9141": "B-EXT",
     "DER-9142": "R4",
-    "DER-9143": "R1"
+    "DER-9143": "R1",
+    "DER-9136": "B-EXT",
+    "DER-9137": "B-GEO",
+    "DER-9138": "B-GEO",
+    "DER-9139": "B-GEO",
+    "DER-9200": "B-EXT",
+    "DER-9201": "B-EXT",
+    "DER-9202": "B-EXT",
+    "DER-9203": "B-EXT",
+    "DER-9144": "B-EXT",
+    "DER-9145": "B-EXT",
+    "DER-9146": "B-EXT",
+    "DER-9147": "B-EXT"
   }
 }

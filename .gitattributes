@@ -256,3 +256,6 @@ dag/derivations/06_wdp/lggr_cochain_recovery/execution/*.txt -text -whitespace
 research/handoffs/2026-11-15_lggr_claude/forest_draft/*.txt -text -whitespace
 
 research/handoffs/2026-11-15_lggr_claude/integration/*.txt -text -whitespace
+
+# Preserve the CRLF bytes bound by the archived energy-slope receipt.
+lean4/WitnessedDifference/EnergySlopeExperiment.lean -text whitespace=cr-at-eol
