@@ -13,6 +13,7 @@
 
 pub mod canonical_chapters;
 pub mod chapters;
+pub mod clock_comparison;
 pub mod cochains;
 pub mod core_types;
 pub mod digest;

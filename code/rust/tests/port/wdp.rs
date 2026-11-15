@@ -12,5 +12,7 @@ mod cochains_obstruction;
 mod modules;
 #[path = "wdp/chapters.rs"]
 mod chapters;
+#[path = "wdp/clock_comparison.rs"]
+mod clock_comparison;
 #[path = "wdp/mutations.rs"]
 mod mutations;

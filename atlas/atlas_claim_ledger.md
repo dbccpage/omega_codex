@@ -100,6 +100,12 @@ The [paper release custody audit](../dag/derivations/architecture_review/2026-11
 
 The [Tower stage custody audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#tower-level-identity-and-versioned-checker-bytes) connects stage-row identities, adapter copies and exact checker-byte observations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/receipt.json) records the measured level assignments and remaining resolver edge.
 
+The [Tower receiving proof obligations](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#tower-receiving-resolver-and-effective-checker-bytes) connect the literal resolver outcomes, level 002 checker-pin controls, and shared effective source. The [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/tower_receiving_resolver/receipt.json) retains the exact source and preamble hashes.
+
+The [Python export-boundary comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#matching-python-dispatchers-and-export-boundaries) connects the dispatch template to its package-specific route tables. The [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/receipt.json) records the 10,583 decisions and the exact Certified Progress package correspondence.
+
+The [Python package and challenge correspondence audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#python-module-correspondence-and-challenge-package-identity) records exact file drift, role-specific ownership proposals and the [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/receipt.json).
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
@@ -9806,3 +9812,19 @@ Supply a source-compatible real-analysis host and derive MeanValueOn for the int
 ### 2026-11-14 — DER-9132 published numerical helper port
 
 [The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9132 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.
+
+### 2026-11-14 — DER-9126 original helper port
+
+[The F2 helper supplement](../dag/derivations/09_information/f2_activation_helper.md) preserves the original two-case scalar binary64 fixture and strict tolerance behavior. The unconditional Rust/Lean software-model check covers 729 declared cases, with three exact rational values from the existing ActivationScore definitions. The DAG links the Rust implementation, checks, custody and execution evidence. The real-valued host gap remains open; no published source or prior receipt is changed, and no LGGR deletion is eligible.
+
+<a id="der-384"></a>
+
+## DER-384 · Finite clock synchronization and its cycle obstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
+
+Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.
+
+- [Derivation](../dag/derivations/06_wdp/clock_comparison/README.md).
+- [Lean source](../lean4/WitnessedDifference/ClockComparison.lean) and [Lean receipt](../dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json).
+- [Rust checks](../code/rust/tests/port/wdp/clock_comparison.rs) and [Rust receipt](../dag/derivations/06_wdp/clock_comparison/rust_verification.json).

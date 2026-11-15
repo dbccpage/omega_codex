@@ -1,0 +1,12 @@
+{
+  "schema": "omega_codex.f2_helper_validation/1",
+  "status": "SCOPED_CHECKS_PASSED_INTEGRATION_PENDING",
+  "base": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+  "tests_passed": 5,
+  "model_cases": 729,
+  "rational_values": 3,
+  "corruptions_rejected": 15,
+  "behavioral_alternatives": 8,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false
+}
