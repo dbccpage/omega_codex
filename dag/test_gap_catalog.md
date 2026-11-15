@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 580 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 590 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 580 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 590 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 580 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 590 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 580 | 100.0% |
-| Unconditionally Perfected Nodes | 459 | 79.1% |
+| Total Derivation DAG Nodes Audited | 590 | 100.0% |
+| Unconditionally Perfected Nodes | 469 | 79.5% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.0% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 115 | 19.8% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 115 | 19.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2384 | N/A |
-| Total Missing Integration Test Prescriptions | 1957 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1927 | N/A |
-| Total Missing Mutation Test Prescriptions | 1991 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8259** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2394 | N/A |
+| Total Missing Integration Test Prescriptions | 1967 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1937 | N/A |
+| Total Missing Mutation Test Prescriptions | 2001 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8299** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 133 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 144 | not missing |
 
@@ -11746,7 +11746,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (74 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (84 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -15249,6 +15249,336 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] No separate mutation run is recorded.
 - [Adversary 2 - Mechanization] No separate mutation run is recorded.
+
+---
+
+#### `DER-373` — ENGINE-EXTERNAL-PIN: External journal pins reject shorter histories
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-374` — ENGINE-RECOVERY-TAIL: Single-segment journal recovery separates an unacknowledged tail
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-375` — ENGINE-RESERVATION-LIMITS: Accepted dispatch reservations preserve three resource limits
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-376` — ENGINE-SETTLEMENT: Pending charges and settlement without overrun
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-377` — ENGINE-SCOPED-GUARD: Learned guard activation requires scoped host evidence
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-378` — ENGINE-ACKNOWLEDGED-REPLAY: Acknowledged requests replay the stored outcome
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-379` — ENGINE-PARENT-BINDING: Child receipts require every bound parent
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-380` — ENGINE-ATTESTATION-EXPIRY: Expired attestations remain expired as time advances
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-381` — ENGINE-FPR-NONIDENTIFICATION: False-positive rates require true-negative counts
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
+
+---
+
+#### `DER-382` — ENGINE-FDP-POOLING: Pooling preserves a shared false-discovery bound
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g08/tests/test_engine_evidence.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*:
+- *Prose vs Code*:
+- *Boundaries & Assumptions*:
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness]
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness]
 
 ---
 
@@ -27136,6 +27466,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-203` | `R1-SUPPLIED-FREE-SINGLE-ORBIT` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9125` | `LOCAL-ORDERED-FIELD-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 44 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-373` | `ENGINE-EXTERNAL-PIN` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-374` | `ENGINE-RECOVERY-TAIL` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-375` | `ENGINE-RESERVATION-LIMITS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-376` | `ENGINE-SETTLEMENT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-377` | `ENGINE-SCOPED-GUARD` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-378` | `ENGINE-ACKNOWLEDGED-REPLAY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-379` | `ENGINE-PARENT-BINDING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-380` | `ENGINE-ATTESTATION-EXPIRY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-381` | `ENGINE-FPR-NONIDENTIFICATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
+| `DER-382` | `ENGINE-FDP-POOLING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 1 | 1 | 1 | 1 | **4** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -22,7 +22,7 @@ Recovery covers the current segment and one appended record. Reservation covers 
 These derivations leave the broader institutional, sensor and model-coverage questions in OWE-121 open. They also leave durable pin custody, distributed or concurrent recovery, deployment measurements and production rate estimation open. AuthorityEffect is None.
 
 ```powershell
-lake build WitnessedDifference.EngineEvidence
+lake env lean lean4/WitnessedDifference/EngineEvidence.lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.EngineEvidence --verify-receipt
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_engine_evidence
 ```

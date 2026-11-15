@@ -3,6 +3,7 @@
   "modules": [
     {
       "module": "WitnessedDifference.EngineEvidence",
+      "standalone": true,
       "namespace": "WitnessedDifference.EngineEvidence",
       "allowed_axioms": [
         "propext",
