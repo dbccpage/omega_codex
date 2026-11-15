@@ -9685,3 +9685,7 @@ For a single non-idempotent effect with one serial recovery decision, if a crash
 - [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
 - [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
 - [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.

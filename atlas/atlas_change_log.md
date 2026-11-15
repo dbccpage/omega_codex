@@ -445,3 +445,7 @@ now cover 592 DAG nodes after integrating the ten Engine evidence nodes and the
 crash-window result. Real-host specialization remains open; no complete F2
 import or deletion eligibility is claimed. See the
 [registration report](../dag/derivations/09_information/f2_interval_registration/README.md).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.

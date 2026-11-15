@@ -2363,3 +2363,7 @@ interior maximum of C(1-D) satisfies the necessary balance equation. The
 [registration report](../dag/derivations/09_information/f2_interval_registration/README.md)
 binds the 24 unchanged theorems and their scoped replay. A real host and native
 analysis compatibility remain open.
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.
