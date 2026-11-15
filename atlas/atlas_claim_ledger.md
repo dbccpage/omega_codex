@@ -9677,9 +9677,9 @@ For a single non-idempotent effect with one serial recovery decision, if a crash
 - [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
 - [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
 
-<a id="der-9127"></a>
+<a id="der-9132"></a>
 
-## DER-9127 · LGGR F3: strict reversal with an explicit mean-value premise
+## DER-9132 · LGGR F3: strict reversal with an explicit mean-value premise
 
 **DERIVED** · `DERIVED_CONDITIONALLY` · Outside models and analysis
 
@@ -9693,6 +9693,6 @@ For a supplied decidably ordered field and lo&lt;=star&lt;=hi, derivatives on th
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
 
-Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
+Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9132 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
 
 - [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md).
