@@ -1,0 +1,55 @@
+dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean:27:14: error(lean.unknownIdentifier): Unknown constant `Lean.Grind.Semiring.zero_add`
+dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean:67:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (PathSum.AmpCarrier.toPhaseCarrier ?C).mul ?c (PathSum.sum ?C ?xs ?f)
+in the target expression
+  (z e * sumF vs fun j => D e j * x j) = sumF vs fun j => z e * D e j * x j
+
+R : Type u
+inst✝⁶ : Field R
+inst✝⁵ : LE R
+inst✝⁴ : LT R
+inst✝³ : LawfulOrderLT R
+inst✝² : IsLinearOrder R
+inst✝¹ : OrderedRing R
+inst✝ : DecidableLE R
+E : Type v
+V : Type w
+es : List E
+vs : List V
+D : E → V → R
+z : E → R
+x : V → R
+e : E
+⊢ (z e * sumF vs fun j => D e j * x j) = sumF vs fun j => z e * D e j * x j
+dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean:98:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  PathSum.AmpCarrier.add ?C (PathSum.sum ?C ?xs ?f) (PathSum.sum ?C ?xs ?h)
+in the target expression
+  dot es z h = (sumF es fun e => z e * (h e - matvec vs D x e)) + dot es z (matvec vs D x)
+
+R : Type u
+inst✝⁶ : Field R
+inst✝⁵ : LE R
+inst✝⁴ : LT R
+inst✝³ : LawfulOrderLT R
+inst✝² : IsLinearOrder R
+inst✝¹ : OrderedRing R
+inst✝ : DecidableLE R
+E : Type v
+V : Type w
+es : List E
+vs : List V
+D : E → V → R
+h weight z : E → R
+box : ∀ (e : E), mag (z e) ≤ weight e
+transpose_zero : ∀ (j : V), (sumF es fun e => z e * D e j) = 0
+x : V → R
+annihilation : dot es z (matvec vs D x) = 0
+⊢ dot es z h = (sumF es fun e => z e * (h e - matvec vs D x e)) + dot es z (matvec vs D x)
+'LggrRationalDuality.sum_mono' depends on axioms: [propext, sorryAx]
+'LggrRationalDuality.term_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.transpose_pairing' depends on axioms: [sorryAx]
+'LggrRationalDuality.matrix_annihilation' depends on axioms: [sorryAx]
+'LggrRationalDuality.weak_duality' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalDuality.zero_gap_optimal' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrRationalDuality.positive_dual_obstructs_repair' depends on axioms: [propext, sorryAx]
+'LggrRationalDuality.rational_weak_duality' depends on axioms: [propext, sorryAx, Quot.sound]

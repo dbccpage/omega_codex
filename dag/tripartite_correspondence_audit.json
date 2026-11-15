@@ -4,7 +4,7 @@
   "claim_hygiene_scope": {
     "supports": "A strict, deterministic audit of all 601 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 473 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 120 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 473 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 251 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 473 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 252 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -39,18 +39,18 @@
       "gated_nodes": 192,
       "gated_execution_verified": 47,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 251,
+      "rust_mechanized": 252,
       "prose_documented": 601,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 493
     },
     "lean_formalized_total_theorems": 10185,
     "lean_formalized_total_modules": 380,
-    "unique_rust_checks": 313,
+    "unique_rust_checks": 315,
     "nodes_with_rust_checks_count": 496,
     "rust_verified": true,
-    "rust_files_present": 805,
-    "rust_mechanized_nodes_count": 251
+    "rust_files_present": 808,
+    "rust_mechanized_nodes_count": 252
   },
   "perfected_nodes": [
     "DER-52",
@@ -3434,9 +3434,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 7,
+          "doc_files_count": 6,
           "doc_files": [
-            "atlas/archive/claims/01_pregenesis/genesis_seed_audit.md",
             "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
             "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
             "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
@@ -11183,9 +11182,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 2,
           "doc_files": [
-            "atlas/archive/claims/06_wdp/pointed_relations.md",
             "docs/research_map.md",
             "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
           ],
@@ -13532,9 +13530,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 2,
           "doc_files": [
-            "atlas/archive/claims/06_wdp/failed_sameness.md",
             "docs/research_map.md",
             "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
           ],
@@ -31316,10 +31313,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs"
+            "code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs",
+            "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -31345,19 +31343,44 @@
               "skipped": 0,
               "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs",
+              "commit": "cee2c54096f3e5ac504a56e74f848a683efee53d",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_rational_duality.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
             }
           ],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
-          "rust_mechanization": null
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/po/lggr_l1.rs"
+            ]
+          }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 7,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/lggr_rational_duality/README.md",
+            "dag/derivations/09_information/lggr_rational_duality/recovery.json",
+            "dag/derivations/09_information/lggr_rational_duality/source_custody.json",
+            "dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean",
+            "dag/derivations/09_information/lggr_rational_duality/Oracle.lean",
+            "dag/derivations/09_information/lggr_rational_duality/inputs.json"
           ],
           "research_map_refs": [
             "N08",
@@ -47774,10 +47797,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs",
+            "code/rust/checks/checks_g09/tests/test_cross_nonneg.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -47806,17 +47830,19 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_cross_nonneg.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
-            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+            "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+            "dag/derivations/06_wdp/der_216_forced_sign_slackness.md"
           ],
           "research_map_refs": [
             "N26",
@@ -53756,9 +53782,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 1,
           "doc_files": [
-            "atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md"
           ],
           "research_map_refs": [
@@ -53837,9 +53862,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 2,
           "doc_files": [
-            "atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_340_priced_observation.md"
           ],
@@ -54041,9 +54065,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 5,
+          "doc_files_count": 4,
           "doc_files": [
-            "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
             "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
             "docs/priced_observation_statement_digests.json",
@@ -54122,9 +54145,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 3,
           "doc_files": [
-            "atlas/archive/claims/06_wdp/witness_role_adapter_gate.md",
             "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
             "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
             "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
@@ -54204,9 +54226,8 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 1,
           "doc_files": [
-            "atlas/archive/claims/03_finite_obstruction/editable_chord_square.md",
             "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md"
           ],
           "research_map_refs": [
@@ -54328,12 +54349,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
             "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
-            "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md",
-            "atlas/archive/claims/08_succession/path_action.md"
+            "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md"
           ],
           "research_map_refs": [
             "N14",
@@ -54440,12 +54460,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
             "docs/wdp_path_sum.md",
-            "dag/derivations/08_succession/der_344_path_sum_composition.md",
-            "atlas/archive/claims/08_succession/path_sum.md"
+            "dag/derivations/08_succession/der_344_path_sum_composition.md"
           ],
           "research_map_refs": [
             "N14",
@@ -54510,11 +54529,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 2,
           "doc_files": [
             "docs/wdp_path_sum.md",
-            "dag/derivations/08_succession/der_344_path_sum_composition.md",
-            "atlas/archive/claims/08_succession/path_sum.md"
+            "dag/derivations/08_succession/der_344_path_sum_composition.md"
           ],
           "research_map_refs": [
             "N14",
@@ -54625,12 +54643,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
             "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
-            "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
-            "atlas/archive/claims/08_succession/quadratic_path_sum.md"
+            "dag/derivations/08_succession/der_347_quadratic_middle_sum.md"
           ],
           "research_map_refs": [
             "N14",
@@ -55109,12 +55126,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 3,
           "doc_files": [
             "docs/research_map.md",
             "docs/wdp_relabel_noether.md",
-            "dag/derivations/08_succession/der_348_relabel_noether.md",
-            "atlas/archive/claims/08_succession/relabel_noether.md"
+            "dag/derivations/08_succession/der_348_relabel_noether.md"
           ],
           "research_map_refs": [
             "N14",

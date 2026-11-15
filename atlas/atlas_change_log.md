@@ -514,3 +514,7 @@ Added DER-9131 with the complete declared API inventory, typed Rust port, unchan
 ### 2026-11-15 — DER-9133 minimum and polynomial calculus
 
 [DER-9133](atlas_claim_ledger.md#der-9133) reconciles PR #167 with the current F2 imports. Its four scoped Lean theorems and exact Rust comparison preserve the minimum and polynomial claims. [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md)
+
+## LGGR C14 rational weak-duality recovery
+
+[DER-115](atlas_claim_ledger.md#der-115) gains a [constructed-rational carrier extension](../dag/derivations/09_information/lggr_rational_duality/README.md) for arbitrary finite D/h/w/z/x, zero-gap optimality and positive-dual obstruction. The proof reuses DER-344, DER-9125 and DER-9124 with three explicit dependency edges and no new node. Existing integer evidence remains unchanged. Native Lean, exact source/target Rust comparison and the Q oracle are tied to the recovery package. LGGR-O02 minimax, Python/CLI interfaces, full publication custody and retirement remain separate obligations.
