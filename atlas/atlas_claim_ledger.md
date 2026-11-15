@@ -9951,3 +9951,7 @@ In a declared residual-family model, a plan may stop at a common admissible acti
 ## LGGR proposal composition recovered from existing sums
 
 [Exact P5 recovery](../dag/derivations/09_information/lggr_proposal_recovery/README.md) transports the original integer row/list statement through DER-344 and obtains the independent finite-corpus Boolean form by applying DER-9101 with proposal times action weights. G1, action, evaluator and proposal assumptions remain explicit. Actual Lean and independent Rust compare 5,670 ordered cases and reject seven broken-premise/conclusion controls. No new derivation node is added; real exponential realization remains open.
+
+## LGGR finite-table decoding through DER-11
+
+[The C02 recovery](../dag/derivations/09_information/lggr_finite_decoder_recovery/README.md) applies Omega's existing constructive decoder to Option-valued answers, giving exact occupied-image support and an exclusive collision alternative without assuming an inhabited output type. Two axiom-free statements and 27,993 actual Lean/source-Rust/target-Rust table comparisons are recorded. No new derivation node is added; this evidence is scoped to C02, not every DER-11 obligation.

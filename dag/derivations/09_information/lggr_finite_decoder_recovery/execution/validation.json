@@ -1,0 +1,80 @@
+{
+  "schema": "omega.lggr_finite_decoder_validation/1",
+  "base": "5cf14ba8467b4351d904c384a2eadcf32356d151",
+  "base_pr": 203,
+  "omega_main": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+  "proof_test_commit": "b880fe0ea6caa261429d3edfaa4d5919be3eb1e8",
+  "checks": [
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/workspace.txt",
+      "sha256": "7ca9f9f79b7e4944b5e16b0d9fc1fa297f61fda4a11359199b72fbd5ac9e35c0",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/fisher.txt",
+      "sha256": "ec150100859c20444e4c77a2fc63e296e1708dee3574a96a74eb2dec9f3d5e24",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/gated.txt",
+      "sha256": "c90b8c169f16211182ebee646ab23103dcab5e5aeaa3235b5f8fffe972860556",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/audit.txt",
+      "sha256": "078c60aae45c0c981537bc9868203114324c80fc4ee72759810eda22fe325a74",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/catalog.txt",
+      "sha256": "3b7903838316e87920c413ca1dd3a901a7f8a2a8f0ce0b2caa2133156d4387ab",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/dag.txt",
+      "sha256": "bc390e44b74d0bffe3ac672eb205d59d2572e99cd4c28762327f9e47b3e28265",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/atlas.txt",
+      "sha256": "77b6f2b8306cc7e1933515b5f5ba34fa1c5bcc8eb553e24e54c51b4b928d49b4",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/regressions.txt",
+      "sha256": "16e9985c829798067a43b1283d4e74bcb0abdd8e6698ca4d50b025e64f264f55",
+      "result": "PASS"
+    }
+  ],
+  "regressions": [
+    23,
+    13,
+    6
+  ],
+  "review": {
+    "same_node_ids": true,
+    "same_edges": true,
+    "changed_nodes": [
+      "DER-11"
+    ],
+    "node_changes": "Only artifact references; statements, admissions and dependency edges unchanged.",
+    "source_custody_entries": 6,
+    "raw_source_bytes_match": true,
+    "parent_collision_package_unchanged": true,
+    "literal_input_pins_verified": 10,
+    "receipt_bound_inputs_verified": 7,
+    "independent_from_pr_202": true
+  },
+  "prior_failed_attempt": {
+    "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/regressions-first-failed.txt",
+    "sha256": "ce4341464e3e76399d380c2d93dc3a70dac25d7fd70c5eb2b0ea3deb71a64175",
+    "cause": "Audit baseline count edit accidentally replaced unrelated DER-805 identifier; restored DER-805 before successful rerun. Proof and replay inputs were unchanged."
+  },
+  "limits": [
+    "No full workspace test run; required workspace build and path-scoped Fisher compilation passed.",
+    "Default Lake gate is not triggered by these paths; the actual scoped module and canonical dependency were compiled by the gated replay.",
+    "The generic audit PERFECTED label covers evidence facets, not correspondence for every DER-11 claim. C02 evidence does not close separate global-congruence or other uncovered obligations.",
+    "Rust agreement is checked on the stated finite census; no general verification of the Rust witness extraction algorithm is claimed.",
+    "Parent PR 203 remains open; PR 202 remains open at the user instruction. No remote-main completion or LGGR retirement is asserted."
+  ]
+}

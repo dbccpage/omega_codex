@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 603 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 475 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 120 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 603 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 476 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 119 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 475 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 253 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 476 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 253 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -22,9 +22,9 @@
   },
   "summary": {
     "total_nodes": 603,
-    "perfected_count": 475,
+    "perfected_count": 476,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 120,
+    "non_perfected_count": 119,
     "bucket_counts": {
       "DERIVED": 510,
       "OWED": 83,
@@ -34,10 +34,10 @@
       "lean_verified": 506,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 498,
-      "checks_missing": 105,
-      "gated_nodes": 192,
-      "gated_execution_verified": 47,
+      "checks_present": 499,
+      "checks_missing": 104,
+      "gated_nodes": 193,
+      "gated_execution_verified": 48,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 253,
       "prose_documented": 603,
@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10204,
     "lean_formalized_total_modules": 382,
-    "unique_rust_checks": 317,
-    "nodes_with_rust_checks_count": 498,
+    "unique_rust_checks": 319,
+    "nodes_with_rust_checks_count": 499,
     "rust_verified": true,
-    "rust_files_present": 817,
+    "rust_files_present": 819,
     "rust_mechanized_nodes_count": 253
   },
   "perfected_nodes": [
@@ -65,6 +65,7 @@
     "DER-05",
     "DER-06",
     "DER-09",
+    "DER-11",
     "DER-15",
     "DER-16",
     "DER-17",
@@ -547,7 +548,6 @@
     "DER-07",
     "DER-08",
     "DER-10",
-    "DER-11",
     "DER-13",
     "DER-14",
     "DER-19",
@@ -2559,12 +2559,10 @@
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Lacks Rust mechanization: its checks are historical Python scripts in the audit archive (`dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`), kept unchanged as records under legacy_audit_scripts and not run; no Rust check replaces them yet."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -2592,16 +2590,34 @@
           "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
+          "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
-          "gated_execution_status": "NONE",
-          "gated_checks": [],
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
+              "commit": "b880fe0ea6caa261429d3edfaa4d5919be3eb1e8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_finite_decoder_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
+            }
+          ],
           "ungated_checks": [],
           "ungated_execution_evidence": null,
           "rust_mechanization": {
@@ -2618,11 +2634,15 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 7,
           "doc_files": [
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-            "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md"
+            "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
+            "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
+            "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_finite_decoder_recovery/DecoderRecovery.lean",
+            "dag/derivations/09_information/lggr_finite_decoder_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N18",
@@ -48242,7 +48262,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
-              "commit": "d1bd840bf4783e4adbf7c1390da0fc5502652499",
+              "commit": "e417e7110c164f52c5c7be1540920a291b7f9b94",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
@@ -54450,11 +54470,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
-            "code/rust/tests/spine/succession.rs"
+            "code/rust/tests/spine/succession.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -54476,6 +54497,21 @@
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
+              "commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_proposal_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [
@@ -54491,11 +54527,15 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 7,
           "doc_files": [
             "docs/research_map.md",
             "docs/wdp_path_sum.md",
-            "dag/derivations/08_succession/der_344_path_sum_composition.md"
+            "dag/derivations/08_succession/der_344_path_sum_composition.md",
+            "dag/derivations/09_information/lggr_proposal_recovery/README.md",
+            "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_proposal_recovery/ProposalRecovery.lean",
+            "dag/derivations/09_information/lggr_proposal_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N14",
@@ -56126,11 +56166,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/tests/spine/information.rs",
             "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -56152,6 +56193,21 @@
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 4
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
+              "commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_proposal_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [
@@ -56167,10 +56223,14 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 6,
           "doc_files": [
             "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
-            "dag/derivations/09_information/der_9101/evidence/source_custody.json"
+            "dag/derivations/09_information/der_9101/evidence/source_custody.json",
+            "dag/derivations/09_information/lggr_proposal_recovery/README.md",
+            "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_proposal_recovery/ProposalRecovery.lean",
+            "dag/derivations/09_information/lggr_proposal_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N18",
