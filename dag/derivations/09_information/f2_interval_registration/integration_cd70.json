@@ -1,0 +1,63 @@
+{
+  "schema": "omega_codex.f2_interval_registration_validation/1",
+  "integrated_main_commit": "cd70d38d21a186f01206cd780baf7a773c29bcf8",
+  "registered_der_node": "DER-9127",
+  "previous_registration_commit": "7ada79dd067fb8f10bd0e0ea472cf24ee9446535",
+  "previous_validation": "validation.json",
+  "new_mathematical_theorems": 0,
+  "registered_theorems": 24,
+  "checks": {
+    "rust_workspace_build": "PASS offline locked",
+    "lean_default_build": "PASS 434 jobs",
+    "registration": "PASS 2, including explicit Lean type and axiom replay",
+    "interval": "PASS 5, no ignored: 8 rejected Lean mutants, 40 exact rows, 19 rejected corruptions",
+    "existing_f2": "PASS 5 with OMEGA_TEST_LEAN_MUTATIONS=1",
+    "f2_receipts": "LocalCalculus and ActivationScore verified unchanged",
+    "engine_receipt": "EngineEvidence verified unchanged",
+    "engine_tests": "PASS 10",
+    "crash_receipt": "EffectAckCrash verified unchanged",
+    "crash_tests": "PASS 2",
+    "fisher": "two targets compiled only",
+    "dag": "PASS 592 nodes, 1870 edges, 375 modules, 10087 theorems",
+    "atlas": "PASS 592 nodes",
+    "graph": "PASS 247 across 10 targets, including transitive-import omission and edit controls",
+    "audit_and_gap_catalog": "regenerated on integrated branch",
+    "spine": "regenerated and checked by graph suite"
+  },
+  "evidence_limits": [
+    "No full Rust workspace test sweep.",
+    "The incoming Anomalon process replay is preserved, not re-executed; only its local finite Rust target and Lean receipt were checked.",
+    "No full live replay of all registered Lean receipts.",
+    "Default Lake build alone excludes the scoped interval source; its Lean replay was explicitly enabled.",
+    "DER-9127 remains NON_PERFECTED in the correspondence audit: the standard schema-2 gated recorder does not enable ignored tests; no standard execution receipts are fabricated.",
+    "No compiler or hardware development, product gate reruns, physical testing, real-host construction or next slice."
+  ],
+  "earlier_attempts": [
+    "Initial workspace build failed on the running audit executable Windows lock; serial retry passed.",
+    "Superseded audit stopped before integrating main; final integrated audit completed.",
+    "Initial type capture rejected pp.width; corrected to format.width before recording.",
+    "Scope preflight detected inherited stale prose counts; repaired and final count checks passed.",
+    "Graph regression rejected automatic gated-status rows on a pending-review node; repaired the assertion to verify those rows against the audit while preserving pending review.",
+    "The audit baseline enumeration initially omitted DER-9127 from NON_PERFECTED; added it without changing the audit classification.",
+    "Second main integration initially retained WDP file count 282; restored main count 283 and reran all graph targets."
+  ],
+  "preserved": "Original interval proof, oracle, source manifest, evidence, prior F2 receipts, Engine evidence sources and receipts, and ci/gates.toml unchanged from their source commits.",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "hash_mode": "SHA256 of UTF-8 text with CRLF normalized to LF",
+  "input_sha256": {
+    "dag/derivation_dag.json": "8e29a26f64689efbc0f9496fcb0997d6988d808c3e5246f4bb210b1304320e15",
+    "dag/codex_spine.json": "671ddd67d7ee856f86c09930c80944bfef91479fab8514d432733772992ec835",
+    "dag/tripartite_correspondence_audit.json": "6427c46d717b7f73d8664901cfc8c0c4b73205e95e26c851d3804efa35fc1823",
+    "dag/test_gap_catalog.json": "adf61d6990b5b4920c4ba43a0ab6878c1a34d5de99e7c9bf08e71e64af1c72eb",
+    "code/rust/checks/checks_g03/src/validate.rs": "74d7249302f239103b21802ec48277d741d4e03979c0dc6e002e811fc07184d3",
+    "code/rust/checks/checks_g03/tests/test_e2e_wdp_suite.rs": "1bfe72523d2adb71d7046fd3328d821651ba325a7aa6f0a4aaba4799951b9e90",
+    "code/rust/checks/checks_g05/tests/test_derivation_dag.rs": "15b85a46ec0aeee4b97a455d541558a8a0943b7cb0e1538d223dbec75d44226d",
+    "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs": "69af7f4bbdf0166ac344a749f4e07551204751c3655335373a5af81548bdf26c",
+    "code/rust/checks/checks_g09/tests/test_f2_registration.rs": "c8364cadc9be42cad3a8d6211e0e2fb50094e1dbb9e2970e611cdebca065f289",
+    "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs": "3bb5543fc77af15844e2677acdf24b254be180023c9433b9535e631e70b05619",
+    "dag/derivations/09_information/f2_interval_registration/lean.json": "ad5a6e97135c50507e555210632d2065eb892d321e91a16dac75d0c685c7596b",
+    "dag/derivations/09_information/f2_interval_registration/theorem_types.txt": "8b14f2ee48ee4ffc2be550f7f1e8a3b1f020b3f513dedf253b18822838e72c4a",
+    "dag/derivations/09_information/f2_interval_registration/execution_cd70.txt": "808fdb95d5985a9e90f7e8b6a64c1759be294b26e3a7b2df3f79316dc0d19695"
+  }
+}

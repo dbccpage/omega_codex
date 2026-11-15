@@ -10,7 +10,7 @@
       "status": "MET_WITH_BORROWED_TWO",
       "forced": "U0 gives a unique occurrence modulo exchange, and freeness and coverage force the involution law (DER-800, DER-801). With the stated equality decisions, the pair quotient and full-support symmetric relation recover the orbit, and equivariant maps are unique modulo post-swap. The raw swap obstructs invariant pointing (DER-800, DER-801). After selection, the oriented comparison recovers the local bill and pointed initiality with decidable carrier equality (DER-802, DER-102, DER-331, DER-333, DER-335). Per-object existence in Prop costs UniqueChoiceBool (DER-803). The uniform unordered extraction schema costs BinarySelection (DER-800, OWE-202), alongside DER-402’s ordered UniqueChoice price. DER-401 gives the supply equivalence and the limits of its three comparison classes.",
       "admitted": "Lean’s host logic (OWE-01), a carrier and free single orbit with propositional coverage (OWE-203). The original oriented route supplies an off-diagonal witness (OWE-02). An end and equality decisions are extra inputs wherever the oriented or presentation theorem uses them.",
-      "missing": "Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). The reverse implication from UniqueChoice to BinarySelection or a separation remains open (OWE-200)."
+      "missing": "Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200)."
     },
     {
       "key": "R2",
@@ -670,6 +670,17 @@
     "DER-371": "B-GOV",
     "DER-9123": "B-EXT",
     "DER-9124": "B-EXT",
+    "DER-373": "B-GOV",
+    "DER-374": "B-GOV",
+    "DER-375": "B-GOV",
+    "DER-376": "B-GOV",
+    "DER-377": "B-GOV",
+    "DER-378": "B-GOV",
+    "DER-379": "B-GOV",
+    "DER-380": "B-GOV",
+    "DER-381": "B-GOV",
+    "DER-382": "B-GOV",
+    "DER-383": "B-GOV",
     "DER-372": "B-GOV",
     "DER-800": "R1",
     "DER-801": "R1",
@@ -686,6 +697,7 @@
     "DER-812": "B-BRANCH",
     "OWE-203": "R1",
     "DER-9125": "B-EXT",
-    "DER-9126": "B-EXT"
+    "DER-9126": "B-EXT",
+    "DER-9127": "B-EXT"
   }
 }

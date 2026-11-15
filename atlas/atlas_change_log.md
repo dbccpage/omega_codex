@@ -416,6 +416,14 @@ Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered
 
 Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.
 
+### 2026-11-14 · Effect acknowledgement crash replay
+
+Registered [DER-383](atlas_claim_ledger.md#der-383) after Anomalon repeated a local keyed effect whose outcome had not reached the journal before process termination. Three axiom-free Lean theorems and two Rust controls verify the scoped obstruction and the sufficiency of correct readback. The Atlas and ledger cover 591 DAG entries.
+
+### 2026-11-14 · Omega Engine evidence and resource contracts
+
+Registered [DER-373 through DER-382](atlas_claim_ledger.md#der-373) from the pinned Anomalon replay, resource, authority and regulation sources. The batch includes 12 Lean theorems with a source-bound axiom receipt and ten finite Rust controls with an execution receipt. The Atlas and ledger cover 590 DAG entries.
+
 ### 2026-11-14 — DER-9124 refreshed main integration
 
 [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.
@@ -428,6 +436,16 @@ R1 starts with the supplied free single orbit in [OWE-203](atlas_claim_ledger.md
 
 Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits, derivative product rule and necessary interior activation balance, with rational examples and counterexamples. The archived F2 source and previous evidence remain unchanged. Complete real-valued F2 import and LGGR deletion eligibility remain false. See the [slice report](../dag/derivations/09_information/f2_local_calculus.md).
 
-### 2026-11-14 — F2 remote correspondence and preservation
+## 2026-11-14 — F2 interval-domain registration
 
-[DER-9125 and DER-9126 correspondence](../dag/derivations/09_information/f2_reconciliation/README.md) is verified at merged main e544387c: both Lean receipts and five enabled Rust/Lean checks pass. The real-valued specialization and the original helper fixture/tolerance port remain open. Concurrent PR #167 is draft due to identifier collisions; both alternative branches and all published sources are preserved. This is not a complete F2 import or deletion clearance.
+[DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain
+theorems from PR #180 with a separate source-bound receipt and type census.
+The original proof and historical evidence are unchanged. The Atlas and ledger
+now cover 592 DAG nodes after integrating the ten Engine evidence nodes and the
+crash-window result. Real-host specialization remains open; no complete F2
+import or deletion eligibility is claimed. See the
+[registration report](../dag/derivations/09_information/f2_interval_registration/README.md).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.

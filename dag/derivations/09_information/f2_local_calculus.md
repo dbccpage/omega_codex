@@ -106,6 +106,18 @@ census (580 nodes, 10,048 theorems, 372 modules). Original proof, custody and
 validation receipts remain historical records; the new review supplements them.
 The real-valued specialization remains open. No next F2 slice is implemented.
 
-## LGGR correspondence refresh
+## Subsequent real-host audit
 
-[The source-to-remote reconciliation](f2_reconciliation/README.md) verifies the merged import at e544387c, replays both receipts and the enabled Rust/Lean suite, and records the remaining real-host and original-helper gaps. It also preserves the exact alternative branches from the concurrent PR #167 work without assigning their colliding IDs to current main. Complete import and LGGR deletion remain disabled.
+The separately authorized [real-host compatibility audit](f2_real_host_audit/README.md)
+now supplies scoped coordinate-equivalence proofs, a conditional adapter
+specification and host assessment. It identifies no compatible constructed real
+host under the current policy. The original proofs and receipts above remain
+unchanged, and `complete_f2_import` remains false.
+
+## LGGR correspondence at the original merge
+
+[The source-to-remote reconciliation](f2_reconciliation/README.md) records
+receipt verification and the enabled Rust/Lean replay at e544387c. It links
+the archived source to DER-9125 and DER-9126 and pins the alternative work
+that used the same identifiers. The real-host and original-helper gaps
+described there are dated to that replay.
