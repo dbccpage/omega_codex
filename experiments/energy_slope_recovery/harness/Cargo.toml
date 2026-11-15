@@ -1,0 +1,9 @@
+[package]
+name = "energy_slope_harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+omega_codex_kernels = { path = "../../../code/rust" }
+num-traits = "0.2"
+serde_json = "1.0"

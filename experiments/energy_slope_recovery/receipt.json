@@ -1,0 +1,1178 @@
+{
+  "baseline": {
+    "git_head_verified": "4f1dcb2473269e29b13a7fb70654f09c721e003d",
+    "isolated_worktree": "/tmp/omega_exp_4f1dcb24",
+    "revision": "4f1dcb2473269e29b13a7fb70654f09c721e003d",
+    "scratch_dir": "/tmp/omega_exp_scratch",
+    "vm_policy": "shared 32-vCPU 251-GiB VM; experiment capped at <= 8 vCPUs (taskset -c 0-7) and <= 32 GiB RAM; existing workspace, jobs, and branches left untouched"
+  },
+  "experiment": "omega_codex_energy_compression_momentum_slope_recovery",
+  "finite_execution_only_steps": [
+    "Every finite grid scaling run (N = 25 up through largest completed scaling grid), Moore refinement timing, RSS measurements, and per-state partition agreement between the compression route and full recomputation.",
+    "Exact rational-to-u64 readout interning via BTreeMap<Q, u64> for the tested finite grids.",
+    "Exhaustive pair-wise BFS check across all N*(N-1)/2 state pairs on small grids (25, 81, 121 states) and decide_same product-table equivalence checks.",
+    "Direct Moore::quotient_by and Moore::comparison_map calls on moderate grids where O(N^2) congruence checks remain inside the 30-minute time cap."
+  ],
+  "harness_supplied_assumptions": [
+    "Form of the Hamiltonian H(q, p) = p^2/(2m) + k*q^2/2 over ordered rationals with supplied positive mass m > 0 and stiffness k.",
+    "Interpretation of S = dH/dp = p/m as a momentum slope rather than an independently derived dynamical law.",
+    "Finite state grids: 1D 5-state fixture p in {-2,-1,0,1,2} at q=0, m=1, k=1; and 2D (q, p) grids for exhaustive small-grid and large-grid scaling tests.",
+    "Observers H and (H, S), identity update id, and bounded clamped momentum shift p -> min(p + delta, p_max) holding q fixed.",
+    "Scalar compression map (q, p) -> (k*q^2/2, p) as a supplied DER-600 Compression candidate (checked on every state and context transition in Rust)."
+  ],
+  "lean_check": {
+    "axioms_output": [],
+    "file": "/tmp/omega_exp_scratch/EnergySlopeExperiment.lean",
+    "zero_sorry": true
+  },
+  "replay_commands": {
+    "lean_build": "taskset -c 0-7 lake build PrimitiveDifference ZeroEquivalence WitnessedDifference.BehavioralQuotient OmegaCodex.Presentation WitnessedDifference.ActivationScore",
+    "lean_experiment": "LEAN_PATH=/tmp/omega_exp_scratch/olean:/tmp/omega_exp_4f1dcb24/.lake/build/lib/lean taskset -c 0-7 lean /tmp/omega_exp_scratch/EnergySlopeExperiment.lean",
+    "lean_minpoly": "LEAN_PATH=/tmp/omega_exp_scratch/olean:/tmp/omega_exp_4f1dcb24/.lake/build/lib/lean taskset -c 0-7 lean --root=. -o /tmp/omega_exp_scratch/olean/dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.olean dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+    "rust_build": "CARGO_BUILD_JOBS=8 taskset -c 0-7 cargo build --offline --release --manifest-path /tmp/omega_exp_scratch/harness/Cargo.toml --target-dir /tmp/omega_exp_target",
+    "rust_run": "taskset -c 0-7 /usr/bin/time -v prlimit --as=34359738368 /tmp/omega_exp_target/release/energy_slope_harness /tmp/omega_exp_scratch/receipt.json"
+  },
+  "stage1_fixture": {
+    "cpu_seconds": 0.0,
+    "der01_der05_static_obstruction": {
+      "factor_through_H_to_S_error": "not constant on a fibre: no factorisation",
+      "fiber_constant_H_to_S": false,
+      "push_s2_violates_irrefl": true,
+      "static_HS_class_count": 5,
+      "static_H_class_count": 3,
+      "unary_congruent_S_on_H_kernel": false,
+      "unary_factor_S_on_H_kernel_is_none": true
+    },
+    "identity_update_only": {
+      "HS_behavioral_classes": 5,
+      "HS_distinguishing_word_m1_p1": [],
+      "HS_stabilization_depth": 0,
+      "H_behavioral_classes": 3,
+      "H_distinguishing_word_m1_p1": null,
+      "H_stabilization_depth": 0,
+      "all_words_agree_len_le_8": true,
+      "bounded_eq_len_le_6": true,
+      "decide_same_m1_p1": true,
+      "quotient_by_energy_states": 3
+    },
+    "peak_rss_kib": 2960,
+    "polynomial_coeffs_ascending": [
+      "0/1",
+      "0/1",
+      "1/2"
+    ],
+    "shift_admitted": {
+      "H_behavioral_classes": 5,
+      "H_behavioral_equals_HS_every_state": true,
+      "H_stabilization_depth": 1,
+      "decide_same_m1_p1": false,
+      "shifted_H_m1": "0/1",
+      "shifted_H_p1": "2/1",
+      "shifted_p_m1": "0/1",
+      "shifted_p_p1": "2/1",
+      "shortest_separating_word_id_shift_indices": [
+        1
+      ],
+      "shortest_separating_word_id_shift_labels": [
+        "shift"
+      ],
+      "shortest_separating_word_shift_only_indices": [
+        0
+      ],
+      "shortest_separating_word_shift_only_labels": [
+        "shift"
+      ],
+      "shortest_word_length": 1,
+      "slope_factors_through_H_behavioral_quotient": true,
+      "static_energy_is_congruence_shift_only": false,
+      "static_energy_quotient_error": "not a readout-respecting transition congruence: refused"
+    },
+    "slope_coeffs_ascending": [
+      "0/1",
+      "1/1"
+    ],
+    "supplied_inputs": {
+      "H_formula": "p^2/(2m) + k*q^2/2",
+      "k": "1/1",
+      "m": "1/1",
+      "observers": [
+        "H",
+        "(H, S)"
+      ],
+      "p_grid": [
+        "-2/1",
+        "-1/1",
+        "0/1",
+        "1/1",
+        "2/1"
+      ],
+      "q": "0/1",
+      "shift_rule": "p -> min(p + 1, 2)"
+    },
+    "wall_seconds": 0.00015979,
+    "witness_pair": {
+      "H_equal": true,
+      "H_left": "1/2",
+      "H_right": "1/2",
+      "S_left": "-1/1",
+      "S_opposite": true,
+      "S_right": "1/1",
+      "p_left": "-1/1",
+      "p_right": "1/1"
+    }
+  },
+  "stage2_scaling_ladder": [
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 8385,
+      "compressed_moore_wall_seconds": 0.003088069,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 8385,
+        "observe_mismatches": 0,
+        "source_states": 16641,
+        "surjective": true
+      },
+      "cpu_seconds": 0.21999999999999886,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 63,
+        "y": 65
+      },
+      "full_moore_classes": 8385,
+      "full_moore_stabilization_depth": 1,
+      "full_moore_wall_seconds": 0.00594798,
+      "k": "5/3",
+      "label_swap_mutation_probe": null,
+      "m": "3/2",
+      "n_states": 16641,
+      "name": "scaling_int_r64_N16641",
+      "p_count": 129,
+      "peak_rss_kib": 8212,
+      "q_count": 129,
+      "quadratic_quotient_by_check": {
+        "comparison_map_len": 8385,
+        "quotient_states": 8385,
+        "static_energy_quotient_refused": true,
+        "wall_seconds": 0.207534237
+      },
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 8288,
+          "y": 8352
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 16512
+        },
+        {
+          "same_class": false,
+          "shortest_word": [],
+          "x": 16575,
+          "y": 8513
+        }
+      ],
+      "static_energy_classes": 3198,
+      "static_hs_classes": 8385,
+      "wall_seconds": 0.221160877
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 33153,
+      "compressed_moore_wall_seconds": 0.01333511,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 33153,
+        "observe_mismatches": 0,
+        "source_states": 66049,
+        "surjective": true
+      },
+      "cpu_seconds": 0.060000000000002274,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 127,
+        "y": 129
+      },
+      "full_moore_classes": 33153,
+      "full_moore_stabilization_depth": 1,
+      "full_moore_wall_seconds": 0.026572029,
+      "k": "5/3",
+      "label_swap_mutation_probe": null,
+      "m": "3/2",
+      "n_states": 66049,
+      "name": "scaling_int_r128_N66049",
+      "p_count": 257,
+      "peak_rss_kib": 18952,
+      "q_count": 257,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 32960,
+          "y": 33088
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 65792
+        },
+        {
+          "same_class": false,
+          "shortest_word": [],
+          "x": 65919,
+          "y": 33409
+        }
+      ],
+      "static_energy_classes": 11833,
+      "static_hs_classes": 33153,
+      "wall_seconds": 0.058581009
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 8385,
+      "compressed_moore_wall_seconds": 0.00485164,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 8385,
+        "observe_mismatches": 0,
+        "source_states": 16641,
+        "surjective": true
+      },
+      "cpu_seconds": 0.23000000000000043,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 63,
+        "y": 65
+      },
+      "full_moore_classes": 8385,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 0.00831516,
+      "k": "1/1",
+      "label_swap_mutation_probe": {
+        "first_mismatch_state": 1,
+        "same_class_count": true
+      },
+      "m": "1/1",
+      "n_states": 16641,
+      "name": "scaling_dyadic_L32_N16641",
+      "p_count": 129,
+      "peak_rss_kib": 18952,
+      "q_count": 129,
+      "quadratic_quotient_by_check": {
+        "comparison_map_len": 8385,
+        "quotient_states": 8385,
+        "static_energy_quotient_refused": true,
+        "wall_seconds": 0.208659277
+      },
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 8288,
+          "y": 8352
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 16512
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 16575,
+          "y": 8513
+        }
+      ],
+      "static_energy_classes": 1621,
+      "static_hs_classes": 8385,
+      "wall_seconds": 0.227235487
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 16471,
+      "compressed_moore_wall_seconds": 0.0099596,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 16471,
+        "observe_mismatches": 0,
+        "source_states": 32761,
+        "surjective": true
+      },
+      "cpu_seconds": 0.8200000000000003,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 89,
+        "y": 91
+      },
+      "full_moore_classes": 16471,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 0.01704618,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 32761,
+      "name": "scaling_dyadic_L45_N32761",
+      "p_count": 181,
+      "peak_rss_kib": 18952,
+      "q_count": 181,
+      "quadratic_quotient_by_check": {
+        "comparison_map_len": 16471,
+        "quotient_states": 16471,
+        "static_energy_quotient_refused": true,
+        "wall_seconds": 0.784364559
+      },
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 16335,
+          "y": 16425
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 32580
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 32669,
+          "y": 16651
+        }
+      ],
+      "static_energy_classes": 3062,
+      "static_hs_classes": 16471,
+      "wall_seconds": 0.820335809
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 33153,
+      "compressed_moore_wall_seconds": 0.02105886,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 33153,
+        "observe_mismatches": 0,
+        "source_states": 66049,
+        "surjective": true
+      },
+      "cpu_seconds": 0.08000000000000185,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 127,
+        "y": 129
+      },
+      "full_moore_classes": 33153,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 0.037137079,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 66049,
+      "name": "scaling_dyadic_L64_N66049",
+      "p_count": 257,
+      "peak_rss_kib": 19580,
+      "q_count": 257,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 32960,
+          "y": 33088
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 65792
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 65919,
+          "y": 33409
+        }
+      ],
+      "static_energy_classes": 5924,
+      "static_hs_classes": 33153,
+      "wall_seconds": 0.076783599
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 65341,
+      "compressed_moore_wall_seconds": 0.045886589,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 65341,
+        "observe_mismatches": 0,
+        "source_states": 130321,
+        "surjective": true
+      },
+      "cpu_seconds": 0.1700000000000017,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 179,
+        "y": 181
+      },
+      "full_moore_classes": 65341,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 0.085674579,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 130321,
+      "name": "scaling_dyadic_L90_N130321",
+      "p_count": 361,
+      "peak_rss_kib": 34216,
+      "q_count": 361,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 65070,
+          "y": 65250
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 129960
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 130139,
+          "y": 65701
+        }
+      ],
+      "static_energy_classes": 11292,
+      "static_hs_classes": 65341,
+      "wall_seconds": 0.171658217
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 131841,
+      "compressed_moore_wall_seconds": 0.118287459,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 131841,
+        "observe_mismatches": 0,
+        "source_states": 263169,
+        "surjective": true
+      },
+      "cpu_seconds": 0.3999999999999986,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 255,
+        "y": 257
+      },
+      "full_moore_classes": 131841,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 0.193242367,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 263169,
+      "name": "scaling_dyadic_L128_N263169",
+      "p_count": 513,
+      "peak_rss_kib": 66372,
+      "q_count": 513,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 131456,
+          "y": 131712
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 262656
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 262911,
+          "y": 132353
+        }
+      ],
+      "static_energy_classes": 22026,
+      "static_hs_classes": 131841,
+      "wall_seconds": 0.398600065
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 260281,
+      "compressed_moore_wall_seconds": 0.276107246,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 260281,
+        "observe_mismatches": 0,
+        "source_states": 519841,
+        "surjective": true
+      },
+      "cpu_seconds": 0.8999999999999986,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 359,
+        "y": 361
+      },
+      "full_moore_classes": 260281,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 0.447019934,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 519841,
+      "name": "scaling_dyadic_L180_N519841",
+      "p_count": 721,
+      "peak_rss_kib": 127616,
+      "q_count": 721,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 259740,
+          "y": 260100
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 519120
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 519479,
+          "y": 261001
+        }
+      ],
+      "static_energy_classes": 42203,
+      "static_hs_classes": 260281,
+      "wall_seconds": 0.898331587
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 525825,
+      "compressed_moore_wall_seconds": 0.71761069,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 525825,
+        "observe_mismatches": 0,
+        "source_states": 1050625,
+        "surjective": true
+      },
+      "cpu_seconds": 2.1999999999999957,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 511,
+        "y": 513
+      },
+      "full_moore_classes": 525825,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 1.138291993,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 1050625,
+      "name": "scaling_dyadic_L256_N1050625",
+      "p_count": 1025,
+      "peak_rss_kib": 254996,
+      "q_count": 1025,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 525056,
+          "y": 525568
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 1049600
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 1050111,
+          "y": 526849
+        }
+      ],
+      "static_energy_classes": 82799,
+      "static_hs_classes": 525825,
+      "wall_seconds": 2.210091509
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 1050525,
+      "compressed_moore_wall_seconds": 1.667993216,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 1050525,
+        "observe_mismatches": 0,
+        "source_states": 2099601,
+        "surjective": true
+      },
+      "cpu_seconds": 4.990000000000009,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 723,
+        "y": 725
+      },
+      "full_moore_classes": 1050525,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 2.578264083,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 2099601,
+      "name": "scaling_dyadic_L362_N2099601",
+      "p_count": 1449,
+      "peak_rss_kib": 506784,
+      "q_count": 1449,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 1049438,
+          "y": 1050162
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 2098152
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 2098875,
+          "y": 1051973
+        }
+      ],
+      "static_energy_classes": 161030,
+      "static_hs_classes": 1050525,
+      "wall_seconds": 5.000087799
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 2100225,
+      "compressed_moore_wall_seconds": 3.4910889,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 2100225,
+        "observe_mismatches": 0,
+        "source_states": 4198401,
+        "surjective": true
+      },
+      "cpu_seconds": 10.73999999999998,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 1023,
+        "y": 1025
+      },
+      "full_moore_classes": 2100225,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 5.65423917,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 4198401,
+      "name": "scaling_dyadic_L512_N4198401",
+      "p_count": 2049,
+      "peak_rss_kib": 1010568,
+      "q_count": 2049,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 2098688,
+          "y": 2099712
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 4196352
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 4197375,
+          "y": 2102273
+        }
+      ],
+      "static_energy_classes": 313847,
+      "static_hs_classes": 2100225,
+      "wall_seconds": 10.753472977
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 4197753,
+      "compressed_moore_wall_seconds": 7.456860424,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 4197753,
+        "observe_mismatches": 0,
+        "source_states": 8392609,
+        "surjective": true
+      },
+      "cpu_seconds": 23.50999999999999,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 1447,
+        "y": 1449
+      },
+      "full_moore_classes": 4197753,
+      "full_moore_stabilization_depth": 2,
+      "full_moore_wall_seconds": 12.70756647,
+      "k": "1/1",
+      "label_swap_mutation_probe": null,
+      "m": "1/1",
+      "n_states": 8392609,
+      "name": "scaling_dyadic_L724_N8392609",
+      "p_count": 2897,
+      "peak_rss_kib": 2017116,
+      "q_count": 2897,
+      "quadratic_quotient_by_check": null,
+      "shift_delta_q": "1/1",
+      "slope_factors_through_behavioral": true,
+      "spot_distinguishing_words": [
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 4195580,
+          "y": 4197028
+        },
+        {
+          "same_class": true,
+          "shortest_word": null,
+          "x": 0,
+          "y": 8389712
+        },
+        {
+          "same_class": false,
+          "shortest_word": [
+            1
+          ],
+          "x": 8391159,
+          "y": 4200649
+        }
+      ],
+      "static_energy_classes": 612469,
+      "static_hs_classes": 4197753,
+      "wall_seconds": 23.530962716
+    }
+  ],
+  "stage2_small_grids_exhaustive_pairs": [
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 15,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 15,
+        "observe_mismatches": 0,
+        "source_states": 25,
+        "surjective": true
+      },
+      "cpu_seconds": 0.02,
+      "equivalent_pairs": 10,
+      "exhaustive_pairs_checked": 300,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 1,
+        "y": 3
+      },
+      "full_moore_classes": 15,
+      "full_moore_stabilization_depth": 1,
+      "k": "1/1",
+      "m": "1/1",
+      "max_distinguishing_word_length": 1,
+      "n_states": 25,
+      "name": "small_int_5x5_m1_k1",
+      "p_count": 5,
+      "peak_rss_kib": 3008,
+      "q_count": 5,
+      "separated_pairs": 290,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 6,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 15,
+      "wall_seconds": 0.02021933
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 45,
+      "compressed_stabilization_depth": 2,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 45,
+        "observe_mismatches": 0,
+        "source_states": 81,
+        "surjective": true
+      },
+      "cpu_seconds": 5.510000000000001,
+      "equivalent_pairs": 36,
+      "exhaustive_pairs_checked": 3240,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 3,
+        "y": 5
+      },
+      "full_moore_classes": 45,
+      "full_moore_stabilization_depth": 2,
+      "k": "1/1",
+      "m": "1/1",
+      "max_distinguishing_word_length": 2,
+      "n_states": 81,
+      "name": "small_dyadic_9x9_m1_k1",
+      "p_count": 9,
+      "peak_rss_kib": 3040,
+      "q_count": 9,
+      "separated_pairs": 3204,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 15,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 45,
+      "wall_seconds": 5.516606272
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 66,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 66,
+        "observe_mismatches": 0,
+        "source_states": 121,
+        "surjective": true
+      },
+      "cpu_seconds": 7.96,
+      "equivalent_pairs": 55,
+      "exhaustive_pairs_checked": 7260,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 4,
+        "y": 6
+      },
+      "full_moore_classes": 66,
+      "full_moore_stabilization_depth": 1,
+      "k": "1/1",
+      "m": "1/1",
+      "max_distinguishing_word_length": 1,
+      "n_states": 121,
+      "name": "small_int_11x11_m1_k1",
+      "p_count": 11,
+      "peak_rss_kib": 3072,
+      "q_count": 11,
+      "separated_pairs": 7205,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 20,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 66,
+      "wall_seconds": 7.953179737
+    },
+    {
+      "all_state_assignments_match": true,
+      "behavioral_partition_equals_hs_static": true,
+      "compressed_classes": 45,
+      "compressed_stabilization_depth": 1,
+      "compression_axioms": {
+        "act_mismatches": 0,
+        "compressed_states": 45,
+        "observe_mismatches": 0,
+        "source_states": 81,
+        "surjective": true
+      },
+      "cpu_seconds": 5.659999999999998,
+      "equivalent_pairs": 36,
+      "exhaustive_pairs_checked": 3240,
+      "first_partition_mismatch_state": null,
+      "first_static_congruence_counterexample": {
+        "context": 1,
+        "x": 3,
+        "y": 5
+      },
+      "full_moore_classes": 45,
+      "full_moore_stabilization_depth": 1,
+      "k": "5/3",
+      "m": "3/2",
+      "max_distinguishing_word_length": 1,
+      "n_states": 81,
+      "name": "small_int_9x9_asym_m3_2_k5_3",
+      "p_count": 9,
+      "peak_rss_kib": 3072,
+      "q_count": 9,
+      "separated_pairs": 3204,
+      "shift_delta_q": "1/1",
+      "slope_recovers_via_factor_through": true,
+      "static_energy_classes": 25,
+      "static_energy_is_congruence": false,
+      "static_hs_classes": 45,
+      "wall_seconds": 5.65956833
+    }
+  ],
+  "totals": {
+    "rust_peak_rss_kib": 2017116,
+    "rust_peak_rss_mib": 1969.83984375,
+    "rust_total_cpu_seconds": 295.1,
+    "rust_total_wall_seconds": 295.121829016,
+    "scaling_cases_completed": 12,
+    "small_grid_cases": 4
+  },
+  "traceability": [
+    {
+      "atlas_heading": "## DER-01 · Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "N03-N09-PRIMITIVE-DIFFERENCE",
+      "derivation_path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+      "lean_declarations_used": [
+        "OmegaCodex.PrimitiveDifference.S2",
+        "OmegaCodex.PrimitiveDifference.Irrefl",
+        "OmegaCodex.PrimitiveDifference.Push",
+        "OmegaCodex.PrimitiveDifference.identified_witness_violates_irrefl",
+        "OmegaCodexExperiment.fixture_two_slot_energy_collapse"
+      ],
+      "lean_file": "lean4/PrimitiveDifference.lean",
+      "node": "DER-01",
+      "note": "DER-01 in dag/derivation_dag.json binds code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs; spine/distinction.rs is in the same DER-01..05 rung-2 module.",
+      "rust_module_and_functions_used": [
+        "code/rust/src/spine/distinction.rs::Rel::from_fn",
+        "code/rust/src/spine/distinction.rs::Rel::is_irreflexive",
+        "code/rust/src/spine/distinction.rs::push_rel"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-05 · Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT",
+      "derivation_path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
+      "lean_declarations_used": [
+        "OmegaCodex.ZeroEquivalence.Kernel",
+        "OmegaCodex.ZeroEquivalence.zeroSetoid",
+        "OmegaCodex.ZeroEquivalence.UnaryDescends",
+        "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness",
+        "OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction",
+        "OmegaCodexExperiment.fixture_slope_not_recoverable_from_energy_quotient",
+        "OmegaCodexExperiment.fixture_pair_obstruction_H_vs_HS"
+      ],
+      "lean_file": "lean4/ZeroEquivalence.lean",
+      "node": "DER-05",
+      "rust_module_and_functions_used": [
+        "code/rust/src/spine/distinction.rs::{FinKernel, unary_congruent, unary_factor}",
+        "code/rust/src/presentation/observers/finite.rs::{canonical, fiber_constant, same_kernel, factor_through}"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-9133 · LGGR F2: local minima and Horner derivatives",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "LGGR-F2-MINIMUM-POLYNOMIAL",
+      "derivation_path": "dag/derivations/09_information/f2_minimum_polynomial/README.md",
+      "lean_declarations_used": [
+        "F2MinimumPolynomial.polynomial",
+        "F2MinimumPolynomial.polynomialDerivative",
+        "F2MinimumPolynomial.polynomial_derivative",
+        "OmegaCodexExperiment.fixture_polynomial_slope",
+        "OmegaCodexExperiment.fixture_values_at_q0_m1_k1"
+      ],
+      "lean_file": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+      "node": "DER-9133",
+      "rust_module_and_functions_used": [
+        "code/rust/src/spine/information/ordered_field_calculus.rs::{Q, rational, Polynomial::value, Polynomial::derivative}"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-39 · Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS",
+      "derivation_path": "dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md",
+      "lean_declarations_used": [
+        "WitnessedDifference.BehavioralQuotient.run",
+        "WitnessedDifference.BehavioralQuotient.BehavioralEq",
+        "OmegaCodexExperiment.fixture_identity_never_separates"
+      ],
+      "lean_file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "node": "DER-39",
+      "rust_module_and_functions_used": [
+        "code/rust/src/presentation/observers/behavioral.rs::Moore::{new, observe, step, behavioral_partition, distinguishing_word, bounded_eq_by_words, is_readout_congruence, quotient_by, behavioral_quotient, comparison_map}"
+      ]
+    },
+    {
+      "atlas_heading": "## DER-600 · One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
+      "atlas_path": "atlas/atlas_claim_ledger.md",
+      "dag_code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+      "derivation_path": "dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md",
+      "lean_declarations_used": [
+        "OmegaCodex.Presentation.Presentation",
+        "OmegaCodex.Presentation.Pointed",
+        "OmegaCodex.Presentation.emit",
+        "OmegaCodex.Presentation.Same",
+        "OmegaCodex.Presentation.Compression",
+        "OmegaCodex.Presentation.Compression.preserves_same",
+        "OmegaCodex.Presentation.same_iff_behavioralEq",
+        "OmegaCodexExperiment.fixture_one_shift_separates_shortest",
+        "OmegaCodexExperiment.compression_pullback_behavioralEq_iff"
+      ],
+      "lean_file": "lean4/OmegaCodex/Presentation.lean",
+      "node": "DER-600",
+      "note": "In dag/derivation_dag.json at 4f1dcb24, DER-600.artifacts.doc_refs lists docs/codex_spine.md while dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md is also present; BehavioralQuotient/behavioral.rs is linked as a rust_adapter.",
+      "rust_module_and_functions_used": [
+        "code/rust/src/presentation/sameness.rs::{FinPres::new, decide_same, brute_force_distinguish, all_words_agree, rounds, lookup_budget}"
+      ]
+    }
+  ],
+  "verdict": {
+    "der600_compression_matches_full_moore_all_tested_grids": true,
+    "first_counterexample_or_mismatch": null,
+    "identity_only_separates_signed_momentum": false,
+    "last_completed_grid": {
+      "L": 724,
+      "compressed_states": 4197753,
+      "full_moore_classes": 4197753,
+      "n_states": 8392609,
+      "name": "scaling_dyadic_L724_N8392609",
+      "stabilization_depth": 2,
+      "wall_seconds": 23.530962716
+    },
+    "missing_required_link": null,
+    "resource_limit_hit": {
+      "elapsed_seconds_at_stop": 295.121698866,
+      "reason": "wall_budget_guard",
+      "stopped_before_L": 1024,
+      "stopped_before_N": 16785409,
+      "vm_hwm_kib_at_stop": 2017116
+    },
+    "shift_admitted_separates_by_energy": true,
+    "shortest_separating_word_for_p_m1_vs_p_p1": [
+      "shift"
+    ],
+    "static_energy_recovers_slope": false
+  }
+}

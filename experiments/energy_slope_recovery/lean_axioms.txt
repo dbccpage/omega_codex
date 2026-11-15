@@ -1,0 +1,8 @@
+'OmegaCodexExperiment.fixture_polynomial_slope' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.fixture_values_at_q0_m1_k1' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.fixture_two_slot_energy_collapse' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.fixture_slope_not_recoverable_from_energy_quotient' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.fixture_pair_obstruction_H_vs_HS' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.fixture_identity_never_separates' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.fixture_one_shift_separates_shortest' depends on axioms: [propext, Quot.sound]
+'OmegaCodexExperiment.compression_pullback_behavioralEq_iff' depends on axioms: [propext, Quot.sound]
