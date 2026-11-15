@@ -1,0 +1,2404 @@
+{
+  "schema": "omega_codex.architecture_review.genesis_binder_context.v1",
+  "task": "T1/T2",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "review_inputs": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/receipt.json",
+      "sha256": "c5b8d7392ddf124474e7fcb236ccf845c7d93f8aee973ad3fad05ce0950b0d31"
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/index.json.gz",
+      "sha256": "16bccf89d34ae75568dfb0be712a8882f03f58bdf52aa4f0a77ec1077d53474a",
+      "uncompressed_sha256": "c3694ae4473591cff66b0804d2eff4a6bd2e8eba81729db46838852d5c9a2266"
+    }
+  ],
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "publication_base": "cf7518990996e22d556997f8f269307085471e4f",
+  "results": {
+    "candidate_groups_reviewed": 28,
+    "declared_statement_coordinates": 73,
+    "source_statement_checks": 61,
+    "mirror_coordinates": 12,
+    "lean_module_builds": 40,
+    "bridge_axiom_queries": 12,
+    "rust_harness_tests": 9,
+    "rust_negative_compilation_checks": 78,
+    "previously_selected_candidate_groups": 5,
+    "other_groups_without_selected_replay": 53
+  },
+  "commands": [
+    {
+      "command": "lean +leanprover/lean4:v4.33.0 -o <module>.olean <module>.lean",
+      "tool": "Lean 4.33.0 (d8b18978322de05a8f3dba51ef03cf5461676c17)",
+      "exit": 0,
+      "scope": "Export exact sources to a scratch import root and build the ordered closure under its LEAN_PATH."
+    },
+    {
+      "command": "lean +leanprover/lean4:v4.33.0 Statements.lean; lean +leanprover/lean4:v4.33.0 Probe.lean",
+      "tool": "Lean 4.33.0",
+      "exit": 0,
+      "scope": "Print the selected declarations and their axioms, then check the explicit footprint, family and interpreter correspondence probes."
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_interpreter_verdict_mutations -- --test-threads=1",
+      "tool": "cargo 1.99.0 / rustc 1.99.0",
+      "exit": 0,
+      "scope": "Open the scratch Codex sources and compiled dependency tree through OMEGA_CODEX_ROOT with OMEGA_TEST_LEAN_MUTATIONS=1."
+    },
+    {
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_family_closure_naturality_mutations --test test_footprint_commutation_mutations -- --test-threads=1",
+      "tool": "cargo 1.99.0 / rustc 1.99.0",
+      "exit": 0,
+      "scope": "Use the same gated scratch configuration for the two remaining pinned mutation tables."
+    }
+  ],
+  "groups": [
+    {
+      "family": "footprint",
+      "digest": "1c108af5951cbea51e3320cf2f7aae7d812b019184939a07bada9c2654658304",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FootprintCommutation.lean",
+          "aliases": 1,
+          "blob": "9f5a51cac22768f8e505894580da254d63cffcd7",
+          "name": "interferes_symm",
+          "line": 205,
+          "end_line": 205,
+          "rawKey": "69176aa20fa508495d8f6e80d39620adf872837f5215760d010204c5a6bb513d",
+          "header": "( a b : Footprint ) : interferes a b = interferes b a",
+          "family": "footprint",
+          "normal_digest": "1c108af5951cbea51e3320cf2f7aae7d812b019184939a07bada9c2654658304",
+          "sha256": "09a8d946e247bf18c75f0d179802e7c5a42acd18fea35f15c312561014b062dd",
+          "lean_name": "WitnessedDifference.FootprintCommutation.interferes_symm",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/concurrency/lean/Footprint.lean",
+          "aliases": 1,
+          "blob": "34e6731c651e10e2d31d876021d6be3e13741bfa",
+          "name": "interferes_symm",
+          "line": 68,
+          "end_line": 69,
+          "rawKey": "86303f82f433182a053e508b14020bd13f8c53dd377f1310f2bacc456bea5f0d",
+          "header": "( f1 f2 : Footprint ) : interferes f1 f2 = interferes f2 f1",
+          "family": "footprint",
+          "normal_digest": "1c108af5951cbea51e3320cf2f7aae7d812b019184939a07bada9c2654658304",
+          "sha256": "5616a963a0c6ab57a6bb664bd2573f476dd33565716da01f3b7aa6bde10cf1fa",
+          "lean_name": "Concurrency.interferes_symm",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "footprint",
+      "digest": "ad3879ca26b1da8c1f8e9888f3253683e14c5460ca254690c9734a68fdf21ba6",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FootprintCommutation.lean",
+          "aliases": 1,
+          "blob": "9f5a51cac22768f8e505894580da254d63cffcd7",
+          "name": "isDisjoint_symm",
+          "line": 209,
+          "end_line": 209,
+          "rawKey": "fdd2b56f09032e4eb4ffe9a22093f5676b9daa408c5596608d52cdc183ccb657",
+          "header": "( a b : Footprint ) : isDisjoint a b = isDisjoint b a",
+          "family": "footprint",
+          "normal_digest": "ad3879ca26b1da8c1f8e9888f3253683e14c5460ca254690c9734a68fdf21ba6",
+          "sha256": "09a8d946e247bf18c75f0d179802e7c5a42acd18fea35f15c312561014b062dd",
+          "lean_name": "WitnessedDifference.FootprintCommutation.isDisjoint_symm",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/concurrency/lean/Footprint.lean",
+          "aliases": 1,
+          "blob": "34e6731c651e10e2d31d876021d6be3e13741bfa",
+          "name": "isDisjoint_symm",
+          "line": 76,
+          "end_line": 77,
+          "rawKey": "d521cc827fc87d2c4d787bf62c125b1138d0722590337c8895edc1dd1a8afbbb",
+          "header": "( f1 f2 : Footprint ) : isDisjoint f1 f2 = isDisjoint f2 f1",
+          "family": "footprint",
+          "normal_digest": "ad3879ca26b1da8c1f8e9888f3253683e14c5460ca254690c9734a68fdf21ba6",
+          "sha256": "5616a963a0c6ab57a6bb664bd2573f476dd33565716da01f3b7aa6bde10cf1fa",
+          "lean_name": "Concurrency.isDisjoint_symm",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "04006ffb0bdee398d57c4c696b63dc392a0d02b6476acc3fc033085260e23744",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "negIso_fixed_point_free",
+          "line": 309,
+          "end_line": 310,
+          "rawKey": "89a0ee92201bd6dc80527ecabac0d0d603422311e158b5074d8b10a85973602e",
+          "header": "( p : NonZeroPair boolEqObs ) : negIso . mapPair p ≠ p",
+          "family": "family",
+          "normal_digest": "04006ffb0bdee398d57c4c696b63dc392a0d02b6476acc3fc033085260e23744",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+        },
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "negIso_moves",
+          "line": 431,
+          "end_line": 431,
+          "rawKey": "c2267cb061f0c99dbca5db62de9a360c1fefaf5ee84404bb7ef2a2b92e623536",
+          "header": "( u : NonZeroPair boolEqObs ) : negIso . mapPair u ≠ u",
+          "family": "family",
+          "normal_digest": "04006ffb0bdee398d57c4c696b63dc392a0d02b6476acc3fc033085260e23744",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.negIso_moves",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "negIso_fixed_point_free",
+          "line": 309,
+          "end_line": 310,
+          "rawKey": "89a0ee92201bd6dc80527ecabac0d0d603422311e158b5074d8b10a85973602e",
+          "header": "( p : NonZeroPair boolEqObs ) : negIso . mapPair p ≠ p",
+          "family": "family",
+          "normal_digest": "04006ffb0bdee398d57c4c696b63dc392a0d02b6476acc3fc033085260e23744",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+          "lean_name": "PresentationNaturality.negIso_fixed_point_free",
+          "axioms": []
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+          "name": "negIso_fixed_point_free",
+          "line": 318,
+          "end_line": 319,
+          "rawKey": "89a0ee92201bd6dc80527ecabac0d0d603422311e158b5074d8b10a85973602e",
+          "header": "( p : NonZeroPair boolEqObs ) : negIso . mapPair p ≠ p",
+          "family": "family",
+          "normal_digest": "04006ffb0bdee398d57c4c696b63dc392a0d02b6476acc3fc033085260e23744",
+          "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "29d296ccbece9d3e14ab5015b438bcb3ce70a8fce1336e30bef95c78394cc6ef",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_symm_left",
+          "line": 474,
+          "end_line": 476,
+          "rawKey": "260ed4fb4b68b67a6399c05f0a8467cc351a6e2094a05554a5ea04fcf496a16d",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( p : NonZeroPair O ) : F . symm . mapPair ( F . mapPair p ) = p",
+          "family": "family",
+          "normal_digest": "29d296ccbece9d3e14ab5015b438bcb3ce70a8fce1336e30bef95c78394cc6ef",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+        },
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_symm_left",
+          "line": 165,
+          "end_line": 167,
+          "rawKey": "2ef8dd7281bcff89e0ebee0eda09cf776111f15652673abd50be0897265f2a2a",
+          "header": "{ P : DiffObs X R } { Q : DiffObs X' R' } ( K : PresIso P Q ) ( u : NonZeroPair P ) : K . symm . mapPair ( K . mapPair u ) = u",
+          "family": "family",
+          "normal_digest": "29d296ccbece9d3e14ab5015b438bcb3ce70a8fce1336e30bef95c78394cc6ef",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_symm_left",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_symm_left",
+          "line": 474,
+          "end_line": 476,
+          "rawKey": "260ed4fb4b68b67a6399c05f0a8467cc351a6e2094a05554a5ea04fcf496a16d",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( p : NonZeroPair O ) : F . symm . mapPair ( F . mapPair p ) = p",
+          "family": "family",
+          "normal_digest": "29d296ccbece9d3e14ab5015b438bcb3ce70a8fce1336e30bef95c78394cc6ef",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+          "lean_name": "PresentationNaturality.mapPair_symm_left",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+          "aliases": 1,
+          "blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd",
+          "name": "mapPair_symm_left",
+          "line": 208,
+          "end_line": 210,
+          "rawKey": "260ed4fb4b68b67a6399c05f0a8467cc351a6e2094a05554a5ea04fcf496a16d",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( p : NonZeroPair O ) : F . symm . mapPair ( F . mapPair p ) = p",
+          "family": "family",
+          "normal_digest": "29d296ccbece9d3e14ab5015b438bcb3ce70a8fce1336e30bef95c78394cc6ef",
+          "sha256": "92b3b3eebb85b1a18f59dfa6b30ac791762638f3b1ac4932c99d969112c85cc2",
+          "lean_name": "ClosedFamily.mapPair_symm_left",
+          "axioms": []
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+          "name": "mapPair_symm_left",
+          "line": 483,
+          "end_line": 485,
+          "rawKey": "260ed4fb4b68b67a6399c05f0a8467cc351a6e2094a05554a5ea04fcf496a16d",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( p : NonZeroPair O ) : F . symm . mapPair ( F . mapPair p ) = p",
+          "family": "family",
+          "normal_digest": "29d296ccbece9d3e14ab5015b438bcb3ce70a8fce1336e30bef95c78394cc6ef",
+          "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "2d2d8dbb79ae8e7aa27148bb887202945930132579fb2f3406ce23c3bf1423ff",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_oneInv",
+          "line": 308,
+          "end_line": 309,
+          "rawKey": "fdf90c2ec28b3dcbfee9efc1e4fe8974678da64890ecd4acf75a330e699cc4ee",
+          "header": "( E : Family X R ) ( e : E . Arr ) ( k : NonZeroPair ( E . obs ( E . tgt e ) ) ) : ( pathIso E ( Path . oneInv e ) ) . mapPair k = ( E . iso e ) . symm . mapPair k",
+          "family": "family",
+          "normal_digest": "2d2d8dbb79ae8e7aa27148bb887202945930132579fb2f3406ce23c3bf1423ff",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_oneInv",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "mapPair_oneInv",
+          "line": 158,
+          "end_line": 160,
+          "rawKey": "477c659986a97ebc589bcf23407c44cbddb2395f55d7bb98d8513bcf1264c8cf",
+          "header": "( D : Family X R ) ( f : D . Arr ) ( y : NonZeroPair ( D . obs ( D . tgt f ) ) ) : ( pathIso D ( Path . oneInv f ) ) . mapPair y = ( D . iso f ) . symm . mapPair y",
+          "family": "family",
+          "normal_digest": "2d2d8dbb79ae8e7aa27148bb887202945930132579fb2f3406ce23c3bf1423ff",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.mapPair_oneInv",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "409da1151a07bdedd14246e406f80ac0bb79f3f64c15dc8382b6eabaa136fcae",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "sec_closure_eq",
+          "line": 265,
+          "end_line": 265,
+          "rawKey": "f1609d55f94ff105da1baaea49cd4796c499b97814ba4c5017e76b7aeaca12f1",
+          "header": "( E : Family X R ) : Sec ( closure E ) = Sec E",
+          "family": "family",
+          "normal_digest": "409da1151a07bdedd14246e406f80ac0bb79f3f64c15dc8382b6eabaa136fcae",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.sec_closure_eq",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "sec_closure_eq",
+          "line": 104,
+          "end_line": 104,
+          "rawKey": "7d9c8c8e97fc03634432320625900ad8ea925cdf83a2eb49ce28ad382130a549",
+          "header": "( D : Family X R ) : Sec ( closure D ) = Sec D",
+          "family": "family",
+          "normal_digest": "409da1151a07bdedd14246e406f80ac0bb79f3f64c15dc8382b6eabaa136fcae",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.sec_closure_eq",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "8689752868fc9a45d7dab7aa8a911159f69fe239251b6add7a09004554495f0f",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "natural_iff_natural_closure",
+          "line": 385,
+          "end_line": 386,
+          "rawKey": "6c75e9c0282bb8286f51b33b176e098a13188faee15fe0f75591410c6facc007",
+          "header": "( E : Family X R ) ( σ : Sec E ) : IsNatural E σ ↔ IsNatural ( closure E ) σ",
+          "family": "family",
+          "normal_digest": "8689752868fc9a45d7dab7aa8a911159f69fe239251b6add7a09004554495f0f",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.natural_iff_natural_closure",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "natural_iff_natural_closure",
+          "line": 235,
+          "end_line": 236,
+          "rawKey": "0e55e16d8e85fc7d262f3a2cdf2c2ea409c6d6a8a247319d99da77db0ff87c53",
+          "header": "( D : Family X R ) ( s : Sec D ) : IsNatural D s ↔ IsNatural ( closure D ) s",
+          "family": "family",
+          "normal_digest": "8689752868fc9a45d7dab7aa8a911159f69fe239251b6add7a09004554495f0f",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.natural_iff_natural_closure",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "916b06c086c589b65fd265bacd123d154ac26ddd0412c910fcbc3ab93e896510",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "natural_closure_closure",
+          "line": 397,
+          "end_line": 398,
+          "rawKey": "8c5255163d89af5386c953ebf4fe4f224c8ac2785ebd8a4ef0402d09cc3cbd60",
+          "header": "( E : Family X R ) ( σ : Sec E ) : IsNatural ( closure E ) σ ↔ IsNatural ( closure ( closure E ) ) σ",
+          "family": "family",
+          "normal_digest": "916b06c086c589b65fd265bacd123d154ac26ddd0412c910fcbc3ab93e896510",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.natural_closure_closure",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "natural_closure_closure",
+          "line": 255,
+          "end_line": 256,
+          "rawKey": "0f673502cd810cb1f1165639509b6403d3d5214f2a3e3e215e04bcf1ff35d8be",
+          "header": "( D : Family X R ) ( s : Sec D ) : IsNatural ( closure D ) s ↔ IsNatural ( closure ( closure D ) ) s",
+          "family": "family",
+          "normal_digest": "916b06c086c589b65fd265bacd123d154ac26ddd0412c910fcbc3ab93e896510",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.natural_closure_closure",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "a5f05500ffe6a500037d0cb6644ba14bc22791a440b0ce78cc07bd9aa531623c",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_refl",
+          "line": 462,
+          "end_line": 463,
+          "rawKey": "f9d59d6d486d47e10c57478b329e8247fdad12665684ccd3ff7e728800a6aaca",
+          "header": "( O : DiffObs X R ) ( p : NonZeroPair O ) : ( PresIso . refl O ) . mapPair p = p",
+          "family": "family",
+          "normal_digest": "a5f05500ffe6a500037d0cb6644ba14bc22791a440b0ce78cc07bd9aa531623c",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+        },
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_refl",
+          "line": 154,
+          "end_line": 155,
+          "rawKey": "a4aa4226e2e55d8646716bbe010c624aca7774cb7ffabaef5f31560797561be4",
+          "header": "( P : DiffObs X R ) ( u : NonZeroPair P ) : ( PresIso . refl P ) . mapPair u = u",
+          "family": "family",
+          "normal_digest": "a5f05500ffe6a500037d0cb6644ba14bc22791a440b0ce78cc07bd9aa531623c",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_refl",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_refl",
+          "line": 462,
+          "end_line": 463,
+          "rawKey": "f9d59d6d486d47e10c57478b329e8247fdad12665684ccd3ff7e728800a6aaca",
+          "header": "( O : DiffObs X R ) ( p : NonZeroPair O ) : ( PresIso . refl O ) . mapPair p = p",
+          "family": "family",
+          "normal_digest": "a5f05500ffe6a500037d0cb6644ba14bc22791a440b0ce78cc07bd9aa531623c",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+          "lean_name": "PresentationNaturality.mapPair_refl",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+          "aliases": 1,
+          "blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd",
+          "name": "mapPair_refl",
+          "line": 196,
+          "end_line": 197,
+          "rawKey": "f9d59d6d486d47e10c57478b329e8247fdad12665684ccd3ff7e728800a6aaca",
+          "header": "( O : DiffObs X R ) ( p : NonZeroPair O ) : ( PresIso . refl O ) . mapPair p = p",
+          "family": "family",
+          "normal_digest": "a5f05500ffe6a500037d0cb6644ba14bc22791a440b0ce78cc07bd9aa531623c",
+          "sha256": "92b3b3eebb85b1a18f59dfa6b30ac791762638f3b1ac4932c99d969112c85cc2",
+          "lean_name": "ClosedFamily.mapPair_refl",
+          "axioms": []
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+          "name": "mapPair_refl",
+          "line": 471,
+          "end_line": 472,
+          "rawKey": "f9d59d6d486d47e10c57478b329e8247fdad12665684ccd3ff7e728800a6aaca",
+          "header": "( O : DiffObs X R ) ( p : NonZeroPair O ) : ( PresIso . refl O ) . mapPair p = p",
+          "family": "family",
+          "normal_digest": "a5f05500ffe6a500037d0cb6644ba14bc22791a440b0ce78cc07bd9aa531623c",
+          "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "ae68dcff31a256db101c58549448172876657c033cd79bfe4bcd66680211ba91",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_one",
+          "line": 302,
+          "end_line": 303,
+          "rawKey": "1b53532e8a12683ac8115eec2760d8298aa52bf00900ed9e534ede3e2cf831ba",
+          "header": "( E : Family X R ) ( e : E . Arr ) ( t : NonZeroPair ( E . obs ( E . src e ) ) ) : ( pathIso E ( Path . one e ) ) . mapPair t = ( E . iso e ) . mapPair t",
+          "family": "family",
+          "normal_digest": "ae68dcff31a256db101c58549448172876657c033cd79bfe4bcd66680211ba91",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_one",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "mapPair_one",
+          "line": 152,
+          "end_line": 154,
+          "rawKey": "01ce94ded3153d8cafdf3bc170b81faedb20028b621da2b6d187f89653a151a0",
+          "header": "( D : Family X R ) ( f : D . Arr ) ( x : NonZeroPair ( D . obs ( D . src f ) ) ) : ( pathIso D ( Path . one f ) ) . mapPair x = ( D . iso f ) . mapPair x",
+          "family": "family",
+          "normal_digest": "ae68dcff31a256db101c58549448172876657c033cd79bfe4bcd66680211ba91",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.mapPair_one",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "bc6bebe5c31d51efab188d16c3db2be49bdfb21bb328f4346c5b5cc71dc2f9b1",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_nil",
+          "line": 281,
+          "end_line": 282,
+          "rawKey": "883fe77cacd222ff0ff73f0f85c9e5b856123612fb7f255b65f2a908ba54398f",
+          "header": "( E : Family X R ) ( i : E . Obj ) ( t : NonZeroPair ( E . obs i ) ) : ( pathIso E ( Path . nil i ) ) . mapPair t = t",
+          "family": "family",
+          "normal_digest": "bc6bebe5c31d51efab188d16c3db2be49bdfb21bb328f4346c5b5cc71dc2f9b1",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_nil",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "mapPair_nil",
+          "line": 127,
+          "end_line": 128,
+          "rawKey": "c0fb45eeb1181d1b27b1348c5af8cabce925a4ef969764ad5263b3d3753e8ec6",
+          "header": "( D : Family X R ) ( a : D . Obj ) ( x : NonZeroPair ( D . obs a ) ) : ( pathIso D ( Path . nil a ) ) . mapPair x = x",
+          "family": "family",
+          "normal_digest": "bc6bebe5c31d51efab188d16c3db2be49bdfb21bb328f4346c5b5cc71dc2f9b1",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.mapPair_nil",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "cf3011708f23725a47bb1f45cd3648a64ef1108457c1d142a364cc1f872f4c0a",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_trans",
+          "line": 467,
+          "end_line": 470,
+          "rawKey": "f23d21b70422b7b8d541131f0c55f3a847175151e380b96e0be2aee3952d6422",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } { O'' : DiffObs X'' R'' } ( F : PresIso O O' ) ( G : PresIso O' O'' ) ( p : NonZeroPair O ) : ( F . trans G ) . mapPair p = G . mapPair ( F . mapPair p )",
+          "family": "family",
+          "normal_digest": "cf3011708f23725a47bb1f45cd3648a64ef1108457c1d142a364cc1f872f4c0a",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+        },
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_trans",
+          "line": 159,
+          "end_line": 161,
+          "rawKey": "26fa932088a3fdf71c03b934b36afbeef0a1930e5a52080da86c8383dae04afd",
+          "header": "{ P : DiffObs X R } { Q : DiffObs X' R' } { W : DiffObs X'' R'' } ( K : PresIso P Q ) ( L : PresIso Q W ) ( u : NonZeroPair P ) : ( K . trans L ) . mapPair u = L . mapPair ( K . mapPair u )",
+          "family": "family",
+          "normal_digest": "cf3011708f23725a47bb1f45cd3648a64ef1108457c1d142a364cc1f872f4c0a",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_trans",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_trans",
+          "line": 467,
+          "end_line": 470,
+          "rawKey": "f23d21b70422b7b8d541131f0c55f3a847175151e380b96e0be2aee3952d6422",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } { O'' : DiffObs X'' R'' } ( F : PresIso O O' ) ( G : PresIso O' O'' ) ( p : NonZeroPair O ) : ( F . trans G ) . mapPair p = G . mapPair ( F . mapPair p )",
+          "family": "family",
+          "normal_digest": "cf3011708f23725a47bb1f45cd3648a64ef1108457c1d142a364cc1f872f4c0a",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+          "lean_name": "PresentationNaturality.mapPair_trans",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+          "aliases": 1,
+          "blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd",
+          "name": "mapPair_trans",
+          "line": 201,
+          "end_line": 204,
+          "rawKey": "f23d21b70422b7b8d541131f0c55f3a847175151e380b96e0be2aee3952d6422",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } { O'' : DiffObs X'' R'' } ( F : PresIso O O' ) ( G : PresIso O' O'' ) ( p : NonZeroPair O ) : ( F . trans G ) . mapPair p = G . mapPair ( F . mapPair p )",
+          "family": "family",
+          "normal_digest": "cf3011708f23725a47bb1f45cd3648a64ef1108457c1d142a364cc1f872f4c0a",
+          "sha256": "92b3b3eebb85b1a18f59dfa6b30ac791762638f3b1ac4932c99d969112c85cc2",
+          "lean_name": "ClosedFamily.mapPair_trans",
+          "axioms": []
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+          "name": "mapPair_trans",
+          "line": 476,
+          "end_line": 479,
+          "rawKey": "f23d21b70422b7b8d541131f0c55f3a847175151e380b96e0be2aee3952d6422",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } { O'' : DiffObs X'' R'' } ( F : PresIso O O' ) ( G : PresIso O' O'' ) ( p : NonZeroPair O ) : ( F . trans G ) . mapPair p = G . mapPair ( F . mapPair p )",
+          "family": "family",
+          "normal_digest": "cf3011708f23725a47bb1f45cd3648a64ef1108457c1d142a364cc1f872f4c0a",
+          "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "d35355e528070bc794293ccb549773db6a14c0581015f10af63dd1963e89abbe",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "zeroRel_transport",
+          "line": 128,
+          "end_line": 130,
+          "rawKey": "519f39b7f3f3d2eb07b5b79e1b94b7656734e55649c967960eb944af8f90f145",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( x y : X ) : ZeroRel O x y ↔ ZeroRel O' ( F . car . fwd x ) ( F . car . fwd y )",
+          "family": "family",
+          "normal_digest": "d35355e528070bc794293ccb549773db6a14c0581015f10af63dd1963e89abbe",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+        },
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "zeroRel_transport",
+          "line": 112,
+          "end_line": 114,
+          "rawKey": "59fcca67a8e6715a8185200e636490cb2334968a742b1cb9de74d21873dcdffb",
+          "header": "{ P : DiffObs X R } { Q : DiffObs X' R' } ( K : PresIso P Q ) ( t k : X ) : ZeroRel P t k ↔ ZeroRel Q ( K . car . fwd t ) ( K . car . fwd k )",
+          "family": "family",
+          "normal_digest": "d35355e528070bc794293ccb549773db6a14c0581015f10af63dd1963e89abbe",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.zeroRel_transport",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "zeroRel_transport",
+          "line": 128,
+          "end_line": 130,
+          "rawKey": "519f39b7f3f3d2eb07b5b79e1b94b7656734e55649c967960eb944af8f90f145",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( x y : X ) : ZeroRel O x y ↔ ZeroRel O' ( F . car . fwd x ) ( F . car . fwd y )",
+          "family": "family",
+          "normal_digest": "d35355e528070bc794293ccb549773db6a14c0581015f10af63dd1963e89abbe",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+          "lean_name": "PresentationNaturality.zeroRel_transport",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+          "aliases": 1,
+          "blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd",
+          "name": "zeroRel_transport",
+          "line": 98,
+          "end_line": 100,
+          "rawKey": "519f39b7f3f3d2eb07b5b79e1b94b7656734e55649c967960eb944af8f90f145",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( x y : X ) : ZeroRel O x y ↔ ZeroRel O' ( F . car . fwd x ) ( F . car . fwd y )",
+          "family": "family",
+          "normal_digest": "d35355e528070bc794293ccb549773db6a14c0581015f10af63dd1963e89abbe",
+          "sha256": "92b3b3eebb85b1a18f59dfa6b30ac791762638f3b1ac4932c99d969112c85cc2",
+          "lean_name": "ClosedFamily.zeroRel_transport",
+          "axioms": []
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+          "name": "zeroRel_transport",
+          "line": 137,
+          "end_line": 139,
+          "rawKey": "519f39b7f3f3d2eb07b5b79e1b94b7656734e55649c967960eb944af8f90f145",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( x y : X ) : ZeroRel O x y ↔ ZeroRel O' ( F . car . fwd x ) ( F . car . fwd y )",
+          "family": "family",
+          "normal_digest": "d35355e528070bc794293ccb549773db6a14c0581015f10af63dd1963e89abbe",
+          "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "defc03f556aee9a7e7bca95651e2ec1a1521914f7712aba0a1af741bc3d530b6",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_symm_right",
+          "line": 481,
+          "end_line": 483,
+          "rawKey": "059c1b604fc850bc1a1c85162a375df1a07b481f229a9f5ddbe4aba9471f3218",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( q : NonZeroPair O' ) : F . mapPair ( F . symm . mapPair q ) = q",
+          "family": "family",
+          "normal_digest": "defc03f556aee9a7e7bca95651e2ec1a1521914f7712aba0a1af741bc3d530b6",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+        },
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "mapPair_symm_right",
+          "line": 173,
+          "end_line": 175,
+          "rawKey": "971ec25964c49fbf59af69e5976d7051a29b54b303aea25dd09c614d0bcc8dec",
+          "header": "{ P : DiffObs X R } { Q : DiffObs X' R' } ( K : PresIso P Q ) ( v : NonZeroPair Q ) : K . mapPair ( K . symm . mapPair v ) = v",
+          "family": "family",
+          "normal_digest": "defc03f556aee9a7e7bca95651e2ec1a1521914f7712aba0a1af741bc3d530b6",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.mapPair_symm_right",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "lean4/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+          "name": "mapPair_symm_right",
+          "line": 481,
+          "end_line": 483,
+          "rawKey": "059c1b604fc850bc1a1c85162a375df1a07b481f229a9f5ddbe4aba9471f3218",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( q : NonZeroPair O' ) : F . mapPair ( F . symm . mapPair q ) = q",
+          "family": "family",
+          "normal_digest": "defc03f556aee9a7e7bca95651e2ec1a1521914f7712aba0a1af741bc3d530b6",
+          "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+          "lean_name": "PresentationNaturality.mapPair_symm_right",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+          "aliases": 1,
+          "blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd",
+          "name": "mapPair_symm_right",
+          "line": 215,
+          "end_line": 217,
+          "rawKey": "059c1b604fc850bc1a1c85162a375df1a07b481f229a9f5ddbe4aba9471f3218",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( q : NonZeroPair O' ) : F . mapPair ( F . symm . mapPair q ) = q",
+          "family": "family",
+          "normal_digest": "defc03f556aee9a7e7bca95651e2ec1a1521914f7712aba0a1af741bc3d530b6",
+          "sha256": "92b3b3eebb85b1a18f59dfa6b30ac791762638f3b1ac4932c99d969112c85cc2",
+          "lean_name": "ClosedFamily.mapPair_symm_right",
+          "axioms": []
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+          "aliases": 1,
+          "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+          "name": "mapPair_symm_right",
+          "line": 490,
+          "end_line": 492,
+          "rawKey": "059c1b604fc850bc1a1c85162a375df1a07b481f229a9f5ddbe4aba9471f3218",
+          "header": "{ O : DiffObs X R } { O' : DiffObs X' R' } ( F : PresIso O O' ) ( q : NonZeroPair O' ) : F . mapPair ( F . symm . mapPair q ) = q",
+          "family": "family",
+          "normal_digest": "defc03f556aee9a7e7bca95651e2ec1a1521914f7712aba0a1af741bc3d530b6",
+          "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+        }
+      ]
+    },
+    {
+      "family": "family",
+      "digest": "ea10f9ecbf2b4ad9385df03a35448cc718adf8d2e58ce0f25e650675475b4569",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "aliases": 1,
+          "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+          "name": "natural_symm",
+          "line": 366,
+          "end_line": 367,
+          "rawKey": "389f9bf7952e90d6cf862421724b708358082bb152ea6e190beee18334533256",
+          "header": "( E : Family X R ) ( σ : Sec E ) ( hσ : IsNatural E σ ) ( e : E . Arr ) : ( E . iso e ) . symm . mapPair ( σ ( E . tgt e ) ) = σ ( E . src e )",
+          "family": "family",
+          "normal_digest": "ea10f9ecbf2b4ad9385df03a35448cc718adf8d2e58ce0f25e650675475b4569",
+          "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+          "lean_name": "WitnessedDifference.FamilyClosureNaturality.natural_symm",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "aliases": 1,
+          "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "name": "natural_symm",
+          "line": 210,
+          "end_line": 211,
+          "rawKey": "3074be702f643871db497ed95cbbd7936b1a6cd3ee779db4111e0b5b5ed4eac5",
+          "header": "( D : Family X R ) ( s : Sec D ) ( hs : IsNatural D s ) ( f : D . Arr ) : ( D . iso f ) . symm . mapPair ( s ( D . tgt f ) ) = s ( D . src f )",
+          "family": "family",
+          "normal_digest": "ea10f9ecbf2b4ad9385df03a35448cc718adf8d2e58ce0f25e650675475b4569",
+          "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+          "lean_name": "ClosedFamily.Closure.natural_symm",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "0caed10b211dad243cc397fd88087bf60bba0f21a421ee10f49ffd129ac17672",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "liftStep_quotes",
+          "line": 209,
+          "end_line": 209,
+          "rawKey": "af86bb2a03eb4510ecbd75a400ba9ba57e5bb6074a0116506a64beb5b94fbd15",
+          "header": "( f : World → Event → World ) : Quotes ( liftStep f )",
+          "family": "interpreter",
+          "normal_digest": "0caed10b211dad243cc397fd88087bf60bba0f21a421ee10f49ffd129ac17672",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.liftStep_quotes",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "liftStep_quotes",
+          "line": 264,
+          "end_line": 265,
+          "rawKey": "1d010f62baabd50e82d35bd9af8b7ff5e452f5e34127718f805b93922b176e0e",
+          "header": "( s : World → Event → World ) : Quotes ( liftStep s )",
+          "family": "interpreter",
+          "normal_digest": "0caed10b211dad243cc397fd88087bf60bba0f21a421ee10f49ffd129ac17672",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.liftStep_quotes",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "233f6f3b476eec4f011add2360310a46bd030a6724f17f790f4f2d3abf6870a9",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "supp_ne_of_quiescent_ne",
+          "line": 145,
+          "end_line": 146,
+          "rawKey": "c86362335416291a125b4bee22a191402b7f61bb92673805142aa52a80c611cc",
+          "header": "{ u u' : World } ( hne : quiescentB u ≠ quiescentB u' ) : supp u ≠ supp u'",
+          "family": "interpreter",
+          "normal_digest": "233f6f3b476eec4f011add2360310a46bd030a6724f17f790f4f2d3abf6870a9",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.supp_ne_of_quiescent_ne",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "supp_ne_of_quiescent_ne",
+          "line": 192,
+          "end_line": 193,
+          "rawKey": "cd70b14ad9b4a8fe8f792e0f410686a9b299a29f8db82502dbf47e1a332f0e11",
+          "header": "{ w w' : World } ( h : quiescentB w ≠ quiescentB w' ) : supp w ≠ supp w'",
+          "family": "interpreter",
+          "normal_digest": "233f6f3b476eec4f011add2360310a46bd030a6724f17f790f4f2d3abf6870a9",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.supp_ne_of_quiescent_ne",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "27f02b99670a0366c45ff28b537a3e392ffd2fbae5716c7e4c8e701c5e2b3cd2",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "codes_separated_needs_guard",
+          "line": 396,
+          "end_line": 398,
+          "rawKey": "b51314035fffec17685da429996b8929653d962a7fefefeb4f93dec405237696",
+          "header": "( k k' : ConstitutionDesc ) ( u : World ) ( a : Event ) ( hne : quiescentB ( interpStep k u a ) ≠ quiescentB ( interpStep k' u a ) ) : guardsPass u a = false",
+          "family": "interpreter",
+          "normal_digest": "27f02b99670a0366c45ff28b537a3e392ffd2fbae5716c7e4c8e701c5e2b3cd2",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.codes_separated_needs_guard",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "codes_separated_needs_guard",
+          "line": 618,
+          "end_line": 621,
+          "rawKey": "658b2e9657cf4b87b8dda7b8f51e46b824f53da38fd151633971439ca8fd92c3",
+          "header": "( c d : ConstitutionDesc ) ( w : World ) ( e : Event ) ( h : quiescentB ( interpStep c w e ) ≠ quiescentB ( interpStep d w e ) ) : guardsPass w e = false",
+          "family": "interpreter",
+          "normal_digest": "27f02b99670a0366c45ff28b537a3e392ffd2fbae5716c7e4c8e701c5e2b3cd2",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.codes_separated_needs_guard",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "2bf8ad03738b3e5eacdc688f4c8de2865435913121a7b366965176d3f01b087b",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "vsep_uncoded",
+          "line": 277,
+          "end_line": 277,
+          "rawKey": "60e1d473d8b0c87075ca356c1480ef5b206b59f39bfbc333fd8b49672c61501c",
+          "header": "( m : ConstitutionDesc ) : VSep ( some m ) none",
+          "family": "interpreter",
+          "normal_digest": "2bf8ad03738b3e5eacdc688f4c8de2865435913121a7b366965176d3f01b087b",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.vsep_uncoded",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "vsep_uncoded",
+          "line": 319,
+          "end_line": 319,
+          "rawKey": "d61a4b39228983ef9238fe3c4561d149db36928cf115ff86eb58d592335b6396",
+          "header": "( d : ConstitutionDesc ) : VSep ( some d ) none",
+          "family": "interpreter",
+          "normal_digest": "2bf8ad03738b3e5eacdc688f4c8de2865435913121a7b366965176d3f01b087b",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.vsep_uncoded",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "345617183d7e36c91ced3ff742121da036fa67a7a3c9db52f58841a9dc9c0f34",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "rstep_ne_lift",
+          "line": 232,
+          "end_line": 232,
+          "rawKey": "ed300f2c96001c3c3dde8f5c5d34defb142d4a082610d31b0c26b22c7f6160fa",
+          "header": "( f : World → Event → World ) : liftStep f ≠ rstep",
+          "family": "interpreter",
+          "normal_digest": "345617183d7e36c91ced3ff742121da036fa67a7a3c9db52f58841a9dc9c0f34",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.rstep_ne_lift",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "rstep_ne_lift",
+          "line": 276,
+          "end_line": 276,
+          "rawKey": "40da7d649dcfc838a1cc069e85fd139bca3fa1bb29a8b02123f9f7c763551d71",
+          "header": "( s : World → Event → World ) : liftStep s ≠ rstep",
+          "family": "interpreter",
+          "normal_digest": "345617183d7e36c91ced3ff742121da036fa67a7a3c9db52f58841a9dc9c0f34",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.rstep_ne_lift",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "4026c7c2ec6ae07f5711341b570003cbb4ca235cb38a1a361aac6ce7d24016df",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "liftStep_not_interprets",
+          "line": 213,
+          "end_line": 213,
+          "rawKey": "e6832f6cd532a83f0df95c6be8439d7cbf09a67b0cd57280979860b938079db1",
+          "header": "( f : World → Event → World ) : ¬ Interprets ( liftStep f )",
+          "family": "interpreter",
+          "normal_digest": "4026c7c2ec6ae07f5711341b570003cbb4ca235cb38a1a361aac6ce7d24016df",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.liftStep_not_interprets",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "liftStep_not_interprets",
+          "line": 269,
+          "end_line": 270,
+          "rawKey": "3a87cbcf7e85406800415e868e36155d7624858e90aa16fb4a83be6b118a497f",
+          "header": "( s : World → Event → World ) : ¬ Interprets ( liftStep s )",
+          "family": "interpreter",
+          "normal_digest": "4026c7c2ec6ae07f5711341b570003cbb4ca235cb38a1a361aac6ce7d24016df",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.liftStep_not_interprets",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "583ad5fcecb3c9532892b822c53bee3dfbb90ee3d39cd4aa953663aa86214e0b",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "codes_agree_of_guardsPass",
+          "line": 367,
+          "end_line": 368,
+          "rawKey": "c8bb59204d5693ea6670a5751dea4d102e17c644bd6a80745f537c38933a2a25",
+          "header": "( k : ConstitutionDesc ) ( u : World ) ( a : Event ) ( hg : guardsPass u a = true ) : interpStep k u a = step u a",
+          "family": "interpreter",
+          "normal_digest": "583ad5fcecb3c9532892b822c53bee3dfbb90ee3d39cd4aa953663aa86214e0b",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.codes_agree_of_guardsPass",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "codes_agree_of_guardsPass",
+          "line": 586,
+          "end_line": 588,
+          "rawKey": "e0df48f195425fb23d2223270f5ad48383b34512ae83a65cf88f972075783578",
+          "header": "( c : ConstitutionDesc ) ( w : World ) ( e : Event ) ( h : guardsPass w e = true ) : interpStep c w e = step w e",
+          "family": "interpreter",
+          "normal_digest": "583ad5fcecb3c9532892b822c53bee3dfbb90ee3d39cd4aa953663aa86214e0b",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.codes_agree_of_guardsPass",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "679d963fbf6e6914d453b6146771ada5a2a84d02ea991113f7ac1e83f5685834",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "aligned_trajectory",
+          "line": 336,
+          "end_line": 337,
+          "rawKey": "dfba1ae99ad557e7f4632bef25988bbf90877aba9a9c0db8e0d1287e97e63155",
+          "header": "( m : ConstitutionDesc ) ( u : World ) ( as : List Event ) : as . foldl ( meaning ( some m ) ) ( m , u ) = as . foldl ( meaning none ) ( m , u )",
+          "family": "interpreter",
+          "normal_digest": "679d963fbf6e6914d453b6146771ada5a2a84d02ea991113f7ac1e83f5685834",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.aligned_trajectory",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "aligned_trajectory",
+          "line": 546,
+          "end_line": 548,
+          "rawKey": "00561327a125b4a9cc1c4e773f536c5fc5cc67711c8b043e48272b425355da08",
+          "header": "( d : ConstitutionDesc ) ( w : World ) ( es : List Event ) : es . foldl ( meaning ( some d ) ) ( d , w ) = es . foldl ( meaning none ) ( d , w )",
+          "family": "interpreter",
+          "normal_digest": "679d963fbf6e6914d453b6146771ada5a2a84d02ea991113f7ac1e83f5685834",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.aligned_trajectory",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "84ee953f423e81c934871941cc0d89585e57e09114492ab892d3cba6fa561023",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "wf_of_reqs_data",
+          "line": 420,
+          "end_line": 421,
+          "rawKey": "beb1737793b49aaddff56f4de80272675f26d7ea0ad3b2b38408279097d6cb65",
+          "header": "{ u u' : World } ( hwf : WF u ) ( hreqs : u' . reqs = u . reqs ) ( hlen : u . data . length ≤ u' . data . length ) : WF u'",
+          "family": "interpreter",
+          "normal_digest": "84ee953f423e81c934871941cc0d89585e57e09114492ab892d3cba6fa561023",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.wf_of_reqs_data",
+          "axioms": []
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "wf_of_reqs_data",
+          "line": 665,
+          "end_line": 666,
+          "rawKey": "5e096416286bbd1c43bee0c73195a51cd6d4ee8bacfdb73189eb352f46de0123",
+          "header": "{ w w' : World } ( hwf : WF w ) ( hr : w' . reqs = w . reqs ) ( hd : w . data . length ≤ w' . data . length ) : WF w'",
+          "family": "interpreter",
+          "normal_digest": "84ee953f423e81c934871941cc0d89585e57e09114492ab892d3cba6fa561023",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.wf_of_reqs_data",
+          "axioms": []
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "afd331f3ca97efafe1f28d2c9768a1eb86f9290cb01709ae59c56139f13516c9",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "lawful_unique_at",
+          "line": 200,
+          "end_line": 201,
+          "rawKey": "7bdc0b1d0c60e4b2f0e2c0554f25608065a853acd959c0f5d61eacd21f31a151",
+          "header": "( g : RWorld → Event → RWorld ) ( hi : Interprets g ) ( hq : Quotes g ) ( k : ConstitutionDesc ) ( u : World ) ( a : Event ) : g ( k , u ) a = rstep ( k , u ) a",
+          "family": "interpreter",
+          "normal_digest": "afd331f3ca97efafe1f28d2c9768a1eb86f9290cb01709ae59c56139f13516c9",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.lawful_unique_at",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "lawful_unique_at",
+          "line": 242,
+          "end_line": 245,
+          "rawKey": "c67ca63b9f727bb1fe00f9f0e2defdb9551a41f57f9ab41b1cc4b83a0f4e1535",
+          "header": "( g : RWorld → Event → RWorld ) ( h1 : Interprets g ) ( h2 : Quotes g ) ( c : ConstitutionDesc ) ( w : World ) ( e : Event ) : g ( c , w ) e = rstep ( c , w ) e",
+          "family": "interpreter",
+          "normal_digest": "afd331f3ca97efafe1f28d2c9768a1eb86f9290cb01709ae59c56139f13516c9",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.lawful_unique_at",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "b35e788d581b7532db89786dbc6c77ba9b4109a4180fe727261b137f4d69bb85",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "coded_pair_not_vsep",
+          "line": 317,
+          "end_line": 318,
+          "rawKey": "423b3232db75f075ae4827eee3ead745b19d7e38bfd6b11c67021757f13630b9",
+          "header": "( m : ConstitutionDesc ) : ¬ VSep ( some m ) ( some ( flipDedup m ) )",
+          "family": "interpreter",
+          "normal_digest": "b35e788d581b7532db89786dbc6c77ba9b4109a4180fe727261b137f4d69bb85",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.coded_pair_not_vsep",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "coded_pair_not_vsep",
+          "line": 431,
+          "end_line": 432,
+          "rawKey": "01aa91e4663e8e1f8cae700c9d8a16f3cfab1049f8cc0981a3f3783478572684",
+          "header": "( d : ConstitutionDesc ) : ¬ VSep ( some d ) ( some ( flipDedup d ) )",
+          "family": "interpreter",
+          "normal_digest": "b35e788d581b7532db89786dbc6c77ba9b4109a4180fe727261b137f4d69bb85",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.coded_pair_not_vsep",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "e829b1277391fe7aff7f61a312daee3db77025862b44ba8b95713db1bdc40b19",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "vsep_symm",
+          "line": 265,
+          "end_line": 265,
+          "rawKey": "f9c8bef03a57197d2bec4091ebba5cf2d2a93ef42ea902e8559fd44cd28c50b5",
+          "header": "( x y : Option ConstitutionDesc ) ( hxy : VSep x y ) : VSep y x",
+          "family": "interpreter",
+          "normal_digest": "e829b1277391fe7aff7f61a312daee3db77025862b44ba8b95713db1bdc40b19",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.vsep_symm",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "vsep_symm",
+          "line": 304,
+          "end_line": 305,
+          "rawKey": "1c21ade8ae730a9126b2ac3b188976ebf23e027e7e14a591e4545cddaa38fb8a",
+          "header": "( x y : Option ConstitutionDesc ) ( h : VSep x y ) : VSep y x",
+          "family": "interpreter",
+          "normal_digest": "e829b1277391fe7aff7f61a312daee3db77025862b44ba8b95713db1bdc40b19",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.vsep_symm",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    },
+    {
+      "family": "interpreter",
+      "digest": "f7bf9b39a5699aedcf6f433a42b97072e9a3bd5b2153885cfd2dbbf4ab7008dd",
+      "refs": [
+        {
+          "repo": "omega_codex",
+          "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "path": "lean4/InterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e",
+          "name": "lawful_unique",
+          "line": 205,
+          "end_line": 206,
+          "rawKey": "22f17ac73bc995f0f05be5e89298640ab80953ba17968c7f1dc37b4323e30765",
+          "header": "( g : RWorld → Event → RWorld ) ( hi : Interprets g ) ( hq : Quotes g ) : g = rstep",
+          "family": "interpreter",
+          "normal_digest": "f7bf9b39a5699aedcf6f433a42b97072e9a3bd5b2153885cfd2dbbf4ab7008dd",
+          "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+          "lean_name": "OmegaCodex.InterpreterVerdict.lawful_unique",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "repo": "19L57G1",
+          "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+          "aliases": 1,
+          "blob": "d3b601a147c6400886052099cf46179194827a6c",
+          "name": "lawful_unique",
+          "line": 252,
+          "end_line": 253,
+          "rawKey": "e8df228f1a91d8c9b7d38358e81da719f0322d69ba8c0379c19d56d480681c5c",
+          "header": "( g : RWorld → Event → RWorld ) ( h1 : Interprets g ) ( h2 : Quotes g ) : g = rstep",
+          "family": "interpreter",
+          "normal_digest": "f7bf9b39a5699aedcf6f433a42b97072e9a3bd5b2153885cfd2dbbf4ab7008dd",
+          "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+          "lean_name": "ResearchInterpreterVerdict.lawful_unique",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ]
+    }
+  ],
+  "module_builds_in_order": [
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/PrimitiveDifference.lean",
+      "module": "PrimitiveDifference",
+      "source_path": "PrimitiveDifference.lean",
+      "dependencies": [],
+      "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "blob": "f566c8c2a9008fee9abb88d6762da123b569f8be"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/MirrorNonIdentification.lean",
+      "module": "MirrorNonIdentification",
+      "source_path": "MirrorNonIdentification.lean",
+      "dependencies": [
+        "PrimitiveDifference"
+      ],
+      "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/TorsorAndOperations.lean",
+      "module": "TorsorAndOperations",
+      "source_path": "TorsorAndOperations.lean",
+      "dependencies": [
+        "PrimitiveDifference",
+        "MirrorNonIdentification"
+      ],
+      "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "blob": "e030d59cceb34e5a6fb669d50e005318e537ada3"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/ZeroEquivalence.lean",
+      "module": "ZeroEquivalence",
+      "source_path": "ZeroEquivalence.lean",
+      "dependencies": [
+        "PrimitiveDifference"
+      ],
+      "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/MinimalSeparation.lean",
+      "module": "MinimalSeparation",
+      "source_path": "MinimalSeparation.lean",
+      "dependencies": [
+        "TorsorAndOperations",
+        "ZeroEquivalence"
+      ],
+      "sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "blob": "6f74e03533c177a039a93bcc5300a47460f388cf"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/RetentionAndRefusal.lean",
+      "module": "RetentionAndRefusal",
+      "source_path": "RetentionAndRefusal.lean",
+      "dependencies": [
+        "TorsorAndOperations",
+        "ZeroEquivalence"
+      ],
+      "sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "blob": "7a8b2fde22669823100689d47fdc4a06bb740623"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/InternalMetatheory.lean",
+      "module": "InternalMetatheory",
+      "source_path": "InternalMetatheory.lean",
+      "dependencies": [
+        "TorsorAndOperations",
+        "MinimalSeparation",
+        "RetentionAndRefusal"
+      ],
+      "sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "blob": "57f610e60f863a5080b4b2cf5159eba2d5d5bbc6"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/LawfulDiagonal.lean",
+      "module": "WitnessedDifference.LawfulDiagonal",
+      "source_path": "WitnessedDifference/LawfulDiagonal.lean",
+      "dependencies": [
+        "InternalMetatheory"
+      ],
+      "sha256": "c8ea990dc35720c5515aa70bf9335928af858a3f7dd609a0f852a35c56eedbd0",
+      "blob": "1a90e15b51986cfc991c6d1091d08da09003e51b"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/InterpreterVerdict.lean",
+      "module": "InterpreterVerdict",
+      "source_path": "InterpreterVerdict.lean",
+      "dependencies": [
+        "InternalMetatheory",
+        "PrimitiveDifference",
+        "WitnessedDifference.LawfulDiagonal"
+      ],
+      "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f",
+      "blob": "f56855ee87dc9b6dea29cb4a2199b4f23bae702e"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+      "module": "WitnessedDifference.GuardedHistoryCoherence",
+      "source_path": "WitnessedDifference/GuardedHistoryCoherence.lean",
+      "dependencies": [],
+      "sha256": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
+      "blob": "264b763cc2e2cb17722fa7ef610a0ed5a7965053"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/FootprintCommutation.lean",
+      "module": "WitnessedDifference.FootprintCommutation",
+      "source_path": "WitnessedDifference/FootprintCommutation.lean",
+      "dependencies": [
+        "WitnessedDifference.GuardedHistoryCoherence"
+      ],
+      "sha256": "09a8d946e247bf18c75f0d179802e7c5a42acd18fea35f15c312561014b062dd",
+      "blob": "9f5a51cac22768f8e505894580da254d63cffcd7"
+    },
+    {
+      "repo": "omega_codex",
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "module": "WitnessedDifference.FamilyClosureNaturality",
+      "source_path": "WitnessedDifference/FamilyClosureNaturality.lean",
+      "dependencies": [],
+      "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+      "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Represented.lean",
+      "module": "Derivation.Represented",
+      "source_path": "Derivation/Represented.lean",
+      "dependencies": [],
+      "sha256": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+      "blob": "4c395d6d4d6ceac5f5b75ecd79ec12bc936e87de"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Basic.lean",
+      "module": "Derivation.Basic",
+      "source_path": "Derivation/Basic.lean",
+      "dependencies": [],
+      "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Inertia.lean",
+      "module": "Derivation.Inertia",
+      "source_path": "Derivation/Inertia.lean",
+      "dependencies": [
+        "Derivation.Basic"
+      ],
+      "sha256": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/PrimDiff.lean",
+      "module": "Derivation.PrimDiff",
+      "source_path": "Derivation/PrimDiff.lean",
+      "dependencies": [],
+      "sha256": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+      "blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Refusal.lean",
+      "module": "Derivation.Refusal",
+      "source_path": "Derivation/Refusal.lean",
+      "dependencies": [
+        "Derivation.Basic",
+        "Derivation.Inertia",
+        "Derivation.PrimDiff"
+      ],
+      "sha256": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+      "blob": "f61f43221ec173684490e5aa91eb7e851631bff8"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Erasure.lean",
+      "module": "Derivation.Erasure",
+      "source_path": "Derivation/Erasure.lean",
+      "dependencies": [
+        "Derivation.Basic"
+      ],
+      "sha256": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+      "blob": "b855d58a7196c13591b6d43c3dac68adb58f146c"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Bridge.lean",
+      "module": "Derivation.Bridge",
+      "source_path": "Derivation/Bridge.lean",
+      "dependencies": [
+        "Derivation.Basic",
+        "Derivation.Erasure",
+        "Derivation.PrimDiff"
+      ],
+      "sha256": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+      "blob": "221f33ccb3e9050f49442e87dc6cd410d43b2cf0"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/RefusalFrontier.lean",
+      "module": "Derivation.RefusalFrontier",
+      "source_path": "Derivation/RefusalFrontier.lean",
+      "dependencies": [
+        "Derivation.Refusal",
+        "Derivation.Bridge",
+        "Derivation.PrimDiff"
+      ],
+      "sha256": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+      "blob": "3278e603630e2e6f95b68026386a457441b834b9"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Completion.lean",
+      "module": "Derivation.Completion",
+      "source_path": "Derivation/Completion.lean",
+      "dependencies": [
+        "Derivation.Represented",
+        "Derivation.RefusalFrontier"
+      ],
+      "sha256": "f1ee7fda1304d3e6ea8d65dc7b00115672fc8e26257e373fa341a25aa1cd6661",
+      "blob": "5e36bc690423af4fe328c5874c0c7d194c01167a"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Constitution.lean",
+      "module": "Derivation.Constitution",
+      "source_path": "Derivation/Constitution.lean",
+      "dependencies": [
+        "Derivation.Completion"
+      ],
+      "sha256": "c77bef4b6ec965ccc6bcc805c8a0bca64773bc2873ddd2112796e503eaa78e94",
+      "blob": "2cb9cf9d650da07cba1eb2881dc2b51c77bd5983"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/PrimitiveCore.lean",
+      "module": "Derivation.PrimitiveCore",
+      "source_path": "Derivation/PrimitiveCore.lean",
+      "dependencies": [
+        "Derivation.PrimDiff"
+      ],
+      "sha256": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+      "blob": "fbc044d92282529b7df423f7dc80fd66825a1472"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/InterpreterBoundary.lean",
+      "module": "Derivation.InterpreterBoundary",
+      "source_path": "Derivation/InterpreterBoundary.lean",
+      "dependencies": [
+        "Derivation.Constitution",
+        "Derivation.PrimitiveCore"
+      ],
+      "sha256": "1b8ed7bccefff85f60a7a8e7f2499fa19b7a7fd260ded786976f7b455c0c8f69",
+      "blob": "ef5a42ff0f78d4f7c53badf28b4f68063aabf295"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/NoOutside.lean",
+      "module": "Derivation.NoOutside",
+      "source_path": "Derivation/NoOutside.lean",
+      "dependencies": [
+        "Derivation.Represented"
+      ],
+      "sha256": "8da63ea963fcabe5a2fcbc9ec950d937621f1a2bef6468b1c0a63253b151e630",
+      "blob": "06cf53b29a7002bceebb93dd47e728a39c9b1cb1"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean",
+      "module": "ResearchInterpreterVerdict",
+      "source_path": "ResearchInterpreterVerdict.lean",
+      "dependencies": [
+        "Derivation.InterpreterBoundary",
+        "Derivation.NoOutside"
+      ],
+      "sha256": "b66725e359df25cb09b47a128edefe74907efe52499ca1727feda7f1db20e5a1",
+      "blob": "d3b601a147c6400886052099cf46179194827a6c"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "research/concurrency/lean/Carrier.lean",
+      "module": "Carrier",
+      "source_path": "Carrier.lean",
+      "dependencies": [],
+      "sha256": "18d6ffa10c6f810990a6df97746ad1c9e4a2ee564c45190db1a0c7e92d49cce4",
+      "blob": "098fec49eeb5923bb54a980a09cf70759fd7ecb9"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "research/concurrency/lean/Footprint.lean",
+      "module": "Footprint",
+      "source_path": "Footprint.lean",
+      "dependencies": [
+        "Carrier"
+      ],
+      "sha256": "5616a963a0c6ab57a6bb664bd2573f476dd33565716da01f3b7aa6bde10cf1fa",
+      "blob": "34e6731c651e10e2d31d876021d6be3e13741bfa"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+      "module": "ClosedFamily.Base",
+      "source_path": "ClosedFamily/Base.lean",
+      "dependencies": [],
+      "sha256": "92b3b3eebb85b1a18f59dfa6b30ac791762638f3b1ac4932c99d969112c85cc2",
+      "blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+      "module": "ClosedFamily.Closure",
+      "source_path": "ClosedFamily/Closure.lean",
+      "dependencies": [
+        "ClosedFamily.Base"
+      ],
+      "sha256": "5a5d98f3c2fdc8c37c282c81cd0fac96b2a65e03b48b98aa8b7bb72ef01a4476",
+      "blob": "6631aac5eec16ff95de2d0bef858410f860c64ab"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/DiffInterface.lean",
+      "module": "Derivation.DiffInterface",
+      "source_path": "Derivation/DiffInterface.lean",
+      "dependencies": [],
+      "sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "blob": "450b434f09d922fe117e3bbf72fa454d6b3dbeda"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Compression.lean",
+      "module": "Derivation.Compression",
+      "source_path": "Derivation/Compression.lean",
+      "dependencies": [
+        "Derivation.PrimitiveCore"
+      ],
+      "sha256": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "blob": "a51bc626e668adf22a9298829f500ddaf9c800d2"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/ObsDescent.lean",
+      "module": "Derivation.ObsDescent",
+      "source_path": "Derivation/ObsDescent.lean",
+      "dependencies": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "sha256": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "blob": "378464ebd08adbcb6445f189a35de05c541f6647"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/PrimitiveCats.lean",
+      "module": "Derivation.PrimitiveCats",
+      "source_path": "Derivation/PrimitiveCats.lean",
+      "dependencies": [
+        "Derivation.PrimDiff"
+      ],
+      "sha256": "a6ec08d67334d89008ce5f631ee698336c0f0fc322124702a35ccc3e0be6e5b1",
+      "blob": "019e5d2ca9d6b3addce751b10f1317451ed7dbb9"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/Apartness.lean",
+      "module": "Derivation.Apartness",
+      "source_path": "Derivation/Apartness.lean",
+      "dependencies": [
+        "Derivation.PrimitiveCore"
+      ],
+      "sha256": "e9af3393bbcff170ce220145182b704da34881054fd7beb97691ef04b288d684",
+      "blob": "bb476e38b17acb672d4e6858edac4b8df6e76a85"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/PrimitivePassage.lean",
+      "module": "Derivation.PrimitivePassage",
+      "source_path": "Derivation/PrimitivePassage.lean",
+      "dependencies": [
+        "Derivation.PrimDiff",
+        "Derivation.PrimitiveCore"
+      ],
+      "sha256": "e14ca1a035e90e2d28cce2aca46f92425bf6e9304c8d274fbd2a21add09bd8a8",
+      "blob": "80563edc5922c64b193fbb86c88fb5546f22777d"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/ContactBridge.lean",
+      "module": "Derivation.ContactBridge",
+      "source_path": "Derivation/ContactBridge.lean",
+      "dependencies": [
+        "Derivation.ObsDescent",
+        "Derivation.PrimitiveCore",
+        "Derivation.PrimitiveCats",
+        "Derivation.Apartness",
+        "Derivation.PrimitivePassage"
+      ],
+      "sha256": "1b23a9e7f1b730ab41f6c55bd9f82fb43ef8eefdcebeded9888a507ae2ecc54c",
+      "blob": "c4d84670901963893cf8b30a49cc793c3eb9cd3e"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/PrimitiveContact.lean",
+      "module": "Derivation.PrimitiveContact",
+      "source_path": "Derivation/PrimitiveContact.lean",
+      "dependencies": [
+        "Derivation.PrimitiveCore",
+        "Derivation.PrimitiveCats",
+        "Derivation.ContactBridge"
+      ],
+      "sha256": "448bd29d6e5db6b3a615aa02b28d704f8604c0163e611cebe50860ee87acc23f",
+      "blob": "adef7dde2386b3b5323aa607c0fb2a0759b8241c"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/ContactKernel.lean",
+      "module": "Derivation.ContactKernel",
+      "source_path": "Derivation/ContactKernel.lean",
+      "dependencies": [
+        "Derivation.ContactBridge",
+        "Derivation.PrimitiveContact",
+        "Derivation.PrimitivePassage"
+      ],
+      "sha256": "ccd296f84f091ef7f9ba6a4de589a04feaf8e13db583f262ee1112a2c13ee2d7",
+      "blob": "04c923534f67c99889677186d42a9657d051e096"
+    },
+    {
+      "repo": "19L57G1",
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "path": "lean4/Derivation/PresentationNaturality.lean",
+      "module": "Derivation.PresentationNaturality",
+      "source_path": "Derivation/PresentationNaturality.lean",
+      "dependencies": [
+        "Derivation.ContactKernel"
+      ],
+      "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+      "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68"
+    }
+  ],
+  "statement_replay": {
+    "text": "import InterpreterVerdict\nimport WitnessedDifference.FootprintCommutation\nimport WitnessedDifference.FamilyClosureNaturality\nimport ResearchInterpreterVerdict\nimport Footprint\nimport ClosedFamily.Closure\nimport Derivation.PresentationNaturality\n#check WitnessedDifference.FootprintCommutation.interferes_symm\n#print axioms WitnessedDifference.FootprintCommutation.interferes_symm\n#check Concurrency.interferes_symm\n#print axioms Concurrency.interferes_symm\n#check WitnessedDifference.FootprintCommutation.isDisjoint_symm\n#print axioms WitnessedDifference.FootprintCommutation.isDisjoint_symm\n#check Concurrency.isDisjoint_symm\n#print axioms Concurrency.isDisjoint_symm\n#check WitnessedDifference.FamilyClosureNaturality.negIso_moves\n#print axioms WitnessedDifference.FamilyClosureNaturality.negIso_moves\n#check PresentationNaturality.negIso_fixed_point_free\n#print axioms PresentationNaturality.negIso_fixed_point_free\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_symm_left\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_symm_left\n#check PresentationNaturality.mapPair_symm_left\n#print axioms PresentationNaturality.mapPair_symm_left\n#check ClosedFamily.mapPair_symm_left\n#print axioms ClosedFamily.mapPair_symm_left\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_oneInv\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_oneInv\n#check ClosedFamily.Closure.mapPair_oneInv\n#print axioms ClosedFamily.Closure.mapPair_oneInv\n#check WitnessedDifference.FamilyClosureNaturality.sec_closure_eq\n#print axioms WitnessedDifference.FamilyClosureNaturality.sec_closure_eq\n#check ClosedFamily.Closure.sec_closure_eq\n#print axioms ClosedFamily.Closure.sec_closure_eq\n#check WitnessedDifference.FamilyClosureNaturality.natural_iff_natural_closure\n#print axioms WitnessedDifference.FamilyClosureNaturality.natural_iff_natural_closure\n#check ClosedFamily.Closure.natural_iff_natural_closure\n#print axioms ClosedFamily.Closure.natural_iff_natural_closure\n#check WitnessedDifference.FamilyClosureNaturality.natural_closure_closure\n#print axioms WitnessedDifference.FamilyClosureNaturality.natural_closure_closure\n#check ClosedFamily.Closure.natural_closure_closure\n#print axioms ClosedFamily.Closure.natural_closure_closure\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_refl\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_refl\n#check PresentationNaturality.mapPair_refl\n#print axioms PresentationNaturality.mapPair_refl\n#check ClosedFamily.mapPair_refl\n#print axioms ClosedFamily.mapPair_refl\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_one\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_one\n#check ClosedFamily.Closure.mapPair_one\n#print axioms ClosedFamily.Closure.mapPair_one\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_nil\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_nil\n#check ClosedFamily.Closure.mapPair_nil\n#print axioms ClosedFamily.Closure.mapPair_nil\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_trans\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_trans\n#check PresentationNaturality.mapPair_trans\n#print axioms PresentationNaturality.mapPair_trans\n#check ClosedFamily.mapPair_trans\n#print axioms ClosedFamily.mapPair_trans\n#check WitnessedDifference.FamilyClosureNaturality.zeroRel_transport\n#print axioms WitnessedDifference.FamilyClosureNaturality.zeroRel_transport\n#check PresentationNaturality.zeroRel_transport\n#print axioms PresentationNaturality.zeroRel_transport\n#check ClosedFamily.zeroRel_transport\n#print axioms ClosedFamily.zeroRel_transport\n#check WitnessedDifference.FamilyClosureNaturality.mapPair_symm_right\n#print axioms WitnessedDifference.FamilyClosureNaturality.mapPair_symm_right\n#check PresentationNaturality.mapPair_symm_right\n#print axioms PresentationNaturality.mapPair_symm_right\n#check ClosedFamily.mapPair_symm_right\n#print axioms ClosedFamily.mapPair_symm_right\n#check WitnessedDifference.FamilyClosureNaturality.natural_symm\n#print axioms WitnessedDifference.FamilyClosureNaturality.natural_symm\n#check ClosedFamily.Closure.natural_symm\n#print axioms ClosedFamily.Closure.natural_symm\n#check OmegaCodex.InterpreterVerdict.liftStep_quotes\n#print axioms OmegaCodex.InterpreterVerdict.liftStep_quotes\n#check ResearchInterpreterVerdict.liftStep_quotes\n#print axioms ResearchInterpreterVerdict.liftStep_quotes\n#check OmegaCodex.InterpreterVerdict.supp_ne_of_quiescent_ne\n#print axioms OmegaCodex.InterpreterVerdict.supp_ne_of_quiescent_ne\n#check ResearchInterpreterVerdict.supp_ne_of_quiescent_ne\n#print axioms ResearchInterpreterVerdict.supp_ne_of_quiescent_ne\n#check OmegaCodex.InterpreterVerdict.codes_separated_needs_guard\n#print axioms OmegaCodex.InterpreterVerdict.codes_separated_needs_guard\n#check ResearchInterpreterVerdict.codes_separated_needs_guard\n#print axioms ResearchInterpreterVerdict.codes_separated_needs_guard\n#check OmegaCodex.InterpreterVerdict.vsep_uncoded\n#print axioms OmegaCodex.InterpreterVerdict.vsep_uncoded\n#check ResearchInterpreterVerdict.vsep_uncoded\n#print axioms ResearchInterpreterVerdict.vsep_uncoded\n#check OmegaCodex.InterpreterVerdict.rstep_ne_lift\n#print axioms OmegaCodex.InterpreterVerdict.rstep_ne_lift\n#check ResearchInterpreterVerdict.rstep_ne_lift\n#print axioms ResearchInterpreterVerdict.rstep_ne_lift\n#check OmegaCodex.InterpreterVerdict.liftStep_not_interprets\n#print axioms OmegaCodex.InterpreterVerdict.liftStep_not_interprets\n#check ResearchInterpreterVerdict.liftStep_not_interprets\n#print axioms ResearchInterpreterVerdict.liftStep_not_interprets\n#check OmegaCodex.InterpreterVerdict.codes_agree_of_guardsPass\n#print axioms OmegaCodex.InterpreterVerdict.codes_agree_of_guardsPass\n#check ResearchInterpreterVerdict.codes_agree_of_guardsPass\n#print axioms ResearchInterpreterVerdict.codes_agree_of_guardsPass\n#check OmegaCodex.InterpreterVerdict.aligned_trajectory\n#print axioms OmegaCodex.InterpreterVerdict.aligned_trajectory\n#check ResearchInterpreterVerdict.aligned_trajectory\n#print axioms ResearchInterpreterVerdict.aligned_trajectory\n#check OmegaCodex.InterpreterVerdict.wf_of_reqs_data\n#print axioms OmegaCodex.InterpreterVerdict.wf_of_reqs_data\n#check ResearchInterpreterVerdict.wf_of_reqs_data\n#print axioms ResearchInterpreterVerdict.wf_of_reqs_data\n#check OmegaCodex.InterpreterVerdict.lawful_unique_at\n#print axioms OmegaCodex.InterpreterVerdict.lawful_unique_at\n#check ResearchInterpreterVerdict.lawful_unique_at\n#print axioms ResearchInterpreterVerdict.lawful_unique_at\n#check OmegaCodex.InterpreterVerdict.coded_pair_not_vsep\n#print axioms OmegaCodex.InterpreterVerdict.coded_pair_not_vsep\n#check ResearchInterpreterVerdict.coded_pair_not_vsep\n#print axioms ResearchInterpreterVerdict.coded_pair_not_vsep\n#check OmegaCodex.InterpreterVerdict.vsep_symm\n#print axioms OmegaCodex.InterpreterVerdict.vsep_symm\n#check ResearchInterpreterVerdict.vsep_symm\n#print axioms ResearchInterpreterVerdict.vsep_symm\n#check OmegaCodex.InterpreterVerdict.lawful_unique\n#print axioms OmegaCodex.InterpreterVerdict.lawful_unique\n#check ResearchInterpreterVerdict.lawful_unique\n#print axioms ResearchInterpreterVerdict.lawful_unique\n",
+    "sha256": "304b7c03da1065e324376f953a4d74f9450a7d946c88cdc5f372990c54bb4bc1",
+    "stdout": "WitnessedDifference.FootprintCommutation.interferes_symm (a b : WitnessedDifference.FootprintCommutation.Footprint) :\n  WitnessedDifference.FootprintCommutation.interferes a b = WitnessedDifference.FootprintCommutation.interferes b a\n'WitnessedDifference.FootprintCommutation.interferes_symm' does not depend on any axioms\nConcurrency.interferes_symm (f1 f2 : Concurrency.Footprint) :\n  Concurrency.interferes f1 f2 = Concurrency.interferes f2 f1\n'Concurrency.interferes_symm' does not depend on any axioms\nWitnessedDifference.FootprintCommutation.isDisjoint_symm (a b : WitnessedDifference.FootprintCommutation.Footprint) :\n  WitnessedDifference.FootprintCommutation.isDisjoint a b = WitnessedDifference.FootprintCommutation.isDisjoint b a\n'WitnessedDifference.FootprintCommutation.isDisjoint_symm' does not depend on any axioms\nConcurrency.isDisjoint_symm (f1 f2 : Concurrency.Footprint) :\n  Concurrency.isDisjoint f1 f2 = Concurrency.isDisjoint f2 f1\n'Concurrency.isDisjoint_symm' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.negIso_moves\n  (u : WitnessedDifference.FamilyClosureNaturality.NonZeroPair WitnessedDifference.FamilyClosureNaturality.boolEqObs) :\n  WitnessedDifference.FamilyClosureNaturality.negIso.mapPair u ≠ u\n'WitnessedDifference.FamilyClosureNaturality.negIso_moves' does not depend on any axioms\nPresentationNaturality.negIso_fixed_point_free (p : ContactKernel.NonZeroPair ContactKernel.boolEqObs) :\n  PresentationNaturality.negIso.mapPair p ≠ p\n'PresentationNaturality.negIso_fixed_point_free' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_symm_left {X R X' R' : Type}\n  {P : WitnessedDifference.FamilyClosureNaturality.DiffObs X R}\n  {Q : WitnessedDifference.FamilyClosureNaturality.DiffObs X' R'}\n  (K : WitnessedDifference.FamilyClosureNaturality.PresIso P Q)\n  (u : WitnessedDifference.FamilyClosureNaturality.NonZeroPair P) : K.symm.mapPair (K.mapPair u) = u\n'WitnessedDifference.FamilyClosureNaturality.mapPair_symm_left' does not depend on any axioms\nPresentationNaturality.mapPair_symm_left {X R X' R' : Type} {O : DiffInterface.DiffObs X R}\n  {O' : DiffInterface.DiffObs X' R'} (F : PresentationNaturality.PresIso O O') (p : ContactKernel.NonZeroPair O) :\n  F.symm.mapPair (F.mapPair p) = p\n'PresentationNaturality.mapPair_symm_left' does not depend on any axioms\nClosedFamily.mapPair_symm_left {X R X' R' : Type} {O : ClosedFamily.DiffObs X R} {O' : ClosedFamily.DiffObs X' R'}\n  (F : ClosedFamily.PresIso O O') (p : ClosedFamily.NonZeroPair O) : F.symm.mapPair (F.mapPair p) = p\n'ClosedFamily.mapPair_symm_left' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_oneInv {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) (e : E.Arr)\n  (k : WitnessedDifference.FamilyClosureNaturality.NonZeroPair (E.obs (E.tgt e))) :\n  (WitnessedDifference.FamilyClosureNaturality.pathIso E\n          (WitnessedDifference.FamilyClosureNaturality.Path.oneInv e)).mapPair\n      k =\n    (E.iso e).symm.mapPair k\n'WitnessedDifference.FamilyClosureNaturality.mapPair_oneInv' does not depend on any axioms\nClosedFamily.Closure.mapPair_oneInv {X R : Type} (D : ClosedFamily.Family X R) (f : D.Arr)\n  (y : ClosedFamily.NonZeroPair (D.obs (D.tgt f))) :\n  (ClosedFamily.Closure.pathIso D (ClosedFamily.Closure.Path.oneInv f)).mapPair y = (D.iso f).symm.mapPair y\n'ClosedFamily.Closure.mapPair_oneInv' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.sec_closure_eq {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) :\n  WitnessedDifference.FamilyClosureNaturality.Sec (WitnessedDifference.FamilyClosureNaturality.closure E) =\n    WitnessedDifference.FamilyClosureNaturality.Sec E\n'WitnessedDifference.FamilyClosureNaturality.sec_closure_eq' does not depend on any axioms\nClosedFamily.Closure.sec_closure_eq {X R : Type} (D : ClosedFamily.Family X R) :\n  ClosedFamily.Sec (ClosedFamily.Closure.closure D) = ClosedFamily.Sec D\n'ClosedFamily.Closure.sec_closure_eq' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.natural_iff_natural_closure {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) (σ : WitnessedDifference.FamilyClosureNaturality.Sec E) :\n  WitnessedDifference.FamilyClosureNaturality.IsNatural E σ ↔\n    WitnessedDifference.FamilyClosureNaturality.IsNatural (WitnessedDifference.FamilyClosureNaturality.closure E) σ\n'WitnessedDifference.FamilyClosureNaturality.natural_iff_natural_closure' does not depend on any axioms\nClosedFamily.Closure.natural_iff_natural_closure {X R : Type} (D : ClosedFamily.Family X R) (s : ClosedFamily.Sec D) :\n  ClosedFamily.IsNatural D s ↔ ClosedFamily.IsNatural (ClosedFamily.Closure.closure D) s\n'ClosedFamily.Closure.natural_iff_natural_closure' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.natural_closure_closure {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) (σ : WitnessedDifference.FamilyClosureNaturality.Sec E) :\n  WitnessedDifference.FamilyClosureNaturality.IsNatural (WitnessedDifference.FamilyClosureNaturality.closure E) σ ↔\n    WitnessedDifference.FamilyClosureNaturality.IsNatural\n      (WitnessedDifference.FamilyClosureNaturality.closure (WitnessedDifference.FamilyClosureNaturality.closure E)) σ\n'WitnessedDifference.FamilyClosureNaturality.natural_closure_closure' does not depend on any axioms\nClosedFamily.Closure.natural_closure_closure {X R : Type} (D : ClosedFamily.Family X R) (s : ClosedFamily.Sec D) :\n  ClosedFamily.IsNatural (ClosedFamily.Closure.closure D) s ↔\n    ClosedFamily.IsNatural (ClosedFamily.Closure.closure (ClosedFamily.Closure.closure D)) s\n'ClosedFamily.Closure.natural_closure_closure' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_refl {X R : Type}\n  (P : WitnessedDifference.FamilyClosureNaturality.DiffObs X R)\n  (u : WitnessedDifference.FamilyClosureNaturality.NonZeroPair P) :\n  (WitnessedDifference.FamilyClosureNaturality.PresIso.refl P).mapPair u = u\n'WitnessedDifference.FamilyClosureNaturality.mapPair_refl' does not depend on any axioms\nPresentationNaturality.mapPair_refl {X R : Type} (O : DiffInterface.DiffObs X R) (p : ContactKernel.NonZeroPair O) :\n  (PresentationNaturality.PresIso.refl O).mapPair p = p\n'PresentationNaturality.mapPair_refl' does not depend on any axioms\nClosedFamily.mapPair_refl {X R : Type} (O : ClosedFamily.DiffObs X R) (p : ClosedFamily.NonZeroPair O) :\n  (ClosedFamily.PresIso.refl O).mapPair p = p\n'ClosedFamily.mapPair_refl' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_one {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) (e : E.Arr)\n  (t : WitnessedDifference.FamilyClosureNaturality.NonZeroPair (E.obs (E.src e))) :\n  (WitnessedDifference.FamilyClosureNaturality.pathIso E\n          (WitnessedDifference.FamilyClosureNaturality.Path.one e)).mapPair\n      t =\n    (E.iso e).mapPair t\n'WitnessedDifference.FamilyClosureNaturality.mapPair_one' does not depend on any axioms\nClosedFamily.Closure.mapPair_one {X R : Type} (D : ClosedFamily.Family X R) (f : D.Arr)\n  (x : ClosedFamily.NonZeroPair (D.obs (D.src f))) :\n  (ClosedFamily.Closure.pathIso D (ClosedFamily.Closure.Path.one f)).mapPair x = (D.iso f).mapPair x\n'ClosedFamily.Closure.mapPair_one' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_nil {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) (i : E.Obj)\n  (t : WitnessedDifference.FamilyClosureNaturality.NonZeroPair (E.obs i)) :\n  (WitnessedDifference.FamilyClosureNaturality.pathIso E\n          (WitnessedDifference.FamilyClosureNaturality.Path.nil i)).mapPair\n      t =\n    t\n'WitnessedDifference.FamilyClosureNaturality.mapPair_nil' does not depend on any axioms\nClosedFamily.Closure.mapPair_nil {X R : Type} (D : ClosedFamily.Family X R) (a : D.Obj)\n  (x : ClosedFamily.NonZeroPair (D.obs a)) :\n  (ClosedFamily.Closure.pathIso D (ClosedFamily.Closure.Path.nil a)).mapPair x = x\n'ClosedFamily.Closure.mapPair_nil' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_trans {X R X' R' X'' R'' : Type}\n  {P : WitnessedDifference.FamilyClosureNaturality.DiffObs X R}\n  {Q : WitnessedDifference.FamilyClosureNaturality.DiffObs X' R'}\n  {W : WitnessedDifference.FamilyClosureNaturality.DiffObs X'' R''}\n  (K : WitnessedDifference.FamilyClosureNaturality.PresIso P Q)\n  (L : WitnessedDifference.FamilyClosureNaturality.PresIso Q W)\n  (u : WitnessedDifference.FamilyClosureNaturality.NonZeroPair P) : (K.trans L).mapPair u = L.mapPair (K.mapPair u)\n'WitnessedDifference.FamilyClosureNaturality.mapPair_trans' does not depend on any axioms\nPresentationNaturality.mapPair_trans {X R X' R' X'' R'' : Type} {O : DiffInterface.DiffObs X R}\n  {O' : DiffInterface.DiffObs X' R'} {O'' : DiffInterface.DiffObs X'' R''} (F : PresentationNaturality.PresIso O O')\n  (G : PresentationNaturality.PresIso O' O'') (p : ContactKernel.NonZeroPair O) :\n  (F.trans G).mapPair p = G.mapPair (F.mapPair p)\n'PresentationNaturality.mapPair_trans' does not depend on any axioms\nClosedFamily.mapPair_trans {X R X' R' X'' R'' : Type} {O : ClosedFamily.DiffObs X R} {O' : ClosedFamily.DiffObs X' R'}\n  {O'' : ClosedFamily.DiffObs X'' R''} (F : ClosedFamily.PresIso O O') (G : ClosedFamily.PresIso O' O'')\n  (p : ClosedFamily.NonZeroPair O) : (F.trans G).mapPair p = G.mapPair (F.mapPair p)\n'ClosedFamily.mapPair_trans' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.zeroRel_transport {X R X' R' : Type}\n  {P : WitnessedDifference.FamilyClosureNaturality.DiffObs X R}\n  {Q : WitnessedDifference.FamilyClosureNaturality.DiffObs X' R'}\n  (K : WitnessedDifference.FamilyClosureNaturality.PresIso P Q) (t k : X) :\n  WitnessedDifference.FamilyClosureNaturality.ZeroRel P t k ↔\n    WitnessedDifference.FamilyClosureNaturality.ZeroRel Q (K.car.fwd t) (K.car.fwd k)\n'WitnessedDifference.FamilyClosureNaturality.zeroRel_transport' does not depend on any axioms\nPresentationNaturality.zeroRel_transport {X R X' R' : Type} {O : DiffInterface.DiffObs X R}\n  {O' : DiffInterface.DiffObs X' R'} (F : PresentationNaturality.PresIso O O') (x y : X) :\n  DiffInterface.ZeroRel O x y ↔ DiffInterface.ZeroRel O' (F.car.fwd x) (F.car.fwd y)\n'PresentationNaturality.zeroRel_transport' does not depend on any axioms\nClosedFamily.zeroRel_transport {X R X' R' : Type} {O : ClosedFamily.DiffObs X R} {O' : ClosedFamily.DiffObs X' R'}\n  (F : ClosedFamily.PresIso O O') (x y : X) :\n  ClosedFamily.ZeroRel O x y ↔ ClosedFamily.ZeroRel O' (F.car.fwd x) (F.car.fwd y)\n'ClosedFamily.zeroRel_transport' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.mapPair_symm_right {X R X' R' : Type}\n  {P : WitnessedDifference.FamilyClosureNaturality.DiffObs X R}\n  {Q : WitnessedDifference.FamilyClosureNaturality.DiffObs X' R'}\n  (K : WitnessedDifference.FamilyClosureNaturality.PresIso P Q)\n  (v : WitnessedDifference.FamilyClosureNaturality.NonZeroPair Q) : K.mapPair (K.symm.mapPair v) = v\n'WitnessedDifference.FamilyClosureNaturality.mapPair_symm_right' does not depend on any axioms\nPresentationNaturality.mapPair_symm_right {X R X' R' : Type} {O : DiffInterface.DiffObs X R}\n  {O' : DiffInterface.DiffObs X' R'} (F : PresentationNaturality.PresIso O O') (q : ContactKernel.NonZeroPair O') :\n  F.mapPair (F.symm.mapPair q) = q\n'PresentationNaturality.mapPair_symm_right' does not depend on any axioms\nClosedFamily.mapPair_symm_right {X R X' R' : Type} {O : ClosedFamily.DiffObs X R} {O' : ClosedFamily.DiffObs X' R'}\n  (F : ClosedFamily.PresIso O O') (q : ClosedFamily.NonZeroPair O') : F.mapPair (F.symm.mapPair q) = q\n'ClosedFamily.mapPair_symm_right' does not depend on any axioms\nWitnessedDifference.FamilyClosureNaturality.natural_symm {X R : Type}\n  (E : WitnessedDifference.FamilyClosureNaturality.Family X R) (σ : WitnessedDifference.FamilyClosureNaturality.Sec E)\n  (hσ : WitnessedDifference.FamilyClosureNaturality.IsNatural E σ) (e : E.Arr) :\n  (E.iso e).symm.mapPair (σ (E.tgt e)) = σ (E.src e)\n'WitnessedDifference.FamilyClosureNaturality.natural_symm' does not depend on any axioms\nClosedFamily.Closure.natural_symm {X R : Type} (D : ClosedFamily.Family X R) (s : ClosedFamily.Sec D)\n  (hs : ClosedFamily.IsNatural D s) (f : D.Arr) : (D.iso f).symm.mapPair (s (D.tgt f)) = s (D.src f)\n'ClosedFamily.Closure.natural_symm' does not depend on any axioms\nOmegaCodex.InterpreterVerdict.liftStep_quotes\n  (f :\n    OmegaCodex.InternalMetatheory.World → OmegaCodex.InternalMetatheory.Event → OmegaCodex.InternalMetatheory.World) :\n  OmegaCodex.InterpreterVerdict.Quotes (OmegaCodex.InterpreterVerdict.liftStep f)\n'OmegaCodex.InterpreterVerdict.liftStep_quotes' does not depend on any axioms\nResearchInterpreterVerdict.liftStep_quotes (s : Represented.World → Represented.Event → Represented.World) :\n  ResearchInterpreterVerdict.Quotes (ResearchInterpreterVerdict.liftStep s)\n'ResearchInterpreterVerdict.liftStep_quotes' does not depend on any axioms\nOmegaCodex.InterpreterVerdict.supp_ne_of_quiescent_ne {u u' : OmegaCodex.InternalMetatheory.World}\n  (hne : OmegaCodex.InternalMetatheory.quiescentB u ≠ OmegaCodex.InternalMetatheory.quiescentB u') :\n  OmegaCodex.InternalMetatheory.supp u ≠ OmegaCodex.InternalMetatheory.supp u'\n'OmegaCodex.InterpreterVerdict.supp_ne_of_quiescent_ne' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.supp_ne_of_quiescent_ne {w w' : Represented.World}\n  (h : Represented.quiescentB w ≠ Represented.quiescentB w') : Represented.supp w ≠ Represented.supp w'\n'ResearchInterpreterVerdict.supp_ne_of_quiescent_ne' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.codes_separated_needs_guard (k k' : OmegaCodex.InternalMetatheory.ConstitutionDesc)\n  (u : OmegaCodex.InternalMetatheory.World) (a : OmegaCodex.InternalMetatheory.Event)\n  (hne :\n    OmegaCodex.InternalMetatheory.quiescentB (OmegaCodex.InternalMetatheory.interpStep k u a) ≠\n      OmegaCodex.InternalMetatheory.quiescentB (OmegaCodex.InternalMetatheory.interpStep k' u a)) :\n  OmegaCodex.InterpreterVerdict.guardsPass u a = false\n'OmegaCodex.InterpreterVerdict.codes_separated_needs_guard' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.codes_separated_needs_guard (c d : Constitution.ConstitutionDesc) (w : Represented.World)\n  (e : Represented.Event)\n  (h :\n    Represented.quiescentB (Constitution.interpStep c w e) ≠ Represented.quiescentB (Constitution.interpStep d w e)) :\n  ResearchInterpreterVerdict.guardsPass w e = false\n'ResearchInterpreterVerdict.codes_separated_needs_guard' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.vsep_uncoded (m : OmegaCodex.InternalMetatheory.ConstitutionDesc) :\n  OmegaCodex.InterpreterVerdict.VSep (some m) none\n'OmegaCodex.InterpreterVerdict.vsep_uncoded' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.vsep_uncoded (d : Constitution.ConstitutionDesc) :\n  ResearchInterpreterVerdict.VSep (some d) none\n'ResearchInterpreterVerdict.vsep_uncoded' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.rstep_ne_lift\n  (f :\n    OmegaCodex.InternalMetatheory.World → OmegaCodex.InternalMetatheory.Event → OmegaCodex.InternalMetatheory.World) :\n  OmegaCodex.InterpreterVerdict.liftStep f ≠ OmegaCodex.InterpreterVerdict.rstep\n'OmegaCodex.InterpreterVerdict.rstep_ne_lift' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.rstep_ne_lift (s : Represented.World → Represented.Event → Represented.World) :\n  ResearchInterpreterVerdict.liftStep s ≠ ResearchInterpreterVerdict.rstep\n'ResearchInterpreterVerdict.rstep_ne_lift' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.liftStep_not_interprets\n  (f :\n    OmegaCodex.InternalMetatheory.World → OmegaCodex.InternalMetatheory.Event → OmegaCodex.InternalMetatheory.World) :\n  ¬OmegaCodex.InterpreterVerdict.Interprets (OmegaCodex.InterpreterVerdict.liftStep f)\n'OmegaCodex.InterpreterVerdict.liftStep_not_interprets' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.liftStep_not_interprets (s : Represented.World → Represented.Event → Represented.World) :\n  ¬ResearchInterpreterVerdict.Interprets (ResearchInterpreterVerdict.liftStep s)\n'ResearchInterpreterVerdict.liftStep_not_interprets' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.codes_agree_of_guardsPass (k : OmegaCodex.InternalMetatheory.ConstitutionDesc)\n  (u : OmegaCodex.InternalMetatheory.World) (a : OmegaCodex.InternalMetatheory.Event)\n  (hg : OmegaCodex.InterpreterVerdict.guardsPass u a = true) :\n  OmegaCodex.InternalMetatheory.interpStep k u a = OmegaCodex.InternalMetatheory.step u a\n'OmegaCodex.InterpreterVerdict.codes_agree_of_guardsPass' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.codes_agree_of_guardsPass (c : Constitution.ConstitutionDesc) (w : Represented.World)\n  (e : Represented.Event) (h : ResearchInterpreterVerdict.guardsPass w e = true) :\n  Constitution.interpStep c w e = Represented.step w e\n'ResearchInterpreterVerdict.codes_agree_of_guardsPass' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.aligned_trajectory (m : OmegaCodex.InternalMetatheory.ConstitutionDesc)\n  (u : OmegaCodex.InternalMetatheory.World) (as : List OmegaCodex.InternalMetatheory.Event) :\n  List.foldl (OmegaCodex.InterpreterVerdict.meaning (some m)) (m, u) as =\n    List.foldl (OmegaCodex.InterpreterVerdict.meaning none) (m, u) as\n'OmegaCodex.InterpreterVerdict.aligned_trajectory' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.aligned_trajectory (d : Constitution.ConstitutionDesc) (w : Represented.World)\n  (es : List Represented.Event) :\n  List.foldl (ResearchInterpreterVerdict.meaning (some d)) (d, w) es =\n    List.foldl (ResearchInterpreterVerdict.meaning none) (d, w) es\n'ResearchInterpreterVerdict.aligned_trajectory' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.wf_of_reqs_data {u u' : OmegaCodex.InternalMetatheory.World}\n  (hwf : OmegaCodex.InterpreterVerdict.WF u) (hreqs : u'.reqs = u.reqs) (hlen : u.data.length ≤ u'.data.length) :\n  OmegaCodex.InterpreterVerdict.WF u'\n'OmegaCodex.InterpreterVerdict.wf_of_reqs_data' does not depend on any axioms\nResearchInterpreterVerdict.wf_of_reqs_data {w w' : Represented.World} (hwf : Represented.WF w) (hr : w'.reqs = w.reqs)\n  (hd : w.data.length ≤ w'.data.length) : Represented.WF w'\n'ResearchInterpreterVerdict.wf_of_reqs_data' does not depend on any axioms\nOmegaCodex.InterpreterVerdict.lawful_unique_at\n  (g :\n    OmegaCodex.InterpreterVerdict.RWorld → OmegaCodex.InternalMetatheory.Event → OmegaCodex.InterpreterVerdict.RWorld)\n  (hi : OmegaCodex.InterpreterVerdict.Interprets g) (hq : OmegaCodex.InterpreterVerdict.Quotes g)\n  (k : OmegaCodex.InternalMetatheory.ConstitutionDesc) (u : OmegaCodex.InternalMetatheory.World)\n  (a : OmegaCodex.InternalMetatheory.Event) : g (k, u) a = OmegaCodex.InterpreterVerdict.rstep (k, u) a\n'OmegaCodex.InterpreterVerdict.lawful_unique_at' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.lawful_unique_at\n  (g : ResearchInterpreterVerdict.RWorld → Represented.Event → ResearchInterpreterVerdict.RWorld)\n  (h1 : ResearchInterpreterVerdict.Interprets g) (h2 : ResearchInterpreterVerdict.Quotes g)\n  (c : Constitution.ConstitutionDesc) (w : Represented.World) (e : Represented.Event) :\n  g (c, w) e = ResearchInterpreterVerdict.rstep (c, w) e\n'ResearchInterpreterVerdict.lawful_unique_at' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.coded_pair_not_vsep (m : OmegaCodex.InternalMetatheory.ConstitutionDesc) :\n  ¬OmegaCodex.InterpreterVerdict.VSep (some m) (some (OmegaCodex.InterpreterVerdict.flipDedup m))\n'OmegaCodex.InterpreterVerdict.coded_pair_not_vsep' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.coded_pair_not_vsep (d : Constitution.ConstitutionDesc) :\n  ¬ResearchInterpreterVerdict.VSep (some d) (some (ResearchInterpreterVerdict.flipDedup d))\n'ResearchInterpreterVerdict.coded_pair_not_vsep' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.vsep_symm (x y : Option OmegaCodex.InternalMetatheory.ConstitutionDesc)\n  (hxy : OmegaCodex.InterpreterVerdict.VSep x y) : OmegaCodex.InterpreterVerdict.VSep y x\n'OmegaCodex.InterpreterVerdict.vsep_symm' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.vsep_symm (x y : Option Constitution.ConstitutionDesc)\n  (h : ResearchInterpreterVerdict.VSep x y) : ResearchInterpreterVerdict.VSep y x\n'ResearchInterpreterVerdict.vsep_symm' depends on axioms: [propext, Quot.sound]\nOmegaCodex.InterpreterVerdict.lawful_unique\n  (g :\n    OmegaCodex.InterpreterVerdict.RWorld → OmegaCodex.InternalMetatheory.Event → OmegaCodex.InterpreterVerdict.RWorld)\n  (hi : OmegaCodex.InterpreterVerdict.Interprets g) (hq : OmegaCodex.InterpreterVerdict.Quotes g) :\n  g = OmegaCodex.InterpreterVerdict.rstep\n'OmegaCodex.InterpreterVerdict.lawful_unique' depends on axioms: [propext, Quot.sound]\nResearchInterpreterVerdict.lawful_unique\n  (g : ResearchInterpreterVerdict.RWorld → Represented.Event → ResearchInterpreterVerdict.RWorld)\n  (h1 : ResearchInterpreterVerdict.Interprets g) (h2 : ResearchInterpreterVerdict.Quotes g) :\n  g = ResearchInterpreterVerdict.rstep\n'ResearchInterpreterVerdict.lawful_unique' depends on axioms: [propext, Quot.sound]\n",
+    "axioms": {
+      "WitnessedDifference.FootprintCommutation.interferes_symm": [],
+      "Concurrency.interferes_symm": [],
+      "WitnessedDifference.FootprintCommutation.isDisjoint_symm": [],
+      "Concurrency.isDisjoint_symm": [],
+      "WitnessedDifference.FamilyClosureNaturality.negIso_moves": [],
+      "PresentationNaturality.negIso_fixed_point_free": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_symm_left": [],
+      "PresentationNaturality.mapPair_symm_left": [],
+      "ClosedFamily.mapPair_symm_left": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_oneInv": [],
+      "ClosedFamily.Closure.mapPair_oneInv": [],
+      "WitnessedDifference.FamilyClosureNaturality.sec_closure_eq": [],
+      "ClosedFamily.Closure.sec_closure_eq": [],
+      "WitnessedDifference.FamilyClosureNaturality.natural_iff_natural_closure": [],
+      "ClosedFamily.Closure.natural_iff_natural_closure": [],
+      "WitnessedDifference.FamilyClosureNaturality.natural_closure_closure": [],
+      "ClosedFamily.Closure.natural_closure_closure": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_refl": [],
+      "PresentationNaturality.mapPair_refl": [],
+      "ClosedFamily.mapPair_refl": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_one": [],
+      "ClosedFamily.Closure.mapPair_one": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_nil": [],
+      "ClosedFamily.Closure.mapPair_nil": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_trans": [],
+      "PresentationNaturality.mapPair_trans": [],
+      "ClosedFamily.mapPair_trans": [],
+      "WitnessedDifference.FamilyClosureNaturality.zeroRel_transport": [],
+      "PresentationNaturality.zeroRel_transport": [],
+      "ClosedFamily.zeroRel_transport": [],
+      "WitnessedDifference.FamilyClosureNaturality.mapPair_symm_right": [],
+      "PresentationNaturality.mapPair_symm_right": [],
+      "ClosedFamily.mapPair_symm_right": [],
+      "WitnessedDifference.FamilyClosureNaturality.natural_symm": [],
+      "ClosedFamily.Closure.natural_symm": [],
+      "OmegaCodex.InterpreterVerdict.liftStep_quotes": [],
+      "ResearchInterpreterVerdict.liftStep_quotes": [],
+      "OmegaCodex.InterpreterVerdict.supp_ne_of_quiescent_ne": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.supp_ne_of_quiescent_ne": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.codes_separated_needs_guard": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.codes_separated_needs_guard": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.vsep_uncoded": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.vsep_uncoded": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.rstep_ne_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.rstep_ne_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.liftStep_not_interprets": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.liftStep_not_interprets": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.codes_agree_of_guardsPass": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.codes_agree_of_guardsPass": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.aligned_trajectory": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.aligned_trajectory": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.wf_of_reqs_data": [],
+      "ResearchInterpreterVerdict.wf_of_reqs_data": [],
+      "OmegaCodex.InterpreterVerdict.lawful_unique_at": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.lawful_unique_at": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.coded_pair_not_vsep": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.coded_pair_not_vsep": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.vsep_symm": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.vsep_symm": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OmegaCodex.InterpreterVerdict.lawful_unique": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ResearchInterpreterVerdict.lawful_unique": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "bridge_replay": {
+    "text": "import InterpreterVerdict\nimport WitnessedDifference.FootprintCommutation\nimport WitnessedDifference.FamilyClosureNaturality\nimport ResearchInterpreterVerdict\nimport Footprint\nimport ClosedFamily.Closure\nimport Derivation.PresentationNaturality\n\nnamespace ArchitectureGenesisProbe\n\nnamespace Footprints\nopen WitnessedDifference.FootprintCommutation\n\ndef expand (f : Concurrency.Footprint) : Footprint where\n  reads\n    | .l1 => f.r1\n    | .l2 => f.r2\n    | .m => f.rm\n  writes\n    | .l1 => f.w1\n    | .l2 => f.w2\n    | .m => f.wm\n\ndef compress (f : Footprint) : Concurrency.Footprint :=\n  ⟨f.reads .l1, f.reads .l2, f.reads .m, f.writes .l1, f.writes .l2, f.writes .m⟩\n\ntheorem compress_expand (f : Concurrency.Footprint) : compress (expand f) = f := by\n  cases f\n  rfl\n\ntheorem expand_compress (f : Footprint) : expand (compress f) = f := by\n  cases f with\n  | mk r w =>\n    have hr : (expand (compress ⟨r,w⟩)).reads = r := by\n      funext loc\n      cases loc <;> rfl\n    have hw : (expand (compress ⟨r,w⟩)).writes = w := by\n      funext loc\n      cases loc <;> rfl\n    calc\n      expand (compress ⟨r,w⟩) =\n        ⟨(expand (compress ⟨r,w⟩)).reads, (expand (compress ⟨r,w⟩)).writes⟩ := rfl\n      _ = ⟨r,w⟩ := by rw [hr, hw]\n\ntheorem interference_agrees (f g : Concurrency.Footprint) :\n    interferes (expand f) (expand g) = Concurrency.interferes f g := rfl\n\ntheorem disjointness_agrees (f g : Concurrency.Footprint) :\n    isDisjoint (expand f) (expand g) = Concurrency.isDisjoint f g := rfl\n\ntheorem codex_disjoint_symmetry_from_genesis (f g : Footprint) :\n    isDisjoint f g = isDisjoint g f := by\n  calc\n    isDisjoint f g = isDisjoint (expand (compress f)) (expand (compress g)) := by\n      rw [expand_compress, expand_compress]\n    _ = Concurrency.isDisjoint (compress f) (compress g) := disjointness_agrees _ _\n    _ = Concurrency.isDisjoint (compress g) (compress f) := Concurrency.isDisjoint_symm _ _\n    _ = isDisjoint (expand (compress g)) (expand (compress f)) := (disjointness_agrees _ _).symm\n    _ = isDisjoint g f := by rw [expand_compress, expand_compress]\nend Footprints\n\nnamespace Families\nopen WitnessedDifference.FamilyClosureNaturality\n\ndef moveObserver {X R : Type} (O : ClosedFamily.DiffObs X R) : DiffObs X R :=\n  ⟨O.delta, O.Zero, O.zero_refl, O.zero_symm, O.zero_trans⟩\n\ndef moveBijection {A B : Type} (f : ClosedFamily.Bij A B) : Bij A B :=\n  ⟨f.fwd, f.bwd, f.fwd_bwd, f.bwd_fwd⟩\n\ndef moveIso {X R Y S : Type} {O : ClosedFamily.DiffObs X R} {P : ClosedFamily.DiffObs Y S}\n    (f : ClosedFamily.PresIso O P) : PresIso (moveObserver O) (moveObserver P) :=\n  ⟨moveBijection f.car, moveBijection f.res, f.delta_transport, f.zero_transport⟩\n\ndef moveFamily {X R : Type} (D : ClosedFamily.Family X R) : Family X R :=\n  ⟨D.Obj, fun i => moveObserver (D.obs i), D.Arr, D.src, D.tgt, fun e => moveIso (D.iso e)⟩\n\ntheorem pair_transport_agrees {X R Y S : Type} {O : ClosedFamily.DiffObs X R}\n    {P : ClosedFamily.DiffObs Y S} (f : ClosedFamily.PresIso O P) (p : ClosedFamily.NonZeroPair O) :\n    (moveIso f).mapPair p = f.mapPair p := rfl\n\ntheorem section_type_agrees {X R : Type} (D : ClosedFamily.Family X R) :\n    Sec (moveFamily D) = ClosedFamily.Sec D := rfl\n\ntheorem natural_at_declared_arrows_agrees {X R : Type} (D : ClosedFamily.Family X R)\n    (s : ClosedFamily.Sec D) :\n    ClosedFamily.IsNatural D s ↔ IsNatural (moveFamily D) s := Iff.rfl\n\ntheorem closure_naturality_agrees {X R : Type} (D : ClosedFamily.Family X R)\n    (s : ClosedFamily.Sec D) :\n    ClosedFamily.IsNatural (ClosedFamily.Closure.closure D) s ↔\n      IsNatural (closure (moveFamily D)) s :=\n  (ClosedFamily.Closure.natural_iff_natural_closure D s).symm.trans\n    ((natural_at_declared_arrows_agrees D s).trans (natural_iff_natural_closure (moveFamily D) s))\nend Families\n\nnamespace Interpreter\nopen OmegaCodex.InternalMetatheory\n\ndef moveWorld (w : Represented.World) : World :=\n  ⟨w.data, w.views, w.reqs, w.refusals, w.budget, w.augLicensed, w.notes⟩\n\ndef moveDescription (k : Constitution.ConstitutionDesc) : ConstitutionDesc :=\n  ⟨k.dedupAdmit, k.guardRequire, k.guardAccept, k.gateBudget, k.gateLicense, k.certRefusal⟩\n\ndef moveEvent : Represented.Event → Event\n  | .admitTok t => .admitTok t\n  | .require i j => .require i j\n  | .mark v p => .mark v p\n  | .addView v => .addView v\n  | .refuse i j => .refuse i j\n  | .note n => .note n\n  | .setBudget n => .setBudget n\n  | .setAugLicense b => .setAugLicense b\n\ntheorem quiescence_agrees (w : Represented.World) :\n    quiescentB (moveWorld w) = Represented.quiescentB w := rfl\n\nprivate theorem map_if {A B : Type} (f : A → B) (p : Prop) [Decidable p] (a b : A) :\n    f (if p then a else b) = if p then f a else f b := by\n  by_cases h : p <;> simp [h]\n\ntheorem interpreter_step_agrees (k : Constitution.ConstitutionDesc) (w : Represented.World)\n    (e : Represented.Event) :\n    moveWorld (Constitution.interpStep k w e) = interpStep (moveDescription k) (moveWorld w) (moveEvent e) := by\n  cases e <;> simp only [moveEvent, Constitution.interpStep, interpStep]\n  all_goals first | rfl | (rw [map_if moveWorld] <;> rfl)\n\ntheorem interpreter_trace_agrees (k : Constitution.ConstitutionDesc) (w : Represented.World)\n    (events : List Represented.Event) :\n    moveWorld (events.foldl (Constitution.interpStep k) w) =\n      (events.map moveEvent).foldl (interpStep (moveDescription k)) (moveWorld w) := by\n  induction events generalizing w with\n  | nil => rfl\n  | cons e tail ih =>\n    simp only [List.foldl_cons, List.map_cons]\n    rw [← interpreter_step_agrees, ← ih]\nend Interpreter\n\n#print axioms Footprints.compress_expand\n#print axioms Footprints.expand_compress\n#print axioms Footprints.interference_agrees\n#print axioms Footprints.disjointness_agrees\n#print axioms Footprints.codex_disjoint_symmetry_from_genesis\n#print axioms Families.pair_transport_agrees\n#print axioms Families.section_type_agrees\n#print axioms Families.natural_at_declared_arrows_agrees\n#print axioms Families.closure_naturality_agrees\n#print axioms Interpreter.quiescence_agrees\n#print axioms Interpreter.interpreter_step_agrees\n#print axioms Interpreter.interpreter_trace_agrees\nend ArchitectureGenesisProbe\n",
+    "sha256": "ecfefb2fc9b1a942fb876bb2436ee4bc2d1cd2ba17809d6d337a8789878b9984",
+    "stdout": "'ArchitectureGenesisProbe.Footprints.compress_expand' does not depend on any axioms\n'ArchitectureGenesisProbe.Footprints.expand_compress' depends on axioms: [Quot.sound]\n'ArchitectureGenesisProbe.Footprints.interference_agrees' does not depend on any axioms\n'ArchitectureGenesisProbe.Footprints.disjointness_agrees' does not depend on any axioms\n'ArchitectureGenesisProbe.Footprints.codex_disjoint_symmetry_from_genesis' depends on axioms: [Quot.sound]\n'ArchitectureGenesisProbe.Families.pair_transport_agrees' does not depend on any axioms\n'ArchitectureGenesisProbe.Families.section_type_agrees' does not depend on any axioms\n'ArchitectureGenesisProbe.Families.natural_at_declared_arrows_agrees' does not depend on any axioms\n'ArchitectureGenesisProbe.Families.closure_naturality_agrees' does not depend on any axioms\n'ArchitectureGenesisProbe.Interpreter.quiescence_agrees' depends on axioms: [propext, Quot.sound]\n'ArchitectureGenesisProbe.Interpreter.interpreter_step_agrees' depends on axioms: [propext, Quot.sound]\n'ArchitectureGenesisProbe.Interpreter.interpreter_trace_agrees' depends on axioms: [propext, Quot.sound]\n",
+    "axioms": {
+      "ArchitectureGenesisProbe.Footprints.compress_expand": [],
+      "ArchitectureGenesisProbe.Footprints.expand_compress": [
+        "Quot.sound"
+      ],
+      "ArchitectureGenesisProbe.Footprints.interference_agrees": [],
+      "ArchitectureGenesisProbe.Footprints.disjointness_agrees": [],
+      "ArchitectureGenesisProbe.Footprints.codex_disjoint_symmetry_from_genesis": [
+        "Quot.sound"
+      ],
+      "ArchitectureGenesisProbe.Families.pair_transport_agrees": [],
+      "ArchitectureGenesisProbe.Families.section_type_agrees": [],
+      "ArchitectureGenesisProbe.Families.natural_at_declared_arrows_agrees": [],
+      "ArchitectureGenesisProbe.Families.closure_naturality_agrees": [],
+      "ArchitectureGenesisProbe.Interpreter.quiescence_agrees": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ArchitectureGenesisProbe.Interpreter.interpreter_step_agrees": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ArchitectureGenesisProbe.Interpreter.interpreter_trace_agrees": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "snapshot_custody": {
+    "source_refs": [
+      {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation/PresentationNaturality.lean",
+        "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+        "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+      },
+      {
+        "repo": "19L57G1",
+        "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "path": "lean4/Derivation/PresentationNaturality.lean",
+        "blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+        "sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7"
+      },
+      {
+        "repo": "theory_of_finite_quantum_mechanics",
+        "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "lean4/Imported/GenesisDerivation/Derivation/PresentationNaturality.lean",
+        "blob": "92ef03ded9b0dfedf1b327a1e4c510be08a26481",
+        "sha256": "657309941496a0eafd384997446a0218260670aa90a86ee6bf5ae016d6749254"
+      }
+    ],
+    "pfp_git_bytes_exact": true,
+    "tfq_original_text_exact_after_projection": true,
+    "tfq_projection": "Normalize LF, remove the nine-line provenance header, and drop the Imported.GenesisDerivation. prefix from the import.",
+    "tfq_sampled_coordinates": [
+      {
+        "theorem": "negIso_fixed_point_free",
+        "pinned_tfq": 318,
+        "pinned_genesis": 309,
+        "same": true
+      },
+      {
+        "theorem": "mapPair_symm_left",
+        "pinned_tfq": 483,
+        "pinned_genesis": 474,
+        "same": true
+      },
+      {
+        "theorem": "mapPair_refl",
+        "pinned_tfq": 471,
+        "pinned_genesis": 462,
+        "same": true
+      },
+      {
+        "theorem": "mapPair_trans",
+        "pinned_tfq": 476,
+        "pinned_genesis": 467,
+        "same": true
+      },
+      {
+        "theorem": "zeroRel_transport",
+        "pinned_tfq": 137,
+        "pinned_genesis": 128,
+        "same": true
+      },
+      {
+        "theorem": "mapPair_symm_right",
+        "pinned_tfq": 490,
+        "pinned_genesis": 481,
+        "same": true
+      }
+    ]
+  },
+  "related_derivations": {
+    "footprint": {
+      "id": "DER-128",
+      "pinned_dag": {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "dag/derivation_dag.json",
+        "line": 25855
+      },
+      "derivation_receipt": {
+        "repo": "omega_codex",
+        "pin": "cf7518990996e22d556997f8f269307085471e4f",
+        "path": "dag/derivations/integration/lean_receipts/wdp_footprint_commutation_verification.json"
+      },
+      "source_test": {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs",
+        "sha256": "13c840af41cd5ee83b995b9805e435572daecc723cb87aeb4c2f548d32f3e229",
+        "line": 156
+      },
+      "recipe_labels": [
+        "M1_pack2_lt_bound_swapped",
+        "M2_unpack3_drops_hypothesis",
+        "M3_pack3_bound_wrong_capacity",
+        "M4_disjoint_commutes_drops_disjointness_to_true",
+        "M5_single_disjoint_without_neq",
+        "M6_write_write_commute_claimed",
+        "M7_read_write_wrong_flag",
+        "M8_lying_footprint_respects_claimed",
+        "M9_left_right_comm_drops_range",
+        "M10_coupling_commutes_claimed",
+        "M11_alt_tape_wrong_entry",
+        "M12_tapes_claimed_equal",
+        "M13_outcome_differs_claimed",
+        "M14_destutter_without_solo_length",
+        "M15_adapter_disjointness_dropped",
+        "M16_fixture_b_c_disjoint_claimed",
+        "M17_fixture_swap_wrong_result",
+        "M18_guard_bound_changed",
+        "M19_locus2_solo_length",
+        "M20_mirror_locus_wrong_solo",
+        "M21_mirror_tape_wrong_entry",
+        "M22_solo_tape_wrong",
+        "M23_escape_stays_in_range",
+        "M24_update_commute_drops_neq",
+        "M25_leak_guard_made_local"
+      ],
+      "baseline_compiled": true,
+      "negative_compiles_rejected": 25,
+      "harness_tests_passed": 3
+    },
+    "family": {
+      "id": "DER-130",
+      "pinned_dag": {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "dag/derivation_dag.json",
+        "line": 26005
+      },
+      "derivation_receipt": {
+        "repo": "omega_codex",
+        "pin": "cf7518990996e22d556997f8f269307085471e4f",
+        "path": "dag/derivations/integration/lean_receipts/wdp_family_closure_naturality_verification.json"
+      },
+      "source_test": {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs",
+        "sha256": "4b9273731c24a6b98eb92a51c322b7732eb86a7a0721be51e1e2c5bf743a1ef7",
+        "line": 148
+      },
+      "recipe_labels": [
+        "M1_natural_symm_drops_naturality",
+        "M2_natural_on_path_drops_naturality",
+        "M3_isnatural_target_replaced_by_source",
+        "M4_negation_replaced_by_identity_on_carrier",
+        "M5_identity_family_uses_negation",
+        "M6_no_natural_claimed_for_identity_family",
+        "M7_closure_no_natural_claimed_for_identity",
+        "M8_negation_claimed_to_fix_a_pair",
+        "M9_backward_negation_claimed_to_fix",
+        "M10_word_forward_step_claimed_to_fix",
+        "M11_reversal_returns_other_pair",
+        "M12_zero_predicate_flipped",
+        "M13_has_natural_claimed_for_negation_family",
+        "M14_closure_iff_target_family_unclosed",
+        "M15_comp_law_order_swapped",
+        "M16_inv_law_without_reversal",
+        "M17_closureInv_acts_forwards",
+        "M18_closureComp_order_swapped",
+        "M19_exists_iff_one_sided_family",
+        "M20_closing_twice_compares_unclosed",
+        "M21_inv_definition_uses_forward_step",
+        "M22_comp_definition_swaps_operands",
+        "M23_pathIso_inverse_step_forward"
+      ],
+      "baseline_compiled": true,
+      "negative_compiles_rejected": 23,
+      "harness_tests_passed": 3
+    },
+    "interpreter": {
+      "id": "DER-143",
+      "pinned_dag": {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "dag/derivation_dag.json",
+        "line": 26888
+      },
+      "derivation_receipt": {
+        "repo": "omega_codex",
+        "pin": "cf7518990996e22d556997f8f269307085471e4f",
+        "path": "dag/derivations/integration/lean_receipts/interpreter_verdict_verification.json"
+      },
+      "source_test": {
+        "repo": "omega_codex",
+        "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "path": "code/rust/checks/checks_g08/tests/test_interpreter_verdict_mutations.rs",
+        "sha256": "89dc9f6cf2b9badc79fb331b70d31098709154f07ad72b72abbf9462deeed10c",
+        "line": 252
+      },
+      "recipe_labels": [
+        "M1_verdict_reads_negated_guard",
+        "M3_coded_member_against_itself",
+        "M4_quiescent_difference_gives_support_equality",
+        "M5_lawful_forces_guard_off",
+        "M6_unique_without_quotation",
+        "M7_cotrans_as_conjunction",
+        "M8_uncoded_separated_from_itself",
+        "M9_dedup_flip_replaced_by_guard_flip",
+        "M10_uncoded_iff_at_the_same_code",
+        "M11_require_guard_always_passes",
+        "M12_wf_allows_self_requirement",
+        "M13_acc_world_budget_zero",
+        "M14_accept_verdict_reads_wrong_bit",
+        "M15_wf_preserved_without_kernel_guard",
+        "M16_genesis_witness_accepted",
+        "M17_history_one_event_short",
+        "M20_flip_guard_is_identity",
+        "M2_witness_code_chosen_before_step",
+        "M18_wf_witness_code_chosen_before_step",
+        "M19_lift_witness_chosen_before_step",
+        "M21_obstruction_reads_guard_positively",
+        "M22_wf_witness_code_not_flipped",
+        "M23_kernel_lawful_for_dedup_off",
+        "M24_trajectory_from_flipped_code",
+        "M25_needs_guard_where_guards_pass",
+        "M26_unguarded_outcome_is_wf",
+        "M27_support_equal_to_step",
+        "M28_quotation_fixture_both_quote",
+        "M29_collapse_to_plain_irrefl_target",
+        "M30_lift_interprets"
+      ],
+      "baseline_compiled": true,
+      "negative_compiles_rejected": 30,
+      "harness_tests_passed": 3
+    }
+  },
+  "rust_harness": {
+    "run_checkout": "d6ffa44ae35fe1198f20a27cd5afbc9a35c9ddb5",
+    "mutation_gate": "OMEGA_TEST_LEAN_MUTATIONS=1",
+    "transcript_excerpt": "running 3 tests\ntest mutation_sites_occur_exactly_once ... ok\ntest test_mutations_fail_to_compile ... ok\ntest test_original_compiles ... ok\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.52s\nrunning 3 tests\ntest mutation_anchors_occur_exactly_once ... ok\ntest mutations_fail_to_compile ... ok\ntest original_compiles ... ok\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.61s\nrunning 3 tests\ntest mutation_anchors_occur_exactly_once ... ok\ntest mutations_fail_to_compile ... ok\ntest original_compiles ... ok\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 41.99s"
+  },
+  "limits": "Lean replay covers the Codex and Genesis declarations at the listed coordinates. The PFP and TFQ snapshots received a source-text custody check. The three Rust harnesses exercise the listed negative Lean compilations. The report makes no additional runtime, export equivalence or full-workspace claim."
+}

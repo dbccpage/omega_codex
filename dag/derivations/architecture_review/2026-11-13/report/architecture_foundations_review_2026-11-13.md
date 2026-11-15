@@ -16,6 +16,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [Genesis correspondence replay](../architecture_foundations_review_2026-11-13.md#genesis-footprints-family-closure-and-interpreter-replay) reviews 28 additional Lean binder groups. It checks three-locus footprint transport, naturality before and after free closure, and represented interpreter traces. Nine gated Rust tests passed. [Receipt](../evidence/lean_binder_correspondence/genesis_context_receipt.json)
+
 [ran] The [Lean binder scan](../architecture_foundations_review_2026-11-13.md#lean-binder-correspondence-and-carrier-checks) found 86 candidate groups and checked five. The LGGR and Codex prefix-breach theorems transfer in both directions. The Gram headers match after binder renaming, and the rational carrier admits a Gram entry of one quarter. [Receipt](../evidence/lean_binder_correspondence/receipt.json)
 
 [ran] The [LLM-turn consumer audit](../architecture_foundations_review_2026-11-13.md#llm-turn-schema-consumers-and-historical-custody) traces typed CLI and persistence admission alongside the packet-schema conformance checks and dates the retired Anomalon normal-form copy. Both pinned value objects agree on acceptance across 23 cases. The native digests differ on all 20 accepted cases. [Receipt](../evidence/json_schema_identity/consumer_receipt.json)
