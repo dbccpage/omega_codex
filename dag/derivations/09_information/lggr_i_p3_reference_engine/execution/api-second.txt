@@ -1,0 +1,49 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 0.90s
+     Running tests\test_lggr_epk.rs (code\rust\target\debug\deps\test_lggr_epk-2449f91a79ca9081.exe)
+
+running 10 tests
+test actual_lean_proofs_and_full_ordered_count_census ... ℹ [10/29] Replayed WitnessedDifference.LggrIFiveTraceSource
+info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:77:0: 'PaperAE004.local_green_global_red_counterexample' does not depend on any axioms
+info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:78:0: 'PaperAE004.deltaEval_range' does not depend on any axioms
+info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:79:0: 'PaperAE004.phone_identity_global_minus_local' does not depend on any axioms
+ℹ [18/29] Replayed WitnessedDifference.LggrIKernelComposition
+info: lean4/WitnessedDifference/LggrIKernelComposition.lean:321:0: 'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]
+info: lean4/WitnessedDifference/LggrIKernelComposition.lean:322:0: 'WitnessedDifference.LggrIKernelComposition.Example.example_composition' depends on axioms: [propext, Quot.sound]
+ℹ [19/29] Replayed WitnessedDifference.LggrIEvaluatorResidual
+info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:93:0: 'WitnessedDifference.LggrIEvaluatorResidual.pointwise_residual' depends on axioms: [propext]
+info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:216:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_defect_corrected_independent_kernel' depends on axioms: [propext,
+ Quot.sound]
+info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:217:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]
+Build completed successfully (29 jobs).
+
+
+thread 'actual_lean_proofs_and_full_ordered_count_census' (32908) panicked at checks\checks_g09\tests\test_lggr_epk.rs:880:9:
+assertion failed: text.contains(&format!("{name} ")) || text.contains(&format!("{name}:"))
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test algebraic_helpers_reuse_existing_models_and_retain_source_limits ... P3 algebra: 324 four-term cases; existing activation/expert APIs reused
+ok
+test all_ordered_samples_match_source_counts_rates_and_failure_partition ... P3 metrics: 4680 ordered samples; rate bit differences=0
+ok
+test all_three_weight_modes_match_source_with_overflow_and_zero_coefficients ... P3 weights: 480 kernel/residual source pairs matched; bit differences=0
+ok
+test complete_report_validation_matches_source_realizability_and_rejects_corruption ... P3 reports: 754 realizability rows matched; 43 malformed-field controls rejected
+ok
+test detector_warns_from_actual_cut_and_preserves_flag_order ... P3 detector: 657 source rows matched; 9 actual cut variants
+ok
+test explicit_and_inferred_boundary_censuses_match_source ... P3 G1: 1377 source rows matched, including reverse membership and duplicate pairs
+ok
+test kernel_defaults_aliases_callback_order_and_validation ... ok
+test state_path_metadata_and_constructor_contracts ... P3 construction: 17 invalid scalar controls rejected; metadata affects pair identity
+ok
+test strict_verdicts_every_call_form_and_aliases ... ok
+
+failures:
+
+failures:
+    actual_lean_proofs_and_full_ordered_count_census
+
+test result: FAILED. 9 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.43s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_lggr_epk`

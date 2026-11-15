@@ -4571,6 +4571,15 @@
       "missing_integration": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
       "missing_e2e": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
       "missing_mutation": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs."
+    },
+    "DER-9131": {
+      "soundness": "Author review only. Source-bound typed implementation fact; 21 unchanged Lean proofs are reused for exact supporting identities and 4680 count rows. No theorem covers the full Rust program or floating transcendental evaluation.",
+      "prose_vs_code": "All 139 declared API items, defaults, fields and aliases are mapped; all 130 source tests are classified. Twelve scoped tests and original-source differential evidence support the documented typed host domain.",
+      "boundaries_assumptions": "Explicit Rust host bounds, callback types, metadata equality and numerical tolerances. Declared G1 is separate from kernel execution; detector warnings remain sample-level observations. Published source bytes and unresolved analytic obligations are preserved.",
+      "missing_unit": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
+      "missing_integration": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
+      "missing_e2e": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
+      "missing_mutation": "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22700,6 +22709,38 @@
       },
       "missing_unit_tests": [
         "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs."
+      ],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [
+        "Main-branch integration is pending user merge; no LGGR retirement."
+      ],
+      "missing_mutation_tests": []
+    },
+    "DER-9131": {
+      "id": "DER-9131",
+      "code": "LGGR-I-P3-REFERENCE-ENGINE",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "title": "LGGR I P3: source-bound reference engine API with explicit Rust adaptations",
+      "review_provenance": "Implementation author reviewed scope, source correspondence and execution; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_lggr_epk.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
+          "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
+          "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
+          "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 15,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs."
       ],
       "missing_integration_tests": [],
       "missing_end_to_end_tests": [

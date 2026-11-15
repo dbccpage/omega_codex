@@ -181,3 +181,13 @@ dag/derivations/archive_review/lggr_volume_i_p1/*.txt -text -whitespace
 dag/derivations/09_information/lggr_i_p2_synthetic_figures/** -text
 dag/derivations/09_information/lggr_i_p2_synthetic_figures/execution/*.txt -whitespace
 dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/** -whitespace
+
+# Preserve P3 captured evidence bytes and source snapshots.
+dag/derivations/09_information/lggr_i_p3_reference_engine/execution/** -text -whitespace
+dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json -text -whitespace
+
+# P3 receipts compare these files byte for byte.
+/lake-manifest.json -text
+/dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json -text
+/dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json -text
+/dag/derivations/09_information/lggr_i_p3_reference_engine/P3Oracle.lean -text

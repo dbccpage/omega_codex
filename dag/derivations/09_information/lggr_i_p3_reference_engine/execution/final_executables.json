@@ -1,0 +1,57 @@
+[
+  {
+    "name": "wdp_adversarial_critiques",
+    "path": "code/rust/target/debug/deps/wdp_adversarial_critiques-dd3bb746419ed941.exe",
+    "sha256": "d04e814eadb3d94a56f26b83824950736198572512954f6326a5666734b7dc6c"
+  },
+  {
+    "name": "test_adversarial_dag_stress",
+    "path": "code/rust/target/debug/deps/test_adversarial_dag_stress-fb3728a28da117a1.exe",
+    "sha256": "711837bc0ce1a691d989741811be2f0562a03a26da877fc2af25d46af6f45d1f"
+  },
+  {
+    "name": "test_build_dag",
+    "path": "code/rust/target/debug/deps/test_build_dag-cf4352760f2d8269.exe",
+    "sha256": "15f3d2a48f36e9905eaec167ce0f83024cf911ef97d00c1beaf85e9b84d5d580"
+  },
+  {
+    "name": "test_dag_mutations",
+    "path": "code/rust/target/debug/deps/test_dag_mutations-c63922ef0861c22f.exe",
+    "sha256": "29f62513555a63ba7c734721a113510d34d203a9124d5744db06f644eb0ded9e"
+  },
+  {
+    "name": "test_e2e_wdp_suite",
+    "path": "code/rust/target/debug/deps/test_e2e_wdp_suite-912b9a6a0b57908f.exe",
+    "sha256": "0c9dcd95a76ede2ae41d2f931d2d96c3c5facdb8d7f74201cddcda608f179d3c"
+  },
+  {
+    "name": "test_derivation_dag",
+    "path": "code/rust/target/debug/deps/test_derivation_dag-4c1232841d7393fa.exe",
+    "sha256": "5297fffbff91021b9e24da2416d9999717f60931b356584f70a14a991e5d70b5"
+  },
+  {
+    "name": "test_test_gap_catalog",
+    "path": "code/rust/target/debug/deps/test_test_gap_catalog-7e23e65727374d07.exe",
+    "sha256": "9c572cff981f9bec707776573582f59ad4838e02d01e75bee5f4e47e9c0ab654"
+  },
+  {
+    "name": "test_codex_spine",
+    "path": "code/rust/target/debug/deps/test_codex_spine-d7bb4bcafc77846c.exe",
+    "sha256": "85b87ecb49f519dc1a2c58f03bbd04925351a165540dc85db908b3f62936d4ce"
+  },
+  {
+    "name": "test_dag_scope_counts",
+    "path": "code/rust/target/debug/deps/test_dag_scope_counts-f2e11219a32417c1.exe",
+    "sha256": "be0f675f9c473da22b6a88b35fd121a54bd664566f7c62669a4d21426f3ab240"
+  },
+  {
+    "name": "test_tripartite_correspondence_audit",
+    "path": "code/rust/target/debug/deps/test_tripartite_correspondence_audit-d296f0e104062acc.exe",
+    "sha256": "1637780bc5553f69409b2ab2e56e4fc7977f44620d03bf03bab2f4ba9f015ed2"
+  },
+  {
+    "name": "test_single_crossing",
+    "path": "code/rust/target/debug/deps/test_single_crossing-9ee50365f619424e.exe",
+    "sha256": "e89bc46bfe488b02313610a1a334d911c67c5ad8038a7c30d36a3b2c24311d4d"
+  }
+]

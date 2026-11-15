@@ -30,3 +30,5 @@ pub mod expert_aggregation;
 pub mod lggr_synthetic_figures;
 
 pub mod lggr_synthetic_render;
+
+pub mod lggr_epk;

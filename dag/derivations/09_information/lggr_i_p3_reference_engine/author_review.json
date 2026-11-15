@@ -1,0 +1,69 @@
+{
+  "schema": "omega_codex.lggr_p3_author_review/1",
+  "reviewer": "implementation author",
+  "independent": false,
+  "findings": [
+    {
+      "id": "R1",
+      "status": "repaired",
+      "finding": "First inventory omitted annotated fields, constants, enum values and class aliases.",
+      "repair": "Expanded AST census to 139 items; every source test is separately classified."
+    },
+    {
+      "id": "R2",
+      "status": "repaired",
+      "finding": "Default serde_json metadata equality differs from Python numeric equality, and the initial port omitted dataclass hashes.",
+      "repair": "Explicit JSON numeric equality, generic custom metadata, metadata-excluding hashes and signed-zero regression."
+    },
+    {
+      "id": "R3",
+      "status": "repaired",
+      "finding": "Only single-boundary examples would not exercise the composition sum across boundary states.",
+      "repair": "Added 48 two-boundary API comparisons and missing-path controls."
+    },
+    {
+      "id": "R4",
+      "status": "repaired",
+      "finding": "Tiny PoE expected rational ratio exceeded a 32-epsilon illustrative bound due to log cancellation.",
+      "repair": "Retained the existing implementation; documented a 1e-12 bound for that analytical check. Captured metrics and weights retain their declared 32-epsilon differential criterion."
+    },
+    {
+      "id": "R5",
+      "status": "repaired",
+      "finding": "Lean type-output parser initially missed multiline headers or universe binders.",
+      "repair": "Match exact declaration name followed by end, space, colon or universe syntax; require a unique axiom report and actual 4680-row census."
+    },
+    {
+      "id": "R6",
+      "status": "retained boundary",
+      "finding": "Typed Rust does not implement the arbitrary dynamic Python ABI, ndarray shapes or unbounded integers.",
+      "repair": "Recorded exact fields/defaults and all host adaptations; preserved original source bytes; no all-input equivalence or deletion claim."
+    },
+    {
+      "id": "R7",
+      "status": "retained boundary",
+      "finding": "NaN tolerance and sample-only detector flags can be mistaken for stronger validation or adequacy claims.",
+      "repair": "Tests expose original limitations; default validated path and full report checks are distinguished."
+    },
+    {
+      "id": "R8",
+      "status": "repaired",
+      "finding": "The new ADV1 entry initially included three fields outside its seven-field schema.",
+      "repair": "Removed the extra metadata fields, regenerated catalog and reran the strict schema test; the original failed log is retained."
+    },
+    {
+      "id": "R9",
+      "status": "environment failure retained",
+      "finding": "Disk exhaustion interrupted the final repository regressions and the additional F3 replay.",
+      "repair": "Removed only this run's generated compiler .pdb files under Cargo target/debug; preserved all source, executables and evidence. Replayed the exact compiled checks; no failed proof control is counted as a successful rejection without a successful baseline."
+    }
+  ],
+  "remaining_in_scope": [],
+  "not_claimed": [
+    "Independent review",
+    "All-input formal equivalence",
+    "Full Volume I import",
+    "Main integration",
+    "LGGR retirement"
+  ]
+}

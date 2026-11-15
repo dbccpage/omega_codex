@@ -1,0 +1,18 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 4.76s
+     Running tests\test_lggr_epk.rs (code\rust\target\debug\deps\test_lggr_epk-2449f91a79ca9081.exe)
+
+running 5 tests
+test all_ordered_samples_match_source_counts_rates_and_failure_partition ... P3 metrics: 4680 ordered samples; rate bit differences=0
+ok
+test all_three_weight_modes_match_source_with_overflow_and_zero_coefficients ... P3 weights: 480 kernel/residual source pairs matched; bit differences=0
+ok
+test complete_report_validation_matches_source_realizability_and_rejects_corruption ... P3 reports: 754 realizability rows matched; 43 malformed-field controls rejected
+ok
+test detector_warns_from_actual_cut_and_preserves_flag_order ... P3 detector: 657 source rows matched; 9 actual cut variants
+ok
+test explicit_and_inferred_boundary_censuses_match_source ... P3 G1: 1377 source rows matched, including reverse membership and duplicate pairs
+ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+

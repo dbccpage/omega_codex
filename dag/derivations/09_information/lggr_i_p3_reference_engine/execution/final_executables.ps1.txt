@@ -1,0 +1,61 @@
+$ErrorActionPreference='Stop'
+$env:PATH='C:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin;'+$env:PATH
+$env:CARGO_BUILD_JOBS='1'
+$env:TEMP=Join-Path (Get-Location) '.lake/tmp'
+$env:TMP=$env:TEMP
+$ErrorActionPreference='Continue'
+Write-Output 'START wdp_adversarial_critiques'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/wdp_adversarial_critiques-dd3bb746419ed941.exe' --test-threads=1 --nocapture *> '.lake/p3-final-wdp_adversarial_critiques.log'
+$code=$LASTEXITCODE
+Write-Output ('wdp_adversarial_critiques exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_adversarial_dag_stress'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_adversarial_dag_stress-fb3728a28da117a1.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_adversarial_dag_stress.log'
+$code=$LASTEXITCODE
+Write-Output ('test_adversarial_dag_stress exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_build_dag'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_build_dag-cf4352760f2d8269.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_build_dag.log'
+$code=$LASTEXITCODE
+Write-Output ('test_build_dag exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_dag_mutations'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_dag_mutations-c63922ef0861c22f.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_dag_mutations.log'
+$code=$LASTEXITCODE
+Write-Output ('test_dag_mutations exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_e2e_wdp_suite'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_e2e_wdp_suite-912b9a6a0b57908f.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_e2e_wdp_suite.log'
+$code=$LASTEXITCODE
+Write-Output ('test_e2e_wdp_suite exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_derivation_dag'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_derivation_dag-4c1232841d7393fa.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_derivation_dag.log'
+$code=$LASTEXITCODE
+Write-Output ('test_derivation_dag exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_test_gap_catalog'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_test_gap_catalog-7e23e65727374d07.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_test_gap_catalog.log'
+$code=$LASTEXITCODE
+Write-Output ('test_test_gap_catalog exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_codex_spine'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_codex_spine-d7bb4bcafc77846c.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_codex_spine.log'
+$code=$LASTEXITCODE
+Write-Output ('test_codex_spine exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_dag_scope_counts'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_dag_scope_counts-f2e11219a32417c1.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_dag_scope_counts.log'
+$code=$LASTEXITCODE
+Write-Output ('test_dag_scope_counts exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_tripartite_correspondence_audit'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_tripartite_correspondence_audit-d296f0e104062acc.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_tripartite_correspondence_audit.log'
+$code=$LASTEXITCODE
+Write-Output ('test_tripartite_correspondence_audit exit='+$code)
+if($code -ne 0){throw 'check failed'}
+Write-Output 'START test_single_crossing'
+& 'C:/Users/a343o/source/repos/lggr/.lake/omega-b2-import/code/rust/target/debug/deps/test_single_crossing-9ee50365f619424e.exe' --test-threads=1 --nocapture *> '.lake/p3-final-test_single_crossing.log'
+$code=$LASTEXITCODE
+Write-Output ('test_single_crossing exit='+$code)
+if($code -ne 0){throw 'check failed'}

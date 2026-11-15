@@ -1,0 +1,121 @@
+{
+  "integration_base": "7bb228fbb2c67d7afb2903bfebc16611065d5f74",
+  "previous_integration": "p2_integration_source_custody.json",
+  "preserves_original": "source_custody.json",
+  "schema": "omega_codex.f2_helper_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_parent_commit": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+  "source_claim": "LGGR-PI-F2 scalar helper and original two-case fixture",
+  "source_helper": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+  "source_helper_lines": [
+    994,
+    1007
+  ],
+  "source_test": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+  "source_test_lines": [
+    548,
+    555
+  ],
+  "source_lean": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+  "reused_theorems": [
+    "WitnessedDifference.ActivationScore.activation_derivative",
+    "WitnessedDifference.ActivationScore.activation_interior_condition",
+    "WitnessedDifference.ActivationScore.SourceAlgebra.activation_derivative_formula",
+    "WitnessedDifference.ActivationScore.SourceAlgebra.activation_first_order_condition"
+  ],
+  "inputs": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+      "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_foc.rs",
+      "sha256": "5c262baeea09ab871101e123a51230c2b9af6177892fb183348abf45680987bd"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "sha256": "22863759034ff687de16231905d695f17502bd44fd50a478889de1a11ed2031f"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/Cargo.toml",
+      "sha256": "a9f7e2988f6e7777682272b69f9bd0b1a6348e9557fc97e5d8b09ff9b46d5cd3"
+    },
+    {
+      "path": "code/rust/Cargo.lock",
+      "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/case_specification.json",
+      "sha256": "a160291ccb3e8c5ba1f0003b73978e486f369dde63324da3783dc92a9bc6f8fd"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/HelperOracle.lean",
+      "sha256": "587eecd0ce34d98e744b7bcce7518572fceba85fd0fbdf248d4f1214840e42d3"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/comparison.tsv",
+      "sha256": "9d668fdf42fda0e06f1ee09d332602e89923189f5898eb850d896cff22de0904"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+      "sha256": "ba449aec3f6913a5465c942a9310b74a5bf80b5ff96140fdc9f157ed8318a81c"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/evidence/lean.json",
+      "sha256": "6b579b99bd4a52c06e9af7128076784897da1865347acdbb743d42af172a5d6f"
+    }
+  ],
+  "software_model": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "path": "src/lean/Init/Data/Float/Model/Float.lean",
+    "sha256": "551f51ea383032324d4d2ba2248a9964695ace0d4435c3af2f28b97e7e9719ed",
+    "implementation": "Float.Model software binary64 operations, not Float native externs",
+    "scope": "Declared finite input corpus; no universal compiler correctness or Python object-model theorem."
+  },
+  "scope": "Binary64 scalar helper port with preserved operation order and strict comparison. Exact rational fixture values are evaluated through the existing ActivationScore definitions. The output is an approximate residual decision, not an optimum or derivative certificate. No Python process or archived legacy test suite is executed.",
+  "case_count": 729,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "remaining_derivation": "Literal real-valued host specialization and derivative compatibility.",
+  "reason": "P3 adds a module export to the shared checks_g09 library. The activation helper, original evidence, and test assertions are unchanged."
+}
