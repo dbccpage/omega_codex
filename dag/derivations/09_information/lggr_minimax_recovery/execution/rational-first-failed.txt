@@ -1,0 +1,34 @@
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:206:14: error: don't know how to synthesize implicit argument `b`
+  @scaled_le 0 (DecoderMinimax.listMax ?m.46) d (DecoderMinimax.listMax_nonneg ?m.46) hd
+context:
+X A : Type
+inst✝ : DecidableEq A
+p : X → A
+f : X → Rat
+hs : List X
+F : X → Int
+d : Int
+hd : 0 < d
+hscale : ∀ (x : X), x ∈ hs → scaled (F x) d = f x
+W : Int := ⋯
+⊢ Int
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:206:55: error: don't know how to synthesize placeholder for argument `l`
+context:
+X A : Type
+inst✝ : DecidableEq A
+p : X → A
+f : X → Rat
+hs : List X
+F : X → Int
+d : Int
+hd : 0 < d
+hscale : ∀ (x : X), x ∈ hs → scaled (F x) d = f x
+W : Int := ⋯
+⊢ List Int
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:206:9: error: failed to infer `have` declaration type
+'LggrMinimaxRecovery.rational_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.finite_common_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_pair_floor' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_optimum_is_ceiling' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.minimax_of_scale' depends on axioms: [propext, sorryAx, Quot.sound]
+'LggrMinimaxRecovery.rational_minimax' depends on axioms: [propext, sorryAx, Quot.sound]

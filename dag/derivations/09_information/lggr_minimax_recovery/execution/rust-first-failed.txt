@@ -1,0 +1,18 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+error[E0282]: type annotations needed
+  --> src\spine\information\lggr_minimax.rs:56:9
+   |
+56 |     let twice_scale = &scale * 2;
+   |         ^^^^^^^^^^^
+57 |     let midpoint_error = Q::new(canonical::worst(2, &f,
+58 |         &|x| sums[&table[x].0], &hs).into(), twice_scale.clone());
+   |                                              ----------- type must be known at this point
+   |
+help: consider giving `twice_scale` an explicit type
+   |
+56 |     let twice_scale: /* Type */ = &scale * 2;
+   |                    ++++++++++++
+
+For more information about this error, try `rustc --explain E0282`.
+error: could not compile `omega_codex_kernels` (lib) due to 1 previous error

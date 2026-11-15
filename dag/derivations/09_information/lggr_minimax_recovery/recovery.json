@@ -1,0 +1,241 @@
+{
+  "schema": "omega.lggr_minimax_recovery/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "canonical_node": "DER-219",
+  "direct_proof_dependencies": [
+    "DER-219",
+    "DER-153",
+    "TFQ-0660",
+    "DER-9124",
+    "DER-9125"
+  ],
+  "new_derivation_nodes": 0,
+  "new_dependency_edges": 2,
+  "status": "LOCAL_VERIFIED_PENDING_REVIEWED_REMOTE_PR",
+  "retirement_eligible": false,
+  "correspondence": [
+    {
+      "source": "C21 lower bound for every integer prediction",
+      "theorem": "LggrMinimaxRecovery.integer_pair_floor",
+      "derivation": "Specialize DER-219.scaled_pair_floor to two Bool states at scale 1."
+    },
+    {
+      "source": "All four conjuncts of LggrVII.observer_fiber_two_point_minimax",
+      "theorem": "LggrMinimaxRecovery.source_two_point",
+      "derivation": "Compile the byte-preserved source, prove absInt = qabs and apply the existing theorem."
+    },
+    {
+      "source": "C21 even-sum midpoint equality",
+      "theorem": "LggrMinimaxRecovery.even_midpoint_attains",
+      "derivation": "Retains a+b=2*m; consequence of the exact reused source theorem."
+    },
+    {
+      "source": "Both streaming monotonicity conjuncts cited by C21",
+      "theorem": "LggrMinimaxRecovery.source_streaming",
+      "derivation": "Transport source min/max; apply DER-153.addObs_spread_mono and retain ordered-endpoint nonnegativity."
+    },
+    {
+      "source": "C37 optimal integer decoder, including negative and odd sums",
+      "theorem": "LggrMinimaxRecovery.integer_optimum_is_ceiling",
+      "derivation": "DER-219 two-point floor plus integer division arithmetic, for all Int a<=b."
+    },
+    {
+      "source": "C37 odd-sum integer/rational gap",
+      "theorem": "LggrMinimaxRecovery.odd_sum_integer_gap",
+      "derivation": "Every integer decoder has doubled error strictly greater than b-a when (a+b)%2=1. Rational midpoint attainment follows by the rational theorem on the two-point table."
+    },
+    {
+      "source": "C22 finite integer targets and every rational decoder",
+      "theorem": "LggrMinimaxRecovery.rational_minimax",
+      "derivation": "Stronger rational-target result. Minimax records the maximal gap and witness, attained fibre endpoints, midpoint upper bound and least-bound property. This establishes an attained least uniform error bound, without a real infimum operator."
+    },
+    {
+      "source": "C22 integer decoder subcase",
+      "theorem": "LggrMinimaxRecovery.integer_decoder_bound",
+      "derivation": "Embed any integer report decoder with Q.ofInt."
+    },
+    {
+      "source": "O02 arbitrary finite rational minimax",
+      "theorem": "LggrMinimaxRecovery.rational_minimax",
+      "derivation": "Derive finite_common_scale by quotient/list induction, then transport DER-219 through minimax_of_scale."
+    },
+    {
+      "source": "O02 C14 component",
+      "canonical_node": "DER-115",
+      "prior_pr": 213,
+      "remote_commit": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+      "record": "../lggr_rational_duality/recovery.json",
+      "status": "EXISTING_REMOTE_VERIFIED"
+    }
+  ],
+  "runtime": {
+    "adapter": "code/rust/src/spine/information/lggr_minimax.rs",
+    "canonical_reuse": [
+      "decoder_minimax::lo_hi",
+      "decoder_minimax::mid",
+      "decoder_minimax::max_width",
+      "decoder_minimax::worst"
+    ],
+    "comparison": "Compile unchanged source minimax.rs; compare scaled source widths, midpoint errors and integer predictor errors with exact arithmetic. Independently compare pairwise diameters and native Lean constructed-Q values.",
+    "admissions": "Finite table and exact BigRational; canonical i64 operations checked before use. Explicit scaled-target, width, midpoint-sum and doubled-error overflow refusals strengthen the unchecked source contract.",
+    "integer_rounding": "i128 arithmetic, Euclidean division, u64 radius; every ordered i64 endpoint pair."
+  },
+  "proof_boundary": {
+    "carrier": "Constructed FiniteHermitianization.Q; finite List X; DecidableEq report type; Lean core host.",
+    "cost": "Least nonnegative uniform absolute-error bound over listed histories.",
+    "comparison_class": "All rational report functions; integer subcase via Q.ofInt.",
+    "empty": "Zero width/radius; nonnegative error-bound convention.",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forbidden": [
+      "sorryAx",
+      "Classical.choice"
+    ],
+    "real_host_claim": false
+  },
+  "remaining": [
+    "Pending reviewed remote PR and integration; not yet remote-main recovered.",
+    "No Python API, CLI, streaming service or complete publication-edition migration.",
+    "No source file or LGGR deletion; shared modules contain unrelated claims.",
+    "C14 historical recovery and original DER-219 receipts remain unchanged."
+  ],
+  "source_records": [
+    {
+      "id": "LGGR-C21",
+      "layer": "5_observer_floor",
+      "title": "Two-point fiber minimax lower bound (integer predictors)",
+      "statement": "On a fiber with integer target values a <= b, every integer prediction z has 2 max(|a - z|, |b - z|) >= b - a, with equality at m when a + b = 2m for an integer m.",
+      "status": "PROVED_LEAN",
+      "scope": "lower bound for every integer z; attainment only under the hypothesis a + b = 2m (m an integer)",
+      "sources": [
+        "README.md (observer-fiber minimax)"
+      ],
+      "lean_theorems": [
+        "LggrVII.observer_fiber_two_point_minimax",
+        "LggrVIII.streaming_observer_fiber_minimax_monotonicity"
+      ],
+      "rust_tests": [
+        "c21_two_point_fiber_minimax"
+      ],
+      "claim_correspondence": "AUTHOR_MATCHED",
+      "depends_on": [
+        "LGGR-C04"
+      ],
+      "archive_refs": [],
+      "notes": "Rescoped 2026-11-14 after review: the theorem does not cover odd a + b; see LGGR-C37."
+    },
+    {
+      "id": "LGGR-C37",
+      "layer": "5_observer_floor",
+      "title": "Integer two-point optimum is the ceiling",
+      "statement": "Over integer predictors, min_z max(|a - z|, |b - z|) = ceil((b - a)/2). When a + b is odd (e.g. a = 0, b = 1, optimum 1) the value (b - a)/2 is reached only by a rational predictor.",
+      "status": "TESTED_RUST",
+      "scope": "exhaustive for -5 <= a <= b <= 5",
+      "sources": [
+        "README.md (observer-fiber minimax)"
+      ],
+      "lean_theorems": [],
+      "rust_tests": [
+        "boundary_integer_two_point_optimum_is_ceiling"
+      ],
+      "claim_correspondence": "NOT_APPLICABLE",
+      "depends_on": [
+        "LGGR-C21"
+      ],
+      "archive_refs": [],
+      "notes": "Added 2026-11-14 from review finding 3. Not yet in Lean."
+    },
+    {
+      "id": "LGGR-C22",
+      "layer": "5_observer_floor",
+      "title": "General fiber minimax floor on a finite table",
+      "statement": "For O : H -> Y and integer f : H -> Z, over rational predictors g : Y -> Q, inf_g max_h |f(h) - g(O(h))| = (1/2) max_y W_f(y), attained by the fiber midpoint (which may be a half-integer). Every integer-valued predictor is bounded below by the same value.",
+      "status": "TESTED_RUST",
+      "scope": "exhaustive over all 3-history tables with binary observations and targets in {-2..2}",
+      "sources": [
+        "README.md (observer-fiber minimax)"
+      ],
+      "lean_theorems": [],
+      "rust_tests": [
+        "c22_general_fiber_minimax_floor"
+      ],
+      "claim_correspondence": "NOT_APPLICABLE",
+      "depends_on": [
+        "LGGR-C21"
+      ],
+      "archive_refs": [],
+      "notes": "Rust checks the lower bound over integer predictors and attainment by the rational midpoint (in doubled units). General multi-point statement is not yet in Lean."
+    },
+    {
+      "id": "LGGR-O02",
+      "layer": "9_open",
+      "title": "General weak duality and multi-point minimax in Lean",
+      "statement": "Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.",
+      "status": "OPEN",
+      "scope": "goal",
+      "sources": [],
+      "lean_theorems": [],
+      "rust_tests": [],
+      "claim_correspondence": "NOT_APPLICABLE",
+      "depends_on": [
+        "LGGR-C14",
+        "LGGR-C22"
+      ],
+      "archive_refs": [],
+      "notes": ""
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "dag/derivations/derivation_dag.json",
+      "git_blob": "5f2893138b6a8fc24e7b0e73f24eb11b3434b112",
+      "sha256": "6156481baf5e1b29bf408901101999165539875b36b7146e3ac22dcb53d0cc98",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/dag/derivations/derivation_dag.json"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "92cd8ccc4dd984753b34c19e3e2468c6e4e057fb",
+      "sha256": "8c9506a68d8ca0e8f65dacae8b36e4adbbbccd32f4f9144909ab754976d6c434",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/README.md"
+    },
+    {
+      "path": "code/rust/src/minimax.rs",
+      "git_blob": "cabe5747c425354f74faa3929a42b81c6a8668ae",
+      "sha256": "75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/code/rust/src/minimax.rs"
+    },
+    {
+      "path": "code/rust/tests/derivations.rs",
+      "git_blob": "796d87b929fdd57c7c97c1cc91e50d535bd86ec2",
+      "sha256": "64791942ea9c551b8c44badf988ed751372a4b66901eb88c49d55482e5c20961",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/code/rust/tests/derivations.rs"
+    },
+    {
+      "path": "code/rust/tests/boundary.rs",
+      "git_blob": "b33af44ad26a8bd138e6336c44e9faf21fdb5712",
+      "sha256": "a2218c15555ae6567e203469af6b8ff07bff5f224d492461cf74916d817bae7a",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/code/rust/tests/boundary.rs"
+    },
+    {
+      "path": "lean4/LggrVII.lean",
+      "git_blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/lean4/LggrVII.lean"
+    },
+    {
+      "path": "lean4/LggrVIII.lean",
+      "git_blob": "2cc19f21d69dae4714f801dd544294b33516e3ab",
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/lean4/LggrVIII.lean"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob": "636f75f4df1c09480e94ae5da4dd2b32c639d1cb",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/LICENSE"
+    }
+  ]
+}
