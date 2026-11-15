@@ -441,6 +441,7 @@ Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits
 [DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain
 theorems from PR #180 with a separate source-bound receipt and type census.
 The original proof and historical evidence are unchanged. The Atlas and ledger
-now cover 591 DAG nodes after integrating the ten Engine evidence nodes. Real-host specialization remains open; no complete F2
+now cover 592 DAG nodes after integrating the ten Engine evidence nodes and the
+crash-window result. Real-host specialization remains open; no complete F2
 import or deletion eligibility is claimed. See the
 [registration report](../dag/derivations/09_information/f2_interval_registration/README.md).

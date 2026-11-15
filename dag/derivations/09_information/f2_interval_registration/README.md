@@ -16,6 +16,10 @@ DER-383's crash-window result and has its own
 [validation record](integration_cd70.json). The combined registry has 592 nodes,
 375 modules and 10,087 theorems; the F2 source and its 24 declarations are unchanged.
 
+The [PR #184 review](review.md) records the Atlas and pending-catalog repairs,
+fresh checks and the interrupted first graph attempt. Earlier execution records
+remain historical; [review.json](review.json) binds the repaired inputs.
+
 ## Assumptions and result
 
 The supplied scalar host is a decidably linearly ordered field with the existing
@@ -71,9 +75,10 @@ calculus. `complete_f2_import` and `lggr_deletion_eligible` remain false.
 Real-carrier identification and native derivative/norm/topology compatibility
 remain open. Default-library promotion is not part of this registration.
 Integration with the standard gated-execution recorder also remains open.
-Independent adversarial review remains pending in the gap catalog. Its
-review-derived commentary is not a fresh review of this slice; current
-dependency edges are checked against the DAG by the registration target.
+Independent adversarial review remains pending in the gap catalog. Pending
+entries report current dependency counts directly from the DAG and label the
+assessment as pending; historical authored review inputs remain unchanged.
+The registration target independently checks this node's dependency edges.
 Optimum existence, sufficiency, uniqueness, F3/single crossing and empirical
 identification of C and D remain separate. Compiler and hardware work stay
 stopped. Review this slice before implementing anything further.

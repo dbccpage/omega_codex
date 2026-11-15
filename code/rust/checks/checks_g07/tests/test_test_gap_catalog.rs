@@ -177,8 +177,16 @@ fn all_gap_categories_contain_valid_items_or_execution_evidence() {
 fn both_adversaries_represented_in_test_categories() {
     let c = catalog();
     let audit = read_json("dag/tripartite_correspondence_audit.json").expect("audit JSON");
+    let dag = codex_check_common::dag().unwrap();
     for (nid, node) in nodes(&c) {
         if review_pending(node) {
+            for (field, endpoint) in [("incoming_edge_count", "to"), ("outgoing_edge_count", "from")] {
+                let count = dag["edges"].as_array().unwrap().iter()
+                    .filter(|edge| edge[endpoint] == nid.as_str()).count();
+                assert_eq!(node["current_coverage"][field], count, "Pending node {nid}: {field}");
+            }
+            assert_eq!(node["adversary_2_findings"]["mechanization_assessment"],
+                "Independent adversarial assessment is pending; execution status is reported separately.");
             // Machine execution state is independent of authored adversarial review.
             // Pending nodes may carry automatic gated-status rows, never invented critique.
             let audited = audit["nodes"].as_array().unwrap().iter()
