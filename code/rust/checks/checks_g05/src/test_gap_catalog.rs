@@ -450,7 +450,18 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         let non_meta = node_checks.iter().any(|c| !is_meta_check(c));
         let standalone = non_meta || rust;
         let meta_only = !node_checks.is_empty() && !standalone;
-        let edge = |k: &str| cov2.get(k).cloned().unwrap_or_else(|| J::i(0));
+        // A pending review has no authored edge census. Read its current graph
+        // instead of propagating the zero defaults from an earlier generation.
+        // Reviewed entries retain their historical review inputs.
+        let edge = |k: &str| {
+            if review_pending {
+                let endpoint = if k == "incoming_edge_count" { "to" } else { "from" };
+                J::i(inp.dag.g("edges").items().iter()
+                    .filter(|e| e.g(endpoint).as_str() == Some(nid.as_str())).count())
+            } else {
+                cov2.get(k).cloned().unwrap_or_else(|| J::i(0))
+            }
+        };
         let strs = |v: &Vec<String>| J::arr(v.iter().map(|s| J::s(s.clone())));
 
         let mut entry = J::obj([
@@ -487,7 +498,9 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                     ("role", J::s("Mechanization and Integration Architecture")),
                     (
                         "mechanization_assessment",
-                        J::s(if adv2_meta_only {
+                        J::s(if review_pending {
+                            "Independent adversarial assessment is pending; execution status is reported separately."
+                        } else if adv2_meta_only {
                             if artifacts.g("rust_correspondence").as_str().is_some_and(|note| !note.is_empty()) {
                                 "The checks registered in Codex validate Lean artifacts. The DAG records the separate correspondence evidence and its scope."
                             } else {

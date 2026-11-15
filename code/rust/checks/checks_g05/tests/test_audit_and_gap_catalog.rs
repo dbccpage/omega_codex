@@ -262,7 +262,18 @@ fn catalog_of_the_current_dag_is_consistent() {
         if cat::has_rust_modules(dag_node, &root) {
             assert!(standalone, "{id}");
         }
+        if e.g("adversarial_review").as_str() == Some("PENDING") {
+            for (field, endpoint) in [("incoming_edge_count", "to"), ("outgoing_edge_count", "from")] {
+                let actual = dag.g("edges").items().iter()
+                    .filter(|edge| edge.g(endpoint).as_str() == Some(id.as_str())).count();
+                assert_eq!(cov.g(field), &J::i(actual), "{id}: {field}");
+            }
+            assert_eq!(e.g("adversary_2_findings").g("mechanization_assessment").as_str(),
+                Some("Independent adversarial assessment is pending; execution status is reported separately."));
+        }
     }
+    // This registration has three incoming edges, even before any authored review.
+    assert_eq!(catalog.g("nodes").g("DER-9127").g("current_coverage").g("incoming_edge_count"), &J::i(3));
     let md = cat::generate_markdown(&catalog).unwrap();
     assert!(md.starts_with(&format!("# Two-Person Adversarial Test Gap Catalog across {} Derivation DAG Nodes\n", nodes.len())));
     assert!(md.contains("## 4. Master Cross-Facet Synthesis Matrix"));

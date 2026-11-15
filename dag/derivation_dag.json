@@ -73,14 +73,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 489 derived results (checked by 10048 constructive Lean 4.33.0 theorems across 372 modules with 100% theorem coverage and Rust check programs), 81 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 501 derived results (checked by 10087 constructive Lean 4.33.0 theorems across 375 modules with 100% theorem coverage and Rust check programs), 81 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 68 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 580-node derivation DAG is explicitly typed as DERIVED (489), OWED (81), or IMAGINED (10), all 10048 theorems across 372 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
-    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root."
+    "narrowest_defensible_claim": "Every node in the 592-node derivation DAG is explicitly typed as DERIVED (501), OWED (81), or IMAGINED (10), all 10087 theorems across 375 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "buckets": {
     "DERIVED": {
-      "count": 500,
+      "count": 501,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -3818,6 +3818,16 @@
       "source": "lean4/WitnessedDifference/EngineEvidence.lean",
       "receipt": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json",
       "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+      "source": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "receipt": "dag/derivations/09_information/f2_interval_registration/lean.json",
+      "theorems_checked": 24,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -40854,6 +40864,60 @@
       }
     },
     {
+      "id": "DER-9127",
+      "code": "LGGR-F2-INTERVAL-DOMAIN",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F2: interval curves and extension-independent interior derivatives",
+      "statement": "Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 < a < 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+        "lean_module": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+        "receipt_json": "dag/derivations/09_information/f2_interval_registration/lean.json",
+        "lean_theorems": [
+          "F2IntervalDomain.extend_agrees",
+          "F2IntervalDomain.small_increment_in_unit",
+          "F2IntervalDomain.restrict_derivative",
+          "F2IntervalDomain.derivative_of_extension",
+          "F2IntervalDomain.derivative_iff_extension",
+          "F2IntervalDomain.extension_independent",
+          "F2IntervalDomain.max_iff_extension",
+          "F2IntervalDomain.score_extension",
+          "F2IntervalDomain.activation_derivative",
+          "F2IntervalDomain.activation_interior_condition",
+          "F2IntervalDomain.id_extends",
+          "F2IntervalDomain.mag_extends",
+          "F2IntervalDomain.id_unit_derivative",
+          "F2IntervalDomain.peak_unit_maximum",
+          "F2IntervalDomain.peak_unit_balance",
+          "F2IntervalDomain.peak_unit_derivative",
+          "F2IntervalDomain.bowl_unit_stationary",
+          "F2IntervalDomain.bowl_unit_not_maximum",
+          "F2IntervalDomain.cusp_unit_maximum",
+          "F2IntervalDomain.cusp_unit_no_derivative",
+          "F2IntervalDomain.boundary_maximum_nonstationary",
+          "F2IntervalDomain.mag_no_derivative_zero",
+          "F2IntervalDomain.boundary_extension_counterexample",
+          "F2IntervalDomain.extensions_differ_outside"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
+          "code/rust/checks/checks_g09/tests/test_f2_registration.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/f2_interval_registration/README.md"
+        ]
+      }
+    },
+    {
       "id": "DER-383",
       "code": "ENGINE-EFFECT-ACK-CRASH",
       "bucket": "DERIVED",
@@ -52085,6 +52149,24 @@
       "to": "DER-382",
       "kind": "requires_admission",
       "note": "Lean core provides the host logic and the declared finite data carriers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9127",
+      "kind": "requires_admission",
+      "note": "Supplied Lean host and decidably linearly ordered field; no real completeness."
+    },
+    {
+      "from": "DER-9126",
+      "to": "DER-9127",
+      "kind": "derives",
+      "note": "Imports activation-score and local-calculus laws; transports them to interval subtype curves."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-9127",
+      "kind": "derives",
+      "note": "Constructive rational host for the explicit examples and boundary counterexamples."
     },
     {
       "from": "OWE-01",
