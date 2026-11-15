@@ -194,7 +194,7 @@ fn source_custody_and_anchors() {
     if std::env::var("OMEGA_F2_SCORE_RECORD").as_deref() == Ok("1") {
         return;
     }
-    let m: serde_json::Value = serde_json::from_str(&read("sources.json")).unwrap();
+    let m: serde_json::Value = serde_json::from_str(&read("sources_u0_relocation.json")).unwrap();
     assert_eq!(
         m["lggr_i_source_revision"],
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
