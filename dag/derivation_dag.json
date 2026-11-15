@@ -4206,6 +4206,15 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.FirstThings",
+      "source": "lean4/WitnessedDifference/FirstThings.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound"
+      ]
     }
   ],
   "nodes": [
@@ -7543,7 +7552,7 @@
         "N01",
         "N02"
       ],
-      "statement": "OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '<>'), no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection.",
+      "statement": "OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. DER-9143 checks a separate conditional denotation on a supplied U0. The semantic license to supply it remains open.",
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
@@ -42034,6 +42043,49 @@
         ],
         "rust_correspondence": "The embedded Rust target normalised_multiplicities is executed with cargo test --offline --manifest-path code/rust/Cargo.toml --lib normalised_multiplicities."
       }
+    },
+    {
+      "id": "DER-9143",
+      "code": "INSCRIPTION-AND-SUPPLIED-FLOOR",
+      "title": "The inscription and the supplied two-ended floor",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N00",
+        "N03"
+      ],
+      "statement": "A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied U0, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "U0_free_single_orbit"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FirstThings.lean",
+        "lean_module": "WitnessedDifference.FirstThings",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/first_things_verification.json",
+        "lean_theorems": [
+          "WitnessedDifference.FirstThings.floor_has_two_ends",
+          "WitnessedDifference.FirstThings.decidable_two_ends_supply_floor",
+          "WitnessedDifference.FirstThings.carrier_pair_has_unique_occurrence",
+          "WitnessedDifference.FirstThings.covering_relation_is_distinction",
+          "WitnessedDifference.FirstThings.inscription_underdetermines_floor",
+          "WitnessedDifference.FirstThings.interpreted_pair_seed_has_unique_occurrence",
+          "WitnessedDifference.FirstThings.interpreted_seed_has_unique_orbit",
+          "WitnessedDifference.FirstThings.other_text_has_no_denotation"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/first_things_review/src/bin/check_floor.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+          "dag/derivations/01_pregenesis/owe_05/review.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json"
+        ],
+        "rust_correspondence": "cargo run --offline --locked --manifest-path code/rust/first_things_review/Cargo.toml --bin check_floor checks all maps and relations of the stated sizes and tests literal-token admission on supplied finite models."
+      }
     }
   ],
   "edges": [
@@ -53682,6 +53734,30 @@
       "to": "DER-9142",
       "kind": "motivates_bridge",
       "note": "The legacy integer-quotient limit motivates the exact rational sum instead."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9143",
+      "kind": "requires_admission",
+      "note": "The carrier, its equality, and the statement of the interpretation use the constructive host."
+    },
+    {
+      "from": "OWE-203",
+      "to": "DER-9143",
+      "kind": "requires_admission",
+      "note": "Uniqueness under the interpretation is conditional on the supplied free orbit."
+    },
+    {
+      "from": "DER-800",
+      "to": "DER-9143",
+      "kind": "derives",
+      "note": "Uses the Ends structure, the pair-label quotient by exchange, and the unique-occurrence theorem."
+    },
+    {
+      "from": "DER-9143",
+      "to": "OWE-05",
+      "kind": "motivates_bridge",
+      "note": "The conditional interpretation accounts for the inscription without supplying its model from syntax."
     }
   ],
   "admissions_catalog": {
@@ -53782,7 +53858,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 513,
+      "count": 514,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {

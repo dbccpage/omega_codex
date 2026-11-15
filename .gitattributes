@@ -235,3 +235,8 @@ dag/derivations/09_information/lggr_finite_decoder_recovery/execution/*.txt -tex
 dag/derivations/08_succession/lggr_history_recovery/source/** -text -whitespace
 
 dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -whitespace
+
+# Preserve exact provider prompt and answer bytes for the first-things review.
+dag/derivations/01_pregenesis/owe_05/*prompt.md -text
+dag/derivations/01_pregenesis/owe_05/*scenario.md -text
+dag/derivations/01_pregenesis/owe_05/evidence/*.md -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

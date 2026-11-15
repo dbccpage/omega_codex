@@ -1,0 +1,290 @@
+use serde_json::{json, Value};
+use sha2::{Digest, Sha256};
+use std::{
+    env, fs,
+    io::Write,
+    path::{Path, PathBuf},
+    process::{Command, Stdio},
+};
+
+enum Provider {
+    Anthropic,
+    OpenAi,
+}
+
+impl Provider {
+    fn name(&self) -> &'static str {
+        match self {
+            Self::Anthropic => "anthropic",
+            Self::OpenAi => "openai",
+        }
+    }
+
+    fn key_name(&self) -> &'static str {
+        match self {
+            Self::Anthropic => "ANTHROPIC_API_KEY",
+            Self::OpenAi => "OPENAI_API_KEY",
+        }
+    }
+
+    fn endpoint(&self) -> &'static str {
+        match self {
+            Self::Anthropic => "https://api.anthropic.com/v1/messages",
+            Self::OpenAi => "https://api.openai.com/v1/responses",
+        }
+    }
+
+    fn request(&self, model: &str, scenario: &str, limit: u64, effort: &str) -> Value {
+        match self {
+            Self::Anthropic => json!({
+                "model": model, "max_tokens": limit,
+                "thinking": { "type": "adaptive" },
+                "output_config": { "effort": effort },
+                "stream": true,
+                "messages": [{ "role": "user", "content": scenario }]
+            }),
+            Self::OpenAi => json!({
+                "model": model, "input": scenario, "store": false,
+                "max_output_tokens": limit, "reasoning": { "effort": effort }
+            }),
+        }
+    }
+
+    fn text_and_finish<'a>(&self, reply: &'a Value) -> (Vec<&'a str>, &'a str) {
+        match self {
+            Self::Anthropic => (
+                blocks(&reply["content"], "text"),
+                reply["stop_reason"].as_str().unwrap_or("unknown"),
+            ),
+            Self::OpenAi => {
+                let answer = reply["output"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .filter(|item| item["type"] == "message")
+                    .flat_map(|message| blocks(&message["content"], "output_text"))
+                    .collect();
+                (answer, reply["status"].as_str().unwrap_or("unknown"))
+            }
+        }
+    }
+}
+
+fn anthropic_stream(body: &str) -> Result<Value, String> {
+    let mut message = Value::Null;
+    let mut answer = String::new();
+    let mut stopped = false;
+    for data in body.lines().filter_map(|line| line.strip_prefix("data: ")) {
+        let event: Value = serde_json::from_str(data).map_err(|_| "invalid Anthropic event")?;
+        match event["type"].as_str() {
+            Some("message_start") => message = event["message"].clone(),
+            Some("content_block_delta") if event["delta"]["type"] == "text_delta" => {
+                answer.push_str(
+                    event["delta"]["text"]
+                        .as_str()
+                        .ok_or("invalid text delta")?,
+                );
+            }
+            Some("message_delta") => {
+                message["stop_reason"] = event["delta"]["stop_reason"].clone();
+                if let Some(usage) = event["usage"].as_object() {
+                    for (key, value) in usage {
+                        message["usage"][key] = value.clone();
+                    }
+                }
+            }
+            Some("message_stop") => stopped = true,
+            Some("error") => return Err("Anthropic returned a stream error".into()),
+            _ => {}
+        }
+    }
+    if !stopped || message["stop_reason"].as_str().is_none() {
+        return Err("Anthropic stream ended before the final message".into());
+    }
+    message["content"] = json!([{ "type": "text", "text": answer }]);
+    Ok(message)
+}
+
+fn blocks<'a>(items: &'a Value, label: &str) -> Vec<&'a str> {
+    items
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter(|item| item["type"] == label)
+        .filter_map(|item| item["text"].as_str())
+        .collect()
+}
+
+fn credential(file: &Path, name: &str) -> Result<String, String> {
+    let data = fs::read_to_string(file).map_err(|_| "cannot read the selected .ENV file")?;
+    let mut values = data.lines().filter_map(|line| {
+        let line = line.trim_start_matches('\u{feff}').trim();
+        let line = line.strip_prefix("export ").unwrap_or(line);
+        let (field, value) = line.split_once('=')?;
+        (field.trim() == name).then_some(value.trim())
+    });
+    let value = values.next().ok_or_else(|| format!("missing {name}"))?;
+    let value = value
+        .strip_prefix('"')
+        .and_then(|s| s.strip_suffix('"'))
+        .or_else(|| value.strip_prefix('\'').and_then(|s| s.strip_suffix('\'')))
+        .unwrap_or(value);
+    if values.next().is_some() || value.is_empty() || !value.bytes().all(|b| b.is_ascii_graphic()) {
+        return Err(format!("{name} has an invalid or duplicate assignment"));
+    }
+    Ok(value.to_owned())
+}
+
+fn call(provider: &Provider, key: &str, request: &Value) -> Result<Value, String> {
+    // Pass credentials through stdin. curl's command line and failure output stay redacted.
+    let auth = match provider {
+        Provider::Anthropic => format!("x-api-key: {key}"),
+        Provider::OpenAi => format!("Authorization: Bearer {key}"),
+    };
+    let mut config = format!(
+        "url = {}\nheader = {}\nheader = \"Content-Type: application/json\"\ndata-binary = {}\n",
+        json!(provider.endpoint()),
+        json!(auth),
+        json!(request.to_string())
+    );
+    if matches!(provider, Provider::Anthropic) {
+        config.push_str("header = \"anthropic-version: 2023-06-01\"\n");
+    }
+    let mut curl = Command::new("curl")
+        .args([
+            "--disable",
+            "--silent",
+            "--proto",
+            "=https",
+            "--connect-timeout",
+            "20",
+            "--max-time",
+            "1200",
+            "--write-out",
+            "\n%{http_code}",
+            "--config",
+            "-",
+        ])
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null())
+        .spawn()
+        .map_err(|_| "cannot start curl")?;
+    curl.stdin
+        .take()
+        .ok_or("curl input unavailable")?
+        .write_all(config.as_bytes())
+        .map_err(|_| "could not write the HTTPS request")?;
+    let result = curl.wait_with_output().map_err(|_| "curl did not finish")?;
+    if !result.status.success() {
+        return Err(format!("HTTPS transport failed with {}", result.status));
+    }
+    let response = String::from_utf8(result.stdout).map_err(|_| "response encoding error")?;
+    let (body, status) = response.rsplit_once('\n').ok_or("missing HTTP status")?;
+    let status: u16 = status.parse().map_err(|_| "invalid HTTP status")?;
+    if !(200..300).contains(&status) {
+        let diagnostic: Value = serde_json::from_str(body).unwrap_or(Value::Null);
+        let code = diagnostic["error"]["type"].as_str().unwrap_or("");
+        let safe: String = code
+            .chars()
+            .filter(|c| c.is_ascii_alphanumeric() || *c == '_')
+            .take(80)
+            .collect();
+        return Err(format!("{} returned HTTP {status} {safe}", provider.name()));
+    }
+    match provider {
+        Provider::Anthropic => anthropic_stream(body),
+        Provider::OpenAi => {
+            serde_json::from_str(body).map_err(|_| "provider returned invalid JSON".to_owned())
+        }
+    }
+}
+
+fn run() -> Result<(), String> {
+    let args: Vec<_> = env::args_os().skip(1).collect();
+    let [provider, env_file, model, scenario_file, output_file, budget @ ..] = args.as_slice()
+    else {
+        return Err("usage: first_things_review <anthropic|openai> <.ENV> <model> <scenario.md> <new-output.json> [max-output-tokens effort]".into());
+    };
+    let (limit, effort) = match budget {
+        [] => (128000, "high"),
+        [tokens, effort] => (
+            tokens
+                .to_str()
+                .and_then(|s| s.parse::<u64>().ok())
+                .filter(|n| *n > 0)
+                .ok_or("invalid output token limit")?,
+            effort.to_str().ok_or("invalid reasoning effort")?,
+        ),
+        _ => return Err("provide an output token limit and effort together".into()),
+    };
+    if !matches!(effort, "low" | "medium" | "high") {
+        return Err("effort must be low, medium, or high".into());
+    }
+    let provider = match provider.to_str() {
+        Some("anthropic") => Provider::Anthropic,
+        Some("openai") => Provider::OpenAi,
+        _ => return Err("unknown provider".into()),
+    };
+    let model = model.to_str().ok_or("model ID must be UTF-8")?;
+    if model.is_empty()
+        || !model
+            .bytes()
+            .all(|b| b.is_ascii_alphanumeric() || b"-_.".contains(&b))
+    {
+        return Err("invalid model ID".into());
+    }
+    let output = PathBuf::from(output_file);
+    if output.exists() {
+        return Err("choose a new output path to preserve the original receipt".into());
+    }
+    let scenario = fs::read_to_string(scenario_file).map_err(|_| "cannot read scenario")?;
+    if scenario.trim().is_empty() {
+        return Err("empty scenario".into());
+    }
+    let key = credential(Path::new(env_file), provider.key_name())?;
+    let request = provider.request(model, &scenario, limit, effort);
+    let reply = call(&provider, &key, &request)?;
+    let actual = reply["model"].as_str().ok_or("response has no model ID")?;
+    if actual != model && !actual.starts_with(&format!("{model}-")) {
+        return Err("provider returned a different model; review the configuration".into());
+    }
+    let (text, finish) = provider.text_and_finish(&reply);
+    let receipt = json!({
+        "schema": "omega-codex.first-things-review/1",
+        "provider": provider.name(),
+        "requested_model": model,
+        "response_model": actual,
+        "request_sha256": format!("{:x}", Sha256::digest(request.to_string())),
+        "scenario_sha256": format!("{:x}", Sha256::digest(scenario.as_bytes())),
+        "response_id": reply["id"],
+        "output_token_limit": limit,
+        "reasoning_effort": effort,
+        "finish": finish,
+        "usage": reply["usage"],
+        "answer": text.join("\n\n"),
+    });
+    let mut destination = fs::OpenOptions::new()
+        .write(true)
+        .create_new(true)
+        .open(output)
+        .map_err(|_| "cannot create response receipt")?;
+    serde_json::to_writer_pretty(&mut destination, &receipt).map_err(|_| "cannot write receipt")?;
+    writeln!(destination).map_err(|_| "cannot finish receipt")?;
+    println!(
+        "{} model {actual}: {finish}, {} text blocks",
+        provider.name(),
+        text.len()
+    );
+    Ok(())
+}
+
+fn main() -> std::process::ExitCode {
+    match run() {
+        Ok(()) => std::process::ExitCode::SUCCESS,
+        Err(problem) => {
+            eprintln!("{problem}");
+            std::process::ExitCode::FAILURE
+        }
+    }
+}

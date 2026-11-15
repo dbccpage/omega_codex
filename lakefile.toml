@@ -124,9 +124,15 @@ name = "OccurrenceLadder"
 srcDir = "lean4"
 
 [[lean_lib]]
+name = "UnnamedStructureC2"
+srcDir = "."
+roots = ["research.unnamed_structure.C2.UnnamedStructure"]
+
+[[lean_lib]]
 name = "WitnessedDifference"
 srcDir = "lean4"
 roots = [
+  "WitnessedDifference.FirstThings",
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
   "WitnessedDifference.FiniteDistinction",

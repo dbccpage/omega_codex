@@ -125,7 +125,9 @@ The external-witness side branch [DER-337, OWE-117] studies an admitted licence 
 
 ### Where the story starts
 
-R1 starts with U0, a supplied host carrier with a free partner map and one propositionally inhabited orbit [OWE-01, OWE-203]. Freeness and coverage force the involution law. The point of the bill is to account for this supply and for the extra inputs used by each comparison [DER-800, DER-801]. The original inscription `<>` belongs to the historical account of the oriented floor.
+R1 starts with U0, a supplied host carrier with a free partner map and one propositionally inhabited orbit [OWE-01, OWE-203]. Freeness and coverage force the involution law. The point of the bill is to account for this supply and for the extra inputs used by each comparison [DER-800, DER-801].
+
+The literal inscription `<>` is treated as an opaque token. For the task of asserting an unordered occurrence, a supplied carrier covered by two distinct ends suffices in Prop. Partner data, a selected end, and equality decisions are additional inputs for their respective tasks. A conditional interpretation on a supplied pair or U0 associates the token with its unique exchange class. The license to supply the floor remains open. [DER-9143, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md).
 
 Pair labels modulo exchange give one occurrence. With a supplied end and the stated equality decisions, the label quotient and full-support symmetric relation give presentations of U0. Equivariant map classes are unique modulo target swap with source equality decisions. The raw maps retain the swap obstruction [DER-800, DER-801].
 
@@ -2307,6 +2309,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9140 · Local distinction and cross-incidence identity](atlas_claim_ledger.md#der-9140) | DERIVED | Distinction | Yes |
 | [DER-9141 · Energy compression and momentum-slope recovery](atlas_claim_ledger.md#der-9141) | DERIVED | Outside models and analysis | Yes |
 | [DER-9142 · Rational list normalization with a nonzero total](atlas_claim_ledger.md#der-9142) | DERIVED | Information | Yes |
+| [DER-9143 · The inscription and the supplied two-ended floor](atlas_claim_ledger.md#der-9143) | DERIVED | Floor | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

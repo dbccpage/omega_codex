@@ -1,0 +1,31 @@
+{
+  "finish": "completed",
+  "output_token_limit": 128000,
+  "provider": "openai",
+  "reasoning_effort": "high",
+  "request_sha256": "2ea18756bbbc26e76682a9e9bfc9456792ac2a63e5117a325792f759cfe70249",
+  "requested_model": "gpt-5.3-codex",
+  "response_id": "resp_049be8bca51f572a016af9cef4e07c87d1998f147cb3260a92",
+  "response_model": "gpt-5.3-codex",
+  "scenario_sha256": "1a73874fa069137bcaf8861888b169ab12a0ccb06dd340d727445c87a06d8528",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "input_tokens": 544,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 8842,
+    "output_tokens_details": {
+      "reasoning_tokens": 6828
+    },
+    "total_tokens": 9386
+  },
+  "answer_file": "codex_floor.md",
+  "answer_sha256": "03e62bd5b3c09b314f830eea40229ad8211bfa1be229598fc0aecb3493e696cb",
+  "scenario_file": "../floor_review_prompt.md"
+}
