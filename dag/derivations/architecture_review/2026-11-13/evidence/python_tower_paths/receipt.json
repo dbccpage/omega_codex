@@ -1,0 +1,382 @@
+{
+  "schema": "omega_codex.architecture_review.python_tower_custody.v1",
+  "task": "T1",
+  "evidence_tag": "ran",
+  "authority_effect": "None",
+  "review_base": "e710546f32f5ca207104dfdd040c732c9c378c88",
+  "pinned_sources": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "prior_inventory": {
+    "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
+    "git_revision": "e710546f32f5ca207104dfdd040c732c9c378c88",
+    "uncompressed_sha256": "ce8c80416c0f61e1c54313f184082e963301e73f5d79a8a26a76cabbaef0913e",
+    "records": 1647,
+    "locator": "Inventory indices are zero-based in this exact Git revision."
+  },
+  "syntax_index": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+    "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329"
+  },
+  "units": {
+    "definition_pair": "Cross-repository definition records in distinct blobs. Included groups contain no renamed pair.",
+    "path_pair": "One alias from each definition record. Several path pairs can share a definition pair."
+  },
+  "prior_links": {
+    "groups": 7081,
+    "pairs": 45134,
+    "path_pairs": 53702,
+    "exact": 1111,
+    "same_suffix": 1236,
+    "root_overlap": 1155,
+    "unlinked": 50200,
+    "all_exact_or_same_suffix": 2142,
+    "partially_exact_or_same_suffix": 166,
+    "none_exact_or_same_suffix": 42826,
+    "same_qualname": 45093,
+    "unique_repo_paths": 5009,
+    "inventory_rows_with_links": 247,
+    "by_repository_pair": {
+      "anomalon ~ proposal_fidelity_protocol_pfp": {
+        "exact": 1031,
+        "same_suffix": 1236,
+        "root_overlap": 1151,
+        "unlinked": 40537
+      },
+      "anomalon ~ omega_codex": {
+        "exact": 54,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 75
+      },
+      "omega_codex ~ proposal_fidelity_protocol_pfp": {
+        "exact": 8,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 3021
+      },
+      "19L57G1 ~ anomalon": {
+        "exact": 8,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 54
+      },
+      "local_green_global_red_lggr ~ proposal_fidelity_protocol_pfp": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 3190
+      },
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence ~ proposal_fidelity_protocol_pfp": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 770
+      },
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence ~ local_green_global_red_lggr": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 383
+      },
+      "19L57G1 ~ omega_codex": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 11
+      },
+      "proposal_fidelity_protocol_pfp ~ theory_of_finite_quantum_mechanics": {
+        "exact": 2,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 423
+      },
+      "local_green_global_red_lggr ~ omega_codex": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 4,
+        "unlinked": 1074
+      },
+      "local_green_global_red_lggr ~ theory_of_finite_quantum_mechanics": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 184
+      },
+      "omega_codex ~ theory_of_finite_quantum_mechanics": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 145
+      },
+      "anomalon ~ cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 24
+      },
+      "19L57G1 ~ proposal_fidelity_protocol_pfp": {
+        "exact": 8,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 7
+      },
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence ~ omega_codex": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 247
+      },
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence ~ theory_of_finite_quantum_mechanics": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 48
+      },
+      "anomalon ~ theory_of_finite_quantum_mechanics": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 5
+      },
+      "19L57G1 ~ theory_of_finite_quantum_mechanics": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 1
+      },
+      "anomalon ~ local_green_global_red_lggr": {
+        "exact": 0,
+        "same_suffix": 0,
+        "root_overlap": 0,
+        "unlinked": 1
+      }
+    }
+  },
+  "aligned_tower_files": {
+    "total": 3808,
+    "exact": 3132,
+    "changed": 676,
+    "roles": [
+      {
+        "id": "evidence_v1",
+        "source_counts": [
+          1864,
+          1864
+        ],
+        "both": 1864,
+        "exact": 1754,
+        "changed": 110,
+        "changed_modes": 0,
+        "profile_marker_only": 109,
+        "left_only": 0,
+        "right_only": 0,
+        "measured_line_files": 110,
+        "lines": {
+          "added": 110,
+          "removed": 110
+        },
+        "omitted_lines": []
+      },
+      {
+        "id": "evidence_v2",
+        "source_counts": [
+          1038,
+          1038
+        ],
+        "both": 1038,
+        "exact": 708,
+        "changed": 330,
+        "changed_modes": 0,
+        "profile_marker_only": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "measured_line_files": 330,
+        "lines": {
+          "added": 1331,
+          "removed": 1331
+        },
+        "omitted_lines": []
+      },
+      {
+        "id": "evidence_resolver",
+        "source_counts": [
+          1,
+          1
+        ],
+        "both": 1,
+        "exact": 0,
+        "changed": 1,
+        "changed_modes": 0,
+        "profile_marker_only": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "measured_line_files": 1,
+        "lines": {
+          "added": 2,
+          "removed": 2
+        },
+        "omitted_lines": []
+      },
+      {
+        "id": "research_level_engine",
+        "source_counts": [
+          773,
+          773
+        ],
+        "both": 773,
+        "exact": 655,
+        "changed": 118,
+        "changed_modes": 0,
+        "profile_marker_only": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "measured_line_files": 118,
+        "lines": {
+          "added": 543,
+          "removed": 558
+        },
+        "omitted_lines": []
+      },
+      {
+        "id": "research_reach",
+        "source_counts": [
+          131,
+          131
+        ],
+        "both": 131,
+        "exact": 14,
+        "changed": 117,
+        "changed_modes": 0,
+        "profile_marker_only": 108,
+        "left_only": 0,
+        "right_only": 0,
+        "measured_line_files": 117,
+        "lines": {
+          "added": 132,
+          "removed": 138
+        },
+        "omitted_lines": []
+      },
+      {
+        "id": "reach_injections",
+        "source_counts": [
+          1,
+          1
+        ],
+        "both": 1,
+        "exact": 1,
+        "changed": 0,
+        "changed_modes": 0,
+        "profile_marker_only": 0,
+        "left_only": 0,
+        "right_only": 0,
+        "measured_line_files": 0,
+        "lines": {
+          "added": 0,
+          "removed": 0
+        },
+        "omitted_lines": []
+      }
+    ],
+    "definition_links": {
+      "linked_path_pairs": 365,
+      "new_strong_path_pairs": 351,
+      "strong_already": 14,
+      "all_paths_linked_new_or_old": 2493,
+      "all_paths_linked_old": 2142,
+      "at_least_one_new": 351,
+      "remaining_weak_or_unlinked": 51004,
+      "tower_unlinked": {
+        "cross_role": 12680,
+        "same_role_different_suffix": 11708,
+        "off_anomalon_tower": 0
+      }
+    }
+  },
+  "source_review": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/infrastructure/tower_evidence/level_engine/resolver.py",
+      "start": 37,
+      "end": 72,
+      "sha256": "289c7c68eceb09a5a501335486391e68bdf9ccb8585d92dceb5a7479aba6dcb1"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/infrastructure/level_engine/resolver.py",
+      "start": 37,
+      "end": 72,
+      "sha256": "cb76928ca5e64fb16f390c2874da2b7a98f40b15591f977bc8e580a37e66bc89"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/infrastructure/tower_evidence/level_engine/v1/README.md",
+      "start": 1,
+      "end": 17,
+      "sha256": "e837d71fe058e7a3fe7dc86cd5b769cd7aca9f270537741034cc39c70045cd46"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/infrastructure/level_engine/v1/README.md",
+      "start": 1,
+      "end": 17,
+      "sha256": "e837d71fe058e7a3fe7dc86cd5b769cd7aca9f270537741034cc39c70045cd46"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/infrastructure/tower_research/reach/README.md",
+      "start": 1,
+      "end": 30,
+      "sha256": "48968bde5eea5595a4125be31443991a936930e6b6fb59182666e21c1453075e"
+    },
+    {
+      "repo": "anomalon",
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/infrastructure/reach/README.md",
+      "start": 1,
+      "end": 30,
+      "sha256": "ea98fe9be7a1c4ce6dbf701b95c9efdc88215b3c2a18ecd652a05d30ec4bb92e"
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/prior_path_links.json.gz",
+      "sha256": "c856b49638bab0d520e6f41dcfd8382e440e7fc08a768772f3aa526518e6b1af",
+      "uncompressed_sha256": "ebaed9da0c8fff1022c1e94d89b5827aa63f6fbc4962592a0fb7bc6bbddd7c04",
+      "schema": "Group SHA-256 selects a syntax index group. Each record is [left definition index, right definition index, path aliases]. Each alias row is [left path index, right path index, link kind, prior inventory row indices]. All indices are zero-based."
+    },
+    {
+      "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/tower_file_pairs.json.gz",
+      "sha256": "8ef3faf4851db0105c883096a2af91cddc81e3a38e4a7f536318fbef1d8b93c8",
+      "uncompressed_sha256": "239d2bd1af6a96398b5ae67b35ffb21382534bde03a6699752b188f28f49b98d",
+      "schema": "Six source-role scopes with literal endpoints, paired Git blobs and line edits. Definition mappings reuse the exact syntax index indices."
+    }
+  ],
+  "commands": [
+    {
+      "command": "node <path join>",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "scope": "Read registered compressed inventory and syntax index, then enumerate all cross-repository alias pairs for the 7,081 groups with no rename."
+    },
+    {
+      "command": "git ls-tree -rz <pin> -- <literal package roots> and git cat-file --batch",
+      "tool": "git version 2.54.0.windows.1",
+      "exit": 0,
+      "scope": "Read both pinned Tower trees, recompute every changed blob hash, compare paired bytes, and count minimal LF-delimited line edits on every changed file."
+    }
+  ],
+  "limits": "Exact path joins and explicit paired relative paths support custody and proposed ownership. Different path suffixes, differently versioned roles, and matches beyond the indexed syntax are still review obligations."
+}

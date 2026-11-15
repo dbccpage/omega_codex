@@ -4139,6 +4139,18 @@
         "WitnessedDifference.ConstructiveRationalHost"
       ],
       "receipt": "dag/derivations/09_information/der_9126/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.SingleCrossing",
+      "namespace": "WitnessedDifference.SingleCrossing",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ActivationScore"
+      ],
+      "receipt": "dag/derivations/09_information/der_9127/evidence/lean.json"
     }
   ]
 }

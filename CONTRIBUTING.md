@@ -84,7 +84,7 @@ The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 Normal checks leave committed receipts unchanged. The S4 capability extension
 changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/review/f2_local_calculus/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
+`s4/review/f3_single_crossing/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
 historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
 the separate PR stack integration regression/circuit receipts after a source review. Do not use it
 to refresh historical receipts or to conceal a failing comparison.

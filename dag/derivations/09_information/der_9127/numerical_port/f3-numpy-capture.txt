@@ -1,0 +1,104 @@
+{
+  "numpy": "2.4.2",
+  "rows": 16336,
+  "bytes": 522752,
+  "source_unchanged": true,
+  "maxima": [
+    {
+      "name": "default",
+      "alpha_bits": "4598175219545276416",
+      "score_bits": "4604255079042226586",
+      "index": 250
+    },
+    {
+      "name": "low_defect",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607092346807469998",
+      "index": 1000
+    },
+    {
+      "name": "zero_defect",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607182418800017408",
+      "index": 1000
+    },
+    {
+      "name": "linear_peak",
+      "alpha_bits": "4602678819172646912",
+      "score_bits": "4598175219545276416",
+      "index": 500
+    },
+    {
+      "name": "constant",
+      "alpha_bits": "0",
+      "score_bits": "4604930618986332160",
+      "index": 0
+    },
+    {
+      "name": "zero_tie",
+      "alpha_bits": "0",
+      "score_bits": "0",
+      "index": 0
+    },
+    {
+      "name": "clipped_high",
+      "alpha_bits": "0",
+      "score_bits": "0",
+      "index": 0
+    },
+    {
+      "name": "clipped_low",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607182418800017408",
+      "index": 1000
+    },
+    {
+      "name": "fractional",
+      "alpha_bits": "4603291308721969300",
+      "score_bits": "4603074770162417267",
+      "index": 568
+    },
+    {
+      "name": "unclipped_capability",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4602678819172646912",
+      "index": 1000
+    },
+    {
+      "name": "negative_kappa",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4607182418800017408",
+      "index": 1000
+    },
+    {
+      "name": "negative_gamma_c",
+      "alpha_bits": "0",
+      "score_bits": "9218868437227405312",
+      "index": 0
+    },
+    {
+      "name": "negative_gamma_d",
+      "alpha_bits": "4607182418800017408",
+      "score_bits": "4596373779694328216",
+      "index": 1000
+    },
+    {
+      "name": "zero_exponents",
+      "alpha_bits": "0",
+      "score_bits": "4596373779694328216",
+      "index": 0
+    },
+    {
+      "name": "nan_capability",
+      "alpha_bits": "0",
+      "score_bits": "9221120237041090560",
+      "index": 0
+    },
+    {
+      "name": "infinite_kappa",
+      "alpha_bits": "0",
+      "score_bits": "18444492273895866368",
+      "index": 0
+    }
+  ]
+}

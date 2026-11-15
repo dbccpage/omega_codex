@@ -1,0 +1,73 @@
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g01 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g01)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g07)
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g03)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+   Compiling checks_g08 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g08)
+    Finished `test` profile [unoptimized] target(s) in 37.66s
+     Running tests\wdp_adversarial_critiques.rs (code\rust\target\debug\deps\wdp_adversarial_critiques-dd3bb746419ed941.exe)
+
+running 11 tests
+test dag_cross_checks_on_a_small_dag ... ok
+test data_file_bytes_match_the_conversion ... ok
+test data_file_has_documented_shape ... ok
+test entry_counts_match_the_catalog ... ok
+test every_id_is_a_dag_node ... ok
+test forbidden_matcher_follows_the_generator_pattern ... ok
+test no_forbidden_words_in_the_data ... ok
+test shape_checker_accepts_a_well_formed_table ... ok
+test shape_checker_rejects_each_kind_of_damage ... ok
+test spot_values_survived_the_conversion ... ok
+test top_level_must_be_exactly_the_two_tables ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests\test_adversarial_dag_stress.rs (code\rust\target\debug\deps\test_adversarial_dag_stress-fb3728a28da117a1.exe)
+
+running 21 tests
+test a_mutated_copy_does_not_leak_into_a_fresh_read ... ok
+test cycle_across_four_layers_fails_and_recovers ... ok
+test cycle_across_three_layers_fails_and_recovers ... ok
+test deep_six_node_cycle_fails_and_recovers ... ok
+test disk_file_is_not_changed_by_validation_of_mutated_copies ... ok
+test duplicate_derives_edge_fails ... ok
+test duplicate_requires_admission_edge_fails ... ok
+test epistemic_ordering_preempts_imagined_cycle ... ok
+test imagined_bucket_count_tampering_fails ... ok
+test lean_inventory_theorems_checked_tampering_fails ... ok
+test multi_hop_cross_bucket_cycle_fails ... ok
+test owed_bucket_count_tampering_fails ... FAILED
+test partial_bridge_debt_token_drop_on_multi_debt_node_fails ... ok
+test self_loop_on_derived_node_fails ... ok
+test self_loop_on_imagined_node_fails ... ok
+test self_loop_on_owed_node_fails ... ok
+test stealth_debt_stripping_on_conditional_derivation_fails ... ok
+test swap_provider_nodes_in_catalog_fails ... ok
+test swap_providers_in_both_catalog_and_defines_fails_downstream_edges ... ok
+test three_node_cycle_within_imagined_bucket_fails ... ok
+test two_node_cross_bucket_cycle_owed_derived_fails ... ok
+
+failures:
+
+---- owed_bucket_count_tampering_fails stdout ----
+
+thread 'owed_bucket_count_tampering_fails' (29384) panicked at checks\checks_g03\tests\common\mod.rs:78:5:
+refused, but not as expected ["Bucket count mismatch for OWED: declared=11, actual=81"]: Bucket count mismatch for OWED: declared=11, actual=82
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    owed_bucket_count_tampering_fails
+
+test result: FAILED. 20 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.58s
+
+error: test failed, to rerun pass `-p checks_g03 --test test_adversarial_dag_stress`

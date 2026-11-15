@@ -1,0 +1,12 @@
+    Finished `test` profile [unoptimized] target(s) in 0.07s
+     Running tests\test_activation_density.rs (code\rust\target\debug\deps\test_activation_density-d0048af2f0cf8fc5.exe)
+
+running 1 test
+'WitnessedDifference.SingleCrossing.SourceInteger.sign_positive_before_single_crossing' does not depend on any axioms
+'WitnessedDifference.SingleCrossing.SourceInteger.sign_negative_after_single_crossing' does not depend on any axioms
+'WitnessedDifference.SingleCrossing.SourceInteger.always_positive_derivative_has_no_negative_side' does not depend on any axioms
+F3 NUMERIC VERIFIED: 3003 grid rows; independent software binary64/sqrt; bounded rounding comparison
+test lean_software_arithmetic_and_corruption_controls ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 12.18s
+
