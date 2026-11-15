@@ -4127,6 +4127,19 @@
         "WitnessedDifference.ConstructiveRationalHost"
       ],
       "receipt": "dag/derivations/09_information/der_9128/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ExpertAggregation",
+      "namespace": "WitnessedDifference.ExpertAggregation",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ProductOfExperts",
+        "Init.Data.List.Count"
+      ],
+      "receipt": "dag/derivations/09_information/der_9129/evidence/lean.json"
     }
   ]
 }

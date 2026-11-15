@@ -1,0 +1,465 @@
+@WitnessedDifference.ExpertAggregation.hard_empty.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1],
+  @Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.hard.{u_1} R (@List.nil.{u_1} (Prod.{0, u_1} Bool R))) Bool.true
+@WitnessedDifference.ExpertAggregation.hard_iff_all.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R)),
+  Iff (@Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.hard.{u_1} R xs) Bool.true)
+    (∀ (p : Prod.{0, u_1} Bool R),
+      @Membership.mem.{u_1, u_1} (Prod.{0, u_1} Bool R) (List.{u_1} (Prod.{0, u_1} Bool R))
+          (@List.instMembership.{u_1} (Prod.{0, u_1} Bool R)) xs p →
+        @Eq.{1} Bool (@Prod.fst.{0, u_1} Bool R p) Bool.true)
+@WitnessedDifference.ExpertAggregation.hard_refusal.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R)) (p : Prod.{0, u_1} Bool R)
+  (hp :
+    @Membership.mem.{u_1, u_1} (Prod.{0, u_1} Bool R) (List.{u_1} (Prod.{0, u_1} Bool R))
+      (@List.instMembership.{u_1} (Prod.{0, u_1} Bool R)) xs p)
+  (hf : @Eq.{1} Bool (@Prod.fst.{0, u_1} Bool R p) Bool.false),
+  @Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.hard.{u_1} R xs) Bool.false
+@WitnessedDifference.ExpertAggregation.accepted_mass_nonnegative.{u_1} : ∀ {R : Type u_1}
+  [inst : Lean.Grind.Field.{u_1} R] [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R]
+  [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1] [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h :
+    ∀ (p : Prod.{0, u_1} Bool R),
+      @Membership.mem.{u_1, u_1} (Prod.{0, u_1} Bool R) (List.{u_1} (Prod.{0, u_1} Bool R))
+          (@List.instMembership.{u_1} (Prod.{0, u_1} Bool R)) xs p →
+        @LE.le.{u_1} R inst_1
+          (@OfNat.ofNat.{u_1} R (nat_lit 0)
+            (@Zero.toOfNat0.{u_1} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u_1} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u_1} R
+                  (@Lean.Grind.Semiring.toNatModule.{u_1} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst))))))))
+          (@Prod.snd.{0, u_1} Bool R p)),
+  @LE.le.{u_1} R inst_1
+    (@OfNat.ofNat.{u_1} R (nat_lit 0)
+      (@Zero.toOfNat0.{u_1} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u_1} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u_1} R
+            (@Lean.Grind.Semiring.toNatModule.{u_1} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst))))))))
+    (@WitnessedDifference.ExpertAggregation.acceptedMass.{u_1} R inst xs)
+@WitnessedDifference.ExpertAggregation.accepted_mass_le_total.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h :
+    ∀ (p : Prod.{0, u_1} Bool R),
+      @Membership.mem.{u_1, u_1} (Prod.{0, u_1} Bool R) (List.{u_1} (Prod.{0, u_1} Bool R))
+          (@List.instMembership.{u_1} (Prod.{0, u_1} Bool R)) xs p →
+        @LE.le.{u_1} R inst_1
+          (@OfNat.ofNat.{u_1} R (nat_lit 0)
+            (@Zero.toOfNat0.{u_1} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u_1} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u_1} R
+                  (@Lean.Grind.Semiring.toNatModule.{u_1} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst))))))))
+          (@Prod.snd.{0, u_1} Bool R p)),
+  @LE.le.{u_1} R inst_1 (@WitnessedDifference.ExpertAggregation.acceptedMass.{u_1} R inst xs)
+    (@WitnessedDifference.ExpertAggregation.totalWeight.{u_1} R inst xs)
+@WitnessedDifference.ExpertAggregation.score_nonnegative.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h : @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 xs),
+  @LE.le.{u_1} R inst_1
+    (@OfNat.ofNat.{u_1} R (nat_lit 0)
+      (@Zero.toOfNat0.{u_1} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u_1} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u_1} R
+            (@Lean.Grind.Semiring.toNatModule.{u_1} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst))))))))
+    (@WitnessedDifference.ExpertAggregation.score.{u_1} R inst xs)
+@WitnessedDifference.ExpertAggregation.score_le_one.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h : @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 xs),
+  @LE.le.{u_1} R inst_1 (@WitnessedDifference.ExpertAggregation.score.{u_1} R inst xs)
+    (@OfNat.ofNat.{u_1} R (nat_lit 1)
+      (@Lean.Grind.Semiring.ofNat.{u_1} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+        (nat_lit 1)))
+@WitnessedDifference.ExpertAggregation.all_accept_mass.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h : @Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.hard.{u_1} R xs) Bool.true),
+  @Eq.{u_1 + 1} R (@WitnessedDifference.ExpertAggregation.acceptedMass.{u_1} R inst xs)
+    (@WitnessedDifference.ExpertAggregation.totalWeight.{u_1} R inst xs)
+@WitnessedDifference.ExpertAggregation.all_accept_score.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h : @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 xs)
+  (hh : @Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.hard.{u_1} R xs) Bool.true),
+  @Eq.{u_1 + 1} R (@WitnessedDifference.ExpertAggregation.score.{u_1} R inst xs)
+    (@OfNat.ofNat.{u_1} R (nat_lit 1)
+      (@Lean.Grind.Semiring.ofNat.{u_1} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+        (nat_lit 1)))
+@WitnessedDifference.ExpertAggregation.hard_accept_implies_vote.{u_1} : ∀ {R : Type u_1}
+  [inst : Lean.Grind.Field.{u_1} R] [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R]
+  [inst_3 : @Std.LawfulOrderLT.{u_1} R inst_2 inst_1] [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [inst_6 : @DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h : @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 xs) (theta : R)
+  (ht :
+    @LE.le.{u_1} R inst_1 theta
+      (@OfNat.ofNat.{u_1} R (nat_lit 1)
+        (@Lean.Grind.Semiring.ofNat.{u_1} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+          (nat_lit 1))))
+  (hh : @Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.hard.{u_1} R xs) Bool.true),
+  @Eq.{1} Bool (@WitnessedDifference.ExpertAggregation.vote.{u_1} R inst inst_1 inst_2 inst_3 inst_6 theta xs) Bool.true
+@WitnessedDifference.ExpertAggregation.zero_threshold_accepts_supported.{u_1} : ∀ {R : Type u_1}
+  [inst : Lean.Grind.Field.{u_1} R] [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R]
+  [inst_3 : @Std.LawfulOrderLT.{u_1} R inst_2 inst_1] [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [inst_6 : @DecidableLE.{u_1} R inst_1] (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (h : @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 xs),
+  @Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.vote.{u_1} R inst inst_1 inst_2 inst_3 inst_6
+      (@OfNat.ofNat.{u_1} R (nat_lit 0)
+        (@Zero.toOfNat0.{u_1} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u_1} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u_1} R
+              (@Lean.Grind.Semiring.toNatModule.{u_1} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst))))))))
+      xs)
+    Bool.true
+@WitnessedDifference.ExpertAggregation.total_weight_scaled.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (k : R) (xs : List.{u_1} (Prod.{0, u_1} Bool R)),
+  @Eq.{u_1 + 1} R
+    (@WitnessedDifference.ExpertAggregation.totalWeight.{u_1} R inst
+      (@WitnessedDifference.ExpertAggregation.scale.{u_1} R inst k xs))
+    (@HMul.hMul.{u_1, u_1, u_1} R R R
+      (@instHMul.{u_1} R
+        (@Lean.Grind.Semiring.toMul.{u_1} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))))
+      k (@WitnessedDifference.ExpertAggregation.totalWeight.{u_1} R inst xs))
+@WitnessedDifference.ExpertAggregation.accepted_mass_scaled.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (k : R) (xs : List.{u_1} (Prod.{0, u_1} Bool R)),
+  @Eq.{u_1 + 1} R
+    (@WitnessedDifference.ExpertAggregation.acceptedMass.{u_1} R inst
+      (@WitnessedDifference.ExpertAggregation.scale.{u_1} R inst k xs))
+    (@HMul.hMul.{u_1, u_1, u_1} R R R
+      (@instHMul.{u_1} R
+        (@Lean.Grind.Semiring.toMul.{u_1} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))))
+      k (@WitnessedDifference.ExpertAggregation.acceptedMass.{u_1} R inst xs))
+@WitnessedDifference.ExpertAggregation.score_scaled.{u_1} : ∀ {R : Type u_1} [inst : Lean.Grind.Field.{u_1} R]
+  [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R] [@Std.LawfulOrderLT.{u_1} R inst_2 inst_1]
+  [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [@DecidableLE.{u_1} R inst_1] (k : R) (xs : List.{u_1} (Prod.{0, u_1} Bool R))
+  (hk :
+    @LT.lt.{u_1} R inst_2
+      (@OfNat.ofNat.{u_1} R (nat_lit 0)
+        (@Zero.toOfNat0.{u_1} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u_1} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u_1} R
+              (@Lean.Grind.Semiring.toNatModule.{u_1} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst))))))))
+      k)
+  (h : @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 xs),
+  @Eq.{u_1 + 1} R
+    (@WitnessedDifference.ExpertAggregation.score.{u_1} R inst
+      (@WitnessedDifference.ExpertAggregation.scale.{u_1} R inst k xs))
+    (@WitnessedDifference.ExpertAggregation.score.{u_1} R inst xs)
+@WitnessedDifference.ExpertAggregation.false_accept_monotone : ∀ {X : Type} (truth f g : X → Bool) (xs : List.{0} X)
+  (h :
+    ∀ (x : X),
+      @Membership.mem.{0, 0} X (List.{0} X) (@List.instMembership.{0} X) xs x →
+        @Eq.{1} Bool (f x) Bool.true → @Eq.{1} Bool (g x) Bool.true),
+  @LE.le.{0} Nat instLENat (@WitnessedDifference.ExpertAggregation.falseAccept X truth f xs)
+    (@WitnessedDifference.ExpertAggregation.falseAccept X truth g xs)
+@WitnessedDifference.ExpertAggregation.false_reject_antitone : ∀ {X : Type} (truth f g : X → Bool) (xs : List.{0} X)
+  (h :
+    ∀ (x : X),
+      @Membership.mem.{0, 0} X (List.{0} X) (@List.instMembership.{0} X) xs x →
+        @Eq.{1} Bool (f x) Bool.true → @Eq.{1} Bool (g x) Bool.true),
+  @LE.le.{0} Nat instLENat (@WitnessedDifference.ExpertAggregation.falseReject X truth g xs)
+    (@WitnessedDifference.ExpertAggregation.falseReject X truth f xs)
+@WitnessedDifference.ExpertAggregation.expert_false_accept_bound.{u_1} : ∀ {R : Type u_1}
+  [inst : Lean.Grind.Field.{u_1} R] [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R]
+  [inst_3 : @Std.LawfulOrderLT.{u_1} R inst_2 inst_1] [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [inst_6 : @DecidableLE.{u_1} R inst_1] {X : Type} (truth : X → Bool) (reports : X → List.{u_1} (Prod.{0, u_1} Bool R))
+  (xs : List.{0} X) (theta : R)
+  (ht :
+    @LE.le.{u_1} R inst_1 theta
+      (@OfNat.ofNat.{u_1} R (nat_lit 1)
+        (@Lean.Grind.Semiring.ofNat.{u_1} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+          (nat_lit 1))))
+  (ha :
+    ∀ (x : X),
+      @Membership.mem.{0, 0} X (List.{0} X) (@List.instMembership.{0} X) xs x →
+        @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 (reports x)),
+  @LE.le.{0} Nat instLENat
+    (@WitnessedDifference.ExpertAggregation.falseAccept X truth
+      (fun (x : X) => @WitnessedDifference.ExpertAggregation.hard.{u_1} R (reports x)) xs)
+    (@WitnessedDifference.ExpertAggregation.falseAccept X truth
+      (fun (x : X) =>
+        @WitnessedDifference.ExpertAggregation.vote.{u_1} R inst inst_1 inst_2 inst_3 inst_6 theta (reports x))
+      xs)
+@WitnessedDifference.ExpertAggregation.expert_false_reject_bound.{u_1} : ∀ {R : Type u_1}
+  [inst : Lean.Grind.Field.{u_1} R] [inst_1 : LE.{u_1} R] [inst_2 : LT.{u_1} R]
+  [inst_3 : @Std.LawfulOrderLT.{u_1} R inst_2 inst_1] [inst_4 : @Std.IsLinearOrder.{u_1} R inst_1]
+  [@Lean.Grind.OrderedRing.{u_1} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+      inst_1 inst_2
+      (@Std.IsLinearPreorder.toIsPreorder.{u_1} R inst_1 (@Std.IsLinearOrder.toIsLinearPreorder.{u_1} R inst_1 inst_4))]
+  [inst_6 : @DecidableLE.{u_1} R inst_1] {X : Type} (truth : X → Bool) (reports : X → List.{u_1} (Prod.{0, u_1} Bool R))
+  (xs : List.{0} X) (theta : R)
+  (ht :
+    @LE.le.{u_1} R inst_1 theta
+      (@OfNat.ofNat.{u_1} R (nat_lit 1)
+        (@Lean.Grind.Semiring.ofNat.{u_1} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u_1} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u_1} R (@Lean.Grind.Field.toCommRing.{u_1} R inst)))
+          (nat_lit 1))))
+  (ha :
+    ∀ (x : X),
+      @Membership.mem.{0, 0} X (List.{0} X) (@List.instMembership.{0} X) xs x →
+        @WitnessedDifference.ExpertAggregation.Admitted.{u_1} R inst inst_1 inst_2 (reports x)),
+  @LE.le.{0} Nat instLENat
+    (@WitnessedDifference.ExpertAggregation.falseReject X truth
+      (fun (x : X) =>
+        @WitnessedDifference.ExpertAggregation.vote.{u_1} R inst inst_1 inst_2 inst_3 inst_6 theta (reports x))
+      xs)
+    (@WitnessedDifference.ExpertAggregation.falseReject X truth
+      (fun (x : X) => @WitnessedDifference.ExpertAggregation.hard.{u_1} R (reports x)) xs)
+WitnessedDifference.ExpertAggregation.source_asymmetric_disagreement : And
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.hard.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ExpertAggregation.sourceAsymmetric)
+    Bool.false)
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.vote.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE
+      (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.FiniteHermitianization.Q
+        (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q.instDiv)
+        (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+          (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+          (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+      WitnessedDifference.ExpertAggregation.sourceAsymmetric)
+    Bool.true)
+WitnessedDifference.ExpertAggregation.negative_truth_prefers_hard : @LT.lt.{0} Nat instLTNat
+  (@WitnessedDifference.ExpertAggregation.errors Unit (fun (x : Unit) => Bool.false)
+    (fun (x : Unit) =>
+      @WitnessedDifference.ExpertAggregation.hard.{0} WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.ExpertAggregation.sourceAsymmetric)
+    (@List.cons.{0} Unit Unit.unit (@List.nil.{0} Unit)))
+  (@WitnessedDifference.ExpertAggregation.errors Unit (fun (x : Unit) => Bool.false)
+    (fun (x : Unit) =>
+      @WitnessedDifference.ExpertAggregation.vote.{0} WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+        WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+        WitnessedDifference.ConstructiveRationalHost.decidableLE
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+        WitnessedDifference.ExpertAggregation.sourceAsymmetric)
+    (@List.cons.{0} Unit Unit.unit (@List.nil.{0} Unit)))
+WitnessedDifference.ExpertAggregation.positive_truth_prefers_vote : @LT.lt.{0} Nat instLTNat
+  (@WitnessedDifference.ExpertAggregation.errors Unit (fun (x : Unit) => Bool.true)
+    (fun (x : Unit) =>
+      @WitnessedDifference.ExpertAggregation.vote.{0} WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+        WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+        WitnessedDifference.ConstructiveRationalHost.decidableLE
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+        WitnessedDifference.ExpertAggregation.sourceAsymmetric)
+    (@List.cons.{0} Unit Unit.unit (@List.nil.{0} Unit)))
+  (@WitnessedDifference.ExpertAggregation.errors Unit (fun (x : Unit) => Bool.true)
+    (fun (x : Unit) =>
+      @WitnessedDifference.ExpertAggregation.hard.{0} WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.ExpertAggregation.sourceAsymmetric)
+    (@List.cons.{0} Unit Unit.unit (@List.nil.{0} Unit)))
+WitnessedDifference.ExpertAggregation.zero_weights_break_acceptance_inclusion : And
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.hard.{0} WitnessedDifference.FiniteHermitianization.Q
+      (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+        (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.true
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0))))
+        (@List.nil.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q))))
+    Bool.true)
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.vote.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE
+      (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+        (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0)))
+      (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+        (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.true
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0))))
+        (@List.nil.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q))))
+    Bool.false)
+WitnessedDifference.ExpertAggregation.threshold_above_one_breaks_acceptance_inclusion : And
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.hard.{0} WitnessedDifference.FiniteHermitianization.Q
+      (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+        (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.true
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+        (@List.nil.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q))))
+    Bool.true)
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.vote.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE
+      (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+        (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2)))
+      (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+        (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.true
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+        (@List.nil.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q))))
+    Bool.false)
+WitnessedDifference.ExpertAggregation.zero_weight_refusal_is_ignored_by_vote : And
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.hard.{0} WitnessedDifference.FiniteHermitianization.Q
+      (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+        (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.true
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+        (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+          (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.false
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0))))
+          (@List.nil.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)))))
+    Bool.false)
+  (@Eq.{1} Bool
+    (@WitnessedDifference.ExpertAggregation.vote.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE
+      (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+        (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+      (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+        (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.true
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+        (@List.cons.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)
+          (@Prod.mk.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q Bool.false
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0))))
+          (@List.nil.{0} (Prod.{0, 0} Bool WitnessedDifference.FiniteHermitianization.Q)))))
+    Bool.true)
