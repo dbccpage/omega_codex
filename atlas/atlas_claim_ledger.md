@@ -114,6 +114,8 @@ The [LLM-turn consumer audit](../dag/derivations/architecture_review/2026-11-13/
 
 The [Lean binder correspondence review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lean-binder-correspondence-and-carrier-checks) indexes 86 cross-repository candidate groups and checks five in Lean. It records the DER-208 predicate transport and the separate scalar carriers of the DER-213 Gram results. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/receipt.json) includes the exact source pins, proof transcript and Rust checks.
 
+The [Genesis correspondence replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#genesis-footprints-family-closure-and-interpreter-replay) links DER-128, DER-130 and DER-143 to their sealed-source counterparts, exact Lean checks and Rust mutation tables. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/genesis_context_receipt.json) records 28 additional candidate groups and the scope of each correspondence.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
