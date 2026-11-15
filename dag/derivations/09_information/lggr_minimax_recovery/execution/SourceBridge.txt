@@ -1,0 +1,10 @@
+LggrMinimaxRecovery.source_two_point (a b z m : Int) (hab : a ≤ b) (hmid : a + b = 2 * m) :
+  qabs (a - z) + qabs (b - z) ≥ b - a ∧
+    (2 * qabs (a - z) ≥ b - a ∨ 2 * qabs (b - z) ≥ b - a) ∧ 2 * qabs (a - m) = b - a ∧ 2 * qabs (b - m) = b - a
+LggrMinimaxRecovery.even_midpoint_attains (a b m : Int) (hab : a ≤ b) (hmid : a + b = 2 * m) :
+  2 * integerError a b m = b - a
+LggrMinimaxRecovery.source_streaming (a b t : Int) (hab : a ≤ b) :
+  LggrVIII.maxInt b t - LggrVIII.minInt a t ≥ b - a ∧ b - a ≥ 0
+'LggrMinimaxRecovery.source_two_point' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.even_midpoint_attains' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.source_streaming' depends on axioms: [propext, Quot.sound]

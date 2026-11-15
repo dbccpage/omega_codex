@@ -1,0 +1,53 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust)
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g03)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 1m 15s
+     Running tests\test_lggr_minimax_recovery.rs (code\rust\target\debug\deps\test_lggr_minimax_recovery-199750f547231e4f.exe)
+
+running 2 tests
+test native_proofs_source_bridges_and_rational_oracle ... 
+
+'LggrMinimaxRecovery.rational_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.finite_common_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_pair_floor' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.integer_optimum_is_ceiling' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.minimax_of_scale' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.rational_minimax' depends on axioms: [propext, Quot.sound]
+
+LggrMinimaxRecovery.source_two_point (a b z m : Int) (hab : a ≤ b) (hmid : a + b = 2 * m) :
+  qabs (a - z) + qabs (b - z) ≥ b - a ∧
+    (2 * qabs (a - z) ≥ b - a ∨ 2 * qabs (b - z) ≥ b - a) ∧ 2 * qabs (a - m) = b - a ∧ 2 * qabs (b - m) = b - a
+LggrMinimaxRecovery.even_midpoint_attains (a b m : Int) (hab : a ≤ b) (hmid : a + b = 2 * m) :
+  2 * integerError a b m = b - a
+LggrMinimaxRecovery.source_streaming (a b t : Int) (hab : a ≤ b) :
+  LggrVIII.maxInt b t - LggrVIII.minInt a t ≥ b - a ∧ b - a ≥ 0
+'LggrMinimaxRecovery.source_two_point' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.even_midpoint_attains' depends on axioms: [propext, Quot.sound]
+'LggrMinimaxRecovery.source_streaming' depends on axioms: [propext, Quot.sound]
+
+TABLES 2111 RATIONAL_DECODERS 52775
+RATIONAL_MINIMAX_VERIFIED 2111
+
+REJECTED integer_floor_for_ceiling
+REJECTED quarter_radius
+REJECTED double_lower_bound
+REJECTED midpoint_sign
+REJECTED corrupt_maximal_gap
+SCRATCH C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_minimax_recovery\22304-1794745480848268200
+ok
+test runtime_correspondence_and_boundaries ... TABLES 2111 RATIONAL_DECODERS 52775
+INTEGER_CASES 66 OVERFLOW_REFUSALS 5 SEMANTIC_CONTROLS 3
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 34.28s
+

@@ -1,0 +1,36 @@
+{
+  "schema": "omega.lggr_minimax_custody/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "files": [
+    {
+      "source": "code/rust/src/minimax.rs",
+      "destination": "dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs",
+      "sha256": "75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c",
+      "source_git_blob": "cabe5747c425354f74faa3929a42b81c6a8668ae",
+      "mode": "new_byte_preserved_copy"
+    },
+    {
+      "source": "lean4/LggrVII.lean",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "source_git_blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+      "mode": "reuse_existing_byte_preserved_copy"
+    },
+    {
+      "source": "lean4/LggrVIII.lean",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "source_git_blob": "2cc19f21d69dae4714f801dd544294b33516e3ab",
+      "mode": "reuse_existing_byte_preserved_copy"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
+      "source_git_blob": "636f75f4df1c09480e94ae5da4dd2b32c639d1cb",
+      "mode": "reuse_existing_byte_preserved_copy"
+    }
+  ],
+  "published_editions_unchanged": true,
+  "complete_publication_custody": false
+}

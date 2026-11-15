@@ -526,3 +526,7 @@ Added DER-9131 with the complete declared API inventory, typed Rust port, unchan
 ## LGGR C14 rational weak-duality recovery
 
 [DER-115](atlas_claim_ledger.md#der-115) gains a [constructed-rational carrier extension](../dag/derivations/09_information/lggr_rational_duality/README.md) for arbitrary finite D/h/w/z/x, zero-gap optimality and positive-dual obstruction. The proof reuses DER-344, DER-9125 and DER-9124 with three explicit dependency edges and no new node. Existing integer evidence remains unchanged. Native Lean, exact source/target Rust comparison and the Q oracle are tied to the recovery package. LGGR-O02 minimax, Python/CLI interfaces, full publication custody and retirement remain separate obligations.
+
+## LGGR finite rational minimax recovery
+
+[DER-219](atlas_claim_ledger.md#der-219) gains the [LGGR C21/C22/C37 transport](../dag/derivations/09_information/lggr_minimax_recovery/README.md): constructive common denominators, rational finite-fiber minimax, integer ceiling and exact source bridges. It reuses canonical extrema and integer kernels, with two dependency edges from DER-9124/DER-9125 and no new nodes. Native Lean/Rust replay and source bindings accompany the package. DER-115 supplies the previously merged C14 half of O02. This is pending remote integration; no LGGR deletion or whole-publication retirement is authorized.
