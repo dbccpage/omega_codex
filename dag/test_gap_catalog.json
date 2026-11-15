@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T13:22:12.280542+00:00",
+  "generated_at": "2026-11-15T13:31:06.814721+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 603,
-    "perfected_nodes": 475,
+    "perfected_nodes": 476,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 120,
+    "non_perfected_nodes": 119,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2394,
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 144,
+    "existing_tests_with_sufficient_execution_evidence": 147,
     "existing_tests_with_insufficient_execution_evidence": 156
   },
   "nodes": {
@@ -178,7 +178,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 7, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -245,7 +245,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 5.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -311,7 +311,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -376,7 +376,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 7, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 8.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -442,7 +442,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 7, Outgoing edges: 5.",
+        "integration_seams": "Incoming edges: 9, Outgoing edges: 10.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 56.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 516.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -568,7 +568,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The node records a supplied admission. Executable checks apply to the results that consume it.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 5.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 9.",
         "admission_traceability": "Declared unpriced admissions: ['S1_off_diagonal_pair_witness']."
       },
       "key_adversarial_vulnerabilities": [
@@ -630,7 +630,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The node records a supplied admission. Executable checks apply to the results that consume it.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 34.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 92.",
         "admission_traceability": "Declared unpriced admissions: ['S2_symmetric_closure', 'S3_endomorphism_composition', 'S4_retention_state_bit', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -694,7 +694,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 39.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 90.",
         "admission_traceability": "Declared unpriced admissions: ['M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -757,7 +757,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 4.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 15.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness']."
       },
       "key_adversarial_vulnerabilities": [
@@ -823,7 +823,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 7.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 14.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S2_symmetric_closure', 'S3_endomorphism_composition']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1018,7 +1018,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 11.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 22.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1089,7 +1089,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 14.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 21.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1152,7 +1152,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1215,7 +1215,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1280,7 +1280,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 9.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 13.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1386,13 +1386,15 @@
       "code": "OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)",
       "current_coverage": {
         "lean_theorems_count": 7,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "rust_checks": [
+          "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 4
@@ -1406,7 +1408,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1442,7 +1444,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-11 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-11 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     },
     "DER-12": {
       "id": "DER-12",
@@ -1471,7 +1480,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'wdp_ch01_d03_full_represented_world_bridge_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1533,7 +1542,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 15.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 18.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1596,7 +1605,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 6.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1660,7 +1669,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 7.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1724,7 +1733,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1788,7 +1797,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "The checks validate Lean artifacts. Independent executable verification of the result remains open.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 6.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -1853,7 +1862,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 8.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2182,7 +2191,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 7, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics', 'operational_witness_acquisition_invocation_admission', 'multi_round_law_and_repair_persistence_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2244,7 +2253,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2310,7 +2319,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 5.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2376,7 +2385,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 4.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 9.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2440,7 +2449,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 6.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2568,7 +2577,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2632,7 +2641,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 7.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 11.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'S5_additive_cost_target']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2698,7 +2707,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 4.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 5.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2830,7 +2839,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 8, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 9, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2897,7 +2906,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 8.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -2963,7 +2972,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 7, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3094,7 +3103,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 7, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3159,7 +3168,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 5.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 7.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3225,7 +3234,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 8.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3290,7 +3299,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3355,7 +3364,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3420,7 +3429,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 5.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3485,7 +3494,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 5, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 8.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3616,7 +3625,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3747,7 +3756,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 7.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3813,7 +3822,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 3.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3879,7 +3888,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3944,7 +3953,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 6, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 8.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4010,7 +4019,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 8, Outgoing edges: 4.",
+        "integration_seams": "Incoming edges: 8, Outgoing edges: 22.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4071,7 +4080,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['pg_r_gap_diamond_to_root_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4133,7 +4142,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['pg_r_gap_genesis_to_window_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4195,7 +4204,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['operational_witness_acquisition_invocation_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4320,7 +4329,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['canonical_admissibility_pricing_functional_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4382,7 +4391,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['infinite_completion_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4446,7 +4455,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['wdp_ch01_d03_full_represented_world_bridge_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4570,7 +4579,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 8, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['higher_simplicial_carrier_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4632,7 +4641,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['causal_poset_window_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4694,7 +4703,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 2.",
+        "integration_seams": "Incoming edges: 14, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['parseval_l2_pairing_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4756,7 +4765,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 11, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['frame_additivity_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4818,7 +4827,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['composite_tensor_pairing_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4880,7 +4889,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['discrete_variational_stationarity_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -4942,7 +4951,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['gauge_group_fiber_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -5004,7 +5013,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['simplicial_metric_edge_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -5066,7 +5075,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 5, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['bath_partition_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -5128,7 +5137,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['internal_syntax_encoding_admission']."
       },
       "key_adversarial_vulnerabilities": [
@@ -32981,7 +32990,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
-          "code/rust/tests/spine/succession.rs"
+          "code/rust/tests/spine/succession.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -33032,6 +33042,12 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
           "item": "Gated suite execution evidence.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
@@ -34199,7 +34215,8 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -34273,6 +34290,12 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        },
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
+          "item": "Gated suite execution evidence.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }

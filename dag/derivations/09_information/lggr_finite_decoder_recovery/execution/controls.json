@@ -1,0 +1,18 @@
+[
+  {
+    "name": "on_image_none",
+    "diagnostic": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\.lake/lggr_finite_decoder_recovery\\11068-1794738533578862000\\on_image_none.lean:20:11: error: Application type mismatch: The argument\n  exactOn\nhas type\n  ∀ (h : X), h ∈ H → decodeFin H p (fun x => some (q x)) none (p h) = some (q h)\nbut is expected to have type\n  ∀ (x : X), x ∈ H → decodeFin H p (fun x => some (q x)) none (p x) = none\nin the application\n  And.intro exactOn\n'LggrFiniteDecoderRecovery.recover_finite_decoder_or_collision' depends on axioms: [sorryAx]\n'LggrFiniteDecoderRecovery.decoder_excludes_collision' does not depend on any axioms\n"
+  },
+  {
+    "name": "support_reversed",
+    "diagnostic": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\.lake/lggr_finite_decoder_recovery\\11068-1794738533578862000\\support_reversed.lean:26:12: error: Function expected at\n  hn\nbut this term has type\n  decodeFin H p (fun x => some (q x)) none a = none\n\nNote: Expected a function because this term is being applied to the argument\n  (rt10_decodeFin_off_image_eq_default H p (fun x => some (q x)) none a (fun x hx eq => ha ⟨x, hx, eq⟩))\nC:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\.lake/lggr_finite_decoder_recovery\\11068-1794738533578862000\\support_reversed.lean:29:5: error: Type mismatch\n  Option.some_ne_none ?m.186\nhas type\n  some ?m.186 ≠ none\nbut is expected to have type\n  some (q x) = none\n'LggrFiniteDecoderRecovery.recover_finite_decoder_or_collision' depends on axioms: [sorryAx]\n'LggrFiniteDecoderRecovery.decoder_excludes_collision' does not depend on any axioms\n"
+  },
+  {
+    "name": "collision_branch_false",
+    "diagnostic": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\.lake/lggr_finite_decoder_recovery\\11068-1794738533578862000\\collision_branch_false.lean:12:46: error: Application type mismatch: The argument\n  hc\nhas type\n  CollisionOn H p q\nbut is expected to have type\n  False\nin the application\n  Or.inr hc\n'LggrFiniteDecoderRecovery.recover_finite_decoder_or_collision' depends on axioms: [sorryAx]\n'LggrFiniteDecoderRecovery.decoder_excludes_collision' does not depend on any axioms\n"
+  },
+  {
+    "name": "exclusivity_reversed",
+    "diagnostic": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\.lake/lggr_finite_decoder_recovery\\11068-1794738533578862000\\exclusivity_reversed.lean:32:9: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\nX A B : Type\nH : List X\np : X → A\nq : X → B\nd : A → Option B\nhd : ∀ (x : X), x ∈ H → d (p x) = some (q x)\n⊢ CollisionOn H p q\n'LggrFiniteDecoderRecovery.recover_finite_decoder_or_collision' does not depend on any axioms\n'LggrFiniteDecoderRecovery.decoder_excludes_collision' depends on axioms: [sorryAx]\n"
+  }
+]

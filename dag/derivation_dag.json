@@ -5272,14 +5272,20 @@
           "rt05_fiberConstant_fixed_D_not_unaryCongruent"
         ],
         "receipt_json": "dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json",
-        "rust_checks": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs"
+        ],
         "legacy_audit_scripts": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md"
+          "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
+          "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
+          "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
+          "dag/derivations/09_information/lggr_finite_decoder_recovery/DecoderRecovery.lean",
+          "dag/derivations/09_information/lggr_finite_decoder_recovery/Oracle.lean"
         ],
         "lean_module": "RetentionAndRefusal"
       },
