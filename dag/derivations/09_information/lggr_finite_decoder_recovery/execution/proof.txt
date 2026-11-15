@@ -1,0 +1,2 @@
+'LggrFiniteDecoderRecovery.recover_finite_decoder_or_collision' does not depend on any axioms
+'LggrFiniteDecoderRecovery.decoder_excludes_collision' does not depend on any axioms

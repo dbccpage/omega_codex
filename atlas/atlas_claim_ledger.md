@@ -9924,3 +9924,7 @@ For a supplied decidably linearly ordered field, a differentiable function has d
 ## LGGR collision-family semantic recovery
 
 [Source-typed recovery](../dag/derivations/09_information/lggr_collision_recovery/README.md) connects C01/C03/C04/C11 to existing DER-153 with seven axiom-free Lean bridges. Existing Omega decoder/collision functions are reused with explicit JSON, witness-order and state-label adapters. Actual Lean/Rust and preserved-source runtime comparisons are required. No new derivation node or deletion authorization is introduced.
+
+## LGGR finite-table decoding through DER-11
+
+[The C02 recovery](../dag/derivations/09_information/lggr_finite_decoder_recovery/README.md) applies Omega's existing constructive decoder to Option-valued answers, giving exact occupied-image support and an exclusive collision alternative without assuming an inhabited output type. Two axiom-free statements and 27,993 actual Lean/source-Rust/target-Rust table comparisons are recorded. No new derivation node is added; this evidence is scoped to C02, not every DER-11 obligation.
