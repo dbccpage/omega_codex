@@ -2437,3 +2437,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 
 [DER-9133] extends the canonical F2 calculus with stationarity at local minima and the derivative of arbitrary finite coefficient lists. The interval statement requires a strict interior point. The rational endpoint example and the finite 2,169-row Rust/Lean replay document the checked boundary. [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md)
 
+
+## LGGR semantic recovery: existing DER-162
+
+[Source-to-canonical recovery](../dag/derivations/09_information/lggr_semantic_recovery/README.md) verifies Volume I B1 and D1 by actual Lean applications of DER-162, using the unchanged published source definitions and an explicit representation bridge. No new derivation node is introduced. The Rust test executes Lean, compares all eight Boolean rows and rejects three false controls. Remaining LGGR claims retain their unresolved correspondence obligations.

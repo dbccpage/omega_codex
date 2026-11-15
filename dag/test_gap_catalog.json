@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 601 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T07:12:55.302996+00:00",
+  "generated_at": "2026-11-15T07:43:00.907989+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -22919,7 +22919,8 @@
         "lean_theorems_count": 56,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,

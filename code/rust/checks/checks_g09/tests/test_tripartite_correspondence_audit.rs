@@ -58,13 +58,13 @@ fn schema_and_summary_totals() {
     assert_eq!(summary["bucket_counts"], json!({"DERIVED": 508, "OWED": 83, "IMAGINED": 10}));
     assert_eq!(summary["lean_formalized_total_theorems"], 10185);
     assert_eq!(summary["lean_formalized_total_modules"], 380);
-    assert_eq!(summary["unique_rust_checks"], 309);
+    assert_eq!(summary["unique_rust_checks"], 310);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 191);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 46);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 799);
+    assert_eq!(summary["rust_files_present"], 800);
     assert_eq!(summary["rust_mechanized_nodes_count"], 251);
 }
 

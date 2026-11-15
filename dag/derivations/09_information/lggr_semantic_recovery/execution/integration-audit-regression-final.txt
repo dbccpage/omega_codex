@@ -1,0 +1,24 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1.03s
+     Running tests\test_tripartite_correspondence_audit.rs (code\rust\target\debug\deps\test_tripartite_correspondence_audit-d296f0e104062acc.exe)
+
+running 6 tests
+test claim_hygiene_zero_forbidden_words ... ok
+test conditional_nodes_exact_enumeration ... ok
+test node_set_parity_with_dag ... ok
+test non_perfected_derived_baseline ... ok
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test schema_and_summary_totals ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
