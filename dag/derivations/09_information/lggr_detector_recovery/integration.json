@@ -1,0 +1,82 @@
+{
+  "integrated_main": "4516b9ef223865f53a085a0bf7090e4d2e1d2a22",
+  "merge_commit": "62d1225cd4855f662d7ccd7d14450aac7e8af3c3",
+  "retained_prior_recoveries": [
+    "lggr_semantic_recovery",
+    "lggr_carrier_recovery"
+  ],
+  "detector_input_hash_mismatches": [],
+  "standard_receipt_applies_to_unchanged_inputs": true,
+  "regressions": 42,
+  "result": "PASS",
+  "new_nodes": 0,
+  "new_edges": 0,
+  "changed_nodes": [
+    "DER-162"
+  ],
+  "summary": {
+    "total_nodes": 601,
+    "perfected_count": 473,
+    "conditionally_perfected_count": 8,
+    "non_perfected_count": 120,
+    "bucket_counts": {
+      "DERIVED": 508,
+      "OWED": 83,
+      "IMAGINED": 10
+    },
+    "facet_counts": {
+      "lean_verified": 504,
+      "lean_partial": 3,
+      "lean_missing": 94,
+      "checks_present": 496,
+      "checks_missing": 105,
+      "gated_nodes": 192,
+      "gated_execution_verified": 47,
+      "gated_recorded_under_python": 144,
+      "rust_mechanized": 251,
+      "prose_documented": 601,
+      "prose_missing": 0,
+      "nodes_with_ungated_checks": 493
+    },
+    "lean_formalized_total_theorems": 10185,
+    "lean_formalized_total_modules": 380,
+    "unique_rust_checks": 312,
+    "nodes_with_rust_checks_count": 496,
+    "rust_verified": true,
+    "rust_files_present": 803,
+    "rust_mechanized_nodes_count": 251
+  },
+  "execution": [
+    {
+      "kind": "workspace",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/integration-workspace.txt",
+      "sha256": "c1b1b925e086c06ab2704b0370edebe7ecc033d407b57bb3da4d9704740b7a65"
+    },
+    {
+      "kind": "audit",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/integration-audit.txt",
+      "sha256": "2d764576d3401f4c551eb8d9beebd957b53201c04eac4566541927504791cdb8"
+    },
+    {
+      "kind": "catalog",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/integration-catalog.txt",
+      "sha256": "219cd5a663208f1256e327a8226f57d9d045a34ec997e4466c8a7fafe6ae0ad8"
+    },
+    {
+      "kind": "regressions",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/integration-regressions.txt",
+      "sha256": "c0123ad616d8a21079bdae1b7fb89ddd63fd27712565f8bd5d97df5abfad7eb5"
+    },
+    {
+      "kind": "dag",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/integration-dag.txt",
+      "sha256": "db7f2930d305e93b6fe9f81000a756131ae9c2fca08edc1407762e73f6a27a83"
+    },
+    {
+      "kind": "atlas",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/integration-atlas.txt",
+      "sha256": "c8d63226272ad075240ed0d371c04287d546199c4958b221fec26c5fcb7c7d94"
+    }
+  ],
+  "limits": "Prior source-bound detector replay retained because every pinned proof/oracle/published-source/production-Rust input is unchanged. Integration reran workspace build, generators, 42 regressions, DAG and Atlas validation; not a fresh full workspace test run."
+}

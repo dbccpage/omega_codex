@@ -2,7 +2,7 @@ import dag.derivations.«09_information».f2_score_bounds.ScoreBounds
 import dag.derivations.«09_information».f2_real_host_audit.CompatibilityProbe
 
 /-! F2 Milestones C & D: real-host omniscience reductions, constructive tight-order
-apartness bridge prototype, conditional real-host specialization, and Q end-to-end theorems.
+and an apartness-based calculus prototype with an ordered-field adapter.
 No Classical.choice, sorryAx, Mathlib, or unapproved axiom is introduced. -/
 namespace F2RealHostDecision
 open Lean.Grind Std WitnessedDifference.LocalCalculus

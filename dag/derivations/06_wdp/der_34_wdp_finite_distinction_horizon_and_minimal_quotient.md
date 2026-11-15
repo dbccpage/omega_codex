@@ -58,12 +58,12 @@ lean_theorems:
   - "stabilized_polyRelated_iff_rInfinity"
   - "minimal_runWord"
   - "minimal_deterministic_quotient_factorization"
-rust_oracle: "code/rust/src/wdp/sameness_and_refinement.rs"
+rust_oracle: "code/rust/src/spine/succession/finite_distinction.rs"
 test_tiers:
-  unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
-  integration: "code/rust/tests/port/wdp.rs"
-  e2e: "code/rust/tests/port/wdp.rs"
-  mutation: "code/rust/tests/port/wdp/mutations.rs"
+  unit: "code/rust/tests/spine/succession.rs"
+  integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+  e2e: "code/rust/tests/spine/succession.rs"
+  mutation: "code/rust/tests/spine/succession.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -72,23 +72,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-34` (`WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT`) within stage `06_wdp`.
+This node traces WD2-T2 and WD2-T6 from the archived claim ledgers into the active finite-distinction module. The standalone deposit records finite evidence for T2 and withdraws T6 for that package. The bundled ledger records the stronger evidence edition. [Standalone ledger](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_finite_distinction_carriers_and_history_escape/wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md) · [Bundled ledger](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md)
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/FiniteDistinction.lean, establishes finite-horizon Moore-machine indistinguishability relations R_n and word-kernel agreement (related_refl, related_symm, related_trans, related_mono, related_stable, word_kernel_agreement, poly_word_kernel_agreement), the partition-cardinality pigeonhole bound N <= |S| - b_0 and sharp chain witness (strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0, sharp_m5_bound, sharp_chain_general_witness), the four-way no-escape equivalence between R_0 update congruence, R_1 = R_0, R_n = R_0 for all n, and absence of separating words (isUpdateCongruence_iff_r1_eq_r0, r1_eq_r0_iff_forall_rn_eq_r0, forall_rn_eq_r0_iff_no_separating_word, no_escape_equivalence), recursive shortest separating word construction for pairs in R_n \ R_{n+1} (shortest_separating_word), endpoint-factored report preservation vs. unfactored report splitting (factored_report_preserves_polyRelated, factored_report_preserves_related, unfactored_report_splits_r0), and the minimal deterministic quotient S / R_infinity factorization (rInfinity_iff_word_kernel, rInfinity_coarsest_congruence, stabilized_polyRelated_iff_rInfinity, minimal_deterministic_quotient_factorization).
+Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.FiniteDistinction`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.FiniteDistinction` (`lean4/WitnessedDifference/FiniteDistinction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/sameness_and_refinement.py`.
+A separate Lean result must connect the machine’s horizon relations to the class-count premises and establish the exact first stable horizon of the sharp family.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `WitnessedDifference.FiniteDistinction` (`34` checked declaration(s)) and the executable checks in `code/python/src/wdp/sameness_and_refinement.py` within the declared finite discrete model.
-- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
+For T6, any readout-preserving, update-invariant setoid on one machine admits a unique comparison onto the all-word quotient. The proof preserves the readout and updates. The finite Rust checks exercise named instances of these laws.
 
 ---
 
@@ -136,37 +133,33 @@ Establish and check the invariant declarations in `WitnessedDifference.FiniteDis
 - `minimal_deterministic_quotient_factorization`
 
 ### 2.3 Axiom Audit & Proof Tactics
-All declarations in `WitnessedDifference.FiniteDistinction` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`.
+The [Lean verification receipt](lean_receipts/wdp_finite_distinction_verification.json) records Lean 4.33.0 and 34 checked declarations. The general count bound, sharp separating-word witness and quotient factorization use `propext` and `Quot.sound`. The greatest-congruence theorem and five-state witness are axiom-free.
 
 ---
 
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `code/python/src/wdp/sameness_and_refinement.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+[The Rust finite-distinction mirror](../../../code/rust/src/spine/succession/finite_distinction.rs) implements horizon refinement, separating words and a quotient of a finite Moore machine.
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
+The horizon tests compare exact partitions at successive rounds and count the blocks. The sharp-chain census covers sizes 2 through 9. The tests use finite tables and words.
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
-Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+State indices, transition symbols, horizon and class counts use integers. The Rust mirror expects a rectangular update table with target indices in the supplied carrier.
 
 ---
 
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.FiniteDistinction` for which the target invariant fails in `code/python/src/wdp/sameness_and_refinement.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_finite_distinction_verification.json`.
+A counterexample to the numerical implication must satisfy both the strict-growth and upper-bound hypotheses. A compatible congruence that separates the claimed quotient comparison laws would refute the corresponding factorization clause.
 
 ### 4.2 Concrete Negative Controls & Countermodels
-Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+`factored_report_preserves_and_unfactored_report_splits` compares preservation under a factored report with a concrete unfactored report that splits the horizon-zero relation.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_sameness_and_refinement_unit.py`
-- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
-- **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
+The `spine_succession` target includes `sharp_chain_general_witness_and_horizon_bound`, `horizon_bound_and_strict_refinement_count_on_sampled_machines` and `minimal_quotient_is_coarsest_congruence_and_factors_runs`. The earlier-layers suite includes `test_sharp_chain_pigeonhole_bound_and_shortest_separating_word` and `test_no_escape_congruence_factored_reports_and_minimal_quotient`. Run `cargo test --offline --manifest-path code/rust/Cargo.toml --test spine_succession finite_distinction`. [Spine test target](../../../code/rust/tests/spine/succession.rs) · [Earlier-layers suite](../../../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs)
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-04`, `DER-05`, `DER-06`, `DER-21`, `DER-26`

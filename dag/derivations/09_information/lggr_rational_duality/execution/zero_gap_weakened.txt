@@ -1,0 +1,14 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_rational_duality\38276-1794741920373814800\zero_gap_weakened.lean:120:2: error: Type mismatch
+  weak_duality es vs D h weight z box transpose_zero x
+has type
+  dot es z h ≤ cost es vs D h weight x
+but is expected to have type
+  dot es z h + 1 ≤ cost es vs D h weight x
+'LggrRationalDuality.sum_mono' depends on axioms: [propext]
+'LggrRationalDuality.term_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.transpose_pairing' does not depend on any axioms
+'LggrRationalDuality.matrix_annihilation' does not depend on any axioms
+'LggrRationalDuality.weak_duality' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.zero_gap_optimal' depends on axioms: [sorryAx]
+'LggrRationalDuality.positive_dual_obstructs_repair' depends on axioms: [propext]
+'LggrRationalDuality.rational_weak_duality' depends on axioms: [propext, Quot.sound]

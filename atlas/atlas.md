@@ -1227,6 +1227,8 @@ which is weak $\ell_1$–$\ell_\infty$ duality, and when a repair and a witness 
 
 The legacy modules had assumed the weak-duality inequality as a field supplied by whoever built a certificate [TFQ-0326]. That debt is paid: for every discrete linear system with residual $K - M\gamma$, box feasibility together with the cocycle condition $\langle Y, M\gamma\rangle = 0$ gives dual objective at most primal objective for every $\gamma$, and a certificate is built with no weak-duality argument [DER-115] (`weak_duality_of_box_cocycle`). Countermodels show that weak duality fails without the box or without the cocycle condition. The node is a certificate-shaped inequality, not a solver and not an existence claim for witnesses.
 
+The [C14 rational extension](../dag/derivations/09_information/lggr_rational_duality/README.md) now proves this bound for arbitrary finite rational matrices, weights, duals and potentials, using the existing finite-sum, absolute-value and constructed-rational results [DER-344, DER-9125, DER-9124]. It also proves optimality of a supplied zero-gap potential and obstruction by a positive annihilating dual. The source-compatible typed Rust checker reuses the canonical matrix and zero-gap verifier. This extends [DER-115]; it does not settle LGGR-O02 minimax, strong duality or the Python/CLI/publication migration.
+
 Weaker checks do not certify. On the filled triangle with claims $(1,2,3)$, the sign witness $(1,1,1)$ is box feasible and has zero gap at gauge 0 with value 6, yet another gauge has value 0: the witness is not a cocycle [DER-150] (`box_and_zero_gap_do_not_certify`). In a fixture of overlapping cycles the summed holonomies give 2 while the $\ell_1$ optimum is 1 [DER-150]. Integrality has its own gap: for $M g = 2g$, $K = 1$ over integer gauges, the primal minimum is 1 and no certificate exists [DER-150], whereas over rational gauges the gauge $1/2$ repairs exactly, the optimum is 0, and a certificate exists at scale 2 [DER-218].
 
 When a witness is tight, its shape is forced. For a dual in cleared-denominator form $\varphi = P/q$ with $\lvert \varphi_e \rvert \le 1$, the slack $q\lVert h \rVert_1 - \langle P, h\rangle$ is non-negative term by term; zero slack forces $\varphi_e = \operatorname{sgn}(h_e)$ on the support of $h$; and a zero-slack witness against a non-zero $h$ has $\ell_1$ mass at least 1 [DER-216] (`forced_sign`, `dual_mass_at_least_one`). The task is meeting $\langle \varphi, h\rangle = \lVert h \rVert_1$ with $h$ non-zero, the class is witnesses $P/q$ on the fixed edge list, the cost is the mass $\lVert P \rVert_1/q$, and the bound is attained.
@@ -1566,6 +1568,8 @@ The last entry concerns games: a belief game quotient over declared finite carri
 #### No change, and what is owed
 
 One entry writes the fibre criterion out for four situations that the governance repositories name separately, and adds no criterion of its own [DER-349]. Local green with global red is three situations: a wrong rule with nothing lost, where one red all-green presentation makes every all-green presentation red (`lggr_all_green_red`); lost information, where a red and a green presentation share the all-green report and no decoder exists (`lggr_mixed_green_no_decoder`); and a report that no presentation gives, which earlier nodes hold [DER-15, DER-117].
+
+In a two-situation routing experiment the same public report requires two different actions. A responder satisfying DER-349's `Correct` contract must request more information. Repeating the report costs 1 and leaves the obstruction in place. Inspecting the route costs 3 and is optimal among the declared finite plans. A separate grant still governs dispatch. The experiment records which inputs are supplied and where both inferences fail [DER-9134]. [Derivation and replay](../dag/derivations/integration/der_9134_actor_report_observation.md).
 
 A response is an action or a request for more observation. With $Q$ the report and $f$ the needed action, a responder $\rho$ is correct when
 
@@ -2286,6 +2290,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9130 · LGGR I P2: synthetic figure and notebook reproduction with preserved originals](atlas_claim_ledger.md#der-9130) | DERIVED | Outside models and analysis | Yes |
 | [DER-9131 · LGGR I P3: source-bound reference engine API with explicit Rust adaptations](atlas_claim_ledger.md#der-9131) | DERIVED | Outside models and analysis | Yes |
 | [DER-9133 · LGGR F2: local minima and Horner derivatives](atlas_claim_ledger.md#der-9133) | DERIVED | Outside models and analysis | Yes |
+| [DER-9134 · Actor report, priced inspection, and permission](atlas_claim_ledger.md#der-9134) | DERIVED | Authority and receipts | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2445,3 +2450,11 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR carrier-family semantic recovery
 
 [Exact source recovery](../dag/derivations/09_information/lggr_carrier_recovery/README.md) checks I1, I2, I3, I4, I5, I6, I7a and I7b as applications of existing DER-153, DER-162, DER-05 and admitted equality congruence. Actual Lean compiles the unchanged archived source and recovered statements; Rust compares 82,176 ordered observations, including constructed quotient factors, and rejects nine false controls. No derivation node is added. The finite pass-gap result does not close the real weighted-mass or empirical obligations.
+
+## LGGR detector-family recovery through DER-162
+
+[Exact source recovery](../dag/derivations/09_information/lggr_detector_recovery/README.md) connects H1, H2a, H2b and H2c to existing alignment and count results. The full source structural guard is retained; its LRGR witness is the numerical premise needed for the strict count gap. The existing P3 warning implementation is reused. Actual Lean proof execution and source/canonical/Rust finite comparison are required by the linked test. No new derivation node or detector-adequacy conclusion is introduced.
+
+## LGGR collision-family semantic recovery
+
+[Source-typed recovery](../dag/derivations/09_information/lggr_collision_recovery/README.md) connects C01/C03/C04/C11 to existing DER-153 with seven axiom-free Lean bridges. Existing Omega decoder/collision functions are reused with explicit JSON, witness-order and state-label adapters. Actual Lean/Rust and preserved-source runtime comparisons are required. No new derivation node or deletion authorization is introduced.

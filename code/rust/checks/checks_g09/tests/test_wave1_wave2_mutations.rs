@@ -222,6 +222,36 @@ const PACKAGE_MUTATIONS: &[Mutation] = &[
         "theorem nonClosedShrink_breaks_behavioralEq :\n    ¬ BehavioralEq nonClosedAct nonClosedObs ⟨0, by decide⟩ ⟨1, by decide⟩ ∧\n      BehavioralEq clampedSubAct clampedSubObs ⟨0, by decide⟩ ⟨1, by decide⟩ := by",
         "theorem nonClosedShrink_breaks_behavioralEq :\n    BehavioralEq nonClosedAct nonClosedObs ⟨0, by decide⟩ ⟨1, by decide⟩ ∧\n      BehavioralEq clampedSubAct clampedSubObs ⟨0, by decide⟩ ⟨1, by decide⟩ := by",
     ),
+    (
+        "W27_closure_eval_drops_hFix",
+        "theorem fixes_implies_closureEval_acquires (n : Nat) (T : Tr) (hFix : Fixes n T) :\n    ∀ p : Nat → Nat, Consistent T p → Sharp n (closureEval T) p := by\n",
+        "theorem fixes_implies_closureEval_acquires (n : Nat) (T : Tr) :\n    ∀ p : Nat → Nat, Consistent T p → Sharp n (closureEval T) p := by\n",
+    ),
+    (
+        "W28_fixes_iff_drops_consistent",
+        "theorem fixes_iff_closureEval_acquires (n : Nat) (T : Tr) :\n    Fixes n T ↔ ∀ p : Nat → Nat, Consistent T p → Sharp n (closureEval T) p :=\n",
+        "theorem fixes_iff_closureEval_acquires (n : Nat) (T : Tr) :\n    Fixes n T ↔ ∀ p : Nat → Nat, Sharp n (closureEval T) p :=\n",
+    ),
+    (
+        "W29_sameT_claims_sharp_on_transitive_chain",
+        "theorem sameT_not_sharp_on_transitive_chain :\n    Fixes 3 chainTr012 ∧\n    Sharp 3 (closureEval chainTr012) (fun _ => 0) ∧\n    ¬ Sharp 3 (sameT chainTr012) (fun _ => 0) :=\n",
+        "theorem sameT_not_sharp_on_transitive_chain :\n    Fixes 3 chainTr012 ∧\n    Sharp 3 (closureEval chainTr012) (fun _ => 0) ∧\n    Sharp 3 (sameT chainTr012) (fun _ => 0) :=\n",
+    ),
+    (
+        "W30_promised_proto_drops_atMostClasses",
+        "theorem promisedProto_acquires_atMostN (n N : Nat) (hN1 : 1 ≤ N) (hNn : N ≤ n)\n    (p : Nat → Nat) (hp : AtMostClasses n N p) :\n    Sharp n (promisedEval n N (runP (promisedProto n N) p (promisedCount n N))) p := by\n",
+        "theorem promisedProto_acquires_atMostN (n N : Nat) (hN1 : 1 ≤ N) (hNn : N ≤ n)\n    (p : Nat → Nat) :\n    Sharp n (promisedEval n N (runP (promisedProto n N) p (promisedCount n N))) p := by\n",
+    ),
+    (
+        "W31_promised_proto_insufficient_budget",
+        "theorem promisedProto_acquires_atMostN (n N : Nat) (hN1 : 1 ≤ N) (hNn : N ≤ n)\n    (p : Nat → Nat) (hp : AtMostClasses n N p) :\n    Sharp n (promisedEval n N (runP (promisedProto n N) p (promisedCount n N))) p := by\n",
+        "theorem promisedProto_acquires_atMostN (n N : Nat) (hN1 : 1 ≤ N) (hNn : N ≤ n)\n    (p : Nat → Nat) (hp : AtMostClasses n N p) :\n    Sharp n (promisedEval n N (runP (promisedProto n N) p (promisedCount n N - 1))) p := by\n",
+    ),
+    (
+        "W32_atMostTwo_cost_wrong_closed_form",
+        "        Sharp n (rl (runP pol p (promisedCount n 2))) p) ∧\n    promisedCount n 2 = n - 1 := by\n",
+        "        Sharp n (rl (runP pol p (promisedCount n 2))) p) ∧\n    promisedCount n 2 = n := by\n",
+    ),
 ];
 
 #[test]
@@ -231,10 +261,10 @@ fn wave1_wave2_mutation_anchors() {
     assert!(PACKAGE_HARNESS.prebuild.is_none());
     assert_eq!(FERMAT_MUTATIONS.len(), 3);
     assert_eq!(REPAIR_MUTATIONS.len(), 5);
-    assert_eq!(PACKAGE_MUTATIONS.len(), 26);
+    assert_eq!(PACKAGE_MUTATIONS.len(), 32);
     assert_eq!(
         FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len(),
-        34
+        40
     );
 
     FERMAT_HARNESS.assert_table_well_formed(FERMAT_MUTATIONS);

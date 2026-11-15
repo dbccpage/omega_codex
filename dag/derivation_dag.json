@@ -4157,6 +4157,15 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ActorReport",
+      "source": "lean4/WitnessedDifference/ActorReport.lean",
+      "receipt": "dag/derivations/integration/lean_receipts/wdp_actor_report_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -4167,7 +4176,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration",
-      "statement": "In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.choice-free Lean-core port of local observation completion and multi-window overlap compatibility: establishes constructive section-backed and quotient-level decoding criteria for observation maps obs : E -> R modulo a repair equivalence equiv (decoder_iff, quotient_decoder_iff), concrete 3-bit XOR repair-class recovery vs. blind-observer collision (concrete_binary_decoder, blind_observer_collision), cleared-denominator integer locality, conditioning, and two-state common-report separation bounds (abs_le_iff, abs_triangle, local_readout_bound, conditioning_bound, common_report_error), discrete triangle circulation and exchange-sign identities (triangle_circulation_invariant, corrected_triangle_gradient, actual_exchange_product, six_negative_hops_do_not_exchange), and pairwise overlap agreement for global sections paired with an explicit 3-window parity cycle that is locally satisfiable and pairwise compatible on every shared vertex yet admits no global section (local_section_compatibility_necessary, three_window_frustrated_parity_obstruction).",
+      "statement": "In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.choice-free Lean-core port of local observation completion and multi-window overlap compatibility: establishes constructive section-backed and quotient-level decoding criteria for observation maps obs : E -> R modulo a repair equivalence equiv (decoder_iff, quotient_decoder_iff), concrete 3-bit XOR repair-class recovery vs. blind-observer collision (concrete_binary_decoder, blind_observer_collision), cleared-denominator integer locality, conditioning, and two-state common-report separation bounds (abs_le_iff, abs_triangle, local_readout_bound, conditioning_bound, common_report_error), discrete triangle circulation and exchange-sign identities (triangle_circulation_invariant, corrected_triangle_gradient, actual_exchange_product, six_negative_hops_do_not_exchange), and the necessary agreement of any two restrictions of a supplied global section on their overlap (local_section_compatibility_necessary). The Boolean triangle theorem states that each window is satisfiable and the three constraints have no common assignment (three_window_frustrated_parity_obstruction). The Rust three_window_frustration fixture also checks joint satisfiability for each pair of windows. The all-length cycle, arc-cover, and noncontextual-fraction claims in L035-B11 are separate from this finite triangle result.",
       "research_map_refs": [
         "N17",
         "N18",
@@ -5679,7 +5688,6 @@
           "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/01_pregenesis/genesis_seed_audit.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
@@ -6431,7 +6439,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Witnessed-Difference Finite Horizon Relations, Stabilization Pigeonhole Bound, No-Escape Congruence, and Minimal Deterministic Quotient",
-      "statement": "In lean4/WitnessedDifference/FiniteDistinction.lean, establishes finite-horizon Moore-machine indistinguishability relations R_n and word-kernel agreement (related_refl, related_symm, related_trans, related_mono, related_stable, word_kernel_agreement, poly_word_kernel_agreement), the partition-cardinality pigeonhole bound N <= |S| - b_0 and sharp chain witness (strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0, sharp_m5_bound, sharp_chain_general_witness), the four-way no-escape equivalence between R_0 update congruence, R_1 = R_0, R_n = R_0 for all n, and absence of separating words (isUpdateCongruence_iff_r1_eq_r0, r1_eq_r0_iff_forall_rn_eq_r0, forall_rn_eq_r0_iff_no_separating_word, no_escape_equivalence), recursive shortest separating word construction for pairs in R_n \\ R_{n+1} (shortest_separating_word), endpoint-factored report preservation vs. unfactored report splitting (factored_report_preserves_polyRelated, factored_report_preserves_related, unfactored_report_splits_r0), and the minimal deterministic quotient S / R_infinity factorization (rInfinity_iff_word_kernel, rInfinity_coarsest_congruence, stabilized_polyRelated_iff_rInfinity, minimal_deterministic_quotient_factorization).",
+      "statement": "Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.",
       "research_map_refs": [
         "N14",
         "N15",
@@ -6720,7 +6728,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient",
-      "statement": "In lean4/WitnessedDifference/BehavioralQuotient.lean, establishes finite-word behavioral equivalence BehavioralEq as the greatest context-invariant relation inside readout equality (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation), bounded-depth behavioral refinement and stabilization (bounded_zero_iff_observation, bounded_succ_iff, behavioral_eq_implies_bounded, stabilized_bounded_relation_iff_behavioral), quotient transition and observation descent (quotient_run, quotient_word_observation, quotient_eq_iff_behavioral_eq, unequal_classes_have_distinguishing_word), and unique comparison factorization from any readout-respecting transition congruence onto the observable behavioral quotient (comparison_preserves_readout, comparison_intertwines_action, comparison_commutes, comparison_surjective, comparison_unique, quotient_is_observable).",
+      "statement": "For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.",
       "research_map_refs": [
         "N14",
         "N15",
@@ -6757,7 +6765,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/presentation/observers.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -9849,7 +9858,6 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/06_wdp/pointed_relations.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
         ],
@@ -10087,7 +10095,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Retention Packet and Greatest Invariant Relation",
-      "statement": "The behavioral quotient admits a unique greatest invariant equivalence relation compatible with all admitted observations.",
+      "statement": "This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -10143,6 +10151,7 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/presentation/observers.rs",
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
@@ -10150,6 +10159,7 @@
           "dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md"
         ],
         "rust_modules": [
+          "code/rust/src/presentation/observers/behavioral.rs",
           "code/rust/src/spine/succession/finite_distinction.rs"
         ]
       }
@@ -11829,7 +11839,6 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/06_wdp/failed_sameness.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
         ],
@@ -25948,7 +25957,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "General Box-Cocycle Certificate Derives Weak Duality Field",
-      "statement": "In lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean (core-only reconstruction of PFP@8050c66:papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean general_finite_certificate_optimality and dot_le_weighted_l1_norm, and l1c_t02_quotient_norm.lean zero_weight_refusal_counterexample; structural obstruction on the carrier Fin m -> Int, a certificate-shaped inequality, not a solver and not an existence claim for witnesses): for every DiscreteLinearSystem m k with residual K - M gamma, box feasibility |Y_i| <= w_i gives <Y,r> <= weightedL1 w r (dotProduct_le_weightedL1), <Y,K - M gamma> = <Y,K> - <Y,M gamma> (dotProduct_residual), and box feasibility with the cocycle condition <Y,M gamma> = 0 gives dualObjective Y <= primalObjective gamma for all gamma (weak_duality_of_box_cocycle); DualWitnessCertificateCore.ofBoxCocycle builds the certificate with no weak_duality argument and ofBoxCocycle_optimal carries optimality of gammaStar through certificate_optimality; the ZeroGap triangle certificate is rebuilt through it without triangle_weak_duality (triangleBoxCertificate; same residual pointwise, triangleBoxCertificate_agrees; same optimality statement, triangleBoxCertificate_optimal); box feasibility at a zero-weight index forces Y_i = 0 (box_zero_weight_forces_zero). Negative fixtures: weights (0,1,1) make a nonzero residual on the zero-weight edge invisible to the weighted L1 value (zeroWeight_residual_invisible), Y = (1,1,1) is not box feasible there (box_fails_at_zero_weight), the dot bound fails there (bound_fails_without_box), weak duality fails with the cocycle condition holding and the box failing (weak_duality_fails_without_box), and a box-feasible non-cocycle witness violates the bound (cocycle_fixture_not_cocycle, weak_duality_fails_without_cocycle). Differences from the source: lists and residual = omega + D p are restated on Fin m -> Int with residual K - M gamma; applyM stays arbitrary and only annihilation by Y is assumed. In Omega before this module weak_duality_bound is h -> h and the field is supplied; this module discharges it. Admissions: Int carrier at common denominator scale, applyM arbitrary. OPEN/OWED: the family of countermodels showing the cocycle condition cannot be dropped, existence of witnesses, strong duality.",
+      "statement": "In lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean (core-only reconstruction of PFP@8050c66:papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean general_finite_certificate_optimality and dot_le_weighted_l1_norm, and l1c_t02_quotient_norm.lean zero_weight_refusal_counterexample; structural obstruction on the carrier Fin m -> Int, a certificate-shaped inequality, not a solver and not an existence claim for witnesses): for every DiscreteLinearSystem m k with residual K - M gamma, box feasibility |Y_i| <= w_i gives <Y,r> <= weightedL1 w r (dotProduct_le_weightedL1), <Y,K - M gamma> = <Y,K> - <Y,M gamma> (dotProduct_residual), and box feasibility with the cocycle condition <Y,M gamma> = 0 gives dualObjective Y <= primalObjective gamma for all gamma (weak_duality_of_box_cocycle); DualWitnessCertificateCore.ofBoxCocycle builds the certificate with no weak_duality argument and ofBoxCocycle_optimal carries optimality of gammaStar through certificate_optimality; the ZeroGap triangle certificate is rebuilt through it without triangle_weak_duality (triangleBoxCertificate; same residual pointwise, triangleBoxCertificate_agrees; same optimality statement, triangleBoxCertificate_optimal); box feasibility at a zero-weight index forces Y_i = 0 (box_zero_weight_forces_zero). Negative fixtures: weights (0,1,1) make a nonzero residual on the zero-weight edge invisible to the weighted L1 value (zeroWeight_residual_invisible), Y = (1,1,1) is not box feasible there (box_fails_at_zero_weight), the dot bound fails there (bound_fails_without_box), weak duality fails with the cocycle condition holding and the box failing (weak_duality_fails_without_box), and a box-feasible non-cocycle witness violates the bound (cocycle_fixture_not_cocycle, weak_duality_fails_without_cocycle). Differences from the source: lists and residual = omega + D p are restated on Fin m -> Int with residual K - M gamma; applyM stays arbitrary and only annihilation by Y is assumed. In Omega before this module weak_duality_bound is h -> h and the field is supplied; this module discharges it. Admissions: Int carrier at common denominator scale, applyM arbitrary. OPEN/OWED: the family of countermodels showing the cocycle condition cannot be dropped, existence of witnesses, strong duality. Rational C14 extension in dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean: for arbitrary finite D, h, weights and z over the constructed FiniteHermitianization.Q, coordinate box feasibility and D^T z = 0 imply z.h <= sum_e w_e |h_e-(D x)_e| for every rational x; equality for a supplied xstar gives global optimality over that rational potential class, and z.h > 0 rules out exact repair (the latter needs annihilation only). The proof derives matrix annihilation by finite-sum interchange, uses existing absolute-value product/order laws, and specializes the generic ordered-field result to Q. Zero weights and empty dimensions are allowed mathematically; the typed source-compatible Rust checker retains strictly positive weights and nonempty rectangular matrices. This is a carrier extension of DER-115, not an application of its unchanged Int/Nat theorem or a proof that all rational data share an unproved scale. Direct proof dependencies: DER-344, DER-9125, DER-9124. The new theorem axioms are at most propext and Quot.sound. No solver, certificate existence, strong duality, real host, LGGR-O02 minimax completion, Python/CLI interface migration or publication-retirement claim is made.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -25983,10 +25992,20 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs"
+          "code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/lggr_rational_duality/README.md",
+          "dag/derivations/09_information/lggr_rational_duality/recovery.json",
+          "dag/derivations/09_information/lggr_rational_duality/source_custody.json",
+          "dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean",
+          "dag/derivations/09_information/lggr_rational_duality/Oracle.lean",
+          "dag/derivations/09_information/lggr_rational_duality/inputs.json"
+        ],
+        "rust_modules": [
+          "code/rust/src/po/lggr_l1.rs"
         ]
       }
     },
@@ -28669,7 +28688,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
           "code/rust/tests/spine/information.rs",
-          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+          "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -28677,7 +28697,12 @@
           "dag/derivations/09_information/lggr_carrier_recovery/README.md",
           "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
           "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
-          "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean"
+          "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean",
+          "dag/derivations/09_information/lggr_collision_recovery/README.md",
+          "dag/derivations/09_information/lggr_collision_recovery/recovery.json",
+          "dag/derivations/09_information/lggr_collision_recovery/source_custody.json",
+          "dag/derivations/09_information/lggr_collision_recovery/CollisionRecovery.lean",
+          "dag/derivations/09_information/lggr_collision_recovery/Oracle.lean"
         ],
         "rust_modules": [
           "code/rust/src/spine/information/decoder_minimax.rs"
@@ -29256,7 +29281,8 @@
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs",
-          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs"
+          "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -29266,7 +29292,11 @@
           "dag/derivations/09_information/lggr_carrier_recovery/README.md",
           "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
           "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
-          "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean"
+          "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean",
+          "dag/derivations/09_information/lggr_detector_recovery/README.md",
+          "dag/derivations/09_information/lggr_detector_recovery/recovery.json",
+          "dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean",
+          "dag/derivations/09_information/lggr_detector_recovery/Oracle.lean"
         ]
       }
     },
@@ -34325,7 +34355,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity",
-      "statement": "In lean4/WitnessedDifference/ForcedSignSlackness.lean (core-only reconstruction of LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean (term_nonneg, slack_nonneg, forced_sign, dual_mass_at_least_one, cauchy_gap_nonneg, weight_sign_cross, weight_scale_cross) and papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (trace_gap_identity); the main legacy proofs (term_nonneg, slack_nonneg, forced_sign, dual_mass_at_least_one, cauchy_gap_nonneg, trace_gap_identity) depend on Classical.choice, several through grind, others through simp or omega; here only propext and Quot.sound; layer formal distinction for the slack decomposition and forced sign, structural obstruction for the mass bound, no physical reading): over an edge list es and integer cochains, with Obstruction.sumOver and Obstruction.qabs, a dual witness is written in cleared-denominator form phi = P / q, the sup-norm bound |phi e| <= 1 reading qabs (P e) <= q (the legacy integer case is q = 1). The slack sum_e (q |h e| - P e h e) equals q ||h||_1 - <P, h> (slack_eq); under the bound every term is nonnegative (term_nonneg) and the slack is nonnegative, obtained from Obstruction.dual_certificate_lower_bound with weight q and the zero coboundary (slack_nonneg). Zero slack forces P e h e = q |h e| for every listed e (term_zero_of_slack_zero) and P e = q sgn (h e) on the support of h, that is phi e = sgn (h e) (forced_sign_term for one term, which needs no bound; forced_sign); under the bound and zero slack, q times the support count of h along es is at most ||P||_1 (support_le_l1); zero slack and one listed nonzero entry of h give q <= ||P||_1, that is ||phi||_1 >= 1 when q > 0, without the sup-norm bound and so also for zero-slack witnesses outside the unit ball, from q ||h||_1 = <P, h> <= ||P||_1 ||h||_1 (dual_mass_at_least_one). For integer cochains the Cauchy gap ||a||^2 ||b||^2 - <a, b>^2 is nonnegative (cauchy_gap_nonneg, by induction with cross_nonneg), and if ||a||^2 = ||b||^2 then ||a - b||^2 ||a + b||^2 = 4 (||a||^2 ||b||^2 - <a, b>^2) (trace_gap_identity). The L1 mass is invariant under negation and scales by |c| (l1_neg, l1_scale), so the normalised weights |v e| / ||v||_1 are invariant under negation and nonzero integer scaling, cross-multiplied (weight_sign_cross, weight_scale_cross), and scaling by |c| > 1 strictly increases a nonzero mass (scale_increases_mass). Negative fixtures, decided: without the bound a slack term is negative, zero slack does not force the sign, and the support count 3 exceeds the mass 2 (unbounded_term_negative, unbounded_sign_not_forced, unbounded_support_exceeds_l1); off the support the sign is free (zero_entry_sign_free); with positive slack the sign is free and the mass can be zero (positive_slack_sign_free, positive_slack_mass_zero); with a zero residual the mass can be zero (zero_residual_mass_zero); with unequal norms the trace gap identity fails (unequal_norm_trace_gap_fails). Positive fixtures, decided: a rational witness (1, 1/2) within the bound with zero slack against (3, 0) has mass 3/2 (rational_witness_fixture); both lower bounds are attained, q = ||P||_1 for P = h = (1) (mass_bound_attained) and q |supp h| = ||P||_1 for P = q sgn h on the support (support_bound_attained). Lower bounds: support_le_l1 has task certifying ||h||_1 by a dual witness with |phi e| <= 1 and <phi, h> = ||h||_1, comparison class witnesses P / q with integer P and positive integer q on the fixed list es, cost measure the L1 mass ||P||_1 / q; dual_mass_at_least_one has task meeting <phi, h> = ||h||_1 with h nonzero, comparison class the same witnesses including those outside the unit ball (which then do not certify ||h||_1), cost measure the same mass; both bounds are attained by decided fixtures, no minimum over a wider class is claimed. Differences from the source: cochains are functions on one edge list instead of two equal-length Int lists, so the length hypothesis disappears; the common denominator q is carried, which covers rational witnesses; rational residuals and rational Cauchy and trace gap data are covered by clearing denominators, which is not a theorem; the legacy hypothesis linfOk phi of dual_mass_at_least_one is dropped because the statement does not need it, and the bound is used instead in support_le_l1, which the legacy does not state; mass is an Int sum of qabs, not a Nat sum of natAbs. Not carried: weightSum over Rat and weights_sum_to_one (over integers a restatement of the mass), xiIfZero, the lexicographic admissible / admits / compareGates gates with their lemmas, the square-root trace metric. CertifiedPreservers.cauchy_schwarz (rational positive definite compatible form) is cited, not imported. Admissions: Lean core host, chosen carriers (edge type E with list es; Nat fixtures), integer data with cleared denominators (rational data only, no real-valued version), the encoding phi = P / q with one common denominator, the sign convention sgn x = -1 for x < 0 and 1 otherwise, read only on the support, DecidableEq Int for the support indicator and fixtures. OPEN/OWED: rational witnesses with distinct denominators as a theorem, equality cases of the Cauchy gap, the real-valued trace metric.",
+      "statement": "In lean4/WitnessedDifference/ForcedSignSlackness.lean (core-only reconstruction of LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean (term_nonneg, slack_nonneg, forced_sign, dual_mass_at_least_one, cauchy_gap_nonneg, weight_sign_cross, weight_scale_cross) and papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (trace_gap_identity); the main legacy proofs (term_nonneg, slack_nonneg, forced_sign, dual_mass_at_least_one, cauchy_gap_nonneg, trace_gap_identity) depend on Classical.choice, several through grind, others through simp or omega; here only propext and Quot.sound; layer formal distinction for the slack decomposition and forced sign, structural obstruction for the mass bound, no physical reading): over an edge list es and integer cochains, with Obstruction.sumOver and Obstruction.qabs, a dual witness is written in cleared-denominator form phi = P / q, the sup-norm bound |phi e| <= 1 reading qabs (P e) <= q (the legacy integer case is q = 1). The slack sum_e (q |h e| - P e h e) equals q ||h||_1 - <P, h> (slack_eq); under the bound every term is nonnegative (term_nonneg) and the slack is nonnegative, obtained from Obstruction.dual_certificate_lower_bound with weight q and the zero coboundary (slack_nonneg). Zero slack forces P e h e = q |h e| for every listed e (term_zero_of_slack_zero) and P e = q sgn (h e) on the support of h, that is phi e = sgn (h e) (forced_sign_term for one term, which needs no bound; forced_sign); under the bound and zero slack, q times the support count of h along es is at most ||P||_1 (support_le_l1); zero slack and one listed nonzero entry of h give q <= ||P||_1, that is ||phi||_1 >= 1 when q > 0, without the sup-norm bound and so also for zero-slack witnesses outside the unit ball, from q ||h||_1 = <P, h> <= ||P||_1 ||h||_1 (dual_mass_at_least_one). For integer cochains the Cauchy gap ||a||^2 ||b||^2 - <a, b>^2 is nonnegative (cauchy_gap_nonneg, by induction with cross_nonneg), and if ||a||^2 = ||b||^2 then ||a - b||^2 ||a + b||^2 = 4 (||a||^2 ||b||^2 - <a, b>^2) (trace_gap_identity). The L1 mass is invariant under negation and scales by |c| (l1_neg, l1_scale), so the normalised weights |v e| / ||v||_1 are invariant under negation and nonzero integer scaling, cross-multiplied (weight_sign_cross, weight_scale_cross), and scaling by |c| > 1 strictly increases a nonzero mass (scale_increases_mass). Negative fixtures, decided: without the bound a slack term is negative, zero slack does not force the sign, and the support count 3 exceeds the mass 2 (unbounded_term_negative, unbounded_sign_not_forced, unbounded_support_exceeds_l1); off the support the sign is free (zero_entry_sign_free); with positive slack the sign is free and the mass can be zero (positive_slack_sign_free, positive_slack_mass_zero); with a zero residual the mass can be zero (zero_residual_mass_zero); with unequal norms the trace gap identity fails (unequal_norm_trace_gap_fails). Positive fixtures, decided: a rational witness (1, 1/2) within the bound with zero slack against (3, 0) has mass 3/2 (rational_witness_fixture); both lower bounds are attained, q = ||P||_1 for P = h = (1) (mass_bound_attained) and q |supp h| = ||P||_1 for P = q sgn h on the support (support_bound_attained). Lower bounds: support_le_l1 has task certifying ||h||_1 by a dual witness with |phi e| <= 1 and <phi, h> = ||h||_1, comparison class witnesses P / q with integer P and positive integer q on the fixed list es, cost measure the L1 mass ||P||_1 / q; dual_mass_at_least_one has task meeting <phi, h> = ||h||_1 with h nonzero, comparison class the same witnesses including those outside the unit ball (which then do not certify ||h||_1), cost measure the same mass; both bounds are attained by decided fixtures, no minimum over a wider class is claimed. The integer cross_nonneg statement agrees with the archived Xi.lean lemma up to binder names. The direct Rust check evaluates the same inequality on 7,209 admitted tuples, including equality in the determinant premise and the t = 0 case, and checks a negative control outside the determinant premise. Differences from the source: cochains are functions on one edge list instead of two equal-length Int lists, so the length hypothesis disappears; the common denominator q is carried, which covers rational witnesses; rational residuals and rational Cauchy and trace gap data are covered by clearing denominators, which is not a theorem; the legacy hypothesis linfOk phi of dual_mass_at_least_one is dropped because the statement does not need it, and the bound is used instead in support_le_l1, which the legacy does not state; mass is an Int sum of qabs, not a Nat sum of natAbs. Not carried: weightSum over Rat and weights_sum_to_one (over integers a restatement of the mass), xiIfZero, the lexicographic admissible / admits / compareGates gates with their lemmas, the square-root trace metric. CertifiedPreservers.cauchy_schwarz (rational positive definite compatible form) is cited, not imported. Admissions: Lean core host, chosen carriers (edge type E with list es; Nat fixtures), integer data with cleared denominators (rational data only, no real-valued version), the encoding phi = P / q with one common denominator, the sign convention sgn x = -1 for x < 0 and 1 otherwise, read only on the support, DecidableEq Int for the support indicator and fixtures. OPEN/OWED: rational witnesses with distinct denominators as a theorem, equality cases of the Cauchy gap, the real-valued trace metric.",
       "research_map_refs": [
         "N26",
         "N29"
@@ -34387,11 +34417,13 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs",
+          "code/rust/checks/checks_g09/tests/test_cross_nonneg.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
-          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md"
+          "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+          "dag/derivations/06_wdp/der_216_forced_sign_slackness.md"
         ]
       }
     },
@@ -37707,7 +37739,6 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md"
         ]
       }
@@ -37748,7 +37779,6 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md"
         ]
@@ -37881,7 +37911,6 @@
           "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
           "docs/priced_observation_statement_digests.json",
@@ -37922,7 +37951,6 @@
           "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/06_wdp/witness_role_adapter_gate.md",
           "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
           "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
           "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
@@ -37965,7 +37993,6 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/editable_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md"
         ]
       }
@@ -38030,8 +38057,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
-          "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md",
-          "atlas/archive/claims/08_succession/path_action.md"
+          "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_action.rs"
@@ -38085,8 +38111,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_path_sum.md",
-          "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/archive/claims/08_succession/path_sum.md"
+          "dag/derivations/08_succession/der_344_path_sum_composition.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_sum.rs"
@@ -38119,8 +38144,7 @@
         "rust_checks": [],
         "doc_refs": [
           "docs/wdp_path_sum.md",
-          "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/archive/claims/08_succession/path_sum.md"
+          "dag/derivations/08_succession/der_344_path_sum_composition.md"
         ]
       }
     },
@@ -38174,8 +38198,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
-          "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
-          "atlas/archive/claims/08_succession/quadratic_path_sum.md"
+          "dag/derivations/08_succession/der_347_quadratic_middle_sum.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/quadratic_path_sum.rs"
@@ -38399,8 +38422,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_relabel_noether.md",
-          "dag/derivations/08_succession/der_348_relabel_noether.md",
-          "atlas/archive/claims/08_succession/relabel_noether.md"
+          "dag/derivations/08_succession/der_348_relabel_noether.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/relabel_noether.rs"
@@ -41715,6 +41737,48 @@
         ],
         "doc_refs": [
           "dag/derivations/09_information/f2_minimum_polynomial/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9134",
+      "code": "ACTOR-REPORT-PRICED-INSPECTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Actor report, priced inspection, and permission",
+      "statement": "In the supplied two-situation routing model the public report is constant, the required recommendation is the situation bit, rereading yields one outcome for price 1, and inspection returns the situation bit for price 3 without changing it. Actions are free. No decoder on the report image recovers the action, and every responder satisfying DER-349's Correct contract asks. Among all finite deterministic plans formed from answers, rereading and inspection, each correct plan pays at least 3 on each situation and inspecting once attains worst-case cost 3. Holding the routing situation fixed while varying the supplied permission gives the same recommendation, so no decoder of the recommendation recovers permission. Modeled dispatch yields an action exactly on a supplied grant. Rust enumerates 5,552 plans through observation depth three, evaluates both situations per plan, finds 1,386 correct plans with one minimum-cost plan, and finds no correct plan among the eight without inspection. It executes all six situation and permission cases. The world table, observations, cost rules and permission are supplied inputs. The experiment does not authenticate permission, establish sensor reliability in a real system, or demonstrate blind discovery or cross-domain transfer.",
+      "research_map_refs": [
+        "N14",
+        "RT-07",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ActorReport.lean",
+        "lean_module": "WitnessedDifference.ActorReport",
+        "receipt_json": "dag/derivations/integration/lean_receipts/wdp_actor_report_verification.json",
+        "lean_theorems": [
+          "report_has_no_decoder",
+          "report_requires_ask",
+          "inspect_once_solves",
+          "inspect_once_cost",
+          "correct_plan_pays_for_inspection",
+          "inspect_once_is_optimal",
+          "dispatch_iff_granted",
+          "resolved_action_has_no_permission_decoder"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/src/bin/check_actor_report.rs"
+        ],
+        "doc_refs": [
+          "atlas/atlas_claim_ledger.md",
+          "dag/derivations/integration/der_9134_actor_report_observation.md",
+          "dag/derivations/integration/der_9134/actor_report_run.json"
         ]
       }
     }
@@ -53227,6 +53291,48 @@
       "to": "DER-9133",
       "kind": "derives",
       "note": "Reuse the subtype derivative and its transport to a total extension at strict interior points."
+    },
+    {
+      "from": "DER-344",
+      "to": "DER-115",
+      "kind": "derives",
+      "note": "The rational C14 extension reuses PathSum.sum, sum_congr, sum_add, mul_sum, sum_mul, sum_swap and sum_zero through the ordered field carrier. This edge concerns the scoped rational extension, not the unchanged integer module."
+    },
+    {
+      "from": "DER-9125",
+      "to": "DER-115",
+      "kind": "derives",
+      "note": "The rational C14 extension imports LocalCalculus and uses mag, le_mag, mag_mul and mag_nonneg with inherited ConstructiveOrderedField order laws; no limit or real-completeness assumption is used."
+    },
+    {
+      "from": "DER-9124",
+      "to": "DER-115",
+      "kind": "derives",
+      "note": "Specializes the generic finite matrix bound to the existing constructed rational quotient Q with its checked field and decidable order instances. The original DER-115 Int/Nat proof remains unchanged."
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-9134",
+      "kind": "derives",
+      "note": "Applies equal_report_opposite_decision_no_decoder to the shared public report and to equal resolved recommendations with different supplied permissions."
+    },
+    {
+      "from": "DER-349",
+      "to": "DER-9134",
+      "kind": "derives",
+      "note": "Applies correct_asks_on_mixed to the two situations. The concrete plan syntax, cost objective and permission input are supplied in DER-9134."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9134",
+      "kind": "requires_admission",
+      "note": "S0_lean_core_host supplies the Lean core used to check the declarations."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-9134",
+      "kind": "requires_admission",
+      "note": "S5_additive_cost_target supplies additive read cost for the stated comparison."
     }
   ],
   "admissions_catalog": {
@@ -53327,7 +53433,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 508,
+      "count": 509,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {

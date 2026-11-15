@@ -5,6 +5,7 @@ import Computation.CircuitCounting
 import WitnessedDifference.BehavioralQuotient
 import Computation.TuringRewriting
 import Computation.PolyTimeClasses
+import WitnessedDifference.ProbeAcquisition
 
 /-!
 # Witnessed Package Composition and Additive Certificate Cost (HYP-A-M2 / OWE-M2)
@@ -8775,6 +8776,1153 @@ theorem nonClosedShrink_breaks_behavioralEq :
 end ClosedSubcarrierCompaction
 
 
+
+/-!
+## Part 16. Transcript-Computed Closure Evaluator (OWE-18) and Promised Probe Bounds (OWE-19)
+
+1. `OWE-18` (`PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE`):
+   Constructs `freeActor : Tr → (Nat → Nat)` and `closureEval : Tr → Eval` solely from the
+   transcript `T` (zero choice axioms) and establishes `fixes_implies_closureEval_acquires`
+   (`Fixes n T → ∀ p, Consistent T p → Sharp n (closureEval T) p`), the exact characterization
+   `fixes_iff_closureEval_acquires`, and the transitive-chain fixture
+   `sameT_not_sharp_on_transitive_chain`.
+
+2. `OWE-19` (`PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT` constructive upper bound & `N = 2` cost):
+   Constructs an adaptive protocol `promisedProto n N : Proto` and transcript-only evaluator
+   `promisedEval n N : Tr → Eval`, establishing `promisedProto_acquires_atMostN` for every
+   `1 ≤ N ≤ n` within budget `promisedCount n N = N*(N-1)/2 + (n-N)*(N-1)` via pigeonhole on
+   class representatives. Also establishes exact worst-case cost `atMostTwo_acquisition_cost_exact`
+   (`promisedCount n 2 = n - 1`) for all `2 ≤ n` (task: sharp equivalence verdict on `0..n-1`;
+   comparison class: all adaptive protocols paired with all transcript-only evaluators against
+   actors with `AtMostClasses n 2 p`; cost measure: step budget `k` in `runP pol p k`).
+-/
+
+section ProbeAcquisitionConverseAndPromisedBounds
+
+open WitnessedDifference
+open WitnessedDifference.ProbeAcquisition
+
+/-- Collapse the equivalence class of `u` under `f` onto `f v`. -/
+def mergeClasses (f : Nat → Nat) (u v : Nat) : Nat → Nat :=
+  fun z => if f z = f u then f v else f z
+
+theorem mergeClasses_congr (f : Nat → Nat) (u v a b : Nat) (h : f a = f b) :
+    mergeClasses f u v a = mergeClasses f u v b := by
+  unfold mergeClasses
+  rw [h]
+
+theorem mergeClasses_eq (f : Nat → Nat) (u v : Nat) :
+    mergeClasses f u v u = mergeClasses f u v v := by
+  unfold mergeClasses
+  rw [if_pos rfl]
+  cases Decidable.em (f v = f u) with
+  | inl hv => rw [if_pos hv]
+  | inr hv => rw [if_neg hv]
+
+/-- Canonical partition representative induced by the positive (`true`) entries of `T`. -/
+def freeActor : Tr → (Nat → Nat)
+  | [] => fun z => z
+  | e :: T =>
+    match e.2.2 with
+    | true => mergeClasses (freeActor T) e.1 e.2.1
+    | false => freeActor T
+
+/-- Transcript-computed equivalence-closure evaluator rule (`R : Tr → Eval`). -/
+def closureEval (T : Tr) : Eval :=
+  fun x y => decide (freeActor T x = freeActor T y)
+
+theorem freeActor_sound (T : Tr) (p : Nat → Nat) (hp : Consistent T p) :
+    ∀ x y, freeActor T x = freeActor T y → p x = p y := by
+  induction T with
+  | nil =>
+    intro x y h
+    exact congrArg p h
+  | cons e T ih =>
+    have hpT : Consistent T p := fun e' hm => hp e' (List.mem_cons_of_mem e hm)
+    intro x y h
+    unfold freeActor at h
+    cases hb : e.2.2 with
+    | false =>
+      rw [hb] at h
+      exact ih hpT x y h
+    | true =>
+      rw [hb] at h
+      have he : p e.1 = p e.2.1 :=
+        of_decide_eq_true ((hp e List.mem_cons_self).trans hb)
+      dsimp only [mergeClasses] at h
+      cases Decidable.em (freeActor T x = freeActor T e.1) with
+      | inl hx =>
+        cases Decidable.em (freeActor T y = freeActor T e.1) with
+        | inl hy =>
+          exact (ih hpT x e.1 hx).trans (ih hpT y e.1 hy).symm
+        | inr hy =>
+          rw [if_pos hx, if_neg hy] at h
+          exact (ih hpT x e.1 hx).trans (he.trans (ih hpT e.2.1 y h))
+      | inr hx =>
+        cases Decidable.em (freeActor T y = freeActor T e.1) with
+        | inl hy =>
+          rw [if_neg hx, if_pos hy] at h
+          exact (ih hpT x e.2.1 h).trans (he.symm.trans (ih hpT y e.1 hy).symm)
+        | inr hy =>
+          rw [if_neg hx, if_neg hy] at h
+          exact ih hpT x y h
+
+theorem freeActor_true_entry (T : Tr) (e : Nat × Nat × Bool)
+    (hm : e ∈ T) (ht : e.2.2 = true) :
+    freeActor T e.1 = freeActor T e.2.1 := by
+  induction T with
+  | nil => cases hm
+  | cons a T ih =>
+    rcases List.mem_cons.mp hm with rfl | hm'
+    · unfold freeActor
+      rw [ht]
+      exact mergeClasses_eq (freeActor T) e.1 e.2.1
+    · have ih' := ih hm'
+      unfold freeActor
+      cases ha : a.2.2 with
+      | false => exact ih'
+      | true => exact mergeClasses_congr (freeActor T) a.1 a.2.1 e.1 e.2.1 ih'
+
+theorem freeActor_consistent_of_consistent {T : Tr} {p0 : Nat → Nat}
+    (hp0 : Consistent T p0) : Consistent T (freeActor T) := by
+  intro e hm
+  cases he : e.2.2 with
+  | true =>
+    exact decide_eq_true (freeActor_true_entry T e hm he)
+  | false =>
+    apply decide_eq_false
+    intro hfa
+    have hpe : p0 e.1 = p0 e.2.1 := freeActor_sound T p0 hp0 e.1 e.2.1 hfa
+    have hfalse : decide (p0 e.1 = p0 e.2.1) = false := (hp0 e hm).trans he
+    rw [decide_eq_true hpe] at hfalse
+    cases hfalse
+
+/-- **OWE-18 (`PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE`) discharge.**
+`closureEval` is computed solely from `T` without choosing an actor, and whenever
+`Fixes n T` holds it is sharp for every consistent actor `p`. -/
+theorem fixes_implies_closureEval_acquires (n : Nat) (T : Tr) (hFix : Fixes n T) :
+    ∀ p : Nat → Nat, Consistent T p → Sharp n (closureEval T) p := by
+  intro p hp x hxn y hyn
+  have hFree : Consistent T (freeActor T) := freeActor_consistent_of_consistent hp
+  have hEq : p x = p y ↔ freeActor T x = freeActor T y :=
+    hFix p (freeActor T) hp hFree x hxn y hyn
+  exact ⟨fun h => hEq.mpr (of_decide_eq_true h), fun h => decide_eq_true (hEq.mp h)⟩
+
+/-- Exact characterization combining `ProbeAcquisition.acquires_implies_fixes` with
+`fixes_implies_closureEval_acquires`. -/
+theorem fixes_iff_closureEval_acquires (n : Nat) (T : Tr) :
+    Fixes n T ↔ ∀ p : Nat → Nat, Consistent T p → Sharp n (closureEval T) p :=
+  ⟨fixes_implies_closureEval_acquires n T,
+   fun h => acquires_implies_fixes n T (closureEval T) h⟩
+
+/-- Concrete transitive chain `[(0, 1, true), (1, 2, true)]`. -/
+def chainTr012 : Tr := [(0, 1, true), (1, 2, true)]
+
+theorem chainTr012_fixes : Fixes 3 chainTr012 := by
+  intro p p' hp hp' x hxn y hyn
+  have hp01 : p 0 = p 1 :=
+    of_decide_eq_true (hp (0, 1, true) (by simp [chainTr012]))
+  have hp12 : p 1 = p 2 :=
+    of_decide_eq_true (hp (1, 2, true) (by simp [chainTr012]))
+  have hp'01 : p' 0 = p' 1 :=
+    of_decide_eq_true (hp' (0, 1, true) (by simp [chainTr012]))
+  have hp'12 : p' 1 = p' 2 :=
+    of_decide_eq_true (hp' (1, 2, true) (by simp [chainTr012]))
+  have hpAll : ∀ z, z < 3 → p z = p 0 := by
+    intro z hz
+    match z with
+    | 0 => rfl
+    | 1 => exact hp01.symm
+    | 2 => exact hp12.symm.trans hp01.symm
+    | _ + 3 => omega
+  have hp'All : ∀ z, z < 3 → p' z = p' 0 := by
+    intro z hz
+    match z with
+    | 0 => rfl
+    | 1 => exact hp'01.symm
+    | 2 => exact hp'12.symm.trans hp'01.symm
+    | _ + 3 => omega
+  exact ⟨fun _ => (hp'All x hxn).trans (hp'All y hyn).symm,
+         fun _ => (hpAll x hxn).trans (hpAll y hyn).symm⟩
+
+/-- Separation fixture: `chainTr012` fixes the 3-point partition, `closureEval` is sharp,
+and non-transitive `sameT` fails on `(0, 2)`. -/
+theorem sameT_not_sharp_on_transitive_chain :
+    Fixes 3 chainTr012 ∧
+    Sharp 3 (closureEval chainTr012) (fun _ => 0) ∧
+    ¬ Sharp 3 (sameT chainTr012) (fun _ => 0) :=
+  ⟨chainTr012_fixes, by decide, by decide⟩
+
+/-! ### Part 16B. Promised Class Count Upper Bound (`1 ≤ N ≤ n`) and Exact `N = 2` Cost -/
+
+/-- The promise that `p` induces at most `N` equivalence classes on `0..n-1`. -/
+def AtMostClasses (n N : Nat) (p : Nat → Nat) : Prop :=
+  FamilyKnowledge.information (List.range n) [p] ≤ N
+
+/-- Look up the first recorded answer for unordered pair `{x, y}` in `T`. -/
+def findAns (T : Tr) (x y : Nat) : Option Bool :=
+  (T.find? (fun e => isPair e x y)).map (fun e => e.2.2)
+
+private theorem decide_eq_comm_bool (a b : Nat) :
+    decide (a = b) = decide (b = a) := by
+  cases Nat.decEq a b with
+  | isTrue h => subst h; simp
+  | isFalse h =>
+    have h' : b ≠ a := fun e => h e.symm
+    simp [h, h']
+
+theorem findAns_consistent {T : Tr} {p : Nat → Nat} (hp : Consistent T p)
+    {x y : Nat} {b : Bool} (hf : findAns T x y = some b) :
+    decide (p x = p y) = b := by
+  unfold findAns at hf
+  cases hfind : T.find? (fun e => isPair e x y) with
+  | none => rw [hfind] at hf; simp at hf
+  | some e =>
+    rw [hfind] at hf
+    simp only [Option.map_some, Option.some.injEq] at hf
+    have hmem : e ∈ T := List.mem_of_find?_eq_some hfind
+    have hp' := (isPair_iff e x y).mp (List.find?_some (p := fun e => isPair e x y) hfind)
+    have hc := hp e hmem
+    rcases hp' with ⟨h1, h2⟩ | ⟨h1, h2⟩
+    · rw [← h1, ← h2, hc, hf]
+    · rw [decide_eq_comm_bool (p x) (p y), ← h1, ← h2, hc, hf]
+
+theorem findAns_append_left (T : Tr) (e0 : Nat × Nat × Bool) (x y : Nat) {b : Bool}
+    (hf : findAns T x y = some b) : findAns (T ++ [e0]) x y = some b := by
+  unfold findAns at hf ⊢
+  cases hfind : T.find? (fun e => isPair e x y) with
+  | none => rw [hfind] at hf; simp at hf
+  | some e =>
+    rw [hfind] at hf
+    rw [List.find?_append, hfind]
+    exact hf
+
+theorem findAns_append_self (T : Tr) (x y : Nat) (b : Bool) :
+    findAns T x y = none → findAns (T ++ [(x, y, b)]) x y = some b := by
+  intro hnone
+  unfold findAns at hnone ⊢
+  cases hfind : T.find? (fun e => isPair e x y) with
+  | some e => rw [hfind] at hnone; simp at hnone
+  | none =>
+    have hp : isPair (x, y, b) x y = true := (isPair_iff (x, y, b) x y).mpr (Or.inl ⟨rfl, rfl⟩)
+    rw [List.find?_append, hfind]
+    simp [hp]
+
+/-- Scan candidate representatives `rs` against `T` for a match with datum `x`. -/
+def scanReps (T : Tr) (x : Nat) : List Nat → Option (Nat × Nat) × Option Nat
+  | [] => (none, none)
+  | r :: rs =>
+    match findAns T x r with
+    | none => (some (x, r), none)
+    | some true => (none, some r)
+    | some false => scanReps T x rs
+
+theorem scanReps_append_resolved (T : Tr) (e0 : Nat × Nat × Bool) (x : Nat) (rs : List Nat)
+    (h : (scanReps T x rs).1 = none) :
+    scanReps (T ++ [e0]) x rs = scanReps T x rs := by
+  induction rs with
+  | nil => rfl
+  | cons r rs ih =>
+    unfold scanReps at h ⊢
+    cases hf : findAns T x r with
+    | none => rw [hf] at h; cases h
+    | some b =>
+      rw [hf] at h
+      rw [findAns_append_left T e0 x r hf]
+      cases b with
+      | true => rfl
+      | false => exact ih h
+
+theorem scanReps_some_spec (T : Tr) (x : Nat) (rs : List Nat) {pr : Nat × Nat}
+    (h : (scanReps T x rs).1 = some pr) :
+    pr.1 = x ∧ pr.2 ∈ rs ∧ findAns T x pr.2 = none := by
+  induction rs with
+  | nil => unfold scanReps at h; cases h
+  | cons r rs ih =>
+    unfold scanReps at h
+    cases hf : findAns T x r with
+    | none =>
+      rw [hf] at h
+      have hpr := Option.some.inj h
+      subst hpr
+      exact ⟨rfl, List.mem_cons_self, hf⟩
+    | some b =>
+      rw [hf] at h
+      cases b with
+      | true => cases h
+      | false =>
+        obtain ⟨h1, h2, h3⟩ := ih h
+        exact ⟨h1, List.mem_cons_of_mem r h2, h3⟩
+
+theorem scanReps_none_some_spec (T : Tr) (x : Nat) (rs : List Nat) {r : Nat}
+    (h : scanReps T x rs = (none, some r)) :
+    r ∈ rs ∧ findAns T x r = some true := by
+  induction rs with
+  | nil => unfold scanReps at h; cases h
+  | cons a rs ih =>
+    unfold scanReps at h
+    cases hf : findAns T x a with
+    | none => rw [hf] at h; cases h
+    | some b =>
+      rw [hf] at h
+      cases b with
+      | true =>
+        have hr : a = r := Option.some.inj (Prod.mk.inj h).2
+        subst hr
+        exact ⟨List.mem_cons_self, hf⟩
+      | false =>
+        obtain ⟨h1, h2⟩ := ih h
+        exact ⟨List.mem_cons_of_mem a h1, h2⟩
+
+theorem scanReps_none_none_spec (T : Tr) (x : Nat) (rs : List Nat)
+    (h : scanReps T x rs = (none, none)) :
+    ∀ r, r ∈ rs → findAns T x r = some false := by
+  induction rs with
+  | nil => intro r hr; cases hr
+  | cons a rs ih =>
+    intro r hr
+    unfold scanReps at h
+    cases hf : findAns T x a with
+    | none => rw [hf] at h; cases h
+    | some b =>
+      rw [hf] at h
+      cases b with
+      | true => cases h
+      | false =>
+        rcases List.mem_cons.mp hr with rfl | hr'
+        · exact hf
+        · exact ih h r hr'
+
+/-- Number of candidate representatives `r ∈ rs` for which `{x, r}` is unasked in `T`. -/
+def unaskedCount (T : Tr) (x : Nat) : List Nat → Nat
+  | [] => 0
+  | r :: rs => (if (findAns T x r).isNone then 1 else 0) + unaskedCount T x rs
+
+theorem unaskedCount_le_length (T : Tr) (x : Nat) (rs : List Nat) :
+    unaskedCount T x rs ≤ rs.length := by
+  induction rs with
+  | nil => exact Nat.le_refl 0
+  | cons r rs ih =>
+    unfold unaskedCount
+    rw [List.length_cons]
+    cases (findAns T x r).isNone <;> simp <;> omega
+
+private theorem unaskedCount_append_mono (T : Tr) (e0 : Nat × Nat × Bool) (x : Nat) (rs : List Nat) :
+    unaskedCount (T ++ [e0]) x rs ≤ unaskedCount T x rs := by
+  induction rs with
+  | nil => exact Nat.le_refl 0
+  | cons r rs ih =>
+    unfold unaskedCount
+    cases hf : findAns T x r with
+    | none =>
+      simp only [Option.isNone_none, ↓reduceIte]
+      cases (findAns (T ++ [e0]) x r).isNone <;> simp <;> omega
+    | some b =>
+      rw [findAns_append_left T e0 x r hf]
+      simp only [Option.isNone_some, Bool.false_eq_true, ↓reduceIte, Nat.zero_add]
+      exact ih
+
+theorem unaskedCount_append_step (T : Tr) (x r0 : Nat) (b : Bool) (rs : List Nat)
+    (hmem : r0 ∈ rs) (hnone : findAns T x r0 = none) :
+    unaskedCount (T ++ [(x, r0, b)]) x rs + 1 ≤ unaskedCount T x rs := by
+  induction rs with
+  | nil => cases hmem
+  | cons r rs ih =>
+    unfold unaskedCount
+    rcases List.mem_cons.mp hmem with rfl | hmem'
+    · rw [hnone, findAns_append_self T x r0 b hnone]
+      have htail := unaskedCount_append_mono T (x, r0, b) x rs
+      simp only [Option.isNone_some, Option.isNone_none, Bool.false_eq_true, ↓reduceIte]
+      omega
+    · have ih' := ih hmem'
+      cases hf : findAns T x r with
+      | none =>
+        simp only [Option.isNone_none, ↓reduceIte]
+        cases (findAns (T ++ [(x, r0, b)]) x r).isNone <;> simp <;> omega
+      | some c =>
+        rw [findAns_append_left T (x, r0, b) x r hf]
+        simp only [Option.isNone_some, Bool.false_eq_true, ↓reduceIte]
+        omega
+
+/-- Advance the transcript-driven classifier state from datum `0..m-1` to `0..m`. -/
+def stepStage (N : Nat) (T : Tr) (m : Nat)
+    (st : Option (Nat × Nat) × List Nat × (Nat → Nat)) :
+    Option (Nat × Nat) × List Nat × (Nat → Nat) :=
+  match st.1 with
+  | some pr => (some pr, st.2.1, st.2.2)
+  | none =>
+    let reps := st.2.1
+    let cls := st.2.2
+    let cands := if reps.length < N then reps else reps.take (N - 1)
+    match scanReps T m cands with
+    | (some pr, _) => (some pr, reps, cls)
+    | (none, some r) => (none, reps, fun z => if z = m then r else cls z)
+    | (none, none) =>
+      if reps.length < N then
+        (none, reps ++ [m], fun z => if z = m then m else cls z)
+      else
+        let lastRep := (reps.drop (N - 1)).headD 0
+        (none, reps, fun z => if z = m then lastRep else cls z)
+
+/-- Classifier state after processing data `0..m-1` against transcript `T`. -/
+def trState (N : Nat) (T : Tr) : Nat → Option (Nat × Nat) × List Nat × (Nat → Nat)
+  | 0 => (none, [], fun z => z)
+  | m + 1 => stepStage N T m (trState N T m)
+
+/-- Adaptive protocol under the promise of at most `N` classes on `0..n-1`. -/
+def promisedProto (n N : Nat) : Proto :=
+  fun T => (trState N T n).1
+
+/-- Transcript-only evaluator rule paired with `promisedProto`. -/
+def promisedEval (n N : Nat) (T : Tr) : Eval :=
+  let cls := (trState N T n).2.2
+  fun x y => decide (cls x = cls y)
+
+/-- Per-stage upper bound on probes: `∑_{i<m} min i (N - 1)`. -/
+def stageBudget (N : Nat) : Nat → Nat
+  | 0 => 0
+  | m + 1 => stageBudget N m + min m (N - 1)
+
+theorem trState_some_mono (N : Nat) (T : Tr) {pr : Nat × Nat} :
+    ∀ {m k : Nat}, m ≤ k → (trState N T m).1 = some pr → (trState N T k).1 = some pr := by
+  intro m k hmk hm
+  induction k with
+  | zero =>
+    have hm0 : m = 0 := by omega
+    subst hm0
+    exact hm
+  | succ k ih =>
+    cases Nat.eq_or_lt_of_le hmk with
+    | inl heq => rw [← heq]; exact hm
+    | inr hlt =>
+      have hk : (trState N T k).1 = some pr := ih (Nat.lt_succ_iff.mp hlt)
+      unfold trState stepStage
+      rw [hk]
+
+theorem trState_append_resolved (N : Nat) (T : Tr) (e0 : Nat × Nat × Bool) :
+    ∀ m : Nat, (trState N T m).1 = none → trState N (T ++ [e0]) m = trState N T m := by
+  intro m
+  induction m with
+  | zero => intro _; rfl
+  | succ m ih =>
+    intro hm1
+    have hprev : (trState N T m).1 = none := by
+      cases hp : (trState N T m).1 with
+      | none => rfl
+      | some pr =>
+        have hstep : (trState N T (m + 1)).1 = some pr := by
+          unfold trState stepStage
+          rw [hp]
+        rw [hm1] at hstep
+        cases hstep
+    rw [trState, trState, ih hprev]
+    unfold trState at hm1
+    unfold stepStage at hm1 ⊢
+    rw [hprev] at hm1 ⊢
+    dsimp only at hm1 ⊢
+    let reps := (trState N T m).2.1
+    let cands := if reps.length < N then reps else reps.take (N - 1)
+    have hscanNone : (scanReps T m cands).1 = none := by
+      cases hs1 : (scanReps T m cands).1 with
+      | none => rfl
+      | some pr =>
+        have heq : scanReps T m cands = (some pr, (scanReps T m cands).2) := by
+          cases hs : scanReps T m cands
+          rw [hs] at hs1
+          dsimp only at hs1
+          subst hs1
+          rfl
+        change (match scanReps T m cands with
+          | (some pr, _) => (some pr, reps, (trState N T m).2.2)
+          | (none, some r) => (none, reps, fun z => if z = m then r else (trState N T m).2.2 z)
+          | (none, none) => _).1 = none at hm1
+        rw [heq] at hm1
+        cases hm1
+    rw [scanReps_append_resolved T e0 m cands hscanNone]
+
+theorem trState_reps_length_le (N : Nat) (T : Tr) :
+    ∀ m : Nat, (trState N T m).2.1.length ≤ m ∧ (trState N T m).2.1.length ≤ N := by
+  intro m
+  induction m with
+  | zero => exact ⟨Nat.le_refl 0, Nat.zero_le N⟩
+  | succ m ih =>
+    unfold trState stepStage
+    cases hp : (trState N T m).1 with
+    | some pr =>
+      dsimp only
+      exact ⟨Nat.le_trans ih.1 (Nat.le_succ m), ih.2⟩
+    | none =>
+      dsimp only
+      let reps := (trState N T m).2.1
+      let cands := if reps.length < N then reps else reps.take (N - 1)
+      cases hsc : scanReps T m cands with
+      | mk o1 o2 =>
+        cases o1 with
+        | some pr =>
+          dsimp only
+          exact ⟨Nat.le_trans ih.1 (Nat.le_succ m), ih.2⟩
+        | none =>
+          cases o2 with
+          | some r =>
+            dsimp only
+            exact ⟨Nat.le_trans ih.1 (Nat.le_succ m), ih.2⟩
+          | none =>
+            dsimp only
+            cases Decidable.em (reps.length < N) with
+            | inl hlt =>
+              rw [if_pos hlt]
+              dsimp only
+              rw [List.length_append, List.length_singleton]
+              exact ⟨Nat.succ_le_succ ih.1, hlt⟩
+            | inr hge =>
+              rw [if_neg hge]
+              dsimp only
+              exact ⟨Nat.le_trans ih.1 (Nat.le_succ m), ih.2⟩
+
+private theorem trState_cands_length_le (N : Nat) (hN1 : 1 ≤ N) (T : Tr) (m : Nat) :
+    (let reps := (trState N T m).2.1
+     if reps.length < N then reps else reps.take (N - 1)).length ≤ min m (N - 1) := by
+  have ⟨hlm, hlN⟩ := trState_reps_length_le N T m
+  cases Decidable.em ((trState N T m).2.1.length < N) with
+  | inl hlt =>
+    rw [if_pos hlt]
+    omega
+  | inr hge =>
+    rw [if_neg hge, List.length_take]
+    omega
+
+private theorem trState_runP_none_preserved (n N : Nat) (p : Nat → Nat) (j : Nat) :
+    ∀ k t : Nat, (trState N (runP (promisedProto n N) p k) j).1 = none →
+      (trState N (runP (promisedProto n N) p (k + t)) j).1 = none := by
+  intro k t hk
+  induction t with
+  | zero => exact hk
+  | succ t ih =>
+    rw [← Nat.add_assoc]
+    cases hpol : promisedProto n N (runP (promisedProto n N) p (k + t)) with
+    | none =>
+      rw [run_succ_none hpol]
+      exact ih
+    | some pr =>
+      rw [run_succ_some hpol, trState_append_resolved N _ _ j ih]
+      exact ih
+
+private theorem resolve_stage_within (n N : Nat) {m : Nat} (hNn : m < n) (p : Nat → Nat) :
+    ∀ d k : Nat,
+      (trState N (runP (promisedProto n N) p k) m).1 = none →
+      unaskedCount (runP (promisedProto n N) p k) m
+        (let reps := (trState N (runP (promisedProto n N) p k) m).2.1
+         if reps.length < N then reps else reps.take (N - 1)) ≤ d →
+      (trState N (runP (promisedProto n N) p (k + d)) (m + 1)).1 = none := by
+  intro d
+  induction d with
+  | zero =>
+    intro k hm hun
+    rw [Nat.add_zero]
+    unfold trState stepStage
+    rw [hm]
+    dsimp only
+    let reps := (trState N (runP (promisedProto n N) p k) m).2.1
+    let cands := if reps.length < N then reps else reps.take (N - 1)
+    cases hsc1 : (scanReps (runP (promisedProto n N) p k) m cands).1 with
+    | some pr =>
+      obtain ⟨_, hmem, hnone⟩ := scanReps_some_spec (runP (promisedProto n N) p k) m cands hsc1
+      change unaskedCount (runP (promisedProto n N) p k) m cands ≤ 0 at hun
+      have hc := unaskedCount_append_step (runP (promisedProto n N) p k) m pr.2 true cands hmem hnone
+      omega
+    | none =>
+      cases hsc : scanReps (runP (promisedProto n N) p k) m cands with
+      | mk o1 o2 =>
+        rw [hsc] at hsc1
+        dsimp only at hsc1
+        subst hsc1
+        cases o2 with
+        | some r => rfl
+        | none =>
+          dsimp only
+          cases Decidable.em (reps.length < N) with
+          | inl hlt => rw [if_pos hlt]
+          | inr hge => rw [if_neg hge]
+  | succ d ih =>
+    intro k hm hun
+    cases hm1 : (trState N (runP (promisedProto n N) p k) (m + 1)).1 with
+    | none =>
+      exact trState_runP_none_preserved n N p (m + 1) k (d + 1) hm1
+    | some pr =>
+      have hsc1 : (scanReps (runP (promisedProto n N) p k) m
+          (let reps := (trState N (runP (promisedProto n N) p k) m).2.1
+           if reps.length < N then reps else reps.take (N - 1))).1 = some pr := by
+        unfold trState stepStage at hm1
+        rw [hm] at hm1
+        dsimp only at hm1
+        let reps := (trState N (runP (promisedProto n N) p k) m).2.1
+        let cands := if reps.length < N then reps else reps.take (N - 1)
+        cases hsc : scanReps (runP (promisedProto n N) p k) m cands with
+        | mk o1 o2 =>
+          rw [hsc] at hm1
+          cases o1 with
+          | some q =>
+            dsimp only at hm1
+            have hq : q = pr := Option.some.inj hm1
+            subst hq
+            rfl
+          | none =>
+            cases o2 <;> simp at hm1
+            split at hm1 <;> cases hm1
+      obtain ⟨hpr1, hmem, hnone⟩ := scanReps_some_spec _ m _ hsc1
+      have hproto : promisedProto n N (runP (promisedProto n N) p k) = some pr :=
+        trState_some_mono N _ hNn hm1
+      have hnext : runP (promisedProto n N) p (k + 1) =
+          runP (promisedProto n N) p k ++ [answer p pr] :=
+        run_succ_some hproto
+      have hmNext : trState N (runP (promisedProto n N) p (k + 1)) m =
+          trState N (runP (promisedProto n N) p k) m := by
+        rw [hnext]
+        exact trState_append_resolved N _ _ m hm
+      have hmNextNone : (trState N (runP (promisedProto n N) p (k + 1)) m).1 = none := by
+        rw [hmNext]; exact hm
+      have hunNext : unaskedCount (runP (promisedProto n N) p (k + 1)) m
+          (let reps := (trState N (runP (promisedProto n N) p (k + 1)) m).2.1
+           if reps.length < N then reps else reps.take (N - 1)) ≤ d := by
+        rw [hmNext, hnext]
+        have hstep := unaskedCount_append_step (runP (promisedProto n N) p k) m pr.2
+          (decide (p pr.1 = p pr.2))
+          (let reps := (trState N (runP (promisedProto n N) p k) m).2.1
+           if reps.length < N then reps else reps.take (N - 1))
+          hmem hnone
+        have heq : answer p pr = (m, pr.2, decide (p pr.1 = p pr.2)) := by
+          unfold answer
+          rw [hpr1]
+        rw [← heq] at hstep
+        omega
+      have hfin := ih (k + 1) hmNextNone hunNext
+      rw [Nat.add_right_comm] at hfin
+      exact hfin
+
+theorem runP_promisedProto_resolved (n N : Nat) (hN1 : 1 ≤ N) (p : Nat → Nat) :
+    ∀ m : Nat, m ≤ n →
+      (trState N (runP (promisedProto n N) p (stageBudget N m)) m).1 = none := by
+  intro m hmn
+  induction m with
+  | zero => rfl
+  | succ m ih =>
+    have hm1 : (trState N (runP (promisedProto n N) p (stageBudget N m)) m).1 = none :=
+      ih (Nat.le_of_lt hmn)
+    have hun : unaskedCount (runP (promisedProto n N) p (stageBudget N m)) m
+        (let reps := (trState N (runP (promisedProto n N) p (stageBudget N m)) m).2.1
+         if reps.length < N then reps else reps.take (N - 1)) ≤ min m (N - 1) :=
+      Nat.le_trans (unaskedCount_le_length _ m _) (trState_cands_length_le N hN1 _ m)
+    exact resolve_stage_within n N hmn p (min m (N - 1)) (stageBudget N m) hm1 hun
+
+private theorem two_mul_stageBudget_le (N : Nat) (hN1 : 1 ≤ N) :
+    ∀ k : Nat, k ≤ N → 2 * stageBudget N k = k * (k - 1) := by
+  intro k hkN
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    have ih' := ih (Nat.le_of_lt hkN)
+    have hmin : min k (N - 1) = k := by omega
+    unfold stageBudget
+    rw [hmin]
+    cases k with
+    | zero => simp at ih' ⊢; omega
+    | succ j =>
+      have hsq : (j + 1 + 1) * (j + 1 + 1 - 1) = (j + 1) * (j + 1 - 1) + 2 * (j + 1) := by
+        simp only [Nat.add_sub_cancel, Nat.succ_mul, Nat.mul_succ]
+        omega
+      omega
+
+theorem stageBudget_eq_promisedCount (N : Nat) (hN1 : 1 ≤ N) :
+    ∀ n : Nat, N ≤ n → stageBudget N n = promisedCount n N := by
+  intro n hNn
+  induction n with
+  | zero => omega
+  | succ n ih =>
+    cases Nat.eq_or_lt_of_le hNn with
+    | inl hEq =>
+      rw [← hEq]
+      have h2 := two_mul_stageBudget_le N hN1 N (Nat.le_refl N)
+      unfold promisedCount
+      rw [Nat.sub_self, Nat.zero_mul, Nat.add_zero]
+      omega
+    | inr hlt =>
+      have hNn' : N ≤ n := Nat.lt_succ_iff.mp hlt
+      have ih' := ih hNn'
+      have hmin : min n (N - 1) = N - 1 := by omega
+      unfold stageBudget
+      rw [hmin, ih']
+      unfold promisedCount
+      have hsub : n + 1 - N = (n - N) + 1 := by omega
+      rw [hsub, Nat.add_mul, Nat.one_mul, Nat.add_assoc]
+
+private theorem nodup_map_inj_mem {α β : Type} (f : α → β) :
+    ∀ (l : List α), (l.map f).Nodup → ∀ {a b : α}, a ∈ l → b ∈ l → f a = f b → a = b := by
+  intro l
+  induction l with
+  | nil => intro _ _ _ ha; cases ha
+  | cons x xs ih =>
+    intro hnd a b ha hb hfab
+    simp only [List.map_cons, List.nodup_cons, List.mem_map] at hnd
+    rcases List.mem_cons.mp ha with rfl | ha' <;> rcases List.mem_cons.mp hb with rfl | hb'
+    · rfl
+    · exact absurd ⟨b, hb', hfab.symm⟩ hnd.1
+    · exact absurd ⟨a, ha', hfab⟩ hnd.1
+    · exact ih hnd.2 ha' hb' hfab
+
+private theorem drop_headD_mem_of_length_eq {α : Type} [Inhabited α] :
+    ∀ (l : List α) (k : Nat), k < l.length → l.length = k + 1 →
+      (l.drop k).headD default ∈ l ∧ l = l.take k ++ [(l.drop k).headD default] := by
+  intro l k hlt hlen
+  have hlenDrop : (l.drop k).length = 1 := by rw [List.length_drop, hlen]; omega
+  cases hd : l.drop k with
+  | nil => rw [hd] at hlenDrop; cases hlenDrop
+  | cons a t =>
+    rw [hd, List.length_cons] at hlenDrop
+    have ht : t = [] := List.eq_nil_of_length_eq_zero (by omega)
+    subst ht
+    have hsplit : l = l.take k ++ [a] := by
+      have := List.take_append_drop k l
+      rw [hd] at this
+      exact this.symm
+    have hmem : a ∈ l := by
+      rw [hsplit]
+      exact List.mem_append_right _ List.mem_cons_self
+    exact ⟨hmem, hsplit⟩
+
+/-- Inductive invariant for `trState N T m` when resolved through `m` under `AtMostClasses n N p`. -/
+def ValidStage (N : Nat) (p : Nat → Nat) (m : Nat)
+    (st : Option (Nat × Nat) × List Nat × (Nat → Nat)) : Prop :=
+  st.1 = none ∧
+  st.2.1.Nodup ∧
+  st.2.1.length ≤ N ∧
+  (∀ r ∈ st.2.1, r < m) ∧
+  (st.2.1.map (fun r => [p r])).Nodup ∧
+  (∀ x, x < m → st.2.2 x ∈ st.2.1 ∧ p (st.2.2 x) = p x)
+
+private theorem validStage_step (n N m : Nat) (hN1 : 1 ≤ N) (hmn : m < n)
+    (p : Nat → Nat) (hp : AtMostClasses n N p)
+    (T : Tr) (hpT : Consistent T p)
+    (hvalid : ValidStage N p m (trState N T m))
+    (hres : (trState N T (m + 1)).1 = none) :
+    ValidStage N p (m + 1) (trState N T (m + 1)) := by
+  obtain ⟨hst1, hnd, hlen, hltm, hndp, hcls⟩ := hvalid
+  unfold trState stepStage at hres ⊢
+  rw [hst1] at hres ⊢
+  dsimp only at hres ⊢
+  let reps := (trState N T m).2.1
+  let cls := (trState N T m).2.2
+  let cands := if reps.length < N then reps else reps.take (N - 1)
+  have hlenR : reps.length ≤ N := hlen
+  cases hsc : scanReps T m cands with
+  | mk o1 o2 =>
+    try rw [hsc] at hres
+    cases o1 with
+    | some pr => dsimp only at hres; cases hres
+    | none =>
+      cases o2 with
+      | some r =>
+        obtain ⟨hrc, hfa⟩ := scanReps_none_some_spec T m cands hsc
+        have hrReps : r ∈ reps := by
+          dsimp only [cands] at hrc
+          split at hrc
+          · exact hrc
+          · exact List.mem_of_mem_take hrc
+        have hpmr : p m = p r := of_decide_eq_true (findAns_consistent hpT hfa)
+        refine ⟨rfl, hnd, hlen, fun x hx => Nat.lt_succ_of_lt (hltm x hx), hndp, ?_⟩
+        intro x hx
+        dsimp only
+        cases Decidable.em (x = m) with
+        | inl hxm =>
+          rw [if_pos hxm]
+          subst hxm
+          exact ⟨hrReps, hpmr.symm⟩
+        | inr hxm =>
+          rw [if_neg hxm]
+          exact hcls x (by omega)
+      | none =>
+        have hfalseAll := scanReps_none_none_spec T m cands hsc
+        cases Decidable.em (reps.length < N) with
+        | inl hltN =>
+          rw [if_pos hltN]
+          dsimp only [cands] at hfalseAll
+          rw [if_pos hltN] at hfalseAll
+          have hsep : ∀ r, r ∈ reps → p m ≠ p r := fun r hr => by
+            have hfa := hfalseAll r hr
+            have hne := findAns_consistent hpT hfa
+            intro heq
+            rw [decide_eq_true heq] at hne
+            cases hne
+          have hnd' : (reps ++ [m]).Nodup := by
+            rw [List.nodup_append]
+            refine ⟨hnd, List.nodup_cons.mpr ⟨List.not_mem_nil, List.nodup_nil⟩, ?_⟩
+            intro a ha b hb
+            rw [List.mem_singleton.mp hb]
+            exact Nat.ne_of_lt (hltm a ha)
+          have hndp' : ((reps ++ [m]).map (fun r => [p r])).Nodup := by
+            rw [List.map_append, List.map_cons, List.map_nil, List.nodup_append]
+            refine ⟨hndp, List.nodup_cons.mpr ⟨List.not_mem_nil, List.nodup_nil⟩, ?_⟩
+            intro a ha b hb
+            rw [List.mem_singleton.mp hb]
+            obtain ⟨r, hr, rfl⟩ := List.mem_map.mp ha
+            intro heq
+            exact hsep r hr (List.singleton_inj.mp heq).symm
+          refine ⟨rfl, hnd', ?_, ?_, hndp', ?_⟩
+          · change (reps ++ [m]).length ≤ N
+            rw [List.length_append, List.length_singleton]
+            omega
+          · intro x hx
+            rcases List.mem_append.mp hx with hx | hx
+            · exact Nat.lt_succ_of_lt (hltm x hx)
+            · rw [List.mem_singleton.mp hx]; omega
+          · intro x hx
+            dsimp only
+            cases Decidable.em (x = m) with
+            | inl hxm =>
+              rw [if_pos hxm]
+              subst hxm
+              exact ⟨List.mem_append_right _ List.mem_cons_self, rfl⟩
+            | inr hxm =>
+              rw [if_neg hxm]
+              obtain ⟨hc1, hc2⟩ := hcls x (by omega)
+              exact ⟨List.mem_append_left _ hc1, hc2⟩
+        | inr hgeN =>
+          rw [if_neg hgeN]
+          dsimp only [cands] at hfalseAll
+          rw [if_neg hgeN] at hfalseAll
+          have hlenEq : reps.length = N := by omega
+          have hltLen : N - 1 < reps.length := by omega
+          have hlenSucc : reps.length = (N - 1) + 1 := by omega
+          obtain ⟨hlastMem, hsplit⟩ := drop_headD_mem_of_length_eq reps (N - 1) hltLen hlenSucc
+          let lastRep := (reps.drop (N - 1)).headD 0
+          have hsepTake : ∀ r, r ∈ reps.take (N - 1) → p m ≠ p r := fun r hr => by
+            have hfa := hfalseAll r hr
+            have hne := findAns_consistent hpT hfa
+            intro heq
+            rw [decide_eq_true heq] at hne
+            cases hne
+          have hpmLast : p lastRep = p m := by
+            apply Decidable.byContradiction
+            intro hneLast
+            have hsepAll : ∀ r, r ∈ reps → p m ≠ p r := fun r hr => by
+              rw [hsplit] at hr
+              rcases List.mem_append.mp hr with hr1 | hr2
+              · exact hsepTake r hr1
+              · rw [List.mem_singleton.mp hr2]
+                exact fun heq => hneLast heq.symm
+            have hndpAll : ((reps ++ [m]).map (fun r => [p r])).Nodup := by
+              rw [List.map_append, List.map_cons, List.map_nil, List.nodup_append]
+              refine ⟨hndp, List.nodup_cons.mpr ⟨List.not_mem_nil, List.nodup_nil⟩, ?_⟩
+              intro a ha b hb
+              rw [List.mem_singleton.mp hb]
+              obtain ⟨r, hr, rfl⟩ := List.mem_map.mp ha
+              intro heq
+              exact hsepAll r hr (List.singleton_inj.mp heq).symm
+            have hsubDD : (reps ++ [m]).map (fun r => [p r]) ⊆
+                FamilyKnowledge.dd ((List.range n).map (FamilyKnowledge.sig [p])) := by
+              intro s hs
+              obtain ⟨r, hr, rfl⟩ := List.mem_map.mp hs
+              have hrn : r < n := by
+                rcases List.mem_append.mp hr with hr1 | hr2
+                · exact Nat.lt_trans (hltm r hr1) hmn
+                · rw [List.mem_singleton.mp hr2]; exact hmn
+              exact (FamilyKnowledge.mem_dd _ _).mpr
+                (List.mem_map.mpr ⟨r, List.mem_range.mpr hrn, rfl⟩)
+            have hbound := FamilyKnowledge.nodup_length_le hndpAll hsubDD
+            rw [List.length_map, List.length_append, List.length_singleton, hlenEq] at hbound
+            unfold AtMostClasses FamilyKnowledge.information FamilyKnowledge.valueCount at hp
+            omega
+          refine ⟨rfl, hnd, hlen, fun x hx => Nat.lt_succ_of_lt (hltm x hx), hndp, ?_⟩
+          intro x hx
+          dsimp only
+          cases Decidable.em (x = m) with
+          | inl hxm =>
+            rw [if_pos hxm]
+            subst hxm
+            exact ⟨hlastMem, hpmLast⟩
+          | inr hxm =>
+            rw [if_neg hxm]
+            exact hcls x (by omega)
+
+/-- **OWE-19 constructive upper bound (`1 ≤ N ≤ n`).**
+For every `1 ≤ N ≤ n` and every actor `p` inducing at most `N` classes on `0..n-1`,
+`promisedProto n N` followed by `promisedEval n N` is sharp in `promisedCount n N` probes. -/
+theorem promisedProto_acquires_atMostN (n N : Nat) (hN1 : 1 ≤ N) (hNn : N ≤ n)
+    (p : Nat → Nat) (hp : AtMostClasses n N p) :
+    Sharp n (promisedEval n N (runP (promisedProto n N) p (promisedCount n N))) p := by
+  let T := runP (promisedProto n N) p (promisedCount n N)
+  have hpT : Consistent T p := run_consistent (promisedProto n N) p (promisedCount n N)
+  have hRes : (trState N T n).1 = none := by
+    change (trState N (runP (promisedProto n N) p (promisedCount n N)) n).1 = none
+    rw [← stageBudget_eq_promisedCount N hN1 n hNn]
+    exact runP_promisedProto_resolved n N hN1 p n (Nat.le_refl n)
+  have hValid : ∀ m : Nat, m ≤ n → ValidStage N p m (trState N T m) := by
+    intro m hmn
+    induction m with
+    | zero =>
+      exact ⟨rfl, List.nodup_nil, Nat.zero_le N, (fun _ h => by cases h), List.nodup_nil,
+        fun _ h => absurd h (Nat.not_lt_zero _)⟩
+    | succ m ih =>
+      have hmRes : (trState N T (m + 1)).1 = none := by
+        cases hsp : (trState N T (m + 1)).1 with
+        | none => rfl
+        | some pr =>
+          have hnSome := trState_some_mono N T hmn hsp
+          rw [hRes] at hnSome
+          cases hnSome
+      exact validStage_step n N m hN1 hmn p hp T hpT (ih (Nat.le_of_lt hmn)) hmRes
+  obtain ⟨_, _, _, _, hndp, hcls⟩ := hValid n (Nat.le_refl n)
+  intro x hxn y hyn
+  obtain ⟨hcxMem, hcxVal⟩ := hcls x hxn
+  obtain ⟨hcyMem, hcyVal⟩ := hcls y hyn
+  unfold promisedEval
+  rw [decide_eq_true_eq]
+  constructor
+  · intro heq
+    rw [← hcxVal, ← hcyVal, heq]
+  · intro hpxy
+    have hpc : [p ((trState N T n).2.2 x)] = [p ((trState N T n).2.2 y)] := by
+      rw [hcxVal, hcyVal, hpxy]
+    exact nodup_map_inj_mem (fun r => [p r]) _ hndp hcxMem hcyMem hpc
+
+private theorem nodup_del_self {l : List (List Nat)} {a : List Nat} (hl : l.Nodup) :
+    (FamilyKnowledge.del a l).Nodup := by
+  induction l with
+  | nil => exact List.nodup_nil
+  | cons b t ih =>
+    obtain ⟨hb, ht⟩ := List.nodup_cons.mp hl
+    unfold FamilyKnowledge.del
+    cases Decidable.em (b = a) with
+    | inl hba => rw [if_pos hba]; exact ht
+    | inr hba =>
+      rw [if_neg hba]
+      exact List.nodup_cons.mpr ⟨fun hm => hb (by
+        have : ∀ (x : List Nat) (l0 : List (List Nat)),
+            x ∈ FamilyKnowledge.del a l0 → x ∈ l0 := by
+          intro x l0 h
+          induction l0 with
+          | nil => cases h
+          | cons c cs ih0 =>
+            unfold FamilyKnowledge.del at h
+            split at h
+            · exact List.mem_cons_of_mem c h
+            · rcases List.mem_cons.mp h with rfl | h'
+              · exact List.mem_cons_self
+              · exact List.mem_cons_of_mem c (ih0 h')
+        exact this b t hm), ih ht⟩
+
+private theorem del_not_mem_of_nodup {l : List (List Nat)} {a : List Nat} (hl : l.Nodup) :
+    a ∉ FamilyKnowledge.del a l := by
+  induction l with
+  | nil => intro h; cases h
+  | cons b t ih =>
+    obtain ⟨hb, ht⟩ := List.nodup_cons.mp hl
+    unfold FamilyKnowledge.del
+    cases Decidable.em (b = a) with
+    | inl hba =>
+      rw [if_pos hba]
+      subst hba
+      exact hb
+    | inr hba =>
+      rw [if_neg hba]
+      intro hm
+      rcases List.mem_cons.mp hm with h1 | h2
+      · exact hba h1.symm
+      · exact ih ht h2
+
+theorem information_mergeClasses_ge (D : List Nat) (f : Nat → Nat) (u v : Nat) :
+    FamilyKnowledge.information D [f] ≤
+      FamilyKnowledge.information D [mergeClasses f u v] + 1 := by
+  let L1 := FamilyKnowledge.dd (D.map (FamilyKnowledge.sig [f]))
+  let L2 := FamilyKnowledge.dd (D.map (FamilyKnowledge.sig [mergeClasses f u v]))
+  have hnd1 : L1.Nodup := FamilyKnowledge.nodup_dd _
+  let L1' := FamilyKnowledge.del [f u] L1
+  have hlen : L1.length ≤ L1'.length + 1 := by
+    cases Decidable.em ([f u] ∈ L1) with
+    | inl hmem =>
+      have hld := FamilyKnowledge.length_del_of_mem hmem
+      change L1'.length + 1 = L1.length at hld
+      omega
+    | inr hmem =>
+      have hsub : L1 ⊆ L1' := fun x hx =>
+        FamilyKnowledge.mem_del_of_ne (fun e => by subst e; exact hmem hx) hx
+      have hle0 := FamilyKnowledge.nodup_length_le hnd1 hsub
+      change L1.length ≤ L1'.length at hle0
+      omega
+  have hnd1' : L1'.Nodup := nodup_del_self hnd1
+  have hsub2 : L1' ⊆ L2 := by
+    intro s hs
+    have hne : s ≠ [f u] := fun e => by subst e; exact del_not_mem_of_nodup hnd1 hs
+    have hs1 : s ∈ L1 := by
+      have : ∀ l0 : List (List Nat), s ∈ FamilyKnowledge.del [f u] l0 → s ∈ l0 := by
+        intro l0 h
+        induction l0 with
+        | nil => cases h
+        | cons c cs ih0 =>
+          unfold FamilyKnowledge.del at h
+          split at h
+          · exact List.mem_cons_of_mem c h
+          · rcases List.mem_cons.mp h with rfl | h'
+            · exact List.mem_cons_self
+            · exact List.mem_cons_of_mem c (ih0 h')
+      exact this L1 hs
+    obtain ⟨x, hxD, hfx⟩ := List.mem_map.mp ((FamilyKnowledge.mem_dd _ s).mp hs1)
+    have hfxNe : f x ≠ f u := fun e => hne (by simpa [FamilyKnowledge.sig, e] using hfx.symm)
+    have hgx : FamilyKnowledge.sig [mergeClasses f u v] x = s := by
+      unfold FamilyKnowledge.sig at hfx ⊢
+      simp only [List.map_cons, List.map_nil] at hfx ⊢
+      have hm : mergeClasses f u v x = f x := by
+        unfold mergeClasses
+        rw [if_neg hfxNe]
+      rw [hm]
+      exact hfx
+    exact (FamilyKnowledge.mem_dd _ s).mpr (List.mem_map.mpr ⟨x, hxD, hgx⟩)
+  have hle := FamilyKnowledge.nodup_length_le hnd1' hsub2
+  change L1.length ≤ L2.length + 1
+  omega
+
+private theorem dd_of_nodup : ∀ {l : List (List Nat)}, l.Nodup → FamilyKnowledge.dd l = l
+  | [], _ => rfl
+  | a :: l, hnd => by
+    obtain ⟨ha, hl⟩ := List.nodup_cons.mp hnd
+    unfold FamilyKnowledge.dd
+    rw [if_neg ha, dd_of_nodup hl]
+
+private theorem nodup_map_of_inj {α β : Type} (f : α → β)
+    (hf : ∀ a b, f a = f b → a = b) : ∀ {l : List α}, l.Nodup → (l.map f).Nodup
+  | [], _ => List.nodup_nil
+  | a :: l, h => by
+    obtain ⟨ha, hl⟩ := List.nodup_cons.mp h
+    refine List.nodup_cons.mpr ⟨?_, nodup_map_of_inj f hf hl⟩
+    intro hm
+    obtain ⟨b, hb, hfab⟩ := List.mem_map.mp hm
+    have hba : b = a := hf b a hfab
+    rw [hba] at hb
+    exact ha hb
+
+theorem information_range_id (n : Nat) :
+    FamilyKnowledge.information (List.range n) [fun z => z] = n := by
+  unfold FamilyKnowledge.information FamilyKnowledge.valueCount
+  have hnd : ((List.range n).map (FamilyKnowledge.sig [fun z => z])).Nodup := by
+    refine nodup_map_of_inj (FamilyKnowledge.sig [fun z => z]) ?_ (nodup_range_n n)
+    intro a b hab
+    exact List.singleton_inj.mp hab
+  rw [dd_of_nodup hnd, List.length_map, List.length_range]
+
+theorem information_freeActor_ge (n : Nat) (T : Tr) :
+    n ≤ FamilyKnowledge.information (List.range n) [freeActor T] + T.length := by
+  induction T with
+  | nil =>
+    rw [List.length_nil, Nat.add_zero]
+    have heq : freeActor ([] : Tr) = fun z => z := rfl
+    rw [heq, information_range_id n]
+    exact Nat.le_refl n
+  | cons e T ih =>
+    rw [List.length_cons]
+    unfold freeActor
+    cases he : e.2.2 with
+    | false =>
+      dsimp only
+      omega
+    | true =>
+      dsimp only
+      have hmg := information_mergeClasses_ge (List.range n) (freeActor T) e.1 e.2.1
+      omega
+
+private theorem atMostTwo_const_or_split (n : Nat) (g : Nat → Bool) :
+    AtMostClasses n 2 (fun z => if g z then 0 else 1) := by
+  unfold AtMostClasses FamilyKnowledge.information FamilyKnowledge.valueCount
+  have hsub : FamilyKnowledge.dd ((List.range n).map (FamilyKnowledge.sig [fun z => if g z then 0 else 1])) ⊆
+      [[0], [1]] := by
+    intro s hs
+    obtain ⟨x, _, rfl⟩ := List.mem_map.mp ((FamilyKnowledge.mem_dd _ s).mp hs)
+    unfold FamilyKnowledge.sig
+    simp only [List.map_cons, List.map_nil]
+    cases g x <;> simp
+  have hlen := FamilyKnowledge.nodup_length_le (FamilyKnowledge.nodup_dd _) hsub
+  exact Nat.le_trans hlen (by decide)
+
+private theorem atMostTwo_const (n c : Nat) :
+    AtMostClasses n 2 (fun _ => c) := by
+  unfold AtMostClasses FamilyKnowledge.information FamilyKnowledge.valueCount
+  have hsub : FamilyKnowledge.dd ((List.range n).map (FamilyKnowledge.sig [fun _ : Nat => c])) ⊆ [[c]] := by
+    intro s hs
+    obtain ⟨x, _, rfl⟩ := List.mem_map.mp ((FamilyKnowledge.mem_dd _ s).mp hs)
+    simp [FamilyKnowledge.sig]
+  exact Nat.le_trans (FamilyKnowledge.nodup_length_le (FamilyKnowledge.nodup_dd _) hsub) (by simp)
+
+/-- **Exact worst-case cost for `N = 2` (`2 ≤ n`).**
+Task: produce a sharp equivalence verdict on `0..n-1`.
+Comparison class: all adaptive protocols `pol : Proto` paired with all transcript-only
+evaluators `rl : Tr → Eval` against actors satisfying `AtMostClasses n 2 p`.
+Cost measure: step budget `k` in `runP pol p k`.
+Achieves exact cost `promisedCount n 2 = n - 1`: any `< n - 1` steps fail on `{p₀, p₁}`
+for some `p₁` with at most 2 classes, while `promisedProto n 2` / `promisedEval n 2` succeed
+in `promisedCount n 2 = n - 1` steps. -/
+theorem atMostTwo_acquisition_cost_exact (n : Nat) (hn : 2 ≤ n) :
+    (∀ (pol : Proto) (rl : Tr → Eval) (k : Nat), k < promisedCount n 2 →
+      ∃ p : Nat → Nat, AtMostClasses n 2 p ∧ ¬ Sharp n (rl (runP pol p k)) p) ∧
+    (∃ (pol : Proto) (rl : Tr → Eval),
+      ∀ p : Nat → Nat, AtMostClasses n 2 p →
+        Sharp n (rl (runP pol p (promisedCount n 2))) p) ∧
+    promisedCount n 2 = n - 1 := by
+  have hpc : promisedCount n 2 = n - 1 := by
+    unfold promisedCount
+    omega
+  refine ⟨?_, ⟨promisedProto n 2, promisedEval n 2,
+    fun p hp => promisedProto_acquires_atMostN n 2 (by decide) hn p hp⟩, hpc⟩
+  intro pol rl k hk
+  let p0 : Nat → Nat := fun _ => 0
+  let T := runP pol p0 k
+  have hlen : T.length < n - 1 := Nat.lt_of_le_of_lt (run_length_le pol p0 k) (hpc ▸ hk)
+  have hinfo : 2 ≤ FamilyKnowledge.information (List.range n) [freeActor T] := by
+    have := information_freeActor_ge n T
+    omega
+  have hex : ∃ w, w < n ∧ freeActor T w ≠ freeActor T 0 := by
+    apply Decidable.byContradiction
+    intro hnone
+    have hall : ∀ x, x ∈ List.range n → freeActor T x = freeActor T 0 := by
+      intro x hx
+      apply Decidable.byContradiction
+      intro hne
+      exact hnone ⟨x, List.mem_range.mp hx, hne⟩
+    have hsub : FamilyKnowledge.dd ((List.range n).map (FamilyKnowledge.sig [freeActor T])) ⊆
+        [[freeActor T 0]] := by
+      intro s hs
+      obtain ⟨x, hx, rfl⟩ := List.mem_map.mp ((FamilyKnowledge.mem_dd _ s).mp hs)
+      simp [FamilyKnowledge.sig, hall x hx]
+    have hle := FamilyKnowledge.nodup_length_le (FamilyKnowledge.nodup_dd _) hsub
+    unfold FamilyKnowledge.information FamilyKnowledge.valueCount at hinfo
+    simp only [List.length_singleton] at hle
+    omega
+  obtain ⟨w, hwn, hwne⟩ := hex
+  let g : Nat → Bool := fun z => decide (freeActor T z = freeActor T 0)
+  let p1 : Nat → Nat := fun z => if g z then 0 else 1
+  have hp1_cls : AtMostClasses n 2 p1 := atMostTwo_const_or_split n g
+  have hT_eq : runP pol p1 k = T := by
+    apply run_congr pol p0 p1 k
+    intro e hm
+    have hcons0 : decide (p0 e.1 = p0 e.2.1) = e.2.2 := run_consistent pol p0 k e hm
+    have htrue : e.2.2 = true := by simpa [p0] using hcons0.symm
+    have hfa : freeActor T e.1 = freeActor T e.2.1 := freeActor_true_entry T e hm htrue
+    have hp1e : p1 e.1 = p1 e.2.1 := by
+      simp only [p1, g, hfa]
+    simp [p0, hp1e]
+  cases hvv : rl T 0 w with
+  | true =>
+    refine ⟨p1, hp1_cls, fun hsh => ?_⟩
+    have hsh' : Sharp n (rl T) p1 := by simpa [hT_eq] using hsh
+    have heq := (hsh' 0 (by omega) w hwn).mp hvv
+    have h0 : p1 0 = 0 := if_pos (by simp [g])
+    have hw : p1 w = 1 := if_neg (by simp [g, hwne])
+    omega
+  | false =>
+    refine ⟨p0, atMostTwo_const n 0, fun hsh => ?_⟩
+    have heq := (hsh 0 (by omega) w hwn).mpr rfl
+    rw [hvv] at heq
+    cases heq
+
+end ProbeAcquisitionConverseAndPromisedBounds
+
 end OmegaCodex.WitnessedPackageComposition
 
 #print axioms OmegaCodex.WitnessedPackageComposition.WitnessedPackage.same
@@ -8885,3 +10033,9 @@ end OmegaCodex.WitnessedPackageComposition
 #print axioms OmegaCodex.WitnessedPackageComposition.closedSubcarrier_shrink_behavioralEq_iff
 #print axioms OmegaCodex.WitnessedPackageComposition.finPrefixShrink_behavioralEq_iff
 #print axioms OmegaCodex.WitnessedPackageComposition.nonClosedShrink_breaks_behavioralEq
+#print axioms OmegaCodex.WitnessedPackageComposition.closureEval
+#print axioms OmegaCodex.WitnessedPackageComposition.fixes_implies_closureEval_acquires
+#print axioms OmegaCodex.WitnessedPackageComposition.fixes_iff_closureEval_acquires
+#print axioms OmegaCodex.WitnessedPackageComposition.sameT_not_sharp_on_transitive_chain
+#print axioms OmegaCodex.WitnessedPackageComposition.promisedProto_acquires_atMostN
+#print axioms OmegaCodex.WitnessedPackageComposition.atMostTwo_acquisition_cost_exact

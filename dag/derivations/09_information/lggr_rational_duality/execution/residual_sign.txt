@@ -1,0 +1,14 @@
+C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\.lake/lggr_rational_duality\38276-1794741920373814800\residual_sign.lean:110:34: error: Type mismatch
+  term_bound (z e) ?m.245 (weight e) (box e)
+has type
+  z e * ?m.245 ≤ weight e * mag ?m.245
+but is expected to have type
+  z e * (h e - matvec vs D x e) ≤ weight e * mag (h e + matvec vs D x e)
+'LggrRationalDuality.sum_mono' depends on axioms: [propext]
+'LggrRationalDuality.term_bound' depends on axioms: [propext, Quot.sound]
+'LggrRationalDuality.transpose_pairing' does not depend on any axioms
+'LggrRationalDuality.matrix_annihilation' does not depend on any axioms
+'LggrRationalDuality.weak_duality' depends on axioms: [sorryAx]
+'LggrRationalDuality.zero_gap_optimal' depends on axioms: [sorryAx]
+'LggrRationalDuality.positive_dual_obstructs_repair' depends on axioms: [propext]
+'LggrRationalDuality.rational_weak_duality' depends on axioms: [propext, sorryAx, Quot.sound]

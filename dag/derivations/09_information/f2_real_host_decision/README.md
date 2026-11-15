@@ -1,6 +1,6 @@
 # F2 Real-Host Omniscience Reductions and Constructive Bridge (Checkpoint)
 
-Scoped Lean 4.33.0 development for **Milestone C** (and partial **Milestone D** prep) of the F2 reconstruction campaign, stacked on `gemini/f2-score-bounds` (PR #212).
+Scoped Lean 4.33.0 development for **Milestone C** (and partial **Milestone D** prep) of the F2 reconstruction campaign, using the score-bounds proofs from PR #212.
 
 ## Status (Paused Checkpoint)
 
@@ -18,10 +18,25 @@ Scoped Lean 4.33.0 development for **Milestone C** (and partial **Milestone D** 
 - Complete **Milestone E** (`gemini/f2-dag-registration` — DAG/spine/atlas registration, `lean.json` receipts, census updates, full workspace check, and final 8-part decision packet).
 - Partial-closure status preserved: no Cauchy-complete real host is constructed; `OWE-46` and `OWE-204` remain `OWED`.
 
-## Verification Command
+## Verification
+
+Run from the repository root in Bash.
 
 ```bash
+set -e
 lake build WitnessedDifference.ActivationScore WitnessedDifference.DyadicPresentation
-lake env lean dag/derivations/09_information/f2_real_host_decision/RealHostReductions.lean \
-  -o .lake/build/lib/lean/dag/derivations/09_information/f2_real_host_decision/RealHostReductions.olean
+for module in \
+  f2_interval_domain/IntervalDomain \
+  f2_fundamental_calculus/FundamentalCalculus \
+  f2_dyadic_schedules/DyadicSchedules \
+  f2_minimum_polynomial/MinimumPolynomial \
+  f2_score_bounds/ScoreBounds \
+  f2_real_host_audit/CompatibilityProbe
+do
+  source="dag/derivations/09_information/$module"
+  output=".lake/build/lib/lean/$source.olean"
+  mkdir -p "$(dirname "$output")"
+  lake env lean -o "$output" "$source.lean"
+done
+lake env lean dag/derivations/09_information/f2_real_host_decision/RealHostReductions.lean
 ```
