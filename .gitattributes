@@ -150,3 +150,6 @@ dag/derivations/06_wdp/effect_ack_crash/replay_* -text
 # Preserve F2 correspondence execution logs at their tested bytes.
 dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
 /dag/derivations/09_information/f3_numeric_main_integration/execution/** -text -whitespace
+
+# Preserve the scoped FTC proof, executable oracle and fresh evidence bytes.
+dag/derivations/09_information/f2_fundamental_calculus/** -text
