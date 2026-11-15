@@ -112,6 +112,8 @@ The [packet schema identity review](../dag/derivations/architecture_review/2026-
 
 The [LLM-turn consumer audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#llm-turn-schema-consumers-and-historical-custody) traces the typed CLI and persistence routes, packet conformance selectors, and the removal of Anomalon’s older normal-form schema. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/consumer_receipt.json) binds both typed implementations to the same 23 cases, records their distinct native digest namespaces, and preserves the retired bytes.
 
+The [Lean binder correspondence review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lean-binder-correspondence-and-carrier-checks) indexes 86 cross-repository candidate groups and checks five in Lean. It records the DER-208 predicate transport and the separate scalar carriers of the DER-213 Gram results. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/lean_binder_correspondence/receipt.json) includes the exact source pins, proof transcript and Rust checks.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
