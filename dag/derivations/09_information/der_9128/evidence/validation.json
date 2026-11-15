@@ -1,0 +1,300 @@
+{
+  "schema": "omega_codex.lggr_f4_validation/1",
+  "status": "LOCAL_VERIFIED_CONDITIONAL_DERIVATION",
+  "scoped_lean_theorems": 32,
+  "census_cases": 21297,
+  "positive_support_cases": 13900,
+  "false_lean_variants_rejected": 12,
+  "table_corruptions_rejected": 16,
+  "complete_f4_import": false,
+  "lggr_deletion_eligible": false,
+  "published_source_comparison": [
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "matches": true
+    }
+  ],
+  "source_binding_commit": "f54747bb4c7f30f542499716ecf2e97b4276dfe6",
+  "omega_base_commit": "e2f41295a95f1c3bc4f3a75fc7f9c722a52cdb3c",
+  "lean": {
+    "theorems": 32,
+    "axiom_free": 2,
+    "propext_only": 10,
+    "propext_and_quot_sound": 20,
+    "receipt": "dag/derivations/09_information/der_9128/evidence/lean.json"
+  },
+  "scoped": {
+    "passed": 5,
+    "failed": 0,
+    "ignored": 0,
+    "comparison_rows": 21297,
+    "common_support_cases": 13900,
+    "rejected_proof_variants": 12,
+    "rejected_corrupted_tables": 16,
+    "unconditional_lean": true
+  },
+  "source_custody_sha256": "d1878f31191a1176fbff468ac0231adabc58a653be2db3ba7f64754e31ed4b08",
+  "full_workspace_test_suite_run": false,
+  "hosted_actions_used": false,
+  "hardware_executed": false,
+  "constructed_real_exponential": false,
+  "required_gates": [
+    {
+      "name": "lake",
+      "command": "lake build",
+      "exit_code": 0,
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "jobs": "436"
+    },
+    {
+      "name": "workspace",
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+      "exit_code": 0,
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "fisher",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+      "exit_code": 0,
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "s1",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+      "exit_code": 0,
+      "passed": 15,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "s2",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+      "exit_code": 0,
+      "passed": 25,
+      "failed": 0,
+      "ignored": 1
+    },
+    {
+      "name": "s3",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+      "exit_code": 0,
+      "passed": 3,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "name": "s4",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+      "exit_code": 0,
+      "passed": 16,
+      "failed": 0,
+      "ignored": 0
+    }
+  ],
+  "logs": {
+    "scoped": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_scoped.txt",
+      "sha256": "00806c38271406e0f4278baa8d2ba0e7664be11d34bfc62e7d17e1c2555680e3"
+    },
+    "lake": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_lake.txt",
+      "sha256": "db1482d6aba58db565c40e92a3b6b579a7df129a92db0ef60a49d586de7b0b90"
+    },
+    "workspace": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_workspace.txt",
+      "sha256": "f6aa8daeba36a016d049513e761f9b432b3cb4578e18dce729286f7c5662b261"
+    },
+    "fisher": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_fisher.txt",
+      "sha256": "6931cc63e5f1c86d8776a7df19521f71e6599710ff12cfd39b3bcedfa234c8b0"
+    },
+    "s1": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_s1.txt",
+      "sha256": "1b3b18f96ac5d5a08bf175c70bb07f03af557b4756ca4559891a626344800e00"
+    },
+    "s2": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_s2.txt",
+      "sha256": "b2df36387165be806d236c222df018ee619ef7010f306b5b2dc9a87bf5e9dd58"
+    },
+    "s3-record": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_s3-record.txt",
+      "sha256": "1768065de999a08223024e7bd033c827fce74007994658063cdb1cec52cb815c"
+    },
+    "s4-record": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_s4-record.txt",
+      "sha256": "670d439d69068df993ea17167c0aab449069f5b306e72b702173904cfd015c5f"
+    },
+    "s3": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_s3.txt",
+      "sha256": "1f18a8b66809563a6530f0038f4d000a4152daa4104f07b72b8c839ab7c8e86f"
+    },
+    "s4": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_s4.txt",
+      "sha256": "63b41f8d96e8913240f2ee45f2a16341fcc642bff708040b07d28d91580acb90"
+    },
+    "receipt-verify": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_receipt-verify.txt",
+      "sha256": "4ca935e42ec599c75ae93d4a70ff851e76da13f00ae0e73b3472b1d36b7cdece"
+    },
+    "execution-record": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_execution-record.txt",
+      "sha256": "53b392b55612c22be5885f793f33a8bf02549ecc6bc4255a7e50f4aed35b5f62"
+    },
+    "audit": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_audit.txt",
+      "sha256": "1c9ade6ddb6e517d02a720d45f6d9c1d9f77011d3b0b5bc25ef7ab0a2e7c62ed"
+    },
+    "catalog": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_catalog.txt",
+      "sha256": "ccee2f82980b28298be5991dabb03eacafaa38e255f90e80791229d3ceee8abf"
+    },
+    "atlas": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_atlas.txt",
+      "sha256": "3e8ad7c761331ba2970d042a905b7f5fec8f4041bac5f770e213cdbeae028f0d"
+    },
+    "dag": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_dag.txt",
+      "sha256": "fc7004e41734d0d4e33a08413604828e39caa7f5d4f4c7d07d2bd03cd1e99dc8"
+    },
+    "spine": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_spine.txt",
+      "sha256": "891d5d69f086783005b1a1e70a43a64f4f828d897fc4e28a6d5a90f979c67dfb"
+    },
+    "remaining-regressions": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_remaining-regressions.txt",
+      "sha256": "72af6275ea1b25e25873a12077d4194193b44c710aa6126e37bbffd6eb927ff4"
+    },
+    "final-workspace": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_final-workspace.txt",
+      "sha256": "af5d53c4e4fda0ff9beb15c8d53fdac1ac198acb658479d7dccbbaa403653a36"
+    },
+    "final-e2e": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_final-e2e.txt",
+      "sha256": "704356af326521e23acfe39055db65f911b2b0f473f9d7df2389e375700960e7"
+    },
+    "final-dag": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_final-dag.txt",
+      "sha256": "fc7004e41734d0d4e33a08413604828e39caa7f5d4f4c7d07d2bd03cd1e99dc8"
+    },
+    "final-atlas": {
+      "path": "dag/derivations/09_information/der_9128/evidence/execution_final-atlas.txt",
+      "sha256": "c6af0914f824a46ce42c5ab801582053b61be7b6772840e0f600a6534bdd40e1"
+    }
+  },
+  "s2_ignored_test": "The one ignored test is explicitly run by S3, which passes with no ignored tests.",
+  "integration_receipts": [
+    {
+      "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/s3_regression_lean_receipt.json",
+      "sha256": "8d5792fa9c9f8bc33f29fd9ee443ddaaba973192319e74a30ddd404414262508",
+      "historical_receipts_unchanged": true
+    },
+    {
+      "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/circuit_lean_receipt.json",
+      "sha256": "8b0c44bfaa37a26326bd2fd6d9105867c1d88841d4ee755132bfdb4b939512eb",
+      "historical_receipts_unchanged": true
+    }
+  ],
+  "review": {
+    "kind": "same_author",
+    "independent": false,
+    "path": "dag/derivations/09_information/der_9128/evidence/author_review.md"
+  },
+  "execution_registry": {
+    "path": "docs/gated_execution_receipts/test_product_of_experts.json",
+    "sha256": "04cbf29939a897c8adcd013e7bc5189ce175a800c2f5ea351cb902da8845cbd7",
+    "result": "PASS",
+    "tests_run": 5,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "commit": "f54747bb4c7f30f542499716ecf2e97b4276dfe6",
+    "clean_for_bound_files": true,
+    "bound_inputs": 8,
+    "note": "The registry conservatively classifies the shared Harness as gated. F4 tests execute unconditionally; custody separately binds the Rust implementation, oracle, fixtures and published sources beyond the eight registry inputs."
+  },
+  "failed_attempts": [
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/f4-scoped-first.txt",
+      "reason": "Initial exact Lean oracle contained unrelated copied F3 helpers; repaired and full census rerun."
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/atlas_initial_missing_link.txt",
+      "reason": "Atlas entry lacked the direct Lean proof link; added proof and receipt links."
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/atlas_initial_missing_owed_citation.txt",
+      "reason": "Missing OWE-205 narrative citation added."
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/atlas_initial_stale_index.txt",
+      "reason": "Atlas canonical index regenerated with atlas_receipts after adding the two nodes."
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/regressions_initial_catalog_gap.txt",
+      "reason": "Two catalog regressions rejected empty F4 critique entries; explicit same-author formal/mechanization records added and regenerated."
+    }
+  ],
+  "review_repairs": [
+    "Actual ordered-field DAG dependency corrected to DER-9123.",
+    "OWED count and graph edge/count regression assertions updated from recomputed DAG values.",
+    "Atlas proof/receipt and OWE-205 narrative citations added; canonical index regenerated."
+  ],
+  "integration_pending": false,
+  "reviewed_at": "2026-11-15T01:44:16.970Z",
+  "integration": {
+    "dag_validation_exit": 0,
+    "atlas_validation_exit": 0,
+    "audit_generation_exit": 0,
+    "catalog_generation_exit": 0,
+    "regression_unique_tests_passed": 246,
+    "regression_targets": 10,
+    "initial_catalog_failures": 2,
+    "final_repaired_and_remaining_tests_passed": 42,
+    "note": "Earlier six targets passed; after adding the missing critique records, the changed critique target, failed catalog target and three previously unrun targets passed. Initial failed run is retained."
+  },
+  "toolchain": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "1.99.0 (b940084d7)",
+    "cargo": "1.99.0 (5f94df478)",
+    "platform": "Windows x86_64"
+  },
+  "open_obligations": [
+    "OWE-205"
+  ],
+  "source_custody": "dag/derivations/09_information/der_9128/evidence/source_custody.json",
+  "derivation_status": "DERIVED_CONDITIONALLY",
+  "final_integration_checks": {
+    "workspace_build_exit": 0,
+    "e2e_passed": 126,
+    "dag_exit": 0,
+    "atlas_exit": 0,
+    "diff_check_exit": 0,
+    "source_inputs_unchanged": true
+  }
+}

@@ -1,0 +1,4 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check`
+FAIL atlas/atlas_claim_ledger.md: DER-9128 lacks its lean_file link to lean4/WitnessedDifference/ProductOfExperts.lean
+error: process didn't exit successfully: `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check` (exit code: 1)

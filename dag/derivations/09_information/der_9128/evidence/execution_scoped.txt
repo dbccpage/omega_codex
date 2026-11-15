@@ -1,0 +1,16 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 1.00s
+     Running tests\test_product_of_experts.rs (code\rust\target\debug\deps\test_product_of_experts-9d7ea672de888c22.exe)
+
+running 5 tests
+test custody_keeps_publication_and_open_exponential_obligation ... ok
+test exact_rational_census_and_actual_lean ... F4 RUST CENSUS: 21297 matrices; 13900 positive-support cases
+F4 POE VERIFIED: 21297 exact matrices; common support, masses, denominator and normalization
+ok
+test false_lean_variants_rejected_after_successful_control ... F4 LEAN MUTATIONS: 12 false variants rejected
+ok
+test original_fixtures_and_underflow_protection ... ok
+test source_input_contracts_validate_after_hard_zero ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 39.09s
+

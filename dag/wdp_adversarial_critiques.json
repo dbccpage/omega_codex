@@ -4535,6 +4535,24 @@
       "missing_integration": "A source-compatible real host and mean-value existence theorem remain open.",
       "missing_e2e": "No empirical curve identification or primitive sign-condition derivation is claimed.",
       "missing_mutation": "Sixteen targeted variants are checked for the derived node; they do not cover all possible statement changes."
+    },
+    "DER-9128": {
+      "soundness": "Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.",
+      "prose_vs_code": "Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization.",
+      "boundaries_assumptions": "Decidably ordered field, finite occurrence lists, nonnegative scores and positive normalizer. Candidate-independent positive expert coefficients are required for Gibbs cancellation.",
+      "missing_unit": "Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.",
+      "missing_integration": "Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.",
+      "missing_e2e": "Full F4 migration remains open while OWE-205 lacks a real exponential realization.",
+      "missing_mutation": "The twelve finite proof controls do not cover mutations of a future real exponential construction."
+    },
+    "OWE-205": {
+      "soundness": "Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.",
+      "prose_vs_code": "Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization.",
+      "boundaries_assumptions": "Decidably ordered field, finite occurrence lists, nonnegative scores and positive normalizer. Candidate-independent positive expert coefficients are required for Gibbs cancellation.",
+      "missing_unit": "Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.",
+      "missing_integration": "Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.",
+      "missing_e2e": "Full F4 migration remains open while OWE-205 lacks a real exponential realization.",
+      "missing_mutation": "The twelve finite proof controls do not cover mutations of a future real exponential construction."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22537,6 +22555,69 @@
       ],
       "missing_mutation_tests": [
         "The targeted controls do not exhaust possible hypothesis changes."
+      ]
+    },
+    "DER-9128": {
+      "id": "DER-9128",
+      "code": "LGGR-F4-PRODUCT-OF-EXPERTS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "title": "LGGR F4: common support, hard veto and conditional Gibbs normalization",
+      "review_provenance": "Implementation author supplied both formal and mechanization categories; no second person or independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 32,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/product_of_experts.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice."
+      ],
+      "missing_integration_tests": [
+        "A compatible real carrier and exponential laws are needed before the paper Gibbs specialization can be closed."
+      ],
+      "missing_end_to_end_tests": [
+        "Verify every source-compatible analytic dependency before declaring full F4 import or deleting LGGR content."
+      ],
+      "missing_mutation_tests": [
+        "Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope."
+      ]
+    },
+    "OWE-205": {
+      "id": "OWE-205",
+      "code": "LGGR-F4-REAL-GIBBS-WEIGHT",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "LGGR F4: real exponential realization of the Gibbs weight",
+      "review_provenance": "Implementation author supplied both formal and mechanization categories; no second person or independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice."
+      ],
+      "missing_integration_tests": [
+        "A compatible real carrier and exponential laws are needed before the paper Gibbs specialization can be closed."
+      ],
+      "missing_end_to_end_tests": [
+        "Verify every source-compatible analytic dependency before declaring full F4 import or deleting LGGR content."
+      ],
+      "missing_mutation_tests": [
+        "Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope."
       ]
     }
   }

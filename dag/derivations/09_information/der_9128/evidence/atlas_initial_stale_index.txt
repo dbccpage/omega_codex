@@ -1,0 +1,4 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check`
+FAIL atlas/atlas.md: DAG index is stale. Run atlas_receipts without --check.
+error: process didn't exit successfully: `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check` (exit code: 1)

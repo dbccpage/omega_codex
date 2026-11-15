@@ -2239,6 +2239,8 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [DER-9126 · LGGR F2: derivative and necessary interior condition](atlas_claim_ledger.md#der-9126) | DERIVED | Outside models and analysis | Yes |
 | [DER-9127 · LGGR F3: strict reversal with an explicit mean-value premise](atlas_claim_ledger.md#der-9127) | DERIVED | Outside models and analysis | Yes |
 | [OWE-204 · LGGR F3: real-host and mean-value existence obligation](atlas_claim_ledger.md#owe-204) | OWED | Outside models and analysis | Yes |
+| [DER-9128 · LGGR F4: common support, hard veto and conditional Gibbs normalization](atlas_claim_ledger.md#der-9128) | DERIVED | Outside models and analysis | Yes |
+| [OWE-205 · LGGR F4: real exponential realization of the Gibbs weight](atlas_claim_ledger.md#owe-205) | OWED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2351,3 +2353,7 @@ A source-compatible real host and mean-value existence theorem remain open (OWE-
 ### 2026-11-14 — DER-9127 published numerical helper port
 
 [The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9127 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.
+
+### 2026-11-14 — F4 product of experts
+
+[DER-9128](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md) adds finite common-support normalization, exact hard veto and Gibbs normalization conditional on an explicit weight law. Thirty-two Lean theorems and the source log-domain Rust port are linked with 21,297 exact comparisons, twelve rejected Lean variants and sixteen rejected table corruptions. [OWE-205](atlas_claim_ledger.md#owe-205) retains the missing real exponential realization. The published paper is unchanged; full F4 import and LGGR deletion eligibility remain false.

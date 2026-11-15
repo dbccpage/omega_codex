@@ -1,0 +1,1026 @@
+WitnessedDifference.ProductOfExperts.product_nonnegative.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R)
+  (h : @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ xs) :
+  @LE.le.{u} R inst✝¹
+    (@OfNat.ofNat.{u} R (nat_lit 0)
+      (@Zero.toOfNat0.{u} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+            (@Lean.Grind.Semiring.toNatModule.{u} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+    (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² xs)
+WitnessedDifference.ProductOfExperts.product_zero_iff.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R) :
+  Iff
+    (@Eq.{u + 1} R (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² xs)
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))))))
+    (@Exists.{u + 1} R fun x =>
+      And (@Membership.mem.{u, u} R (List.{u} R) (@List.instMembership.{u} R) xs x)
+        (@Eq.{u + 1} R x
+          (@OfNat.ofNat.{u} R (nat_lit 0)
+            (@Zero.toOfNat0.{u} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+                  (@Lean.Grind.Semiring.toNatModule.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))))
+WitnessedDifference.ProductOfExperts.product_positive_iff.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R)
+  (h : @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ xs) :
+  Iff
+    (@LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² xs))
+    (∀ (x : R),
+      @Membership.mem.{u, u} R (List.{u} R) (@List.instMembership.{u} R) xs x →
+        @LT.lt.{u} R inst✝
+          (@OfNat.ofNat.{u} R (nat_lit 0)
+            (@Zero.toOfNat0.{u} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+                  (@Lean.Grind.Semiring.toNatModule.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+          x)
+WitnessedDifference.ProductOfExperts.total_nonnegative.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R)
+  (h : @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ xs) :
+  @LE.le.{u} R inst✝¹
+    (@OfNat.ofNat.{u} R (nat_lit 0)
+      (@Zero.toOfNat0.{u} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+            (@Lean.Grind.Semiring.toNatModule.{u} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+    (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝² xs)
+WitnessedDifference.ProductOfExperts.member_le_total.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R)
+  (h : @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ xs) (x : R)
+  (hx : @Membership.mem.{u, u} R (List.{u} R) (@List.instMembership.{u} R) xs x) :
+  @LE.le.{u} R inst✝¹ x (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝² xs)
+WitnessedDifference.ProductOfExperts.total_positive_iff.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R)
+  (h : @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ xs) :
+  Iff
+    (@LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝² xs))
+    (@Exists.{u + 1} R fun x =>
+      And (@Membership.mem.{u, u} R (List.{u} R) (@List.instMembership.{u} R) xs x)
+        (@LT.lt.{u} R inst✝
+          (@OfNat.ofNat.{u} R (nat_lit 0)
+            (@Zero.toOfNat0.{u} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+                  (@Lean.Grind.Semiring.toNatModule.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+          x))
+WitnessedDifference.ProductOfExperts.masses_nonnegative.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (h :
+    ∀ (r : List.{u} R),
+      @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r →
+        @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ r) :
+  @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹
+    (@WitnessedDifference.ProductOfExperts.masses.{u} R inst✝² rows)
+WitnessedDifference.ProductOfExperts.denominator_positive_iff.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (h :
+    ∀ (r : List.{u} R),
+      @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r →
+        @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ r) :
+  Iff
+    (@LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+    (@WitnessedDifference.ProductOfExperts.CommonSupport.{u} R inst✝² inst✝ rows)
+WitnessedDifference.ProductOfExperts.denominator_zero_iff.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (h :
+    ∀ (r : List.{u} R),
+      @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r →
+        @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ r) :
+  Iff
+    (@Eq.{u + 1} R (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows)
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))))))
+    (Not (@WitnessedDifference.ProductOfExperts.CommonSupport.{u} R inst✝² inst✝ rows))
+WitnessedDifference.ProductOfExperts.total_div.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R) (z : R) :
+  @Eq.{u + 1} R
+    (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝²
+      (@List.map.{u, u} R R
+        (fun x => @HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²)) x z) xs))
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²))
+      (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝² xs) z)
+WitnessedDifference.ProductOfExperts.normalized_total.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (hz :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows)) :
+  @Eq.{u + 1} R
+    (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝²
+      (@List.map.{u, u} R R
+        (fun x =>
+          @HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²)) x
+            (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+        (@WitnessedDifference.ProductOfExperts.masses.{u} R inst✝² rows)))
+    (@OfNat.ofNat.{u} R (nat_lit 1)
+      (@Lean.Grind.Semiring.ofNat.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+        (nat_lit 1)))
+WitnessedDifference.ProductOfExperts.normalized_nonnegative.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (h :
+    ∀ (r : List.{u} R),
+      @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r →
+        @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ r)
+  (hz :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+  (r : List.{u} R)
+  (hr : @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r) :
+  @LE.le.{u} R inst✝¹
+    (@OfNat.ofNat.{u} R (nat_lit 0)
+      (@Zero.toOfNat0.{u} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+            (@Lean.Grind.Semiring.toNatModule.{u} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² r)
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+WitnessedDifference.ProductOfExperts.normalized_le_one.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (h :
+    ∀ (r : List.{u} R),
+      @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r →
+        @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ r)
+  (hz :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+  (r : List.{u} R)
+  (hr : @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r) :
+  @LE.le.{u} R inst✝¹
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² r)
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+    (@OfNat.ofNat.{u} R (nat_lit 1)
+      (@Lean.Grind.Semiring.ofNat.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+        (nat_lit 1)))
+WitnessedDifference.ProductOfExperts.normalized_hard_veto.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (_hz :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+  (r : List.{u} R)
+  (_hr : @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r)
+  (x : R) (hx : @Membership.mem.{u, u} R (List.{u} R) (@List.instMembership.{u} R) r x)
+  (hx0 :
+    @Eq.{u + 1} R x
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))) :
+  @Eq.{u + 1} R
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² r)
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+    (@OfNat.ofNat.{u} R (nat_lit 0)
+      (@Zero.toOfNat0.{u} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+            (@Lean.Grind.Semiring.toNatModule.{u} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+WitnessedDifference.ProductOfExperts.normalize_none_iff.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (h :
+    ∀ (r : List.{u} R),
+      @Membership.mem.{u, u} (List.{u} R) (List.{u} (List.{u} R)) (@List.instMembership.{u} (List.{u} R)) rows r →
+        @WitnessedDifference.ProductOfExperts.Nonnegative.{u} R inst✝² inst✝¹ r) :
+  Iff
+    (@Eq.{u + 1} (Option.{u} (List.{u} R))
+      (@WitnessedDifference.ProductOfExperts.normalize.{u} R inst✝² inst✝¹ inst✝ inst✝³ inst✝⁴ rows)
+      (@none.{u} (List.{u} R)))
+    (Not (@WitnessedDifference.ProductOfExperts.CommonSupport.{u} R inst✝² inst✝ rows))
+WitnessedDifference.ProductOfExperts.gibbs_product.{u, v} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] {E : Type v} [Zero.{v} E] [Add.{v} E]
+  (g :
+    @WitnessedDifference.ProductOfExperts.GibbsWeight.{u, v} E R inst✝³ inst✝⁴
+      (@Zero.ofOfNat0.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 0)))
+      (@One.ofOfNat1.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 1)))
+      (@Lean.Grind.Semiring.toMul.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+      inst✝)
+  (es : List.{max v u} (Prod.{u, v} R E)) :
+  @Eq.{u + 1} R
+    (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝²
+      (@List.map.{max u v, u} (Prod.{u, v} R E) R
+        (fun e =>
+          @HMul.hMul.{u, u, u} R R R
+            (@instHMul.{u} R
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+            (@Prod.fst.{u, v} R E e)
+            (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+              (@Zero.ofOfNat0.{u} R
+                (@Lean.Grind.Semiring.ofNat.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                  (nat_lit 0)))
+              (@One.ofOfNat1.{u} R
+                (@Lean.Grind.Semiring.ofNat.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                  (nat_lit 1)))
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+              inst✝ g (@Prod.snd.{u, v} R E e)))
+        es))
+    (@HMul.hMul.{u, u, u} R R R
+      (@instHMul.{u} R
+        (@Lean.Grind.Semiring.toMul.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝²
+        (@List.map.{max v u, u} (Prod.{u, v} R E) R (@Prod.fst.{u, v} R E) es))
+      (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+        (@Zero.ofOfNat0.{u} R
+          (@Lean.Grind.Semiring.ofNat.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+            (nat_lit 0)))
+        (@One.ofOfNat1.{u} R
+          (@Lean.Grind.Semiring.ofNat.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+            (nat_lit 1)))
+        (@Lean.Grind.Semiring.toMul.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+        inst✝ g
+        (@WitnessedDifference.ProductOfExperts.energySum.{v} E inst✝³ inst✝⁴
+          (@List.map.{max v u, v} (Prod.{u, v} R E) E (@Prod.snd.{u, v} R E) es))))
+WitnessedDifference.ProductOfExperts.gibbs_positive.{u, v} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] {E : Type v} [Zero.{v} E] [Add.{v} E]
+  (g :
+    @WitnessedDifference.ProductOfExperts.GibbsWeight.{u, v} E R inst✝³ inst✝⁴
+      (@Zero.ofOfNat0.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 0)))
+      (@One.ofOfNat1.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 1)))
+      (@Lean.Grind.Semiring.toMul.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+      inst✝)
+  (es : List.{max v u} (Prod.{u, v} R E))
+  (h :
+    ∀ (e : Prod.{u, v} R E),
+      @Membership.mem.{max u v, max u v} (Prod.{u, v} R E) (List.{max v u} (Prod.{u, v} R E))
+          (@List.instMembership.{max u v} (Prod.{u, v} R E)) es e →
+        @LT.lt.{u} R inst✝
+          (@OfNat.ofNat.{u} R (nat_lit 0)
+            (@Zero.toOfNat0.{u} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+                  (@Lean.Grind.Semiring.toNatModule.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+          (@Prod.fst.{u, v} R E e)) :
+  @LT.lt.{u} R inst✝
+    (@OfNat.ofNat.{u} R (nat_lit 0)
+      (@Zero.toOfNat0.{u} R
+        (@Lean.Grind.AddCommMonoid.toZero.{u} R
+          (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+            (@Lean.Grind.Semiring.toNatModule.{u} R
+              (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+    (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝²
+      (@List.map.{max u v, u} (Prod.{u, v} R E) R
+        (fun e =>
+          @HMul.hMul.{u, u, u} R R R
+            (@instHMul.{u} R
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+            (@Prod.fst.{u, v} R E e)
+            (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+              (@Zero.ofOfNat0.{u} R
+                (@Lean.Grind.Semiring.ofNat.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                  (nat_lit 0)))
+              (@One.ofOfNat1.{u} R
+                (@Lean.Grind.Semiring.ofNat.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                  (nat_lit 1)))
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+              inst✝ g (@Prod.snd.{u, v} R E e)))
+        es))
+WitnessedDifference.ProductOfExperts.total_scaled.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (xs : List.{u} R) (a : R) :
+  @Eq.{u + 1} R
+    (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝²
+      (@List.map.{u, u} R R
+        (fun x =>
+          @HMul.hMul.{u, u, u} R R R
+            (@instHMul.{u} R
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+            a x)
+        xs))
+    (@HMul.hMul.{u, u, u} R R R
+      (@instHMul.{u} R
+        (@Lean.Grind.Semiring.toMul.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+      a (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝² xs))
+WitnessedDifference.ProductOfExperts.cancel_right_nonzero.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] {x y a : R}
+  (ha :
+    @Ne.{u + 1} R a
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))))))
+  (h :
+    @Eq.{u + 1} R
+      (@HMul.hMul.{u, u, u} R R R
+        (@instHMul.{u} R
+          (@Lean.Grind.Semiring.toMul.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+        x a)
+      (@HMul.hMul.{u, u, u} R R R
+        (@instHMul.{u} R
+          (@Lean.Grind.Semiring.toMul.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+        y a)) :
+  @Eq.{u + 1} R x y
+WitnessedDifference.ProductOfExperts.scaled_ratio.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (a x z : R)
+  (ha :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      a)
+  (hz :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      z) :
+  @Eq.{u + 1} R
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²))
+      (@HMul.hMul.{u, u, u} R R R
+        (@instHMul.{u} R
+          (@Lean.Grind.Semiring.toMul.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+        a x)
+      (@HMul.hMul.{u, u, u} R R R
+        (@instHMul.{u} R
+          (@Lean.Grind.Semiring.toMul.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+        a z))
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²)) x z)
+WitnessedDifference.ProductOfExperts.normalize_success.{u} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R] [LT.{u} R]
+  [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] (rows : List.{u} (List.{u} R))
+  (hz :
+    @LT.lt.{u} R inst✝
+      (@OfNat.ofNat.{u} R (nat_lit 0)
+        (@Zero.toOfNat0.{u} R
+          (@Lean.Grind.AddCommMonoid.toZero.{u} R
+            (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+              (@Lean.Grind.Semiring.toNatModule.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+      (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows)) :
+  @Eq.{u + 1} (Option.{u} (List.{u} R))
+    (@WitnessedDifference.ProductOfExperts.normalize.{u} R inst✝² inst✝¹ inst✝ inst✝³ inst✝⁴ rows)
+    (@some.{u} (List.{u} R)
+      (@List.map.{u, u} R R
+        (fun x =>
+          @HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²)) x
+            (@WitnessedDifference.ProductOfExperts.denominator.{u} R inst✝² rows))
+        (@WitnessedDifference.ProductOfExperts.masses.{u} R inst✝² rows)))
+WitnessedDifference.ProductOfExperts.gibbs_common_scale.{u, v} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] {E : Type v} [Zero.{v} E] [Add.{v} E] {I X : Type}
+  (g :
+    @WitnessedDifference.ProductOfExperts.GibbsWeight.{u, v} E R inst✝³ inst✝⁴
+      (@Zero.ofOfNat0.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 0)))
+      (@One.ofOfNat1.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 1)))
+      (@Lean.Grind.Semiring.toMul.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+      inst✝)
+  (experts : List.{0} I) (coeff : I → R) (energy : X → I → E) (x : X) :
+  @Eq.{u + 1} R
+    (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝²
+      (@List.map.{0, u} I R
+        (fun e =>
+          @HMul.hMul.{u, u, u} R R R
+            (@instHMul.{u} R
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+            (coeff e)
+            (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+              (@Zero.ofOfNat0.{u} R
+                (@Lean.Grind.Semiring.ofNat.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                  (nat_lit 0)))
+              (@One.ofOfNat1.{u} R
+                (@Lean.Grind.Semiring.ofNat.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                  (nat_lit 1)))
+              (@Lean.Grind.Semiring.toMul.{u} R
+                (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                  (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+              inst✝ g (energy x e)))
+        experts))
+    (@HMul.hMul.{u, u, u} R R R
+      (@instHMul.{u} R
+        (@Lean.Grind.Semiring.toMul.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝² (@List.map.{0, u} I R coeff experts))
+      (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+        (@Zero.ofOfNat0.{u} R
+          (@Lean.Grind.Semiring.ofNat.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+            (nat_lit 0)))
+        (@One.ofOfNat1.{u} R
+          (@Lean.Grind.Semiring.ofNat.{u} R
+            (@Lean.Grind.CommSemiring.toSemiring.{u} R
+              (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+            (nat_lit 1)))
+        (@Lean.Grind.Semiring.toMul.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+        inst✝ g
+        (@WitnessedDifference.ProductOfExperts.energySum.{v} E inst✝³ inst✝⁴
+          (@List.map.{0, v} I E (energy x) experts))))
+WitnessedDifference.ProductOfExperts.gibbs_normalized_energy.{u, v} {R : Type u} [Lean.Grind.Field.{u} R] [LE.{u} R]
+  [LT.{u} R] [@Std.LawfulOrderLT.{u} R inst✝ inst✝¹] [@Std.IsLinearOrder.{u} R inst✝¹]
+  [@Lean.Grind.OrderedRing.{u} R
+      (@Lean.Grind.CommSemiring.toSemiring.{u} R
+        (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+      inst✝¹ inst✝ ⋯]
+  [@DecidableLE.{u} R inst✝¹] {E : Type v} [Zero.{v} E] [Add.{v} E] {I X : Type}
+  (g :
+    @WitnessedDifference.ProductOfExperts.GibbsWeight.{u, v} E R inst✝³ inst✝⁴
+      (@Zero.ofOfNat0.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 0)))
+      (@One.ofOfNat1.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 1)))
+      (@Lean.Grind.Semiring.toMul.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+      inst✝)
+  (experts : List.{0} I) (coeff : I → R) (energy : X → I → E) (candidates : List.{0} X)
+  (hc : @Exists.{1} X fun x => @Membership.mem.{0, 0} X (List.{0} X) (@List.instMembership.{0} X) candidates x)
+  (hk :
+    ∀ (e : I),
+      @Membership.mem.{0, 0} I (List.{0} I) (@List.instMembership.{0} I) experts e →
+        @LT.lt.{u} R inst✝
+          (@OfNat.ofNat.{u} R (nat_lit 0)
+            (@Zero.toOfNat0.{u} R
+              (@Lean.Grind.AddCommMonoid.toZero.{u} R
+                (@Lean.Grind.NatModule.toAddCommMonoid.{u} R
+                  (@Lean.Grind.Semiring.toNatModule.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))))))
+          (coeff e))
+  (x : X) :
+  have w := fun y =>
+    @WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+      (@Zero.ofOfNat0.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 0)))
+      (@One.ofOfNat1.{u} R
+        (@Lean.Grind.Semiring.ofNat.{u} R
+          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+          (nat_lit 1)))
+      (@Lean.Grind.Semiring.toMul.{u} R
+        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+      inst✝ g
+      (@WitnessedDifference.ProductOfExperts.energySum.{v} E inst✝³ inst✝⁴ (@List.map.{0, v} I E (energy y) experts));
+  @Eq.{u + 1} R
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²))
+      (@WitnessedDifference.ProductOfExperts.product.{u} R inst✝²
+        (@List.map.{0, u} I R
+          (fun e =>
+            @HMul.hMul.{u, u, u} R R R
+              (@instHMul.{u} R
+                (@Lean.Grind.Semiring.toMul.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+              (coeff e)
+              (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+                (@Zero.ofOfNat0.{u} R
+                  (@Lean.Grind.Semiring.ofNat.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                    (nat_lit 0)))
+                (@One.ofOfNat1.{u} R
+                  (@Lean.Grind.Semiring.ofNat.{u} R
+                    (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                      (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                    (nat_lit 1)))
+                (@Lean.Grind.Semiring.toMul.{u} R
+                  (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                    (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+                inst✝ g (energy x e)))
+          experts))
+      (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝²
+        (@List.map.{0, u} X R
+          (fun y =>
+            @WitnessedDifference.ProductOfExperts.product.{u} R inst✝²
+              (@List.map.{0, u} I R
+                (fun e =>
+                  @HMul.hMul.{u, u, u} R R R
+                    (@instHMul.{u} R
+                      (@Lean.Grind.Semiring.toMul.{u} R
+                        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))))
+                    (coeff e)
+                    (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{u, v} E R inst✝³ inst✝⁴
+                      (@Zero.ofOfNat0.{u} R
+                        (@Lean.Grind.Semiring.ofNat.{u} R
+                          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                          (nat_lit 0)))
+                      (@One.ofOfNat1.{u} R
+                        (@Lean.Grind.Semiring.ofNat.{u} R
+                          (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                            (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²)))
+                          (nat_lit 1)))
+                      (@Lean.Grind.Semiring.toMul.{u} R
+                        (@Lean.Grind.CommSemiring.toSemiring.{u} R
+                          (@Lean.Grind.CommRing.toCommSemiring.{u} R (@Lean.Grind.Field.toCommRing.{u} R inst✝²))))
+                      inst✝ g (energy y e)))
+                experts))
+          candidates)))
+    (@HDiv.hDiv.{u, u, u} R R R (@instHDiv.{u} R (@Lean.Grind.Field.toDiv.{u} R inst✝²)) (w x)
+      (@WitnessedDifference.ProductOfExperts.total.{u} R inst✝² (@List.map.{0, u} X R w candidates)))
+WitnessedDifference.ProductOfExperts.source_fixture_normalized :
+  @Eq.{1} (Option.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+    (@WitnessedDifference.ProductOfExperts.normalize.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE WitnessedDifference.ProductOfExperts.sourceFixture)
+    (@some.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+      (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 4)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 5)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 5))))
+        (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+          (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+            (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+              WitnessedDifference.FiniteHermitianization.Q.instDiv)
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 5)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 5))))
+          (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q))))
+WitnessedDifference.ProductOfExperts.source_veto_normalized :
+  @Eq.{1} (Option.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+    (@WitnessedDifference.ProductOfExperts.normalize.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE WitnessedDifference.ProductOfExperts.sourceVeto)
+    (@some.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+      (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+        (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0)))
+          (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+            (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q
+              WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+              (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+                WitnessedDifference.FiniteHermitianization.Q.instDiv)
+              (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+              (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+            (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q)))))
+WitnessedDifference.ProductOfExperts.disjoint_support_refused :
+  @Eq.{1} (Option.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+    (@WitnessedDifference.ProductOfExperts.normalize.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE WitnessedDifference.ProductOfExperts.disjoint)
+    (@none.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+WitnessedDifference.ProductOfExperts.empty_candidates_refused :
+  @Eq.{1} (Option.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+    (@WitnessedDifference.ProductOfExperts.normalize.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE
+      (@List.nil.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)))
+    (@none.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+WitnessedDifference.ProductOfExperts.mathematical_empty_expert_convention :
+  @Eq.{1} (Option.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))
+    (@WitnessedDifference.ProductOfExperts.normalize.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLE
+      WitnessedDifference.FiniteHermitianization.Q.instLT WitnessedDifference.ConstructiveRationalHost.lawfulLT
+      WitnessedDifference.ConstructiveRationalHost.decidableLE
+      (@List.cons.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+        (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q)
+        (@List.cons.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+          (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q)
+          (@List.nil.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)))))
+    (@some.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+      (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+        (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+          (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+            (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+              WitnessedDifference.FiniteHermitianization.Q.instDiv)
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+          (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q))))
+WitnessedDifference.ProductOfExperts.negative_scores_need_admission :
+  And
+    (@GT.gt.{0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q.instLT
+      (@WitnessedDifference.ProductOfExperts.denominator.{0} WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.ConstructiveRationalHost.field
+        (@List.cons.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+          (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+            (@Neg.neg.{0} WitnessedDifference.FiniteHermitianization.Q
+              WitnessedDifference.FiniteHermitianization.Q.instNeg
+              (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+            (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+              (@Neg.neg.{0} WitnessedDifference.FiniteHermitianization.Q
+                WitnessedDifference.FiniteHermitianization.Q.instNeg
+                (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+                  (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+              (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q)))
+          (@List.nil.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q))))
+      (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+        (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0))))
+    (Not
+      (@WitnessedDifference.ProductOfExperts.CommonSupport.{0} WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.ConstructiveRationalHost.field WitnessedDifference.FiniteHermitianization.Q.instLT
+        (@List.cons.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)
+          (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+            (@Neg.neg.{0} WitnessedDifference.FiniteHermitianization.Q
+              WitnessedDifference.FiniteHermitianization.Q.instNeg
+              (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+            (@List.cons.{0} WitnessedDifference.FiniteHermitianization.Q
+              (@Neg.neg.{0} WitnessedDifference.FiniteHermitianization.Q
+                WitnessedDifference.FiniteHermitianization.Q.instNeg
+                (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+                  (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1))))
+              (@List.nil.{0} WitnessedDifference.FiniteHermitianization.Q)))
+          (@List.nil.{0} (List.{0} WitnessedDifference.FiniteHermitianization.Q)))))
+WitnessedDifference.ProductOfExperts.dyadic_add (m n : Nat) :
+  @Eq.{1} WitnessedDifference.FiniteHermitianization.Q
+    (WitnessedDifference.ConstructiveRationalHost.npow
+      (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.FiniteHermitianization.Q
+        (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q.instDiv)
+        (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+          (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+          (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) m n))
+    (@HMul.hMul.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.FiniteHermitianization.Q
+      (@instHMul.{0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q.instMul)
+      (WitnessedDifference.ConstructiveRationalHost.npow
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+        m)
+      (WitnessedDifference.ConstructiveRationalHost.npow
+        (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q
+          (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q.instDiv)
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+            (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+        n))
+WitnessedDifference.ProductOfExperts.dyadic_positive (n : Nat) :
+  @LT.lt.{0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q.instLT
+    (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 0)
+      (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0)))
+    (WitnessedDifference.ConstructiveRationalHost.npow
+      (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+        WitnessedDifference.FiniteHermitianization.Q
+        (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q
+          WitnessedDifference.FiniteHermitianization.Q.instDiv)
+        (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 1)
+          (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 2)
+          (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 2))))
+      n)
+WitnessedDifference.ProductOfExperts.dyadic_energy_fixture :
+  @Eq.{1} WitnessedDifference.FiniteHermitianization.Q
+    (@WitnessedDifference.ProductOfExperts.product.{0} WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.ConstructiveRationalHost.field
+      (@List.map.{0, 0} (Prod.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat)
+        WitnessedDifference.FiniteHermitianization.Q
+        (fun e =>
+          @HMul.hMul.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+            WitnessedDifference.FiniteHermitianization.Q
+            (@instHMul.{0} WitnessedDifference.FiniteHermitianization.Q
+              WitnessedDifference.FiniteHermitianization.Q.instMul)
+            (@Prod.fst.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat e)
+            (@WitnessedDifference.ProductOfExperts.GibbsWeight.weight.{0, 0} Nat
+              WitnessedDifference.FiniteHermitianization.Q (@Zero.ofOfNat0.{0} Nat (instOfNatNat (nat_lit 0)))
+              instAddNat
+              (@Zero.ofOfNat0.{0} WitnessedDifference.FiniteHermitianization.Q
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 0)))
+              (@One.ofOfNat1.{0} WitnessedDifference.FiniteHermitianization.Q
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 1)))
+              WitnessedDifference.FiniteHermitianization.Q.instMul WitnessedDifference.FiniteHermitianization.Q.instLT
+              WitnessedDifference.ProductOfExperts.dyadic
+              (@Prod.snd.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat e)))
+        (@List.cons.{0} (Prod.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat)
+          (@Prod.mk.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat
+            (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 3)
+              (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 3)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@List.cons.{0} (Prod.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat)
+            (@Prod.mk.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat
+              (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 5)
+                (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 5)))
+              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (@List.nil.{0} (Prod.{0, 0} WitnessedDifference.FiniteHermitianization.Q Nat))))))
+    (@HDiv.hDiv.{0, 0, 0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q
+      WitnessedDifference.FiniteHermitianization.Q
+      (@instHDiv.{0} WitnessedDifference.FiniteHermitianization.Q WitnessedDifference.FiniteHermitianization.Q.instDiv)
+      (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 15)
+        (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 15)))
+      (@OfNat.ofNat.{0} WitnessedDifference.FiniteHermitianization.Q (nat_lit 32)
+        (WitnessedDifference.FiniteHermitianization.Q.instOfNat (nat_lit 32))))

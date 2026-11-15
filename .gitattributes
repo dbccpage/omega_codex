@@ -136,3 +136,7 @@ dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json whit
 # Preserve source-bound real-host audit fixtures and fresh execution evidence.
 dag/derivations/09_information/f2_real_host_audit/** -text
 dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-blank-at-eof
+
+# F4 raw execution evidence retains exact bytes.
+dag/derivations/09_information/der_9128/evidence/*.txt -text -whitespace
+dag/derivations/09_information/der_9128/evidence/*.log -text -whitespace
