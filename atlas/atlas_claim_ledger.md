@@ -9534,3 +9534,13 @@ For supplied field-valued C and D differentiable at a with derivatives c and d, 
 
 - [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
 - Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+<a id="der-9127"></a>
+
+## DER-9127 · LGGR F2: interval curves and extension-independent interior derivatives
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 &lt; a &lt; 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.
+
+- [Registration](../dag/derivations/09_information/f2_interval_registration/README.md), [Lean](../dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean), [receipt](../dag/derivations/09_information/f2_interval_registration/lean.json).

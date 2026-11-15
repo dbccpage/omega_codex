@@ -427,3 +427,12 @@ R1 starts with the supplied free single orbit in [OWE-203](atlas_claim_ledger.md
 ## 2026-11-14 — F2 local-calculus reconstruction
 
 Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits, derivative product rule and necessary interior activation balance, with rational examples and counterexamples. The archived F2 source and previous evidence remain unchanged. Complete real-valued F2 import and LGGR deletion eligibility remain false. See the [slice report](../dag/derivations/09_information/f2_local_calculus.md).
+
+## 2026-11-14 — F2 interval-domain registration
+
+[DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain
+theorems from PR #180 with a separate source-bound receipt and type census.
+The original proof and historical evidence are unchanged. The Atlas and ledger
+now cover 581 DAG nodes. Real-host specialization remains open; no complete F2
+import or deletion eligibility is claimed. See the
+[registration report](../dag/derivations/09_information/f2_interval_registration/README.md).

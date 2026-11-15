@@ -129,3 +129,5 @@ dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-bl
 # Preserve the scoped interval-domain proof, oracle and receipt bytes.
 dag/derivations/09_information/f2_interval_domain/** -text
 dag/derivations/09_information/f2_interval_domain/*.txt whitespace=cr-at-eol,-blank-at-eof
+# Preserve the separate registration receipt and exact theorem-type census.
+dag/derivations/09_information/f2_interval_registration/** -text

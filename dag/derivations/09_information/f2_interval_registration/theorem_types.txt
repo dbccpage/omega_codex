@@ -1,0 +1,94 @@
+@F2IntervalDomain.extend_agrees : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  (f : F2IntervalDomain.UnitPoint R → R), F2IntervalDomain.Extends (F2IntervalDomain.extend f) f
+@F2IntervalDomain.small_increment_in_unit : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R] {a h : R},
+  WitnessedDifference.LocalCalculus.mag h < WitnessedDifference.LocalCalculus.meet a (1 - a) →
+    F2IntervalDomain.InUnit (a + h)
+@F2IntervalDomain.restrict_derivative : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  {f : F2IntervalDomain.UnitPoint R → R} {g : R → R},
+  F2IntervalDomain.Extends g f →
+    ∀ {a : F2IntervalDomain.UnitPoint R} {v : R},
+      WitnessedDifference.LocalCalculus.HasDerivAt g a.val v → F2IntervalDomain.HasUnitDerivAt f a v
+@F2IntervalDomain.derivative_of_extension : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  {f : F2IntervalDomain.UnitPoint R → R} {g : R → R},
+  F2IntervalDomain.Extends g f →
+    ∀ {a : F2IntervalDomain.UnitPoint R} {v : R},
+      0 < a.val →
+        a.val < 1 → F2IntervalDomain.HasUnitDerivAt f a v → WitnessedDifference.LocalCalculus.HasDerivAt g a.val v
+@F2IntervalDomain.derivative_iff_extension : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {f : F2IntervalDomain.UnitPoint R → R} {g : R → R},
+  F2IntervalDomain.Extends g f →
+    ∀ {a : F2IntervalDomain.UnitPoint R} {v : R},
+      0 < a.val →
+        a.val < 1 → (F2IntervalDomain.HasUnitDerivAt f a v ↔ WitnessedDifference.LocalCalculus.HasDerivAt g a.val v)
+@F2IntervalDomain.extension_independent : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  {f : F2IntervalDomain.UnitPoint R → R} {g k : R → R},
+  F2IntervalDomain.Extends g f →
+    F2IntervalDomain.Extends k f →
+      ∀ {a : F2IntervalDomain.UnitPoint R} {v : R},
+        0 < a.val →
+          a.val < 1 →
+            (WitnessedDifference.LocalCalculus.HasDerivAt g a.val v ↔
+              WitnessedDifference.LocalCalculus.HasDerivAt k a.val v)
+@F2IntervalDomain.max_iff_extension : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  {f : F2IntervalDomain.UnitPoint R → R} {g : R → R},
+  F2IntervalDomain.Extends g f →
+    ∀ (a : F2IntervalDomain.UnitPoint R),
+      F2IntervalDomain.UnitMax f a ↔ WitnessedDifference.LocalCalculus.UnitLocalMax g a.val
+@F2IntervalDomain.score_extension : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  (C D : F2IntervalDomain.UnitPoint R → R),
+  F2IntervalDomain.Extends
+    (WitnessedDifference.ActivationScore.score (F2IntervalDomain.extend C) (F2IntervalDomain.extend D))
+    (F2IntervalDomain.score C D)
+@F2IntervalDomain.activation_derivative : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R] [inst_2 : LT R]
+  [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [inst_6 : DecidableLE R]
+  {C D : F2IntervalDomain.UnitPoint R → R} {a : F2IntervalDomain.UnitPoint R} {c d : R},
+  0 < a.val →
+    a.val < 1 →
+      F2IntervalDomain.HasUnitDerivAt C a c →
+        F2IntervalDomain.HasUnitDerivAt D a d →
+          F2IntervalDomain.HasUnitDerivAt (F2IntervalDomain.score C D) a (c * (1 - D a) - C a * d)
+@F2IntervalDomain.activation_interior_condition : ∀ {R : Type u_1} [inst : Lean.Grind.Field R] [inst_1 : LE R]
+  [inst_2 : LT R] [Std.LawfulOrderLT R] [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R]
+  [inst_6 : DecidableLE R] {C D : F2IntervalDomain.UnitPoint R → R} {a : F2IntervalDomain.UnitPoint R} {c d : R},
+  0 < a.val →
+    a.val < 1 →
+      F2IntervalDomain.HasUnitDerivAt C a c →
+        F2IntervalDomain.HasUnitDerivAt D a d →
+          F2IntervalDomain.UnitMax (F2IntervalDomain.score C D) a → c * (1 - D a) = C a * d
+F2IntervalDomain.id_extends : F2IntervalDomain.Extends (fun x => x) F2IntervalDomain.unitId
+F2IntervalDomain.mag_extends : F2IntervalDomain.Extends WitnessedDifference.LocalCalculus.mag F2IntervalDomain.unitId
+F2IntervalDomain.id_unit_derivative : ∀ (a : F2IntervalDomain.UnitPoint Rat),
+  F2IntervalDomain.HasUnitDerivAt F2IntervalDomain.unitId a 1
+F2IntervalDomain.peak_unit_maximum : F2IntervalDomain.UnitMax
+  (F2IntervalDomain.score F2IntervalDomain.unitId F2IntervalDomain.unitId) F2IntervalDomain.midpoint
+F2IntervalDomain.peak_unit_balance : 1 * (1 - F2IntervalDomain.unitId F2IntervalDomain.midpoint) =
+  F2IntervalDomain.unitId F2IntervalDomain.midpoint * 1
+F2IntervalDomain.peak_unit_derivative : F2IntervalDomain.HasUnitDerivAt
+  (F2IntervalDomain.score F2IntervalDomain.unitId F2IntervalDomain.unitId) F2IntervalDomain.midpoint 0
+F2IntervalDomain.bowl_unit_stationary : F2IntervalDomain.HasUnitDerivAt
+  (fun x => WitnessedDifference.ActivationScore.bowl x.val) F2IntervalDomain.midpoint 0
+F2IntervalDomain.bowl_unit_not_maximum : ¬F2IntervalDomain.UnitMax
+    (fun x => WitnessedDifference.ActivationScore.bowl x.val) F2IntervalDomain.midpoint
+F2IntervalDomain.cusp_unit_maximum : F2IntervalDomain.UnitMax (fun x => WitnessedDifference.ActivationScore.cusp x.val)
+  F2IntervalDomain.midpoint
+F2IntervalDomain.cusp_unit_no_derivative : ¬∃ v,
+    F2IntervalDomain.HasUnitDerivAt (fun x => WitnessedDifference.ActivationScore.cusp x.val) F2IntervalDomain.midpoint
+      v
+F2IntervalDomain.boundary_maximum_nonstationary : F2IntervalDomain.UnitMax F2IntervalDomain.unitId
+    F2IntervalDomain.rightEnd ∧
+  F2IntervalDomain.HasUnitDerivAt F2IntervalDomain.unitId F2IntervalDomain.rightEnd 1 ∧ 1 ≠ 0
+F2IntervalDomain.mag_no_derivative_zero : ¬∃ v,
+    WitnessedDifference.LocalCalculus.HasDerivAt WitnessedDifference.LocalCalculus.mag 0 v
+F2IntervalDomain.boundary_extension_counterexample : F2IntervalDomain.Extends (fun x => x) F2IntervalDomain.unitId ∧
+  F2IntervalDomain.Extends WitnessedDifference.LocalCalculus.mag F2IntervalDomain.unitId ∧
+    WitnessedDifference.LocalCalculus.HasDerivAt (fun x => x) 0 1 ∧
+      ¬∃ v, WitnessedDifference.LocalCalculus.HasDerivAt WitnessedDifference.LocalCalculus.mag 0 v
+F2IntervalDomain.extensions_differ_outside : (fun x => x) (-1) ≠ WitnessedDifference.LocalCalculus.mag (-1)
