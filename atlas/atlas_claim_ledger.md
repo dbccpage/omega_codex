@@ -610,7 +610,7 @@ The 76-file Genesis seed audit in dag/derivations/01_pregenesis/der_20_seed_audi
 - Derivation: [dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md), [dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration.md](../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json](../dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json)
 - Lean: No Lean source recorded.
 - Rust checks: [code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs](../code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs), [code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs](../code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs)
-- Document references: [atlas/archive/claims/01_pregenesis/genesis_seed_audit.md](../atlas/archive/claims/01_pregenesis/genesis_seed_audit.md), [dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration.md](../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json](../dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json), [dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md), [docs/genesis_discussion.md](../docs/genesis_discussion.md), [docs/research_map.md](../docs/research_map.md)
+- Document references: [dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration.md](../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md), [dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json](../dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json), [dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md), [docs/genesis_discussion.md](../docs/genesis_discussion.md), [docs/research_map.md](../docs/research_map.md)
 
 ### Claim note
 
@@ -1977,7 +1977,7 @@ There exists a relation on Fin 1 with a related pair whose endpoints are equal, 
 - Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_pointed_relation_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_pointed_relation_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs), [code/rust/tests/port/wdp.rs](../code/rust/tests/port/wdp.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
-- Document references: [atlas/archive/claims/06_wdp/pointed_relations.md](../atlas/archive/claims/06_wdp/pointed_relations.md), [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md](../dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md](../dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md)
 
 ### Claim note
 
@@ -2403,7 +2403,7 @@ For a type P of presentations, a supplied Boolean comparison SameK on P is refle
 - Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_batch2_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_batch2_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/distinction.rs](../code/rust/tests/spine/distinction.rs), [code/rust/tests/port/wdp.rs](../code/rust/tests/port/wdp.rs)
 - Rust modules: [code/rust/src/spine/distinction.rs](../code/rust/src/spine/distinction.rs)
-- Document references: [atlas/archive/claims/06_wdp/failed_sameness.md](../atlas/archive/claims/06_wdp/failed_sameness.md), [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md](../dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md](../dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md)
 
 ### Claim note
 
@@ -8488,7 +8488,7 @@ Fix four visible outer labels and an editable-edge mask on the binary chord-squa
 - Lean declarations: `completion_defect`, `outer_parity_same`, `equal_finite_cost_iff`, `no_common_edit`, `observation_resolves_iff`, `one_bit_observations`, `isMinimumEdit_spec`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/HiddenChordSquare.verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/HiddenChordSquare.verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_editable_chord_square.rs](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
-- Document references: [atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md](../atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md)
+- Document references: [dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md)
 
 ### Claim note
 
@@ -8528,7 +8528,7 @@ For a fixed visible record and mask in DER-338, assume both hidden chord complet
 - Lean declarations: `read_separates`, `repairCorrect_iff_correct`, `readOnce_has_decoder`, `readOnce_correct`, `readOnce_cost`, `every_repair_policy_pays`, `cheapest_adaptive_policy`, `adaptiveOpt_eq_cheapest`, `equal_unit_total_optimum`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/PricedHiddenChordSquare.verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/PricedHiddenChordSquare.verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_editable_chord_square.rs](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
-- Document references: [atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md](../atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md)
+- Document references: [dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md](../dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md)
 
 ### Claim note
 
@@ -8566,7 +8566,7 @@ For a finite state set and finite shelf of deterministic state-preserving measur
 - Lean declarations: `fin_le_fin`, `le_inf`, `le_refl`, `le_trans`, `inf_le`, `natMax_le_iff`, `le_natMax`, `natMax_mem`, `maxList_le_iff`, `le_maxList`, `maxList_ne_inf`, `maxList_attained`, `minList_le`, `minList_attained`, `minList_eq_inf`, `exists_of_all_false`, `mem_states`, `mem_shelf`, `qconst_iff`, `not_qconst_ne_nil`, `mem_branch`, `splits_iff`, `branch_shorter`, `branch_eq_self`, `sufficient_iff_hits`, `sufficientB_iff`, `sufficient_congr`, `mem_members`, `members_members`, `cost_members`, `filter_mem_subsets`, `members_mem_subsets`, `fixed_infeasible_iff`, `badPair_iff_separators_nil`, `fixedRow_suff`, `fixedOpt_attained`, `fixedOpt_le`, `fixedOpt_eq_inf_iff`, `fixedOpt_spec`, `option_congr`, `Vf_stable`, `V_bellman`, `bellman_unique`, `V_of_qconst`, `V_of_not_qconst`, `natMax_map_add_ge`, `wc_ask`, `wc_branch_le`, `V_le_wc`, `correct_confuses`, `wc_leaf`, `optTree_spec`, `optimalTree_spec`, `V_eq_fin_iff`, `V_eq_inf_iff`, `mem_fiber`, `adaptiveOpt_empty`, `adaptiveOpt_le`, `optimalStrategy_spec`, `adaptiveOpt_spec`, `pathCost_seqTree`, `correct_seqTree`, `adaptiveOpt_le_fixedOpt`, `feasibility_iff`, `strategy_exists_iff`, `Cost.scale_addNat`, `maxList_scale`, `minList_scale`, `sumPrice_scale`, `cost_scale`, `sufficient_scale`, `fixedOpt_scale`, `maxList_map_scale`, `option_scale`, `Vf_scale`, `V_scale`, `pathCost_scale`, `natMax_map_mul`, `wc_scale`, `correct_scale`, `adaptiveOpt_scale`, `strategyCost_scale`, `Cost.scale_inj`, `optimalSuite_scale`, `cost_le_scale_iff`, `optimalStrategy_scale`, `pick_scale`, `optTree_scale`, `optimalTree_scale`, `same_rational_prices`, `fixedTable_complete`, `bellmanTable_complete`, `pick_spec`, `fourState_fixed`, `fourState_adaptive`, `fourState_first`, `fano_fixed`, `submitted_badPair`, `submitted_infeasible`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json)
 - Rust checks: [code/rust/checks/checks_g09/tests/priced_observation_digests.rs](../code/rust/checks/checks_g09/tests/priced_observation_digests.rs), [code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs](../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs)
-- Document references: [atlas/archive/claims/03_finite_obstruction/priced_observation.md](../atlas/archive/claims/03_finite_obstruction/priced_observation.md), [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json), [dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json)
+- Document references: [dag/derivations/03_finite_obstruction/der_340_priced_observation.md](../dag/derivations/03_finite_obstruction/der_340_priced_observation.md), [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md), [docs/priced_observation_statement_digests.json](../docs/priced_observation_statement_digests.json), [dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json](../dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json)
 
 ### Claim note
 
@@ -8612,7 +8612,7 @@ For the seven Rust witness tags Registration, Distinction, Residual, Observation
 - Verification receipt: [dag/derivations/06_wdp/lean_receipts/WitnessRoleAdapter.verification.json](../dag/derivations/06_wdp/lean_receipts/WitnessRoleAdapter.verification.json)
 - Rust checks: [code/rust/tests/port/wdp.rs](../code/rust/tests/port/wdp.rs)
 - Rust modules: [code/rust/src/wdp/chapters/ch02_residuals_witness.rs](../code/rust/src/wdp/chapters/ch02_residuals_witness.rs)
-- Document references: [atlas/archive/claims/06_wdp/witness_role_adapter_gate.md](../atlas/archive/claims/06_wdp/witness_role_adapter_gate.md), [dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md](../dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md), [atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md](../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md), [atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md](../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)
+- Document references: [dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md](../dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md), [atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md](../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md), [atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md](../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)
 
 ### Claim note
 
@@ -8646,7 +8646,7 @@ Specializes DER-133 to binary edge labels and a supplied editable-edge mask. The
 - Lean declarations: `faceDefect_eq_flux`, `assembles_iff`, `assembles_iff_vertex_labels`, `faceDefect_applyEdit`, `repair_iff`, `minimumCost_spec`, `locallyRepairable_iff_separate_edits`, `local_false_green_iff`, `repair_requires_breaking_flat_face`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/EditableChordSquare.verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/EditableChordSquare.verification.json)
 - Rust checks: [code/rust/checks/checks_g08/tests/test_editable_chord_square.rs](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
-- Document references: [atlas/archive/claims/03_finite_obstruction/editable_chord_square.md](../atlas/archive/claims/03_finite_obstruction/editable_chord_square.md), [dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md](../dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md)
+- Document references: [dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md](../dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md)
 
 ### Claim note
 
@@ -8688,7 +8688,7 @@ In lean4/WitnessedDifference/PathAction.lean (new statements for the first three
 - Verification receipt: [dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json](../dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_path_action_mutations.rs](../code/rust/checks/checks_g09/tests/test_path_action_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/path_action.rs](../code/rust/src/spine/succession/path_action.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_343/evidence/wdp_path_action.md](../dag/derivations/08_succession/der_343/evidence/wdp_path_action.md), [dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md](../dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md), [atlas/archive/claims/08_succession/path_action.md](../atlas/archive/claims/08_succession/path_action.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_343/evidence/wdp_path_action.md](../dag/derivations/08_succession/der_343/evidence/wdp_path_action.md), [dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md](../dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md)
 
 ### Claim note
 
@@ -8732,7 +8732,7 @@ In lean4/WitnessedDifference/PathSum.lean (new statements for the fourth slice o
 - Verification receipt: [dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json](../dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs](../code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/path_sum.rs](../code/rust/src/spine/succession/path_sum.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md), [atlas/archive/claims/08_succession/path_sum.md](../atlas/archive/claims/08_succession/path_sum.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md)
 
 ### Claim note
 
@@ -8775,7 +8775,7 @@ Supplied for DER-344. AmpCarrier extends the PhaseCarrier of DER-343, whose prod
 - Derivation: [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md)
 - Lean: No Lean source recorded.
 - Rust checks: No Rust check recorded.
-- Document references: [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md), [atlas/archive/claims/08_succession/path_sum.md](../atlas/archive/claims/08_succession/path_sum.md)
+- Document references: [docs/wdp_path_sum.md](../docs/wdp_path_sum.md), [dag/derivations/08_succession/der_344_path_sum_composition.md](../dag/derivations/08_succession/der_344_path_sum_composition.md)
 
 <a id="der-347"></a>
 
@@ -8792,7 +8792,7 @@ In lean4/WitnessedDifference/QuadraticPathSum.lean (new statements for the fifth
 - Verification receipt: [dag/derivations/08_succession/lean_receipts/wdp_quadratic_path_sum_verification.json](../dag/derivations/08_succession/lean_receipts/wdp_quadratic_path_sum_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs](../code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/quadratic_path_sum.rs](../code/rust/src/spine/succession/quadratic_path_sum.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md](../dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md), [dag/derivations/08_succession/der_347_quadratic_middle_sum.md](../dag/derivations/08_succession/der_347_quadratic_middle_sum.md), [atlas/archive/claims/08_succession/quadratic_path_sum.md](../atlas/archive/claims/08_succession/quadratic_path_sum.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md](../dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md), [dag/derivations/08_succession/der_347_quadratic_middle_sum.md](../dag/derivations/08_succession/der_347_quadratic_middle_sum.md)
 
 ### Claim note
 
@@ -8916,7 +8916,7 @@ In lean4/WitnessedDifference/RelabelNoether.lean (new statements for the sixth s
 - Verification receipt: [dag/derivations/08_succession/lean_receipts/wdp_relabel_noether_verification.json](../dag/derivations/08_succession/lean_receipts/wdp_relabel_noether_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs](../code/rust/checks/checks_g09/tests/test_relabel_noether_mutations.rs), [code/rust/tests/spine/succession.rs](../code/rust/tests/spine/succession.rs)
 - Rust modules: [code/rust/src/spine/succession/relabel_noether.rs](../code/rust/src/spine/succession/relabel_noether.rs)
-- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_relabel_noether.md](../docs/wdp_relabel_noether.md), [dag/derivations/08_succession/der_348_relabel_noether.md](../dag/derivations/08_succession/der_348_relabel_noether.md), [atlas/archive/claims/08_succession/relabel_noether.md](../atlas/archive/claims/08_succession/relabel_noether.md)
+- Document references: [docs/research_map.md](../docs/research_map.md), [docs/wdp_relabel_noether.md](../docs/wdp_relabel_noether.md), [dag/derivations/08_succession/der_348_relabel_noether.md](../dag/derivations/08_succession/der_348_relabel_noether.md)
 
 ### Claim note
 

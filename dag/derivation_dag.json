@@ -5679,7 +5679,6 @@
           "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/01_pregenesis/genesis_seed_audit.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
@@ -9849,7 +9848,6 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/06_wdp/pointed_relations.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
         ],
@@ -11829,7 +11827,6 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/06_wdp/failed_sameness.md",
           "docs/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
         ],
@@ -37718,7 +37715,6 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md"
         ]
       }
@@ -37759,7 +37755,6 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/priced_hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md"
         ]
@@ -37892,7 +37887,6 @@
           "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
           "docs/priced_observation_statement_digests.json",
@@ -37933,7 +37927,6 @@
           "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/06_wdp/witness_role_adapter_gate.md",
           "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
           "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
           "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
@@ -37976,7 +37969,6 @@
           "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
         ],
         "doc_refs": [
-          "atlas/archive/claims/03_finite_obstruction/editable_chord_square.md",
           "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md"
         ]
       }
@@ -38041,8 +38033,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
-          "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md",
-          "atlas/archive/claims/08_succession/path_action.md"
+          "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_action.rs"
@@ -38096,8 +38087,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_path_sum.md",
-          "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/archive/claims/08_succession/path_sum.md"
+          "dag/derivations/08_succession/der_344_path_sum_composition.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_sum.rs"
@@ -38130,8 +38120,7 @@
         "rust_checks": [],
         "doc_refs": [
           "docs/wdp_path_sum.md",
-          "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/archive/claims/08_succession/path_sum.md"
+          "dag/derivations/08_succession/der_344_path_sum_composition.md"
         ]
       }
     },
@@ -38185,8 +38174,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
-          "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
-          "atlas/archive/claims/08_succession/quadratic_path_sum.md"
+          "dag/derivations/08_succession/der_347_quadratic_middle_sum.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/quadratic_path_sum.rs"
@@ -38410,8 +38398,7 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_relabel_noether.md",
-          "dag/derivations/08_succession/der_348_relabel_noether.md",
-          "atlas/archive/claims/08_succession/relabel_noether.md"
+          "dag/derivations/08_succession/der_348_relabel_noether.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/relabel_noether.rs"
