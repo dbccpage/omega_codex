@@ -936,6 +936,7 @@ impl IncrementalDualBasis {
 
 // ------------------------------------------------------------------ Finding B-5: F2 Woodbury / rank-one D0 basis maintenance
 
+#[derive(Clone)]
 struct IncrementalD0Basis {
     n_e: usize,
     n_v: usize,
@@ -1194,9 +1195,14 @@ impl IncrementalD0Basis {
 
     fn solve_or_separate(&self, a: &[u64; MAX_E_WORDS]) -> Verdict {
         let mut dummy_ops = 0u64;
+        self.solve_or_separate_counted(a, &mut dummy_ops)
+    }
+
+    fn solve_or_separate_counted(&self, a: &[u64; MAX_E_WORDS], ops: &mut u64) -> Verdict {
         for r in 0..self.n_e {
+            *ops += 1;
             if self.row_pivot_col[r].is_none()
-                && dot_parity(&self.aug[r], a, self.e_words, &mut dummy_ops) == 1
+                && dot_parity(&self.aug[r], a, self.e_words, ops) == 1
             {
                 return Verdict::GlobalH1 {
                     separator: self.aug[r],
@@ -1205,8 +1211,9 @@ impl IncrementalD0Basis {
         }
         let mut lambda = [0u64; MAX_V_WORDS];
         for r in 0..self.n_e {
+            *ops += 1;
             if let Some(p) = self.row_pivot_col[r] {
-                if dot_parity(&self.aug[r], a, self.e_words, &mut dummy_ops) == 1 {
+                if dot_parity(&self.aug[r], a, self.e_words, ops) == 1 {
                     bit_toggle(&mut lambda, p);
                 }
             }
@@ -1364,7 +1371,7 @@ fn run_woodbury_d0_grid(quick: bool) -> Result<Vec<WoodburyRowMetrics>, RepairEr
                 solve_mismatches += 1;
             }
 
-            // Test `solve_or_separate` on both a random target vector `a` and a guaranteed coboundary.
+            // Test `solve_or_separate` on both a random target vector `a` and a constructed coboundary.
             let mut rand_a = [0u64; MAX_E_WORDS];
             let mut rand_l = [0u64; MAX_V_WORDS];
             for _ in 0..3 {
@@ -1928,6 +1935,766 @@ fn run_adversarial_controls(rows: &[RowMetrics]) -> Vec<ControlResult> {
     out
 }
 
+// ------------------------------------------------------------------ Wave 2: Coupled (D0, D1) Chain-Law Preservation & Incremental Repair
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+enum CoupledRepairError {
+    ChainLawViolation { cell: usize, vertex: usize },
+    IndexOutOfBounds { detail: String },
+    DegenerateShear { edge: usize },
+    NonFlatCochain { cell: usize },
+}
+
+impl CoupledRepairError {
+    fn to_repair_err(&self) -> RepairErr {
+        match self {
+            CoupledRepairError::ChainLawViolation { cell, vertex } => RepairErr::Coded {
+                code: "ChainLawViolation",
+                detail: format!("D1*D0 != 0 at cell={cell}, vertex={vertex}"),
+            },
+            CoupledRepairError::IndexOutOfBounds { detail } => RepairErr::Coded {
+                code: "CoupledIndexOutOfBounds",
+                detail: detail.clone(),
+            },
+            CoupledRepairError::DegenerateShear { edge } => RepairErr::Coded {
+                code: "DegenerateShear",
+                detail: format!("dst_edge == src_edge == {edge}"),
+            },
+            CoupledRepairError::NonFlatCochain { cell } => RepairErr::Coded {
+                code: "NonFlatCochain",
+                detail: format!("non-zero D1*A syndrome at cell={cell}"),
+            },
+        }
+    }
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+struct RepairVerdict {
+    verdict: Verdict,
+    rank: usize,
+    chain_law_ok: bool,
+}
+
+fn find_first_chain_law_violation(
+    n_v: usize,
+    n_e: usize,
+    n_f: usize,
+    e_words: usize,
+    d0_rows: &[[u64; MAX_V_WORDS]],
+    d1_rows: &[[u64; MAX_E_WORDS]],
+    ops: &mut u64,
+) -> Option<(usize, usize)> {
+    let mut best: Option<(usize, usize)> = None;
+    let mut col = [0u64; MAX_E_WORDS];
+    for v in 0..n_v {
+        for word in col.iter_mut().take(e_words) {
+            *word = 0;
+        }
+        for (e, row) in d0_rows.iter().enumerate().take(n_e) {
+            *ops += 1;
+            if bit_get(row, v) == 1 {
+                bit_toggle(&mut col, e);
+            }
+        }
+        for (f, d1_row) in d1_rows.iter().enumerate().take(n_f) {
+            if dot_parity(d1_row, &col, e_words, ops) != 0 {
+                let candidate = (f, v);
+                if best.is_none_or(|cur| candidate < cur) {
+                    best = Some(candidate);
+                }
+            }
+        }
+    }
+    best
+}
+
+#[allow(clippy::too_many_arguments)]
+fn verify_coupled_verdict_against(
+    n_v: usize,
+    n_e: usize,
+    v_words: usize,
+    e_words: usize,
+    d0_rows: &[[u64; MAX_V_WORDS]],
+    d1_rows: &[[u64; MAX_E_WORDS]],
+    n_f: usize,
+    a: &[u64; MAX_E_WORDS],
+    verdict: &Verdict,
+) -> Result<(), &'static str> {
+    for d1_row in d1_rows.iter().take(n_f) {
+        let mut dummy = 0u64;
+        if dot_parity(d1_row, a, e_words, &mut dummy) != 0 {
+            return Err("cochain not flat under current D1");
+        }
+    }
+    match verdict {
+        Verdict::GaugeExact { lambda } => {
+            for (e, row) in d0_rows.iter().enumerate().take(n_e) {
+                let mut dummy = 0u64;
+                if dot_parity(row, lambda, v_words, &mut dummy) != bit_get(a, e) {
+                    return Err("D0 * lambda != a");
+                }
+            }
+            Ok(())
+        }
+        Verdict::GlobalH1 { separator } => {
+            for v in 0..n_v {
+                let mut acc = 0u8;
+                for (e, row) in d0_rows.iter().enumerate().take(n_e) {
+                    if bit_get(row, v) == 1 && bit_get(separator, e) == 1 {
+                        acc ^= 1;
+                    }
+                }
+                if acc != 0 {
+                    return Err("separator not in ker(D0^T)");
+                }
+            }
+            let mut dummy = 0u64;
+            if dot_parity(separator, a, e_words, &mut dummy) != 1 {
+                return Err("<separator, a> != 1");
+            }
+            Ok(())
+        }
+    }
+}
+
+#[derive(Clone)]
+struct CoupledRepairWorkspace {
+    n_v: usize,
+    n_e: usize,
+    n_f: usize,
+    v_words: usize,
+    e_words: usize,
+    f_words: usize,
+    d1_rows: Vec<[u64; MAX_E_WORDS]>,
+    d1_cols: Vec<[u64; MAX_F_WORDS]>,
+    basis: IncrementalD0Basis,
+}
+
+impl CoupledRepairWorkspace {
+    fn setup_from_mats(
+        n_v: usize,
+        n_e: usize,
+        n_f: usize,
+        d0_rows: &[[u64; MAX_V_WORDS]],
+        d1_rows: &[[u64; MAX_E_WORDS]],
+    ) -> Result<Self, CoupledRepairError> {
+        if d0_rows.len() != n_e || d1_rows.len() != n_f {
+            return Err(CoupledRepairError::IndexOutOfBounds {
+                detail: "matrix dimensions do not match n_e / n_f".to_string(),
+            });
+        }
+        if n_v > MAX_V_WORDS * 64 || n_e > MAX_E_WORDS * 64 || n_f > MAX_F_WORDS * 64 {
+            return Err(CoupledRepairError::IndexOutOfBounds {
+                detail: "dimension exceeds packed word capacity".to_string(),
+            });
+        }
+        let v_words = n_v.div_ceil(64);
+        let e_words = n_e.div_ceil(64);
+        let f_words = n_f.div_ceil(64);
+
+        let mut d1_cols = vec![[0u64; MAX_F_WORDS]; n_e];
+        for (f, row) in d1_rows.iter().enumerate().take(n_f) {
+            for (e, col) in d1_cols.iter_mut().enumerate().take(n_e) {
+                if bit_get(row, e) == 1 {
+                    bit_toggle(col, f);
+                }
+            }
+        }
+
+        let mut init_ops = 0u64;
+        if let Some((cell, vertex)) =
+            find_first_chain_law_violation(n_v, n_e, n_f, e_words, d0_rows, d1_rows, &mut init_ops)
+        {
+            return Err(CoupledRepairError::ChainLawViolation { cell, vertex });
+        }
+
+        let basis = IncrementalD0Basis::setup_from_d0(n_e, n_v, d0_rows);
+        Ok(Self {
+            n_v,
+            n_e,
+            n_f,
+            v_words,
+            e_words,
+            f_words,
+            d1_rows: d1_rows.to_vec(),
+            d1_cols,
+            basis,
+        })
+    }
+
+    fn setup_from_board(board: &ComplexBoard) -> Result<Self, CoupledRepairError> {
+        Self::setup_from_mats(board.n_v, board.n_e, board.n_f, &board.d0_rows, &board.d1_rows)
+    }
+
+    fn apply_coupled_shear(
+        &mut self,
+        dst_edge: usize,
+        src_edge: usize,
+        a: &mut [u64; MAX_E_WORDS],
+        ops: &mut u64,
+    ) -> Result<RepairVerdict, CoupledRepairError> {
+        self.apply_checked_coupled_edit(dst_edge, src_edge, Some((src_edge, dst_edge)), a, ops)
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    fn rollback_d0_d1_a(
+        &mut self,
+        d0_dst: usize,
+        old_d0_dst: [u64; MAX_V_WORDS],
+        a: &mut [u64; MAX_E_WORDS],
+        old_a_bit: u8,
+        d1_shear: Option<(usize, usize)>,
+        old_d1_col_cdst: Option<[u64; MAX_F_WORDS]>,
+        delta_c: &[u64; MAX_F_WORDS],
+    ) {
+        self.basis.d0_rows[d0_dst] = old_d0_dst;
+        if bit_get(a, d0_dst) != old_a_bit {
+            bit_toggle(a, d0_dst);
+        }
+        if let (Some((c_dst, _)), Some(old_col)) = (d1_shear, old_d1_col_cdst) {
+            self.d1_cols[c_dst] = old_col;
+            for (w, &cw) in delta_c.iter().enumerate().take(self.f_words) {
+                let mut mask = cw;
+                while mask != 0 {
+                    let tz = mask.trailing_zeros() as usize;
+                    mask &= mask - 1;
+                    let f = w * 64 + tz;
+                    if f >= self.n_f {
+                        break;
+                    }
+                    bit_toggle(&mut self.d1_rows[f], c_dst);
+                }
+            }
+        }
+    }
+
+    /// Applies `rowAdd(D0, d0_dst, d0_src)`, `vecAddBit(a, d0_dst, d0_src)`, and optional
+    /// `colAdd(D1, d1_dst, d1_src)` (the matching adjoint pair is `Some((d0_src, d0_dst))`).
+    /// Performs an incremental `(D1' * D0')` diff check across touched cells plus exact flatness
+    /// checking (`D1' * A' == 0`) using fixed stack buffers (`0` heap allocations). On any refusal
+    /// (`ChainLawViolation` or `NonFlatCochain`), workspace matrices, pivot basis, and `a` are
+    /// atomically restored prior to returning `Err`.
+    fn apply_checked_coupled_edit(
+        &mut self,
+        d0_dst: usize,
+        d0_src: usize,
+        d1_shear: Option<(usize, usize)>,
+        a: &mut [u64; MAX_E_WORDS],
+        ops: &mut u64,
+    ) -> Result<RepairVerdict, CoupledRepairError> {
+        if d0_dst >= self.n_e || d0_src >= self.n_e {
+            return Err(CoupledRepairError::IndexOutOfBounds {
+                detail: format!("d0 shear ({d0_dst}, {d0_src}) out of range n_e={}", self.n_e),
+            });
+        }
+        if d0_dst == d0_src {
+            return Err(CoupledRepairError::DegenerateShear { edge: d0_dst });
+        }
+        if let Some((c_dst, c_src)) = d1_shear {
+            if c_dst >= self.n_e || c_src >= self.n_e {
+                return Err(CoupledRepairError::IndexOutOfBounds {
+                    detail: format!(
+                        "d1 shear ({c_dst}, {c_src}) out of range n_e={}",
+                        self.n_e
+                    ),
+                });
+            }
+            if c_dst == c_src {
+                return Err(CoupledRepairError::DegenerateShear { edge: c_dst });
+            }
+        }
+
+        // Snapshot touched entries in stack buffers (`0` heap allocations) for atomic rollback.
+        let old_d0_dst = self.basis.d0_rows[d0_dst];
+        let delta_r = self.basis.d0_rows[d0_src];
+        let old_d1_col_d0_dst = self.d1_cols[d0_dst];
+        let old_d1_col_cdst = d1_shear.map(|(c_dst, _)| self.d1_cols[c_dst]);
+        let delta_c = match d1_shear {
+            Some((_, c_src)) => self.d1_cols[c_src],
+            None => [0u64; MAX_F_WORDS],
+        };
+        let old_a_bit = bit_get(a, d0_dst);
+        let a_src_bit = bit_get(a, d0_src);
+
+        // Mutate D0 row `d0_dst`, A bit `d0_dst`, and optional D1 column `c_dst`.
+        for (w, &delta_word) in delta_r.iter().enumerate().take(self.v_words) {
+            self.basis.d0_rows[d0_dst][w] ^= delta_word;
+        }
+        *ops += self.v_words as u64;
+
+        if a_src_bit == 1 {
+            bit_toggle(a, d0_dst);
+        }
+        *ops += 2;
+
+        if let Some((c_dst, _)) = d1_shear {
+            for (w, &delta_word) in delta_c.iter().enumerate().take(self.f_words) {
+                self.d1_cols[c_dst][w] ^= delta_word;
+                let mut mask = delta_word;
+                while mask != 0 {
+                    let tz = mask.trailing_zeros() as usize;
+                    mask &= mask - 1;
+                    let f = w * 64 + tz;
+                    if f >= self.n_f {
+                        break;
+                    }
+                    bit_toggle(&mut self.d1_rows[f], c_dst);
+                    *ops += 1;
+                }
+            }
+            *ops += self.f_words as u64;
+        }
+
+        // Incremental `(D1' * D0')` check assuming `D1 * D0 == 0` prior to edit:
+        // `(D1' * D0')[f, v] = (old_d1_col_d0_dst[f] & delta_r[v]) xor (delta_c[f] & d0_new[c_dst, v])`.
+        let c_dst_row = match d1_shear {
+            Some((c_dst, _)) => self.basis.d0_rows[c_dst],
+            None => [0u64; MAX_V_WORDS],
+        };
+        let mut violation: Option<(usize, usize)> = None;
+        for w_f in 0..self.f_words {
+            let mut touched_f = old_d1_col_d0_dst[w_f] | delta_c[w_f];
+            *ops += 1;
+            while touched_f != 0 {
+                let tz_f = touched_f.trailing_zeros() as usize;
+                touched_f &= touched_f - 1;
+                let f = w_f * 64 + tz_f;
+                if f >= self.n_f {
+                    break;
+                }
+                let lhs_on = bit_get(&old_d1_col_d0_dst, f) == 1;
+                let rhs_on = bit_get(&delta_c, f) == 1;
+                for w_v in 0..self.v_words {
+                    let mut diff = 0u64;
+                    if lhs_on {
+                        diff ^= delta_r[w_v];
+                    }
+                    if rhs_on {
+                        diff ^= c_dst_row[w_v];
+                    }
+                    *ops += 2;
+                    if diff != 0 {
+                        let v = w_v * 64 + diff.trailing_zeros() as usize;
+                        if v < self.n_v {
+                            violation = Some((f, v));
+                            break;
+                        }
+                    }
+                }
+                if violation.is_some() {
+                    break;
+                }
+            }
+            if violation.is_some() {
+                break;
+            }
+        }
+
+        if let Some((cell, vertex)) = violation {
+            // Atomic rollback of D0, D1, and A before returning `ChainLawViolation`.
+            self.rollback_d0_d1_a(
+                d0_dst,
+                old_d0_dst,
+                a,
+                old_a_bit,
+                d1_shear,
+                old_d1_col_cdst,
+                &delta_c,
+            );
+            return Err(CoupledRepairError::ChainLawViolation { cell, vertex });
+        }
+
+        // Verify exact flatness `D1' * A' == 0` BEFORE mutating `self.basis`, so any
+        // `NonFlatCochain` refusal atomically restores `D0`, `D1`, and `A` with zero
+        // basis corruption and zero heap allocations (matching `scratch_coupled_check`).
+        for f in 0..self.n_f {
+            if dot_parity(&self.d1_rows[f], a, self.e_words, ops) != 0 {
+                self.rollback_d0_d1_a(
+                    d0_dst,
+                    old_d0_dst,
+                    a,
+                    old_a_bit,
+                    d1_shear,
+                    old_d1_col_cdst,
+                    &delta_c,
+                );
+                return Err(CoupledRepairError::NonFlatCochain { cell: f });
+            }
+        }
+
+        // Update D0 incremental RREF basis (`0` heap allocations).
+        if d1_shear == Some((d0_src, d0_dst)) {
+            // Adjoint identity: `L = U * D0 = (U * E_{dst,src}) * (E_{dst,src} * D0)`,
+            // so `L` stays in exact RREF while column `d0_src` of `U` (`aug`) XORs column `d0_dst`.
+            for r in 0..self.n_e {
+                *ops += 1;
+                if bit_get(&self.basis.aug[r], d0_dst) == 1 {
+                    bit_toggle(&mut self.basis.aug[r], d0_src);
+                    *ops += 1;
+                }
+            }
+        } else {
+            // General chain-law-preserving row replacement fallback via Woodbury rank-1 updater.
+            let new_row = self.basis.d0_rows[d0_dst];
+            self.basis.d0_rows[d0_dst] = old_d0_dst;
+            if self.basis.update_row(d0_dst, new_row, ops).is_err() {
+                self.rollback_d0_d1_a(
+                    d0_dst,
+                    old_d0_dst,
+                    a,
+                    old_a_bit,
+                    d1_shear,
+                    old_d1_col_cdst,
+                    &delta_c,
+                );
+                return Err(CoupledRepairError::IndexOutOfBounds {
+                    detail: "rank-1 basis update failed".to_string(),
+                });
+            }
+        }
+
+        let verdict = self.basis.solve_or_separate_counted(a, ops);
+        Ok(RepairVerdict {
+            verdict,
+            rank: self.basis.rank(),
+            chain_law_ok: true,
+        })
+    }
+
+    fn verify_all_invariants(
+        &self,
+        a: &[u64; MAX_E_WORDS],
+        verdict: &RepairVerdict,
+    ) -> Result<(), &'static str> {
+        let mut dummy = 0u64;
+        if find_first_chain_law_violation(
+            self.n_v,
+            self.n_e,
+            self.n_f,
+            self.e_words,
+            &self.basis.d0_rows,
+            &self.d1_rows,
+            &mut dummy,
+        )
+        .is_some()
+        {
+            return Err("full D1 * D0 != 0");
+        }
+        for e in 0..self.n_e {
+            for f in 0..self.n_f {
+                if bit_get(&self.d1_cols[e], f) != bit_get(&self.d1_rows[f], e) {
+                    return Err("d1_cols != d1_rows^T");
+                }
+            }
+        }
+        if self.basis.verify_rref_invariant().is_err() {
+            return Err("RREF factor invariant failed");
+        }
+        verify_coupled_verdict_against(
+            self.n_v,
+            self.n_e,
+            self.v_words,
+            self.e_words,
+            &self.basis.d0_rows,
+            &self.d1_rows,
+            self.n_f,
+            a,
+            &verdict.verdict,
+        )
+    }
+}
+
+fn scratch_coupled_check(
+    n_v: usize,
+    n_e: usize,
+    n_f: usize,
+    e_words: usize,
+    d0_rows: &[[u64; MAX_V_WORDS]],
+    d1_rows: &[[u64; MAX_E_WORDS]],
+    a: &[u64; MAX_E_WORDS],
+) -> (Result<RepairVerdict, CoupledRepairError>, u64) {
+    let mut ops = 0u64;
+    if let Some((cell, vertex)) =
+        find_first_chain_law_violation(n_v, n_e, n_f, e_words, d0_rows, d1_rows, &mut ops)
+    {
+        return (Err(CoupledRepairError::ChainLawViolation { cell, vertex }), ops);
+    }
+    for (f, row) in d1_rows.iter().enumerate().take(n_f) {
+        if dot_parity(row, a, e_words, &mut ops) != 0 {
+            return (Err(CoupledRepairError::NonFlatCochain { cell: f }), ops);
+        }
+    }
+    let (scr_basis, rref_ops) = scratch_d0_rref(n_e, n_v, d0_rows);
+    ops += rref_ops;
+    let verdict = scr_basis.solve_or_separate_counted(a, &mut ops);
+    (
+        Ok(RepairVerdict {
+            verdict,
+            rank: scr_basis.rank(),
+            chain_law_ok: true,
+        }),
+        ops,
+    )
+}
+
+struct CoupledRowMetrics {
+    n_vertices: usize,
+    n_edges: usize,
+    n_faces: usize,
+    steps: usize,
+    flat_steps: usize,
+    obstructed_steps: usize,
+    inc_word_ops_total: u64,
+    scratch_word_ops_total: u64,
+    inc_alloc_calls: u64,
+    inc_alloc_bytes: u64,
+    chain_law_failures: usize,
+    verdict_mismatches: usize,
+    witness_failures: usize,
+    uncoupled_refused_and_rolled_back: bool,
+}
+
+impl CoupledRowMetrics {
+    fn ratio_bps(&self) -> u64 {
+        if self.scratch_word_ops_total == 0 {
+            return 10_000;
+        }
+        (self.inc_word_ops_total.saturating_mul(10_000) + self.scratch_word_ops_total / 2)
+            / self.scratch_word_ops_total
+    }
+
+    fn to_json(&self) -> J {
+        obj(vec![
+            ("n", J::Int(self.n_vertices as i64)),
+            ("n_vertices", J::Int(self.n_vertices as i64)),
+            ("n_edges", J::Int(self.n_edges as i64)),
+            ("n_faces", J::Int(self.n_faces as i64)),
+            ("steps", J::Int(self.steps as i64)),
+            ("flat_steps", J::Int(self.flat_steps as i64)),
+            ("obstructed_steps", J::Int(self.obstructed_steps as i64)),
+            ("inc_word_ops_total", J::Int(self.inc_word_ops_total as i64)),
+            ("scratch_word_ops_total", J::Int(self.scratch_word_ops_total as i64)),
+            ("ratio_bps", J::Int(self.ratio_bps() as i64)),
+            ("passes_20pct_gate", J::Bool(self.ratio_bps() < 2000)),
+            ("inc_alloc_calls", J::Int(self.inc_alloc_calls as i64)),
+            ("inc_alloc_bytes", J::Int(self.inc_alloc_bytes as i64)),
+            ("chain_law_failures", J::Int(self.chain_law_failures as i64)),
+            ("verdict_mismatches", J::Int(self.verdict_mismatches as i64)),
+            ("witness_failures", J::Int(self.witness_failures as i64)),
+            (
+                "uncoupled_refused_and_rolled_back",
+                J::Bool(self.uncoupled_refused_and_rolled_back),
+            ),
+        ])
+    }
+}
+
+fn run_coupled_d0_d1_grid(quick: bool) -> Result<Vec<CoupledRowMetrics>, RepairErr> {
+    // 2-torus sizes with N in {16, 32, 64, 128, 256, 512} vertices (`2N` edges, `N` plaquettes).
+    // Square tori `l x l` occur at N in {16, 64, 256} (`l in {4, 8, 16}`), paired with `2l x l` tori.
+    let dims: &[(usize, usize)] = &[(4, 4), (8, 4), (8, 8), (16, 8), (16, 16), (32, 16)];
+    let steps_per_regime = if quick { 3 } else { 8 };
+    let mut out = Vec::with_capacity(dims.len());
+    let mut rng = SplitMix64(0xCAFE_BABE_F201_2026);
+
+    for &(lx, ly) in dims {
+        let board = ComplexBoard::torus(lx, ly);
+        let mut ws = CoupledRepairWorkspace::setup_from_board(&board)
+            .map_err(|e| e.to_repair_err())?;
+
+        // Build initial flat coboundary `a_flat = D0 * lambda_0` (`GaugeExact`).
+        let mut lambda0 = [0u64; MAX_V_WORDS];
+        bit_toggle(&mut lambda0, 0);
+        bit_toggle(&mut lambda0, (board.n_v / 3).max(1));
+        let mut a_flat = [0u64; MAX_E_WORDS];
+        for (e, row) in ws.basis.d0_rows.iter().enumerate().take(board.n_e) {
+            let mut dummy = 0u64;
+            if dot_parity(row, &lambda0, board.v_words, &mut dummy) == 1 {
+                bit_toggle(&mut a_flat, e);
+            }
+        }
+
+        let mut inc_ops_total = 0u64;
+        let mut scratch_ops_total = 0u64;
+        let mut alloc_calls_total = 0u64;
+        let mut alloc_bytes_total = 0u64;
+        let mut chain_law_failures = 0usize;
+        let mut verdict_mismatches = 0usize;
+        let mut witness_failures = 0usize;
+        let mut flat_steps = 0usize;
+        let mut obstructed_steps = 0usize;
+
+        for step_idx in 0..(2 * steps_per_regime) {
+            // Switch from flat regime to H1-obstructed regime halfway through.
+            if step_idx == steps_per_regime {
+                // Find a non-exact H1 cycle in current complex: at boundary step_idx,
+                // start cleanly or XOR `h1_cycle_x` from `board` after resetting to a fresh complex.
+                ws = CoupledRepairWorkspace::setup_from_board(&board)
+                    .map_err(|e| e.to_repair_err())?;
+                a_flat = board.h1_cycle_x;
+                for (e, row) in ws.basis.d0_rows.iter().enumerate().take(board.n_e) {
+                    let mut dummy = 0u64;
+                    if dot_parity(row, &lambda0, board.v_words, &mut dummy) == 1 {
+                        bit_toggle(&mut a_flat, e);
+                    }
+                }
+            }
+            let expect_h1 = step_idx >= steps_per_regime;
+            let dst_edge = rng.next_usize(board.n_e);
+            let mut src_edge = rng.next_usize(board.n_e);
+            if src_edge == dst_edge {
+                src_edge = (dst_edge + 1) % board.n_e;
+            }
+
+            let mut step_ops = 0u64;
+            let (inc_res, calls, bytes) =
+                with_alloc_counter(|| ws.apply_coupled_shear(dst_edge, src_edge, &mut a_flat, &mut step_ops));
+            inc_ops_total += step_ops;
+            alloc_calls_total += calls;
+            alloc_bytes_total += bytes;
+
+            let inc_verdict = match inc_res {
+                Ok(v) => v,
+                Err(_) => {
+                    chain_law_failures += 1;
+                    continue;
+                }
+            };
+            if ws.verify_all_invariants(&a_flat, &inc_verdict).is_err() {
+                chain_law_failures += 1;
+                witness_failures += 1;
+            }
+            if expect_h1 {
+                obstructed_steps += 1;
+                if inc_verdict.verdict.sector_name() != "GLOBAL_H1_OBSTRUCTION" {
+                    verdict_mismatches += 1;
+                }
+            } else {
+                flat_steps += 1;
+                if inc_verdict.verdict.sector_name() != "GAUGE_EXACT" {
+                    verdict_mismatches += 1;
+                }
+            }
+
+            let (scr_res, scr_ops) = scratch_coupled_check(
+                ws.n_v,
+                ws.n_e,
+                ws.n_f,
+                ws.e_words,
+                &ws.basis.d0_rows,
+                &ws.d1_rows,
+                &a_flat,
+            );
+            scratch_ops_total += scr_ops;
+            match scr_res {
+                Ok(sv) => {
+                    if sv.verdict.sector_name() != inc_verdict.verdict.sector_name()
+                        || sv.rank != inc_verdict.rank
+                    {
+                        verdict_mismatches += 1;
+                    }
+                }
+                Err(_) => {
+                    chain_law_failures += 1;
+                }
+            }
+        }
+
+        // Negative control on live workspace: uncoupled D0 edit (`d1_shear = None`) must fail
+        // with `ChainLawViolation { cell, vertex }` matching full matrix product and roll back atomically.
+        let mut uncoupled_refused_and_rolled_back = true;
+        let dst_edge = 0usize;
+        let src_edge = 3usize.min(board.n_e - 1);
+        let snap_d0 = ws.basis.d0_rows.clone();
+        let snap_d1_rows = ws.d1_rows.clone();
+        let snap_d1_cols = ws.d1_cols.clone();
+        let snap_aug = ws.basis.aug.clone();
+        let snap_left = ws.basis.left.clone();
+        let snap_a = a_flat;
+
+        let mut expected_d0 = snap_d0.clone();
+        for (dst_w, &src_w) in snap_d0[src_edge].iter().enumerate().take(ws.v_words) {
+            expected_d0[dst_edge][dst_w] ^= src_w;
+        }
+        let mut dummy_ops = 0u64;
+        let expected_viol = find_first_chain_law_violation(
+            ws.n_v,
+            ws.n_e,
+            ws.n_f,
+            ws.e_words,
+            &expected_d0,
+            &snap_d1_rows,
+            &mut dummy_ops,
+        );
+        let mut check_ops = 0u64;
+        let (uncoupled_res, u_calls, u_bytes) = with_alloc_counter(|| {
+            ws.apply_checked_coupled_edit(dst_edge, src_edge, None, &mut a_flat, &mut check_ops)
+        });
+        alloc_calls_total += u_calls;
+        alloc_bytes_total += u_bytes;
+        match (uncoupled_res, expected_viol) {
+            (Err(CoupledRepairError::ChainLawViolation { cell, vertex }), Some((ec, ev)))
+                if cell == ec && vertex == ev => {}
+            _ => {
+                uncoupled_refused_and_rolled_back = false;
+            }
+        }
+        if ws.basis.d0_rows != snap_d0
+            || ws.d1_rows != snap_d1_rows
+            || ws.d1_cols != snap_d1_cols
+            || ws.basis.aug != snap_aug
+            || ws.basis.left != snap_left
+            || a_flat != snap_a
+        {
+            uncoupled_refused_and_rolled_back = false;
+        }
+
+        // Also test mismatched coupled edit (swapped `(dst_edge, src_edge)` instead of `(src_edge, dst_edge)`).
+        let (mismatch_res, m_calls, m_bytes) = with_alloc_counter(|| {
+            ws.apply_checked_coupled_edit(
+                dst_edge,
+                src_edge,
+                Some((dst_edge, src_edge)),
+                &mut a_flat,
+                &mut check_ops,
+            )
+        });
+        alloc_calls_total += m_calls;
+        alloc_bytes_total += m_bytes;
+        if !matches!(mismatch_res, Err(CoupledRepairError::ChainLawViolation { .. })) {
+            uncoupled_refused_and_rolled_back = false;
+        }
+        if ws.basis.d0_rows != snap_d0
+            || ws.d1_rows != snap_d1_rows
+            || ws.d1_cols != snap_d1_cols
+            || ws.basis.aug != snap_aug
+            || ws.basis.left != snap_left
+            || a_flat != snap_a
+        {
+            uncoupled_refused_and_rolled_back = false;
+        }
+
+        out.push(CoupledRowMetrics {
+            n_vertices: board.n_v,
+            n_edges: board.n_e,
+            n_faces: board.n_f,
+            steps: flat_steps + obstructed_steps,
+            flat_steps,
+            obstructed_steps,
+            inc_word_ops_total: inc_ops_total,
+            scratch_word_ops_total: scratch_ops_total,
+            inc_alloc_calls: alloc_calls_total,
+            inc_alloc_bytes: alloc_bytes_total,
+            chain_law_failures,
+            verdict_mismatches,
+            witness_failures,
+            uncoupled_refused_and_rolled_back,
+        });
+    }
+
+    Ok(out)
+}
+
 // ------------------------------------------------------------------ full report builder
 
 struct BenchmarkReport {
@@ -1936,8 +2703,12 @@ struct BenchmarkReport {
     crossover_steady_n: Option<usize>,
     crossover_amortized_n: Option<usize>,
     woodbury_crossover_n: Option<usize>,
+    coupled_crossover_n: Option<usize>,
+    coupled_zero_alloc: bool,
+    coupled_controls_ok: bool,
     rows: Vec<RowMetrics>,
     woodbury_d0_updates: Vec<WoodburyRowMetrics>,
+    coupled_d0_d1_runs: Vec<CoupledRowMetrics>,
     controls: Vec<ControlResult>,
     ok: bool,
 }
@@ -2001,10 +2772,38 @@ fn run_benchmark(quick: bool) -> Result<BenchmarkReport, RepairErr> {
         .find(|w| w.ratio_bps() < 2000)
         .map(|w| w.n_edges);
 
+    let coupled_d0_d1_runs = run_coupled_d0_d1_grid(quick)?;
+    let coupled_zero_alloc = coupled_d0_d1_runs
+        .iter()
+        .all(|c| c.inc_alloc_calls == 0 && c.inc_alloc_bytes == 0);
+    let coupled_exact = coupled_d0_d1_runs.iter().all(|c| {
+        c.chain_law_failures == 0
+            && c.verdict_mismatches == 0
+            && c.witness_failures == 0
+            && c.flat_steps > 0
+            && c.obstructed_steps > 0
+    });
+    let coupled_controls_ok = coupled_d0_d1_runs
+        .iter()
+        .all(|c| c.uncoupled_refused_and_rolled_back);
+    let coupled_crossover_n = coupled_d0_d1_runs
+        .iter()
+        .find(|c| c.ratio_bps() < 2000)
+        .map(|c| c.n_vertices);
+    let coupled_gate_128_plus = coupled_d0_d1_runs
+        .iter()
+        .filter(|c| c.n_vertices >= 128)
+        .all(|c| c.ratio_bps() < 2000);
+
     let ok = zero_alloc
         && woodbury_zero_alloc
         && woodbury_exact
         && woodbury_crossover_n.is_some()
+        && coupled_zero_alloc
+        && coupled_exact
+        && coupled_controls_ok
+        && coupled_crossover_n.is_some()
+        && coupled_gate_128_plus
         && zero_mismatches
         && all_controls_ok
         && both_sectors_at_each_n
@@ -2012,12 +2811,16 @@ fn run_benchmark(quick: bool) -> Result<BenchmarkReport, RepairErr> {
 
     Ok(BenchmarkReport {
         total_trials,
-        zero_heap_allocations_verified: zero_alloc && woodbury_zero_alloc,
+        zero_heap_allocations_verified: zero_alloc && woodbury_zero_alloc && coupled_zero_alloc,
         crossover_steady_n,
         crossover_amortized_n,
         woodbury_crossover_n,
+        coupled_crossover_n,
+        coupled_zero_alloc,
+        coupled_controls_ok,
         rows,
         woodbury_d0_updates,
+        coupled_d0_d1_runs,
         controls,
         ok,
     })
@@ -2052,6 +2855,15 @@ impl BenchmarkReport {
                     None => J::Null,
                 },
             ),
+            (
+                "coupled_crossover_n",
+                match self.coupled_crossover_n {
+                    Some(n) => J::Int(n as i64),
+                    None => J::Null,
+                },
+            ),
+            ("coupled_zero_alloc", J::Bool(self.coupled_zero_alloc)),
+            ("coupled_controls_ok", J::Bool(self.coupled_controls_ok)),
             ("grid_rows", J::Arr(self.rows.iter().map(RowMetrics::to_json).collect())),
             (
                 "woodbury_d0_updates",
@@ -2059,6 +2871,15 @@ impl BenchmarkReport {
                     self.woodbury_d0_updates
                         .iter()
                         .map(WoodburyRowMetrics::to_json)
+                        .collect(),
+                ),
+            ),
+            (
+                "coupled_d0_d1_runs",
+                J::Arr(
+                    self.coupled_d0_d1_runs
+                        .iter()
+                        .map(CoupledRowMetrics::to_json)
                         .collect(),
                 ),
             ),
@@ -2125,16 +2946,31 @@ fn main() {
                         w.inc_alloc_calls
                     );
                 }
+                for c in &report.coupled_d0_d1_runs {
+                    println!(
+                        "coupled N={:4} E={:4} F={:4} steps={:2} inc_ops={:7} scratch_ops={:9} ratio_bps={:5} allocs={} rollback_ok={}",
+                        c.n_vertices,
+                        c.n_edges,
+                        c.n_faces,
+                        c.steps,
+                        c.inc_word_ops_total,
+                        c.scratch_word_ops_total,
+                        c.ratio_bps(),
+                        c.inc_alloc_calls,
+                        c.uncoupled_refused_and_rolled_back
+                    );
+                }
                 for c in &report.controls {
                     println!("{} {} ({})", if c.ok { "ok  " } else { "FAIL" }, c.name, c.detail);
                 }
                 println!(
-                    "summary: trials={} zero_alloc={} crossover_steady_n={:?} crossover_amortized_n={:?} woodbury_crossover_n={:?} FINITE_COMPUTATION: {}",
+                    "summary: trials={} zero_alloc={} crossover_steady_n={:?} crossover_amortized_n={:?} woodbury_crossover_n={:?} coupled_crossover_n={:?} FINITE_COMPUTATION: {}",
                     report.total_trials,
                     report.zero_heap_allocations_verified,
                     report.crossover_steady_n,
                     report.crossover_amortized_n,
                     report.woodbury_crossover_n,
+                    report.coupled_crossover_n,
                     if report.ok { "PASS" } else { "FAIL" }
                 );
             }
@@ -2345,5 +3181,135 @@ mod tests {
         assert_eq!(scr_a2, a);
         assert_eq!(inc_v2.sector_name(), scr_v2.sector_name());
         assert!(verify_flat_verdict(&board, &a, &inc_v2).is_ok());
+    }
+
+    #[test]
+    fn test_coupled_diamond_shears_and_atomic_rollback() {
+        // Mirror Lean Part 6 `diamondD0 : 5x4` (`e0=(0,1), e1=(1,2), e2=(0,2), e3=(0,3), e4=(2,3)`)
+        // and `diamondD1 : 2x5` (`t0=(0,1,2), t1=(2,3,4)`).
+        let mut d0 = vec![[0u64; MAX_V_WORDS]; 5];
+        d0[0][0] = 0b0011;
+        d0[1][0] = 0b0110;
+        d0[2][0] = 0b0101;
+        d0[3][0] = 0b1001;
+        d0[4][0] = 0b1100;
+
+        let mut d1 = vec![[0u64; MAX_E_WORDS]; 2];
+        d1[0][0] = 0b00111;
+        d1[1][0] = 0b11100;
+
+        let mut ws = CoupledRepairWorkspace::setup_from_mats(4, 5, 2, &d0, &d1)
+            .expect("diamond chain law holds initially");
+        // Flat coboundary `a = D0 * [1, 0, 1, 0]` (`= [1, 1, 0, 1, 1]`).
+        let mut a = [0u64; MAX_E_WORDS];
+        a[0] = 0b11011;
+
+        let snap_d0 = ws.basis.d0_rows.clone();
+        let snap_d1_rows = ws.d1_rows.clone();
+        let snap_d1_cols = ws.d1_cols.clone();
+        let snap_aug = ws.basis.aug.clone();
+        let snap_a = a;
+
+        // 1. Uncoupled `rowAdd(D0, 0, 3)` without `colAdd(D1, 3, 0)` must break at `(cell: 0, vertex: 0)` and roll back.
+        let mut ops = 0u64;
+        let err = ws
+            .apply_checked_coupled_edit(0, 3, None, &mut a, &mut ops)
+            .unwrap_err();
+        assert_eq!(err, CoupledRepairError::ChainLawViolation { cell: 0, vertex: 0 });
+        assert_eq!(ws.basis.d0_rows, snap_d0);
+        assert_eq!(ws.d1_rows, snap_d1_rows);
+        assert_eq!(ws.d1_cols, snap_d1_cols);
+        assert_eq!(ws.basis.aug, snap_aug);
+        assert_eq!(a, snap_a);
+
+        // 2. Coupled shear `rowAdd(D0, 0, 3)` + `colAdd(D1, 3, 0)` + `vecAddBit(a, 0, 3)` preserves ChainLaw and GaugeExact verdict.
+        let res = ws
+            .apply_coupled_shear(0, 3, &mut a, &mut ops)
+            .expect("coupled shear preserves ChainLaw");
+        assert!(res.chain_law_ok);
+        assert_eq!(res.verdict.sector_name(), "GAUGE_EXACT");
+        ws.verify_all_invariants(&a, &res)
+            .expect("full ChainLaw + RREF + witness invariants");
+
+        // 3. Coupled shear sequence across torus in both flat and H1 regimes.
+        let torus = ComplexBoard::torus(4, 4);
+        let mut tws = CoupledRepairWorkspace::setup_from_board(&torus).expect("torus setup");
+        let mut h1_a = torus.h1_cycle_x;
+        let v1 = tws
+            .apply_coupled_shear(2, 7, &mut h1_a, &mut ops)
+            .expect("torus shear 1");
+        assert_eq!(v1.verdict.sector_name(), "GLOBAL_H1_OBSTRUCTION");
+        tws.verify_all_invariants(&h1_a, &v1)
+            .expect("torus invariants after shear 1");
+
+        let v2 = tws
+            .apply_coupled_shear(7, 2, &mut h1_a, &mut ops)
+            .expect("torus shear 2");
+        assert_eq!(v2.verdict.sector_name(), "GLOBAL_H1_OBSTRUCTION");
+        tws.verify_all_invariants(&h1_a, &v2)
+            .expect("torus invariants after shear 2");
+    }
+
+    #[test]
+    fn test_coupled_non_flat_refusal_and_atomic_rollback() {
+        // 1. Chain-law-preserving edit (`D1' * D0' == 0`) that breaks cochain flatness (`D1' * A' != 0`)
+        // must return `Err(NonFlatCochain { cell: 0 })` and atomically roll back D0, D1, basis, and A.
+        let mut d0 = vec![[0u64; MAX_V_WORDS]; 4];
+        for row in &mut d0 {
+            row[0] = 0b1;
+        }
+        let mut d1 = vec![[0u64; MAX_E_WORDS]; 1];
+        d1[0][0] = 0b1111;
+
+        let mut ws = CoupledRepairWorkspace::setup_from_mats(1, 4, 1, &d0, &d1)
+            .expect("initial chain law holds");
+        let mut a = [0u64; MAX_E_WORDS];
+        a[0] = 0b0011; // Flat under D1 = [1,1,1,1] (`1^1 = 0`)
+
+        let snap_d0 = ws.basis.d0_rows.clone();
+        let snap_d1_rows = ws.d1_rows.clone();
+        let snap_d1_cols = ws.d1_cols.clone();
+        let snap_aug = ws.basis.aug.clone();
+        let snap_left = ws.basis.left.clone();
+        let snap_rpc = ws.basis.row_pivot_col.clone();
+        let snap_cpr = ws.basis.col_pivot_row.clone();
+        let snap_rank = ws.basis.rank();
+        let snap_a = a;
+
+        let mut ops = 0u64;
+        // `rowAdd(D0, 0, 1)` zeroes `D0'[0]` while `colAdd(D1, 2, 3)` zeroes `D1'[0, 2]`;
+        // `D1' * D0' == 0` holds, while `D1' * A' = [1,1,0,1] . [0,1,0,0] = [1] != 0`.
+        let err = ws
+            .apply_checked_coupled_edit(0, 1, Some((2, 3)), &mut a, &mut ops)
+            .unwrap_err();
+        assert_eq!(err, CoupledRepairError::NonFlatCochain { cell: 0 });
+        assert_eq!(ws.basis.d0_rows, snap_d0);
+        assert_eq!(ws.d1_rows, snap_d1_rows);
+        assert_eq!(ws.d1_cols, snap_d1_cols);
+        assert_eq!(ws.basis.aug, snap_aug);
+        assert_eq!(ws.basis.left, snap_left);
+        assert_eq!(ws.basis.row_pivot_col, snap_rpc);
+        assert_eq!(ws.basis.col_pivot_row, snap_cpr);
+        assert_eq!(ws.basis.rank(), snap_rank);
+        assert_eq!(a, snap_a);
+
+        // 2. Pre-existing non-flat `A` passed to `apply_coupled_shear` must also be refused with atomic rollback,
+        // matching `scratch_coupled_check`.
+        let mut non_flat_a = [0u64; MAX_E_WORDS];
+        non_flat_a[0] = 0b0001; // `D1 * A = [1] != 0`
+        let snap_nf_a = non_flat_a;
+        let err2 = ws
+            .apply_coupled_shear(0, 1, &mut non_flat_a, &mut ops)
+            .unwrap_err();
+        assert_eq!(err2, CoupledRepairError::NonFlatCochain { cell: 0 });
+        assert_eq!(ws.basis.d0_rows, snap_d0);
+        assert_eq!(ws.d1_rows, snap_d1_rows);
+        assert_eq!(ws.d1_cols, snap_d1_cols);
+        assert_eq!(ws.basis.aug, snap_aug);
+        assert_eq!(ws.basis.left, snap_left);
+        assert_eq!(ws.basis.row_pivot_col, snap_rpc);
+        assert_eq!(ws.basis.col_pivot_row, snap_cpr);
+        assert_eq!(ws.basis.rank(), snap_rank);
+        assert_eq!(non_flat_a, snap_nf_a);
     }
 }
