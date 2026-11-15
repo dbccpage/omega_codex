@@ -4135,6 +4135,16 @@
         "propext",
         "Quot.sound"
       ]
+    },
+    {
+      "module": "dag.derivations.09_information.f2_minimum_polynomial.MinimumPolynomial",
+      "source": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+      "receipt": "dag/derivations/09_information/f2_minimum_polynomial/lean.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -41640,6 +41650,42 @@
           "dag/derivations/09_information/lggr_i_p3_reference_engine/author_review.json"
         ]
       }
+    },
+    {
+      "id": "DER-9133",
+      "code": "LGGR-F2-MINIMUM-POLYNOMIAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F2: local minima and Horner derivatives",
+      "statement": "For a supplied decidably linearly ordered field, a differentiable function has derivative zero at a local minimum. On the closed unit interval this holds for the subtype derivative at a strict interior minimum; the rational identity at zero has derivative one and is a relative minimum. Every finite coefficient list has the stated recursive Horner derivative. The four Lean statements use propext and Quot.sound. The independent Rust power sum and Lean Horner oracle agree on 2169 ordered exact rational observations, with thirteen corrupted tables rejected. Two altered theorem statements fail to compile. This recovers the unique content of PR #167 without a second scalar calculus. The real host and native-derivative bridge remain open.",
+      "research_map_refs": [
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+        "lean_module": "dag.derivations.09_information.f2_minimum_polynomial.MinimumPolynomial",
+        "receipt_json": "dag/derivations/09_information/f2_minimum_polynomial/lean.json",
+        "lean_theorems": [
+          "F2MinimumPolynomial.local_min_deriv_zero",
+          "F2MinimumPolynomial.interior_min_deriv_zero",
+          "F2MinimumPolynomial.polynomial_derivative",
+          "F2MinimumPolynomial.boundary_minimum_nonstationary"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_f2_minimum_polynomial.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/ordered_field_calculus.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/f2_minimum_polynomial/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -53132,6 +53178,24 @@
       "to": "DER-9131",
       "kind": "derives",
       "note": "Reuses binary expert aggregation proof and runtime, preserving input contracts and hard/vote distinctions."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9133",
+      "kind": "requires_admission",
+      "note": "Supplied decidably ordered field and Lean core host."
+    },
+    {
+      "from": "DER-9125",
+      "to": "DER-9133",
+      "kind": "derives",
+      "note": "Transport maximum stationarity through negation and use the existing sum and product derivative rules."
+    },
+    {
+      "from": "DER-9127",
+      "to": "DER-9133",
+      "kind": "derives",
+      "note": "Reuse the subtype derivative and its transport to a total extension at strict interior points."
     }
   ],
   "admissions_catalog": {
@@ -53232,7 +53296,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 507,
+      "count": 508,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -53245,9 +53309,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 507 derived results (checked by 10181 constructive Lean 4.33.0 theorems across 379 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 508 derived results (checked by 10185 constructive Lean 4.33.0 theorems across 380 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 600-node derivation DAG is explicitly typed as DERIVED (507), OWED (83), or IMAGINED (10), all 10181 theorems across 379 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 601-node derivation DAG is explicitly typed as DERIVED (508), OWED (83), or IMAGINED (10), all 10185 theorems across 380 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

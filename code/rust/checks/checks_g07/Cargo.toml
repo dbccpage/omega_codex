@@ -252,3 +252,8 @@ required-features = ["grp_c"]
 name = "test_bench_behavioral_quotient"
 path = "tests/test_bench_behavioral_quotient.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_f2_minimum_polynomial"
+path = "tests/test_f2_minimum_polynomial.rs"
+required-features = ["grp_d"]

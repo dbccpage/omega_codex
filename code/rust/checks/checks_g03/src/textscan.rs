@@ -180,8 +180,19 @@ pub fn lean_imported_names(text: &str) -> Vec<String> {
     for tail in lean_import_tails(text) {
         let code = tail.split("--").next().unwrap_or("");
         for name in code.split_whitespace() {
-            if is_ident(name) {
-                out.push(name.to_string());
+            // Lean quotes path components that begin with a digit.
+            let normalized = name
+                .split('.')
+                .map(|part| {
+                    part.strip_prefix('«')
+                        .and_then(|value| value.strip_suffix('»'))
+                        .filter(|value| !value.is_empty() && value.chars().all(is_word))
+                        .unwrap_or(part)
+                })
+                .collect::<Vec<_>>()
+                .join(".");
+            if is_ident(&normalized) {
+                out.push(normalized);
             }
         }
     }

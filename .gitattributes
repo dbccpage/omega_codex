@@ -191,3 +191,6 @@ dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.jso
 /dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json -text
 /dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json -text
 /dag/derivations/09_information/lggr_i_p3_reference_engine/P3Oracle.lean -text
+
+# Preserve the F2 minimum and polynomial proof and comparison bytes.
+/dag/derivations/09_information/f2_minimum_polynomial/** -text whitespace=cr-at-eol
