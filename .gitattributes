@@ -36,8 +36,8 @@ dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespac
 
 
 # Keep M1 evidence inputs byte-exact.
-/dag/derivations/06_wdp/clock_comparison/README.md -text
-/dag/derivations/06_wdp/clock_comparison/rust_verification.json -text
+/dag/derivations/06_wdp/clock_comparison/README.md text eol=lf
+/dag/derivations/06_wdp/clock_comparison/rust_verification.json text eol=lf
 /dag/derivations/09_information/incidence_identity.md -text
 /dag/derivations/09_information/rational_lorentz_boost.md -text
 dag/derivation_dag.json -text
