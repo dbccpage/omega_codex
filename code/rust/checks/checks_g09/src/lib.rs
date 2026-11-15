@@ -20,3 +20,5 @@ pub mod register_m5;
 pub mod textscan;
 
 pub mod activation_density;
+
+pub mod product_of_experts;

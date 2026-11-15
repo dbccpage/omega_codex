@@ -1,0 +1,138 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ProductOfExperts.lean",
+  "source_sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 32,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "product_nonnegative": [
+      "propext"
+    ],
+    "product_zero_iff": [
+      "propext"
+    ],
+    "product_positive_iff": [
+      "propext"
+    ],
+    "total_nonnegative": [
+      "propext"
+    ],
+    "member_le_total": [
+      "propext"
+    ],
+    "total_positive_iff": [
+      "propext"
+    ],
+    "masses_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "denominator_positive_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "denominator_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_div": [
+      "propext"
+    ],
+    "normalized_total": [
+      "propext"
+    ],
+    "normalized_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalized_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalized_hard_veto": [
+      "propext"
+    ],
+    "normalize_none_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gibbs_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gibbs_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_scaled": [
+      "propext"
+    ],
+    "cancel_right_nonzero": [],
+    "scaled_ratio": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalize_success": [],
+    "gibbs_common_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gibbs_normalized_energy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source_fixture_normalized": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source_veto_normalized": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disjoint_support_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_candidates_refused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mathematical_empty_expert_convention": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negative_scores_need_admission": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_energy_fixture": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

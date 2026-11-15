@@ -1,0 +1,84 @@
+{
+  "schema": "omega_codex.lggr_f4_product_experts_custody/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "e2f41295a95f1c3bc4f3a75fc7f9c722a52cdb3c",
+  "omega_remote_main_inspected": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "source_claim": "LGGR-PI-F4",
+  "inputs": [
+    {
+      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
+      "sha256": "3a4dcb8ec19d5cb2d783647280835ed1f2faef93711cdb035ae1ca1a0b67dbff"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/PoeOracle.lean",
+      "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/comparison.tsv",
+      "sha256": "9057f15e580924611c027e4369c49c849b70b38a3e745c4dbe6e9c015209b598"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9128/evidence/lean.json",
+      "sha256": "e431ad6e005d3b62cd0ac882a7d3dfdf58098cd07d7bb0524d1ec248adfe1a9b"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
+    }
+  ],
+  "source_reuse": "The published F4 claim is a computed fixture with no archived Lean proof. Existing constructive ordered-field lemmas and the rational host are reused; the new finite and conditional Gibbs proofs are in ProductOfExperts. Published sources remain byte unchanged.",
+  "numerical_source_scope": "Port of normalized_product_of_experts, including validation, hard zero and log-domain scaling. Source test cases are recreated in Rust; original Python runtime has not been replayed for this F4 slice.",
+  "candidate_semantics": "Finite lists preserve occurrence multiplicity; a finite set is a nonrepeating instance. Empty expert lists have mathematical product one; the source API rejects them.",
+  "remaining": [
+    "Construct the real exponential host and instantiate GibbsWeight as exp(-J); OWE-205.",
+    "All-input floating-point error or support-preservation theorem is not supplied; tiny positive tails can underflow zero.",
+    "This normalized distribution port does not port the separate hard-conjunction product_of_experts_pass helper."
+  ],
+  "constructed_real_exponential": false,
+  "complete_f4_import": false,
+  "lggr_deletion_eligible": false
+}
