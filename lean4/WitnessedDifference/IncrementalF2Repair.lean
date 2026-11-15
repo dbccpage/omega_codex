@@ -587,6 +587,253 @@ theorem uncoupled_diamond_breaks_chainLaw :
 theorem coupled_diamond_preserves_chainLaw :
     ChainLaw (colAdd diamondD1 3 0) (rowAdd diamondD0 0 3) := by decide
 
+/-! ### Part 7: Multi-Step Coupled `(D0, D1, a)` Trace Induction and Non-Commuting Shears -/
+
+private theorem and_assoc_f (a b c : Bool) : ((a && b) && c) = (a && (b && c)) := by
+  cases a <;> cases b <;> cases c <;> rfl
+
+private theorem and_false_f (a : Bool) : (a && false) = false := by
+  cases a <;> rfl
+
+private theorem false_and_f (a : Bool) : (false && a) = false := by
+  cases a <;> rfl
+
+private theorem fin_bne_ne {n : Nat} {a b : Fin n} (h : (a != b) = true) : a ≠ b := by
+  intro heq
+  subst heq
+  simp at h
+
+def vaddVec {n : Nat} (u v : F2Vec n) : F2Vec n :=
+  fun i => xor (u i) (v i)
+
+theorem vaddVec_zeroVec_left {n : Nat} (v : F2Vec n) : vaddVec zeroVec v = v := by
+  funext i
+  exact false_xor_l (v i)
+
+theorem matVec_zeroVec {R C : Nat} (M : F2Mat R C) : matVec M zeroVec = zeroVec := by
+  funext r
+  dsimp only [matVec, zeroVec]
+  have hpoint : (fun c : Fin C => M r c && false) = fun _ => false := by
+    funext c
+    exact and_false_f (M r c)
+  rw [hpoint, xorFin_zero C]
+
+theorem matVec_zeroMat {R C : Nat} (x : F2Vec C) : matVec (zeroMat : F2Mat R C) x = zeroVec := by
+  funext r
+  dsimp only [matVec, zeroMat, zeroVec]
+  have hpoint : (fun c : Fin C => false && x c) = fun _ => false := by
+    funext c
+    exact false_and_f (x c)
+  rw [hpoint, xorFin_zero C]
+
+theorem matVec_vaddVec {R C : Nat} (M : F2Mat R C) (u v : F2Vec C) :
+    matVec M (vaddVec u v) = vaddVec (matVec M u) (matVec M v) := by
+  funext r
+  dsimp only [matVec, vaddVec]
+  have hpoint :
+      (fun c : Fin C => M r c && xor (u c) (v c)) =
+      fun c : Fin C => xor (M r c && u c) (M r c && v c) := by
+    funext c
+    exact and_xor_right_f (M r c) (u c) (v c)
+  rw [hpoint, xorFin_add]
+
+private theorem bool_and_xorFin {n : Nat} (p : Bool) (f : Fin n → Bool) :
+    (p && xorFin f) = xorFin (fun i => p && f i) := by
+  induction n with
+  | zero => exact and_false_f p
+  | succ _ ih =>
+    simp only [xorFin]
+    rw [and_xor_right_f, ih]
+
+private theorem xorFin_and_bool {n : Nat} (f : Fin n → Bool) (q : Bool) :
+    (xorFin f && q) = xorFin (fun i => f i && q) := by
+  induction n with
+  | zero => exact false_and_f q
+  | succ _ ih =>
+    simp only [xorFin]
+    rw [and_xor_left_f, ih]
+
+private theorem xorFin_comm_double {m n : Nat} (f : Fin m → Fin n → Bool) :
+    xorFin (fun i => xorFin (fun j => f i j)) = xorFin (fun j => xorFin (fun i => f i j)) := by
+  induction m with
+  | zero =>
+    change false = xorFin (fun _ : Fin n => false)
+    exact (xorFin_zero n).symm
+  | succ _ ih =>
+    simp only [xorFin]
+    rw [ih (fun i j => f i.succ j), ← xorFin_add]
+
+theorem matVec_matMul {A B C : Nat} (M : F2Mat A B) (N : F2Mat B C) (x : F2Vec C) :
+    matVec M (matVec N x) = matVec (matMul M N) x := by
+  funext a
+  dsimp only [matVec, matMul]
+  have hlhs :
+      (fun b : Fin B => M a b && xorFin (fun c => N b c && x c)) =
+      fun b : Fin B => xorFin (fun c => M a b && (N b c && x c)) := by
+    funext b
+    exact bool_and_xorFin (M a b) (fun c => N b c && x c)
+  have hrhs :
+      (fun c : Fin C => xorFin (fun b => M a b && N b c) && x c) =
+      fun c : Fin C => xorFin (fun b => M a b && (N b c && x c)) := by
+    funext c
+    rw [xorFin_and_bool]
+    congr 1
+    funext b
+    exact and_assoc_f (M a b) (N b c) (x c)
+  rw [hlhs, hrhs, xorFin_comm_double]
+
+def isZeroVec : {n : Nat} → F2Vec n → Bool
+  | 0, _ => true
+  | _ + 1, v => !(v 0) && isZeroVec (fun i => v i.succ)
+
+theorem isZeroVec_eq_true_iff {n : Nat} (v : F2Vec n) :
+    isZeroVec v = true ↔ v = zeroVec := by
+  induction n with
+  | zero =>
+    constructor
+    · intro _; funext i; exact Fin.elim0 i
+    · intro _; rfl
+  | succ k ih =>
+    constructor
+    · intro h
+      simp only [isZeroVec, Bool.and_eq_true, Bool.not_eq_true'] at h
+      funext i
+      cases i using Fin.cases with
+      | zero => exact h.1
+      | succ j => exact congrFun ((ih (fun t => v t.succ)).mp h.2) j
+    · intro h
+      simp only [isZeroVec, Bool.and_eq_true, Bool.not_eq_true']
+      exact ⟨congrFun h 0, (ih (fun t => v t.succ)).mpr (funext fun j => congrFun h j.succ)⟩
+
+theorem coupled_mul_shear {nC nE nV : Nat}
+    (D1 : F2Mat nC nE) (D0 : F2Mat nE nV) (dst src : Fin nE) (hne : dst ≠ src) :
+    matMul (colAdd D1 src dst) (rowAdd D0 dst src) = matMul D1 D0 := by
+  funext c v
+  dsimp only [matMul, colAdd, rowAdd]
+  exact coupled_entry_decomp (fun e => D1 c e) (fun e => D0 e v) dst src hne
+
+theorem coupled_matVec_shear {nC nE : Nat}
+    (D1 : F2Mat nC nE) (a : F2Vec nE) (dst src : Fin nE) (hne : dst ≠ src) :
+    matVec (colAdd D1 src dst) (vecAddBit a dst src) = matVec D1 a := by
+  funext c
+  dsimp only [matVec, colAdd, vecAddBit]
+  exact coupled_entry_decomp (fun e => D1 c e) a dst src hne
+
+structure CoupledState (nC nE nV : Nat) where
+  D1 : F2Mat nC nE
+  D0 : F2Mat nE nV
+  a : F2Vec nE
+
+def ValidCoupledState {nC nE nV : Nat} (st : CoupledState nC nE nV) : Prop :=
+  ChainLaw st.D1 st.D0 ∧ matVec st.D1 st.a = zeroVec
+
+inductive CoupledEdit (nC nE nV : Nat) where
+  | shear (dst src : Fin nE)
+  | gaugeShift (x : F2Vec nV)
+  | checkedCochainDelta (delta : F2Vec nE)
+
+def stepCoupledEdit {nC nE nV : Nat}
+    (st : CoupledState nC nE nV) (ed : CoupledEdit nC nE nV) :
+    CoupledState nC nE nV :=
+  match ed with
+  | .shear dst src =>
+      if dst != src then
+        { D1 := colAdd st.D1 src dst
+        , D0 := rowAdd st.D0 dst src
+        , a := vecAddBit st.a dst src }
+      else st
+  | .gaugeShift x =>
+      { st with a := vaddVec st.a (matVec st.D0 x) }
+  | .checkedCochainDelta delta =>
+      if isZeroVec (matVec st.D1 delta) then
+        { st with a := vaddVec st.a delta }
+      else st
+
+def runCoupledTrace {nC nE nV : Nat}
+    (st : CoupledState nC nE nV) (trace : List (CoupledEdit nC nE nV)) :
+    CoupledState nC nE nV :=
+  trace.foldl stepCoupledEdit st
+
+theorem shear_preserves_valid {nC nE nV : Nat}
+    (st : CoupledState nC nE nV) (hval : ValidCoupledState st)
+    (dst src : Fin nE) (hne : dst ≠ src) :
+    ValidCoupledState
+      { D1 := colAdd st.D1 src dst
+      , D0 := rowAdd st.D0 dst src
+      , a := vecAddBit st.a dst src } := by
+  refine ⟨?_, ?_⟩
+  · show ChainLaw (colAdd st.D1 src dst) (rowAdd st.D0 dst src)
+    rw [ChainLaw, coupled_mul_shear st.D1 st.D0 dst src hne]
+    exact hval.1
+  · show matVec (colAdd st.D1 src dst) (vecAddBit st.a dst src) = zeroVec
+    rw [coupled_matVec_shear st.D1 st.a dst src hne]
+    exact hval.2
+
+theorem gaugeShift_preserves_valid {nC nE nV : Nat}
+    (st : CoupledState nC nE nV) (hval : ValidCoupledState st) (x : F2Vec nV) :
+    ValidCoupledState (stepCoupledEdit st (.gaugeShift x)) := by
+  refine ⟨hval.1, ?_⟩
+  dsimp only [stepCoupledEdit]
+  rw [matVec_vaddVec, hval.2, matVec_matMul, hval.1, matVec_zeroMat, vaddVec_zeroVec_left]
+
+theorem checkedCochainDelta_preserves_valid {nC nE nV : Nat}
+    (st : CoupledState nC nE nV) (hval : ValidCoupledState st) (delta : F2Vec nE) :
+    ValidCoupledState (stepCoupledEdit st (.checkedCochainDelta delta)) := by
+  dsimp only [stepCoupledEdit]
+  by_cases hzero : isZeroVec (matVec st.D1 delta) = true
+  · rw [if_pos hzero]
+    refine ⟨hval.1, ?_⟩
+    have hker : matVec st.D1 delta = zeroVec := (isZeroVec_eq_true_iff _).mp hzero
+    rw [matVec_vaddVec, hval.2, hker, vaddVec_zeroVec_left]
+  · rw [if_neg hzero]
+    exact hval
+
+theorem stepCoupledEdit_preserves_valid {nC nE nV : Nat}
+    (st : CoupledState nC nE nV) (hval : ValidCoupledState st) (ed : CoupledEdit nC nE nV) :
+    ValidCoupledState (stepCoupledEdit st ed) := by
+  cases ed with
+  | shear dst src =>
+    dsimp only [stepCoupledEdit]
+    by_cases hne : (dst != src) = true
+    · rw [if_pos hne]
+      exact shear_preserves_valid st hval dst src (fin_bne_ne hne)
+    · rw [if_neg hne]
+      exact hval
+  | gaugeShift x => exact gaugeShift_preserves_valid st hval x
+  | checkedCochainDelta delta => exact checkedCochainDelta_preserves_valid st hval delta
+
+theorem runCoupledTrace_preserves_valid {nC nE nV : Nat}
+    (trace : List (CoupledEdit nC nE nV)) :
+    ∀ st : CoupledState nC nE nV, ValidCoupledState st →
+      ValidCoupledState (runCoupledTrace st trace) := by
+  induction trace with
+  | nil =>
+    intro st hval
+    exact hval
+  | cons ed rest ih =>
+    intro st hval
+    exact ih (stepCoupledEdit st ed) (stepCoupledEdit_preserves_valid st hval ed)
+
+def diamondInitState : CoupledState 2 5 4 :=
+  { D1 := diamondD1, D0 := diamondD0, a := zeroVec }
+
+theorem diamondInitState_valid : ValidCoupledState diamondInitState :=
+  ⟨diamond_chainLaw, matVec_zeroVec diamondD1⟩
+
+theorem diamond_shears_noncommuting :
+    let s1 : CoupledEdit 2 5 4 := .shear 0 3
+    let s2 : CoupledEdit 2 5 4 := .shear 3 2
+    ValidCoupledState (runCoupledTrace diamondInitState [s1, s2]) ∧
+      ValidCoupledState (runCoupledTrace diamondInitState [s2, s1]) ∧
+      (runCoupledTrace diamondInitState [s1, s2]).D0 ≠
+        (runCoupledTrace diamondInitState [s2, s1]).D0 := by
+  refine ⟨?_, ?_, ?_⟩
+  · exact runCoupledTrace_preserves_valid [.shear 0 3, .shear 3 2]
+      diamondInitState diamondInitState_valid
+  · exact runCoupledTrace_preserves_valid [.shear 3 2, .shear 0 3]
+      diamondInitState diamondInitState_valid
+  · decide
+
 end WitnessedDifference.IncrementalF2Repair.CoupledChain
 
 #print axioms WitnessedDifference.IncrementalF2Repair.tri_toggle_breaks_static_cocycle
@@ -600,3 +847,12 @@ end WitnessedDifference.IncrementalF2Repair.CoupledChain
 #print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.diamond_chainLaw
 #print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.uncoupled_diamond_breaks_chainLaw
 #print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.coupled_diamond_preserves_chainLaw
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.matVec_vaddVec
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.matVec_matMul
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.isZeroVec_eq_true_iff
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.shear_preserves_valid
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.gaugeShift_preserves_valid
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.checkedCochainDelta_preserves_valid
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.stepCoupledEdit_preserves_valid
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.runCoupledTrace_preserves_valid
+#print axioms WitnessedDifference.IncrementalF2Repair.CoupledChain.diamond_shears_noncommuting

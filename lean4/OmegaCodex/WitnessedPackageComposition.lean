@@ -2,6 +2,9 @@ import OmegaCodex.Presentation
 import Computation.ReachCertificate
 import ProjectionObstruction.DualWitness.GeneralCertificate
 import Computation.CircuitCounting
+import WitnessedDifference.BehavioralQuotient
+import Computation.TuringRewriting
+import Computation.PolyTimeClasses
 
 /-!
 # Witnessed Package Composition and Additive Certificate Cost (HYP-A-M2 / OWE-M2)
@@ -691,6 +694,1055 @@ theorem five_input_package_obstruction :
   let w : DistinguishingWitness p q := DistinguishingWitness.transport pkgP pkgQ ⟨[x], hsep⟩
   exact ⟨w.refutes_same, x, w.separates⟩
 
+/-! ### Part 8: Dynamic Behavioral Quotient Perturbation (`HYP-B1`) -/
+
+section DynamicBehavioralQuotient
+
+open WitnessedDifference.BehavioralQuotient
+
+def updateTransition {State Context : Type _} [DecidableEq State] [DecidableEq Context]
+    (action : Context → State → State) (u : State) (ctx0 : Context) (tgt : State) :
+    Context → State → State :=
+  fun ctx s => if ctx = ctx0 ∧ s = u then tgt else action ctx s
+
+def ReachesState {State Context : Type _}
+    (action : Context → State → State) (src target : State) : Prop :=
+  ∃ w : List Context, run action w src = target
+
+theorem behavioralEq_iff_obs_and_succ {State Context Readout : Type _}
+    (action : Context → State → State) (observe : State → Readout) (x y : State) :
+    BehavioralEq action observe x y ↔
+      observe x = observe y ∧ ∀ c : Context, BehavioralEq action observe (action c x) (action c y) := by
+  constructor
+  · intro h
+    exact ⟨h [], fun c w => h (c :: w)⟩
+  · intro ⟨hobs, hsucc⟩ word
+    cases word with
+    | nil => exact hobs
+    | cons c rest => exact hsucc c rest
+
+theorem withinClassUpdate_run_observe_eq {State Context Readout : Type _}
+    [DecidableEq State] [DecidableEq Context]
+    (action : Context → State → State) (observe : State → Readout)
+    (u : State) (ctx0 : Context) (tgt : State)
+    (hsim : BehavioralEq action observe (action ctx0 u) tgt) :
+    ∀ (w : List Context) (s : State),
+      observe (run (updateTransition action u ctx0 tgt) w s) = observe (run action w s) := by
+  intro w
+  induction w with
+  | nil =>
+    intro s
+    rfl
+  | cons c rest ih =>
+    intro s
+    change observe (run (updateTransition action u ctx0 tgt) rest
+        (updateTransition action u ctx0 tgt c s)) =
+      observe (run action rest (action c s))
+    dsimp only [updateTransition]
+    by_cases hhit : c = ctx0 ∧ s = u
+    · rw [if_pos hhit, ih tgt]
+      rcases hhit with ⟨rfl, rfl⟩
+      exact (hsim rest).symm
+    · rw [if_neg hhit, ih (action c s)]
+
+theorem withinClassUpdate_behavioralEq_iff {State Context Readout : Type _}
+    [DecidableEq State] [DecidableEq Context]
+    (action : Context → State → State) (observe : State → Readout)
+    (u : State) (ctx0 : Context) (tgt : State)
+    (hsim : BehavioralEq action observe (action ctx0 u) tgt)
+    (x y : State) :
+    BehavioralEq (updateTransition action u ctx0 tgt) observe x y ↔
+      BehavioralEq action observe x y := by
+  constructor
+  · intro h w
+    have hx := withinClassUpdate_run_observe_eq action observe u ctx0 tgt hsim w x
+    have hy := withinClassUpdate_run_observe_eq action observe u ctx0 tgt hsim w y
+    exact hx.symm.trans ((h w).trans hy)
+  · intro h w
+    have hx := withinClassUpdate_run_observe_eq action observe u ctx0 tgt hsim w x
+    have hy := withinClassUpdate_run_observe_eq action observe u ctx0 tgt hsim w y
+    exact hx.trans ((h w).trans hy.symm)
+
+theorem outsideCone_run_eq {State Context : Type _}
+    [DecidableEq State] [DecidableEq Context]
+    (action : Context → State → State) (u : State) (ctx0 : Context) (tgt : State) :
+    ∀ (w : List Context) (s : State), ¬ ReachesState action s u →
+      run (updateTransition action u ctx0 tgt) w s = run action w s := by
+  intro w
+  induction w with
+  | nil =>
+    intro s _
+    rfl
+  | cons c rest ih =>
+    intro s hno
+    have hsu : s ≠ u := fun h => hno ⟨[], h⟩
+    have hnoNext : ¬ ReachesState action (action c s) u := by
+      rintro ⟨v, hv⟩
+      exact hno ⟨c :: v, hv⟩
+    change run (updateTransition action u ctx0 tgt) rest
+        (updateTransition action u ctx0 tgt c s) =
+      run action rest (action c s)
+    dsimp only [updateTransition]
+    have hnot : ¬ (c = ctx0 ∧ s = u) := fun ⟨_, hs⟩ => hsu hs
+    rw [if_neg hnot, ih (action c s) hnoNext]
+
+theorem outsideCone_behavioralEq_iff {State Context Readout : Type _}
+    [DecidableEq State] [DecidableEq Context]
+    (action : Context → State → State) (observe : State → Readout)
+    (u : State) (ctx0 : Context) (tgt : State)
+    (x y : State)
+    (hx : ¬ ReachesState action x u) (hy : ¬ ReachesState action y u) :
+    BehavioralEq (updateTransition action u ctx0 tgt) observe x y ↔
+      BehavioralEq action observe x y := by
+  constructor
+  · intro h w
+    have hrx := outsideCone_run_eq action u ctx0 tgt w x hx
+    have hry := outsideCone_run_eq action u ctx0 tgt w y hy
+    have hxy := h w
+    rw [hrx, hry] at hxy
+    exact hxy
+  · intro h w
+    have hrx := outsideCone_run_eq action u ctx0 tgt w x hx
+    have hry := outsideCone_run_eq action u ctx0 tgt w y hy
+    rw [hrx, hry]
+    exact h w
+
+private def crossObs4 (s : Fin 4) : Bool := s == 3
+
+private def crossAct4 (_ : Unit) (s : Fin 4) : Fin 4 :=
+  if s == 2 || s == 3 then 3 else 0
+
+theorem crossClassUpdate_splits_and_merges :
+    let act' := updateTransition crossAct4 (1 : Fin 4) () (3 : Fin 4)
+    BehavioralEq crossAct4 crossObs4 0 1 ∧
+      ¬ BehavioralEq crossAct4 crossObs4 1 2 ∧
+      ¬ BehavioralEq act' crossObs4 0 1 ∧
+      BehavioralEq act' crossObs4 1 2 := by
+  intro act'
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro w
+    cases w with
+    | nil => rfl
+    | cons u rest =>
+      have h0 : crossAct4 u 0 = (0 : Fin 4) := rfl
+      have h1 : crossAct4 u 1 = (0 : Fin 4) := rfl
+      change crossObs4 (run crossAct4 rest (crossAct4 u 0)) =
+        crossObs4 (run crossAct4 rest (crossAct4 u 1))
+      rw [h0, h1]
+  · intro h
+    have h1 := h [()]
+    have h0 : crossObs4 (WitnessedDifference.BehavioralQuotient.run crossAct4 [()] 1) = false := rfl
+    have h3 : crossObs4 (WitnessedDifference.BehavioralQuotient.run crossAct4 [()] 2) = true := rfl
+    rw [h0, h3] at h1
+    exact Bool.noConfusion h1
+  · intro h
+    have h1 := h [()]
+    have h0 : crossObs4 (WitnessedDifference.BehavioralQuotient.run act' [()] 0) = false := rfl
+    have h3 : crossObs4 (WitnessedDifference.BehavioralQuotient.run act' [()] 1) = true := rfl
+    rw [h0, h3] at h1
+    exact Bool.noConfusion h1
+  · intro w
+    cases w with
+    | nil => rfl
+    | cons u rest =>
+      cases u
+      have h1 : act' () 1 = 3 := rfl
+      have h2 : act' () 2 = 3 := rfl
+      change crossObs4 (run act' rest (act' () 1)) =
+        crossObs4 (run act' rest (act' () 2))
+      rw [h1, h2]
+
+end DynamicBehavioralQuotient
+
+/-! ### Part 9: Clocked `TM0` Semantics, `CleanTM0` Composition, & `allTrue` Separation (`HYP-N1-M0` / Partial `OWE-54` Part (a)) -/
+
+section CleanTM0CostModel
+
+open OmegaCodex.Computation.TuringRewriting
+open OmegaCodex.Computation.PolyTimeClasses
+
+abbrev TmCell : Type := Option Bool
+
+def encodeRight : List Bool → List TmCell
+  | [] => []
+  | b :: bs => some b :: encodeRight bs
+
+def initCfg (q0 : Nat) : List Bool → Cfg TmCell Nat
+  | [] => { q := q0, head := none, left := [], right := [] }
+  | b :: bs => { q := q0, head := some b, left := [], right := encodeRight bs }
+
+def readBits : List TmCell → List Bool
+  | [] => []
+  | none :: _ => []
+  | some b :: rest => b :: readBits rest
+
+def decodeCfg {Λ : Type} (c : Cfg TmCell Λ) : List Bool :=
+  match c.head with
+  | none => []
+  | some b => b :: readBits c.right
+
+private def countCell : TmCell → Nat
+  | none => 0
+  | some _ => 1
+
+def countSomeList : List TmCell → Nat
+  | [] => 0
+  | cell :: rest => countCell cell + countSomeList rest
+
+def countSomeCfg {Λ : Type} (c : Cfg TmCell Λ) : Nat :=
+  countCell c.head + countSomeList c.left + countSomeList c.right
+
+def runClocked {Γ Λ : Type} [Inhabited Γ] (M : Machine Γ Λ) :
+    Nat → Cfg Γ Λ → Cfg Γ Λ × Nat
+  | 0, c => (c, 0)
+  | k + 1, c =>
+    match step M c with
+    | none => (c, 0)
+    | some c' =>
+      let res := runClocked M k c'
+      (res.1, res.2 + 1)
+
+private theorem readBits_encodeRight (w : List Bool) : readBits (encodeRight w) = w := by
+  induction w with
+  | nil => rfl
+  | cons b bs ih => simp only [encodeRight, readBits, ih]
+
+theorem decodeCfg_initCfg (q0 : Nat) (w : List Bool) : decodeCfg (initCfg q0 w) = w := by
+  cases w with
+  | nil => rfl
+  | cons b bs => simp only [initCfg, decodeCfg, readBits_encodeRight]
+
+theorem readBits_length_le_countSome (cs : List TmCell) :
+    (readBits cs).length ≤ countSomeList cs := by
+  induction cs with
+  | nil => exact Nat.le_refl 0
+  | cons cell rest ih =>
+    cases cell with
+    | none =>
+      dsimp only [readBits, List.length_nil]
+      exact Nat.zero_le _
+    | some b =>
+      dsimp only [readBits, List.length_cons, countSomeList, countCell]
+      omega
+
+private theorem decodeCfg_length_le_countSome {Λ : Type} (c : Cfg TmCell Λ) :
+    (decodeCfg c).length ≤ countSomeCfg c := by
+  dsimp only [decodeCfg, countSomeCfg]
+  cases h : c.head with
+  | none => exact Nat.zero_le _
+  | some b =>
+    dsimp only [List.length_cons, countCell]
+    have hrb := readBits_length_le_countSome c.right
+    omega
+
+private theorem countSomeList_encodeRight (w : List Bool) :
+    countSomeList (encodeRight w) = w.length := by
+  induction w with
+  | nil => rfl
+  | cons _ bs ih =>
+    dsimp only [encodeRight, countSomeList, countCell, List.length_cons]
+    omega
+
+private theorem countSomeCfg_initCfg (q0 : Nat) (w : List Bool) :
+    countSomeCfg (initCfg q0 w) = w.length := by
+  cases w with
+  | nil => rfl
+  | cons _ bs =>
+    dsimp only [initCfg, countSomeCfg, countSomeList, countCell, List.length_cons]
+    rw [countSomeList_encodeRight]
+    omega
+
+theorem step_countSome_le {Λ : Type} (M : Machine TmCell Λ) (c c' : Cfg TmCell Λ)
+    (hstep : step M c = some c') :
+    countSomeCfg c' ≤ countSomeCfg c + 1 := by
+  dsimp only [step] at hstep
+  cases hM : M c.q c.head with
+  | none => rw [hM] at hstep; cases hstep
+  | some trans =>
+    rcases trans with ⟨q', stmt⟩
+    rw [hM] at hstep
+    cases stmt with
+    | write cell =>
+      dsimp only at hstep
+      cases hstep
+      dsimp only [countSomeCfg]
+      have hcell : countCell cell ≤ 1 := match cell with
+        | none => Nat.zero_le 1
+        | some _ => Nat.le_refl 1
+      omega
+    | moveLeft =>
+      cases hl : c.left with
+      | nil =>
+        rw [hl] at hstep
+        dsimp only at hstep
+        cases hstep
+        have hhd0 : ([] : List TmCell).headD default = none := rfl
+        have htl0 : ([] : List TmCell).tail = [] := rfl
+        dsimp only [countSomeCfg, countSomeList]
+        rw [hhd0, htl0]
+        dsimp only [countSomeList, countCell]
+        omega
+      | cons l ls =>
+        rw [hl] at hstep
+        dsimp only at hstep
+        cases hstep
+        have hhd1 : (l :: ls).headD default = l := rfl
+        have htl1 : (l :: ls).tail = ls := rfl
+        dsimp only [countSomeCfg]
+        rw [hl, hhd1, htl1]
+        dsimp only [countSomeList]
+        omega
+    | moveRight =>
+      cases hr : c.right with
+      | nil =>
+        rw [hr] at hstep
+        dsimp only at hstep
+        cases hstep
+        have hhd0 : ([] : List TmCell).headD default = none := rfl
+        have htl0 : ([] : List TmCell).tail = [] := rfl
+        dsimp only [countSomeCfg, countSomeList]
+        rw [hhd0, htl0]
+        dsimp only [countSomeList, countCell]
+        omega
+      | cons r rs =>
+        rw [hr] at hstep
+        dsimp only at hstep
+        cases hstep
+        have hhd1 : (r :: rs).headD default = r := rfl
+        have htl1 : (r :: rs).tail = rs := rfl
+        dsimp only [countSomeCfg]
+        rw [hr, hhd1, htl1]
+        dsimp only [countSomeList]
+        omega
+
+theorem runClocked_steps_le {Γ Λ : Type} [Inhabited Γ] (M : Machine Γ Λ) :
+    ∀ (k : Nat) (c : Cfg Γ Λ), (runClocked M k c).2 ≤ k
+  | 0, _ => Nat.le_refl 0
+  | k + 1, c => by
+    simp only [runClocked]
+    cases step M c with
+    | none => exact Nat.zero_le _
+    | some c' => exact Nat.add_le_add_right (runClocked_steps_le M k c') 1
+
+private theorem runClocked_countSome_le {Λ : Type} (M : Machine TmCell Λ) :
+    ∀ (k : Nat) (c : Cfg TmCell Λ),
+      countSomeCfg (runClocked M k c).1 ≤ countSomeCfg c + (runClocked M k c).2
+  | 0, c => Nat.le_refl _
+  | k + 1, c => by
+    cases hs : step M c with
+    | none =>
+      have hr : runClocked M (k + 1) c = (c, 0) := by
+        dsimp only [runClocked]
+        rw [hs]
+      rw [hr]
+      exact Nat.le_refl _
+    | some c' =>
+      have hrfst : (runClocked M (k + 1) c).1 = (runClocked M k c').1 := by
+        dsimp only [runClocked]
+        rw [hs]
+      have hrsnd : (runClocked M (k + 1) c).2 = (runClocked M k c').2 + 1 := by
+        dsimp only [runClocked]
+        rw [hs]
+      rw [hrfst, hrsnd]
+      have ih := runClocked_countSome_le M k c'
+      have hsc := step_countSome_le M c c' hs
+      omega
+
+theorem runClocked_size_law (M : Machine TmCell Nat) (q0 : Nat) (k : Nat) (x : List Bool) :
+    (decodeCfg (runClocked M k (initCfg q0 x)).1).length ≤
+      (runClocked M k (initCfg q0 x)).2 + x.length := by
+  have h1 := decodeCfg_length_le_countSome (runClocked M k (initCfg q0 x)).1
+  have h2 := runClocked_countSome_le M k (initCfg q0 x)
+  have h3 := countSomeCfg_initCfg q0 x
+  omega
+
+private theorem step_eq_none_iff {Γ Λ : Type} [Inhabited Γ]
+    (M : Machine Γ Λ) (c : Cfg Γ Λ) :
+    step M c = none ↔ M c.q c.head = none := by
+  dsimp only [step]
+  cases h : M c.q c.head with
+  | none => exact ⟨fun _ => rfl, fun _ => rfl⟩
+  | some trans =>
+    rcases trans with ⟨q', stmt⟩
+    cases stmt with
+    | write _ => constructor <;> intro hbad <;> cases hbad
+    | moveLeft =>
+      cases c.left <;> constructor <;> intro hbad <;> cases hbad
+    | moveRight =>
+      cases c.right <;> constructor <;> intro hbad <;> cases hbad
+
+private theorem runClocked_halt_mono {Γ Λ : Type} [Inhabited Γ] (M : Machine Γ Λ)
+    (b : Nat) :
+    ∀ (c : Cfg Γ Λ),
+      step M (runClocked M b c).1 = none →
+      ∀ b' : Nat, (runClocked M b c).2 ≤ b' →
+        runClocked M b' c = runClocked M b c := by
+  induction b with
+  | zero =>
+    intro c hhalt b' _
+    dsimp only [runClocked] at hhalt ⊢
+    cases b' with
+    | zero => rfl
+    | succ m =>
+      dsimp only [runClocked]
+      rw [hhalt]
+  | succ k ih =>
+    intro c hhalt b' hge
+    cases hs : step M c with
+    | none =>
+      have hr : runClocked M (k + 1) c = (c, 0) := by
+        dsimp only [runClocked]
+        rw [hs]
+      rw [hr]
+      cases b' with
+      | zero => rfl
+      | succ m =>
+        dsimp only [runClocked]
+        rw [hs]
+    | some c' =>
+      have hr : runClocked M (k + 1) c = ((runClocked M k c').1, (runClocked M k c').2 + 1) := by
+        dsimp only [runClocked]
+        rw [hs]
+      rw [hr] at hhalt hge ⊢
+      cases b' with
+      | zero =>
+        dsimp only at hge
+        exact False.elim (Nat.not_succ_le_zero _ hge)
+      | succ m =>
+        dsimp only [runClocked]
+        rw [hs]
+        dsimp only at hge ⊢
+        have hm : (runClocked M k c').2 ≤ m := Nat.le_of_succ_le_succ hge
+        rw [ih c' hhalt m hm]
+
+structure CleanTM0 where
+  start : Nat
+  mach : Machine TmCell Nat
+  fuel : List Bool → Nat
+  halted : ∀ x : List Bool,
+    step mach (runClocked mach (fuel x) (initCfg start x)).1 = none
+  clean : ∀ x : List Bool,
+    let c := (runClocked mach (fuel x) (initCfg start x)).1
+    c = initCfg c.q (decodeCfg c)
+
+def seqMachine (M1 M2 : Machine TmCell Nat) (m2Start : Nat) : Machine TmCell Nat :=
+  fun q hd =>
+    if q % 2 == 0 then
+      match M1 (q / 2) hd with
+      | some (q', st) => some (2 * q', st)
+      | none => some (2 * m2Start + 1, .write hd)
+    else
+      match M2 (q / 2) hd with
+      | some (q', st) => some (2 * q' + 1, st)
+      | none => none
+
+private def liftL (c : Cfg TmCell Nat) : Cfg TmCell Nat :=
+  { c with q := 2 * c.q }
+
+private def liftR (c : Cfg TmCell Nat) : Cfg TmCell Nat :=
+  { c with q := 2 * c.q + 1 }
+
+private theorem step_seqMachine_liftR (M1 M2 : Machine TmCell Nat) (m2Start : Nat)
+    (c : Cfg TmCell Nat) :
+    step (seqMachine M1 M2 m2Start) (liftR c) =
+      match step M2 c with
+      | none => none
+      | some c' => some (liftR c') := by
+  have hmod1 : (2 * c.q + 1) % 2 = 1 := by omega
+  have hmod : ((2 * c.q + 1) % 2 == 0) = false := by rw [hmod1]; rfl
+  have hdiv : (2 * c.q + 1) / 2 = c.q := by omega
+  dsimp only [step, liftR, seqMachine]
+  rw [hmod, if_neg (fun h => Bool.noConfusion h), hdiv]
+  cases h2 : M2 c.q c.head with
+  | none => rfl
+  | some trans =>
+    rcases trans with ⟨q', stmt⟩
+    cases stmt with
+    | write _ => rfl
+    | moveLeft => cases c.left <;> rfl
+    | moveRight => cases c.right <;> rfl
+
+private theorem runClocked_seqMachine_liftR (M1 M2 : Machine TmCell Nat) (m2Start : Nat) :
+    ∀ (b : Nat) (c : Cfg TmCell Nat),
+      runClocked (seqMachine M1 M2 m2Start) b (liftR c) =
+        let res := runClocked M2 b c
+        (liftR res.1, res.2)
+  | 0, _ => rfl
+  | b + 1, c => by
+    simp only [runClocked, step_seqMachine_liftR]
+    cases step M2 c with
+    | none => rfl
+    | some c' =>
+      simp only [runClocked_seqMachine_liftR M1 M2 m2Start b c']
+
+private theorem step_seqMachine_liftL_some (M1 M2 : Machine TmCell Nat) (m2Start : Nat)
+    (c c' : Cfg TmCell Nat) (hs : step M1 c = some c') :
+    step (seqMachine M1 M2 m2Start) (liftL c) = some (liftL c') := by
+  have hmod0 : (2 * c.q) % 2 = 0 := by omega
+  have hmod : ((2 * c.q) % 2 == 0) = true := by rw [hmod0]; rfl
+  have hdiv : (2 * c.q) / 2 = c.q := by omega
+  dsimp only [step, liftL, seqMachine] at hs ⊢
+  rw [hmod, if_pos rfl, hdiv]
+  cases h1 : M1 c.q c.head with
+  | none => rw [h1] at hs; cases hs
+  | some trans =>
+    rw [h1] at hs
+    rcases trans with ⟨q', stmt⟩
+    cases stmt with
+    | write _ => dsimp only at hs ⊢; cases hs; rfl
+    | moveLeft => dsimp only at hs ⊢; cases hs; dsimp only [liftL]
+    | moveRight => dsimp only at hs ⊢; cases hs; dsimp only [liftL]
+
+private def withQ {Γ Λ : Type} (q' : Λ) (c : Cfg Γ Λ) : Cfg Γ Λ :=
+  { q := q', head := c.head, left := c.left, right := c.right }
+
+private theorem step_seqMachine_liftL_none (M1 M2 : Machine TmCell Nat) (m2Start : Nat)
+    (c : Cfg TmCell Nat) (hs : step M1 c = none) :
+    step (seqMachine M1 M2 m2Start) (liftL c) =
+      some (liftR (withQ m2Start c)) := by
+  have hm : M1 c.q c.head = none := (step_eq_none_iff M1 c).mp hs
+  have hmod0 : (2 * c.q) % 2 = 0 := by omega
+  have hmod : ((2 * c.q) % 2 == 0) = true := by rw [hmod0]; rfl
+  have hdiv : (2 * c.q) / 2 = c.q := by omega
+  dsimp only [step, liftL, liftR, seqMachine, withQ]
+  rw [hmod, if_pos rfl, hdiv, hm]
+
+private theorem runClocked_seqMachine_liftL (M1 M2 : Machine TmCell Nat) (m2Start : Nat)
+    (k1 : Nat) :
+    ∀ (c : Cfg TmCell Nat) (b k2 : Nat),
+      step M1 (runClocked M1 k1 c).1 = none →
+      step M2 (runClocked M2 k2 (withQ m2Start (runClocked M1 k1 c).1)).1 = none →
+      (runClocked M1 k1 c).2 + 1 +
+          (runClocked M2 k2 (withQ m2Start (runClocked M1 k1 c).1)).2 ≤ b →
+      runClocked (seqMachine M1 M2 m2Start) b (liftL c) =
+        (liftR (runClocked M2 k2 (withQ m2Start (runClocked M1 k1 c).1)).1,
+          (runClocked M1 k1 c).2 + 1 +
+            (runClocked M2 k2 (withQ m2Start (runClocked M1 k1 c).1)).2) := by
+  induction k1 with
+  | zero =>
+    intro c b k2 h1 h2 hb
+    have hr1fst : (runClocked M1 0 c).1 = c := rfl
+    have hr1snd : (runClocked M1 0 c).2 = 0 := rfl
+    rw [hr1fst] at h1 h2 hb ⊢
+    rw [hr1snd] at hb ⊢
+    cases b with
+    | zero => exfalso; omega
+    | succ b' =>
+      have hsr := step_seqMachine_liftL_none M1 M2 m2Start c h1
+      dsimp only [runClocked]
+      rw [hsr]
+      dsimp only
+      rw [runClocked_seqMachine_liftR]
+      have hb' : (runClocked M2 k2 (withQ m2Start c)).2 ≤ b' := by omega
+      rw [runClocked_halt_mono M2 k2 (withQ m2Start c) h2 b' hb']
+      dsimp only
+      exact Prod.ext rfl (by omega)
+  | succ m ih =>
+    intro c b k2 h1 h2 hb
+    cases hs1 : step M1 c with
+    | none =>
+      have hr1fst : (runClocked M1 (m + 1) c).1 = c := by
+        dsimp only [runClocked]
+        rw [hs1]
+      have hr1snd : (runClocked M1 (m + 1) c).2 = 0 := by
+        dsimp only [runClocked]
+        rw [hs1]
+      rw [hr1fst] at h2 hb ⊢
+      rw [hr1snd] at hb ⊢
+      cases b with
+      | zero => exfalso; omega
+      | succ b' =>
+        have hsr := step_seqMachine_liftL_none M1 M2 m2Start c hs1
+        dsimp only [runClocked]
+        rw [hsr]
+        dsimp only
+        rw [runClocked_seqMachine_liftR]
+        have hb' : (runClocked M2 k2 (withQ m2Start c)).2 ≤ b' := by omega
+        rw [runClocked_halt_mono M2 k2 (withQ m2Start c) h2 b' hb']
+        dsimp only
+        exact Prod.ext rfl (by omega)
+    | some c' =>
+      have hr1fst : (runClocked M1 (m + 1) c).1 = (runClocked M1 m c').1 := by
+        dsimp only [runClocked]
+        rw [hs1]
+      have hr1snd : (runClocked M1 (m + 1) c).2 = (runClocked M1 m c').2 + 1 := by
+        dsimp only [runClocked]
+        rw [hs1]
+      rw [hr1fst] at h1 h2 hb ⊢
+      rw [hr1snd] at hb ⊢
+      cases b with
+      | zero => exfalso; omega
+      | succ b' =>
+        have hstep := step_seqMachine_liftL_some M1 M2 m2Start c c' hs1
+        dsimp only [runClocked]
+        rw [hstep]
+        dsimp only
+        have hb' : (runClocked M1 m c').2 + 1 +
+            (runClocked M2 k2 (withQ m2Start (runClocked M1 m c').1)).2 ≤ b' := by omega
+        rw [ih c' b' k2 h1 h2 hb']
+        dsimp only
+        exact Prod.ext rfl (by omega)
+
+private theorem cfg_with_q_eq_init {q' q0 : Nat} {c : Cfg TmCell Nat} {w : List Bool}
+    (h : c = initCfg q0 w) :
+    withQ q' c = initCfg q' w := by
+  rw [h]
+  cases w <;> rfl
+
+private theorem liftL_initCfg (q0 : Nat) (w : List Bool) :
+    liftL (initCfg q0 w) = initCfg (2 * q0) w := by
+  cases w <;> rfl
+
+private theorem liftR_initCfg (q0 : Nat) (w : List Bool) :
+    liftR (initCfg q0 w) = initCfg (2 * q0 + 1) w := by
+  cases w <;> rfl
+
+private def cleanRun (p : CleanTM0) (x : List Bool) : List Bool × Nat :=
+  let res := runClocked p.mach (p.fuel x) (initCfg p.start x)
+  (decodeCfg res.1, res.2)
+
+private theorem cleanTM0_handoff (q p : CleanTM0) (x : List Bool) :
+    withQ q.start (runClocked p.mach (p.fuel x) (initCfg p.start x)).1 =
+      initCfg q.start (cleanRun p x).1 :=
+  cfg_with_q_eq_init (p.clean x)
+
+private theorem seqCleanTM0_run_eq (q p : CleanTM0) (x : List Bool) :
+    runClocked (seqMachine p.mach q.mach q.start)
+        (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+        (initCfg (2 * p.start) x) =
+      (liftR (runClocked q.mach (q.fuel (cleanRun p x).1) (initCfg q.start (cleanRun p x).1)).1,
+        (runClocked p.mach (p.fuel x) (initCfg p.start x)).2 + 1 +
+          (runClocked q.mach (q.fuel (cleanRun p x).1) (initCfg q.start (cleanRun p x).1)).2) := by
+  have hc2 := cleanTM0_handoff q p x
+  have hr1_le := runClocked_steps_le p.mach (p.fuel x) (initCfg p.start x)
+  have hr2_le := runClocked_steps_le q.mach (q.fuel (cleanRun p x).1)
+    (initCfg q.start (cleanRun p x).1)
+  have hseq := runClocked_seqMachine_liftL p.mach q.mach q.start
+    (p.fuel x) (initCfg p.start x)
+    (p.fuel x + 1 + q.fuel (cleanRun p x).1) (q.fuel (cleanRun p x).1)
+    (p.halted x)
+    (by rw [hc2]; exact q.halted (cleanRun p x).1)
+    (by rw [hc2]; omega)
+  rw [liftL_initCfg] at hseq
+  rw [hseq, hc2]
+
+private theorem clean_liftR {c : Cfg TmCell Nat}
+    (h : c = initCfg c.q (decodeCfg c)) :
+    liftR c = initCfg (liftR c).q (decodeCfg (liftR c)) := by
+  have hq : (liftR c).q = 2 * c.q + 1 := rfl
+  have hd : decodeCfg (liftR c) = decodeCfg c := rfl
+  rw [hq, hd]
+  generalize decodeCfg c = w at h ⊢
+  generalize c.q = q0 at h ⊢
+  rw [h]
+  exact liftR_initCfg q0 w
+
+def seqCleanTM0 (q p : CleanTM0) : CleanTM0 where
+  start := 2 * p.start
+  mach := seqMachine p.mach q.mach q.start
+  fuel := fun x => p.fuel x + 1 + q.fuel (cleanRun p x).1
+  halted := fun x => by
+    change step (seqMachine p.mach q.mach q.start)
+      (runClocked (seqMachine p.mach q.mach q.start)
+        (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+        (initCfg (2 * p.start) x)).1 = none
+    rw [seqCleanTM0_run_eq q p x]
+    dsimp only
+    rw [step_seqMachine_liftR, q.halted (cleanRun p x).1]
+  clean := fun x => by
+    change (runClocked (seqMachine p.mach q.mach q.start)
+        (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+        (initCfg (2 * p.start) x)).1 =
+      initCfg (runClocked (seqMachine p.mach q.mach q.start)
+        (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+        (initCfg (2 * p.start) x)).1.q
+        (decodeCfg (runClocked (seqMachine p.mach q.mach q.start)
+          (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+          (initCfg (2 * p.start) x)).1)
+    rw [seqCleanTM0_run_eq q p x]
+    dsimp only
+    exact clean_liftR (q.clean (cleanRun p x).1)
+
+theorem seqCleanTM0_out (q p : CleanTM0) (x : List Bool) :
+    (cleanRun (seqCleanTM0 q p) x).1 = (cleanRun q (cleanRun p x).1).1 := by
+  change decodeCfg (runClocked (seqMachine p.mach q.mach q.start)
+      (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+      (initCfg (2 * p.start) x)).1 = (cleanRun q (cleanRun p x).1).1
+  rw [seqCleanTM0_run_eq q p x]
+  rfl
+
+theorem seqCleanTM0_steps (q p : CleanTM0) (x : List Bool) :
+    (cleanRun (seqCleanTM0 q p) x).2 =
+      (cleanRun p x).2 + 1 + (cleanRun q (cleanRun p x).1).2 := by
+  change (runClocked (seqMachine p.mach q.mach q.start)
+      (p.fuel x + 1 + q.fuel (cleanRun p x).1)
+      (initCfg (2 * p.start) x)).2 =
+    (cleanRun p x).2 + 1 + (cleanRun q (cleanRun p x).1).2
+  rw [seqCleanTM0_run_eq q p x]
+  rfl
+
+def cleanTm0CostModel : CostModel where
+  Prog := CleanTM0
+  run := cleanRun
+  comp := seqCleanTM0
+  κ := 1
+  comp_out := seqCleanTM0_out
+  comp_cost := fun q p x => by
+    rw [seqCleanTM0_steps q p x]
+    omega
+  size_law := fun p x => runClocked_size_law p.mach p.start (p.fuel x) x
+
+def idCleanTM0 : CleanTM0 where
+  start := 0
+  mach := fun _ _ => none
+  fuel := fun _ => 0
+  halted := fun _ => rfl
+  clean := fun x => by
+    have hq : (initCfg 0 x).q = 0 := by cases x <;> rfl
+    dsimp only [runClocked]
+    rw [hq, decodeCfg_initCfg]
+
+def flipHeadCleanTM0 : CleanTM0 where
+  start := 0
+  mach := fun q hd =>
+    if q == 0 then
+      match hd with
+      | some b => some (1, .write (some (!b)))
+      | none => none
+    else none
+  fuel := fun _ => 1
+  halted := fun x => by
+    cases x with
+    | nil => rfl
+    | cons b bs => rfl
+  clean := fun x => by
+    cases x with
+    | nil => rfl
+    | cons b bs =>
+      have hs : step (fun q hd => if q == 0 then match hd with
+            | some b => some (1, .write (some (!b)))
+            | none => none else none) (initCfg 0 (b :: bs)) =
+          some (initCfg 1 ((!b) :: bs)) := by
+        cases bs <;> rfl
+      dsimp only [runClocked]
+      rw [hs]
+      dsimp only
+      have hq : (initCfg 1 ((!b) :: bs)).q = 1 := rfl
+      rw [hq, decodeCfg_initCfg]
+
+def allTrue : List Bool → Prop
+  | [] => True
+  | b :: bs => b = true ∧ allTrue bs
+
+private def allTrueBool : List Bool → Bool
+  | [] => true
+  | b :: bs => b && allTrueBool bs
+
+private theorem allTrueBool_eq_true_iff (w : List Bool) : allTrueBool w = true ↔ allTrue w := by
+  induction w with
+  | nil => exact ⟨fun _ => trivial, fun _ => rfl⟩
+  | cons b bs ih =>
+    simp only [allTrueBool, Bool.and_eq_true, allTrue]
+    exact ⟨fun ⟨hb, hrest⟩ => ⟨hb, ih.mp hrest⟩, fun ⟨hb, hrest⟩ => ⟨hb, ih.mpr hrest⟩⟩
+
+theorem fnModel_allTrue_const_budget :
+    ∃ e : fnModel.Prog,
+      Decides fnModel e allTrue ∧
+        ∀ x : List Bool, fnModel.steps e x = 1 := by
+  refine ⟨fun x => [allTrueBool x], ?_, fun _ => rfl⟩
+  intro x
+  show allTrue x ↔ [allTrueBool x] = [true]
+  rw [← allTrueBool_eq_true_iff x]
+  constructor
+  · intro h; rw [h]
+  · intro h; exact (List.cons.inj h).1
+
+private def CfgPrefixAgree {Λ : Type} (k : Nat) (c1 c2 : Cfg TmCell Λ) : Prop :=
+  c1.q = c2.q ∧ c1.head = c2.head ∧ c1.left = c2.left ∧ c1.right.take k = c2.right.take k
+
+private theorem list_take_pred {α : Type _} :
+    ∀ (n : Nat) (xs ys : List α), xs.take (n + 1) = ys.take (n + 1) → xs.take n = ys.take n
+  | 0, _, _, _ => rfl
+  | _ + 1, [], [], _ => rfl
+  | _ + 1, [], _ :: _, h => by dsimp only [List.take] at h; cases h
+  | _ + 1, _ :: _, [], h => by dsimp only [List.take] at h; cases h
+  | k + 1, a :: as, b :: bs, h => by
+    dsimp only [List.take] at h ⊢
+    injection h with hab htail
+    rw [hab, list_take_pred k as bs htail]
+
+private theorem cfgPrefixAgree_mono_add {Λ : Type} (k m : Nat) (c1 c2 : Cfg TmCell Λ)
+    (h : CfgPrefixAgree (k + m) c1 c2) : CfgPrefixAgree m c1 c2 := by
+  induction k generalizing m with
+  | zero =>
+    rw [Nat.zero_add] at h
+    exact h
+  | succ k' ih =>
+    apply ih m
+    rcases h with ⟨hq, hhd, hlft, hrgt⟩
+    refine ⟨hq, hhd, hlft, list_take_pred (k' + m) c1.right c2.right ?_⟩
+    have hkm : k' + 1 + m = (k' + m) + 1 := by omega
+    rw [← hkm]
+    exact hrgt
+
+private theorem list_take_append_left {α : Type _} (xs ys : List α) :
+    (xs ++ ys).take xs.length = xs := by
+  induction xs with
+  | nil => rfl
+  | cons a as ih => simp only [List.cons_append, List.length_cons, List.take, ih]
+
+private theorem encodeRight_append (xs ys : List Bool) :
+    encodeRight (xs ++ ys) = encodeRight xs ++ encodeRight ys := by
+  induction xs with
+  | nil => rfl
+  | cons b bs ih => simp only [List.cons_append, encodeRight, ih]
+
+private theorem encodeRight_length (w : List Bool) : (encodeRight w).length = w.length := by
+  induction w with
+  | nil => rfl
+  | cons _ bs ih => simp only [encodeRight, List.length_cons, ih]
+
+private theorem step_prefix_agree (M : Machine TmCell Nat) (n : Nat)
+    (c1 c2 c1' : Cfg TmCell Nat)
+    (hag : CfgPrefixAgree (n + 1) c1 c2)
+    (hs1 : step M c1 = some c1') :
+    ∃ c2', step M c2 = some c2' ∧ CfgPrefixAgree n c1' c2' := by
+  rcases hag with ⟨hq, hhd, hlft, hrgt⟩
+  dsimp only [step] at hs1 ⊢
+  cases hM : M c1.q c1.head with
+  | none => rw [hM] at hs1; cases hs1
+  | some trans =>
+    rw [hM] at hs1
+    rw [← hq, ← hhd, hM]
+    rcases trans with ⟨q', stmt⟩
+    cases stmt with
+    | write cell =>
+      dsimp only at hs1 ⊢
+      cases hs1
+      refine ⟨{ q := q', head := cell, left := c2.left, right := c2.right }, rfl,
+        rfl, rfl, hlft, list_take_pred n c1.right c2.right hrgt⟩
+    | moveLeft =>
+      cases hl1 : c1.left with
+      | nil =>
+        have hl2 : c2.left = [] := by rw [← hlft, hl1]
+        rw [hl1] at hs1
+        rw [hl2]
+        dsimp only at hs1 ⊢
+        cases hs1
+        refine ⟨_, rfl, rfl, rfl, rfl, ?_⟩
+        cases n with
+        | zero => rfl
+        | succ m =>
+          dsimp only [List.take]
+          rw [hhd]
+          congr 1
+          exact list_take_pred m c1.right c2.right
+            (list_take_pred (m + 1) c1.right c2.right hrgt)
+      | cons l ls =>
+        have hl2 : c2.left = l :: ls := by rw [← hlft, hl1]
+        rw [hl1] at hs1
+        rw [hl2]
+        dsimp only at hs1 ⊢
+        cases hs1
+        refine ⟨_, rfl, rfl, rfl, rfl, ?_⟩
+        cases n with
+        | zero => rfl
+        | succ m =>
+          dsimp only [List.take]
+          rw [hhd]
+          congr 1
+          exact list_take_pred m c1.right c2.right
+            (list_take_pred (m + 1) c1.right c2.right hrgt)
+    | moveRight =>
+      cases hr1 : c1.right with
+      | nil =>
+        rw [hr1] at hrgt
+        have hr2nil : c2.right = [] := by
+          cases hc2 : c2.right with
+          | nil => rfl
+          | cons _ _ =>
+            rw [hc2] at hrgt
+            dsimp only [List.take] at hrgt
+            cases hrgt
+        rw [hr1] at hs1
+        rw [hr2nil]
+        dsimp only at hs1 ⊢
+        cases hs1
+        refine ⟨_, rfl, rfl, rfl, ?_, rfl⟩
+        rw [hhd, hlft]
+      | cons r rs =>
+        rw [hr1] at hrgt
+        cases hr2 : c2.right with
+        | nil =>
+          rw [hr2] at hrgt
+          dsimp only [List.take] at hrgt
+          cases hrgt
+        | cons r2 rs2 =>
+          rw [hr2] at hrgt
+          dsimp only [List.take] at hrgt
+          injection hrgt with hr_eq hrs_eq
+          rw [hr1] at hs1
+          dsimp only at hs1 ⊢
+          cases hs1
+          refine ⟨_, rfl, rfl, hr_eq, ?_, hrs_eq⟩
+          rw [hhd, hlft]
+
+private theorem runClocked_prefix_agree_none (M : Machine TmCell Nat)
+    (k m f1 f2 : Nat) (c1 c2 : Cfg TmCell Nat)
+    (hs1 : step M c1 = none)
+    (hag : CfgPrefixAgree (k + m) c1 c2) :
+    CfgPrefixAgree m (runClocked M f1 c1).1 (runClocked M f2 c2).1 := by
+  have hs2 : step M c2 = none := by
+    rcases hag with ⟨hq, hhd, _, _⟩
+    have hm1 : M c1.q c1.head = none := (step_eq_none_iff M c1).mp hs1
+    exact (step_eq_none_iff M c2).mpr (by rw [← hq, ← hhd]; exact hm1)
+  have r1eq : (runClocked M f1 c1).1 = c1 := by
+    cases f1 with
+    | zero => rfl
+    | succ _ =>
+      dsimp only [runClocked]
+      rw [hs1]
+  have r2eq : (runClocked M f2 c2).1 = c2 := by
+    cases f2 with
+    | zero => rfl
+    | succ _ =>
+      dsimp only [runClocked]
+      rw [hs2]
+  rw [r1eq, r2eq]
+  exact cfgPrefixAgree_mono_add k m c1 c2 hag
+
+private theorem runClocked_prefix_agree (M : Machine TmCell Nat) (k : Nat) :
+    ∀ (m f1 f2 : Nat) (c1 c2 : Cfg TmCell Nat),
+      CfgPrefixAgree (k + m) c1 c2 →
+      step M (runClocked M f1 c1).1 = none →
+      step M (runClocked M f2 c2).1 = none →
+      (runClocked M f1 c1).2 ≤ k →
+      CfgPrefixAgree m (runClocked M f1 c1).1 (runClocked M f2 c2).1 := by
+  induction k with
+  | zero =>
+    intro m f1 f2 c1 c2 hag hhalt1 hhalt2 hle
+    cases hs1 : step M c1 with
+    | none => exact runClocked_prefix_agree_none M 0 m f1 f2 c1 c2 hs1 hag
+    | some c1' =>
+      cases f1 with
+      | zero =>
+        dsimp only [runClocked] at hhalt1
+        rw [hhalt1] at hs1
+        cases hs1
+      | succ _ =>
+        dsimp only [runClocked] at hle
+        rw [hs1] at hle
+        dsimp only at hle
+        exact False.elim (Nat.not_succ_le_zero _ hle)
+  | succ k' ih =>
+    intro m f1 f2 c1 c2 hag hhalt1 hhalt2 hle
+    cases hs1 : step M c1 with
+    | none => exact runClocked_prefix_agree_none M (k' + 1) m f1 f2 c1 c2 hs1 hag
+    | some c1' =>
+      cases f1 with
+      | zero =>
+        dsimp only [runClocked] at hhalt1
+        rw [hhalt1] at hs1
+        cases hs1
+      | succ f1' =>
+        have hkm : k' + 1 + m = (k' + m) + 1 := by omega
+        rw [hkm] at hag
+        obtain ⟨c2', hs2, hag'⟩ := step_prefix_agree M (k' + m) c1 c2 c1' hag hs1
+        cases f2 with
+        | zero =>
+          dsimp only [runClocked] at hhalt2
+          rw [hhalt2] at hs2
+          cases hs2
+        | succ f2' =>
+          have hr1' : runClocked M (f1' + 1) c1 =
+              ((runClocked M f1' c1').1, (runClocked M f1' c1').2 + 1) := by
+            dsimp only [runClocked]
+            rw [hs1]
+          have hr2' : runClocked M (f2' + 1) c2 =
+              ((runClocked M f2' c2').1, (runClocked M f2' c2').2 + 1) := by
+            dsimp only [runClocked]
+            rw [hs2]
+          rw [hr1'] at hhalt1 hle ⊢
+          rw [hr2'] at hhalt2 ⊢
+          dsimp only at hhalt1 hhalt2 hle ⊢
+          exact ih m f1' f2' c1' c2' hag' hhalt1 hhalt2 (by omega)
+
+private theorem allTrue_replicate (n : Nat) : allTrue (List.replicate n true) := by
+  induction n with
+  | zero => exact trivial
+  | succ k ih => exact ⟨rfl, ih⟩
+
+private theorem not_allTrue_append_false :
+    ∀ xs : List Bool, ¬ allTrue (xs ++ [false])
+  | [], h => by cases h.1
+  | _ :: xs, h => not_allTrue_append_false xs h.2
+
+theorem tm0_no_const_budget_decides_allTrue :
+    ¬ ∃ (p : cleanTm0CostModel.Prog) (C : Nat),
+      Decides cleanTm0CostModel p allTrue ∧
+        ∀ x : List Bool, cleanTm0CostModel.steps p x ≤ C := by
+  rintro ⟨p, C, hdec, hbound⟩
+  let x1 : List Bool := List.replicate (C + 2) true
+  let x2 : List Bool := List.replicate (C + 2) true ++ [false]
+  have hx1_true : allTrue x1 := allTrue_replicate (C + 2)
+  have hx2_false : ¬ allTrue x2 := not_allTrue_append_false (List.replicate (C + 2) true)
+  have hout1 : cleanTm0CostModel.out p x1 = [true] := (hdec x1).mp hx1_true
+  have hout2_ne : cleanTm0CostModel.out p x2 ≠ [true] := fun h => hx2_false ((hdec x2).mpr h)
+  let c1 := initCfg p.start x1
+  let c2 := initCfg p.start x2
+  have hx1_eq : x1 = true :: List.replicate (C + 1) true := rfl
+  have hx2_eq : x2 = true :: (List.replicate (C + 1) true ++ [false]) := rfl
+  have hag_init : CfgPrefixAgree (C + 1) c1 c2 := by
+    dsimp only [c1, c2]
+    rw [hx1_eq, hx2_eq]
+    refine ⟨rfl, rfl, rfl, ?_⟩
+    dsimp only [initCfg]
+    rw [encodeRight_append]
+    have hlen : (encodeRight (List.replicate (C + 1) true)).length = C + 1 := by
+      rw [encodeRight_length, List.length_replicate]
+    have ht1 : (encodeRight (List.replicate (C + 1) true)).take (C + 1) =
+        encodeRight (List.replicate (C + 1) true) := by
+      have ht := @List.take_length TmCell (encodeRight (List.replicate (C + 1) true))
+      rw [hlen] at ht
+      exact ht
+    have ht2 : (encodeRight (List.replicate (C + 1) true) ++ encodeRight [false]).take (C + 1) =
+        encodeRight (List.replicate (C + 1) true) := by
+      have ht := list_take_append_left (encodeRight (List.replicate (C + 1) true)) (encodeRight [false])
+      rw [hlen] at ht
+      exact ht
+    exact ht1.trans ht2.symm
+  let fin1 := (runClocked p.mach (p.fuel x1) c1).1
+  let fin2 := (runClocked p.mach (p.fuel x2) c2).1
+  have hag_fin : CfgPrefixAgree 1 fin1 fin2 :=
+    runClocked_prefix_agree p.mach C 1 (p.fuel x1) (p.fuel x2) c1 c2
+      hag_init (p.halted x1) (p.halted x2) (hbound x1)
+  have hhd : fin1.head = fin2.head := hag_fin.2.1
+  have hrgt : fin1.right.take 1 = fin2.right.take 1 := hag_fin.2.2.2
+  have hclean1 : fin1 = initCfg fin1.q [true] := by
+    have hc1 := p.clean x1
+    change fin1 = initCfg fin1.q (decodeCfg fin1) at hc1
+    have hdec1 : decodeCfg fin1 = [true] := hout1
+    rw [hdec1] at hc1
+    exact hc1
+  have hhd1 : fin1.head = some true := by rw [hclean1]; rfl
+  have hr1 : fin1.right = [] := by rw [hclean1]; rfl
+  have hhd2 : fin2.head = some true := by rw [← hhd]; exact hhd1
+  have hr2nil : fin2.right = [] := by
+    rw [hr1] at hrgt
+    cases hr2eq : fin2.right with
+    | nil => rfl
+    | cons cell rest =>
+      rw [hr2eq] at hrgt
+      dsimp only [List.take] at hrgt
+      cases hrgt
+  have hdec2 : decodeCfg fin2 = [true] := by
+    dsimp only [decodeCfg]
+    rw [hhd2, hr2nil]
+    rfl
+  exact hout2_ne hdec2
+
+end CleanTM0CostModel
+
 end OmegaCodex.WitnessedPackageComposition
 
 #print axioms OmegaCodex.WitnessedPackageComposition.WitnessedPackage.same
@@ -723,3 +1775,18 @@ end OmegaCodex.WitnessedPackageComposition
 #print axioms OmegaCodex.WitnessedPackageComposition.five_input_fn_needs_six
 #print axioms OmegaCodex.WitnessedPackageComposition.boolFnPointed_emission_singleton
 #print axioms OmegaCodex.WitnessedPackageComposition.five_input_package_obstruction
+#print axioms OmegaCodex.WitnessedPackageComposition.behavioralEq_iff_obs_and_succ
+#print axioms OmegaCodex.WitnessedPackageComposition.withinClassUpdate_run_observe_eq
+#print axioms OmegaCodex.WitnessedPackageComposition.withinClassUpdate_behavioralEq_iff
+#print axioms OmegaCodex.WitnessedPackageComposition.outsideCone_run_eq
+#print axioms OmegaCodex.WitnessedPackageComposition.outsideCone_behavioralEq_iff
+#print axioms OmegaCodex.WitnessedPackageComposition.crossClassUpdate_splits_and_merges
+#print axioms OmegaCodex.WitnessedPackageComposition.decodeCfg_initCfg
+#print axioms OmegaCodex.WitnessedPackageComposition.readBits_length_le_countSome
+#print axioms OmegaCodex.WitnessedPackageComposition.step_countSome_le
+#print axioms OmegaCodex.WitnessedPackageComposition.runClocked_steps_le
+#print axioms OmegaCodex.WitnessedPackageComposition.runClocked_size_law
+#print axioms OmegaCodex.WitnessedPackageComposition.seqCleanTM0_out
+#print axioms OmegaCodex.WitnessedPackageComposition.seqCleanTM0_steps
+#print axioms OmegaCodex.WitnessedPackageComposition.fnModel_allTrue_const_budget
+#print axioms OmegaCodex.WitnessedPackageComposition.tm0_no_const_budget_decides_allTrue
