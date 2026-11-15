@@ -1,0 +1,186 @@
+{
+  "schema": "omega.lggr.main_integration/1",
+  "pr": 175,
+  "base": "bc63c8707b54d93cf05c54ca6444547be3dc56e3",
+  "source_head": "87a8f232b6d5e5bec02ac724a4861864df090d57",
+  "notes": {
+    "regression_tests": 247,
+    "numerical_tests": 6,
+    "linker_environment": {
+      "_LINK_": "/DEBUG:NONE"
+    },
+    "no_lean_or_product_gate_input_changes": true,
+    "scope": "Numerical F3 helper port; real-analysis/mean-value completion remains open."
+  },
+  "execution": [
+    {
+      "label": "rust-build",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-rust-build.txt",
+      "sha256": "f73a8b08c45288c1d2fa9bcabd0c19a1215a80a4db98ea13b9dca1482ad501e3",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "fisher-compile",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-fisher-compile.txt",
+      "sha256": "094526d5391f6cccee1449184e617ceebeb004e46916bdfa507cf775192545ce",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "activation-density",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-activation-density.txt",
+      "sha256": "748a20a4878b81734cac2bddc243f5232dc70cb6b2a315492ca6907704b846a8",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 6,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    },
+    {
+      "label": "dag",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-dag.txt",
+      "sha256": "3a557ad8d2c4778dfa80ffc0d5fab374bebb8a515becbbd333a4d8713b4dda95",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "audit",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-audit.txt",
+      "sha256": "7ba8dcbf3b163861dfc171d78bd73cfb25be32a90f82eeed0ae93850b5e4ffe2",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "catalog",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-catalog.txt",
+      "sha256": "0b8c8640e6aa0b1b436d2e1c75d74d8e689a7976783085dcbda4967fb195df3a",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "spine",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-spine.txt",
+      "sha256": "a12c6cbf73e90c648fb02b3f35ca0c55e06fa9c478f6f10acd2e2e4aeef48d14",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "atlas-generate",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-atlas-generate.txt",
+      "sha256": "9c9319ac4e9eeb42007586e84505b3bcba0ec4d63d7a1ee24b138cf6eae67325",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "atlas",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-atlas.txt",
+      "sha256": "674829601a1265137bd55bf260e711f99f7760852f504068e419dfa8731049bd",
+      "status": "PASS",
+      "test_results": []
+    },
+    {
+      "label": "regressions",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-regressions.txt",
+      "sha256": "ea8a76c404f773ddc28aa109c65b7b356ff247a6ed34211369f294c5572e4ab8",
+      "status": "PASS",
+      "test_results": [
+        {
+          "result": "ok",
+          "passed": 11,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 21,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 3,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 32,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 126,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 23,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 13,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 7,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 5,
+          "failed": 0,
+          "ignored": 0
+        },
+        {
+          "result": "ok",
+          "passed": 6,
+          "failed": 0,
+          "ignored": 0
+        }
+      ]
+    }
+  ],
+  "checked_sources": [
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "sha256": "4f364701f1ace6cbe8504c64267f1e8002cb4463855c818a08acc3f33eff4c00"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_density.rs",
+      "sha256": "b6ee51280b4906324aa0ff025c4024de5618a8ecdaae92e643a8c0f96903adfa"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+      "sha256": "c3b9502e220279342ad26d5a31e18b0f3f952bb05a3b61810959cc4c378e9334"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean",
+      "sha256": "91b6fb6c28c1679f2f7091cbc4ac0490b6b77cf9e2ec8effb5cbcef50a74d896"
+    }
+  ],
+  "published_lggr_source_modified": false,
+  "lggr_deletion_eligible": false,
+  "verification_limits": [
+    "Local direct gates; no hosted Actions claimed.",
+    "Author integration review; no independent review claimed.",
+    "Historical source manifests and receipts remain byte-preserved."
+  ],
+  "execution_head_before_merge": "e2f41295a95f1c3bc4f3a75fc7f9c722a52cdb3c",
+  "recorded_at": "2026-11-15T05:13:44.950Z"
+}

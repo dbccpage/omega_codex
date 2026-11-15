@@ -163,3 +163,11 @@ OWE-59 reuses it for real entropy. They are related host debts, not constructed
 hosts; F2 closure would not automatically discharge either. Optimum existence,
 sufficiency, uniqueness, F3/single crossing and empirical identification of C,D
 remain separate. No compiler/hardware work is resumed.
+
+## Subsequent interval-domain slice
+
+The separately authorized [interval-domain implementation](../f2_interval_domain/README.md)
+addresses obligation 5 over the existing scalar interface: domain derivatives
+of subtype curves agree with arbitrary extensions at interior points, and F2
+transports to those curves. The real-carrier, order and native-topology obligations
+above remain open. The historical audit fixtures and records are unchanged.

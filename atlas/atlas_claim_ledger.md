@@ -9536,9 +9536,170 @@ For supplied field-valued C and D differentiable at a with derivatives c and d, 
 - Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
 
 
+<a id="der-373"></a>
+
+## DER-373 · External journal pins reject shorter histories
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Given a separately retained head pin, a journal whose record count is strictly shorter fails exact head verification even if the reported head token equals the pinned token.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_373/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-374"></a>
+
+## DER-374 · Single-segment journal recovery separates an unacknowledged tail
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+With a pin at a nonempty position in the current segment, recovery returns a partial result exactly when there is one extra record and its verified predecessor is the pinned head. An absent pin yields unverifiable.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_374/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-375"></a>
+
+## DER-375 · Accepted dispatch reservations preserve three resource limits
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+From a spend vector within its call, token and cost limits, every successful finite run of fresh reservations returns a vector within all three limits.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_375/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-376"></a>
+
+## DER-376 · Pending charges and settlement without overrun
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+A pending reservation continues to consume its reserved amount. Replacing that charge with actual usage at most the reserved amount preserves a previously satisfied limit. An extra reservation that would exceed the pending total is inadmissible.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_376/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-377"></a>
+
+## DER-377 · Learned guard activation requires scoped host evidence
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+After validation of the guard, scope and profile, the projected activation decision is positive exactly when external admission is present, suspension is absent, host health is positive and both observations match the requested subject.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_377/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-378"></a>
+
+## DER-378 · Acknowledged requests replay the stored outcome
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If the first matching key in an acknowledged prefix has outcome a, then appending any suffix preserves the stored-a decision for that key and the replay selects no execution.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_378/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-379"></a>
+
+## DER-379 · Child receipts require every bound parent
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If a child lists a required parent key and digest, and current lookup for that key is missing or differs, then the child's parent binding check fails.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_379/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-380"></a>
+
+## DER-380 · Expired attestations remain expired as time advances
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+The verifier's issue window uses inclusive issuance and exclusive expiry. If the expiry has been reached, the time check refuses at every later supplied time.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_380/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-381"></a>
+
+## DER-381 · False-positive rates require true-negative counts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a fixed positive false-positive count, distinct true-negative counts give unequal false-positive rates by exact cross multiplication. Fixing the reported true-positive and false-positive totals therefore leaves the false-positive rate undetermined without true-negative information.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_381/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-382"></a>
+
+## DER-382 · Pooling preserves a shared false-discovery bound
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If two count panels meet the same upper bound by exact cross multiplication, the summed panel meets it too. With a positive threshold denominator and nonempty panels, this is a bound on the pooled false-discovery proportion.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_382/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
 <a id="der-9127"></a>
 
-## DER-9127 · LGGR F3: strict reversal with an explicit mean-value premise
+## DER-9127 · LGGR F2: interval curves and extension-independent interior derivatives
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 &lt; a &lt; 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.
+
+- [Registration](../dag/derivations/09_information/f2_interval_registration/README.md), [Lean](../dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean), [receipt](../dag/derivations/09_information/f2_interval_registration/lean.json).
+
+<a id="der-383"></a>
+
+## DER-383 · Equal crash evidence blocks exactly-once retry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.
+
+
+<a id="der-9132"></a>
+
+## DER-9132 · LGGR F3: strict reversal with an explicit mean-value premise
 
 **DERIVED** · `DERIVED_CONDITIONALLY` · Outside models and analysis
 
@@ -9546,16 +9707,22 @@ For a supplied decidably ordered field and lo&lt;=star&lt;=hi, derivatives on th
 
 - [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
 
+
+- [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
+
+Current registration: [F3 identifier reconciliation and preserved evidence](../dag/derivations/09_information/f3_main_integration/README.md).
+
+
 <a id="owe-204"></a>
 
 ## OWE-204 · LGGR F3: real-host and mean-value existence obligation
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
 
-Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
+Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9132 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
 
 - [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md).
 
-### 2026-11-14 — DER-9127 published numerical helper port
+### 2026-11-14 — DER-9132 published numerical helper port
 
-[The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9127 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.
+[The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9132 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.

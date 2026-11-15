@@ -416,6 +416,14 @@ Added [DER-9123](../dag/derivations/09_information/der_9123_constructive_ordered
 
 Added [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md), reusing the unchanged current Omega rational quotient and proof terms through standard field/order instances. Connected the [Atlas](atlas.md), [ledger](atlas_claim_ledger.md), DAG, source custody and exact executable comparison. F2 remains incomplete; published artifacts and all LGGR files remain preserved.
 
+### 2026-11-14 · Effect acknowledgement crash replay
+
+Registered [DER-383](atlas_claim_ledger.md#der-383) after Anomalon repeated a local keyed effect whose outcome had not reached the journal before process termination. Three axiom-free Lean theorems and two Rust controls verify the scoped obstruction and the sufficiency of correct readback. The Atlas and ledger cover 591 DAG entries.
+
+### 2026-11-14 · Omega Engine evidence and resource contracts
+
+Registered [DER-373 through DER-382](atlas_claim_ledger.md#der-373) from the pinned Anomalon replay, resource, authority and regulation sources. The batch includes 12 Lean theorems with a source-bound axiom receipt and ten finite Rust controls with an execution receipt. The Atlas and ledger cover 590 DAG entries.
+
 ### 2026-11-14 — DER-9124 refreshed main integration
 
 [DER-9124](../dag/derivations/09_information/der_9124_constructive_rational_host.md) is reconciled with main ba44810daa849e9c32de46ef3c2d0817cbcabc9a. Original host proof and execution evidence are preserved; current integration gates have a separate record and separate S3/S4 receipts. F2 remains incomplete and no deletion is enabled.
@@ -438,3 +446,16 @@ A source-compatible real host and mean-value existence theorem remain open (OWE-
 ### 2026-11-14 — DER-9127 published numerical helper port
 
 [The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9127 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.
+## 2026-11-14 — F2 interval-domain registration
+
+[DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain
+theorems from PR #180 with a separate source-bound receipt and type census.
+The original proof and historical evidence are unchanged. The Atlas and ledger
+now cover 592 DAG nodes after integrating the ten Engine evidence nodes and the
+crash-window result. Real-host specialization remains open; no complete F2
+import or deletion eligibility is claimed. See the
+[registration report](../dag/derivations/09_information/f2_interval_registration/README.md).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.

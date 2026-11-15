@@ -136,3 +136,17 @@ dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json whit
 # Preserve source-bound real-host audit fixtures and fresh execution evidence.
 dag/derivations/09_information/f2_real_host_audit/** -text
 dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the scoped interval-domain proof, oracle and receipt bytes.
+dag/derivations/09_information/f2_interval_domain/** -text
+dag/derivations/09_information/f2_interval_domain/*.txt whitespace=cr-at-eol,-blank-at-eof
+# Preserve the separate registration receipt and exact theorem-type census.
+dag/derivations/09_information/f2_interval_registration/** -text
+
+# Process replay inputs kept at the exact tested bytes.
+dag/derivations/06_wdp/effect_ack_crash/replay_* -text
+/dag/derivations/09_information/f3_main_integration/execution/** -text -whitespace
+
+# Preserve F2 correspondence execution logs at their tested bytes.
+dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f3_numeric_main_integration/execution/** -text -whitespace
