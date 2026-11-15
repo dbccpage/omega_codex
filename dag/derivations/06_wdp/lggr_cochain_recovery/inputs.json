@@ -65,7 +65,7 @@
     {
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/Oracle.lean",
       "raw": false,
-      "sha256": "a93fd04ed61f2c302a479640f171230cbf979cc6e9dd284f81ef5ce655976b42"
+      "sha256": "1c1bdd61e569c29637a9be9c50ace2b903efdba63e154b18eed699b5302d7a99"
     },
     {
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean",

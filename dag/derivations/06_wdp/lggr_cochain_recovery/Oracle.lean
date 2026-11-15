@@ -88,4 +88,3 @@ def main (args : List String) : IO Unit := do
     else if t[0]! == "F" then forest t; forests := forests+1
     else require false "row kind"
   IO.println s!"COCHAIN_VERIFIED {cycles} cycles {forests} forests"
-
