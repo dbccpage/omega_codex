@@ -4326,6 +4326,4455 @@ theorem freshState_merges_into_existing_class {State Context Readout : Type _}
 
 end ClosedCarrierBehavioralQuotient
 
+/-! ### Part 14: Multi-Tape TM0 PairTransport (`pmap`, `guard`, `OWE-54`) and Exponential Separation -/
+
+section MultiTapePairTransport
+
+open OmegaCodex.Computation.TuringRewriting
+open OmegaCodex.Computation.PolyTimeClasses
+
+private theorem replicate_default_add (a b : Nat) :
+    List.replicate a (default : TmCell) ++ List.replicate b default =
+      List.replicate (a + b) default := by
+  induction a with
+  | zero => simp
+  | succ a ih =>
+    rw [List.replicate_succ, List.cons_append, ih, Nat.succ_add, List.replicate_succ]
+
+private theorem blankEq_refl_list (l : List TmCell) : BlankEq l l :=
+  ⟨0, 0, rfl⟩
+
+private theorem blankEq_trans_list {a b c : List TmCell}
+    (hab : BlankEq a b) (hbc : BlankEq b c) : BlankEq a c := by
+  obtain ⟨na, mb, h1⟩ := hab
+  obtain ⟨nb, mc, h2⟩ := hbc
+  refine ⟨na + nb, mc + mb, ?_⟩
+  have h1' : a ++ List.replicate (na + nb) default = b ++ List.replicate (nb + mb) default := by
+    rw [← replicate_default_add na nb, ← List.append_assoc, h1, List.append_assoc,
+      replicate_default_add, Nat.add_comm mb nb]
+  have h2' : b ++ List.replicate (nb + mb) default = c ++ List.replicate (mc + mb) default := by
+    rw [← replicate_default_add nb mb, ← List.append_assoc, h2, List.append_assoc,
+      replicate_default_add]
+  exact h1'.trans h2'
+
+private theorem cfgEq_trans {Λ : Type} {a b c : Cfg TmCell Λ}
+    (hab : CfgEq a b) (hbc : CfgEq b c) : CfgEq a c :=
+  ⟨hab.1.trans hbc.1, hab.2.1.trans hbc.2.1,
+    blankEq_trans_list hab.2.2.1 hbc.2.2.1,
+    blankEq_trans_list hab.2.2.2 hbc.2.2.2⟩
+
+private theorem cfgEq_refl_work {Λ : Type} (c : Cfg TmCell Λ) : CfgEq c c :=
+  ⟨rfl, rfl, blankEq_refl_list _, blankEq_refl_list _⟩
+
+private theorem cfgEq_symm_work {Λ : Type} {a b : Cfg TmCell Λ} (h : CfgEq a b) : CfgEq b a := by
+  obtain ⟨n1, m1, h1⟩ := h.2.2.1
+  obtain ⟨n2, m2, h2⟩ := h.2.2.2
+  exact ⟨h.1.symm, h.2.1.symm, ⟨m1, n1, h1.symm⟩, ⟨m2, n2, h2.symm⟩⟩
+
+private theorem allNone_blankEq {l : List TmCell}
+    (h : ∀ x ∈ l, x = none) : BlankEq l [] := by
+  induction l with
+  | nil => exact ⟨0, 0, rfl⟩
+  | cons a xs ih =>
+    have ha : a = none := h a (List.mem_cons_self ..)
+    have hxs : ∀ x ∈ xs, x = none := fun x hx => h x (List.mem_cons_of_mem _ hx)
+    obtain ⟨n, m, hm⟩ := ih hxs
+    refine ⟨n, m + 1, ?_⟩
+    subst ha
+    change none :: (xs ++ List.replicate n default) = List.replicate (m + 1) default
+    rw [hm, List.nil_append, List.replicate_succ]
+    rfl
+
+private theorem blankEq_nil_allNone {l : List TmCell}
+    (h : BlankEq l []) : ∀ x ∈ l, x = none := by
+  obtain ⟨n, m, hm⟩ := h
+  intro x hx
+  have hx' : x ∈ l ++ List.replicate n default := List.mem_append_left _ hx
+  rw [hm, List.nil_append] at hx'
+  exact List.eq_of_mem_replicate hx'
+
+private theorem runMultiClocked_step_eq {k : Nat} (M : MultiMachine k)
+    (n : Nat) (c₀ c₁ c₂ : MultiCfg k) (s : Nat)
+    (h1 : stepMulti M c₀ = some c₁)
+    (h2 : runMultiClocked M n c₁ = (c₂, s)) :
+    runMultiClocked M (n + 1) c₀ = (c₂, s + 1) := by
+  change (match stepMulti M c₀ with
+    | none => (c₀, 0)
+    | some c' =>
+      let r := runMultiClocked M n c'
+      (r.1, r.2 + 1)) = (c₂, s + 1)
+  rw [h1]
+  dsimp only
+  rw [h2]
+
+private theorem runMultiClocked_chain {k : Nat} (M : MultiMachine k)
+    (s f : Nat) (c₀ c₁ : MultiCfg k)
+    (hs : runMultiClocked M s c₀ = (c₁, s)) :
+    runMultiClocked M (s + f) c₀ =
+      ((runMultiClocked M f c₁).1, s + (runMultiClocked M f c₁).2) := by
+  induction s generalizing c₀ with
+  | zero =>
+    simp only [Nat.zero_add] at hs ⊢
+    change (c₀, 0) = (c₁, 0) at hs
+    injection hs with hc _
+    subst hc
+    rfl
+  | succ s ih =>
+    rw [Nat.succ_add]
+    change (match stepMulti M c₀ with
+      | none => (c₀, 0)
+      | some c' =>
+        let r := runMultiClocked M s c'
+        (r.1, r.2 + 1)) = (c₁, s + 1) at hs
+    cases hst : stepMulti M c₀ with
+    | none =>
+      rw [hst] at hs
+      injection hs with _ h0
+      exact absurd h0 (Nat.zero_ne_add_one s)
+    | some c' =>
+      rw [hst] at hs
+      dsimp only at hs
+      have hs' : runMultiClocked M s c' = (c₁, s) := by
+        cases hrc : runMultiClocked M s c' with
+        | mk r1 r2 =>
+          rw [hrc] at hs
+          injection hs with h1 h2
+          subst h1
+          have : r2 = s := Nat.add_right_cancel h2
+          subst this
+          rfl
+      have hih := ih c' hs'
+      have hstep := runMultiClocked_step_eq M (s + f) c₀ c' _ _ hst hih
+      rw [hstep]
+      exact Prod.ext rfl (by omega)
+
+private theorem runMultiClocked_halted_const {k : Nat} (M : MultiMachine k)
+    (f : Nat) (c : MultiCfg k) (hc : stepMulti M c = none) :
+    runMultiClocked M f c = (c, 0) := by
+  cases f with
+  | zero => rfl
+  | succ f =>
+    change (match stepMulti M c with
+      | none => (c, 0)
+      | some c' =>
+        let r := runMultiClocked M f c'
+        (r.1, r.2 + 1)) = (c, 0)
+    rw [hc]
+
+private theorem runMultiClocked_finish {k : Nat} (M : MultiMachine k)
+    (s extra : Nat) (c₀ c₁ : MultiCfg k)
+    (hs : runMultiClocked M s c₀ = (c₁, s))
+    (hhalt : stepMulti M c₁ = none) :
+    runMultiClocked M (s + extra) c₀ = (c₁, s) := by
+  rw [runMultiClocked_chain M s extra c₀ c₁ hs,
+    runMultiClocked_halted_const M extra c₁ hhalt, Nat.add_zero]
+
+private theorem encodeRight_cons (b : Bool) (bs : List Bool) :
+    encodeRight (b :: bs) = some b :: encodeRight bs := rfl
+
+private theorem encodeRight_nil : encodeRight [] = [] := rfl
+
+private theorem encodeRight_append_list (a b : List Bool) :
+    encodeRight (a ++ b) = encodeRight a ++ encodeRight b := by
+  induction a with
+  | nil => rfl
+  | cons x xs ih => simp only [List.cons_append, encodeRight_cons, ih]
+
+private theorem readBits_encodeRight_append_blank (bs : List Bool) (r : List TmCell)
+    (hr : ∀ c ∈ r, c = none) :
+    readBits (encodeRight bs ++ r) = bs := by
+  induction bs with
+  | nil =>
+    rw [encodeRight_nil, List.nil_append]
+    cases r with
+    | nil => rfl
+    | cons x xs =>
+      have hx : x = none := hr x (List.mem_cons_self ..)
+      subst hx
+      rfl
+  | cons b bs ih =>
+    rw [encodeRight_cons, List.cons_append]
+    exact congrArg (b :: ·) ih
+
+private theorem blankEq_encodeRight_decomp (bs : List Bool) (r : List TmCell)
+    (hr : BlankEq r (encodeRight bs)) :
+    ∃ ir, (∀ c ∈ ir, c = none) ∧ r = encodeRight bs ++ ir := by
+  induction bs generalizing r with
+  | nil =>
+    refine ⟨r, blankEq_nil_allNone hr, rfl⟩
+  | cons b bs ih =>
+    obtain ⟨n, m, hnm⟩ := hr
+    cases r with
+    | nil =>
+      rw [List.nil_append, encodeRight_cons] at hnm
+      cases n with
+      | zero => simp at hnm
+      | succ n' =>
+        rw [List.replicate_succ] at hnm
+        injection hnm with hfalse
+        have hbad : (none : TmCell) = some b := hfalse
+        cases hbad
+    | cons c cs =>
+      rw [List.cons_append, encodeRight_cons, List.cons_append] at hnm
+      injection hnm with hc htail
+      subst hc
+      have hsub : BlankEq cs (encodeRight bs) := ⟨n, m, htail⟩
+      obtain ⟨ir, hir, rfl⟩ := ih cs hsub
+      exact ⟨ir, hir, rfl⟩
+
+private theorem dbl_append_list (a b : List Bool) : dbl (a ++ b) = dbl a ++ dbl b := by
+  induction a with
+  | nil => rfl
+  | cons x xs ih => simp only [List.cons_append, dbl, ih]
+
+private def wrapWorkOps {k : Nat}
+    (w0 w1 w2 : Option (Stmt TmCell))
+    (whOps : Fin k → Option (Stmt TmCell)) :
+    Fin (3 + k) → Option (Stmt TmCell) :=
+  fun i =>
+    match _ : i.1 with
+    | 0 => w0
+    | 1 => w1
+    | 2 => w2
+    | n + 3 => whOps ⟨n, by omega⟩
+
+private def wrapWorks {k : Nat}
+    (w0 w1 w2 : WorkTape)
+    (wh : Fin k → WorkTape) :
+    Fin (3 + k) → WorkTape :=
+  fun i =>
+    match _ : i.1 with
+    | 0 => w0
+    | 1 => w1
+    | 2 => w2
+    | n + 3 => wh ⟨n, by omega⟩
+
+private theorem applyTapeOp_wrapWorks {k : Nat}
+    (o0 o1 o2 : Option (Stmt TmCell)) (oh : Fin k → Option (Stmt TmCell))
+    (w0 w1 w2 : WorkTape) (wh : Fin k → WorkTape) :
+    (fun i : Fin (3 + k) =>
+      applyTapeOp (wrapWorkOps o0 o1 o2 oh i) (wrapWorks w0 w1 w2 wh i)) =
+    wrapWorks (applyTapeOp o0 w0) (applyTapeOp o1 w1) (applyTapeOp o2 w2)
+      (fun j => applyTapeOp (oh j) (wh j)) := by
+  funext i
+  rcases i with ⟨v, hv⟩
+  match v with
+  | 0 => rfl
+  | 1 => rfl
+  | 2 => rfl
+  | n + 3 => rfl
+
+private theorem wrapWorks_all_empty (k : Nat) :
+    wrapWorks emptyWorkTape emptyWorkTape emptyWorkTape (fun _ : Fin k => emptyWorkTape) =
+    (fun _ : Fin (3 + k) => emptyWorkTape) := by
+  funext i
+  rcases i with ⟨v, hv⟩
+  match v with
+  | 0 => rfl
+  | 1 => rfl
+  | 2 => rfl
+  | n + 3 => rfl
+
+private theorem wrapWorks_readHeads {k : Nat}
+    (w0 w1 w2 : WorkTape) (wh : Fin k → WorkTape) :
+    (fun j : Fin k => (wrapWorks w0 w1 w2 wh ⟨j.1 + 3, by omega⟩).head) =
+    (fun j : Fin k => (wh j).head) := by
+  funext j
+  rfl
+
+private theorem wrapWorks_zero {k : Nat} (w0 w1 w2 : WorkTape) (wh : Fin k → WorkTape)
+    (h0 : 0 < 3 + k) :
+    wrapWorks w0 w1 w2 wh ⟨0, h0⟩ = w0 := rfl
+
+private theorem wrapWorks_one {k : Nat} (w0 w1 w2 : WorkTape) (wh : Fin k → WorkTape)
+    (h1 : 1 < 3 + k) :
+    wrapWorks w0 w1 w2 wh ⟨1, h1⟩ = w1 := rfl
+
+private theorem wrapWorks_two {k : Nat} (w0 w1 w2 : WorkTape) (wh : Fin k → WorkTape)
+    (h2 : 2 < 3 + k) :
+    wrapWorks w0 w1 w2 wh ⟨2, h2⟩ = w2 := rfl
+
+private abbrev noWork3 (k : Nat) : Fin (3 + k) → Option (Stmt TmCell) :=
+  wrapWorkOps none none none (fun _ => none)
+
+private abbrev opW0 (k : Nat) (s : Stmt TmCell) : Fin (3 + k) → Option (Stmt TmCell) :=
+  wrapWorkOps (some s) none none (fun _ => none)
+
+private abbrev opW1 (k : Nat) (s : Stmt TmCell) : Fin (3 + k) → Option (Stmt TmCell) :=
+  wrapWorkOps none (some s) none (fun _ => none)
+
+private abbrev opW2 (k : Nat) (s : Stmt TmCell) : Fin (3 + k) → Option (Stmt TmCell) :=
+  wrapWorkOps none none (some s) (fun _ => none)
+
+private def w0Active (xs : List Bool) (r0 : List TmCell) : WorkTape :=
+  match xs with
+  | [] => { q := (), head := none, left := [], right := r0 }
+  | b :: xs' => { q := (), head := some b, left := xs'.map some, right := r0 }
+
+private def ioReading (il : List TmCell) (xs : List Bool) (ir : List TmCell) : WorkTape :=
+  match xs with
+  | [] => { q := (), head := none, left := il, right := ir }
+  | b :: bs => { q := (), head := some b, left := il, right := encodeRight bs ++ ir }
+
+private def ioBefore (il : List TmCell) (acc : List Bool) (ir : List TmCell) : WorkTape :=
+  { q := (), head := none, left := il, right := encodeRight acc ++ ir }
+
+/-- `MultiMachine` implementing `pmap h`: decodes `(x, y) = dec w` from `io` onto
+scratch tapes `w0, w1`, runs `h` starting at state `26 + h.start` with `w0, w1, w2`
+preserved, captures `z = out h x` onto `w2`, and writes `tpair z y` cleanly back to `io`. -/
+def pmapMultiMach (h : MultiTapeTM0) : MultiMachine (3 + h.numWork) :=
+  fun q ioHd wHd =>
+    let k := h.numWork
+    let idx0 : Fin (3 + k) := ⟨0, by omega⟩
+    let idx1 : Fin (3 + k) := ⟨1, by omega⟩
+    let idx2 : Fin (3 + k) := ⟨2, by omega⟩
+    match q with
+    | 0 =>
+      match ioHd with
+      | none => some (9, none, opW0 k Stmt.moveLeft)
+      | some false => some (1, some (Stmt.write none), noWork3 k)
+      | some true => some (3, some (Stmt.write none), noWork3 k)
+    | 1 => some (2, some Stmt.moveRight, noWork3 k)
+    | 2 =>
+      match ioHd with
+      | none => some (9, none, opW0 k Stmt.moveLeft)
+      | some false => some (5, some (Stmt.write none), opW0 k (Stmt.write (some false)))
+      | some true => some (6, some (Stmt.write none), noWork3 k)
+    | 3 => some (4, some Stmt.moveRight, noWork3 k)
+    | 4 =>
+      match ioHd with
+      | none => some (9, none, opW0 k Stmt.moveLeft)
+      | some true => some (5, some (Stmt.write none), opW0 k (Stmt.write (some true)))
+      | some false => some (6, some (Stmt.write none), noWork3 k)
+    | 5 => some (0, some Stmt.moveRight, opW0 k Stmt.moveRight)
+    | 6 => some (7, some Stmt.moveRight, noWork3 k)
+    | 7 =>
+      match ioHd with
+      | some b => some (8, some (Stmt.write none), opW1 k (Stmt.write (some b)))
+      | none => some (9, none, opW0 k Stmt.moveLeft)
+    | 8 => some (7, some Stmt.moveRight, opW1 k Stmt.moveRight)
+    | 9 =>
+      match wHd idx0 with
+      | some b => some (10, some (Stmt.write (some b)), noWork3 k)
+      | none => some (26 + h.start, some Stmt.moveRight, noWork3 k)
+    | 10 => some (9, some Stmt.moveLeft, opW0 k Stmt.moveLeft)
+    | 11 =>
+      match ioHd with
+      | some b => some (12, some (Stmt.write none), opW2 k (Stmt.write (some b)))
+      | none => some (13, none, opW1 k Stmt.moveLeft)
+    | 12 => some (11, some Stmt.moveRight, opW2 k Stmt.moveRight)
+    | 13 =>
+      match wHd idx1 with
+      | some b => some (14, some (Stmt.write (some b)), noWork3 k)
+      | none => some (15, some (Stmt.write (some false)), noWork3 k)
+    | 14 => some (13, some Stmt.moveLeft, opW1 k Stmt.moveLeft)
+    | 15 => some (16, some Stmt.moveLeft, noWork3 k)
+    | 16 => some (17, some (Stmt.write (some true)), noWork3 k)
+    | 17 => some (18, some Stmt.moveLeft, opW2 k Stmt.moveLeft)
+    | 18 =>
+      match wHd idx2 with
+      | some b => some (19, some (Stmt.write (some b)), noWork3 k)
+      | none => some (25, some Stmt.moveRight, noWork3 k)
+    | 19 => some (20, some Stmt.moveLeft, noWork3 k)
+    | 20 =>
+      match wHd idx2 with
+      | some b => some (21, some (Stmt.write (some b)), noWork3 k)
+      | none => some (25, none, noWork3 k)
+    | 21 => some (18, some Stmt.moveLeft, opW2 k Stmt.moveLeft)
+    | 22 | 23 | 24 | 25 => none
+    | n + 26 =>
+      match h.mach n ioHd (fun j => wHd ⟨j.1 + 3, by omega⟩) with
+      | none => some (11, none, noWork3 k)
+      | some (q', ioOp, whOps) =>
+        some (q' + 26, ioOp, wrapWorkOps none none none whOps)
+
+private theorem runMultiClocked_succ {k : Nat} (M : MultiMachine k) (f : Nat) (c : MultiCfg k) :
+    runMultiClocked M (f + 1) c =
+      match stepMulti M c with
+      | none => (c, 0)
+      | some c' =>
+        let r := runMultiClocked M f c'
+        (r.1, r.2 + 1) := rfl
+
+private theorem runMultiClocked_step {k : Nat} (M : MultiMachine k) (n : Nat)
+    {c₀ c₁ c₂ : MultiCfg k} {s : Nat}
+    (h1 : stepMulti M c₀ = some c₁)
+    (h2 : runMultiClocked M n c₁ = (c₂, s)) :
+    runMultiClocked M (n + 1) c₀ = (c₂, s + 1) :=
+  runMultiClocked_step_eq M n c₀ c₁ c₂ s h1 h2
+
+private theorem allNone_cons_none {x : TmCell} {xs : List TmCell} (hx : x = none)
+    (hxs : ∀ c ∈ xs, c = none) : ∀ c ∈ (x :: xs), c = none := by
+  intro c hc
+  rcases List.mem_cons.mp hc with rfl | hc'
+  · exact hx
+  · exact hxs c hc'
+
+private theorem allNone_tail (l : List TmCell) (hl : ∀ c ∈ l, c = none) :
+    ∀ c ∈ l.tail, c = none := by
+  intro c hc
+  cases l with
+  | nil => contradiction
+  | cons _ xs => exact hl c (List.mem_cons_of_mem _ hc)
+
+private theorem allNone_eq_replicate (l : List TmCell) (hl : ∀ c ∈ l, c = none) :
+    l = List.replicate l.length none := by
+  induction l with
+  | nil => rfl
+  | cons x xs ih =>
+    have hx : x = none := hl x (List.mem_cons_self ..)
+    have hxs : ∀ c ∈ xs, c = none := fun c hc => hl c (List.mem_cons_of_mem _ hc)
+    subst hx
+    rw [List.length_cons, List.replicate_succ]
+    exact congrArg (none :: ·) (ih hxs)
+
+private theorem moveLeft_map_some (xs : List Bool) (r : List TmCell) :
+    applyTapeOp (some Stmt.moveLeft) { q := (), head := none, left := xs.map some, right := r } =
+    w0Active xs (none :: r) := by
+  cases xs <;> rfl
+
+private theorem moveLeft_w0Active_cons (b : Bool) (bs : List Bool) (r : List TmCell) :
+    applyTapeOp (some Stmt.moveLeft) (w0Active (b :: bs) r) =
+    w0Active bs (some b :: r) := by
+  cases bs <;> rfl
+
+private theorem moveLeft_ioWritten (il : List TmCell) (hil : ∀ c ∈ il, c = none)
+    (b : Bool) (acc : List Bool) (ir : List TmCell) :
+    applyTapeOp (some Stmt.moveLeft)
+      { q := (), head := some b, left := il, right := encodeRight acc ++ ir } =
+    ioBefore il.tail (b :: acc) ir := by
+  cases il with
+  | nil => rfl
+  | cons x xs =>
+    have hx : x = none := hil x (List.mem_cons_self ..)
+    subst hx
+    rfl
+
+private theorem moveRight_ioBlank (il : List TmCell) (bs : List Bool) :
+    applyTapeOp (some Stmt.moveRight)
+      { q := (), head := none, left := il, right := encodeRight bs ++ [] } =
+    ioReading (none :: il) bs [] := by
+  rw [List.append_nil]
+  cases bs with
+  | nil => rfl
+  | cons b bs' =>
+    dsimp only [ioReading]
+    rw [encodeRight_cons, List.append_nil]
+    rfl
+
+private theorem moveRight_ioBlank_cons (il : List TmCell) (b : Bool) (bs : List Bool)
+    (ir : List TmCell) :
+    applyTapeOp (some Stmt.moveRight)
+      { q := (), head := none, left := il, right := encodeRight (b :: bs) ++ ir } =
+    ioReading (none :: il) (b :: bs) ir := rfl
+
+private theorem moveRight_ioBlank_tail (il ir : List TmCell) (hir : ∀ c ∈ ir, c = none) :
+    applyTapeOp (some Stmt.moveRight) { q := (), head := none, left := il, right := ir } =
+    ioReading (none :: il) [] ir.tail := by
+  cases ir with
+  | nil => rfl
+  | cons c cs =>
+    have hc : c = none := hir c (List.mem_cons_self ..)
+    subst hc
+    rfl
+
+private theorem initWorkTape_eq_ioReading (u : List Bool) :
+    initWorkTape u = ioReading [] u [] := by
+  cases u with
+  | nil => rfl
+  | cons b bs =>
+    dsimp only [initWorkTape, initCfg, ioReading, encodeRight]
+    rw [List.append_nil]
+
+private theorem pmap_phase1_copyY (h : MultiTapeTM0)
+    (y revX prevY : List Bool) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none)
+    (wh : Fin h.numWork → WorkTape) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (pmapMultiMach h) (2 * y.length + 1)
+        { q := 7, io := ioReading il y [],
+          work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+            { q := (), head := none, left := prevY.map some, right := [] }
+            emptyWorkTape wh } =
+      ({ q := 9,
+         io := { q := (), head := none, left := il', right := [] },
+         work := wrapWorks (w0Active revX [none])
+           { q := (), head := none, left := (y.reverse ++ prevY).map some, right := [] }
+           emptyWorkTape wh },
+       2 * y.length + 1) := by
+  induction y generalizing prevY il with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := 7, io := ioReading il [] [],
+          work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+            { q := (), head := none, left := prevY.map some, right := [] }
+            emptyWorkTape wh } =
+        some { q := 9,
+               io := { q := (), head := none, left := il, right := [] },
+               work := wrapWorks (w0Active revX [none])
+                 { q := (), head := none, left := prevY.map some, right := [] }
+                 emptyWorkTape wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioReading]
+      rw [applyTapeOp_wrapWorks, moveLeft_map_some]
+      rfl
+    exact runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+  | cons b bs ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    obtain ⟨il', hil', hih⟩ := ih (b :: prevY) (none :: il) hil1
+    refine ⟨il', hil', ?_⟩
+    have hstep1 : stepMulti (pmapMultiMach h)
+        { q := 7,
+          io := ioReading il (b :: bs) [],
+          work := wrapWorks
+            { q := (), head := none, left := revX.map some, right := [] }
+            { q := (), head := none, left := prevY.map some, right := [] }
+            emptyWorkTape wh } =
+        some { q := 8,
+               io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+               work := wrapWorks
+                 { q := (), head := none, left := revX.map some, right := [] }
+                 { q := (), head := some b, left := prevY.map some, right := [] }
+                 emptyWorkTape wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioReading]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    have hstep2 : stepMulti (pmapMultiMach h)
+        { q := 8,
+          io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+          work := wrapWorks
+            { q := (), head := none, left := revX.map some, right := [] }
+            { q := (), head := some b, left := prevY.map some, right := [] }
+            emptyWorkTape wh } =
+        some { q := 7,
+               io := ioReading (none :: il) bs [],
+               work := wrapWorks
+                 { q := (), head := none, left := revX.map some, right := [] }
+                 { q := (), head := none, left := (b :: prevY).map some, right := [] }
+                 emptyWorkTape wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [applyTapeOp_wrapWorks, moveRight_ioBlank]
+      rfl
+    have h2 := runMultiClocked_step (pmapMultiMach h) (2 * bs.length + 1) hstep2 hih
+    have h1 := runMultiClocked_step (pmapMultiMach h) ((2 * bs.length + 1) + 1) hstep1 h2
+    have hsteps : 2 * (b :: bs).length + 1 = ((2 * bs.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem pmap_phase1_aux (h : MultiTapeTM0) (N : Nat) :
+    ∀ (w : List Bool), w.length ≤ N →
+    ∀ revX il, (∀ c ∈ il, c = none) →
+    ∀ (wh : Fin h.numWork → WorkTape),
+    ∃ il' s, s ≤ 2 * w.length + 3 ∧ (∀ c ∈ il', c = none) ∧
+      runMultiClocked (pmapMultiMach h) s
+        { q := 0, io := ioReading il w [],
+          work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+            emptyWorkTape emptyWorkTape wh } =
+      ({ q := 9,
+         io := { q := (), head := none, left := il', right := [] },
+         work := wrapWorks (w0Active ((dec w).1.reverse ++ revX) [none])
+           { q := (), head := none, left := (dec w).2.reverse.map some, right := [] }
+           emptyWorkTape wh },
+       s) := by
+  induction N with
+  | zero =>
+    intro w hlen revX il hil wh
+    have hwnil : w = [] := List.eq_nil_of_length_eq_zero (by omega)
+    subst hwnil
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := 0, io := ioReading il [] [],
+          work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+            emptyWorkTape emptyWorkTape wh } =
+        some { q := 9,
+               io := { q := (), head := none, left := il, right := [] },
+               work := wrapWorks (w0Active revX [none]) emptyWorkTape emptyWorkTape wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioReading]
+      rw [applyTapeOp_wrapWorks, moveLeft_map_some]
+      rfl
+    exact ⟨il, 1, by omega, hil, runMultiClocked_step (pmapMultiMach h) 0 hstep rfl⟩
+  | succ N ih =>
+    intro w hlen revX il hil wh
+    match w with
+    | [] =>
+      have hstep : stepMulti (pmapMultiMach h)
+          { q := 0, io := ioReading il [] [],
+            work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+              emptyWorkTape emptyWorkTape wh } =
+          some { q := 9,
+                 io := { q := (), head := none, left := il, right := [] },
+                 work := wrapWorks (w0Active revX [none]) emptyWorkTape emptyWorkTape wh } := by
+        dsimp only [stepMulti, pmapMultiMach, ioReading]
+        rw [applyTapeOp_wrapWorks, moveLeft_map_some]
+        rfl
+      exact ⟨il, 1, by omega, hil, runMultiClocked_step (pmapMultiMach h) 0 hstep rfl⟩
+    | [b] =>
+      have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+      refine ⟨none :: il, 3, by simp, hil1, ?_⟩
+      cases b with
+      | false =>
+        have hs1 : stepMulti (pmapMultiMach h)
+            { q := 0, io := ioReading il [false] [],
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 1, io := { q := (), head := none, left := il, right := [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach, ioReading, encodeRight]
+          rw [applyTapeOp_wrapWorks]
+          rfl
+        have hs2 : stepMulti (pmapMultiMach h)
+            { q := 1, io := { q := (), head := none, left := il, right := [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 2, io := { q := (), head := none, left := none :: il, right := [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach]
+          rw [applyTapeOp_wrapWorks]
+          rfl
+        have hs3 : stepMulti (pmapMultiMach h)
+            { q := 2, io := { q := (), head := none, left := none :: il, right := [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 9, io := { q := (), head := none, left := none :: il, right := [] },
+                   work := wrapWorks (w0Active revX [none]) emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach]
+          rw [applyTapeOp_wrapWorks, moveLeft_map_some]
+          rfl
+        exact runMultiClocked_step (pmapMultiMach h) 2 hs1
+          (runMultiClocked_step (pmapMultiMach h) 1 hs2
+            (runMultiClocked_step (pmapMultiMach h) 0 hs3 rfl))
+      | true =>
+        have hs1 : stepMulti (pmapMultiMach h)
+            { q := 0, io := ioReading il [true] [],
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 3, io := { q := (), head := none, left := il, right := [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach, ioReading, encodeRight]
+          rw [applyTapeOp_wrapWorks]
+          rfl
+        have hs2 : stepMulti (pmapMultiMach h)
+            { q := 3, io := { q := (), head := none, left := il, right := [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 4, io := { q := (), head := none, left := none :: il, right := [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach]
+          rw [applyTapeOp_wrapWorks]
+          rfl
+        have hs3 : stepMulti (pmapMultiMach h)
+            { q := 4, io := { q := (), head := none, left := none :: il, right := [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 9, io := { q := (), head := none, left := none :: il, right := [] },
+                   work := wrapWorks (w0Active revX [none]) emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach]
+          rw [applyTapeOp_wrapWorks, moveLeft_map_some]
+          rfl
+        exact runMultiClocked_step (pmapMultiMach h) 2 hs1
+          (runMultiClocked_step (pmapMultiMach h) 1 hs2
+            (runMultiClocked_step (pmapMultiMach h) 0 hs3 rfl))
+    | a :: b :: rest =>
+      have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+      have hil2 : ∀ c ∈ (none :: none :: il), c = none := allNone_cons_none rfl hil1
+      by_cases hab : a = b
+      · subst hab
+        have hrest_len : rest.length ≤ N := by simp at hlen; omega
+        obtain ⟨il', s_r, hs_r, hil', hih⟩ := ih rest hrest_len (a :: revX) (none :: none :: il) hil2 wh
+        refine ⟨il', s_r + 4, by simp [List.length_cons]; omega, hil', ?_⟩
+        have hs1 : stepMulti (pmapMultiMach h)
+            { q := 0, io := ioReading il (a :: a :: rest) [],
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := cond a 3 1,
+                   io := { q := (), head := none, left := il, right := some a :: (encodeRight rest ++ []) },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          cases a <;>
+          · dsimp only [stepMulti, pmapMultiMach, ioReading, encodeRight_cons, List.cons_append]
+            rw [applyTapeOp_wrapWorks]
+            rfl
+        have hs2 : stepMulti (pmapMultiMach h)
+            { q := cond a 3 1,
+              io := { q := (), head := none, left := il, right := some a :: (encodeRight rest ++ []) },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := cond a 4 2,
+                   io := { q := (), head := some a, left := none :: il, right := encodeRight rest ++ [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          cases a <;>
+          · dsimp only [stepMulti, pmapMultiMach, cond]
+            rw [applyTapeOp_wrapWorks]
+            rfl
+        have hs3 : stepMulti (pmapMultiMach h)
+            { q := cond a 4 2,
+              io := { q := (), head := some a, left := none :: il, right := encodeRight rest ++ [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 5,
+                   io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+                   work := wrapWorks { q := (), head := some a, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          cases a <;>
+          · dsimp only [stepMulti, pmapMultiMach, cond]
+            rw [applyTapeOp_wrapWorks]
+            rfl
+        have hs4 : stepMulti (pmapMultiMach h)
+            { q := 5,
+              io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+              work := wrapWorks { q := (), head := some a, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 0,
+                   io := ioReading (none :: none :: il) rest [],
+                   work := wrapWorks { q := (), head := none, left := (a :: revX).map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach]
+          rw [applyTapeOp_wrapWorks, moveRight_ioBlank]
+          rfl
+        have hr4 := runMultiClocked_step (pmapMultiMach h) s_r hs4 hih
+        have hr3 := runMultiClocked_step (pmapMultiMach h) (s_r + 1) hs3 hr4
+        have hr2 := runMultiClocked_step (pmapMultiMach h) (s_r + 2) hs2 hr3
+        have hr1 := runMultiClocked_step (pmapMultiMach h) (s_r + 3) hs1 hr2
+        rw [hr1]
+        have hdec_pos : dec (a :: a :: rest) = (a :: (dec rest).1, (dec rest).2) := if_pos rfl
+        rw [hdec_pos]
+        simp only [List.reverse_cons, List.append_assoc, List.singleton_append, Nat.add_assoc]
+      · obtain ⟨il', hil', hcopy⟩ := pmap_phase1_copyY h rest revX [] (none :: none :: il) hil2 wh
+        refine ⟨il', (2 * rest.length + 1) + 4, by simp [List.length_cons]; omega, hil', ?_⟩
+        have hs1 : stepMulti (pmapMultiMach h)
+            { q := 0, io := ioReading il (a :: b :: rest) [],
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := cond a 3 1,
+                   io := { q := (), head := none, left := il, right := some b :: (encodeRight rest ++ []) },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          cases a <;>
+          · dsimp only [stepMulti, pmapMultiMach, ioReading, encodeRight_cons, List.cons_append]
+            rw [applyTapeOp_wrapWorks]
+            rfl
+        have hs2 : stepMulti (pmapMultiMach h)
+            { q := cond a 3 1,
+              io := { q := (), head := none, left := il, right := some b :: (encodeRight rest ++ []) },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := cond a 4 2,
+                   io := { q := (), head := some b, left := none :: il, right := encodeRight rest ++ [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          cases a <;>
+          · dsimp only [stepMulti, pmapMultiMach, cond]
+            rw [applyTapeOp_wrapWorks]
+            rfl
+        have hs3 : stepMulti (pmapMultiMach h)
+            { q := cond a 4 2,
+              io := { q := (), head := some b, left := none :: il, right := encodeRight rest ++ [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 6,
+                   io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          cases a <;> cases b <;> first
+            | exact absurd rfl hab
+            | · dsimp only [stepMulti, pmapMultiMach, cond]
+                rw [applyTapeOp_wrapWorks]
+                rfl
+        have hs4 : stepMulti (pmapMultiMach h)
+            { q := 6,
+              io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+              work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                emptyWorkTape emptyWorkTape wh } =
+            some { q := 7,
+                   io := ioReading (none :: none :: il) rest [],
+                   work := wrapWorks { q := (), head := none, left := revX.map some, right := [] }
+                     emptyWorkTape emptyWorkTape wh } := by
+          dsimp only [stepMulti, pmapMultiMach]
+          rw [applyTapeOp_wrapWorks, moveRight_ioBlank]
+          rfl
+        have hr4 := runMultiClocked_step (pmapMultiMach h) (2 * rest.length + 1) hs4 hcopy
+        have hr3 := runMultiClocked_step (pmapMultiMach h) ((2 * rest.length + 1) + 1) hs3 hr4
+        have hr2 := runMultiClocked_step (pmapMultiMach h) ((2 * rest.length + 1) + 2) hs2 hr3
+        have hr1 := runMultiClocked_step (pmapMultiMach h) ((2 * rest.length + 1) + 3) hs1 hr2
+        rw [hr1]
+        have hdec_neg : dec (a :: b :: rest) = ([], rest) := if_neg hab
+        rw [hdec_neg]
+        simp only [List.reverse_nil, List.nil_append, List.append_nil, Nat.add_assoc]
+
+private theorem pmap_phase2 (h : MultiTapeTM0)
+    (xs acc : List Bool) (il r0 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w1 w2 : WorkTape) (wh : Fin h.numWork → WorkTape) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (pmapMultiMach h) (2 * xs.length + 1)
+        { q := 9, io := ioBefore il acc [],
+          work := wrapWorks (w0Active xs r0) w1 w2 wh } =
+      ({ q := 26 + h.start,
+         io := applyTapeOp (some Stmt.moveRight) (ioBefore il' (xs.reverse ++ acc) []),
+         work := wrapWorks (w0Active [] (xs.reverse.map some ++ r0)) w1 w2 wh },
+       2 * xs.length + 1) := by
+  induction xs generalizing acc il r0 with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := 9, io := ioBefore il acc [],
+          work := wrapWorks (w0Active [] r0) w1 w2 wh } =
+        some { q := 26 + h.start,
+               io := applyTapeOp (some Stmt.moveRight) (ioBefore il acc []),
+               work := wrapWorks (w0Active [] r0) w1 w2 wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [wrapWorks_zero]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl]
+    simp only [List.reverse_nil, List.nil_append, List.map_nil]
+    exact runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+  | cons b bs ih =>
+    have hil_tail : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', hil', hih⟩ := ih (b :: acc) il.tail (some b :: r0) hil_tail
+    refine ⟨il', hil', ?_⟩
+    have hstep1 : stepMulti (pmapMultiMach h)
+        { q := 9, io := ioBefore il acc [],
+          work := wrapWorks (w0Active (b :: bs) r0) w1 w2 wh } =
+        some { q := 10,
+               io := { q := (), head := some b, left := il, right := encodeRight acc ++ [] },
+               work := wrapWorks (w0Active (b :: bs) r0) w1 w2 wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioBefore]
+      rw [wrapWorks_zero]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    have hstep2 : stepMulti (pmapMultiMach h)
+        { q := 10,
+          io := { q := (), head := some b, left := il, right := encodeRight acc ++ [] },
+          work := wrapWorks (w0Active (b :: bs) r0) w1 w2 wh } =
+        some { q := 9, io := ioBefore il.tail (b :: acc) [],
+               work := wrapWorks (w0Active bs (some b :: r0)) w1 w2 wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [applyTapeOp_wrapWorks, moveLeft_ioWritten il hil b acc [], moveLeft_w0Active_cons b bs r0]
+      rfl
+    have h2 := runMultiClocked_step (pmapMultiMach h) (2 * bs.length + 1) hstep2 hih
+    have h1 := runMultiClocked_step (pmapMultiMach h) ((2 * bs.length + 1) + 1) hstep1 h2
+    have hsteps : 2 * (b :: bs).length + 1 = ((2 * bs.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append, List.map_append,
+      List.map_cons, List.map_nil]
+
+private theorem ioBefore_moveRight_cfgEq (il ir : List TmCell) (xs : List Bool)
+    (hil : ∀ c ∈ il, c = none) (hir : ∀ c ∈ ir, c = none) :
+    CfgEq (applyTapeOp (some Stmt.moveRight) (ioBefore il xs ir)) (initWorkTape xs) := by
+  have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+  cases xs with
+  | nil =>
+    cases ir with
+    | nil => exact ⟨rfl, rfl, allNone_blankEq hil1, ⟨0, 0, rfl⟩⟩
+    | cons c cs =>
+      have hc : c = none := hir c (List.mem_cons_self ..)
+      have hir' : ∀ x ∈ cs, x = none := fun x hx => hir x (List.mem_cons_of_mem _ hx)
+      subst hc
+      exact ⟨rfl, rfl, allNone_blankEq hil1, allNone_blankEq hir'⟩
+  | cons b bs =>
+    have hir_rep : ir = List.replicate ir.length default := allNone_eq_replicate ir hir
+    refine ⟨rfl, rfl, allNone_blankEq hil1, ⟨0, ir.length, ?_⟩⟩
+    change (encodeRight bs ++ ir) ++ [] = encodeRight bs ++ List.replicate ir.length default
+    rw [List.append_nil]
+    exact congrArg (encodeRight bs ++ ·) hir_rep
+
+private theorem pmap_lift_h (h : MultiTapeTM0) (f : Nat) (c₀ : MultiCfg h.numWork)
+    (w0 w1 w2 : WorkTape) :
+    stepMulti h.mach (runMultiClocked h.mach f c₀).1 = none →
+    runMultiClocked (pmapMultiMach h) ((runMultiClocked h.mach f c₀).2 + 1)
+      { q := c₀.q + 26, io := c₀.io, work := wrapWorks w0 w1 w2 c₀.work } =
+    ({ q := 11, io := (runMultiClocked h.mach f c₀).1.io,
+       work := wrapWorks w0 w1 w2 (runMultiClocked h.mach f c₀).1.work },
+     (runMultiClocked h.mach f c₀).2 + 1) := by
+  induction f generalizing c₀ with
+  | zero =>
+    intro hhalt
+    have hhalt0 : stepMulti h.mach c₀ = none := hhalt
+    have hmach_none : h.mach c₀.q c₀.io.head (fun j => (c₀.work j).head) = none := by
+      dsimp only [stepMulti] at hhalt0
+      cases hm : h.mach c₀.q c₀.io.head (fun j => (c₀.work j).head) with
+      | none => rfl
+      | some val => rw [hm] at hhalt0; contradiction
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := c₀.q + 26, io := c₀.io, work := wrapWorks w0 w1 w2 c₀.work } =
+        some { q := 11, io := c₀.io, work := wrapWorks w0 w1 w2 c₀.work } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [wrapWorks_readHeads, hmach_none]
+      dsimp only
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    exact runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+  | succ f ih =>
+    intro hhalt
+    cases hst : stepMulti h.mach c₀ with
+    | none =>
+      have hres : runMultiClocked h.mach (f + 1) c₀ = (c₀, 0) :=
+        runMultiClocked_halted_const h.mach (f + 1) c₀ hst
+      have hmach_none : h.mach c₀.q c₀.io.head (fun j => (c₀.work j).head) = none := by
+        dsimp only [stepMulti] at hst
+        cases hm : h.mach c₀.q c₀.io.head (fun j => (c₀.work j).head) with
+        | none => rfl
+        | some val => rw [hm] at hst; contradiction
+      have hstep : stepMulti (pmapMultiMach h)
+          { q := c₀.q + 26, io := c₀.io, work := wrapWorks w0 w1 w2 c₀.work } =
+          some { q := 11, io := c₀.io, work := wrapWorks w0 w1 w2 c₀.work } := by
+        dsimp only [stepMulti, pmapMultiMach]
+        rw [wrapWorks_readHeads, hmach_none]
+        dsimp only
+        rw [applyTapeOp_wrapWorks]
+        rfl
+      rw [hres]
+      exact runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+    | some c1 =>
+      have hm_some : ∃ q' ioOp whOps,
+          h.mach c₀.q c₀.io.head (fun j => (c₀.work j).head) = some (q', ioOp, whOps) ∧
+          c1 = { q := q', io := applyTapeOp ioOp c₀.io,
+                 work := fun j => applyTapeOp (whOps j) (c₀.work j) } := by
+        dsimp only [stepMulti] at hst
+        cases hm : h.mach c₀.q c₀.io.head (fun j => (c₀.work j).head) with
+        | none => rw [hm] at hst; contradiction
+        | some v =>
+          rcases v with ⟨q', ioOp, whOps⟩
+          rw [hm] at hst
+          dsimp only at hst
+          injection hst with hc1
+          exact ⟨q', ioOp, whOps, rfl, hc1.symm⟩
+      rcases hm_some with ⟨q', ioOp, whOps, hm, rfl⟩
+      let c1' : MultiCfg h.numWork :=
+        { q := q',
+          io := applyTapeOp ioOp c₀.io,
+          work := fun j => applyTapeOp (whOps j) (c₀.work j) }
+      have hres : runMultiClocked h.mach (f + 1) c₀ =
+          ((runMultiClocked h.mach f c1').1, (runMultiClocked h.mach f c1').2 + 1) := by
+        rw [runMultiClocked_succ, hst]
+      have hhalt1 : stepMulti h.mach (runMultiClocked h.mach f c1').1 = none := by
+        have hfst : (runMultiClocked h.mach (f + 1) c₀).1 = (runMultiClocked h.mach f c1').1 := by
+          rw [hres]
+        rw [hfst] at hhalt
+        exact hhalt
+      have hih := ih c1' hhalt1
+      have hstep : stepMulti (pmapMultiMach h)
+          { q := c₀.q + 26, io := c₀.io, work := wrapWorks w0 w1 w2 c₀.work } =
+          some { q := q' + 26, io := c1'.io, work := wrapWorks w0 w1 w2 c1'.work } := by
+        dsimp only [stepMulti, pmapMultiMach]
+        rw [wrapWorks_readHeads, hm]
+        dsimp only
+        rw [applyTapeOp_wrapWorks]
+        rfl
+      rw [hres]
+      exact runMultiClocked_step (pmapMultiMach h) ((runMultiClocked h.mach f c1').2 + 1) hstep hih
+
+private theorem pmap_phase3 (h : MultiTapeTM0)
+    (zs prevZ : List Bool) (il ir : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (hir : ∀ c ∈ ir, c = none)
+    (w0 w1 : WorkTape) (wh : Fin h.numWork → WorkTape) :
+    ∃ il' ir', (∀ c ∈ il', c = none) ∧ (∀ c ∈ ir', c = none) ∧
+      runMultiClocked (pmapMultiMach h) (2 * zs.length + 1)
+        { q := 11, io := ioReading il zs ir,
+          work := wrapWorks w0 w1 { q := (), head := none, left := prevZ.map some, right := [] } wh } =
+      ({ q := 13, io := ioReading il' [] ir',
+         work := wrapWorks w0 (applyTapeOp (some Stmt.moveLeft) w1)
+           { q := (), head := none, left := (zs.reverse ++ prevZ).map some, right := [] } wh },
+       2 * zs.length + 1) := by
+  induction zs generalizing prevZ il ir with
+  | nil =>
+    refine ⟨il, ir, hil, hir, ?_⟩
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := 11, io := ioReading il [] ir,
+          work := wrapWorks w0 w1 { q := (), head := none, left := prevZ.map some, right := [] } wh } =
+        some { q := 13, io := ioReading il [] ir,
+               work := wrapWorks w0 (applyTapeOp (some Stmt.moveLeft) w1)
+                 { q := (), head := none, left := prevZ.map some, right := [] } wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioReading]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    simpa only [List.length_nil, Nat.mul_zero, Nat.zero_add, List.reverse_nil, List.nil_append] using
+      runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+  | cons b bs ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    have hir_tail : ∀ c ∈ ir.tail, c = none := allNone_tail ir hir
+    have hstep1 : stepMulti (pmapMultiMach h)
+        { q := 11, io := ioReading il (b :: bs) ir,
+          work := wrapWorks w0 w1 { q := (), head := none, left := prevZ.map some, right := [] } wh } =
+        some { q := 12,
+               io := { q := (), head := none, left := il, right := encodeRight bs ++ ir },
+               work := wrapWorks w0 w1 { q := (), head := some b, left := prevZ.map some, right := [] } wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioReading]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    cases bs with
+    | nil =>
+      obtain ⟨il', ir', hil', hir', hih⟩ := ih (b :: prevZ) (none :: il) ir.tail hil1 hir_tail
+      refine ⟨il', ir', hil', hir', ?_⟩
+      have hstep2 : stepMulti (pmapMultiMach h)
+          { q := 12,
+            io := { q := (), head := none, left := il, right := encodeRight [] ++ ir },
+            work := wrapWorks w0 w1 { q := (), head := some b, left := prevZ.map some, right := [] } wh } =
+          some { q := 11,
+                 io := ioReading (none :: il) [] ir.tail,
+                 work := wrapWorks w0 w1 { q := (), head := none, left := (b :: prevZ).map some, right := [] } wh } := by
+        dsimp only [stepMulti, pmapMultiMach]
+        rw [applyTapeOp_wrapWorks, encodeRight_nil, List.nil_append, moveRight_ioBlank_tail il ir hir]
+        rfl
+      have h2 := runMultiClocked_step (pmapMultiMach h) (2 * ([] : List Bool).length + 1) hstep2 hih
+      have h1 := runMultiClocked_step (pmapMultiMach h) ((2 * ([] : List Bool).length + 1) + 1) hstep1 h2
+      have hsteps : 2 * [b].length + 1 = ((2 * ([] : List Bool).length + 1) + 1) + 1 := by simp
+      rw [hsteps, h1]
+      simp only [List.reverse_cons, List.reverse_nil, List.nil_append, List.singleton_append]
+    | cons b' bs' =>
+      obtain ⟨il', ir', hil', hir', hih⟩ := ih (b :: prevZ) (none :: il) ir hil1 hir
+      refine ⟨il', ir', hil', hir', ?_⟩
+      have hstep2 : stepMulti (pmapMultiMach h)
+          { q := 12,
+            io := { q := (), head := none, left := il, right := encodeRight (b' :: bs') ++ ir },
+            work := wrapWorks w0 w1 { q := (), head := some b, left := prevZ.map some, right := [] } wh } =
+          some { q := 11,
+                 io := ioReading (none :: il) (b' :: bs') ir,
+                 work := wrapWorks w0 w1 { q := (), head := none, left := (b :: prevZ).map some, right := [] } wh } := by
+        dsimp only [stepMulti, pmapMultiMach]
+        rw [applyTapeOp_wrapWorks, moveRight_ioBlank_cons]
+        rfl
+      have h2 := runMultiClocked_step (pmapMultiMach h) (2 * (b' :: bs').length + 1) hstep2 hih
+      have h1 := runMultiClocked_step (pmapMultiMach h) ((2 * (b' :: bs').length + 1) + 1) hstep1 h2
+      have hsteps : 2 * (b :: b' :: bs').length + 1 = ((2 * (b' :: bs').length + 1) + 1) + 1 := by
+        simp only [List.length_cons]; omega
+      rw [hsteps, h1]
+      simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+      exact Prod.ext rfl (by omega)
+
+private theorem pmap_phase4_copyY (h : MultiTapeTM0)
+    (ys acc : List Bool) (il ir r1 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w0 w2 : WorkTape) (wh : Fin h.numWork → WorkTape) :
+    ∃ il' w1', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (pmapMultiMach h) (2 * ys.length + 1)
+        { q := 13, io := ioBefore il acc ir,
+          work := wrapWorks w0 (w0Active ys r1) w2 wh } =
+      ({ q := 15,
+         io := { q := (), head := some false, left := il', right := encodeRight (ys.reverse ++ acc) ++ ir },
+         work := wrapWorks w0 w1' w2 wh },
+       2 * ys.length + 1) := by
+  induction ys generalizing acc il r1 with
+  | nil =>
+    refine ⟨il, w0Active [] r1, hil, ?_⟩
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := 13, io := ioBefore il acc ir,
+          work := wrapWorks w0 (w0Active [] r1) w2 wh } =
+        some { q := 15,
+               io := { q := (), head := some false, left := il, right := encodeRight acc ++ ir },
+               work := wrapWorks w0 (w0Active [] r1) w2 wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioBefore]
+      rw [wrapWorks_one]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, List.nil_append]
+    exact runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+  | cons b bs ih =>
+    have hil_tail : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', w1', hil', hih⟩ := ih (b :: acc) il.tail (some b :: r1) hil_tail
+    refine ⟨il', w1', hil', ?_⟩
+    have hstep1 : stepMulti (pmapMultiMach h)
+        { q := 13, io := ioBefore il acc ir,
+          work := wrapWorks w0 (w0Active (b :: bs) r1) w2 wh } =
+        some { q := 14,
+               io := { q := (), head := some b, left := il, right := encodeRight acc ++ ir },
+               work := wrapWorks w0 (w0Active (b :: bs) r1) w2 wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioBefore]
+      rw [wrapWorks_one]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    have hstep2 : stepMulti (pmapMultiMach h)
+        { q := 14,
+          io := { q := (), head := some b, left := il, right := encodeRight acc ++ ir },
+          work := wrapWorks w0 (w0Active (b :: bs) r1) w2 wh } =
+        some { q := 13, io := ioBefore il.tail (b :: acc) ir,
+               work := wrapWorks w0 (w0Active bs (some b :: r1)) w2 wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [applyTapeOp_wrapWorks, moveLeft_ioWritten il hil b acc ir, moveLeft_w0Active_cons b bs r1]
+      rfl
+    have h2 := runMultiClocked_step (pmapMultiMach h) (2 * bs.length + 1) hstep2 hih
+    have h1 := runMultiClocked_step (pmapMultiMach h) ((2 * bs.length + 1) + 1) hstep1 h2
+    have hsteps : 2 * (b :: bs).length + 1 = ((2 * bs.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem pmap_phase4_dblZ (h : MultiTapeTM0)
+    (zs acc : List Bool) (il ir r2 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w0 w1 : WorkTape) (wh : Fin h.numWork → WorkTape) :
+    ∃ il' w2', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (pmapMultiMach h) (4 * zs.length + 1)
+        { q := 18, io := ioBefore il acc ir,
+          work := wrapWorks w0 w1 (w0Active zs r2) wh } =
+      ({ q := 25,
+         io := applyTapeOp (some Stmt.moveRight) (ioBefore il' (dbl zs.reverse ++ acc) ir),
+         work := wrapWorks w0 w1 w2' wh },
+       4 * zs.length + 1) := by
+  induction zs generalizing acc il r2 with
+  | nil =>
+    refine ⟨il, w0Active [] r2, hil, ?_⟩
+    have hstep : stepMulti (pmapMultiMach h)
+        { q := 18, io := ioBefore il acc ir,
+          work := wrapWorks w0 w1 (w0Active [] r2) wh } =
+        some { q := 25,
+               io := applyTapeOp (some Stmt.moveRight) (ioBefore il acc ir),
+               work := wrapWorks w0 w1 (w0Active [] r2) wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [wrapWorks_two]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    rw [show 4 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, dbl, List.nil_append]
+    exact runMultiClocked_step (pmapMultiMach h) 0 hstep rfl
+  | cons b bs ih =>
+    have hil1 : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    have hil2 : ∀ c ∈ il.tail.tail, c = none := allNone_tail il.tail hil1
+    obtain ⟨il', w2', hil', hih⟩ := ih (b :: b :: acc) il.tail.tail (some b :: r2) hil2
+    refine ⟨il', w2', hil', ?_⟩
+    have hstep1 : stepMulti (pmapMultiMach h)
+        { q := 18, io := ioBefore il acc ir,
+          work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } =
+        some { q := 19,
+               io := { q := (), head := some b, left := il, right := encodeRight acc ++ ir },
+               work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioBefore]
+      rw [wrapWorks_two]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    have hstep2 : stepMulti (pmapMultiMach h)
+        { q := 19,
+          io := { q := (), head := some b, left := il, right := encodeRight acc ++ ir },
+          work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } =
+        some { q := 20,
+               io := ioBefore il.tail (b :: acc) ir,
+               work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [applyTapeOp_wrapWorks, moveLeft_ioWritten il hil b acc ir]
+      rfl
+    have hstep3 : stepMulti (pmapMultiMach h)
+        { q := 20,
+          io := ioBefore il.tail (b :: acc) ir,
+          work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } =
+        some { q := 21,
+               io := { q := (), head := some b, left := il.tail, right := encodeRight (b :: acc) ++ ir },
+               work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } := by
+      dsimp only [stepMulti, pmapMultiMach, ioBefore]
+      rw [wrapWorks_two]
+      dsimp only [w0Active]
+      rw [applyTapeOp_wrapWorks]
+      rfl
+    have hstep4 : stepMulti (pmapMultiMach h)
+        { q := 21,
+          io := { q := (), head := some b, left := il.tail, right := encodeRight (b :: acc) ++ ir },
+          work := wrapWorks w0 w1 (w0Active (b :: bs) r2) wh } =
+        some { q := 18,
+               io := ioBefore il.tail.tail (b :: b :: acc) ir,
+               work := wrapWorks w0 w1 (w0Active bs (some b :: r2)) wh } := by
+      dsimp only [stepMulti, pmapMultiMach]
+      rw [applyTapeOp_wrapWorks, moveLeft_ioWritten il.tail hil1 b (b :: acc) ir, moveLeft_w0Active_cons b bs r2]
+      rfl
+    have hr4 := runMultiClocked_step (pmapMultiMach h) (4 * bs.length + 1) hstep4 hih
+    have hr3 := runMultiClocked_step (pmapMultiMach h) ((4 * bs.length + 1) + 1) hstep3 hr4
+    have hr2 := runMultiClocked_step (pmapMultiMach h) (((4 * bs.length + 1) + 1) + 1) hstep2 hr3
+    have hr1 := runMultiClocked_step (pmapMultiMach h) ((((4 * bs.length + 1) + 1) + 1) + 1) hstep1 hr2
+    have hsteps : 4 * (b :: bs).length + 1 = ((((4 * bs.length + 1) + 1) + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, hr1]
+    simp only [List.reverse_cons, dbl_append_list, dbl, List.append_assoc, List.cons_append,
+      List.nil_append]
+
+private theorem pmapMultiTapeTM0_trace (h : MultiTapeTM0) (w : List Bool) :
+    let x := (dec w).1
+    let y := (dec w).2
+    let z := (multiTapeRun h x).1
+    let sh := (multiTapeRun h x).2
+    ∃ s_tot il' ir' wh' w0' w1' w2',
+      (∀ c ∈ il', c = none) ∧ (∀ c ∈ ir', c = none) ∧
+      s_tot ≤ 12 * w.length + 7 * sh + 11 ∧
+      runMultiClocked (pmapMultiMach h) s_tot (initMultiCfg (3 + h.numWork) 0 w) =
+        ({ q := 25,
+           io := applyTapeOp (some Stmt.moveRight) (ioBefore il' (tpair z y) ir'),
+           work := wrapWorks w0' w1' w2' wh' }, s_tot) := by
+  have hlen : w.length ≤ w.length := Nat.le_refl _
+  obtain ⟨il1, s1, hs1, hil1, hrun1⟩ :=
+    pmap_phase1_aux h w.length w hlen [] [] (fun _ hc => by contradiction) (fun _ => emptyWorkTape)
+  have hdec_eq : (dec w).1.reverse ++ [] = (dec w).1.reverse := List.append_nil _
+  rw [hdec_eq] at hrun1
+  have hinit_eq : initMultiCfg (3 + h.numWork) 0 w =
+      { q := 0, io := ioReading [] w [],
+        work := wrapWorks { q := (), head := none, left := [].map some, right := [] }
+          emptyWorkTape emptyWorkTape (fun _ => emptyWorkTape) } := by
+    dsimp only [initMultiCfg]
+    rw [initWorkTape_eq_ioReading w, ← wrapWorks_all_empty h.numWork]
+    rfl
+  rw [← hinit_eq] at hrun1
+  let x := (dec w).1
+  let y := (dec w).2
+  change runMultiClocked (pmapMultiMach h) s1 (initMultiCfg (3 + h.numWork) 0 w) =
+    ({ q := 9, io := ioBefore il1 [] [],
+       work := wrapWorks (w0Active x.reverse [none])
+         { q := (), head := none, left := y.reverse.map some, right := [] }
+         emptyWorkTape (fun _ => emptyWorkTape) }, s1) at hrun1
+  obtain ⟨il2, hil2, hrun2⟩ := pmap_phase2 h x.reverse [] il1 [none] hil1
+    { q := (), head := none, left := y.reverse.map some, right := [] }
+    emptyWorkTape (fun _ => emptyWorkTape)
+  rw [List.reverse_reverse, List.append_nil, List.length_reverse, Nat.add_comm 26 h.start] at hrun2
+  let io_h := applyTapeOp (some Stmt.moveRight) (ioBefore il2 x [])
+  have hcfg_h : CfgEq io_h (initWorkTape x) :=
+    ioBefore_moveRight_cfgEq il2 [] x hil2 (fun _ hc => by contradiction)
+  let c0_h : MultiCfg h.numWork := { q := h.start, io := io_h, work := fun _ => emptyWorkTape }
+  have hmcfg : MultiCfgEq c0_h (initMultiCfg h.numWork h.start x) :=
+    ⟨rfl, hcfg_h, fun _ => ⟨rfl, rfl, ⟨0, 0, rfl⟩, ⟨0, 0, rfl⟩⟩⟩
+  have hcongr := runMultiClocked_congr h.mach (h.fuel x) hmcfg
+  have hhalt_h : stepMulti h.mach (runMultiClocked h.mach (h.fuel x) c0_h).1 = none :=
+    stepMulti_congr_none (MultiCfgEq.symm_of hcongr.1) (h.halted x)
+  let c_end := (runMultiClocked h.mach (h.fuel x) c0_h).1
+  let s_h := (runMultiClocked h.mach (h.fuel x) c0_h).2
+  have hlift := pmap_lift_h h (h.fuel x) c0_h
+    (w0Active [] (x.map some ++ [none]))
+    { q := (), head := none, left := y.reverse.map some, right := [] }
+    emptyWorkTape hhalt_h
+  change runMultiClocked (pmapMultiMach h) (s_h + 1)
+      { q := h.start + 26, io := io_h,
+        work := wrapWorks (w0Active [] (x.map some ++ [none]))
+          { q := (), head := none, left := y.reverse.map some, right := [] }
+          emptyWorkTape (fun _ => emptyWorkTape) } =
+    ({ q := 11, io := c_end.io,
+       work := wrapWorks (w0Active [] (x.map some ++ [none]))
+         { q := (), head := none, left := y.reverse.map some, right := [] }
+         emptyWorkTape c_end.work }, s_h + 1) at hlift
+  let c_ref := runMultiClocked h.mach (h.fuel x) (initMultiCfg h.numWork h.start x)
+  let z := (multiTapeRun h x).1
+  have hz_eq : z = decodeCfg c_ref.1.io := rfl
+  have hsh_eq : s_h = (multiTapeRun h x).2 := hcongr.2
+  have hcfg_end : CfgEq c_end.io (initWorkTape z) :=
+    cfgEq_trans hcongr.1.2.1 (by rw [hz_eq]; exact h.clean x)
+  have hz_decomp : ∃ ir_z, (∀ c ∈ ir_z, c = none) ∧
+      c_end.io = ioReading c_end.io.left z ir_z := by
+    rcases hcfg_end with ⟨_, hhd, _, hrt⟩
+    dsimp only [z] at hhd hrt ⊢
+    generalize hio_g : c_end.io = io_v at hhd hrt ⊢
+    generalize hz_gen : (multiTapeRun h x).1 = z' at hhd hrt ⊢
+    cases z' with
+    | nil =>
+      refine ⟨io_v.right, blankEq_nil_allNone hrt, ?_⟩
+      cases io_v with
+      | mk qv hdv lv rv =>
+        cases qv
+        dsimp only [initWorkTape, initCfg, ioReading] at hhd ⊢
+        subst hhd
+        rfl
+    | cons bz bsz =>
+      obtain ⟨ir, hir, hr_eq⟩ := blankEq_encodeRight_decomp bsz io_v.right hrt
+      refine ⟨ir, hir, ?_⟩
+      cases io_v with
+      | mk qv hdv lv rv =>
+        cases qv
+        dsimp only [initWorkTape, initCfg, ioReading] at hhd hr_eq ⊢
+        subst hhd hr_eq
+        rfl
+  obtain ⟨ir_z, hir_z, hio_end⟩ := hz_decomp
+  have hinit_left : (initWorkTape z).left = [] := by cases z <;> rfl
+  have hcfg_left : BlankEq c_end.io.left [] := hinit_left ▸ hcfg_end.2.2.1
+  have hil_end : ∀ c ∈ c_end.io.left, c = none := blankEq_nil_allNone hcfg_left
+  obtain ⟨il3, ir3, hil3, hir3, hrun3⟩ := pmap_phase3 h z [] c_end.io.left ir_z hil_end hir_z
+    (w0Active [] (x.map some ++ [none]))
+    { q := (), head := none, left := y.reverse.map some, right := [] } c_end.work
+  rw [← hio_end, List.append_nil] at hrun3
+  have hw1_move : applyTapeOp (some Stmt.moveLeft)
+      { q := (), head := none, left := y.reverse.map some, right := [] } =
+      w0Active y.reverse [none] := moveLeft_map_some y.reverse []
+  rw [hw1_move] at hrun3
+  rw [show ({ q := (), head := none, left := ([] : List Bool).map some, right := [] } : WorkTape) =
+    emptyWorkTape from rfl] at hrun3
+  obtain ⟨il4a, w1', hil4a, hrun4a⟩ := pmap_phase4_copyY h y.reverse [] il3 ir3 [none] hil3
+    (w0Active [] (x.map some ++ [none]))
+    { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work
+  rw [List.reverse_reverse, List.append_nil] at hrun4a
+  rw [show ioBefore il3 [] ir3 = ioReading il3 [] ir3 from rfl] at hrun4a
+  have hsep1 : stepMulti (pmapMultiMach h)
+      { q := 15,
+        io := { q := (), head := some false, left := il4a, right := encodeRight y ++ ir3 },
+        work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+          { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work } =
+      some { q := 16,
+             io := ioBefore il4a.tail (false :: y) ir3,
+             work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+               { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work } := by
+    dsimp only [stepMulti, pmapMultiMach]
+    rw [applyTapeOp_wrapWorks, moveLeft_ioWritten il4a hil4a false y ir3]
+    rfl
+  have hsep2 : stepMulti (pmapMultiMach h)
+      { q := 16,
+        io := ioBefore il4a.tail (false :: y) ir3,
+        work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+          { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work } =
+      some { q := 17,
+             io := { q := (), head := some true, left := il4a.tail, right := encodeRight (false :: y) ++ ir3 },
+             work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+               { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work } := by
+    dsimp only [stepMulti, pmapMultiMach, ioBefore]
+    rw [applyTapeOp_wrapWorks]
+    rfl
+  have hil4a_t : ∀ c ∈ il4a.tail, c = none := allNone_tail il4a hil4a
+  have hsep3 : stepMulti (pmapMultiMach h)
+      { q := 17,
+        io := { q := (), head := some true, left := il4a.tail, right := encodeRight (false :: y) ++ ir3 },
+        work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+          { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work } =
+      some { q := 18,
+             io := ioBefore il4a.tail.tail (true :: false :: y) ir3,
+             work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+               (w0Active z.reverse [none]) c_end.work } := by
+    dsimp only [stepMulti, pmapMultiMach]
+    rw [applyTapeOp_wrapWorks, moveLeft_ioWritten il4a.tail hil4a_t true (false :: y) ir3,
+      moveLeft_map_some z.reverse []]
+    rfl
+  have hsep : runMultiClocked (pmapMultiMach h) 3
+      { q := 15,
+        io := { q := (), head := some false, left := il4a, right := encodeRight y ++ ir3 },
+        work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+          { q := (), head := none, left := z.reverse.map some, right := [] } c_end.work } =
+      ({ q := 18,
+         io := ioBefore il4a.tail.tail (true :: false :: y) ir3,
+         work := wrapWorks (w0Active [] (x.map some ++ [none])) w1'
+           (w0Active z.reverse [none]) c_end.work }, 3) :=
+    runMultiClocked_step (pmapMultiMach h) 2 hsep1
+      (runMultiClocked_step (pmapMultiMach h) 1 hsep2
+        (runMultiClocked_step (pmapMultiMach h) 0 hsep3 rfl))
+  have hil4a_tt : ∀ c ∈ il4a.tail.tail, c = none := allNone_tail il4a.tail hil4a_t
+  obtain ⟨il4b, w2', hil4b, hrun4b⟩ :=
+    pmap_phase4_dblZ h z.reverse (true :: false :: y) il4a.tail.tail ir3 [none] hil4a_tt
+      (w0Active [] (x.map some ++ [none])) w1' c_end.work
+  rw [List.reverse_reverse] at hrun4b
+  have hc12 := runMultiClocked_chain (pmapMultiMach h) s1 (2 * x.length + 1) _ _ hrun1
+  rw [hrun2] at hc12
+  have hc13 := runMultiClocked_chain (pmapMultiMach h) (s1 + (2 * x.length + 1)) (s_h + 1) _ _ hc12
+  rw [hlift] at hc13
+  have hc14 := runMultiClocked_chain (pmapMultiMach h) (s1 + (2 * x.length + 1) + (s_h + 1))
+    (2 * z.length + 1) _ _ hc13
+  rw [hrun3] at hc14
+  have hc15 := runMultiClocked_chain (pmapMultiMach h)
+    (s1 + (2 * x.length + 1) + (s_h + 1) + (2 * z.length + 1)) (2 * y.length + 1) _ _ hc14
+  rw [show y.reverse.length = y.length from List.length_reverse] at hrun4a
+  rw [hrun4a] at hc15
+  have hc16 := runMultiClocked_chain (pmapMultiMach h)
+    (s1 + (2 * x.length + 1) + (s_h + 1) + (2 * z.length + 1) + (2 * y.length + 1)) 3 _ _ hc15
+  rw [hsep] at hc16
+  have hc17 := runMultiClocked_chain (pmapMultiMach h)
+    (s1 + (2 * x.length + 1) + (s_h + 1) + (2 * z.length + 1) + (2 * y.length + 1) + 3)
+    (4 * z.reverse.length + 1) _ _ hc16
+  rw [hrun4b] at hc17
+  have hz_len : z.length ≤ s_h + x.length := by
+    rw [hz_eq, hsh_eq]
+    exact runMultiClocked_size_law h.mach h.start (h.fuel x) x
+  have hdec_x : x.length ≤ w.length := (dec_length w).1
+  have hdec_y : y.length ≤ w.length := (dec_length w).2
+  have hz_rev : z.reverse.length = z.length := List.length_reverse
+  let s_tot := s1 + (2 * x.length + 1) + (s_h + 1) + (2 * z.length + 1) +
+    (2 * y.length + 1) + 3 + (4 * z.reverse.length + 1)
+  have hs_bound : s_tot ≤ 12 * w.length + 7 * (multiTapeRun h x).2 + 11 := by
+    omega
+  refine ⟨s_tot, il4b, ir3, c_end.work, w0Active [] (x.map some ++ [none]), w1', w2',
+    hil4b, hir3, hs_bound, ?_⟩
+  change runMultiClocked (pmapMultiMach h) s_tot (initMultiCfg (3 + h.numWork) 0 w) =
+    ({ q := 25,
+       io := applyTapeOp (some Stmt.moveRight) (ioBefore il4b (tpair z y) ir3),
+       work := wrapWorks (w0Active [] (x.map some ++ [none])) w1' w2' c_end.work }, s_tot)
+  exact hc17
+
+/-- Wrapper `MultiTapeTM0` implementing `PairTransport.pmap` on `multiTapeTm0CostModel`. -/
+def pmapMultiTapeTM0 (h : MultiTapeTM0) : MultiTapeTM0 where
+  numWork := 3 + h.numWork
+  start := 0
+  mach := pmapMultiMach h
+  fuel w := 12 * w.length + 7 * h.fuel (dec w).1 + 12
+  halted w := by
+    obtain ⟨s_tot, il', ir', wh', w0', w1', w2', _, _, hs_bound, htrace⟩ :=
+      pmapMultiTapeTM0_trace h w
+    have hsh_le : (multiTapeRun h (dec w).1).2 ≤ h.fuel (dec w).1 :=
+      runMultiClocked_steps_le h.mach (h.fuel (dec w).1) (initMultiCfg h.numWork h.start (dec w).1)
+    have hs_le_fuel : s_tot ≤ 12 * w.length + 7 * h.fuel (dec w).1 + 12 := by omega
+    obtain ⟨extra, hextra⟩ := Nat.exists_eq_add_of_le hs_le_fuel
+    change stepMulti (pmapMultiMach h)
+      (runMultiClocked (pmapMultiMach h) (12 * w.length + 7 * h.fuel (dec w).1 + 12)
+        (initMultiCfg (3 + h.numWork) 0 w)).1 = none
+    rw [hextra, runMultiClocked_finish (pmapMultiMach h) s_tot extra _ _ htrace rfl]
+    rfl
+  clean w := by
+    obtain ⟨s_tot, il', ir', wh', w0', w1', w2', hil', hir', hs_bound, htrace⟩ :=
+      pmapMultiTapeTM0_trace h w
+    have hsh_le : (multiTapeRun h (dec w).1).2 ≤ h.fuel (dec w).1 :=
+      runMultiClocked_steps_le h.mach (h.fuel (dec w).1) (initMultiCfg h.numWork h.start (dec w).1)
+    have hs_le_fuel : s_tot ≤ 12 * w.length + 7 * h.fuel (dec w).1 + 12 := by omega
+    obtain ⟨extra, hextra⟩ := Nat.exists_eq_add_of_le hs_le_fuel
+    change CfgEq
+      (runMultiClocked (pmapMultiMach h) (12 * w.length + 7 * h.fuel (dec w).1 + 12)
+        (initMultiCfg (3 + h.numWork) 0 w)).1.io
+      (initWorkTape (decodeCfg
+        (runMultiClocked (pmapMultiMach h) (12 * w.length + 7 * h.fuel (dec w).1 + 12)
+          (initMultiCfg (3 + h.numWork) 0 w)).1.io))
+    rw [hextra, runMultiClocked_finish (pmapMultiMach h) s_tot extra _ _ htrace rfl]
+    dsimp only
+    have hcfg : CfgEq
+        (applyTapeOp (some Stmt.moveRight) (ioBefore il' (tpair (multiTapeRun h (dec w).1).1 (dec w).2) ir'))
+        (initWorkTape (tpair (multiTapeRun h (dec w).1).1 (dec w).2)) :=
+      ioBefore_moveRight_cfgEq il' ir' (tpair (multiTapeRun h (dec w).1).1 (dec w).2) hil' hir'
+    have hdec : decodeCfg
+        (applyTapeOp (some Stmt.moveRight) (ioBefore il' (tpair (multiTapeRun h (dec w).1).1 (dec w).2) ir')) =
+        tpair (multiTapeRun h (dec w).1).1 (dec w).2 := by
+      rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+    rw [hdec]
+    exact hcfg
+
+theorem pmapMultiTapeTM0_out (h : MultiTapeTM0) (x y : List Bool) :
+    multiTapeTm0CostModel.out (pmapMultiTapeTM0 h) (tpair x y) =
+    tpair (multiTapeTm0CostModel.out h x) y := by
+  let w := tpair x y
+  obtain ⟨s_tot, il', ir', wh', w0', w1', w2', hil', hir', hs_bound, htrace⟩ :=
+    pmapMultiTapeTM0_trace h w
+  have hsh_le : (multiTapeRun h (dec w).1).2 ≤ h.fuel (dec w).1 :=
+    runMultiClocked_steps_le h.mach (h.fuel (dec w).1) (initMultiCfg h.numWork h.start (dec w).1)
+  have hs_le_fuel : s_tot ≤ 12 * w.length + 7 * h.fuel (dec w).1 + 12 := by omega
+  obtain ⟨extra, hextra⟩ := Nat.exists_eq_add_of_le hs_le_fuel
+  change decodeCfg
+    (runMultiClocked (pmapMultiMach h) ((pmapMultiTapeTM0 h).fuel w)
+      (initMultiCfg (3 + h.numWork) 0 w)).1.io =
+    tpair (multiTapeTm0CostModel.out h x) y
+  have hfuel : (pmapMultiTapeTM0 h).fuel w = s_tot + extra := hextra
+  rw [hfuel, runMultiClocked_finish (pmapMultiMach h) s_tot extra _ _ htrace rfl]
+  dsimp only
+  have hcfg : CfgEq
+      (applyTapeOp (some Stmt.moveRight) (ioBefore il' (tpair (multiTapeRun h (dec w).1).1 (dec w).2) ir'))
+      (initWorkTape (tpair (multiTapeRun h (dec w).1).1 (dec w).2)) :=
+    ioBefore_moveRight_cfgEq il' ir' (tpair (multiTapeRun h (dec w).1).1 (dec w).2) hil' hir'
+  rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+  have hdec_w : dec w = (x, y) := dec_tpair x y
+  rw [hdec_w]
+  rfl
+
+theorem pmapMultiTapeTM0_steps_le (h : MultiTapeTM0) (w : List Bool) :
+    multiTapeTm0CostModel.steps (pmapMultiTapeTM0 h) w ≤
+    12 * w.length + 7 * multiTapeTm0CostModel.steps h (dec w).1 + 11 := by
+  obtain ⟨s_tot, il', ir', wh', w0', w1', w2', _, _, hs_bound, htrace⟩ :=
+    pmapMultiTapeTM0_trace h w
+  have hsh_le : (multiTapeRun h (dec w).1).2 ≤ h.fuel (dec w).1 :=
+    runMultiClocked_steps_le h.mach (h.fuel (dec w).1) (initMultiCfg h.numWork h.start (dec w).1)
+  have hs_le_fuel : s_tot ≤ 12 * w.length + 7 * h.fuel (dec w).1 + 12 := by omega
+  obtain ⟨extra, hextra⟩ := Nat.exists_eq_add_of_le hs_le_fuel
+  change (runMultiClocked (pmapMultiMach h) ((pmapMultiTapeTM0 h).fuel w)
+    (initMultiCfg (3 + h.numWork) 0 w)).2 ≤ _
+  have hfuel : (pmapMultiTapeTM0 h).fuel w = s_tot + extra := hextra
+  rw [hfuel, runMultiClocked_finish (pmapMultiMach h) s_tot extra _ _ htrace rfl]
+  exact hs_bound
+
+theorem pmapMultiTapeTM0_poly (h : MultiTapeTM0)
+    (hp : PolyProg multiTapeTm0CostModel h) :
+    PolyProg multiTapeTm0CostModel (pmapMultiTapeTM0 h) := by
+  rcases hp with ⟨c, k, hc⟩
+  refine ⟨7 * c + 12, max k 1, fun w => ?_⟩
+  have hstep := pmapMultiTapeTM0_steps_le h w
+  have hhw : multiTapeTm0CostModel.steps h (dec w).1 ≤ c * ((dec w).1.length + 1) ^ k :=
+    hc (dec w).1
+  have hdx : (dec w).1.length + 1 ≤ w.length + 1 := Nat.add_le_add_right (dec_length w).1 1
+  have hpowx : ((dec w).1.length + 1) ^ k ≤ (w.length + 1) ^ k :=
+    Nat.pow_le_pow_left hdx k
+  have hpowk : (w.length + 1) ^ k ≤ (w.length + 1) ^ max k 1 :=
+    Nat.pow_le_pow_right (Nat.succ_pos _) (Nat.le_max_left k 1)
+  have hpow1 : w.length + 1 ≤ (w.length + 1) ^ max k 1 := by
+    have h1 := Nat.pow_le_pow_right (Nat.succ_pos w.length) (Nat.le_max_right k 1)
+    rwa [Nat.pow_one] at h1
+  have hA : 7 * multiTapeTm0CostModel.steps h (dec w).1 ≤ 7 * c * (w.length + 1) ^ max k 1 := by
+    have h1 : multiTapeTm0CostModel.steps h (dec w).1 ≤ c * (w.length + 1) ^ max k 1 :=
+      Nat.le_trans hhw (Nat.le_trans (Nat.mul_le_mul_left c hpowx) (Nat.mul_le_mul_left c hpowk))
+    calc 7 * multiTapeTm0CostModel.steps h (dec w).1
+        ≤ 7 * (c * (w.length + 1) ^ max k 1) := Nat.mul_le_mul_left 7 h1
+      _ = 7 * c * (w.length + 1) ^ max k 1 := (Nat.mul_assoc 7 c _).symm
+  have hB : 12 * w.length + 11 ≤ 12 * (w.length + 1) ^ max k 1 := by omega
+  calc multiTapeTm0CostModel.steps (pmapMultiTapeTM0 h) w
+      ≤ 12 * w.length + 7 * multiTapeTm0CostModel.steps h (dec w).1 + 11 := hstep
+    _ = (7 * multiTapeTm0CostModel.steps h (dec w).1) + (12 * w.length + 11) := by omega
+    _ ≤ 7 * c * (w.length + 1) ^ max k 1 + 12 * (w.length + 1) ^ max k 1 := Nat.add_le_add hA hB
+    _ = (7 * c + 12) * (w.length + 1) ^ max k 1 := (Nat.add_mul (7 * c) 12 _).symm
+
+/-! #### Guard construction via `encGuard1` and `seqMultiTapeTM0` -/
+
+private theorem allNone_nil_list : ∀ c ∈ ([] : List TmCell), c = none := fun _ h => by contradiction
+
+private theorem moveRight_map_some_end (revXs : List Bool) (a : Bool) :
+    applyTapeOp (some Stmt.moveRight)
+      { q := (), head := some a, left := revXs.map some, right := [] } =
+    { q := (), head := none, left := (a :: revXs).map some, right := [] } := rfl
+
+private theorem applyTapeOp_work1 (op : Option (Stmt TmCell)) (w0 : WorkTape) :
+    (fun (_ : Fin 1) => applyTapeOp op w0) = (fun _ => applyTapeOp op w0) := rfl
+
+private def prependBitMach (b : Bool) : MultiMachine 1 :=
+  fun q ioHd wh =>
+    match q with
+    | 0 =>
+      match ioHd with
+      | some a => some (1, some (Stmt.write none), fun _ => some (Stmt.write (some a)))
+      | none => some (2, none, fun _ => some Stmt.moveLeft)
+    | 1 => some (0, some Stmt.moveRight, fun _ => some Stmt.moveRight)
+    | 2 =>
+      match wh ⟨0, Nat.zero_lt_one⟩ with
+      | some c => some (3, some (Stmt.write (some c)), fun _ => none)
+      | none => some (4, some (Stmt.write (some b)), fun _ => none)
+    | 3 => some (2, some Stmt.moveLeft, fun _ => some Stmt.moveLeft)
+    | _ + 4 => none
+
+private theorem prependBit_phase1 (b : Bool) (u revPrev : List Bool) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (prependBitMach b) (2 * u.length + 1)
+        { q := 0, io := ioReading il u [],
+          work := fun _ => { q := (), head := none, left := revPrev.map some, right := [] } } =
+      ({ q := 2, io := ioBefore il' [] [],
+         work := fun _ => w0Active (u.reverse ++ revPrev) [none] },
+       2 * u.length + 1) := by
+  induction u generalizing revPrev il with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti (prependBitMach b)
+        { q := 0, io := ioReading il [] [],
+          work := fun _ => { q := (), head := none, left := revPrev.map some, right := [] } } =
+        some { q := 2, io := ioBefore il [] [],
+               work := fun _ => w0Active revPrev [none] } := by
+      dsimp only [stepMulti, prependBitMach, ioReading, ioBefore]
+      rw [applyTapeOp_work1, moveLeft_map_some revPrev []]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, List.nil_append]
+    exact runMultiClocked_step (prependBitMach b) 0 hstep rfl
+  | cons a rest ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    obtain ⟨il', hil', hih⟩ := ih (a :: revPrev) (none :: il) hil1
+    refine ⟨il', hil', ?_⟩
+    have hs1 : stepMulti (prependBitMach b)
+        { q := 0, io := ioReading il (a :: rest) [],
+          work := fun _ => { q := (), head := none, left := revPrev.map some, right := [] } } =
+        some { q := 1, io := { q := (), head := none, left := il, right := encodeRight rest ++ [] },
+               work := fun _ => { q := (), head := some a, left := revPrev.map some, right := [] } } := by
+      dsimp only [stepMulti, prependBitMach, ioReading, encodeRight_cons, List.cons_append]
+      rfl
+    have hs2 : stepMulti (prependBitMach b)
+        { q := 1, io := { q := (), head := none, left := il, right := encodeRight rest ++ [] },
+          work := fun _ => { q := (), head := some a, left := revPrev.map some, right := [] } } =
+        some { q := 0, io := ioReading (none :: il) rest [],
+               work := fun _ => { q := (), head := none, left := (a :: revPrev).map some, right := [] } } := by
+      dsimp only [stepMulti, prependBitMach]
+      rw [moveRight_ioBlank, applyTapeOp_work1, moveRight_map_some_end]
+    have h2 := runMultiClocked_step (prependBitMach b) (2 * rest.length + 1) hs2 hih
+    have h1 := runMultiClocked_step (prependBitMach b) ((2 * rest.length + 1) + 1) hs1 h2
+    have hsteps : 2 * (a :: rest).length + 1 = ((2 * rest.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem prependBit_phase2 (b : Bool) (us acc : List Bool) (il r0 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) :
+    ∃ il' w0', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (prependBitMach b) (2 * us.length + 1)
+        { q := 2, io := ioBefore il acc [],
+          work := fun _ => w0Active us r0 } =
+      ({ q := 4, io := { q := (), head := some b, left := il', right := encodeRight (us.reverse ++ acc) ++ [] },
+         work := fun _ => w0' },
+       2 * us.length + 1) := by
+  induction us generalizing acc il r0 with
+  | nil =>
+    refine ⟨il, w0Active [] r0, hil, ?_⟩
+    have hstep : stepMulti (prependBitMach b)
+        { q := 2, io := ioBefore il acc [], work := fun _ => w0Active [] r0 } =
+        some { q := 4, io := { q := (), head := some b, left := il, right := encodeRight acc ++ [] },
+               work := fun _ => w0Active [] r0 } := by
+      dsimp only [stepMulti, prependBitMach, ioBefore, w0Active]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, List.nil_append]
+    exact runMultiClocked_step (prependBitMach b) 0 hstep rfl
+  | cons a rest ih =>
+    have hil1 : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', w0', hil', hih⟩ := ih (a :: acc) il.tail (some a :: r0) hil1
+    refine ⟨il', w0', hil', ?_⟩
+    have hs1 : stepMulti (prependBitMach b)
+        { q := 2, io := ioBefore il acc [], work := fun _ => w0Active (a :: rest) r0 } =
+        some { q := 3, io := { q := (), head := some a, left := il, right := encodeRight acc ++ [] },
+               work := fun _ => w0Active (a :: rest) r0 } := by
+      dsimp only [stepMulti, prependBitMach, ioBefore, w0Active]
+      rfl
+    have hs2 : stepMulti (prependBitMach b)
+        { q := 3, io := { q := (), head := some a, left := il, right := encodeRight acc ++ [] },
+          work := fun _ => w0Active (a :: rest) r0 } =
+        some { q := 2, io := ioBefore il.tail (a :: acc) [], work := fun _ => w0Active rest (some a :: r0) } := by
+      dsimp only [stepMulti, prependBitMach]
+      rw [moveLeft_ioWritten il hil a acc [], applyTapeOp_work1, moveLeft_w0Active_cons a rest r0]
+    have h2 := runMultiClocked_step (prependBitMach b) (2 * rest.length + 1) hs2 hih
+    have h1 := runMultiClocked_step (prependBitMach b) ((2 * rest.length + 1) + 1) hs1 h2
+    have hsteps : 2 * (a :: rest).length + 1 = ((2 * rest.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem prependBit_trace (b : Bool) (w : List Bool) :
+    ∃ il' w0', (∀ c ∈ il', c = none) ∧
+      runMultiClocked (prependBitMach b) (4 * w.length + 2) (initMultiCfg 1 0 w) =
+      ({ q := 4, io := { q := (), head := some b, left := il', right := encodeRight w ++ [] },
+         work := fun _ => w0' },
+       4 * w.length + 2) := by
+  obtain ⟨il1, hil1, hp1⟩ := prependBit_phase1 b w [] [] allNone_nil_list
+  rw [List.append_nil] at hp1
+  have hinit_eq : initMultiCfg 1 0 w =
+      { q := 0, io := ioReading [] w [],
+        work := fun _ => { q := (), head := none, left := [].map some, right := [] } } := by
+    dsimp only [initMultiCfg]
+    rw [initWorkTape_eq_ioReading w]
+    rfl
+  rw [← hinit_eq] at hp1
+  obtain ⟨il2, w0', hil2, hp2⟩ := prependBit_phase2 b w.reverse [] il1 [none] hil1
+  rw [List.reverse_reverse, List.length_reverse] at hp2
+  simp only [List.append_nil] at hp2 ⊢
+  have hchain := runMultiClocked_chain (prependBitMach b) (2 * w.length + 1) (2 * w.length + 1) _ _ hp1
+  rw [hp2] at hchain
+  dsimp only at hchain
+  have hsteps : 4 * w.length + 2 = (2 * w.length + 1) + (2 * w.length + 1) := by omega
+  rw [hsteps]
+  exact ⟨il2, w0', hil2, hchain⟩
+
+/-- Prefix-bit prepender `MultiTapeTM0`: `w ↦ b :: w` in `4 * |w| + 2` steps. -/
+def prependBitMultiTapeTM0 (b : Bool) : MultiTapeTM0 where
+  numWork := 1
+  start := 0
+  mach := prependBitMach b
+  fuel w := 4 * w.length + 2
+  halted w := by
+    obtain ⟨il', w0', _, htr⟩ := prependBit_trace b w
+    change stepMulti (prependBitMach b)
+      (runMultiClocked (prependBitMach b) (4 * w.length + 2) (initMultiCfg 1 0 w)).1 = none
+    rw [htr]
+    rfl
+  clean w := by
+    obtain ⟨il', w0', hil', htr⟩ := prependBit_trace b w
+    change CfgEq
+      (runMultiClocked (prependBitMach b) (4 * w.length + 2) (initMultiCfg 1 0 w)).1.io
+      (initWorkTape (decodeCfg
+        (runMultiClocked (prependBitMach b) (4 * w.length + 2) (initMultiCfg 1 0 w)).1.io))
+    rw [htr]
+    dsimp only
+    have hcfg : CfgEq
+        ({ q := (), head := some b, left := il', right := encodeRight w ++ [] } : WorkTape)
+        (initWorkTape (b :: w)) :=
+      ⟨rfl, rfl, allNone_blankEq hil', ⟨0, 0, List.append_nil _⟩⟩
+    have hdec : decodeCfg
+        ({ q := (), head := some b, left := il', right := encodeRight w ++ [] } : WorkTape) =
+        b :: w := by
+      rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+    rw [hdec]
+    exact hcfg
+
+theorem prependBitMultiTapeTM0_out (b : Bool) (w : List Bool) :
+    multiTapeTm0CostModel.out (prependBitMultiTapeTM0 b) w = b :: w := by
+  obtain ⟨il', w0', hil', htr⟩ := prependBit_trace b w
+  change decodeCfg
+    (runMultiClocked (prependBitMach b) (4 * w.length + 2) (initMultiCfg 1 0 w)).1.io = b :: w
+  rw [htr]
+  dsimp only
+  have hcfg : CfgEq
+      ({ q := (), head := some b, left := il', right := encodeRight w ++ [] } : WorkTape)
+      (initWorkTape (b :: w)) :=
+    ⟨rfl, rfl, allNone_blankEq hil', ⟨0, 0, List.append_nil _⟩⟩
+  rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+
+theorem prependBitMultiTapeTM0_steps_le (b : Bool) (w : List Bool) :
+    multiTapeTm0CostModel.steps (prependBitMultiTapeTM0 b) w ≤ 4 * w.length + 2 := by
+  change (runMultiClocked (prependBitMach b) (4 * w.length + 2) (initMultiCfg 1 0 w)).2 ≤ _
+  exact runMultiClocked_steps_le _ _ _
+
+theorem prependBitMultiTapeTM0_poly (b : Bool) :
+    PolyProg multiTapeTm0CostModel (prependBitMultiTapeTM0 b) :=
+  ⟨4, 1, fun w => by
+    have h := prependBitMultiTapeTM0_steps_le b w
+    rw [Nat.pow_one]
+    omega⟩
+
+private def repeatPrependTrue : Nat → MultiTapeTM0 → MultiTapeTM0
+  | 0, m => m
+  | n + 1, m => seqMultiTapeTM0 (prependBitMultiTapeTM0 true) (repeatPrependTrue n m)
+
+private theorem repeatPrependTrue_out (n : Nat) (m : MultiTapeTM0) (w : List Bool) :
+    multiTapeTm0CostModel.out (repeatPrependTrue n m) w =
+      List.replicate n true ++ multiTapeTm0CostModel.out m w := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    change (multiTapeRun (seqMultiTapeTM0 (prependBitMultiTapeTM0 true) (repeatPrependTrue n m)) w).1 = _
+    rw [seqMultiTapeTM0_out]
+    change multiTapeTm0CostModel.out (prependBitMultiTapeTM0 true)
+        (multiTapeTm0CostModel.out (repeatPrependTrue n m) w) = _
+    rw [prependBitMultiTapeTM0_out, ih, List.replicate_succ, List.cons_append]
+
+private theorem repeatPrependTrue_poly (n : Nat) {m : MultiTapeTM0}
+    (hm : PolyProg multiTapeTm0CostModel m) :
+    PolyProg multiTapeTm0CostModel (repeatPrependTrue n m) := by
+  induction n with
+  | zero => exact hm
+  | succ n ih => exact comp_poly ih (prependBitMultiTapeTM0_poly true)
+
+/-- Flat unary-prefix guard encoding: `m` leading `true` bits, separator `false`, then payload `w`. -/
+def encGuard1 (m : Nat) (w : List Bool) : List Bool :=
+  List.replicate m true ++ false :: w
+
+/-- Initializes `encGuard1` bound to `c` on input `w`: outputs `List.replicate c true ++ false :: w`. -/
+def initGuard1MultiTapeTM0 (c : Nat) : MultiTapeTM0 :=
+  repeatPrependTrue c (prependBitMultiTapeTM0 false)
+
+theorem initGuard1MultiTapeTM0_out (c : Nat) (w : List Bool) :
+    multiTapeTm0CostModel.out (initGuard1MultiTapeTM0 c) w = encGuard1 c w := by
+  unfold initGuard1MultiTapeTM0 encGuard1
+  rw [repeatPrependTrue_out]
+  change List.replicate c true ++ multiTapeTm0CostModel.out (prependBitMultiTapeTM0 false) w = _
+  rw [prependBitMultiTapeTM0_out]
+
+theorem initGuard1MultiTapeTM0_poly (c : Nat) :
+    PolyProg multiTapeTm0CostModel (initGuard1MultiTapeTM0 c) :=
+  repeatPrependTrue_poly c (prependBitMultiTapeTM0_poly false)
+
+/-! ##### Shared `WorkTape` 3-tuple helpers and `encGuard1` step multiplier -/
+
+private def work3 (w0 w1 w2 : WorkTape) : Fin 3 → WorkTape
+  | ⟨0, _⟩ => w0
+  | ⟨1, _⟩ => w1
+  | ⟨_ + 2, _⟩ => w2
+
+private def op3 (o0 o1 o2 : Option (Stmt TmCell)) : Fin 3 → Option (Stmt TmCell)
+  | ⟨0, _⟩ => o0
+  | ⟨1, _⟩ => o1
+  | ⟨_ + 2, _⟩ => o2
+
+private theorem work3_all_empty :
+    work3 emptyWorkTape emptyWorkTape emptyWorkTape = (fun _ : Fin 3 => emptyWorkTape) := by
+  funext ⟨i, hi⟩
+  rcases i with _ | _ | i <;> first | rfl | omega
+
+private theorem applyTapeOp_work3 (o0 o1 o2 : Option (Stmt TmCell)) (w0 w1 w2 : WorkTape) :
+    (fun i : Fin 3 => applyTapeOp (op3 o0 o1 o2 i) (work3 w0 w1 w2 i)) =
+    work3 (applyTapeOp o0 w0) (applyTapeOp o1 w1) (applyTapeOp o2 w2) := by
+  funext ⟨i, hi⟩
+  rcases i with _ | _ | i <;> first | rfl | omega
+
+private theorem work3_zero (w0 w1 w2 : WorkTape) : work3 w0 w1 w2 ⟨0, by decide⟩ = w0 := rfl
+private theorem work3_one (w0 w1 w2 : WorkTape) : work3 w0 w1 w2 ⟨1, by decide⟩ = w1 := rfl
+private theorem work3_two (w0 w1 w2 : WorkTape) : work3 w0 w1 w2 ⟨2, by decide⟩ = w2 := rfl
+
+private theorem work3_zero_head (w0 w1 w2 : WorkTape) (h : 0 < 3) :
+    (work3 w0 w1 w2 ⟨0, h⟩).head = w0.head := rfl
+private theorem work3_one_head (w0 w1 w2 : WorkTape) (h : 1 < 3) :
+    (work3 w0 w1 w2 ⟨1, h⟩).head = w1.head := rfl
+private theorem work3_two_head (w0 w1 w2 : WorkTape) (h : 2 < 3) :
+    (work3 w0 w1 w2 ⟨2, h⟩).head = w2.head := rfl
+
+private def splitLeadingTrues : List Bool → Nat × Option (List Bool)
+  | [] => (0, none)
+  | false :: rest => (0, some rest)
+  | true :: rest =>
+    let p := splitLeadingTrues rest
+    (p.1 + 1, p.2)
+
+private theorem splitLeadingTrues_encGuard1 (m : Nat) (w : List Bool) :
+    splitLeadingTrues (encGuard1 m w) = (m, some w) := by
+  induction m with
+  | zero => rfl
+  | succ m ih =>
+    dsimp only [encGuard1, List.replicate_succ, List.cons_append, splitLeadingTrues] at ih ⊢
+    rw [ih]
+
+private theorem splitLeadingTrues_le (v : List Bool) :
+    (splitLeadingTrues v).1 ≤ v.length := by
+  induction v with
+  | nil => exact Nat.le_refl 0
+  | cons b bs ih =>
+    cases b with
+    | false => exact Nat.zero_le _
+    | true =>
+      dsimp only [splitLeadingTrues, List.length_cons]
+      omega
+
+private theorem splitLeadingTrues_some_length (v rest : List Bool)
+    (h : (splitLeadingTrues v).2 = some rest) :
+    (splitLeadingTrues v).1 + 1 + rest.length = v.length := by
+  induction v with
+  | nil => cases h
+  | cons b bs ih =>
+    cases b with
+    | false =>
+      dsimp only [splitLeadingTrues] at h ⊢
+      injection h with hr
+      subst hr
+      simp only [List.length_cons]; omega
+    | true =>
+      dsimp only [splitLeadingTrues, List.length_cons] at h ⊢
+      have := ih h
+      omega
+
+private def unaryWorkTape (m : Nat) (l0 r0 : List TmCell) : WorkTape :=
+  { q := (), head := none, left := List.replicate m (some true) ++ l0, right := r0 }
+
+private theorem unaryWorkTape_empty (m : Nat) :
+    unaryWorkTape m [] [] =
+      { q := (), head := none, left := List.replicate m (some true), right := [] } := by
+  dsimp only [unaryWorkTape]
+  rw [List.append_nil]
+
+private theorem moveLeft_unaryWorkTape (m : Nat) (l0 r0 : List TmCell) (hl0 : ∀ c ∈ l0, c = none) :
+    applyTapeOp (some Stmt.moveLeft) (unaryWorkTape m l0 r0) =
+    match m with
+    | 0 => { q := (), head := none, left := l0.tail, right := none :: r0 }
+    | m' + 1 => { q := (), head := some true, left := List.replicate m' (some true) ++ l0, right := none :: r0 } := by
+  cases m with
+  | zero =>
+    dsimp only [unaryWorkTape, List.replicate_zero, List.nil_append]
+    cases l0 with
+    | nil => rfl
+    | cons c cs =>
+      have hc : c = none := hl0 c (List.mem_cons_self ..)
+      subst hc
+      rfl
+  | succ m' => rfl
+
+private theorem moveRight_map_some_unary (k : Nat) :
+    applyTapeOp (some Stmt.moveRight)
+      { q := (), head := some true, left := List.replicate k (some true), right := [] } =
+    { q := (), head := none, left := List.replicate (k + 1) (some true), right := [] } := rfl
+
+private def w0InnerLeft (rem done : Nat) (l0 r0 : List TmCell) : WorkTape :=
+  match rem with
+  | 0 => { q := (), head := none, left := l0.tail, right := List.replicate done (some true) ++ (none :: r0) }
+  | k + 1 =>
+    { q := (), head := some true, left := List.replicate k (some true) ++ l0,
+      right := List.replicate done (some true) ++ (none :: r0) }
+
+private theorem moveLeft_w0InnerLeft (k done : Nat) (l0 r0 : List TmCell)
+    (hl0 : ∀ c ∈ l0, c = none) :
+    applyTapeOp (some Stmt.moveLeft) (w0InnerLeft (k + 1) done l0 r0) =
+      w0InnerLeft k (done + 1) l0 r0 := by
+  cases k with
+  | zero =>
+    dsimp only [w0InnerLeft, List.replicate_zero, List.nil_append]
+    cases l0 with
+    | nil => rfl
+    | cons c cs =>
+      have hc : c = none := hl0 c (List.mem_cons_self ..)
+      subst hc
+      simp only [applyTapeOp, step, singleTapeMach, List.tail_cons, List.replicate_succ, List.cons_append]
+      rfl
+  | succ k' =>
+    dsimp only [w0InnerLeft, List.replicate_succ, List.cons_append, applyTapeOp, step, singleTapeMach]
+    rfl
+
+private def w0Rewind (doneCount rem : Nat) (l0' r0 : List TmCell) : WorkTape :=
+  match rem with
+  | 0 => { q := (), head := none, left := List.replicate doneCount (some true) ++ l0', right := r0 }
+  | k + 1 =>
+    { q := (), head := some true, left := List.replicate doneCount (some true) ++ l0',
+      right := List.replicate k (some true) ++ (none :: r0) }
+
+private theorem moveRight_w0Rewind (doneCount k : Nat) (l0' r0 : List TmCell) :
+    applyTapeOp (some Stmt.moveRight) (w0Rewind doneCount (k + 1) l0' r0) =
+      w0Rewind (doneCount + 1) k l0' r0 := by
+  cases k with
+  | zero => rfl
+  | succ k' => rfl
+
+private theorem moveRight_w0InnerLeft_zero (done : Nat) (l0 r0 : List TmCell) :
+    applyTapeOp (some Stmt.moveRight) (w0InnerLeft 0 (done + 1) l0 r0) =
+      w0Rewind 0 (done + 1) (none :: l0.tail) r0 := rfl
+
+private theorem replicate_true_append_cons (k : Nat) (acc : List Bool) :
+    List.replicate k true ++ true :: acc = List.replicate (k + 1) true ++ acc := by
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    simp only [List.replicate_succ, List.cons_append]
+    exact congrArg (true :: ·) ih
+
+private theorem replicate_true_add (a b : Nat) :
+    List.replicate a true ++ List.replicate b true = List.replicate (a + b) true := by
+  induction a with
+  | zero => simp only [List.replicate_zero, List.nil_append, Nat.zero_add]
+  | succ a ih =>
+    rw [List.replicate_succ, List.cons_append, ih, show a + 1 + b = (a + b) + 1 by omega,
+      List.replicate_succ]
+
+private def mulByXSuccMach : MultiMachine 3 :=
+  fun q ioHd wh =>
+    match q with
+    -- States 0..2: scan leading trues onto w0; on false push 1 true onto w2 and move to state 3
+    | 0 =>
+      match ioHd with
+      | some true => some (1, some (Stmt.write none), op3 (some (Stmt.write (some true))) none none)
+      | some false => some (2, some (Stmt.write none), op3 none none (some (Stmt.write (some true))))
+      | none => none
+    | 1 => some (0, some Stmt.moveRight, op3 (some Stmt.moveRight) none none)
+    | 2 => some (3, some Stmt.moveRight, op3 none none (some Stmt.moveRight))
+    -- States 3..10: scan `rest` pairs onto `w1`, adding 1 true onto `w2` per equal pair `(a = b)`
+    | 3 =>
+      match ioHd with
+      | some false => some (4, some (Stmt.write none), op3 none (some (Stmt.write (some false))) none)
+      | some true => some (5, some (Stmt.write none), op3 none (some (Stmt.write (some true))) none)
+      | none => some (11, none, op3 none (some Stmt.moveLeft) none)
+    | 4 => some (6, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 5 => some (7, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 6 =>
+      match ioHd with
+      | some false =>
+        some (8, some (Stmt.write none), op3 none (some (Stmt.write (some false))) (some (Stmt.write (some true))))
+      | some true => some (9, some (Stmt.write none), op3 none (some (Stmt.write (some true))) none)
+      | none => some (11, none, op3 none (some Stmt.moveLeft) none)
+    | 7 =>
+      match ioHd with
+      | some true =>
+        some (8, some (Stmt.write none), op3 none (some (Stmt.write (some true))) (some (Stmt.write (some true))))
+      | some false => some (9, some (Stmt.write none), op3 none (some (Stmt.write (some false))) none)
+      | none => some (11, none, op3 none (some Stmt.moveLeft) none)
+    | 8 => some (3, some Stmt.moveRight, op3 none (some Stmt.moveRight) (some Stmt.moveRight))
+    | 9 => some (10, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 10 =>
+      match ioHd with
+      | some b => some (9, some (Stmt.write none), op3 none (some (Stmt.write (some b))) none)
+      | none => some (11, none, op3 none (some Stmt.moveLeft) none)
+    -- States 11..13: copy `rest` backwards from w1 onto IO, then emit separator `false`
+    | 11 =>
+      match wh ⟨1, by decide⟩ with
+      | some b => some (12, some (Stmt.write (some b)), op3 none none none)
+      | none => some (13, some (Stmt.write (some false)), op3 none none none)
+    | 12 => some (11, some Stmt.moveLeft, op3 none (some Stmt.moveLeft) none)
+    | 13 => some (14, some Stmt.moveLeft, op3 none none none)
+    -- States 14..19: multiply unary w2 (`|x|+1`) by unary w0 (`m`), emitting trues onto IO
+    | 14 => some (15, none, op3 none none (some Stmt.moveLeft))
+    | 15 =>
+      match wh ⟨2, by decide⟩ with
+      | some _ => some (16, none, op3 (some Stmt.moveLeft) none none)
+      | none => some (20, some Stmt.moveRight, op3 none none none)
+    | 16 =>
+      match wh ⟨0, by decide⟩ with
+      | some _ => some (17, some (Stmt.write (some true)), op3 none none none)
+      | none => some (14, none, op3 none none none)
+    | 17 => some (18, some Stmt.moveLeft, op3 (some Stmt.moveLeft) none none)
+    | 18 =>
+      match wh ⟨0, by decide⟩ with
+      | some _ => some (17, some (Stmt.write (some true)), op3 none none none)
+      | none => some (19, none, op3 (some Stmt.moveRight) none none)
+    | 19 =>
+      match wh ⟨0, by decide⟩ with
+      | some _ => some (19, none, op3 (some Stmt.moveRight) none none)
+      | none => some (14, none, op3 none none none)
+    | _ + 20 => none
+
+private theorem mulByXSucc_readM (v : List Bool) (m0 : Nat) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) :
+    let p := splitLeadingTrues v
+    match p.2 with
+    | none =>
+      ∃ il', (∀ c ∈ il', c = none) ∧
+        runMultiClocked mulByXSuccMach (2 * p.1)
+          { q := 0, io := ioReading il v [],
+            work := work3 (unaryWorkTape m0 [] []) emptyWorkTape emptyWorkTape } =
+        ({ q := 0, io := ioReading il' [] [],
+           work := work3 (unaryWorkTape (m0 + p.1) [] []) emptyWorkTape emptyWorkTape },
+         2 * p.1)
+    | some rest =>
+      ∃ il', (∀ c ∈ il', c = none) ∧
+        runMultiClocked mulByXSuccMach (2 * p.1 + 2)
+          { q := 0, io := ioReading il v [],
+            work := work3 (unaryWorkTape m0 [] []) emptyWorkTape emptyWorkTape } =
+        ({ q := 3, io := ioReading il' rest [],
+           work := work3 (unaryWorkTape (m0 + p.1) [] []) emptyWorkTape (unaryWorkTape 1 [] []) },
+         2 * p.1 + 2) := by
+  induction v generalizing m0 il with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    simp only [splitLeadingTrues, Nat.mul_zero, Nat.add_zero]
+    rfl
+  | cons b bs ih =>
+    cases b with
+    | false =>
+      have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+      refine ⟨none :: il, hil1, ?_⟩
+      have hs1 : stepMulti mulByXSuccMach
+          { q := 0, io := ioReading il (false :: bs) [],
+            work := work3 (unaryWorkTape m0 [] []) emptyWorkTape emptyWorkTape } =
+          some { q := 2, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+                 work := work3 (unaryWorkTape m0 [] []) emptyWorkTape
+                   { q := (), head := some true, left := [], right := [] } } := by
+        dsimp only [stepMulti, mulByXSuccMach, ioReading, encodeRight_cons, List.cons_append]
+        rw [applyTapeOp_work3]
+        rfl
+      have hs2 : stepMulti mulByXSuccMach
+          { q := 2, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+            work := work3 (unaryWorkTape m0 [] []) emptyWorkTape
+              { q := (), head := some true, left := [], right := [] } } =
+          some { q := 3, io := ioReading (none :: il) bs [],
+                 work := work3 (unaryWorkTape m0 [] []) emptyWorkTape (unaryWorkTape 1 [] []) } := by
+        dsimp only [stepMulti, mulByXSuccMach]
+        rw [moveRight_ioBlank, applyTapeOp_work3]
+        rfl
+      have h2 := runMultiClocked_step mulByXSuccMach 0 hs2 rfl
+      have h1 := runMultiClocked_step mulByXSuccMach 1 hs1 h2
+      dsimp only [splitLeadingTrues]
+      rw [show 2 * 0 + 2 = 2 from rfl, Nat.add_zero]
+      exact h1
+    | true =>
+      have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+      have hs1 : stepMulti mulByXSuccMach
+          { q := 0, io := ioReading il (true :: bs) [],
+            work := work3 (unaryWorkTape m0 [] []) emptyWorkTape emptyWorkTape } =
+          some { q := 1, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+                 work := work3 { q := (), head := some true, left := List.replicate m0 (some true), right := [] }
+                   emptyWorkTape emptyWorkTape } := by
+        dsimp only [stepMulti, mulByXSuccMach, ioReading, encodeRight_cons, List.cons_append]
+        rw [applyTapeOp_work3, unaryWorkTape_empty]
+        rfl
+      have hs2 : stepMulti mulByXSuccMach
+          { q := 1, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+            work := work3 { q := (), head := some true, left := List.replicate m0 (some true), right := [] }
+              emptyWorkTape emptyWorkTape } =
+          some { q := 0, io := ioReading (none :: il) bs [],
+                 work := work3 (unaryWorkTape (m0 + 1) [] []) emptyWorkTape emptyWorkTape } := by
+        dsimp only [stepMulti, mulByXSuccMach]
+        rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_unary, unaryWorkTape_empty]
+        rfl
+      have hih := ih (m0 + 1) (none :: il) hil1
+      dsimp only [splitLeadingTrues] at hih ⊢
+      cases hrem : (splitLeadingTrues bs).2 with
+      | none =>
+        rw [hrem] at hih
+        obtain ⟨il', hil', hrun⟩ := hih
+        refine ⟨il', hil', ?_⟩
+        have h2 := runMultiClocked_step mulByXSuccMach (2 * (splitLeadingTrues bs).1) hs2 hrun
+        have h1 := runMultiClocked_step mulByXSuccMach (2 * (splitLeadingTrues bs).1 + 1) hs1 h2
+        rw [show 2 * ((splitLeadingTrues bs).1 + 1) = (2 * (splitLeadingTrues bs).1 + 1) + 1 by omega,
+          show m0 + ((splitLeadingTrues bs).1 + 1) = (m0 + 1) + (splitLeadingTrues bs).1 by omega]
+        exact h1
+      | some rest =>
+        rw [hrem] at hih
+        obtain ⟨il', hil', hrun⟩ := hih
+        refine ⟨il', hil', ?_⟩
+        have h2 := runMultiClocked_step mulByXSuccMach (2 * (splitLeadingTrues bs).1 + 2) hs2 hrun
+        have h1 := runMultiClocked_step mulByXSuccMach (2 * (splitLeadingTrues bs).1 + 3) hs1 h2
+        rw [show 2 * ((splitLeadingTrues bs).1 + 1) + 2 = (2 * (splitLeadingTrues bs).1 + 3) + 1 by omega,
+          show m0 + ((splitLeadingTrues bs).1 + 1) = (m0 + 1) + (splitLeadingTrues bs).1 by omega]
+        exact h1
+
+private theorem mulByXSucc_copyTail (u acc1 : List Bool) (c2 : Nat) (w0 : WorkTape) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked mulByXSuccMach (2 * u.length + 1)
+        { q := 10, io := ioReading il u [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+      ({ q := 11, io := ioBefore il' [] [],
+         work := work3 w0 (w0Active (u.reverse ++ acc1) [none]) (unaryWorkTape c2 [] []) },
+       2 * u.length + 1) := by
+  induction u generalizing acc1 il with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti mulByXSuccMach
+        { q := 10, io := ioReading il [] [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+        some { q := 11, io := ioBefore il [] [],
+               work := work3 w0 (w0Active acc1 [none]) (unaryWorkTape c2 [] []) } := by
+      dsimp only [stepMulti, mulByXSuccMach, ioReading, ioBefore]
+      rw [applyTapeOp_work3, moveLeft_map_some acc1 []]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, List.nil_append]
+    exact runMultiClocked_step mulByXSuccMach 0 hstep rfl
+  | cons a rest ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    obtain ⟨il', hil', hih⟩ := ih (a :: acc1) (none :: il) hil1
+    refine ⟨il', hil', ?_⟩
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 10, io := ioReading il (a :: rest) [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+        some { q := 9, io := { q := (), head := none, left := il, right := encodeRight rest ++ [] },
+               work := work3 w0 { q := (), head := some a, left := acc1.map some, right := [] }
+                 (unaryWorkTape c2 [] []) } := by
+      dsimp only [stepMulti, mulByXSuccMach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 9, io := { q := (), head := none, left := il, right := encodeRight rest ++ [] },
+          work := work3 w0 { q := (), head := some a, left := acc1.map some, right := [] }
+            (unaryWorkTape c2 [] []) } =
+        some { q := 10, io := ioReading (none :: il) rest [],
+               work := work3 w0 { q := (), head := none, left := (a :: acc1).map some, right := [] }
+                 (unaryWorkTape c2 [] []) } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]
+      rfl
+    have h2 := runMultiClocked_step mulByXSuccMach (2 * rest.length + 1) hs2 hih
+    have h1 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 1) hs1 h2
+    have hsteps : 2 * (a :: rest).length + 1 = ((2 * rest.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem mulByXSucc_readRest (u acc1 : List Bool) (c2 : Nat) (w0 : WorkTape) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked mulByXSuccMach (2 * u.length + 1)
+        { q := 3, io := ioReading il u [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+      ({ q := 11, io := ioBefore il' [] [],
+         work := work3 w0 (w0Active (u.reverse ++ acc1) [none]) (unaryWorkTape (c2 + (dec u).1.length) [] []) },
+       2 * u.length + 1) := by
+  match u with
+  | [] =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti mulByXSuccMach
+        { q := 3, io := ioReading il [] [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+        some { q := 11, io := ioBefore il [] [],
+               work := work3 w0 (w0Active acc1 [none]) (unaryWorkTape c2 [] []) } := by
+      dsimp only [stepMulti, mulByXSuccMach, ioReading, ioBefore]
+      rw [applyTapeOp_work3, moveLeft_map_some acc1 []]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, List.nil_append,
+      show (dec []).1.length = 0 from rfl, Nat.add_zero]
+    exact runMultiClocked_step mulByXSuccMach 0 hstep rfl
+  | [a] =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    refine ⟨none :: il, hil1, ?_⟩
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 3, io := ioReading il [a] [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+        some { q := cond a 5 4,
+               io := { q := (), head := none, left := il, right := [] },
+               work := work3 w0 { q := (), head := some a, left := acc1.map some, right := [] }
+                 (unaryWorkTape c2 [] []) } := by
+      cases a <;> dsimp only [stepMulti, mulByXSuccMach, ioReading, encodeRight_nil, List.nil_append] <;>
+        rw [applyTapeOp_work3] <;> rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := cond a 5 4,
+          io := { q := (), head := none, left := il, right := [] },
+          work := work3 w0 { q := (), head := some a, left := acc1.map some, right := [] }
+            (unaryWorkTape c2 [] []) } =
+        some { q := cond a 7 6,
+               io := ioReading (none :: il) [] [],
+               work := work3 w0 { q := (), head := none, left := (a :: acc1).map some, right := [] }
+                 (unaryWorkTape c2 [] []) } := by
+      cases a <;> dsimp only [stepMulti, mulByXSuccMach, cond, ioReading] <;>
+        rw [applyTapeOp_work3, moveRight_map_some_end] <;> rfl
+    have hs3 : stepMulti mulByXSuccMach
+        { q := cond a 7 6,
+          io := ioReading (none :: il) [] [],
+          work := work3 w0 { q := (), head := none, left := (a :: acc1).map some, right := [] }
+            (unaryWorkTape c2 [] []) } =
+        some { q := 11, io := ioBefore (none :: il) [] [],
+               work := work3 w0 (w0Active (a :: acc1) [none]) (unaryWorkTape c2 [] []) } := by
+      cases a <;> dsimp only [stepMulti, mulByXSuccMach, cond, ioReading, ioBefore] <;>
+        rw [applyTapeOp_work3, moveLeft_map_some (_ :: acc1) []] <;> rfl
+    have h3 := runMultiClocked_step mulByXSuccMach 0 hs3 rfl
+    have h2 := runMultiClocked_step mulByXSuccMach 1 hs2 h3
+    have h1 := runMultiClocked_step mulByXSuccMach 2 hs1 h2
+    rw [show 2 * ([a] : List Bool).length + 1 = 3 from rfl,
+      show [a].reverse ++ acc1 = a :: acc1 from rfl,
+      show (dec [a]).1.length = 0 from rfl, Nat.add_zero]
+    exact h1
+  | a :: b :: rest =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    have hil2 : ∀ c ∈ (none :: none :: il), c = none := allNone_cons_none rfl hil1
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 3, io := ioReading il (a :: b :: rest) [],
+          work := work3 w0 { q := (), head := none, left := acc1.map some, right := [] } (unaryWorkTape c2 [] []) } =
+        some { q := cond a 5 4,
+               io := { q := (), head := none, left := il, right := encodeRight (b :: rest) ++ [] },
+               work := work3 w0 { q := (), head := some a, left := acc1.map some, right := [] }
+                 (unaryWorkTape c2 [] []) } := by
+      cases a <;> dsimp only [stepMulti, mulByXSuccMach, ioReading, encodeRight_cons, List.cons_append] <;>
+        rw [applyTapeOp_work3] <;> rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := cond a 5 4,
+          io := { q := (), head := none, left := il, right := encodeRight (b :: rest) ++ [] },
+          work := work3 w0 { q := (), head := some a, left := acc1.map some, right := [] }
+            (unaryWorkTape c2 [] []) } =
+        some { q := cond a 7 6,
+               io := ioReading (none :: il) (b :: rest) [],
+               work := work3 w0 { q := (), head := none, left := (a :: acc1).map some, right := [] }
+                 (unaryWorkTape c2 [] []) } := by
+      cases a <;> dsimp only [stepMulti, mulByXSuccMach, cond] <;>
+        rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end] <;> rfl
+    by_cases hab : a = b
+    · subst hab
+      have hs3 : stepMulti mulByXSuccMach
+          { q := cond a 7 6,
+            io := ioReading (none :: il) (a :: rest) [],
+            work := work3 w0 { q := (), head := none, left := (a :: acc1).map some, right := [] }
+              (unaryWorkTape c2 [] []) } =
+          some { q := 8, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+                 work := work3 w0 { q := (), head := some a, left := (a :: acc1).map some, right := [] }
+                   { q := (), head := some true, left := List.replicate c2 (some true), right := [] } } := by
+        cases a <;> dsimp only [stepMulti, mulByXSuccMach, cond, ioReading, encodeRight_cons, List.cons_append] <;>
+          rw [applyTapeOp_work3, unaryWorkTape_empty] <;> rfl
+      have hs4 : stepMulti mulByXSuccMach
+          { q := 8, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+            work := work3 w0 { q := (), head := some a, left := (a :: acc1).map some, right := [] }
+              { q := (), head := some true, left := List.replicate c2 (some true), right := [] } } =
+          some { q := 3, io := ioReading (none :: none :: il) rest [],
+                 work := work3 w0 { q := (), head := none, left := (a :: a :: acc1).map some, right := [] }
+                   (unaryWorkTape (c2 + 1) [] []) } := by
+        dsimp only [stepMulti, mulByXSuccMach]
+        rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end, moveRight_map_some_unary,
+          unaryWorkTape_empty]
+        rfl
+      obtain ⟨il', hil', hih⟩ := mulByXSucc_readRest rest (a :: a :: acc1) (c2 + 1) w0 (none :: none :: il) hil2
+      refine ⟨il', hil', ?_⟩
+      have h4 := runMultiClocked_step mulByXSuccMach (2 * rest.length + 1) hs4 hih
+      have h3 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 1) hs3 h4
+      have h2 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 2) hs2 h3
+      have h1 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 3) hs1 h2
+      rw [show 2 * (a :: a :: rest).length + 1 = ((2 * rest.length + 1) + 3) + 1 by
+          simp only [List.length_cons]; omega,
+        show (dec (a :: a :: rest)).1.length = (dec rest).1.length + 1 by
+          simp only [dec, if_true, List.length_cons],
+        show c2 + ((dec rest).1.length + 1) = (c2 + 1) + (dec rest).1.length by omega]
+      simp only [List.reverse_cons, List.append_assoc, List.singleton_append] at h1 ⊢
+      exact h1
+    · have hs3 : stepMulti mulByXSuccMach
+          { q := cond a 7 6,
+            io := ioReading (none :: il) (b :: rest) [],
+            work := work3 w0 { q := (), head := none, left := (a :: acc1).map some, right := [] }
+              (unaryWorkTape c2 [] []) } =
+          some { q := 9, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+                 work := work3 w0 { q := (), head := some b, left := (a :: acc1).map some, right := [] }
+                   (unaryWorkTape c2 [] []) } := by
+        cases a <;> cases b <;> first | exact absurd rfl hab |
+          (dsimp only [stepMulti, mulByXSuccMach, cond, ioReading, encodeRight_cons, List.cons_append];
+           rw [applyTapeOp_work3]; rfl)
+      have hs4 : stepMulti mulByXSuccMach
+          { q := 9, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+            work := work3 w0 { q := (), head := some b, left := (a :: acc1).map some, right := [] }
+              (unaryWorkTape c2 [] []) } =
+          some { q := 10, io := ioReading (none :: none :: il) rest [],
+                 work := work3 w0 { q := (), head := none, left := (b :: a :: acc1).map some, right := [] }
+                   (unaryWorkTape c2 [] []) } := by
+        dsimp only [stepMulti, mulByXSuccMach]
+        rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]
+        rfl
+      obtain ⟨il', hil', hih⟩ := mulByXSucc_copyTail rest (b :: a :: acc1) c2 w0 (none :: none :: il) hil2
+      refine ⟨il', hil', ?_⟩
+      have h4 := runMultiClocked_step mulByXSuccMach (2 * rest.length + 1) hs4 hih
+      have h3 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 1) hs3 h4
+      have h2 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 2) hs2 h3
+      have h1 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 1) + 3) hs1 h2
+      rw [show 2 * (a :: b :: rest).length + 1 = ((2 * rest.length + 1) + 3) + 1 by
+          simp only [List.length_cons]; omega,
+        show (dec (a :: b :: rest)).1 = [] by simp only [dec, if_neg hab],
+        show ([] : List Bool).length = 0 from rfl, Nat.add_zero]
+      simp only [List.reverse_cons, List.append_assoc, List.singleton_append] at h1 ⊢
+      exact h1
+
+private theorem mulByXSucc_emitRest (us acc : List Bool) (il r1 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w0 w2 : WorkTape) :
+    ∃ (il' : List TmCell) (w1' : WorkTape), (∀ c ∈ il', c = none) ∧
+      runMultiClocked mulByXSuccMach (2 * us.length + 2)
+        { q := 11, io := ioBefore il acc [],
+          work := work3 w0 (w0Active us r1) w2 } =
+      ({ q := 14, io := ioBefore il'.tail (false :: (us.reverse ++ acc)) [],
+         work := work3 w0 w1' w2 },
+       2 * us.length + 2) := by
+  induction us generalizing acc il r1 with
+  | nil =>
+    refine ⟨il, w0Active [] r1, hil, ?_⟩
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 11, io := ioBefore il acc [], work := work3 w0 (w0Active [] r1) w2 } =
+        some { q := 13, io := { q := (), head := some false, left := il, right := encodeRight acc ++ [] },
+               work := work3 w0 (w0Active [] r1) w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach, ioBefore, w0Active]
+      rw [work3_one_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 13, io := { q := (), head := some false, left := il, right := encodeRight acc ++ [] },
+          work := work3 w0 (w0Active [] r1) w2 } =
+        some { q := 14, io := ioBefore il.tail (false :: acc) [],
+               work := work3 w0 (w0Active [] r1) w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [moveLeft_ioWritten il hil false acc [], applyTapeOp_work3]
+      rfl
+    have h2 := runMultiClocked_step mulByXSuccMach 0 hs2 rfl
+    have h1 := runMultiClocked_step mulByXSuccMach 1 hs1 h2
+    rw [show 2 * ([] : List Bool).length + 2 = 2 from rfl, List.reverse_nil, List.nil_append]
+    exact h1
+  | cons a rest ih =>
+    have hil1 : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', w1', hil', hih⟩ := ih (a :: acc) il.tail (some a :: r1) hil1
+    refine ⟨il', w1', hil', ?_⟩
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 11, io := ioBefore il acc [], work := work3 w0 (w0Active (a :: rest) r1) w2 } =
+        some { q := 12, io := { q := (), head := some a, left := il, right := encodeRight acc ++ [] },
+               work := work3 w0 (w0Active (a :: rest) r1) w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach, ioBefore, w0Active]
+      rw [work3_one_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 12, io := { q := (), head := some a, left := il, right := encodeRight acc ++ [] },
+          work := work3 w0 (w0Active (a :: rest) r1) w2 } =
+        some { q := 11, io := ioBefore il.tail (a :: acc) [],
+               work := work3 w0 (w0Active rest (some a :: r1)) w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [moveLeft_ioWritten il hil a acc [], applyTapeOp_work3, moveLeft_w0Active_cons a rest r1]
+      rfl
+    have h2 := runMultiClocked_step mulByXSuccMach (2 * rest.length + 2) hs2 hih
+    have h1 := runMultiClocked_step mulByXSuccMach ((2 * rest.length + 2) + 1) hs1 h2
+    have hsteps : 2 * (a :: rest).length + 2 = ((2 * rest.length + 2) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem mulByXSucc_innerLeftLoop (rem done : Nat) (acc : List Bool) (il l0 r0 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (hl0 : ∀ c ∈ l0, c = none) (w1 w2 : WorkTape) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked mulByXSuccMach (2 * rem + 1)
+        { q := 18, io := ioBefore il acc [],
+          work := work3 (w0InnerLeft rem (done + 1) l0 r0) w1 w2 } =
+      ({ q := 19, io := ioBefore il' (List.replicate rem true ++ acc) [],
+         work := work3 (w0Rewind 0 (rem + done + 1) (none :: l0.tail) r0) w1 w2 },
+       2 * rem + 1) := by
+  induction rem generalizing done acc il with
+  | zero =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti mulByXSuccMach
+        { q := 18, io := ioBefore il acc [],
+          work := work3 (w0InnerLeft 0 (done + 1) l0 r0) w1 w2 } =
+        some { q := 19, io := ioBefore il acc [],
+               work := work3 (w0Rewind 0 (done + 1) (none :: l0.tail) r0) w1 w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [work3_zero_head, show (w0InnerLeft 0 (done + 1) l0 r0).head = none from rfl]
+      dsimp only
+      rw [applyTapeOp_work3, moveRight_w0InnerLeft_zero]
+      rfl
+    simp only [Nat.zero_add, List.replicate_zero, List.nil_append]
+    exact runMultiClocked_step mulByXSuccMach 0 hstep rfl
+  | succ rem' ih =>
+    have hil1 : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', hil', hih⟩ := ih (done + 1) (true :: acc) il.tail hil1
+    refine ⟨il', hil', ?_⟩
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 18, io := ioBefore il acc [],
+          work := work3 (w0InnerLeft (rem' + 1) (done + 1) l0 r0) w1 w2 } =
+        some { q := 17, io := { q := (), head := some true, left := il, right := encodeRight acc ++ [] },
+               work := work3 (w0InnerLeft (rem' + 1) (done + 1) l0 r0) w1 w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach, ioBefore, w0InnerLeft]
+      rw [work3_zero_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 17, io := { q := (), head := some true, left := il, right := encodeRight acc ++ [] },
+          work := work3 (w0InnerLeft (rem' + 1) (done + 1) l0 r0) w1 w2 } =
+        some { q := 18, io := ioBefore il.tail (true :: acc) [],
+               work := work3 (w0InnerLeft rem' ((done + 1) + 1) l0 r0) w1 w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [moveLeft_ioWritten il hil true acc [], applyTapeOp_work3,
+        moveLeft_w0InnerLeft rem' (done + 1) l0 r0 hl0]
+      rfl
+    have h2 := runMultiClocked_step mulByXSuccMach (2 * rem' + 1) hs2 hih
+    have h1 := runMultiClocked_step mulByXSuccMach ((2 * rem' + 1) + 1) hs1 h2
+    rw [show 2 * (rem' + 1) + 1 = 2 * rem' + 1 + 1 + 1 by omega, h1,
+      replicate_true_append_cons rem' acc,
+      show rem' + (done + 1) + 1 = rem' + 1 + done + 1 by omega]
+
+private theorem mulByXSucc_rewindW0 (doneCount rem : Nat) (io : WorkTape) (l0' r0 : List TmCell)
+    (w1 w2 : WorkTape) :
+    runMultiClocked mulByXSuccMach (rem + 1)
+      { q := 19, io := io, work := work3 (w0Rewind doneCount rem l0' r0) w1 w2 } =
+    ({ q := 14, io := io, work := work3 (unaryWorkTape (doneCount + rem) l0' r0) w1 w2 },
+     rem + 1) := by
+  induction rem generalizing doneCount with
+  | zero =>
+    have hstep : stepMulti mulByXSuccMach
+        { q := 19, io := io, work := work3 (w0Rewind doneCount 0 l0' r0) w1 w2 } =
+        some { q := 14, io := io, work := work3 (unaryWorkTape doneCount l0' r0) w1 w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach, w0Rewind]
+      rw [work3_zero_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    rw [Nat.zero_add, Nat.add_zero]
+    exact runMultiClocked_step mulByXSuccMach 0 hstep rfl
+  | succ rem' ih =>
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 19, io := io, work := work3 (w0Rewind doneCount (rem' + 1) l0' r0) w1 w2 } =
+        some { q := 19, io := io, work := work3 (w0Rewind (doneCount + 1) rem' l0' r0) w1 w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [work3_zero_head, show (w0Rewind doneCount (rem' + 1) l0' r0).head = some true from rfl]
+      dsimp only
+      rw [applyTapeOp_work3, moveRight_w0Rewind]
+      rfl
+    have hih := ih (doneCount + 1)
+    rw [show doneCount + 1 + rem' = doneCount + (rem' + 1) by omega] at hih
+    exact runMultiClocked_step mulByXSuccMach (rem' + 1) hs1 hih
+
+private def innerIterSteps (m : Nat) : Nat :=
+  if m = 0 then 1 else 3 * m + 2
+
+private theorem mulByXSucc_innerW0 (m : Nat) (acc : List Bool) (il l0 r0 : List TmCell)
+    (w1 w2 : WorkTape) (hil : ∀ c ∈ il, c = none) (hl0 : ∀ c ∈ l0, c = none) :
+    ∃ il' l0' r0', (∀ c ∈ il', c = none) ∧ (∀ c ∈ l0', c = none) ∧
+      runMultiClocked mulByXSuccMach (innerIterSteps m)
+        { q := 16, io := ioBefore il acc [],
+          work := work3 (applyTapeOp (some Stmt.moveLeft) (unaryWorkTape m l0 r0)) w1 w2 } =
+      ({ q := 14, io := ioBefore il' (List.replicate m true ++ acc) [],
+         work := work3 (unaryWorkTape m l0' r0') w1 w2 },
+       innerIterSteps m) := by
+  cases m with
+  | zero =>
+    refine ⟨il, l0.tail, none :: r0, hil, allNone_tail l0 hl0, ?_⟩
+    have hstep : stepMulti mulByXSuccMach
+        { q := 16, io := ioBefore il acc [],
+          work := work3 (applyTapeOp (some Stmt.moveLeft) (unaryWorkTape 0 l0 r0)) w1 w2 } =
+        some { q := 14, io := ioBefore il acc [],
+               work := work3 (unaryWorkTape 0 l0.tail (none :: r0)) w1 w2 } := by
+      rw [moveLeft_unaryWorkTape 0 l0 r0 hl0]
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [work3_zero_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    dsimp only [innerIterSteps, if_pos rfl, List.replicate_zero, List.nil_append]
+    exact runMultiClocked_step mulByXSuccMach 0 hstep rfl
+  | succ m' =>
+    have hil1 : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', hil', hleft⟩ := mulByXSucc_innerLeftLoop m' 0 (true :: acc) il.tail l0 r0 hil1 hl0 w1 w2
+    have hrew := mulByXSucc_rewindW0 0 (m' + 1)
+      (ioBefore il' (List.replicate m' true ++ (true :: acc)) []) (none :: l0.tail) r0 w1 w2
+    rw [Nat.zero_add] at hrew
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 16, io := ioBefore il acc [],
+          work := work3 (applyTapeOp (some Stmt.moveLeft) (unaryWorkTape (m' + 1) l0 r0)) w1 w2 } =
+        some { q := 17, io := { q := (), head := some true, left := il, right := encodeRight acc ++ [] },
+               work := work3 (applyTapeOp (some Stmt.moveLeft) (unaryWorkTape (m' + 1) l0 r0)) w1 w2 } := by
+      rw [moveLeft_unaryWorkTape (m' + 1) l0 r0 hl0]
+      dsimp only [stepMulti, mulByXSuccMach, ioBefore]
+      rw [work3_zero_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 17, io := { q := (), head := some true, left := il, right := encodeRight acc ++ [] },
+          work := work3 (applyTapeOp (some Stmt.moveLeft) (unaryWorkTape (m' + 1) l0 r0)) w1 w2 } =
+        some { q := 18, io := ioBefore il.tail (true :: acc) [],
+               work := work3 (w0InnerLeft m' 1 l0 r0) w1 w2 } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [moveLeft_ioWritten il hil true acc [], applyTapeOp_work3, moveLeft_unaryWorkTape (m' + 1) l0 r0 hl0]
+      have hw0 : applyTapeOp (some Stmt.moveLeft)
+          ({ q := (), head := some true, left := List.replicate m' (some true) ++ l0, right := none :: r0 } : WorkTape) =
+          w0InnerLeft m' 1 l0 r0 :=
+        moveLeft_w0InnerLeft m' 0 l0 r0 hl0
+      rw [hw0]
+      rfl
+    refine ⟨il', none :: l0.tail, r0, hil', allNone_cons_none rfl (allNone_tail l0 hl0), ?_⟩
+    have hchain := runMultiClocked_chain mulByXSuccMach (2 * m' + 1) ((m' + 1) + 1) _ _ hleft
+    rw [show m' + 0 + 1 = m' + 1 by omega] at hchain
+    rw [hrew] at hchain
+    dsimp only at hchain
+    have h2 := runMultiClocked_step mulByXSuccMach ((2 * m' + 1) + ((m' + 1) + 1)) hs2 hchain
+    have h1 := runMultiClocked_step mulByXSuccMach (((2 * m' + 1) + ((m' + 1) + 1)) + 1) hs1 h2
+    have hsteps : innerIterSteps (m' + 1) = (((2 * m' + 1) + ((m' + 1) + 1)) + 1) + 1 := by
+      dsimp only [innerIterSteps]
+      have hne : m' + 1 ≠ 0 := Nat.succ_ne_zero m'
+      rw [if_neg hne]
+      omega
+    rw [hsteps, ← replicate_true_append_cons m' acc]
+    exact h1
+
+private def outerIterSteps (m : Nat) : Nat := 2 + innerIterSteps m
+
+private def w2Pre (j : Nat) (prevHd : TmCell) (l2 r2 : List TmCell) : WorkTape :=
+  { q := (), head := prevHd, left := List.replicate j (some true) ++ l2, right := r2 }
+
+private theorem moveLeft_w2Pre (j : Nat) (prevHd : TmCell) (l2 r2 : List TmCell)
+    (hl2 : ∀ c ∈ l2, c = none) :
+    applyTapeOp (some Stmt.moveLeft) (w2Pre j prevHd l2 r2) =
+    match j with
+    | 0 => { q := (), head := none, left := l2.tail, right := prevHd :: r2 }
+    | j' + 1 => w2Pre j' (some true) l2 (prevHd :: r2) := by
+  cases j with
+  | zero =>
+    dsimp only [w2Pre, List.replicate_zero, List.nil_append]
+    cases l2 with
+    | nil => rfl
+    | cons c cs =>
+      have hc : c = none := hl2 c (List.mem_cons_self ..)
+      subst hc
+      rfl
+  | succ j' => rfl
+
+private theorem mulByXSucc_outerW2 (j m : Nat) (acc : List Bool) (il l0 r0 l2 r2 : List TmCell)
+    (prevHd : TmCell) (w1 : WorkTape)
+    (hil : ∀ c ∈ il, c = none) (hl0 : ∀ c ∈ l0, c = none) (hl2 : ∀ c ∈ l2, c = none) :
+    ∃ il' w0' w2', (∀ c ∈ il', c = none) ∧
+      runMultiClocked mulByXSuccMach (j * outerIterSteps m + 2)
+        { q := 14, io := ioBefore il acc [],
+          work := work3 (unaryWorkTape m l0 r0) w1 (w2Pre j prevHd l2 r2) } =
+      ({ q := 20,
+         io := applyTapeOp (some Stmt.moveRight) (ioBefore il' (List.replicate (j * m) true ++ acc) []),
+         work := work3 w0' w1 w2' },
+       j * outerIterSteps m + 2) := by
+  induction j generalizing acc il l0 r0 r2 prevHd with
+  | zero =>
+    refine ⟨il, unaryWorkTape m l0 r0,
+      { q := (), head := none, left := l2.tail, right := prevHd :: r2 }, hil, ?_⟩
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 14, io := ioBefore il acc [],
+          work := work3 (unaryWorkTape m l0 r0) w1 (w2Pre 0 prevHd l2 r2) } =
+        some { q := 15, io := ioBefore il acc [],
+               work := work3 (unaryWorkTape m l0 r0) w1
+                 { q := (), head := none, left := l2.tail, right := prevHd :: r2 } } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [applyTapeOp_work3, moveLeft_w2Pre 0 prevHd l2 r2 hl2]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 15, io := ioBefore il acc [],
+          work := work3 (unaryWorkTape m l0 r0) w1
+            { q := (), head := none, left := l2.tail, right := prevHd :: r2 } } =
+        some { q := 20, io := applyTapeOp (some Stmt.moveRight) (ioBefore il acc []),
+               work := work3 (unaryWorkTape m l0 r0) w1
+                 { q := (), head := none, left := l2.tail, right := prevHd :: r2 } } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [work3_two_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    have h2 := runMultiClocked_step mulByXSuccMach 0 hs2 rfl
+    have h1 := runMultiClocked_step mulByXSuccMach 1 hs1 h2
+    simp only [Nat.zero_mul, List.replicate_zero, List.nil_append]
+    exact h1
+  | succ j' ih =>
+    have hs1 : stepMulti mulByXSuccMach
+        { q := 14, io := ioBefore il acc [],
+          work := work3 (unaryWorkTape m l0 r0) w1 (w2Pre (j' + 1) prevHd l2 r2) } =
+        some { q := 15, io := ioBefore il acc [],
+               work := work3 (unaryWorkTape m l0 r0) w1 (w2Pre j' (some true) l2 (prevHd :: r2)) } := by
+      dsimp only [stepMulti, mulByXSuccMach]
+      rw [applyTapeOp_work3, moveLeft_w2Pre (j' + 1) prevHd l2 r2 hl2]
+      rfl
+    have hs2 : stepMulti mulByXSuccMach
+        { q := 15, io := ioBefore il acc [],
+          work := work3 (unaryWorkTape m l0 r0) w1 (w2Pre j' (some true) l2 (prevHd :: r2)) } =
+        some { q := 16, io := ioBefore il acc [],
+               work := work3 (applyTapeOp (some Stmt.moveLeft) (unaryWorkTape m l0 r0)) w1
+                 (w2Pre j' (some true) l2 (prevHd :: r2)) } := by
+      dsimp only [stepMulti, mulByXSuccMach, w2Pre]
+      rw [work3_two_head]
+      dsimp only
+      rw [applyTapeOp_work3]
+      rfl
+    obtain ⟨il1, l01, r01, hil1, hl01, hinner⟩ :=
+      mulByXSucc_innerW0 m acc il l0 r0 w1 (w2Pre j' (some true) l2 (prevHd :: r2)) hil hl0
+    obtain ⟨il2, w0', w2', hil2, htail⟩ :=
+      ih (List.replicate m true ++ acc) il1 l01 r01 (prevHd :: r2) (some true) hil1 hl01
+    refine ⟨il2, w0', w2', hil2, ?_⟩
+    have hchain := runMultiClocked_chain mulByXSuccMach (innerIterSteps m) (j' * outerIterSteps m + 2) _ _ hinner
+    rw [htail] at hchain
+    dsimp only at hchain
+    have h2 := runMultiClocked_step mulByXSuccMach (innerIterSteps m + (j' * outerIterSteps m + 2)) hs2 hchain
+    have h1 := runMultiClocked_step mulByXSuccMach ((innerIterSteps m + (j' * outerIterSteps m + 2)) + 1) hs1 h2
+    have hsteps : (j' + 1) * outerIterSteps m + 2 =
+        ((innerIterSteps m + (j' * outerIterSteps m + 2)) + 1) + 1 := by
+      dsimp only [outerIterSteps]
+      rw [Nat.succ_mul]
+      omega
+    rw [hsteps, h1, ← List.append_assoc, replicate_true_add, ← Nat.succ_mul]
+
+private def mulByXSuccSteps (v : List Bool) : Nat :=
+  let p := splitLeadingTrues v
+  match p.2 with
+  | none => 2 * p.1
+  | some rest =>
+    (2 * p.1 + 2) + (2 * rest.length + 1) + (2 * rest.length + 2) +
+      (((dec rest).1.length + 1) * outerIterSteps p.1 + 2)
+
+private theorem mulByXSuccSteps_le (v : List Bool) :
+    mulByXSuccSteps v ≤ 12 * (v.length + 1) ^ 2 := by
+  have hm_le : (splitLeadingTrues v).1 ≤ v.length := splitLeadingTrues_le v
+  cases h2 : (splitLeadingTrues v).2 with
+  | none =>
+    simp only [mulByXSuccSteps, h2]
+    have hsq : v.length ≤ (v.length + 1) ^ 2 := by
+      rw [Nat.pow_two]
+      exact Nat.le_trans (Nat.le_add_right _ 1) (Nat.le_mul_of_pos_right _ (Nat.succ_pos _))
+    omega
+  | some rest =>
+    simp only [mulByXSuccSteps, h2]
+    have hlen : (splitLeadingTrues v).1 + 1 + rest.length = v.length :=
+      splitLeadingTrues_some_length v rest h2
+    have hx_le : (dec rest).1.length ≤ rest.length := (dec_length rest).1
+    have houter : outerIterSteps (splitLeadingTrues v).1 ≤ 3 * v.length + 4 := by
+      dsimp only [outerIterSteps, innerIterSteps]
+      split <;> omega
+    have hmul : ((dec rest).1.length + 1) * outerIterSteps (splitLeadingTrues v).1 ≤
+        (v.length + 1) * (3 * v.length + 4) :=
+      Nat.mul_le_mul (by omega) houter
+    have hquad : (v.length + 1) * (3 * v.length + 4) ≤ 4 * (v.length + 1) ^ 2 := by
+      rw [Nat.pow_two]
+      have h1 : 3 * v.length + 4 ≤ 4 * (v.length + 1) := by omega
+      calc (v.length + 1) * (3 * v.length + 4)
+          ≤ (v.length + 1) * (4 * (v.length + 1)) := Nat.mul_le_mul_left _ h1
+        _ = 4 * ((v.length + 1) * (v.length + 1)) := Nat.mul_left_comm _ 4 _
+    have hsq : v.length + 1 ≤ (v.length + 1) ^ 2 := by
+      rw [Nat.pow_two]
+      exact Nat.le_mul_of_pos_right _ (Nat.succ_pos _)
+    omega
+
+private theorem mulByXSucc_trace (v : List Bool) :
+    ∃ (cFinal : MultiCfg 3),
+      stepMulti mulByXSuccMach cFinal = none ∧
+      runMultiClocked mulByXSuccMach (12 * (v.length + 1) ^ 2) (initMultiCfg 3 0 v) =
+        (cFinal, mulByXSuccSteps v) ∧
+      match (splitLeadingTrues v).2 with
+      | none => CfgEq cFinal.io (initWorkTape [])
+      | some rest =>
+        CfgEq cFinal.io
+          (initWorkTape (encGuard1 ((splitLeadingTrues v).1 * ((dec rest).1.length + 1)) rest)) := by
+  have hrm := mulByXSucc_readM v 0 [] allNone_nil_list
+  dsimp only at hrm
+  have hinit : initMultiCfg 3 0 v =
+      { q := 0, io := ioReading [] v [],
+        work := work3 (unaryWorkTape 0 [] []) emptyWorkTape emptyWorkTape } := by
+    dsimp only [initMultiCfg]
+    rw [initWorkTape_eq_ioReading v, ← work3_all_empty]
+    rfl
+  cases h2 : (splitLeadingTrues v).2 with
+  | none =>
+    rw [h2] at hrm
+    obtain ⟨il', hil', hrun⟩ := hrm
+    rw [← hinit, Nat.zero_add] at hrun
+    have hhalt : stepMulti mulByXSuccMach
+        { q := 0, io := ioReading il' [] [],
+          work := work3 (unaryWorkTape (splitLeadingTrues v).1 [] []) emptyWorkTape emptyWorkTape } = none := rfl
+    have hfin := runMultiClocked_finish mulByXSuccMach (2 * (splitLeadingTrues v).1)
+      (12 * (v.length + 1) ^ 2 - 2 * (splitLeadingTrues v).1) _ _ hrun hhalt
+    have hle := mulByXSuccSteps_le v
+    dsimp only [mulByXSuccSteps] at hle
+    rw [h2] at hle
+    have hdiff : 2 * (splitLeadingTrues v).1 + (12 * (v.length + 1) ^ 2 - 2 * (splitLeadingTrues v).1) =
+        12 * (v.length + 1) ^ 2 := Nat.add_sub_cancel' hle
+    rw [hdiff] at hfin
+    refine ⟨_, hhalt, ?_, ?_⟩
+    · rw [hfin]
+      simp only [mulByXSuccSteps, h2]
+    · exact ⟨rfl, rfl, allNone_blankEq hil', ⟨0, 0, rfl⟩⟩
+  | some rest =>
+    rw [h2] at hrm
+    obtain ⟨il1, hil1, hrun1⟩ := hrm
+    rw [← hinit, Nat.zero_add] at hrun1
+    have hstepRest := mulByXSucc_readRest rest [] 1 (unaryWorkTape (splitLeadingTrues v).1 [] []) il1 hil1
+    obtain ⟨il2, hil2, hrun2⟩ := hstepRest
+    rw [List.append_nil, show ([] : List Bool).map some = [] from rfl] at hrun2
+    dsimp only [emptyWorkTape] at hrun1
+    have hstepEmit := mulByXSucc_emitRest rest.reverse [] il2 [none] hil2
+      (unaryWorkTape (splitLeadingTrues v).1 [] []) (unaryWorkTape (1 + (dec rest).1.length) [] [])
+    obtain ⟨il3, w1', hil3, hrun3⟩ := hstepEmit
+    rw [List.reverse_reverse, List.append_nil, List.length_reverse] at hrun3
+    have hil3' : ∀ c ∈ il3.tail, c = none := allNone_tail il3 hil3
+    have hstepOuter := mulByXSucc_outerW2 ((dec rest).1.length + 1) (splitLeadingTrues v).1
+      (false :: rest) il3.tail [] [] [] [] none w1' hil3' allNone_nil_list allNone_nil_list
+    obtain ⟨il4, w0', w2', hil4, hrun4⟩ := hstepOuter
+    rw [show w2Pre ((dec rest).1.length + 1) none [] [] = unaryWorkTape (1 + (dec rest).1.length) [] [] by
+      dsimp only [w2Pre, unaryWorkTape]; rw [Nat.add_comm]] at hrun4
+    have hc34 := runMultiClocked_chain mulByXSuccMach (2 * rest.length + 2)
+      (((dec rest).1.length + 1) * outerIterSteps (splitLeadingTrues v).1 + 2) _ _ hrun3
+    rw [hrun4] at hc34
+    dsimp only at hc34
+    have hc234 := runMultiClocked_chain mulByXSuccMach (2 * rest.length + 1)
+      ((2 * rest.length + 2) + (((dec rest).1.length + 1) * outerIterSteps (splitLeadingTrues v).1 + 2))
+      _ _ hrun2
+    rw [hc34] at hc234
+    dsimp only at hc234
+    have hc1234 := runMultiClocked_chain mulByXSuccMach (2 * (splitLeadingTrues v).1 + 2)
+      ((2 * rest.length + 1) + ((2 * rest.length + 2) +
+        (((dec rest).1.length + 1) * outerIterSteps (splitLeadingTrues v).1 + 2)))
+      _ _ hrun1
+    rw [hc234] at hc1234
+    dsimp only at hc1234
+    have hhalt : stepMulti mulByXSuccMach
+        { q := 20,
+          io := applyTapeOp (some Stmt.moveRight)
+            (ioBefore il4 (List.replicate (((dec rest).1.length + 1) * (splitLeadingTrues v).1) true ++
+              false :: rest) []),
+          work := work3 w0' w1' w2' } = none := rfl
+    have hstepsEq : mulByXSuccSteps v =
+        (2 * (splitLeadingTrues v).1 + 2) + ((2 * rest.length + 1) + ((2 * rest.length + 2) +
+          (((dec rest).1.length + 1) * outerIterSteps (splitLeadingTrues v).1 + 2))) := by
+      dsimp only [mulByXSuccSteps]
+      rw [h2]
+      dsimp only
+      omega
+    rw [← hstepsEq] at hc1234
+    have hle := mulByXSuccSteps_le v
+    have hfin := runMultiClocked_finish mulByXSuccMach (mulByXSuccSteps v)
+      (12 * (v.length + 1) ^ 2 - mulByXSuccSteps v) _ _ hc1234 hhalt
+    rw [Nat.add_sub_cancel' hle] at hfin
+    refine ⟨_, hhalt, hfin, ?_⟩
+    dsimp only
+    rw [Nat.mul_comm ((splitLeadingTrues v).1) ((dec rest).1.length + 1)]
+    exact ioBefore_moveRight_cfgEq il4 [] _ hil4 (fun _ h => by contradiction)
+
+/-- Multiplier on `encGuard1`: `encGuard1 m rest ↦ encGuard1 (m * ((dec rest).1.length + 1)) rest`. -/
+def mulByXSuccMultiTapeTM0 : MultiTapeTM0 where
+  numWork := 3
+  start := 0
+  mach := mulByXSuccMach
+  fuel v := 12 * (v.length + 1) ^ 2
+  halted v := by
+    obtain ⟨cFinal, hhalt, hrun, _⟩ := mulByXSucc_trace v
+    change stepMulti mulByXSuccMach
+      (runMultiClocked mulByXSuccMach (12 * (v.length + 1) ^ 2) (initMultiCfg 3 0 v)).1 = none
+    rw [hrun]
+    exact hhalt
+  clean v := by
+    obtain ⟨cFinal, _, hrun, hcfg⟩ := mulByXSucc_trace v
+    change CfgEq
+      (runMultiClocked mulByXSuccMach (12 * (v.length + 1) ^ 2) (initMultiCfg 3 0 v)).1.io
+      (initWorkTape (decodeCfg
+        (runMultiClocked mulByXSuccMach (12 * (v.length + 1) ^ 2) (initMultiCfg 3 0 v)).1.io))
+    rw [hrun]
+    dsimp only
+    cases h2 : (splitLeadingTrues v).2 with
+    | none =>
+      rw [h2] at hcfg
+      rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+      exact hcfg
+    | some rest =>
+      rw [h2] at hcfg
+      rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+      exact hcfg
+
+theorem mulByXSuccMultiTapeTM0_out (m : Nat) (rest : List Bool) :
+    multiTapeTm0CostModel.out mulByXSuccMultiTapeTM0 (encGuard1 m rest) =
+      encGuard1 (m * ((dec rest).1.length + 1)) rest := by
+  obtain ⟨cFinal, _, hrun, hcfg⟩ := mulByXSucc_trace (encGuard1 m rest)
+  change decodeCfg
+    (runMultiClocked mulByXSuccMach (12 * ((encGuard1 m rest).length + 1) ^ 2)
+      (initMultiCfg 3 0 (encGuard1 m rest))).1.io = _
+  rw [hrun]
+  dsimp only
+  rw [splitLeadingTrues_encGuard1 m rest] at hcfg
+  dsimp only at hcfg
+  rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+
+theorem mulByXSuccMultiTapeTM0_poly :
+    PolyProg multiTapeTm0CostModel mulByXSuccMultiTapeTM0 :=
+  ⟨12, 2, fun v => by
+    change (runMultiClocked mulByXSuccMach (12 * (v.length + 1) ^ 2) (initMultiCfg 3 0 v)).2 ≤ _
+    exact runMultiClocked_steps_le _ _ _⟩
+
+/-- Polynomial-bound unary-prefix initializer on `encGuard1`:
+`w ↦ encGuard1 (c * ((dec w).1.length + 1) ^ k) w`. -/
+def guardPowXSucc (c k : Nat) : MultiTapeTM0 :=
+  match k with
+  | 0 => initGuard1MultiTapeTM0 c
+  | k' + 1 => seqMultiTapeTM0 mulByXSuccMultiTapeTM0 (guardPowXSucc c k')
+
+theorem guardPowXSucc_out (c k : Nat) (w : List Bool) :
+    multiTapeTm0CostModel.out (guardPowXSucc c k) w =
+      encGuard1 (c * ((dec w).1.length + 1) ^ k) w := by
+  induction k with
+  | zero =>
+    dsimp only [guardPowXSucc]
+    rw [initGuard1MultiTapeTM0_out, Nat.pow_zero, Nat.mul_one]
+  | succ k' ih =>
+    dsimp only [guardPowXSucc]
+    change (multiTapeRun (seqMultiTapeTM0 mulByXSuccMultiTapeTM0 (guardPowXSucc c k')) w).1 = _
+    rw [seqMultiTapeTM0_out]
+    change multiTapeTm0CostModel.out mulByXSuccMultiTapeTM0
+      (multiTapeTm0CostModel.out (guardPowXSucc c k') w) = _
+    rw [ih, mulByXSuccMultiTapeTM0_out, Nat.mul_assoc, ← Nat.pow_succ]
+
+theorem guardPowXSucc_poly (c k : Nat) :
+    PolyProg multiTapeTm0CostModel (guardPowXSucc c k) := by
+  induction k with
+  | zero => exact initGuard1MultiTapeTM0_poly c
+  | succ k' ih => exact comp_poly ih mulByXSuccMultiTapeTM0_poly
+
+/-! ##### `cmpGuard1MultiTapeTM0` and `runIfTrueMultiTapeTM0` -/
+
+private def unaryCmpTape (k : Nat) (r : List TmCell) : WorkTape :=
+  match k with
+  | 0 => { q := (), head := none, left := [], right := r }
+  | k' + 1 => { q := (), head := some true, left := List.replicate k' (some true), right := r }
+
+private theorem moveLeft_unaryWorkTape_to_cmp (m : Nat) :
+    applyTapeOp (some Stmt.moveLeft) (unaryWorkTape m [] []) = unaryCmpTape m [none] := by
+  rw [unaryWorkTape_empty]
+  cases m <;> rfl
+
+private theorem moveLeft_unaryCmpTape (k : Nat) (r : List TmCell) :
+    applyTapeOp (some Stmt.moveLeft) (unaryCmpTape (k + 1) r) =
+      unaryCmpTape k (some true :: r) := by
+  cases k <;> rfl
+
+private theorem unaryCmpTape_head_succ (k : Nat) (r : List TmCell) :
+    (unaryCmpTape (k + 1) r).head = some true := rfl
+
+private def cmpGuard1Mach : MultiMachine 3 :=
+  fun q ioHd wh =>
+    match q with
+    | 0 =>
+      match ioHd with
+      | some true => some (1, some (Stmt.write none), op3 (some (Stmt.write (some true))) none none)
+      | some false => some (2, some (Stmt.write none), op3 none none none)
+      | none => none
+    | 1 => some (0, some Stmt.moveRight, op3 (some Stmt.moveRight) none none)
+    | 2 => some (3, some Stmt.moveRight, op3 none none none)
+    | 3 =>
+      match ioHd with
+      | some false => some (4, some (Stmt.write none), op3 none (some (Stmt.write (some false))) none)
+      | some true => some (5, some (Stmt.write none), op3 none (some (Stmt.write (some true))) none)
+      | none => some (12, none, op3 none (some Stmt.moveLeft) none)
+    | 4 => some (6, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 5 => some (7, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 6 =>
+      match ioHd with
+      | some false => some (8, some (Stmt.write none), op3 none (some (Stmt.write (some false))) none)
+      | some true => some (9, some (Stmt.write none), op3 none (some (Stmt.write (some true))) none)
+      | none => some (12, none, op3 none (some Stmt.moveLeft) none)
+    | 7 =>
+      match ioHd with
+      | some true => some (8, some (Stmt.write none), op3 none (some (Stmt.write (some true))) none)
+      | some false => some (9, some (Stmt.write none), op3 none (some (Stmt.write (some false))) none)
+      | none => some (12, none, op3 none (some Stmt.moveLeft) none)
+    | 8 => some (3, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 9 => some (10, some Stmt.moveRight, op3 none (some Stmt.moveRight) none)
+    | 10 =>
+      match ioHd with
+      | some b =>
+        some (11, some (Stmt.write none),
+          op3 none (some (Stmt.write (some b))) (some (Stmt.write (some true))))
+      | none => some (12, none, op3 none (some Stmt.moveLeft) none)
+    | 11 =>
+      some (10, some Stmt.moveRight, op3 none (some Stmt.moveRight) (some Stmt.moveRight))
+    | 12 =>
+      match wh ⟨1, by decide⟩ with
+      | some b => some (13, some (Stmt.write (some b)), op3 none none none)
+      | none => some (14, none, op3 (some Stmt.moveLeft) none (some Stmt.moveLeft))
+    | 13 => some (12, some Stmt.moveLeft, op3 none (some Stmt.moveLeft) none)
+    | 14 =>
+      match wh ⟨2, by decide⟩ with
+      | none => some (15, some (Stmt.write (some true)), op3 none none none)
+      | some _ =>
+        match wh ⟨0, by decide⟩ with
+        | none => some (15, some (Stmt.write (some false)), op3 none none none)
+        | some _ => some (14, none, op3 (some Stmt.moveLeft) none (some Stmt.moveLeft))
+    | _ + 15 => none
+
+private theorem cmpGuard1_readM (v : List Bool) (il : List TmCell) (mPrev : Nat)
+    (hil : ∀ c ∈ il, c = none) :
+    match (splitLeadingTrues v).2 with
+    | none =>
+      ∃ (il' : List TmCell), (∀ c ∈ il', c = none) ∧
+        runMultiClocked cmpGuard1Mach (2 * v.length)
+          { q := 0, io := ioReading il v [],
+            work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } =
+        ({ q := 0, io := ioReading il' [] [],
+           work := work3 (unaryWorkTape (mPrev + v.length) [] []) emptyWorkTape emptyWorkTape },
+         2 * v.length)
+    | some rest =>
+      ∃ (il' : List TmCell), (∀ c ∈ il', c = none) ∧
+        runMultiClocked cmpGuard1Mach (2 * (splitLeadingTrues v).1 + 2)
+          { q := 0, io := ioReading il v [],
+            work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } =
+        ({ q := 3, io := ioReading il' rest [],
+           work := work3 (unaryWorkTape (mPrev + (splitLeadingTrues v).1) [] [])
+             emptyWorkTape emptyWorkTape },
+         2 * (splitLeadingTrues v).1 + 2) := by
+  induction v generalizing il mPrev with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    rfl
+  | cons b bs ih =>
+    cases b with
+    | false =>
+      have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+      refine ⟨none :: il, hil1, ?_⟩
+      have hs1 : stepMulti cmpGuard1Mach
+          { q := 0, io := ioReading il (false :: bs) [],
+            work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } =
+          some { q := 2, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+                 work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } := by
+        dsimp only [stepMulti, cmpGuard1Mach, ioReading]
+        rw [applyTapeOp_work3]
+        rfl
+      have hs2 : stepMulti cmpGuard1Mach
+          { q := 2, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+            work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } =
+          some { q := 3, io := ioReading (none :: il) bs [],
+                 work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } := by
+        dsimp only [stepMulti, cmpGuard1Mach]
+        rw [moveRight_ioBlank, applyTapeOp_work3]
+        rfl
+      have h2 := runMultiClocked_step cmpGuard1Mach 0 hs2 rfl
+      exact runMultiClocked_step cmpGuard1Mach 1 hs1 h2
+    | true =>
+      have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+      have hs1 : stepMulti cmpGuard1Mach
+          { q := 0, io := ioReading il (true :: bs) [],
+            work := work3 (unaryWorkTape mPrev [] []) emptyWorkTape emptyWorkTape } =
+          some { q := 1, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+                 work := work3 { q := (), head := some true, left := List.replicate mPrev (some true), right := [] }
+                   emptyWorkTape emptyWorkTape } := by
+        dsimp only [stepMulti, cmpGuard1Mach, ioReading]
+        rw [applyTapeOp_work3, unaryWorkTape_empty]
+        rfl
+      have hs2 : stepMulti cmpGuard1Mach
+          { q := 1, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+            work := work3 { q := (), head := some true, left := List.replicate mPrev (some true), right := [] }
+              emptyWorkTape emptyWorkTape } =
+          some { q := 0, io := ioReading (none :: il) bs [],
+                 work := work3 (unaryWorkTape (mPrev + 1) [] []) emptyWorkTape emptyWorkTape } := by
+        dsimp only [stepMulti, cmpGuard1Mach]
+        rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_unary, unaryWorkTape_empty]
+        rfl
+      have hrec := ih (none :: il) (mPrev + 1) hil1
+      dsimp only [splitLeadingTrues] at hrec ⊢
+      cases h2 : (splitLeadingTrues bs).2 with
+      | none =>
+        rw [h2] at hrec
+        obtain ⟨il', hil', hrun⟩ := hrec
+        refine ⟨il', hil', ?_⟩
+        rw [show mPrev + (true :: bs).length = (mPrev + 1) + bs.length by simp only [List.length_cons]; omega,
+          show 2 * (true :: bs).length = (2 * bs.length + 1) + 1 by simp only [List.length_cons]; omega]
+        exact runMultiClocked_step cmpGuard1Mach (2 * bs.length + 1) hs1
+          (runMultiClocked_step cmpGuard1Mach (2 * bs.length) hs2 hrun)
+      | some rest =>
+        rw [h2] at hrec
+        obtain ⟨il', hil', hrun⟩ := hrec
+        refine ⟨il', hil', ?_⟩
+        rw [show mPrev + ((splitLeadingTrues bs).1 + 1) = (mPrev + 1) + (splitLeadingTrues bs).1 by omega,
+          show 2 * ((splitLeadingTrues bs).1 + 1) + 2 =
+            ((2 * (splitLeadingTrues bs).1 + 2) + 1) + 1 by omega]
+        exact runMultiClocked_step cmpGuard1Mach ((2 * (splitLeadingTrues bs).1 + 2) + 1) hs1
+          (runMultiClocked_step cmpGuard1Mach (2 * (splitLeadingTrues bs).1 + 2) hs2 hrun)
+
+private theorem cmpGuard1_copyInY (rs revPrev : List Bool) (kPrev : Nat) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w0 : WorkTape) :
+    ∃ (il' : List TmCell), (∀ c ∈ il', c = none) ∧
+      runMultiClocked cmpGuard1Mach (2 * rs.length + 1)
+        { q := 10, io := ioReading il rs [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] }
+            (unaryWorkTape kPrev [] []) } =
+      ({ q := 12, io := ioBefore il' [] [],
+         work := work3 w0 (w0Active (rs.reverse ++ revPrev) [none])
+           (unaryWorkTape (kPrev + rs.length) [] []) },
+       2 * rs.length + 1) := by
+  induction rs generalizing revPrev kPrev il with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti cmpGuard1Mach
+        { q := 10, io := ioReading il [] [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] }
+            (unaryWorkTape kPrev [] []) } =
+        some { q := 12, io := ioBefore il [] [],
+               work := work3 w0 (w0Active revPrev [none]) (unaryWorkTape kPrev [] []) } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, ioBefore]
+      rw [applyTapeOp_work3, moveLeft_map_some]
+      rfl
+    exact runMultiClocked_step cmpGuard1Mach 0 hstep rfl
+  | cons b bs ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    obtain ⟨il', hil', hih⟩ := ih (b :: revPrev) (kPrev + 1) (none :: il) hil1
+    refine ⟨il', hil', ?_⟩
+    have hs1 : stepMulti cmpGuard1Mach
+        { q := 10, io := ioReading il (b :: bs) [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] }
+            (unaryWorkTape kPrev [] []) } =
+        some { q := 11, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+               work := work3 w0 { q := (), head := some b, left := revPrev.map some, right := [] }
+                 { q := (), head := some true, left := List.replicate kPrev (some true), right := [] } } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading]
+      rw [applyTapeOp_work3, unaryWorkTape_empty]
+      rfl
+    have hs2 : stepMulti cmpGuard1Mach
+        { q := 11, io := { q := (), head := none, left := il, right := encodeRight bs ++ [] },
+          work := work3 w0 { q := (), head := some b, left := revPrev.map some, right := [] }
+            { q := (), head := some true, left := List.replicate kPrev (some true), right := [] } } =
+        some { q := 10, io := ioReading (none :: il) bs [],
+               work := work3 w0 { q := (), head := none, left := (b :: revPrev).map some, right := [] }
+                 (unaryWorkTape (kPrev + 1) [] []) } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_unary, unaryWorkTape_empty]
+      rfl
+    have h2 := runMultiClocked_step cmpGuard1Mach (2 * bs.length + 1) hs2 hih
+    have h1 := runMultiClocked_step cmpGuard1Mach ((2 * bs.length + 1) + 1) hs1 h2
+    have hsteps : 2 * (b :: bs).length + 1 = ((2 * bs.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append, List.length_cons]
+    rw [show kPrev + 1 + bs.length = kPrev + (bs.length + 1) by omega]
+
+private theorem cmpGuard1_stepPairEq (a : Bool) (rest revPrev : List Bool) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w0 : WorkTape) :
+    runMultiClocked cmpGuard1Mach 4
+      { q := 3, io := ioReading il (a :: a :: rest) [],
+        work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+    ({ q := 3, io := ioReading (none :: none :: il) rest [],
+       work := work3 w0 { q := (), head := none, left := (a :: a :: revPrev).map some, right := [] }
+         emptyWorkTape },
+     4) := by
+  have _ := hil
+  cases a with
+  | false =>
+    have hs1 : stepMulti cmpGuard1Mach
+        { q := 3, io := ioReading il (false :: false :: rest) [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 4, io := { q := (), head := none, left := il, right := encodeRight (false :: rest) ++ [] },
+               work := work3 w0 { q := (), head := some false, left := revPrev.map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs2 : stepMulti cmpGuard1Mach
+        { q := 4, io := { q := (), head := none, left := il, right := encodeRight (false :: rest) ++ [] },
+          work := work3 w0 { q := (), head := some false, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 6, io := ioReading (none :: il) (false :: rest) [],
+               work := work3 w0 { q := (), head := none, left := (false :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]; rfl
+    have hs3 : stepMulti cmpGuard1Mach
+        { q := 6, io := ioReading (none :: il) (false :: rest) [],
+          work := work3 w0 { q := (), head := none, left := (false :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 8, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+               work := work3 w0 { q := (), head := some false, left := (false :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs4 : stepMulti cmpGuard1Mach
+        { q := 8, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+          work := work3 w0 { q := (), head := some false, left := (false :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 3, io := ioReading (none :: none :: il) rest [],
+               work := work3 w0 { q := (), head := none, left := (false :: false :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]; rfl
+    exact runMultiClocked_step cmpGuard1Mach 3 hs1
+      (runMultiClocked_step cmpGuard1Mach 2 hs2
+        (runMultiClocked_step cmpGuard1Mach 1 hs3
+          (runMultiClocked_step cmpGuard1Mach 0 hs4 rfl)))
+  | true =>
+    have hs1 : stepMulti cmpGuard1Mach
+        { q := 3, io := ioReading il (true :: true :: rest) [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 5, io := { q := (), head := none, left := il, right := encodeRight (true :: rest) ++ [] },
+               work := work3 w0 { q := (), head := some true, left := revPrev.map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs2 : stepMulti cmpGuard1Mach
+        { q := 5, io := { q := (), head := none, left := il, right := encodeRight (true :: rest) ++ [] },
+          work := work3 w0 { q := (), head := some true, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 7, io := ioReading (none :: il) (true :: rest) [],
+               work := work3 w0 { q := (), head := none, left := (true :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]; rfl
+    have hs3 : stepMulti cmpGuard1Mach
+        { q := 7, io := ioReading (none :: il) (true :: rest) [],
+          work := work3 w0 { q := (), head := none, left := (true :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 8, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+               work := work3 w0 { q := (), head := some true, left := (true :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs4 : stepMulti cmpGuard1Mach
+        { q := 8, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+          work := work3 w0 { q := (), head := some true, left := (true :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 3, io := ioReading (none :: none :: il) rest [],
+               work := work3 w0 { q := (), head := none, left := (true :: true :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]; rfl
+    exact runMultiClocked_step cmpGuard1Mach 3 hs1
+      (runMultiClocked_step cmpGuard1Mach 2 hs2
+        (runMultiClocked_step cmpGuard1Mach 1 hs3
+          (runMultiClocked_step cmpGuard1Mach 0 hs4 rfl)))
+
+private theorem cmpGuard1_stepPairNeq (a b : Bool) (hne : a ≠ b) (rest revPrev : List Bool)
+    (il : List TmCell) (w0 : WorkTape) :
+    runMultiClocked cmpGuard1Mach 4
+      { q := 3, io := ioReading il (a :: b :: rest) [],
+        work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+    ({ q := 10, io := ioReading (none :: none :: il) rest [],
+       work := work3 w0 { q := (), head := none, left := (b :: a :: revPrev).map some, right := [] }
+         (unaryWorkTape 0 [] []) },
+     4) := by
+  cases a <;> cases b
+  · exact absurd rfl hne
+  · have hs1 : stepMulti cmpGuard1Mach
+        { q := 3, io := ioReading il (false :: true :: rest) [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 4, io := { q := (), head := none, left := il, right := encodeRight (true :: rest) ++ [] },
+               work := work3 w0 { q := (), head := some false, left := revPrev.map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs2 : stepMulti cmpGuard1Mach
+        { q := 4, io := { q := (), head := none, left := il, right := encodeRight (true :: rest) ++ [] },
+          work := work3 w0 { q := (), head := some false, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 6, io := ioReading (none :: il) (true :: rest) [],
+               work := work3 w0 { q := (), head := none, left := (false :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]; rfl
+    have hs3 : stepMulti cmpGuard1Mach
+        { q := 6, io := ioReading (none :: il) (true :: rest) [],
+          work := work3 w0 { q := (), head := none, left := (false :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 9, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+               work := work3 w0 { q := (), head := some true, left := (false :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs4 : stepMulti cmpGuard1Mach
+        { q := 9, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+          work := work3 w0 { q := (), head := some true, left := (false :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 10, io := ioReading (none :: none :: il) rest [],
+               work := work3 w0 { q := (), head := none, left := (true :: false :: revPrev).map some, right := [] }
+                 (unaryWorkTape 0 [] []) } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end, unaryWorkTape_empty]; rfl
+    exact runMultiClocked_step cmpGuard1Mach 3 hs1
+      (runMultiClocked_step cmpGuard1Mach 2 hs2
+        (runMultiClocked_step cmpGuard1Mach 1 hs3
+          (runMultiClocked_step cmpGuard1Mach 0 hs4 rfl)))
+  · have hs1 : stepMulti cmpGuard1Mach
+        { q := 3, io := ioReading il (true :: false :: rest) [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 5, io := { q := (), head := none, left := il, right := encodeRight (false :: rest) ++ [] },
+               work := work3 w0 { q := (), head := some true, left := revPrev.map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs2 : stepMulti cmpGuard1Mach
+        { q := 5, io := { q := (), head := none, left := il, right := encodeRight (false :: rest) ++ [] },
+          work := work3 w0 { q := (), head := some true, left := revPrev.map some, right := [] } emptyWorkTape } =
+        some { q := 7, io := ioReading (none :: il) (false :: rest) [],
+               work := work3 w0 { q := (), head := none, left := (true :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end]; rfl
+    have hs3 : stepMulti cmpGuard1Mach
+        { q := 7, io := ioReading (none :: il) (false :: rest) [],
+          work := work3 w0 { q := (), head := none, left := (true :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 9, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+               work := work3 w0 { q := (), head := some false, left := (true :: revPrev).map some, right := [] } emptyWorkTape } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, encodeRight_cons, List.cons_append]
+      rw [applyTapeOp_work3]; rfl
+    have hs4 : stepMulti cmpGuard1Mach
+        { q := 9, io := { q := (), head := none, left := none :: il, right := encodeRight rest ++ [] },
+          work := work3 w0 { q := (), head := some false, left := (true :: revPrev).map some, right := [] } emptyWorkTape } =
+        some { q := 10, io := ioReading (none :: none :: il) rest [],
+               work := work3 w0 { q := (), head := none, left := (false :: true :: revPrev).map some, right := [] }
+                 (unaryWorkTape 0 [] []) } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveRight_ioBlank, applyTapeOp_work3, moveRight_map_some_end, unaryWorkTape_empty]; rfl
+    exact runMultiClocked_step cmpGuard1Mach 3 hs1
+      (runMultiClocked_step cmpGuard1Mach 2 hs2
+        (runMultiClocked_step cmpGuard1Mach 1 hs3
+          (runMultiClocked_step cmpGuard1Mach 0 hs4 rfl)))
+  · exact absurd rfl hne
+
+private theorem cmpGuard1_readRest_bound (bound : Nat) :
+    ∀ (rs revPrev : List Bool) (il : List TmCell) (_hr : rs.length ≤ bound)
+      (_hil : ∀ c ∈ il, c = none) (w0 : WorkTape),
+      ∃ (il' : List TmCell), (∀ c ∈ il', c = none) ∧
+        runMultiClocked cmpGuard1Mach (2 * rs.length + 1)
+          { q := 3, io := ioReading il rs [],
+            work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] }
+              emptyWorkTape } =
+        ({ q := 12, io := ioBefore il' [] [],
+           work := work3 w0 (w0Active (rs.reverse ++ revPrev) [none])
+             (unaryWorkTape (dec rs).2.length [] []) },
+         2 * rs.length + 1) := by
+  induction bound with
+  | zero =>
+    intro rs revPrev il hr hil w0
+    have hrs : rs = [] := List.eq_nil_of_length_eq_zero (Nat.le_zero.mp hr)
+    subst hrs
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti cmpGuard1Mach
+        { q := 3, io := ioReading il [] [],
+          work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] }
+            emptyWorkTape } =
+        some { q := 12, io := ioBefore il [] [],
+               work := work3 w0 (w0Active revPrev [none]) (unaryWorkTape 0 [] []) } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioReading, ioBefore]
+      rw [applyTapeOp_work3, moveLeft_map_some, unaryWorkTape_empty]
+      rfl
+    exact runMultiClocked_step cmpGuard1Mach 0 hstep rfl
+  | succ n ih =>
+    intro rs revPrev il hr hil w0
+    cases rs with
+    | nil =>
+      refine ⟨il, hil, ?_⟩
+      have hstep : stepMulti cmpGuard1Mach
+          { q := 3, io := ioReading il [] [],
+            work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] }
+              emptyWorkTape } =
+          some { q := 12, io := ioBefore il [] [],
+                 work := work3 w0 (w0Active revPrev [none]) (unaryWorkTape 0 [] []) } := by
+        dsimp only [stepMulti, cmpGuard1Mach, ioReading, ioBefore]
+        rw [applyTapeOp_work3, moveLeft_map_some, unaryWorkTape_empty]
+        rfl
+      exact runMultiClocked_step cmpGuard1Mach 0 hstep rfl
+    | cons a tail =>
+      cases tail with
+      | nil =>
+        have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+        refine ⟨none :: il, hil1, ?_⟩
+        cases a with
+        | false =>
+          have hs1 : stepMulti cmpGuard1Mach
+              { q := 3, io := ioReading il [false] [],
+                work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+              some { q := 4, io := { q := (), head := none, left := il, right := [] },
+                     work := work3 w0 { q := (), head := some false, left := revPrev.map some, right := [] } emptyWorkTape } := by
+            dsimp only [stepMulti, cmpGuard1Mach, ioReading]
+            rw [applyTapeOp_work3]
+            rfl
+          have hs2 : stepMulti cmpGuard1Mach
+              { q := 4, io := { q := (), head := none, left := il, right := [] },
+                work := work3 w0 { q := (), head := some false, left := revPrev.map some, right := [] } emptyWorkTape } =
+              some { q := 6, io := ioReading (none :: il) [] [],
+                     work := work3 w0 { q := (), head := none, left := (false :: revPrev).map some, right := [] } emptyWorkTape } := by
+            dsimp only [stepMulti, cmpGuard1Mach]
+            rw [applyTapeOp_work3, moveRight_map_some_end]
+            rfl
+          have hs3 : stepMulti cmpGuard1Mach
+              { q := 6, io := ioReading (none :: il) [] [],
+                work := work3 w0 { q := (), head := none, left := (false :: revPrev).map some, right := [] } emptyWorkTape } =
+              some { q := 12, io := ioBefore (none :: il) [] [],
+                     work := work3 w0 (w0Active (false :: revPrev) [none]) (unaryWorkTape 0 [] []) } := by
+            dsimp only [stepMulti, cmpGuard1Mach, ioReading, ioBefore]
+            rw [applyTapeOp_work3, moveLeft_map_some, unaryWorkTape_empty]
+            rfl
+          exact runMultiClocked_step cmpGuard1Mach 2 hs1
+            (runMultiClocked_step cmpGuard1Mach 1 hs2
+              (runMultiClocked_step cmpGuard1Mach 0 hs3 rfl))
+        | true =>
+          have hs1 : stepMulti cmpGuard1Mach
+              { q := 3, io := ioReading il [true] [],
+                work := work3 w0 { q := (), head := none, left := revPrev.map some, right := [] } emptyWorkTape } =
+              some { q := 5, io := { q := (), head := none, left := il, right := [] },
+                     work := work3 w0 { q := (), head := some true, left := revPrev.map some, right := [] } emptyWorkTape } := by
+            dsimp only [stepMulti, cmpGuard1Mach, ioReading]
+            rw [applyTapeOp_work3]
+            rfl
+          have hs2 : stepMulti cmpGuard1Mach
+              { q := 5, io := { q := (), head := none, left := il, right := [] },
+                work := work3 w0 { q := (), head := some true, left := revPrev.map some, right := [] } emptyWorkTape } =
+              some { q := 7, io := ioReading (none :: il) [] [],
+                     work := work3 w0 { q := (), head := none, left := (true :: revPrev).map some, right := [] } emptyWorkTape } := by
+            dsimp only [stepMulti, cmpGuard1Mach]
+            rw [applyTapeOp_work3, moveRight_map_some_end]
+            rfl
+          have hs3 : stepMulti cmpGuard1Mach
+              { q := 7, io := ioReading (none :: il) [] [],
+                work := work3 w0 { q := (), head := none, left := (true :: revPrev).map some, right := [] } emptyWorkTape } =
+              some { q := 12, io := ioBefore (none :: il) [] [],
+                     work := work3 w0 (w0Active (true :: revPrev) [none]) (unaryWorkTape 0 [] []) } := by
+            dsimp only [stepMulti, cmpGuard1Mach, ioReading, ioBefore]
+            rw [applyTapeOp_work3, moveLeft_map_some, unaryWorkTape_empty]
+            rfl
+          exact runMultiClocked_step cmpGuard1Mach 2 hs1
+            (runMultiClocked_step cmpGuard1Mach 1 hs2
+              (runMultiClocked_step cmpGuard1Mach 0 hs3 rfl))
+      | cons b rest =>
+        have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+        have hil2 : ∀ c ∈ (none :: none :: il), c = none := allNone_cons_none rfl hil1
+        have hlen : rest.length ≤ n := by
+          simp only [List.length_cons] at hr; omega
+        by_cases heq : a = b
+        · subst heq
+          have hp := cmpGuard1_stepPairEq a rest revPrev il hil w0
+          obtain ⟨il', hil', hrun⟩ := ih rest (a :: a :: revPrev) (none :: none :: il) hlen hil2 w0
+          refine ⟨il', hil', ?_⟩
+          have hc := runMultiClocked_chain cmpGuard1Mach 4 (2 * rest.length + 1) _ _ hp
+          rw [hrun] at hc
+          dsimp only at hc
+          have hsteps : 2 * (a :: a :: rest).length + 1 = 4 + (2 * rest.length + 1) := by
+            simp only [List.length_cons]; omega
+          rw [hsteps, hc]
+          have hdec : (dec (a :: a :: rest)).2 = (dec rest).2 := by
+            dsimp [dec]; rw [if_pos rfl]
+          rw [hdec]
+          simp only [List.reverse_cons, List.append_assoc]
+          rfl
+        · have hp := cmpGuard1_stepPairNeq a b heq rest revPrev il w0
+          obtain ⟨il', hil', hcopy⟩ := cmpGuard1_copyInY rest (b :: a :: revPrev) 0 (none :: none :: il) hil2 w0
+          refine ⟨il', hil', ?_⟩
+          have hc := runMultiClocked_chain cmpGuard1Mach 4 (2 * rest.length + 1) _ _ hp
+          rw [hcopy] at hc
+          dsimp only at hc
+          have hsteps : 2 * (a :: b :: rest).length + 1 = 4 + (2 * rest.length + 1) := by
+            simp only [List.length_cons]; omega
+          rw [hsteps, hc, Nat.zero_add]
+          have hdec : (dec (a :: b :: rest)).2 = rest := by
+            dsimp [dec]; rw [if_neg heq]
+          rw [hdec]
+          simp only [List.reverse_cons, List.append_assoc]
+          rfl
+
+private theorem cmpGuard1_emitRest (us acc : List Bool) (il r1 : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (w0 w2 : WorkTape) :
+    ∃ (il' : List TmCell) (w1' : WorkTape), (∀ c ∈ il', c = none) ∧
+      runMultiClocked cmpGuard1Mach (2 * us.length + 1)
+        { q := 12, io := ioBefore il acc [],
+          work := work3 w0 (w0Active us r1) w2 } =
+      ({ q := 14, io := ioBefore il' (us.reverse ++ acc) [],
+         work := work3 (applyTapeOp (some Stmt.moveLeft) w0) w1'
+           (applyTapeOp (some Stmt.moveLeft) w2) },
+       2 * us.length + 1) := by
+  induction us generalizing acc il r1 with
+  | nil =>
+    refine ⟨il, w0Active [] r1, hil, ?_⟩
+    have hstep : stepMulti cmpGuard1Mach
+        { q := 12, io := ioBefore il acc [], work := work3 w0 (w0Active [] r1) w2 } =
+        some { q := 14, io := ioBefore il acc [],
+               work := work3 (applyTapeOp (some Stmt.moveLeft) w0) (w0Active [] r1)
+                 (applyTapeOp (some Stmt.moveLeft) w2) } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [work3_one_head]
+      dsimp only [w0Active]
+      rw [applyTapeOp_work3]
+      rfl
+    rw [show 2 * ([] : List Bool).length + 1 = 0 + 1 from rfl, List.reverse_nil, List.nil_append]
+    exact runMultiClocked_step cmpGuard1Mach 0 hstep rfl
+  | cons a rest ih =>
+    have hil1 : ∀ c ∈ il.tail, c = none := allNone_tail il hil
+    obtain ⟨il', w1', hil', hih⟩ := ih (a :: acc) il.tail (some a :: r1) hil1
+    refine ⟨il', w1', hil', ?_⟩
+    have hs1 : stepMulti cmpGuard1Mach
+        { q := 12, io := ioBefore il acc [], work := work3 w0 (w0Active (a :: rest) r1) w2 } =
+        some { q := 13, io := { q := (), head := some a, left := il, right := encodeRight acc ++ [] },
+               work := work3 w0 (w0Active (a :: rest) r1) w2 } := by
+      dsimp only [stepMulti, cmpGuard1Mach, ioBefore]
+      rw [work3_one_head]
+      dsimp only [w0Active]
+      rw [applyTapeOp_work3]
+      rfl
+    have hs2 : stepMulti cmpGuard1Mach
+        { q := 13, io := { q := (), head := some a, left := il, right := encodeRight acc ++ [] },
+          work := work3 w0 (w0Active (a :: rest) r1) w2 } =
+        some { q := 12, io := ioBefore il.tail (a :: acc) [],
+               work := work3 w0 (w0Active rest (some a :: r1)) w2 } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [moveLeft_ioWritten il hil a acc [], applyTapeOp_work3, moveLeft_w0Active_cons a rest r1]
+      rfl
+    have h2 := runMultiClocked_step cmpGuard1Mach (2 * rest.length + 1) hs2 hih
+    have h1 := runMultiClocked_step cmpGuard1Mach ((2 * rest.length + 1) + 1) hs1 h2
+    have hsteps : 2 * (a :: rest).length + 1 = ((2 * rest.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private theorem cmpGuard1_cmpLoop (yLen : Nat) :
+    ∀ (m : Nat) (il r0 r2 : List TmCell) (acc : List Bool) (w1 : WorkTape),
+      ∃ (w0' w2' : WorkTape),
+        runMultiClocked cmpGuard1Mach (min yLen m + 1)
+          { q := 14, io := ioBefore il acc [],
+            work := work3 (unaryCmpTape m r0) w1 (unaryCmpTape yLen r2) } =
+        ({ q := 15, io := { q := (), head := some (decide (yLen ≤ m)), left := il, right := encodeRight acc ++ [] },
+           work := work3 w0' w1 w2' },
+         min yLen m + 1) := by
+  induction yLen with
+  | zero =>
+    intro m il r0 r2 acc w1
+    refine ⟨unaryCmpTape m r0, unaryCmpTape 0 r2, ?_⟩
+    have hstep : stepMulti cmpGuard1Mach
+        { q := 14, io := ioBefore il acc [],
+          work := work3 (unaryCmpTape m r0) w1 (unaryCmpTape 0 r2) } =
+        some { q := 15, io := { q := (), head := some true, left := il, right := encodeRight acc ++ [] },
+               work := work3 (unaryCmpTape m r0) w1 (unaryCmpTape 0 r2) } := by
+      dsimp only [stepMulti, cmpGuard1Mach]
+      rw [work3_two_head]
+      dsimp only [unaryCmpTape, ioBefore]
+      rw [applyTapeOp_work3]
+      rfl
+    have hmin : min 0 m + 1 = 0 + 1 := by omega
+    rw [hmin, show decide (0 ≤ m) = true by simp]
+    exact runMultiClocked_step cmpGuard1Mach 0 hstep rfl
+  | succ y' ih =>
+    intro m il r0 r2 acc w1
+    cases m with
+    | zero =>
+      refine ⟨unaryCmpTape 0 r0, unaryCmpTape (y' + 1) r2, ?_⟩
+      have hstep : stepMulti cmpGuard1Mach
+          { q := 14, io := ioBefore il acc [],
+            work := work3 (unaryCmpTape 0 r0) w1 (unaryCmpTape (y' + 1) r2) } =
+          some { q := 15, io := { q := (), head := some false, left := il, right := encodeRight acc ++ [] },
+                 work := work3 (unaryCmpTape 0 r0) w1 (unaryCmpTape (y' + 1) r2) } := by
+        dsimp only [stepMulti, cmpGuard1Mach]
+        rw [work3_two_head]
+        dsimp only [unaryCmpTape]
+        rw [work3_zero_head]
+        dsimp only [unaryCmpTape, ioBefore]
+        rw [applyTapeOp_work3]
+        rfl
+      have hmin : min (y' + 1) 0 + 1 = 0 + 1 := by omega
+      have hdec : decide (y' + 1 ≤ 0) = false := by simp
+      rw [hmin, hdec]
+      exact runMultiClocked_step cmpGuard1Mach 0 hstep rfl
+    | succ m' =>
+      obtain ⟨w0', w2', hih⟩ := ih m' il (some true :: r0) (some true :: r2) acc w1
+      refine ⟨w0', w2', ?_⟩
+      have hstep : stepMulti cmpGuard1Mach
+          { q := 14, io := ioBefore il acc [],
+            work := work3 (unaryCmpTape (m' + 1) r0) w1 (unaryCmpTape (y' + 1) r2) } =
+          some { q := 14, io := ioBefore il acc [],
+                 work := work3 (unaryCmpTape m' (some true :: r0)) w1 (unaryCmpTape y' (some true :: r2)) } := by
+        dsimp only [stepMulti, cmpGuard1Mach]
+        rw [work3_two_head, unaryCmpTape_head_succ, work3_zero_head, unaryCmpTape_head_succ]
+        dsimp only
+        rw [applyTapeOp_work3, moveLeft_unaryCmpTape, moveLeft_unaryCmpTape]
+        rfl
+      have hmin : min (y' + 1) (m' + 1) + 1 = (min y' m' + 1) + 1 := by omega
+      have hdec : decide (y' + 1 ≤ m' + 1) = decide (y' ≤ m') := by
+        by_cases h : y' ≤ m'
+        · have h1 : y' + 1 ≤ m' + 1 := by omega
+          simp [h, h1]
+        · have h1 : ¬ (y' + 1 ≤ m' + 1) := by omega
+          simp [h, h1]
+      rw [hmin, hdec]
+      exact runMultiClocked_step cmpGuard1Mach (min y' m' + 1) hstep hih
+
+private def cmpGuard1Steps (v : List Bool) : Nat :=
+  match (splitLeadingTrues v).2 with
+  | none => 2 * v.length
+  | some rest =>
+    (2 * (splitLeadingTrues v).1 + 2) + (2 * rest.length + 1) + (2 * rest.length + 1) +
+      (min (dec rest).2.length (splitLeadingTrues v).1 + 1)
+
+private theorem cmpGuard1Steps_le (v : List Bool) :
+    cmpGuard1Steps v ≤ 8 * v.length + 5 := by
+  dsimp only [cmpGuard1Steps]
+  cases h2 : (splitLeadingTrues v).2 with
+  | none =>
+    dsimp only
+    omega
+  | some rest =>
+    dsimp only
+    have hlen := splitLeadingTrues_some_length v rest h2
+    have hdec := (dec_length rest).2
+    have hmin : min (dec rest).2.length (splitLeadingTrues v).1 ≤ rest.length :=
+      Nat.le_trans (Nat.min_le_left _ _) hdec
+    omega
+
+private theorem cmpGuard1_trace (v : List Bool) :
+    ∃ cFinal,
+      stepMulti cmpGuard1Mach cFinal = none ∧
+      runMultiClocked cmpGuard1Mach (8 * v.length + 5) (initMultiCfg 3 0 v) =
+        (cFinal, cmpGuard1Steps v) ∧
+      CfgEq cFinal.io
+        (initWorkTape
+          (match (splitLeadingTrues v).2 with
+          | none => []
+          | some rest => decide ((dec rest).2.length ≤ (splitLeadingTrues v).1) :: rest)) := by
+  have hinit : initMultiCfg 3 0 v =
+      { q := 0, io := ioReading [] v [],
+        work := work3 (unaryWorkTape 0 [] []) emptyWorkTape emptyWorkTape } := by
+    dsimp only [initMultiCfg]
+    rw [initWorkTape_eq_ioReading v, unaryWorkTape_empty, ← work3_all_empty]
+    rfl
+  have hrm := cmpGuard1_readM v [] 0 allNone_nil_list
+  cases h2 : (splitLeadingTrues v).2 with
+  | none =>
+    rw [h2] at hrm
+    obtain ⟨il', hil', hrun⟩ := hrm
+    rw [← hinit, Nat.zero_add] at hrun
+    have hhalt : stepMulti cmpGuard1Mach
+        { q := 0, io := ioReading il' [] [],
+          work := work3 (unaryWorkTape v.length [] []) emptyWorkTape emptyWorkTape } = none := rfl
+    have hstepsEq : cmpGuard1Steps v = 2 * v.length := by
+      dsimp only [cmpGuard1Steps]; rw [h2]
+    have hle := cmpGuard1Steps_le v
+    rw [← hstepsEq] at hrun
+    have hfin := runMultiClocked_finish cmpGuard1Mach (cmpGuard1Steps v)
+      (8 * v.length + 5 - cmpGuard1Steps v) _ _ hrun hhalt
+    rw [Nat.add_sub_cancel' hle] at hfin
+    refine ⟨_, hhalt, hfin, ?_⟩
+    exact ⟨rfl, rfl, allNone_blankEq hil', ⟨0, 0, rfl⟩⟩
+  | some rest =>
+    rw [h2] at hrm
+    obtain ⟨il1, hil1, hrun1⟩ := hrm
+    rw [← hinit, Nat.zero_add] at hrun1
+    obtain ⟨il2, hil2, hrun2⟩ :=
+      cmpGuard1_readRest_bound rest.length rest [] il1 (Nat.le_refl _) hil1
+        (unaryWorkTape (splitLeadingTrues v).1 [] [])
+    rw [List.append_nil] at hrun2
+    dsimp only [List.map] at hrun2
+    change runMultiClocked cmpGuard1Mach (2 * rest.length + 1)
+      { q := 3, io := ioReading il1 rest [],
+        work := work3 (unaryWorkTape (splitLeadingTrues v).1 [] []) emptyWorkTape emptyWorkTape } = _ at hrun2
+    obtain ⟨il3, w1', hil3, hrun3⟩ :=
+      cmpGuard1_emitRest rest.reverse [] il2 [none] hil2
+        (unaryWorkTape (splitLeadingTrues v).1 [] [])
+        (unaryWorkTape (dec rest).2.length [] [])
+    rw [List.reverse_reverse, List.append_nil, List.length_reverse] at hrun3
+    rw [moveLeft_unaryWorkTape_to_cmp (splitLeadingTrues v).1,
+      moveLeft_unaryWorkTape_to_cmp (dec rest).2.length] at hrun3
+    obtain ⟨w0', w2', hrun4⟩ :=
+      cmpGuard1_cmpLoop (dec rest).2.length (splitLeadingTrues v).1 il3 [none] [none] rest w1'
+    have hc34 := runMultiClocked_chain cmpGuard1Mach (2 * rest.length + 1)
+      (min (dec rest).2.length (splitLeadingTrues v).1 + 1) _ _ hrun3
+    rw [hrun4] at hc34
+    dsimp only at hc34
+    have hc234 := runMultiClocked_chain cmpGuard1Mach (2 * rest.length + 1)
+      ((2 * rest.length + 1) + (min (dec rest).2.length (splitLeadingTrues v).1 + 1)) _ _ hrun2
+    rw [hc34] at hc234
+    dsimp only at hc234
+    have hc1234 := runMultiClocked_chain cmpGuard1Mach (2 * (splitLeadingTrues v).1 + 2)
+      ((2 * rest.length + 1) + ((2 * rest.length + 1) + (min (dec rest).2.length (splitLeadingTrues v).1 + 1)))
+      _ _ hrun1
+    rw [hc234] at hc1234
+    dsimp only at hc1234
+    have hhalt : stepMulti cmpGuard1Mach
+        { q := 15,
+          io := { q := (), head := some (decide ((dec rest).2.length ≤ (splitLeadingTrues v).1)),
+                  left := il3, right := encodeRight rest ++ [] },
+          work := work3 w0' w1' w2' } = none := rfl
+    have hstepsEq : cmpGuard1Steps v =
+        (2 * (splitLeadingTrues v).1 + 2) +
+          ((2 * rest.length + 1) + ((2 * rest.length + 1) +
+            (min (dec rest).2.length (splitLeadingTrues v).1 + 1))) := by
+      dsimp only [cmpGuard1Steps]
+      rw [h2]
+      dsimp only
+      omega
+    rw [← hstepsEq] at hc1234
+    have hle := cmpGuard1Steps_le v
+    have hfin := runMultiClocked_finish cmpGuard1Mach (cmpGuard1Steps v)
+      (8 * v.length + 5 - cmpGuard1Steps v) _ _ hc1234 hhalt
+    rw [Nat.add_sub_cancel' hle] at hfin
+    refine ⟨_, hhalt, hfin, ?_⟩
+    dsimp only
+    exact ⟨rfl, rfl, allNone_blankEq hil3, ⟨0, 0, List.append_nil _⟩⟩
+
+/-- Guard comparator on `encGuard1 m w`: outputs `decide ((dec w).2.length ≤ m) :: w`. -/
+def cmpGuard1MultiTapeTM0 : MultiTapeTM0 where
+  numWork := 3
+  start := 0
+  mach := cmpGuard1Mach
+  fuel v := 8 * v.length + 5
+  halted v := by
+    obtain ⟨cFinal, hhalt, hrun, _⟩ := cmpGuard1_trace v
+    change stepMulti cmpGuard1Mach
+      (runMultiClocked cmpGuard1Mach (8 * v.length + 5) (initMultiCfg 3 0 v)).1 = none
+    rw [hrun]
+    exact hhalt
+  clean v := by
+    obtain ⟨cFinal, _, hrun, hcfg⟩ := cmpGuard1_trace v
+    change CfgEq
+      (runMultiClocked cmpGuard1Mach (8 * v.length + 5) (initMultiCfg 3 0 v)).1.io
+      (initWorkTape (decodeCfg
+        (runMultiClocked cmpGuard1Mach (8 * v.length + 5) (initMultiCfg 3 0 v)).1.io))
+    rw [hrun]
+    dsimp only
+    cases h2 : (splitLeadingTrues v).2 with
+    | none =>
+      rw [h2] at hcfg
+      rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+      exact hcfg
+    | some rest =>
+      rw [h2] at hcfg
+      rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+      exact hcfg
+
+theorem cmpGuard1MultiTapeTM0_out (m : Nat) (w : List Bool) :
+    multiTapeTm0CostModel.out cmpGuard1MultiTapeTM0 (encGuard1 m w) =
+      decide ((dec w).2.length ≤ m) :: w := by
+  obtain ⟨cFinal, _, hrun, hcfg⟩ := cmpGuard1_trace (encGuard1 m w)
+  change decodeCfg
+    (runMultiClocked cmpGuard1Mach (8 * (encGuard1 m w).length + 5)
+      (initMultiCfg 3 0 (encGuard1 m w))).1.io = _
+  rw [hrun]
+  dsimp only
+  rw [splitLeadingTrues_encGuard1 m w] at hcfg
+  dsimp only at hcfg
+  rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+
+theorem cmpGuard1MultiTapeTM0_poly :
+    PolyProg multiTapeTm0CostModel cmpGuard1MultiTapeTM0 :=
+  ⟨8, 1, fun v => by
+    have hle : (runMultiClocked cmpGuard1Mach (8 * v.length + 5) (initMultiCfg 3 0 v)).2 ≤
+        8 * v.length + 5 := runMultiClocked_steps_le _ _ _
+    change (runMultiClocked cmpGuard1Mach (8 * v.length + 5) (initMultiCfg 3 0 v)).2 ≤
+      8 * (v.length + 1) ^ 1
+    rw [Nat.pow_one]
+    omega⟩
+
+private def runIfTrueMach (e : MultiTapeTM0) : MultiMachine e.numWork :=
+  fun q ioHd wh =>
+    match q with
+    | 0 =>
+      match ioHd with
+      | some true => some (1, some (Stmt.write none), fun _ => none)
+      | some false => some (2, some (Stmt.write none), fun _ => none)
+      | none => none
+    | 1 => some (e.start + 4, some Stmt.moveRight, fun _ => none)
+    | 2 => some (3, some Stmt.moveRight, fun _ => none)
+    | 3 =>
+      match ioHd with
+      | some _ => some (2, some (Stmt.write none), fun _ => none)
+      | none => none
+    | n + 4 =>
+      match e.mach n ioHd wh with
+      | none => none
+      | some (q', ioOp, whOps) => some (q' + 4, ioOp, whOps)
+
+private theorem runIfTrue_eraseFalse (e : MultiTapeTM0) (bs : List Bool) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) (wh : Fin e.numWork → WorkTape) :
+    ∃ (il' : List TmCell), (∀ c ∈ il', c = none) ∧
+      runMultiClocked (runIfTrueMach e) (2 * bs.length)
+        { q := 3, io := ioReading il bs [], work := wh } =
+      ({ q := 3, io := ioReading il' [] [], work := wh }, 2 * bs.length) := by
+  induction bs generalizing il with
+  | nil => exact ⟨il, hil, rfl⟩
+  | cons b rest ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    obtain ⟨il', hil', hih⟩ := ih (none :: il) hil1
+    refine ⟨il', hil', ?_⟩
+    have hwId : (fun i : Fin e.numWork => applyTapeOp (none : Option (Stmt TmCell)) (wh i)) = wh :=
+      rfl
+    have hs1 : stepMulti (runIfTrueMach e)
+        { q := 3, io := ioReading il (b :: rest) [], work := wh } =
+        some { q := 2, io := { q := (), head := none, left := il, right := encodeRight rest ++ [] }, work := wh } := by
+      dsimp only [stepMulti, runIfTrueMach, ioReading, encodeRight_cons, List.cons_append]
+      rw [hwId]
+      rfl
+    have hs2 : stepMulti (runIfTrueMach e)
+        { q := 2, io := { q := (), head := none, left := il, right := encodeRight rest ++ [] }, work := wh } =
+        some { q := 3, io := ioReading (none :: il) rest [], work := wh } := by
+      dsimp only [stepMulti, runIfTrueMach]
+      rw [moveRight_ioBlank, hwId]
+    have h2 := runMultiClocked_step (runIfTrueMach e) (2 * rest.length) hs2 hih
+    have h1 := runMultiClocked_step (runIfTrueMach e) (2 * rest.length + 1) hs1 h2
+    have hsteps : 2 * (b :: rest).length = (2 * rest.length + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1]
+
+private theorem runIfTrue_lift_e (e : MultiTapeTM0) (f : Nat) (c : MultiCfg e.numWork) :
+    runMultiClocked (runIfTrueMach e) f { q := c.q + 4, io := c.io, work := c.work } =
+      (let r := runMultiClocked e.mach f c
+       ({ q := r.1.q + 4, io := r.1.io, work := r.1.work }, r.2)) := by
+  induction f generalizing c with
+  | zero => rfl
+  | succ f ih =>
+    dsimp only [runMultiClocked]
+    cases hs : stepMulti e.mach c with
+    | none =>
+      have hm : e.mach c.q c.io.head (fun i => (c.work i).head) = none :=
+        (stepMulti_eq_none_iff e.mach c).mp hs
+      have hsl : stepMulti (runIfTrueMach e) { q := c.q + 4, io := c.io, work := c.work } = none := by
+        dsimp only [stepMulti, runIfTrueMach]
+        rw [hm]
+      rw [hsl]
+    | some c' =>
+      have hm_some : ∃ q' ioOp whOps,
+          e.mach c.q c.io.head (fun i => (c.work i).head) = some (q', ioOp, whOps) ∧
+          c' = { q := q', io := applyTapeOp ioOp c.io, work := fun i => applyTapeOp (whOps i) (c.work i) } := by
+        dsimp only [stepMulti] at hs
+        cases hm : e.mach c.q c.io.head (fun i => (c.work i).head) with
+        | none => rw [hm] at hs; cases hs
+        | some val =>
+          rcases val with ⟨q', ioOp, whOps⟩
+          rw [hm] at hs
+          dsimp only at hs
+          injection hs with hc'
+          exact ⟨q', ioOp, whOps, rfl, hc'.symm⟩
+      rcases hm_some with ⟨q', ioOp, whOps, hm, rfl⟩
+      have hsl : stepMulti (runIfTrueMach e) { q := c.q + 4, io := c.io, work := c.work } =
+          some { q := q' + 4, io := applyTapeOp ioOp c.io,
+                 work := fun i => applyTapeOp (whOps i) (c.work i) } := by
+        dsimp only [stepMulti, runIfTrueMach]
+        rw [hm]
+      rw [hsl]
+      dsimp only
+      rw [ih { q := q', io := applyTapeOp ioOp c.io, work := fun i => applyTapeOp (whOps i) (c.work i) }]
+
+private theorem runIfTrue_trace_true (e : MultiTapeTM0) (w : List Bool) :
+    let fin := (runMultiClocked e.mach (e.fuel w) (initMultiCfg e.numWork e.start w)).1
+    let steps := (runMultiClocked e.mach (e.fuel w) (initMultiCfg e.numWork e.start w)).2
+    ∃ cFinal,
+      MultiCfgEq cFinal { q := fin.q + 4, io := fin.io, work := fin.work } ∧
+      stepMulti (runIfTrueMach e) cFinal = none ∧
+      runMultiClocked (runIfTrueMach e) (2 * (true :: w).length + 2 + e.fuel w)
+        (initMultiCfg e.numWork 0 (true :: w)) = (cFinal, 2 + steps) := by
+  have hs1 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 (true :: w)) =
+      some { q := 1, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+             work := fun _ => emptyWorkTape } := by
+    dsimp only [stepMulti, runIfTrueMach, initMultiCfg, initWorkTape, initCfg, encodeRight_cons]
+    rw [List.append_nil]
+    rfl
+  have hs2 : stepMulti (runIfTrueMach e)
+      { q := 1, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+        work := fun _ => emptyWorkTape } =
+      some { q := e.start + 4, io := ioReading [none] w [], work := fun _ => emptyWorkTape } := by
+    dsimp only [stepMulti, runIfTrueMach]
+    rw [moveRight_ioBlank]
+    rfl
+  have hioEq : CfgEq (ioReading [none] w []) (initWorkTape w) := by
+    cases w with
+    | nil => exact ⟨rfl, rfl, allNone_blankEq (allNone_cons_none rfl allNone_nil_list), ⟨0, 0, rfl⟩⟩
+    | cons b bs =>
+      exact ⟨rfl, rfl, allNone_blankEq (allNone_cons_none rfl allNone_nil_list), ⟨0, 0, List.append_nil _⟩⟩
+  let c0 : MultiCfg e.numWork := { q := e.start, io := ioReading [none] w [], work := fun _ => emptyWorkTape }
+  have hc0Eq : MultiCfgEq c0 (initMultiCfg e.numWork e.start w) :=
+    ⟨rfl, hioEq, fun _ => CfgEq.rfl_of _⟩
+  have hcongr := runMultiClocked_congr e.mach (e.fuel w) hc0Eq
+  have hlift := runIfTrue_lift_e e (e.fuel w) c0
+  have hsteps_le : (runMultiClocked e.mach (e.fuel w) c0).2 ≤ e.fuel w :=
+    runMultiClocked_steps_le e.mach (e.fuel w) c0
+  have hhalt_c0 : stepMulti e.mach (runMultiClocked e.mach (e.fuel w) c0).1 = none :=
+    stepMulti_congr_none (MultiCfgEq.symm_of hcongr.1) (e.halted w)
+  have hhalt_lift : stepMulti (runIfTrueMach e)
+      { q := (runMultiClocked e.mach (e.fuel w) c0).1.q + 4,
+        io := (runMultiClocked e.mach (e.fuel w) c0).1.io,
+        work := (runMultiClocked e.mach (e.fuel w) c0).1.work } = none := by
+    have hm : e.mach (runMultiClocked e.mach (e.fuel w) c0).1.q
+        (runMultiClocked e.mach (e.fuel w) c0).1.io.head
+        (fun i => ((runMultiClocked e.mach (e.fuel w) c0).1.work i).head) = none :=
+      (stepMulti_eq_none_iff e.mach _).mp hhalt_c0
+    dsimp only [stepMulti, runIfTrueMach]
+    rw [hm]
+  have hmid := runMultiClocked_step (runIfTrueMach e) _ hs1
+    (runMultiClocked_step (runIfTrueMach e) _ hs2 hlift)
+  have hhalt_mid : stepMulti (runIfTrueMach e)
+      (runMultiClocked (runIfTrueMach e) ((e.fuel w + 1) + 1) (initMultiCfg e.numWork 0 (true :: w))).1 = none := by
+    rw [hmid]
+    exact hhalt_lift
+  have hbound : (runMultiClocked (runIfTrueMach e) ((e.fuel w + 1) + 1)
+      (initMultiCfg e.numWork 0 (true :: w))).2 ≤ 2 * (true :: w).length + 2 + e.fuel w := by
+    rw [hmid]
+    dsimp only
+    omega
+  have hfin := runMultiClocked_halt_mono (runIfTrueMach e) ((e.fuel w + 1) + 1)
+    (initMultiCfg e.numWork 0 (true :: w)) hhalt_mid (2 * (true :: w).length + 2 + e.fuel w) hbound
+  rw [hmid] at hfin
+  refine ⟨{ q := (runMultiClocked e.mach (e.fuel w) c0).1.q + 4,
+            io := (runMultiClocked e.mach (e.fuel w) c0).1.io,
+            work := (runMultiClocked e.mach (e.fuel w) c0).1.work },
+    ⟨congrArg (· + 4) hcongr.1.1, hcongr.1.2.1, hcongr.1.2.2⟩, hhalt_lift, ?_⟩
+  rw [hfin, hcongr.2]
+  exact Prod.ext rfl (by omega)
+
+/-- Conditional wrapper `MultiTapeTM0`: on `true :: w`, runs `e` on `w`; on `false :: _` or `[]`,
+erases IO cleanly and outputs `[]`. -/
+def runIfTrueMultiTapeTM0 (e : MultiTapeTM0) : MultiTapeTM0 where
+  numWork := e.numWork
+  start := 0
+  mach := runIfTrueMach e
+  fuel v := 2 * v.length + 2 + e.fuel v.tail
+  halted v := by
+    cases v with
+    | nil =>
+      have h0 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 []) = none := rfl
+      rw [runMultiClocked_halted_const (runIfTrueMach e) _ _ h0]
+      exact h0
+    | cons b w =>
+      cases b with
+      | false =>
+        have hs1 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 (false :: w)) =
+            some { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+                   work := fun _ => emptyWorkTape } := by
+          dsimp only [stepMulti, runIfTrueMach, initMultiCfg, initWorkTape, initCfg, encodeRight_cons]
+          rw [List.append_nil]; rfl
+        have hs2 : stepMulti (runIfTrueMach e)
+            { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+              work := fun _ => emptyWorkTape } =
+            some { q := 3, io := ioReading [none] w [], work := fun _ => emptyWorkTape } := by
+          dsimp only [stepMulti, runIfTrueMach]; rw [moveRight_ioBlank]; rfl
+        obtain ⟨il', hil', herase⟩ := runIfTrue_eraseFalse e w [none]
+          (allNone_cons_none rfl allNone_nil_list) (fun _ => emptyWorkTape)
+        have hhalt : stepMulti (runIfTrueMach e)
+            { q := 3, io := ioReading il' [] [], work := fun _ => emptyWorkTape } = none := rfl
+        have h2 := runMultiClocked_step (runIfTrueMach e) _ hs1
+          (runMultiClocked_step (runIfTrueMach e) _ hs2 herase)
+        have hfin := runMultiClocked_finish (runIfTrueMach e) (2 * w.length + 1 + 1)
+          (2 + e.fuel w) _ _ h2 hhalt
+        have hlen : (2 * w.length + 1 + 1) + (2 + e.fuel w) =
+            2 * (false :: w).length + 2 + e.fuel (false :: w).tail := by
+          simp only [List.length_cons, List.tail_cons]; omega
+        change stepMulti (runIfTrueMach e)
+          (runMultiClocked (runIfTrueMach e) (2 * (false :: w).length + 2 + e.fuel (false :: w).tail)
+            (initMultiCfg e.numWork 0 (false :: w))).1 = none
+        rw [← hlen, hfin]
+        exact hhalt
+      | true =>
+        obtain ⟨cFinal, _, hhalt, hrun⟩ := runIfTrue_trace_true e w
+        change stepMulti (runIfTrueMach e)
+          (runMultiClocked (runIfTrueMach e) (2 * (true :: w).length + 2 + e.fuel (true :: w).tail)
+            (initMultiCfg e.numWork 0 (true :: w))).1 = none
+        dsimp only [List.tail_cons]
+        rw [hrun]
+        exact hhalt
+  clean v := by
+    cases v with
+    | nil =>
+      have h0 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 []) = none := rfl
+      change CfgEq
+        (runMultiClocked (runIfTrueMach e) (2 * ([] : List Bool).length + 2 + e.fuel [])
+          (initMultiCfg e.numWork 0 [])).1.io
+        (initWorkTape (decodeCfg
+          (runMultiClocked (runIfTrueMach e) (2 * ([] : List Bool).length + 2 + e.fuel [])
+            (initMultiCfg e.numWork 0 [])).1.io))
+      rw [runMultiClocked_halted_const (runIfTrueMach e) _ _ h0]
+      exact CfgEq.rfl_of _
+    | cons b w =>
+      cases b with
+      | false =>
+        have hs1 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 (false :: w)) =
+            some { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+                   work := fun _ => emptyWorkTape } := by
+          dsimp only [stepMulti, runIfTrueMach, initMultiCfg, initWorkTape, initCfg, encodeRight_cons]
+          rw [List.append_nil]; rfl
+        have hs2 : stepMulti (runIfTrueMach e)
+            { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+              work := fun _ => emptyWorkTape } =
+            some { q := 3, io := ioReading [none] w [], work := fun _ => emptyWorkTape } := by
+          dsimp only [stepMulti, runIfTrueMach]; rw [moveRight_ioBlank]; rfl
+        obtain ⟨il', hil', herase⟩ := runIfTrue_eraseFalse e w [none]
+          (allNone_cons_none rfl allNone_nil_list) (fun _ => emptyWorkTape)
+        have hhalt : stepMulti (runIfTrueMach e)
+            { q := 3, io := ioReading il' [] [], work := fun _ => emptyWorkTape } = none := rfl
+        have h2 := runMultiClocked_step (runIfTrueMach e) _ hs1
+          (runMultiClocked_step (runIfTrueMach e) _ hs2 herase)
+        have hfin := runMultiClocked_finish (runIfTrueMach e) (2 * w.length + 1 + 1)
+          (2 + e.fuel w) _ _ h2 hhalt
+        have hlen : (2 * w.length + 1 + 1) + (2 + e.fuel w) =
+            2 * (false :: w).length + 2 + e.fuel (false :: w).tail := by
+          simp only [List.length_cons, List.tail_cons]; omega
+        change CfgEq
+          (runMultiClocked (runIfTrueMach e) (2 * (false :: w).length + 2 + e.fuel (false :: w).tail)
+            (initMultiCfg e.numWork 0 (false :: w))).1.io
+          (initWorkTape (decodeCfg
+            (runMultiClocked (runIfTrueMach e) (2 * (false :: w).length + 2 + e.fuel (false :: w).tail)
+              (initMultiCfg e.numWork 0 (false :: w))).1.io))
+        rw [← hlen, hfin]
+        have hcfg : CfgEq (ioReading il' [] []) (initWorkTape []) :=
+          ⟨rfl, rfl, allNone_blankEq hil', ⟨0, 0, rfl⟩⟩
+        rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+        exact hcfg
+      | true =>
+        obtain ⟨cFinal, hceq, _, hrun⟩ := runIfTrue_trace_true e w
+        change CfgEq
+          (runMultiClocked (runIfTrueMach e) (2 * (true :: w).length + 2 + e.fuel (true :: w).tail)
+            (initMultiCfg e.numWork 0 (true :: w))).1.io
+          (initWorkTape (decodeCfg
+            (runMultiClocked (runIfTrueMach e) (2 * (true :: w).length + 2 + e.fuel (true :: w).tail)
+              (initMultiCfg e.numWork 0 (true :: w))).1.io))
+        dsimp only [List.tail_cons]
+        rw [hrun]
+        have hdec : decodeCfg cFinal.io = multiTapeTm0CostModel.out e w := by
+          rw [decodeCfg_congr hceq.2.1]
+          rfl
+        rw [hdec]
+        exact CfgEq.trans_of hceq.2.1 (e.clean w)
+
+theorem runIfTrueMultiTapeTM0_out_true (e : MultiTapeTM0) (w : List Bool) :
+    multiTapeTm0CostModel.out (runIfTrueMultiTapeTM0 e) (true :: w) =
+      multiTapeTm0CostModel.out e w := by
+  obtain ⟨cFinal, hceq, _, hrun⟩ := runIfTrue_trace_true e w
+  change decodeCfg
+    (runMultiClocked (runIfTrueMach e) (2 * (true :: w).length + 2 + e.fuel (true :: w).tail)
+      (initMultiCfg e.numWork 0 (true :: w))).1.io =
+    multiTapeTm0CostModel.out e w
+  dsimp only [List.tail_cons]
+  rw [hrun]
+  exact decodeCfg_congr hceq.2.1
+
+theorem runIfTrueMultiTapeTM0_out_false (e : MultiTapeTM0) (w : List Bool) :
+    multiTapeTm0CostModel.out (runIfTrueMultiTapeTM0 e) (false :: w) = [] := by
+  have hs1 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 (false :: w)) =
+      some { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+             work := fun _ => emptyWorkTape } := by
+    dsimp only [stepMulti, runIfTrueMach, initMultiCfg, initWorkTape, initCfg, encodeRight_cons]
+    rw [List.append_nil]; rfl
+  have hs2 : stepMulti (runIfTrueMach e)
+      { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+        work := fun _ => emptyWorkTape } =
+      some { q := 3, io := ioReading [none] w [], work := fun _ => emptyWorkTape } := by
+    dsimp only [stepMulti, runIfTrueMach]; rw [moveRight_ioBlank]; rfl
+  obtain ⟨il', _, herase⟩ := runIfTrue_eraseFalse e w [none]
+    (allNone_cons_none rfl allNone_nil_list) (fun _ => emptyWorkTape)
+  have hhalt : stepMulti (runIfTrueMach e)
+      { q := 3, io := ioReading il' [] [], work := fun _ => emptyWorkTape } = none := rfl
+  have h2 := runMultiClocked_step (runIfTrueMach e) _ hs1
+    (runMultiClocked_step (runIfTrueMach e) _ hs2 herase)
+  have hfin := runMultiClocked_finish (runIfTrueMach e) (2 * w.length + 1 + 1)
+    (2 + e.fuel w) _ _ h2 hhalt
+  have hlen : (2 * w.length + 1 + 1) + (2 + e.fuel w) =
+      2 * (false :: w).length + 2 + e.fuel (false :: w).tail := by
+    simp only [List.length_cons, List.tail_cons]; omega
+  change decodeCfg
+    (runMultiClocked (runIfTrueMach e) (2 * (false :: w).length + 2 + e.fuel (false :: w).tail)
+      (initMultiCfg e.numWork 0 (false :: w))).1.io = []
+  rw [← hlen, hfin]
+  rfl
+
+theorem runIfTrueMultiTapeTM0_poly (e : MultiTapeTM0)
+    (he : PolyProg multiTapeTm0CostModel e) :
+    PolyProg multiTapeTm0CostModel (runIfTrueMultiTapeTM0 e) := by
+  rcases he with ⟨c, k, hc⟩
+  refine ⟨c + 4, max k 1, fun v => ?_⟩
+  cases v with
+  | nil =>
+    have h0 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 []) = none := rfl
+    dsimp only [CostModel.steps, multiTapeTm0CostModel, multiTapeRun, runIfTrueMultiTapeTM0]
+    rw [runMultiClocked_halted_const (runIfTrueMach e) _ _ h0]
+    exact Nat.zero_le _
+  | cons b w =>
+    cases b with
+    | false =>
+      have hs1 : stepMulti (runIfTrueMach e) (initMultiCfg e.numWork 0 (false :: w)) =
+          some { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+                 work := fun _ => emptyWorkTape } := by
+        dsimp only [stepMulti, runIfTrueMach, initMultiCfg, initWorkTape, initCfg, encodeRight_cons]
+        rw [List.append_nil]; rfl
+      have hs2 : stepMulti (runIfTrueMach e)
+          { q := 2, io := { q := (), head := none, left := [], right := encodeRight w ++ [] },
+            work := fun _ => emptyWorkTape } =
+          some { q := 3, io := ioReading [none] w [], work := fun _ => emptyWorkTape } := by
+        dsimp only [stepMulti, runIfTrueMach]; rw [moveRight_ioBlank]; rfl
+      obtain ⟨il', _, herase⟩ := runIfTrue_eraseFalse e w [none]
+        (allNone_cons_none rfl allNone_nil_list) (fun _ => emptyWorkTape)
+      have hhalt : stepMulti (runIfTrueMach e)
+          { q := 3, io := ioReading il' [] [], work := fun _ => emptyWorkTape } = none := rfl
+      have h2 := runMultiClocked_step (runIfTrueMach e) _ hs1
+        (runMultiClocked_step (runIfTrueMach e) _ hs2 herase)
+      have hfin := runMultiClocked_finish (runIfTrueMach e) (2 * w.length + 1 + 1)
+        (2 + e.fuel w) _ _ h2 hhalt
+      have hlen : (2 * w.length + 1 + 1) + (2 + e.fuel w) =
+          2 * (false :: w).length + 2 + e.fuel (false :: w).tail := by
+        simp only [List.length_cons, List.tail_cons]; omega
+      change (runMultiClocked (runIfTrueMach e) _ (initMultiCfg e.numWork 0 (false :: w))).2 ≤ _
+      dsimp only [runIfTrueMultiTapeTM0]
+      rw [← hlen, hfin]
+      dsimp only
+      have hpow1 : (false :: w).length + 1 ≤ ((false :: w).length + 1) ^ max k 1 := by
+        have h1 := Nat.pow_le_pow_right (Nat.succ_pos ((false :: w).length)) (Nat.le_max_right k 1)
+        rwa [Nat.pow_one] at h1
+      have hlenW : (false :: w).length = w.length + 1 := rfl
+      have h4p : 4 * ((false :: w).length + 1) ≤ (c + 4) * ((false :: w).length + 1) ^ max k 1 :=
+        Nat.mul_le_mul (by omega) hpow1
+      omega
+    | true =>
+      obtain ⟨cFinal, _, _, hrun⟩ := runIfTrue_trace_true e w
+      change (runMultiClocked (runIfTrueMach e) (2 * (true :: w).length + 2 + e.fuel (true :: w).tail)
+        (initMultiCfg e.numWork 0 (true :: w))).2 ≤ (c + 4) * ((true :: w).length + 1) ^ max k 1
+      dsimp only [List.tail_cons]
+      rw [hrun]
+      dsimp only
+      have hew : (runMultiClocked e.mach (e.fuel w) (initMultiCfg e.numWork e.start w)).2 ≤
+          c * (w.length + 1) ^ k := hc w
+      have hdx : w.length + 1 ≤ (true :: w).length + 1 := by
+        simp only [List.length_cons]; omega
+      have hpowx : (w.length + 1) ^ k ≤ ((true :: w).length + 1) ^ k :=
+        Nat.pow_le_pow_left hdx k
+      have hpowk : ((true :: w).length + 1) ^ k ≤ ((true :: w).length + 1) ^ max k 1 :=
+        Nat.pow_le_pow_right (Nat.succ_pos _) (Nat.le_max_left k 1)
+      have hpow1 : (true :: w).length + 1 ≤ ((true :: w).length + 1) ^ max k 1 := by
+        have h1 := Nat.pow_le_pow_right (Nat.succ_pos ((true :: w).length)) (Nat.le_max_right k 1)
+        rwa [Nat.pow_one] at h1
+      have h1 : c * (w.length + 1) ^ k ≤ c * ((true :: w).length + 1) ^ max k 1 :=
+        Nat.mul_le_mul_left c (Nat.le_trans hpowx hpowk)
+      have h2 : 2 ≤ 4 * ((true :: w).length + 1) ^ max k 1 := by
+        have hppos : 1 ≤ ((true :: w).length + 1) ^ max k 1 := Nat.pow_pos (Nat.succ_pos _)
+        omega
+      have hrhs : c * ((true :: w).length + 1) ^ max k 1 + 4 * ((true :: w).length + 1) ^ max k 1 =
+          (c + 4) * ((true :: w).length + 1) ^ max k 1 := (Nat.add_mul c 4 _).symm
+      omega
+
+/-- Witness-length guard compiler over `MultiTapeTM0`: on `tpair x y`, runs `e` if
+`y.length ≤ c * (x.length + 1) ^ k` and returns `[]` otherwise. -/
+def guardMultiTapeTM0 (c k : Nat) (e : MultiTapeTM0) : MultiTapeTM0 :=
+  seqMultiTapeTM0 (runIfTrueMultiTapeTM0 e) (seqMultiTapeTM0 cmpGuard1MultiTapeTM0 (guardPowXSucc c k))
+
+theorem guardMultiTapeTM0_out (c k : Nat) (e : MultiTapeTM0) (x y : List Bool) :
+    multiTapeTm0CostModel.out (guardMultiTapeTM0 c k e) (tpair x y) =
+      if y.length ≤ c * (x.length + 1) ^ k then multiTapeTm0CostModel.out e (tpair x y) else [] := by
+  dsimp only [guardMultiTapeTM0]
+  change (multiTapeRun (seqMultiTapeTM0 (runIfTrueMultiTapeTM0 e)
+    (seqMultiTapeTM0 cmpGuard1MultiTapeTM0 (guardPowXSucc c k))) (tpair x y)).1 = _
+  rw [seqMultiTapeTM0_out, seqMultiTapeTM0_out]
+  change multiTapeTm0CostModel.out (runIfTrueMultiTapeTM0 e)
+    (multiTapeTm0CostModel.out cmpGuard1MultiTapeTM0
+      (multiTapeTm0CostModel.out (guardPowXSucc c k) (tpair x y))) = _
+  rw [guardPowXSucc_out, dec_tpair, cmpGuard1MultiTapeTM0_out, dec_tpair]
+  dsimp only
+  by_cases hle : y.length ≤ c * (x.length + 1) ^ k
+  · simp only [hle, decide_true]
+    exact runIfTrueMultiTapeTM0_out_true e (tpair x y)
+  · simp only [hle, decide_false]
+    exact runIfTrueMultiTapeTM0_out_false e (tpair x y)
+
+theorem guardMultiTapeTM0_poly (c k : Nat) (e : MultiTapeTM0)
+    (he : PolyProg multiTapeTm0CostModel e) :
+    PolyProg multiTapeTm0CostModel (guardMultiTapeTM0 c k e) :=
+  comp_poly (comp_poly (guardPowXSucc_poly c k) cmpGuard1MultiTapeTM0_poly)
+    (runIfTrueMultiTapeTM0_poly e he)
+
+/-- Complete `PairTransport` instance for `multiTapeTm0CostModel` with `tpair`. -/
+def multiTapePairTransport : PairTransport multiTapeTm0CostModel tpair where
+  pmap := pmapMultiTapeTM0
+  pmap_out := pmapMultiTapeTM0_out
+  pmap_poly := pmapMultiTapeTM0_poly
+  guard := guardMultiTapeTM0
+  guard_out := guardMultiTapeTM0_out
+  guard_poly := guardMultiTapeTM0_poly
+
+theorem multiTape_p_transport {f g : multiTapeTm0CostModel.Prog}
+    (hf : PolyProg multiTapeTm0CostModel f) (hg : PolyProg multiTapeTm0CostModel g)
+    (hgf : ∀ x, multiTapeTm0CostModel.out g (multiTapeTm0CostModel.out f x) = x)
+    {L L' : List Bool → Prop} (hL' : ∀ w, L' w ↔ L (multiTapeTm0CostModel.out g w)) :
+    InP multiTapeTm0CostModel L ↔ InP multiTapeTm0CostModel L' :=
+  p_transport hf hg hgf hL'
+
+theorem multiTape_np_preimage {L : List Bool → Prop}
+    (hL : NP multiTapeTm0CostModel tpair L) {h : multiTapeTm0CostModel.Prog}
+    (hh : PolyProg multiTapeTm0CostModel h) :
+    NP multiTapeTm0CostModel tpair (fun w => L (multiTapeTm0CostModel.out h w)) :=
+  np_preimage multiTapePairTransport hL hh
+
+theorem multiTape_np_transport {f g : multiTapeTm0CostModel.Prog}
+    (hf : PolyProg multiTapeTm0CostModel f) (hg : PolyProg multiTapeTm0CostModel g)
+    (hgf : ∀ x, multiTapeTm0CostModel.out g (multiTapeTm0CostModel.out f x) = x)
+    {L L' : List Bool → Prop} (hL' : ∀ w, L' w ↔ L (multiTapeTm0CostModel.out g w)) :
+    NP multiTapeTm0CostModel tpair L ↔ NP multiTapeTm0CostModel tpair L' :=
+  np_transport multiTapePairTransport hf hg hgf hL'
+
+end MultiTapePairTransport
+
+section MultiTapeExpClock
+
+open Computation.TuringRewriting
+open Computation.PolyTimeClasses
+
+private def expClockMach : MultiMachine 1 :=
+  fun q ioHd wh =>
+    match q with
+    | 0 =>
+      match ioHd with
+      | some _ => some (1, some (Stmt.write none), fun _ => some (Stmt.write (some false)))
+      | none => some (2, none, fun _ => some Stmt.moveLeft)
+    | 1 => some (0, some Stmt.moveRight, fun _ => some Stmt.moveRight)
+    | 2 =>
+      match wh ⟨0, Nat.zero_lt_one⟩ with
+      | some false => some (4, none, fun _ => some (Stmt.write (some true)))
+      | some true => some (3, none, fun _ => some (Stmt.write (some false)))
+      | none => none
+    | 3 => some (2, none, fun _ => some Stmt.moveLeft)
+    | 4 =>
+      match wh ⟨0, Nat.zero_lt_one⟩ with
+      | some _ => some (4, none, fun _ => some Stmt.moveRight)
+      | none => some (2, none, fun _ => some Stmt.moveLeft)
+    | _ + 5 => none
+
+private theorem replicate_false_append_cons (k : Nat) (xs : List Bool) :
+    List.replicate k false ++ false :: xs = List.replicate (k + 1) false ++ xs := by
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    simp only [List.replicate_succ, List.cons_append]
+    exact congrArg (false :: ·) ih
+
+private theorem replicate_reverse_false (k : Nat) :
+    (List.replicate k false).reverse = List.replicate k false := by
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    rw [List.replicate_succ, List.reverse_cons, ih, replicate_false_append_cons, List.append_nil]
+    exact List.replicate_succ
+
+private theorem expClock_phase1 (x : List Bool) (k : Nat) (il : List TmCell)
+    (hil : ∀ c ∈ il, c = none) :
+    ∃ il', (∀ c ∈ il', c = none) ∧
+      runMultiClocked expClockMach (2 * x.length + 1)
+        { q := 0, io := ioReading il x [],
+          work := fun _ => { q := (), head := none, left := (List.replicate k false).map some, right := [] } } =
+      ({ q := 2, io := ioBefore il' [] [],
+         work := fun _ => w0Active (List.replicate (k + x.length) false) [none] },
+       2 * x.length + 1) := by
+  induction x generalizing k il with
+  | nil =>
+    refine ⟨il, hil, ?_⟩
+    have hstep : stepMulti expClockMach
+        { q := 0, io := ioReading il [] [],
+          work := fun _ => { q := (), head := none, left := (List.replicate k false).map some, right := [] } } =
+        some { q := 2, io := ioBefore il [] [],
+               work := fun _ => w0Active (List.replicate k false) [none] } := by
+      dsimp only [stepMulti, expClockMach, ioReading, ioBefore]
+      rw [applyTapeOp_work1, moveLeft_map_some]
+      rfl
+    exact runMultiClocked_step expClockMach 0 hstep rfl
+  | cons b xs ih =>
+    have hil1 : ∀ c ∈ (none :: il), c = none := allNone_cons_none rfl hil
+    obtain ⟨il', hil', hih⟩ := ih (k + 1) (none :: il) hil1
+    refine ⟨il', hil', ?_⟩
+    have hs1 : stepMulti expClockMach
+        { q := 0, io := ioReading il (b :: xs) [],
+          work := fun _ => { q := (), head := none, left := (List.replicate k false).map some, right := [] } } =
+        some { q := 1, io := { q := (), head := none, left := il, right := encodeRight xs ++ [] },
+               work := fun _ =>
+                 { q := (), head := some false, left := (List.replicate k false).map some, right := [] } } := by
+      dsimp only [stepMulti, expClockMach, ioReading]
+      rw [applyTapeOp_work1]
+      rfl
+    have hs2 : stepMulti expClockMach
+        { q := 1, io := { q := (), head := none, left := il, right := encodeRight xs ++ [] },
+          work := fun _ =>
+            { q := (), head := some false, left := (List.replicate k false).map some, right := [] } } =
+        some { q := 0, io := ioReading (none :: il) xs [],
+               work := fun _ =>
+                 { q := (), head := none, left := (List.replicate (k + 1) false).map some, right := [] } } := by
+      dsimp only [stepMulti, expClockMach]
+      rw [moveRight_ioBlank, applyTapeOp_work1, moveRight_map_some_end]
+      rfl
+    have h2 := runMultiClocked_step expClockMach (2 * xs.length + 1) hs2 hih
+    have h1 := runMultiClocked_step expClockMach ((2 * xs.length + 1) + 1) hs1 h2
+    have hsteps : 2 * (b :: xs).length + 1 = ((2 * xs.length + 1) + 1) + 1 := by
+      simp only [List.length_cons]; omega
+    rw [hsteps, h1, show k + 1 + xs.length = k + (b :: xs).length by simp only [List.length_cons]; omega]
+
+private theorem moveLeft_someFalse_w0 (ys lo : List Bool) :
+    applyTapeOp (some Stmt.moveLeft)
+      { q := (), head := some false, left := ys.map some, right := lo.map some ++ [none] } =
+    w0Active ys ((false :: lo).map some ++ [none]) := by
+  cases ys <;> rfl
+
+private theorem expClock_carry_trues (k : Nat) (rest lo : List Bool) (ioC : WorkTape) :
+    runMultiClocked expClockMach (2 * k)
+      { q := 2, io := ioC,
+        work := fun _ => w0Active (List.replicate k true ++ rest) (lo.map some ++ [none]) } =
+    ({ q := 2, io := ioC,
+       work := fun _ => w0Active rest ((List.replicate k false ++ lo).map some ++ [none]) },
+     2 * k) := by
+  induction k generalizing lo with
+  | zero => rfl
+  | succ k' ih =>
+    have hs1 : stepMulti expClockMach
+        { q := 2, io := ioC,
+          work := fun _ => w0Active (List.replicate (k' + 1) true ++ rest) (lo.map some ++ [none]) } =
+        some { q := 3, io := ioC,
+               work := fun _ =>
+                 { q := (), head := some false, left := (List.replicate k' true ++ rest).map some,
+                   right := lo.map some ++ [none] } } := by
+      dsimp only [stepMulti, expClockMach, List.replicate_succ, List.cons_append, w0Active]
+      rw [applyTapeOp_work1]
+      rfl
+    have hs2 : stepMulti expClockMach
+        { q := 3, io := ioC,
+          work := fun _ =>
+            { q := (), head := some false, left := (List.replicate k' true ++ rest).map some,
+              right := lo.map some ++ [none] } } =
+        some { q := 2, io := ioC,
+               work := fun _ => w0Active (List.replicate k' true ++ rest) ((false :: lo).map some ++ [none]) } := by
+      dsimp only [stepMulti, expClockMach]
+      rw [applyTapeOp_work1, moveLeft_someFalse_w0]
+      rfl
+    have h2 := runMultiClocked_step expClockMach (2 * k') hs2 (ih (false :: lo))
+    have h1 := runMultiClocked_step expClockMach (2 * k' + 1) hs1 h2
+    rw [show 2 * (k' + 1) = (2 * k' + 1) + 1 by omega, h1, replicate_false_append_cons]
+
+private theorem expClock_rewind (lo : List Bool) (cur : Bool) (hi : List Bool) (ioC : WorkTape) :
+    runMultiClocked expClockMach (lo.length + 2)
+      { q := 4, io := ioC,
+        work := fun _ => w0Active (cur :: hi) (lo.map some ++ [none]) } =
+    ({ q := 2, io := ioC,
+       work := fun _ => w0Active (lo.reverse ++ cur :: hi) [none] },
+     lo.length + 2) := by
+  induction lo generalizing cur hi with
+  | nil =>
+    have hs1 : stepMulti expClockMach
+        { q := 4, io := ioC,
+          work := fun _ => w0Active (cur :: hi) (([] : List Bool).map some ++ [none]) } =
+        some { q := 4, io := ioC,
+               work := fun _ => { q := (), head := none, left := (cur :: hi).map some, right := [] } } := by
+      dsimp only [stepMulti, expClockMach, List.map, List.nil_append, w0Active]
+      rw [applyTapeOp_work1]
+      rfl
+    have hs2 : stepMulti expClockMach
+        { q := 4, io := ioC,
+          work := fun _ => { q := (), head := none, left := (cur :: hi).map some, right := [] } } =
+        some { q := 2, io := ioC,
+               work := fun _ => w0Active (cur :: hi) [none] } := by
+      dsimp only [stepMulti, expClockMach]
+      rw [applyTapeOp_work1, moveLeft_map_some]
+      rfl
+    exact runMultiClocked_step expClockMach 1 hs1
+      (runMultiClocked_step expClockMach 0 hs2 rfl)
+  | cons d ds ih =>
+    have hs1 : stepMulti expClockMach
+        { q := 4, io := ioC,
+          work := fun _ => w0Active (cur :: hi) ((d :: ds).map some ++ [none]) } =
+        some { q := 4, io := ioC,
+               work := fun _ => w0Active (d :: cur :: hi) (ds.map some ++ [none]) } := by
+      dsimp only [stepMulti, expClockMach, List.map_cons, List.cons_append, w0Active]
+      rw [applyTapeOp_work1]
+      rfl
+    have hrec := ih d (cur :: hi)
+    rw [show (d :: ds).length + 2 = (ds.length + 2) + 1 by simp only [List.length_cons]]
+    rw [runMultiClocked_step expClockMach (ds.length + 2) hs1 hrec]
+    simp only [List.reverse_cons, List.append_assoc, List.singleton_append]
+
+private def odomOnesSteps : Nat → Nat
+  | 0 => 0
+  | k + 1 => odomOnesSteps k + (3 * k + 3) + odomOnesSteps k
+
+private theorem odomOnesSteps_pow_le (k : Nat) : 2 ^ k ≤ odomOnesSteps k + 1 := by
+  induction k with
+  | zero => simp [odomOnesSteps]
+  | succ k ih =>
+    dsimp only [odomOnesSteps]
+    rw [Nat.pow_succ, Nat.mul_two]
+    omega
+
+private theorem expClock_sweep (k : Nat) (hi : List Bool) (ioC : WorkTape) :
+    runMultiClocked expClockMach (odomOnesSteps k)
+      { q := 2, io := ioC,
+        work := fun _ => w0Active (List.replicate k false ++ hi) [none] } =
+    ({ q := 2, io := ioC,
+       work := fun _ => w0Active (List.replicate k true ++ hi) [none] },
+     odomOnesSteps k) := by
+  induction k generalizing hi with
+  | zero => rfl
+  | succ k' ih =>
+    have h1 := ih (false :: hi)
+    rw [replicate_false_append_cons] at h1
+    have hcarry := expClock_carry_trues k' (false :: hi) [] ioC
+    rw [List.append_nil] at hcarry
+    dsimp only [List.map, List.nil_append] at hcarry
+    have hflip : stepMulti expClockMach
+        { q := 2, io := ioC,
+          work := fun _ => w0Active (false :: hi) ((List.replicate k' false).map some ++ [none]) } =
+        some { q := 4, io := ioC,
+               work := fun _ => w0Active (true :: hi) ((List.replicate k' false).map some ++ [none]) } := by
+      dsimp only [stepMulti, expClockMach, w0Active]
+      rw [applyTapeOp_work1]
+      rfl
+    have hrew := expClock_rewind (List.replicate k' false) true hi ioC
+    rw [replicate_reverse_false, List.length_replicate] at hrew
+    have hflip_rew : runMultiClocked expClockMach (1 + (k' + 2))
+        { q := 2, io := ioC,
+          work := fun _ => w0Active (false :: hi) ((List.replicate k' false).map some ++ [none]) } =
+        ({ q := 2, io := ioC,
+           work := fun _ => w0Active (List.replicate k' false ++ true :: hi) [none] },
+         1 + (k' + 2)) := by
+      rw [Nat.add_comm 1 (k' + 2)]
+      exact runMultiClocked_step expClockMach (k' + 2) hflip hrew
+    have hmid := runMultiClocked_chain expClockMach (2 * k') (1 + (k' + 2)) _ _ hcarry
+    rw [hflip_rew] at hmid
+    dsimp only at hmid
+    have h2 := ih (true :: hi)
+    rw [replicate_true_append_cons] at h2
+    have hc1 := runMultiClocked_chain expClockMach (odomOnesSteps k') (2 * k' + (1 + (k' + 2))) _ _ h1
+    rw [hmid] at hc1
+    dsimp only at hc1
+    have hc2 := runMultiClocked_chain expClockMach (odomOnesSteps k' + (2 * k' + (1 + (k' + 2))))
+      (odomOnesSteps k') _ _ hc1
+    rw [h2] at hc2
+    dsimp only at hc2
+    have hs : odomOnesSteps (k' + 1) =
+        odomOnesSteps k' + (2 * k' + (1 + (k' + 2))) + odomOnesSteps k' := by
+      dsimp only [odomOnesSteps]; omega
+    rw [hs, hc2]
+
+private def expClockSteps (n : Nat) : Nat :=
+  (2 * n + 1) + odomOnesSteps n + 2 * n
+
+private theorem expClock_trace (x : List Bool) :
+    ∃ cFinal,
+      stepMulti expClockMach cFinal = none ∧
+      runMultiClocked expClockMach (expClockSteps x.length) (initMultiCfg 1 0 x) =
+        (cFinal, expClockSteps x.length) ∧
+      CfgEq cFinal.io (initWorkTape []) := by
+  have hinit : initMultiCfg 1 0 x =
+      { q := 0, io := ioReading [] x [],
+        work := fun _ => { q := (), head := none, left := ([] : List Bool).map some, right := [] } } := by
+    dsimp only [initMultiCfg]
+    rw [initWorkTape_eq_ioReading x]
+    rfl
+  obtain ⟨il', hil', hph1⟩ := expClock_phase1 x 0 [] allNone_nil_list
+  dsimp only [List.replicate] at hph1
+  rw [Nat.zero_add, ← hinit] at hph1
+  have hsw := expClock_sweep x.length [] (ioBefore il' [] [])
+  rw [List.append_nil, List.append_nil] at hsw
+  have hcar := expClock_carry_trues x.length [] [] (ioBefore il' [] [])
+  rw [List.append_nil, List.append_nil] at hcar
+  dsimp only [List.map, List.nil_append] at hcar
+  have hc1 := runMultiClocked_chain expClockMach (2 * x.length + 1) (odomOnesSteps x.length) _ _ hph1
+  rw [hsw] at hc1
+  dsimp only at hc1
+  have hc2 := runMultiClocked_chain expClockMach ((2 * x.length + 1) + odomOnesSteps x.length) (2 * x.length) _ _ hc1
+  rw [hcar] at hc2
+  dsimp only at hc2
+  have hhalt : stepMulti expClockMach
+      { q := 2, io := ioBefore il' [] [],
+        work := fun _ => w0Active [] ((List.replicate x.length false).map some ++ [none]) } = none := rfl
+  refine ⟨_, hhalt, ?_, ⟨rfl, rfl, allNone_blankEq hil', ⟨0, 0, rfl⟩⟩⟩
+  exact hc2
+
+/-- Explicit non-polynomial-time `MultiTapeTM0` via a 1-work-tape binary odometer clock:
+runs at least `2 ^ x.length` steps on every input `x` and outputs `[]`. -/
+def expClockMultiTapeTM0 : MultiTapeTM0 where
+  numWork := 1
+  start := 0
+  mach := expClockMach
+  fuel x := expClockSteps x.length
+  halted x := by
+    obtain ⟨cFinal, hhalt, hrun, _⟩ := expClock_trace x
+    rw [hrun]
+    exact hhalt
+  clean x := by
+    obtain ⟨cFinal, _, hrun, hcfg⟩ := expClock_trace x
+    dsimp only
+    rw [hrun]
+    dsimp only
+    rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+    exact hcfg
+
+theorem expClockMultiTapeTM0_out (x : List Bool) :
+    multiTapeTm0CostModel.out expClockMultiTapeTM0 x = [] := by
+  obtain ⟨cFinal, _, hrun, hcfg⟩ := expClock_trace x
+  change decodeCfg (runMultiClocked expClockMach (expClockSteps x.length) (initMultiCfg 1 0 x)).1.io = []
+  rw [hrun]
+  dsimp only
+  rw [decodeCfg_congr hcfg, decodeCfg_initWorkTape]
+
+theorem expClockMultiTapeTM0_steps_ge (x : List Bool) :
+    2 ^ x.length ≤ multiTapeTm0CostModel.steps expClockMultiTapeTM0 x := by
+  obtain ⟨cFinal, _, hrun, _⟩ := expClock_trace x
+  change (runMultiClocked expClockMach (expClockSteps x.length) (initMultiCfg 1 0 x)).2 ≥ 2 ^ x.length
+  rw [hrun]
+  dsimp only [expClockSteps]
+  have hpow := odomOnesSteps_pow_le x.length
+  omega
+
+theorem expClockMultiTapeTM0_not_polyProg :
+    ¬ PolyProg multiTapeTm0CostModel expClockMultiTapeTM0 := by
+  intro ⟨c, k, hc⟩
+  apply two_pow_not_polyBounded
+  refine ⟨c, k, fun n => ?_⟩
+  have hlb := expClockMultiTapeTM0_steps_ge (List.replicate n false)
+  have hub := hc (List.replicate n false)
+  simp only [List.length_replicate] at hlb hub
+  exact Nat.le_trans hlb hub
+
+theorem multiTape_exists_not_polyProg :
+    ∃ e : MultiTapeTM0, ¬ PolyProg multiTapeTm0CostModel e :=
+  ⟨expClockMultiTapeTM0, expClockMultiTapeTM0_not_polyProg⟩
+
+end MultiTapeExpClock
+
+/-! ### Part 15: Dynamic State-Carrier Compaction (`HYP-B1`) -/
+
+section ClosedSubcarrierCompaction
+
+open WitnessedDifference.BehavioralQuotient
+
+/-- A closed subcarrier preserves multi-context execution along the inclusion `incl`. -/
+theorem closedSubcarrier_run_eq {Context State SubState : Type}
+    (action : Context → State → State) (subAction : Context → SubState → SubState)
+    (incl : SubState → State)
+    (h_closed : ∀ c u, action c (incl u) = incl (subAction c u))
+    (w : List Context) (u : SubState) :
+    run action w (incl u) = incl (run subAction w u) := by
+  induction w generalizing u with
+  | nil => rfl
+  | cons c cs ih =>
+    dsimp only [WitnessedDifference.BehavioralQuotient.run]
+    rw [h_closed c u, ih (subAction c u)]
+
+/-- Exact behavioral-equivalence invariance under closed subcarrier compaction. -/
+theorem closedSubcarrier_shrink_behavioralEq_iff {Context State SubState Obs : Type}
+    (action : Context → State → State) (observe : State → Obs)
+    (subAction : Context → SubState → SubState) (subObs : SubState → Obs)
+    (incl : SubState → State)
+    (h_closed : ∀ c u, action c (incl u) = incl (subAction c u))
+    (h_obs : ∀ u, observe (incl u) = subObs u)
+    (u v : SubState) :
+    BehavioralEq action observe (incl u) (incl v) ↔ BehavioralEq subAction subObs u v := by
+  constructor
+  · intro h w
+    have hw := h w
+    rw [closedSubcarrier_run_eq action subAction incl h_closed w u,
+      closedSubcarrier_run_eq action subAction incl h_closed w v, h_obs, h_obs] at hw
+    exact hw
+  · intro h w
+    rw [closedSubcarrier_run_eq action subAction incl h_closed w u,
+      closedSubcarrier_run_eq action subAction incl h_closed w v, h_obs, h_obs]
+    exact h w
+
+/-- Restricted transition action on a closed finite prefix `Fin n ⊆ Fin (n + m)`. -/
+def shrinkFinPrefixAction {Context : Type} {n m : Nat}
+    (action : Context → Fin (n + m) → Fin (n + m))
+    (h_closed : ∀ c (i : Fin n),
+      (action c ⟨i.val, Nat.lt_of_lt_of_le i.isLt (Nat.le_add_right n m)⟩).val < n)
+    (c : Context) (i : Fin n) : Fin n :=
+  ⟨(action c ⟨i.val, Nat.lt_of_lt_of_le i.isLt (Nat.le_add_right n m)⟩).val, h_closed c i⟩
+
+/-- Restricted immediate observation on a finite prefix `Fin n ⊆ Fin (n + m)`. -/
+def shrinkFinPrefixObserve {Obs : Type} {n m : Nat}
+    (observe : Fin (n + m) → Obs) (i : Fin n) : Obs :=
+  observe ⟨i.val, Nat.lt_of_lt_of_le i.isLt (Nat.le_add_right n m)⟩
+
+/-- Exact preservation of behavioral equivalence when compacting a closed `Fin n ⊆ Fin (n + m)` carrier. -/
+theorem finPrefixShrink_behavioralEq_iff {Context Obs : Type} {n m : Nat}
+    (action : Context → Fin (n + m) → Fin (n + m)) (observe : Fin (n + m) → Obs)
+    (h_closed : ∀ c (i : Fin n),
+      (action c ⟨i.val, Nat.lt_of_lt_of_le i.isLt (Nat.le_add_right n m)⟩).val < n)
+    (i j : Fin n) :
+    BehavioralEq action observe
+      ⟨i.val, Nat.lt_of_lt_of_le i.isLt (Nat.le_add_right n m)⟩
+      ⟨j.val, Nat.lt_of_lt_of_le j.isLt (Nat.le_add_right n m)⟩ ↔
+      BehavioralEq (shrinkFinPrefixAction action h_closed) (shrinkFinPrefixObserve observe) i j :=
+  closedSubcarrier_shrink_behavioralEq_iff action observe
+    (shrinkFinPrefixAction action h_closed) (shrinkFinPrefixObserve observe)
+    (fun k : Fin n => ⟨k.val, Nat.lt_of_lt_of_le k.isLt (Nat.le_add_right n m)⟩)
+    (fun _ _ => Fin.ext rfl) (fun _ => rfl) i j
+
+private def nonClosedAct : Unit → Fin 3 → Fin 3
+  | _, ⟨0, _⟩ => ⟨2, by decide⟩
+  | _, ⟨1, _⟩ => ⟨1, by decide⟩
+  | _, ⟨_, _⟩ => ⟨2, by decide⟩
+
+private def nonClosedObs : Fin 3 → Bool
+  | ⟨2, _⟩ => true
+  | _ => false
+
+private def clampedSubAct : Unit → Fin 2 → Fin 2
+  | _, ⟨0, _⟩ => ⟨1, by decide⟩
+  | _, ⟨_, _⟩ => ⟨1, by decide⟩
+
+private def clampedSubObs : Fin 2 → Bool
+  | _ => false
+
+/-- Concrete counterexample showing non-closed prefix compaction fails behavioral invariance:
+state `0` steps into the dropped tail `2` (observation `true`), so states `0` and `1` are
+inequivalent on `Fin 3` yet indistinguishable once truncated to `Fin 2`. -/
+theorem nonClosedShrink_breaks_behavioralEq :
+    ¬ BehavioralEq nonClosedAct nonClosedObs ⟨0, by decide⟩ ⟨1, by decide⟩ ∧
+      BehavioralEq clampedSubAct clampedSubObs ⟨0, by decide⟩ ⟨1, by decide⟩ := by
+  constructor
+  · intro h
+    have h1 := h [()]
+    dsimp only [WitnessedDifference.BehavioralQuotient.run] at h1
+    exact Bool.noConfusion h1
+  · intro w
+    induction w with
+    | nil => rfl
+    | cons _ ws _ =>
+      cases ws <;> rfl
+
+end ClosedSubcarrierCompaction
+
+
 end OmegaCodex.WitnessedPackageComposition
 
 #print axioms OmegaCodex.WitnessedPackageComposition.WitnessedPackage.same
@@ -4416,3 +8865,23 @@ end OmegaCodex.WitnessedPackageComposition
 #print axioms OmegaCodex.WitnessedPackageComposition.closedCarrier_behavioralEq_iff
 #print axioms OmegaCodex.WitnessedPackageComposition.sumLeftClosed_behavioralEq_iff
 #print axioms OmegaCodex.WitnessedPackageComposition.freshState_merges_into_existing_class
+#print axioms OmegaCodex.WitnessedPackageComposition.pmapMultiTapeTM0_out
+#print axioms OmegaCodex.WitnessedPackageComposition.pmapMultiTapeTM0_poly
+#print axioms OmegaCodex.WitnessedPackageComposition.guardPowXSucc_out
+#print axioms OmegaCodex.WitnessedPackageComposition.guardPowXSucc_poly
+#print axioms OmegaCodex.WitnessedPackageComposition.cmpGuard1MultiTapeTM0_out
+#print axioms OmegaCodex.WitnessedPackageComposition.cmpGuard1MultiTapeTM0_poly
+#print axioms OmegaCodex.WitnessedPackageComposition.runIfTrueMultiTapeTM0_poly
+#print axioms OmegaCodex.WitnessedPackageComposition.guardMultiTapeTM0_out
+#print axioms OmegaCodex.WitnessedPackageComposition.guardMultiTapeTM0_poly
+#print axioms OmegaCodex.WitnessedPackageComposition.multiTape_p_transport
+#print axioms OmegaCodex.WitnessedPackageComposition.multiTape_np_preimage
+#print axioms OmegaCodex.WitnessedPackageComposition.multiTape_np_transport
+#print axioms OmegaCodex.WitnessedPackageComposition.expClockMultiTapeTM0_out
+#print axioms OmegaCodex.WitnessedPackageComposition.expClockMultiTapeTM0_steps_ge
+#print axioms OmegaCodex.WitnessedPackageComposition.expClockMultiTapeTM0_not_polyProg
+#print axioms OmegaCodex.WitnessedPackageComposition.multiTape_exists_not_polyProg
+#print axioms OmegaCodex.WitnessedPackageComposition.closedSubcarrier_run_eq
+#print axioms OmegaCodex.WitnessedPackageComposition.closedSubcarrier_shrink_behavioralEq_iff
+#print axioms OmegaCodex.WitnessedPackageComposition.finPrefixShrink_behavioralEq_iff
+#print axioms OmegaCodex.WitnessedPackageComposition.nonClosedShrink_breaks_behavioralEq

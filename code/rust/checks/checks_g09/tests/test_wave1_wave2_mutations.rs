@@ -192,6 +192,36 @@ const PACKAGE_MUTATIONS: &[Mutation] = &[
         "theorem closedCarrier_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State)\n    (observe observe' : State → Readout)\n    (Active : State → Prop)\n    (hclosed : ClosedCarrier action Active)\n    (hact : ∀ (c : Context) (s : State), Active s → action' c s = action c s)\n",
         "theorem closedCarrier_behavioralEq_iff {State Context Readout : Type _}\n    (action action' : Context → State → State)\n    (observe observe' : State → Readout)\n    (Active : State → Prop)\n    (hact : ∀ (c : Context) (s : State), Active s → action' c s = action c s)\n",
     ),
+    (
+        "W21_guard_multi_tape_wrong_reject_symbol",
+        "theorem guardMultiTapeTM0_out (c k : Nat) (e : MultiTapeTM0) (x y : List Bool) :\n    multiTapeTm0CostModel.out (guardMultiTapeTM0 c k e) (tpair x y) =\n      if y.length ≤ c * (x.length + 1) ^ k then multiTapeTm0CostModel.out e (tpair x y) else [] := by",
+        "theorem guardMultiTapeTM0_out (c k : Nat) (e : MultiTapeTM0) (x y : List Bool) :\n    multiTapeTm0CostModel.out (guardMultiTapeTM0 c k e) (tpair x y) =\n      if y.length ≤ c * (x.length + 1) ^ k then multiTapeTm0CostModel.out e (tpair x y) else [true] := by",
+    ),
+    (
+        "W22_multi_tape_np_preimage_drops_poly_h",
+        "theorem multiTape_np_preimage {L : List Bool → Prop}\n    (hL : NP multiTapeTm0CostModel tpair L) {h : multiTapeTm0CostModel.Prog}\n    (hh : PolyProg multiTapeTm0CostModel h) :\n    NP multiTapeTm0CostModel tpair (fun w => L (multiTapeTm0CostModel.out h w)) :=",
+        "theorem multiTape_np_preimage {L : List Bool → Prop}\n    (hL : NP multiTapeTm0CostModel tpair L) {h : multiTapeTm0CostModel.Prog} :\n    NP multiTapeTm0CostModel tpair (fun w => L (multiTapeTm0CostModel.out h w)) :=",
+    ),
+    (
+        "W23_exp_clock_lower_bound_exponent_plus_one",
+        "theorem expClockMultiTapeTM0_steps_ge (x : List Bool) :\n    2 ^ x.length ≤ multiTapeTm0CostModel.steps expClockMultiTapeTM0 x := by",
+        "theorem expClockMultiTapeTM0_steps_ge (x : List Bool) :\n    2 ^ (x.length + 1) ≤ multiTapeTm0CostModel.steps expClockMultiTapeTM0 x := by",
+    ),
+    (
+        "W24_exp_clock_drops_negation_claims_poly",
+        "theorem expClockMultiTapeTM0_not_polyProg :\n    ¬ PolyProg multiTapeTm0CostModel expClockMultiTapeTM0 := by",
+        "theorem expClockMultiTapeTM0_not_polyProg :\n    PolyProg multiTapeTm0CostModel expClockMultiTapeTM0 := by",
+    ),
+    (
+        "W25_closed_subcarrier_shrink_drops_h_closed",
+        "theorem closedSubcarrier_shrink_behavioralEq_iff {Context State SubState Obs : Type}\n    (action : Context → State → State) (observe : State → Obs)\n    (subAction : Context → SubState → SubState) (subObs : SubState → Obs)\n    (incl : SubState → State)\n    (h_closed : ∀ c u, action c (incl u) = incl (subAction c u))\n    (h_obs : ∀ u, observe (incl u) = subObs u)\n    (u v : SubState) :",
+        "theorem closedSubcarrier_shrink_behavioralEq_iff {Context State SubState Obs : Type}\n    (action : Context → State → State) (observe : State → Obs)\n    (subAction : Context → SubState → SubState) (subObs : SubState → Obs)\n    (incl : SubState → State)\n    (h_obs : ∀ u, observe (incl u) = subObs u)\n    (u v : SubState) :",
+    ),
+    (
+        "W26_non_closed_shrink_drops_negation",
+        "theorem nonClosedShrink_breaks_behavioralEq :\n    ¬ BehavioralEq nonClosedAct nonClosedObs ⟨0, by decide⟩ ⟨1, by decide⟩ ∧\n      BehavioralEq clampedSubAct clampedSubObs ⟨0, by decide⟩ ⟨1, by decide⟩ := by",
+        "theorem nonClosedShrink_breaks_behavioralEq :\n    BehavioralEq nonClosedAct nonClosedObs ⟨0, by decide⟩ ⟨1, by decide⟩ ∧\n      BehavioralEq clampedSubAct clampedSubObs ⟨0, by decide⟩ ⟨1, by decide⟩ := by",
+    ),
 ];
 
 #[test]
@@ -201,10 +231,10 @@ fn wave1_wave2_mutation_anchors() {
     assert!(PACKAGE_HARNESS.prebuild.is_none());
     assert_eq!(FERMAT_MUTATIONS.len(), 3);
     assert_eq!(REPAIR_MUTATIONS.len(), 5);
-    assert_eq!(PACKAGE_MUTATIONS.len(), 20);
+    assert_eq!(PACKAGE_MUTATIONS.len(), 26);
     assert_eq!(
         FERMAT_MUTATIONS.len() + REPAIR_MUTATIONS.len() + PACKAGE_MUTATIONS.len(),
-        28
+        34
     );
 
     FERMAT_HARNESS.assert_table_well_formed(FERMAT_MUTATIONS);

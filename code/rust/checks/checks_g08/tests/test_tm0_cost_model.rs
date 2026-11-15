@@ -1,14 +1,18 @@
-//! Clocked `TM0` / `CleanTM0` / `BlankCleanTM0` cost-model semantics, tape-cell monotonicity,
-//! linear-scan `allTrue` decider, `PolySimulation` vs `StepOnlySimulation`, and prefix-locality
-//! separations (`HYP-N1-M0` / `OWE-54` / `OWE-62`).
+//! Clocked `TM0` / `CleanTM0` / `BlankCleanTM0` / `MultiTapeTM0` cost-model semantics,
+//! tape-cell monotonicity, linear-scan `allTrue` decider, `PolySimulation` vs
+//! `StepOnlySimulation`, prefix-locality separations, `PairTransport` (`pmapMultiTapeTM0` /
+//! `guardMultiTapeTM0`), explicit exponential clock (`expClockMultiTapeTM0`), and closed
+//! subcarrier compaction (`HYP-N1-M0` / `OWE-54` / `OWE-62` / `HYP-B1`).
 //!
-//! Executable witness companion for `lean4/OmegaCodex/WitnessedPackageComposition.lean` (Parts 9,
-//! 10 & 11) and `lean4/Computation/TuringRewriting.lean` (`runner`, `BlankEq`, `CfgEq`).
+//! Executable witness companion for `lean4/OmegaCodex/WitnessedPackageComposition.lean` (Parts 9–15)
+//! and `lean4/Computation/TuringRewriting.lean` (`runner`, `BlankEq`, `CfgEq`).
 //!
-//! Layer: operational specification (Rust simulation of the core Lean `TM0` machine model,
-//! `runClocked`, `seqMachine`, strict `seqCleanTM0` vs blank-equivalent `seqBlankCleanTM0`, exact
-//! size-law inequalities, `CfgPrefixAgree` locality separation from `fnModel` on `allTrue`,
-//! `PolySimulation` vs `StepOnlySimulation` witnesses, and bounded non-halting `runner` bounds).
+//! Layer: operational specification (Rust simulation of the core Lean `TM0` and `MultiTapeTM0`
+//! machine models, `runClocked`, strict `seqCleanTM0` vs blank-equivalent `seqBlankCleanTM0` and
+//! `seqMultiTapeTM0`, exact size-law inequalities, `CfgPrefixAgree` locality separation from
+//! `fnModel` on `allTrue`, `PolySimulation` vs `StepOnlySimulation` witnesses, bounded
+//! non-halting `runner` bounds, `PairTransport` on `tpair`, and exponential vs polynomial step
+//! separation).
 
 use std::rc::Rc;
 
@@ -568,6 +572,45 @@ fn tm0_cost_model_lean_anchors_present_and_clean() {
         assert!(
             contains_lean_anchor(&lean_code, anchor),
             "WitnessedPackageComposition.lean missing Part 12/13 anchor `{anchor}`"
+        );
+    }
+
+    for anchor in [
+        "def pmapMultiTapeTM0",
+        "theorem pmapMultiTapeTM0_out",
+        "theorem pmapMultiTapeTM0_poly",
+        "def encGuard1",
+        "def initGuard1MultiTapeTM0",
+        "def guardPowXSucc",
+        "theorem guardPowXSucc_out",
+        "theorem guardPowXSucc_poly",
+        "def cmpGuard1MultiTapeTM0",
+        "theorem cmpGuard1MultiTapeTM0_out",
+        "theorem cmpGuard1MultiTapeTM0_poly",
+        "def runIfTrueMultiTapeTM0",
+        "theorem runIfTrueMultiTapeTM0_poly",
+        "def guardMultiTapeTM0",
+        "theorem guardMultiTapeTM0_out",
+        "theorem guardMultiTapeTM0_poly",
+        "def multiTapePairTransport",
+        "theorem multiTape_p_transport",
+        "theorem multiTape_np_preimage",
+        "theorem multiTape_np_transport",
+        "def expClockMultiTapeTM0",
+        "theorem expClockMultiTapeTM0_out",
+        "theorem expClockMultiTapeTM0_steps_ge",
+        "theorem expClockMultiTapeTM0_not_polyProg",
+        "theorem multiTape_exists_not_polyProg",
+        "theorem closedSubcarrier_run_eq",
+        "theorem closedSubcarrier_shrink_behavioralEq_iff",
+        "def shrinkFinPrefixAction",
+        "def shrinkFinPrefixObserve",
+        "theorem finPrefixShrink_behavioralEq_iff",
+        "theorem nonClosedShrink_breaks_behavioralEq",
+    ] {
+        assert!(
+            contains_lean_anchor(&lean_code, anchor),
+            "WitnessedPackageComposition.lean missing Part 14/15 anchor `{anchor}`"
         );
     }
 }
@@ -1289,6 +1332,569 @@ fn multi_tape_tm0_cost_model_and_linear_tpair_projection() {
             assert_eq!(out1, vec![true]);
             assert_eq!(out2, vec![false]);
             assert!(s1 > c && s2 > c);
+        }
+    }
+}
+
+fn no_work3(k: usize) -> Vec<Option<Stmt>> {
+    vec![None; 3 + k]
+}
+
+fn op_w(k: usize, idx: usize, s: Stmt) -> Vec<Option<Stmt>> {
+    let mut ops = vec![None; 3 + k];
+    ops[idx] = Some(s);
+    ops
+}
+
+fn op3(o0: Option<Stmt>, o1: Option<Stmt>, o2: Option<Stmt>) -> Vec<Option<Stmt>> {
+    vec![o0, o1, o2]
+}
+
+fn pmap_multi_tape_tm0(h: &MultiTapeTm0) -> MultiTapeTm0 {
+    let h_num_work = h.num_work;
+    let h_start = h.start;
+    let h_mach = Rc::clone(&h.mach);
+    let h_fuel = Rc::clone(&h.fuel);
+    let mach: MultiMachine = Rc::new(move |q, io_hd, wh| {
+        assert_eq!(wh.len(), 3 + h_num_work);
+        match q {
+            0 => match io_hd {
+                None => Some((9, None, op_w(h_num_work, 0, Stmt::MoveLeft))),
+                Some(false) => Some((1, Some(Stmt::Write(None)), no_work3(h_num_work))),
+                Some(true) => Some((3, Some(Stmt::Write(None)), no_work3(h_num_work))),
+            },
+            1 => Some((2, Some(Stmt::MoveRight), no_work3(h_num_work))),
+            2 => match io_hd {
+                None => Some((9, None, op_w(h_num_work, 0, Stmt::MoveLeft))),
+                Some(false) => Some((
+                    5,
+                    Some(Stmt::Write(None)),
+                    op_w(h_num_work, 0, Stmt::Write(Some(false))),
+                )),
+                Some(true) => Some((6, Some(Stmt::Write(None)), no_work3(h_num_work))),
+            },
+            3 => Some((4, Some(Stmt::MoveRight), no_work3(h_num_work))),
+            4 => match io_hd {
+                None => Some((9, None, op_w(h_num_work, 0, Stmt::MoveLeft))),
+                Some(true) => Some((
+                    5,
+                    Some(Stmt::Write(None)),
+                    op_w(h_num_work, 0, Stmt::Write(Some(true))),
+                )),
+                Some(false) => Some((6, Some(Stmt::Write(None)), no_work3(h_num_work))),
+            },
+            5 => Some((
+                0,
+                Some(Stmt::MoveRight),
+                op_w(h_num_work, 0, Stmt::MoveRight),
+            )),
+            6 => Some((7, Some(Stmt::MoveRight), no_work3(h_num_work))),
+            7 => match io_hd {
+                Some(b) => Some((
+                    8,
+                    Some(Stmt::Write(None)),
+                    op_w(h_num_work, 1, Stmt::Write(Some(b))),
+                )),
+                None => Some((9, None, op_w(h_num_work, 0, Stmt::MoveLeft))),
+            },
+            8 => Some((
+                7,
+                Some(Stmt::MoveRight),
+                op_w(h_num_work, 1, Stmt::MoveRight),
+            )),
+            9 => match wh[0] {
+                Some(b) => Some((10, Some(Stmt::Write(Some(b))), no_work3(h_num_work))),
+                None => Some((26 + h_start, Some(Stmt::MoveRight), no_work3(h_num_work))),
+            },
+            10 => Some((
+                9,
+                Some(Stmt::MoveLeft),
+                op_w(h_num_work, 0, Stmt::MoveLeft),
+            )),
+            11 => match io_hd {
+                Some(b) => Some((
+                    12,
+                    Some(Stmt::Write(None)),
+                    op_w(h_num_work, 2, Stmt::Write(Some(b))),
+                )),
+                None => Some((13, None, op_w(h_num_work, 1, Stmt::MoveLeft))),
+            },
+            12 => Some((
+                11,
+                Some(Stmt::MoveRight),
+                op_w(h_num_work, 2, Stmt::MoveRight),
+            )),
+            13 => match wh[1] {
+                Some(b) => Some((14, Some(Stmt::Write(Some(b))), no_work3(h_num_work))),
+                None => Some((15, Some(Stmt::Write(Some(false))), no_work3(h_num_work))),
+            },
+            14 => Some((
+                13,
+                Some(Stmt::MoveLeft),
+                op_w(h_num_work, 1, Stmt::MoveLeft),
+            )),
+            15 => Some((16, Some(Stmt::MoveLeft), no_work3(h_num_work))),
+            16 => Some((17, Some(Stmt::Write(Some(true))), no_work3(h_num_work))),
+            17 => Some((
+                18,
+                Some(Stmt::MoveLeft),
+                op_w(h_num_work, 2, Stmt::MoveLeft),
+            )),
+            18 => match wh[2] {
+                Some(b) => Some((19, Some(Stmt::Write(Some(b))), no_work3(h_num_work))),
+                None => Some((25, Some(Stmt::MoveRight), no_work3(h_num_work))),
+            },
+            19 => Some((20, Some(Stmt::MoveLeft), no_work3(h_num_work))),
+            20 => match wh[2] {
+                Some(b) => Some((21, Some(Stmt::Write(Some(b))), no_work3(h_num_work))),
+                None => Some((25, None, no_work3(h_num_work))),
+            },
+            21 => Some((
+                18,
+                Some(Stmt::MoveLeft),
+                op_w(h_num_work, 2, Stmt::MoveLeft),
+            )),
+            22..=25 => None,
+            n => match h_mach(n - 26, io_hd, &wh[3..]) {
+                None => Some((11, None, no_work3(h_num_work))),
+                Some((q_next, io_op, inner_ops)) => {
+                    let mut full_ops = no_work3(h_num_work);
+                    full_ops[3..].copy_from_slice(&inner_ops);
+                    Some((q_next + 26, io_op, full_ops))
+                }
+            },
+        }
+    });
+    MultiTapeTm0 {
+        num_work: 3 + h_num_work,
+        start: 0,
+        mach,
+        fuel: Rc::new(move |w| {
+            let (x, _) = dec_tpair_word(w);
+            12 * w.len() + 7 * h_fuel(&x) + 12
+        }),
+    }
+}
+
+fn prepend_bit_multi_tape_tm0(b: bool) -> MultiTapeTm0 {
+    let mach: MultiMachine = Rc::new(move |q, io_hd, wh| {
+        assert_eq!(wh.len(), 1);
+        match q {
+            0 => match io_hd {
+                Some(a) => Some((
+                    1,
+                    Some(Stmt::Write(None)),
+                    vec![Some(Stmt::Write(Some(a)))],
+                )),
+                None => Some((2, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            1 => Some((0, Some(Stmt::MoveRight), vec![Some(Stmt::MoveRight)])),
+            2 => match wh[0] {
+                Some(c) => Some((3, Some(Stmt::Write(Some(c))), vec![None])),
+                None => Some((4, Some(Stmt::Write(Some(b))), vec![None])),
+            },
+            3 => Some((2, Some(Stmt::MoveLeft), vec![Some(Stmt::MoveLeft)])),
+            _ => None,
+        }
+    });
+    MultiTapeTm0 {
+        num_work: 1,
+        start: 0,
+        mach,
+        fuel: Rc::new(|w| 4 * w.len() + 2),
+    }
+}
+
+fn init_guard1_multi_tape_tm0(c: usize) -> MultiTapeTm0 {
+    let mut prog = prepend_bit_multi_tape_tm0(false);
+    let prep_true = prepend_bit_multi_tape_tm0(true);
+    for _ in 0..c {
+        prog = seq_multi_tape_tm0(&prep_true, &prog);
+    }
+    prog
+}
+
+fn mul_by_x_succ_multi_tape_tm0() -> MultiTapeTm0 {
+    let mach: MultiMachine = Rc::new(|q, io_hd, wh| {
+        assert_eq!(wh.len(), 3);
+        match q {
+            0 => match io_hd {
+                Some(true) => Some((
+                    1,
+                    Some(Stmt::Write(None)),
+                    op3(Some(Stmt::Write(Some(true))), None, None),
+                )),
+                Some(false) => Some((
+                    2,
+                    Some(Stmt::Write(None)),
+                    op3(None, None, Some(Stmt::Write(Some(true)))),
+                )),
+                None => None,
+            },
+            1 => Some((0, Some(Stmt::MoveRight), op3(Some(Stmt::MoveRight), None, None))),
+            2 => Some((3, Some(Stmt::MoveRight), op3(None, None, Some(Stmt::MoveRight)))),
+            3 => match io_hd {
+                Some(false) => Some((
+                    4,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(false))), None),
+                )),
+                Some(true) => Some((
+                    5,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(true))), None),
+                )),
+                None => Some((11, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            4 => Some((6, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            5 => Some((7, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            6 => match io_hd {
+                Some(false) => Some((
+                    8,
+                    Some(Stmt::Write(None)),
+                    op3(
+                        None,
+                        Some(Stmt::Write(Some(false))),
+                        Some(Stmt::Write(Some(true))),
+                    ),
+                )),
+                Some(true) => Some((
+                    9,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(true))), None),
+                )),
+                None => Some((11, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            7 => match io_hd {
+                Some(true) => Some((
+                    8,
+                    Some(Stmt::Write(None)),
+                    op3(
+                        None,
+                        Some(Stmt::Write(Some(true))),
+                        Some(Stmt::Write(Some(true))),
+                    ),
+                )),
+                Some(false) => Some((
+                    9,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(false))), None),
+                )),
+                None => Some((11, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            8 => Some((
+                3,
+                Some(Stmt::MoveRight),
+                op3(None, Some(Stmt::MoveRight), Some(Stmt::MoveRight)),
+            )),
+            9 => Some((10, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            10 => match io_hd {
+                Some(b) => Some((
+                    9,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(b))), None),
+                )),
+                None => Some((11, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            11 => match wh[1] {
+                Some(b) => Some((12, Some(Stmt::Write(Some(b))), op3(None, None, None))),
+                None => Some((13, Some(Stmt::Write(Some(false))), op3(None, None, None))),
+            },
+            12 => Some((11, Some(Stmt::MoveLeft), op3(None, Some(Stmt::MoveLeft), None))),
+            13 => Some((14, Some(Stmt::MoveLeft), op3(None, None, None))),
+            14 => Some((15, None, op3(None, None, Some(Stmt::MoveLeft)))),
+            15 => match wh[2] {
+                Some(_) => Some((16, None, op3(Some(Stmt::MoveLeft), None, None))),
+                None => Some((20, Some(Stmt::MoveRight), op3(None, None, None))),
+            },
+            16 => match wh[0] {
+                Some(_) => Some((17, Some(Stmt::Write(Some(true))), op3(None, None, None))),
+                None => Some((14, None, op3(None, None, None))),
+            },
+            17 => Some((18, Some(Stmt::MoveLeft), op3(Some(Stmt::MoveLeft), None, None))),
+            18 => match wh[0] {
+                Some(_) => Some((17, Some(Stmt::Write(Some(true))), op3(None, None, None))),
+                None => Some((19, None, op3(Some(Stmt::MoveRight), None, None))),
+            },
+            19 => match wh[0] {
+                Some(_) => Some((19, None, op3(Some(Stmt::MoveRight), None, None))),
+                None => Some((14, None, op3(None, None, None))),
+            },
+            _ => None,
+        }
+    });
+    MultiTapeTm0 {
+        num_work: 3,
+        start: 0,
+        mach,
+        fuel: Rc::new(|v| 12 * (v.len() + 1).pow(2)),
+    }
+}
+
+fn guard_pow_x_succ(c: usize, k: usize) -> MultiTapeTm0 {
+    let mut prog = init_guard1_multi_tape_tm0(c);
+    let mul = mul_by_x_succ_multi_tape_tm0();
+    for _ in 0..k {
+        prog = seq_multi_tape_tm0(&mul, &prog);
+    }
+    prog
+}
+
+fn cmp_guard1_multi_tape_tm0() -> MultiTapeTm0 {
+    let mach: MultiMachine = Rc::new(|q, io_hd, wh| {
+        assert_eq!(wh.len(), 3);
+        match q {
+            0 => match io_hd {
+                Some(true) => Some((
+                    1,
+                    Some(Stmt::Write(None)),
+                    op3(Some(Stmt::Write(Some(true))), None, None),
+                )),
+                Some(false) => Some((2, Some(Stmt::Write(None)), op3(None, None, None))),
+                None => None,
+            },
+            1 => Some((0, Some(Stmt::MoveRight), op3(Some(Stmt::MoveRight), None, None))),
+            2 => Some((3, Some(Stmt::MoveRight), op3(None, None, None))),
+            3 => match io_hd {
+                Some(false) => Some((
+                    4,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(false))), None),
+                )),
+                Some(true) => Some((
+                    5,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(true))), None),
+                )),
+                None => Some((12, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            4 => Some((6, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            5 => Some((7, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            6 => match io_hd {
+                Some(false) => Some((
+                    8,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(false))), None),
+                )),
+                Some(true) => Some((
+                    9,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(true))), None),
+                )),
+                None => Some((12, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            7 => match io_hd {
+                Some(true) => Some((
+                    8,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(true))), None),
+                )),
+                Some(false) => Some((
+                    9,
+                    Some(Stmt::Write(None)),
+                    op3(None, Some(Stmt::Write(Some(false))), None),
+                )),
+                None => Some((12, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            8 => Some((3, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            9 => Some((10, Some(Stmt::MoveRight), op3(None, Some(Stmt::MoveRight), None))),
+            10 => match io_hd {
+                Some(b) => Some((
+                    11,
+                    Some(Stmt::Write(None)),
+                    op3(
+                        None,
+                        Some(Stmt::Write(Some(b))),
+                        Some(Stmt::Write(Some(true))),
+                    ),
+                )),
+                None => Some((12, None, op3(None, Some(Stmt::MoveLeft), None))),
+            },
+            11 => Some((
+                10,
+                Some(Stmt::MoveRight),
+                op3(None, Some(Stmt::MoveRight), Some(Stmt::MoveRight)),
+            )),
+            12 => match wh[1] {
+                Some(b) => Some((13, Some(Stmt::Write(Some(b))), op3(None, None, None))),
+                None => Some((
+                    14,
+                    None,
+                    op3(Some(Stmt::MoveLeft), None, Some(Stmt::MoveLeft)),
+                )),
+            },
+            13 => Some((12, Some(Stmt::MoveLeft), op3(None, Some(Stmt::MoveLeft), None))),
+            14 => {
+                if wh[2].is_none() {
+                    Some((15, Some(Stmt::Write(Some(true))), op3(None, None, None)))
+                } else if wh[0].is_none() {
+                    Some((15, Some(Stmt::Write(Some(false))), op3(None, None, None)))
+                } else {
+                    Some((
+                        14,
+                        None,
+                        op3(Some(Stmt::MoveLeft), None, Some(Stmt::MoveLeft)),
+                    ))
+                }
+            }
+            _ => None,
+        }
+    });
+    MultiTapeTm0 {
+        num_work: 3,
+        start: 0,
+        mach,
+        fuel: Rc::new(|v| 8 * v.len() + 5),
+    }
+}
+
+fn run_if_true_multi_tape_tm0(e: &MultiTapeTm0) -> MultiTapeTm0 {
+    let e_num_work = e.num_work;
+    let e_start = e.start;
+    let e_mach = Rc::clone(&e.mach);
+    let e_fuel = Rc::clone(&e.fuel);
+    let mach: MultiMachine = Rc::new(move |q, io_hd, wh| {
+        assert_eq!(wh.len(), e_num_work);
+        let no_ops = vec![None; e_num_work];
+        match q {
+            0 => match io_hd {
+                Some(true) => Some((1, Some(Stmt::Write(None)), no_ops)),
+                Some(false) => Some((2, Some(Stmt::Write(None)), no_ops)),
+                None => None,
+            },
+            1 => Some((e_start + 4, Some(Stmt::MoveRight), no_ops)),
+            2 => Some((3, Some(Stmt::MoveRight), no_ops)),
+            3 => io_hd.map(|_| (2, Some(Stmt::Write(None)), no_ops)),
+            n => e_mach(n - 4, io_hd, wh).map(|(q_next, io_op, w_ops)| (q_next + 4, io_op, w_ops)),
+        }
+    });
+    MultiTapeTm0 {
+        num_work: e_num_work,
+        start: 0,
+        mach,
+        fuel: Rc::new(move |v| 2 * v.len() + 2 + e_fuel(v.get(1..).unwrap_or(&[]))),
+    }
+}
+
+fn guard_multi_tape_tm0(c: usize, k: usize, e: &MultiTapeTm0) -> MultiTapeTm0 {
+    let cmp_and_pow = seq_multi_tape_tm0(&cmp_guard1_multi_tape_tm0(), &guard_pow_x_succ(c, k));
+    seq_multi_tape_tm0(&run_if_true_multi_tape_tm0(e), &cmp_and_pow)
+}
+
+fn odom_ones_steps(k: usize) -> usize {
+    let mut acc = 0usize;
+    for j in 0..k {
+        acc = 2 * acc + 3 * j + 3;
+    }
+    acc
+}
+
+fn exp_clock_multi_tape_tm0() -> MultiTapeTm0 {
+    let mach: MultiMachine = Rc::new(|q, io_hd, wh| {
+        assert_eq!(wh.len(), 1);
+        match q {
+            0 => match io_hd {
+                Some(_) => Some((
+                    1,
+                    Some(Stmt::Write(None)),
+                    vec![Some(Stmt::Write(Some(false)))],
+                )),
+                None => Some((2, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            1 => Some((0, Some(Stmt::MoveRight), vec![Some(Stmt::MoveRight)])),
+            2 => match wh[0] {
+                Some(false) => Some((4, None, vec![Some(Stmt::Write(Some(true)))])),
+                Some(true) => Some((3, None, vec![Some(Stmt::Write(Some(false)))])),
+                None => None,
+            },
+            3 => Some((2, None, vec![Some(Stmt::MoveLeft)])),
+            4 => match wh[0] {
+                Some(_) => Some((4, None, vec![Some(Stmt::MoveRight)])),
+                None => Some((2, None, vec![Some(Stmt::MoveLeft)])),
+            },
+            _ => None,
+        }
+    });
+    MultiTapeTm0 {
+        num_work: 1,
+        start: 0,
+        mach,
+        fuel: Rc::new(|x| {
+            let n = x.len();
+            (2 * n + 1) + odom_ones_steps(n) + 2 * n
+        }),
+    }
+}
+
+#[test]
+fn multi_tape_pair_transport_and_exp_clock_separation() {
+    let words_le4 = all_bool_inputs(4);
+    assert_eq!(words_le4.len(), 31);
+
+    let fst_prog = fst_multi_tape_tm0();
+    let all_true_multi = blank_clean_to_multi(&all_true_blank_clean_tm0());
+    let pmap_fst = pmap_multi_tape_tm0(&fst_prog);
+    let pmap_all_true = pmap_multi_tape_tm0(&all_true_multi);
+
+    // 1. Exhaustive `pmapMultiTapeTM0` check on all 961 pairs `(|x| <= 4, |y| <= 4)`:
+    // verifies `out == tpair (out h x) y` and polynomial step envelope `(7 * c + 12) * (|w| + 1)^max(k, 1)`.
+    for x in &words_le4 {
+        let (fst_x, _) = multi_tape_run(&fst_prog, x);
+        let (at_x, _) = multi_tape_run(&all_true_multi, x);
+        for y in &words_le4 {
+            let w = tpair(x, y);
+            let (out_pf, steps_pf) = multi_tape_run(&pmap_fst, &w);
+            assert_eq!(out_pf, tpair(&fst_x, y));
+            assert!(
+                steps_pf <= (7 * 3 + 12) * (w.len() + 1),
+                "pmap(fst) steps overflowed linear bound: {steps_pf} on |w|={}",
+                w.len()
+            );
+
+            let (out_pa, steps_pa) = multi_tape_run(&pmap_all_true, &w);
+            assert_eq!(out_pa, tpair(&at_x, y));
+            assert!(steps_pa <= (7 * 4 + 12) * (w.len() + 1));
+        }
+    }
+
+    // 2. Exhaustive `guardMultiTapeTM0` check on all 961 pairs across `(c, k) in [(1, 0), (1, 1), (0, 1)]`.
+    for &(c, k) in &[(1usize, 0usize), (1, 1), (0, 1)] {
+        let guarded = guard_multi_tape_tm0(c, k, &fst_prog);
+        for x in &words_le4 {
+            for y in &words_le4 {
+                let w = tpair(x, y);
+                let (out, steps) = multi_tape_run(&guarded, &w);
+                let cond = y.len() <= c * (x.len() + 1).pow(k as u32);
+                let expected = if cond { x.clone() } else { Vec::new() };
+                assert_eq!(
+                    out, expected,
+                    "guard({c}, {k}) mismatch for |x|={}, |y|={}",
+                    x.len(),
+                    y.len()
+                );
+                assert!(steps <= (guarded.fuel)(&w));
+            }
+        }
+    }
+
+    // 3. Explicit non-polynomial separation witness `expClockMultiTapeTM0`:
+    // outputs `[]` cleanly in at least `2^|x|` steps across `n = 0..=8`.
+    let exp_prog = exp_clock_multi_tape_tm0();
+    for n in 0..=8usize {
+        for x in [vec![false; n], vec![true; n]] {
+            let init = init_multi_cfg(exp_prog.num_work, exp_prog.start, &x);
+            let fuel = (exp_prog.fuel)(&x);
+            let (fin, steps) = run_multi_clocked(&exp_prog.mach, fuel, &init);
+            assert!(step_multi(&exp_prog.mach, &fin).is_none());
+            assert!(cfg_blank_eq(&fin.io, &init_cfg(fin.io.q, &[])));
+            let (out, run_steps) = multi_tape_run(&exp_prog, &x);
+            assert_eq!(out, Vec::<bool>::new());
+            assert_eq!(steps, run_steps);
+            assert!(
+                steps >= (1usize << n),
+                "exp_clock steps={steps} dropped below 2^{n}={}",
+                1usize << n
+            );
         }
     }
 }
