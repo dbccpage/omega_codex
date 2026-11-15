@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T15:41:17.512842+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 606 Derivation DAG Nodes",
+  "generated_at": "2026-11-15T16:07:14.713442+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 603 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 606 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 603,
-    "perfected_nodes": 477,
+    "total_nodes_audited": 606,
+    "perfected_nodes": 478,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 118,
+    "non_perfected_nodes": 120,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2394,
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 516
+        "outgoing_edge_count": 519
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 516.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 519.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -941,7 +941,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -952,7 +952,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure']."
       },
       "key_adversarial_vulnerabilities": [
@@ -3807,7 +3807,7 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition",
+      "title": "Sparse transport recurrence, coefficient-mass, and degree bounds",
       "current_coverage": {
         "lean_theorems_count": 45,
         "rust_checks": [
@@ -7980,7 +7980,7 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Finite Valuations and Normalized Multiplicity Bounds",
+      "title": "Legacy integer multiplicity quotients under the supplied finite-carrier class",
       "current_coverage": {
         "lean_theorems_count": 2,
         "rust_checks": [
@@ -7991,7 +7991,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -12490,7 +12490,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 5
+        "outgoing_edge_count": 6
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -31934,7 +31934,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -33286,7 +33286,7 @@
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
+        "incoming_edge_count": 2,
         "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
@@ -36220,7 +36220,7 @@
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 9
+        "outgoing_edge_count": 10
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -38054,7 +38054,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -38065,7 +38065,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -38157,6 +38157,122 @@
       },
       "key_adversarial_vulnerabilities": [
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9140": {
+      "id": "DER-9140",
+      "code": "INCIDENCE-IDENTITY-COMPLETION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Local distinction and cross-incidence identity",
+      "current_coverage": {
+        "lean_theorems_count": 17,
+        "rust_checks": [
+          "code/rust/tests/spine/distinction.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9141": {
+      "id": "DER-9141",
+      "code": "ENERGY-SLOPE-PRESENTATION-COMPARISON",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Energy compression and momentum-slope recovery",
+      "current_coverage": {
+        "lean_theorems_count": 8,
+        "rust_checks": [],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9142": {
+      "id": "DER-9142",
+      "code": "RATIONAL-LIST-MULTIPLICITY-NORMALIZATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Rational list normalization with a nonzero total",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],

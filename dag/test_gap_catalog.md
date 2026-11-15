@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 603 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 606 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 603 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 606 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 603 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 606 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 603 | 100.0% |
-| Unconditionally Perfected Nodes | 477 | 79.1% |
+| Total Derivation DAG Nodes Audited | 606 | 100.0% |
+| Unconditionally Perfected Nodes | 478 | 78.9% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 118 | 19.6% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 120 | 19.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (83 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (86 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -692,7 +692,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-48` — WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS: Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition
+#### `DER-48` — WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS: Sparse transport recurrence, coefficient-mass, and degree bounds
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 45 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs']`
@@ -3716,6 +3716,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-9140` — INCIDENCE-IDENTITY-COMPLETION: Local distinction and cross-incidence identity
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/spine/distinction.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9141` — ENERGY-SLOPE-PRESENTATION-COMPARISON: Energy compression and momentum-slope recovery
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9142` — RATIONAL-LIST-MULTIPLICITY-NORMALIZATION: Rational list normalization with a nonzero total
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 5_INTERNAL_METATHEORY (16 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -4507,7 +4537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 516.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 519.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -4890,7 +4920,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 3, Outgoing edges: 3.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S2_symmetric_closure'].
 
 **Missing Unit Tests**:
@@ -16230,7 +16260,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `TFQ-0552` — PGW-WDP-FINITE-VALUATIONS: Finite Valuations and Normalized Multiplicity Bounds
+#### `TFQ-0552` — PGW-WDP-FINITE-VALUATIONS: Legacy integer multiplicity quotients under the supplied finite-carrier class
 
 - **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/tests/spine/information.rs']`
@@ -27621,6 +27651,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9133` | `LGGR-F2-MINIMUM-POLYNOMIAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9134` | `ACTOR-REPORT-PRICED-INSPECTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9135` | `ACTION-SET-BELLMAN-CERTIFICATE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9140` | `INCIDENCE-IDENTITY-COMPLETION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9141` | `ENERGY-SLOPE-PRESENTATION-COMPARISON` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9142` | `RATIONAL-LIST-MULTIPLICITY-NORMALIZATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

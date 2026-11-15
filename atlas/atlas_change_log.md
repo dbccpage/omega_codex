@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Foundation audit corrections
+
+Scoped DER-48 and TFQ-0552 to their checked statements and registered [DER-9140](atlas_claim_ledger.md#der-9140), [DER-9141](atlas_claim_ledger.md#der-9141), and [DER-9142](atlas_claim_ledger.md#der-9142).
+
 ## Common-action Bellman certificate
 
 DER-9135 extends the DER-117 common-action criterion with a checked Bellman certificate. It records the exact three-way Lean rows and the comparison between the Codex solver and the source-pinned Anomalon module. [Claim](atlas_claim_ledger.md#der-9135).

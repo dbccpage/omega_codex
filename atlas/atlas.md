@@ -8,7 +8,7 @@ This book follows the seven rungs of the [Codex spine](../docs/codex_spine.md), 
 
 Bracketed IDs refer to nodes in the [derivation DAG](../dag/derivation_dag.json). The [claim ledger](atlas_claim_ledger.md) gives the recorded statement, status, evidence, and admissions for each node. The chapter prose includes known differences between DAG descriptions and their evidence. The [change log](atlas_change_log.md) records this consolidation and the repository revision it uses.
 
-The integrated graph sorts its 527 nodes into three buckets: 439 DERIVED, 78 OWED and 10 IMAGINED.
+The DAG index below enumerates the active claims. The graph records each claim as DERIVED, OWED, or IMAGINED.
 
 - **DERIVED** nodes are statements checked in constructive Lean 4 (no `sorry`, no `Classical.choice`) or by finite checks, in a model the node declares. The finite checks are now Rust; some older nodes were first checked by Python scripts, and those historical runs are not counted as Rust runs. Some are **conditional**: checked, but with a premise that is an owed node, which the chapter then names.
 - **OWED** nodes are debts. Some are admissions supplied on purpose and priced, such as the host logic itself [OWE-01]. The rest are open obligations: statements the Codex needs and does not yet have.
@@ -82,7 +82,7 @@ In each case below, a node's statement says more than, or something other than, 
 | --- | --- | --- | --- |
 | [DER-132] (historical spine shorthand, now corrected) | Natural section iff trivial holonomy (earlier wording) | A pair fixed by every closed walk (constant roots) or the generator condition; trivial holonomy is not the criterion | [6](#chapter-6) |
 | [DER-51], [TFQ-0003] | Each describes the other's filled-triangle fixture | Defect $(1,1,0)$ gives 2; defect $(1,0,0)$ gives 1 | [8](#chapter-8) |
-| [DER-48] | $\ell_1$ and $\ell_\infty$ operator-norm bounds | Size and recurrence bounds over the naturals | [8](#chapter-8) |
+| [DER-48] (historical wording, now corrected) | Earlier operator-norm claim | Natural-number recurrence, support and degree bounds | [8](#chapter-8) |
 | [DER-67] | Extensions $2k$ and $2k+1$ | Extensions $a$ and $a+N$ | [5](#chapter-5) |
 | [DER-10] | 1024 tables $F(x, m, e)$ | 1024 packets, $16 \cdot 4 \cdot 16$; no correspondence with arbitrary $F$ is stated | [3](#chapter-3) |
 | [TFQ-0566] | Cost floor 2 for irreflexive cuts | Theorems with no cost in them | [10](#chapter-10) |
@@ -1279,7 +1279,7 @@ What comes next is a plan. Arbitrary $k$-simplex cochain complexes for $k \ge 5$
 
 ### Transport bounds and neighbouring results
 
-One node's statement gives $\ell_1$ and $\ell_\infty$ operator-norm bounds for sparse chain and cochain operators, by maximum column and row weight, submultiplicative and tight on explicit matrices [DER-48]. Its theorem names do not match that statement, and the Lean file it names is narrower: conditional size bounds over the naturals, with a bounded-branching or coefficient-mass recurrence as hypothesis (`sparse_transport_bound`, `column_cost_sum_bound`, `composed_map_degree_bound`), and no row or $\ell_\infty$ statement. Its geometric-sum lemmas are also listed as a legacy pack [TFQ-0665]; another pack carries list-sum lemmas under the title of subdivision residual invariance [TFQ-0671]. For products of $3 \times 3$ integer matrices, trace, determinant and the full characteristic polynomial are invariant under cyclic permutation of the word and under reversal with transpose, and non-cyclic reorderings can split trace and characteristic polynomial [DER-49].
+The active scope of [DER-48] is conditional size and growth bounds over the naturals. Its Rust checks include geometric-sum and coefficient-mass fixtures. The earlier operator-norm wording survives in Git history. Its geometric-sum declarations are also catalogued in [TFQ-0665]. The list-sum pack historically described as subdivision residual invariance is recorded in [TFQ-0671]. For products of $3 \times 3$ integer matrices, trace, determinant and the full characteristic polynomial are invariant under cyclic permutation of the word and under reversal with transpose, and non-cyclic reorderings can split trace and characteristic polynomial [DER-49].
 
 Beside the cochain strand, a factorized retraction is idempotent, and projected stillness is structurally distinct from the normal velocity residual [TFQ-0600]; an oblique tangent projector preserves all single-site marginals, is idempotent and annihilates 1-local variations [TFQ-0607]; higher-cell tangent isolation and support locality hold for degree-$k$ cochain projectors on finite cellular complexes [TFQ-0685]. One node is a refusal: the sequence $S(n)$ cannot be the Postnikov tower of a single space, because such towers preserve $\pi_0$ and $S(0)$, $S(1)$ differ there [TFQ-0520]. One concerns precision: a classifier working on thickened affine intervals avoids false verdicts by abstaining in the boundary zone [TFQ-0581].
 
@@ -1678,6 +1678,14 @@ The OWE-41 refutation is linked as [DER-503]; OWE-41 remains open for an explici
 
 <a id="dag-index"></a>
 
+## Foundation audit corrections
+
+For supplied incidences with two poles and declared links, agreement on local equality leaves cross-incidence recurrence underdetermined. A locally distinct filling respecting the links exists exactly when the generated equivalence keeps each local pair distinct. Every respecting filling factors uniquely through the quotient, which records the forced equalities. Adding a proposed equality tests its possibility. The Rust finite cases exercise the shared and fresh fillings, link completion, and the three-link obstruction. [DER-9140]. [Derivation](../dag/derivations/09_information/der_9140_incidence_identity.md).
+
+With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs. [DER-9141]. [Derivation](../dag/derivations/09_information/der_9141_energy_slope_recovery.md).
+
+For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise. [DER-9142]. [Derivation](../dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -1749,7 +1757,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-45 · Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses](atlas_claim_ledger.md#der-45) | DERIVED | Floor | Yes |
 | [DER-46 · Witnessed-Difference Primitive Context Floor, Context-Driven Separation, and Non-Collapsible Guarded Readings](atlas_claim_ledger.md#der-46) | DERIVED | Distinction | Yes |
 | [DER-47 · Witnessed-Difference Root-Star Gauge Normalization on Complete Integer Tables, Shift Invariance, and Finite Obstruction Certificate](atlas_claim_ledger.md#der-47) | DERIVED | Obstruction geometry | Yes |
-| [DER-48 · Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition](atlas_claim_ledger.md#der-48) | DERIVED | Obstruction geometry | Yes |
+| [DER-48 · Sparse transport recurrence, coefficient-mass, and degree bounds](atlas_claim_ledger.md#der-48) | DERIVED | Obstruction geometry | Yes |
 | [DER-49 · Witnessed-Difference Cyclic Product Trace/Determinant Invariance, 3x3 Characteristic Polynomial Identity, and Word-Reversal Transpose Law](atlas_claim_ledger.md#der-49) | DERIVED | Obstruction geometry | Yes |
 | [DER-50 · Witnessed-Difference Batch-9 Primal-Dual Repair Synthesis, Quotient Descent Stability, and Holonomy Defect Certification](atlas_claim_ledger.md#der-50) | DERIVED | Obstruction geometry | Yes |
 | [DER-51 · Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm](atlas_claim_ledger.md#der-51) | DERIVED | Obstruction geometry | Yes |
@@ -1815,7 +1823,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [TFQ-0548 · Filled Triangle K3 Primal-Dual Circulation Signature](atlas_claim_ledger.md#tfq-0548) | DERIVED | Obstruction geometry | Yes |
 | [TFQ-0550 · Succession Strict Order and Finite Path Associativity](atlas_claim_ledger.md#tfq-0550) | DERIVED | Succession | Yes |
 | [TFQ-0551 · Duration Potential Exactness and Path Independence](atlas_claim_ledger.md#tfq-0551) | DERIVED | Succession | Yes |
-| [TFQ-0552 · Finite Valuations and Normalized Multiplicity Bounds](atlas_claim_ledger.md#tfq-0552) | DERIVED | Information | Yes |
+| [TFQ-0552 · Legacy integer multiplicity quotients under the supplied finite-carrier class](atlas_claim_ledger.md#tfq-0552) | DERIVED | Information | Yes |
 | [TFQ-0553 · Observer Quotient Preorder and Resolution Passivity](atlas_claim_ledger.md#tfq-0553) | DERIVED | Information | Yes |
 | [TFQ-0588 · Intersubjective Presentation Descent and Parity Frustration](atlas_claim_ledger.md#tfq-0588) | DERIVED | Identity of presentations | Yes |
 | [TFQ-0589 · Observation Ladder Receipts and Non-Authority Evaluator](atlas_claim_ledger.md#tfq-0589) | DERIVED | Authority and receipts | Yes |
@@ -2296,6 +2304,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9133 · LGGR F2: local minima and Horner derivatives](atlas_claim_ledger.md#der-9133) | DERIVED | Outside models and analysis | Yes |
 | [DER-9134 · Actor report, priced inspection, and permission](atlas_claim_ledger.md#der-9134) | DERIVED | Authority and receipts | Yes |
 | [DER-9135 · Common-action Bellman certificate and Rust replay](atlas_claim_ledger.md#der-9135) | DERIVED | Information | Yes |
+| [DER-9140 · Local distinction and cross-incidence identity](atlas_claim_ledger.md#der-9140) | DERIVED | Distinction | Yes |
+| [DER-9141 · Energy compression and momentum-slope recovery](atlas_claim_ledger.md#der-9141) | DERIVED | Outside models and analysis | Yes |
+| [DER-9142 · Rational list normalization with a nonzero total](atlas_claim_ledger.md#der-9142) | DERIVED | Information | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -11,7 +11,7 @@ lean-toolchain text eol=lf
 
 # Preserve recovered research evidence and verbatim pinned WDP source bytes.
 research/** -text -whitespace
-/experiments/energy_slope_recovery/receipt.json -text
+/dag/derivations/09_information/der_9141/evidence/linux_scaling_receipt.json -text
 lean4/WitnessedDifference/** -text
 lean4/ProjectionObstruction/** -text
 lean4/OmegaCodex/** -text
@@ -235,6 +235,10 @@ dag/derivations/09_information/lggr_finite_decoder_recovery/execution/*.txt -tex
 dag/derivations/08_succession/lggr_history_recovery/source/** -text -whitespace
 
 dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -whitespace
+
+# The DER-364/365 execution receipt binds these exact LF bytes.
+dag/derivations/09_information/der_364/evidence/lean_adapter.json text eol=lf
+dag/derivations/09_information/der_364/evidence/lean_source.json text eol=lf
 
 # Preserve LGGR transport source bytes and raw execution diagnostics.
 dag/derivations/06_wdp/lggr_transport_recovery/source/** -text -whitespace
