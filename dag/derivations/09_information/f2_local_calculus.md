@@ -105,3 +105,11 @@ review. The integration preserves both U0 and F2, and regenerates the combined
 census (580 nodes, 10,048 theorems, 372 modules). Original proof, custody and
 validation receipts remain historical records; the new review supplements them.
 The real-valued specialization remains open. No next F2 slice is implemented.
+
+## Subsequent real-host audit
+
+The separately authorized [real-host compatibility audit](f2_real_host_audit/README.md)
+now supplies scoped coordinate-equivalence proofs, a conditional adapter
+specification and host assessment. It identifies no compatible constructed real
+host under the current policy. The original proofs and receipts above remain
+unchanged, and `complete_f2_import` remains false.

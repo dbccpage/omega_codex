@@ -210,3 +210,15 @@ Report monotonicity, the LP bound and approximate decoding are outside both clos
 ## F2 local-calculus slice
 
 [The source comparison and claim boundary](dag/derivations/09_information/f2_local_calculus.md) cover DER-9125 and DER-9126. Run `lake build`, both registered receipt verifications for `WitnessedDifference.LocalCalculus` and `WitnessedDifference.ActivationScore`, and `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_calculus -- --test-threads=1` with `OMEGA_TEST_LEAN_MUTATIONS=1`. This exercises the actual Lean proofs and exact rational executable comparison. The literal real-valued specialization remains open; review this result before choosing that next slice.
+
+## F2 real-host audit
+
+[The compatibility audit](dag/derivations/09_information/f2_real_host_audit/README.md)
+records the inspected hosts, exact adapter obligations, checks and remaining gaps.
+Run its two scoped fixtures explicitly with `lake env lean`:
+`dag/derivations/09_information/f2_real_host_audit/CompatibilityProbe.lean` and
+`dag/derivations/09_information/f2_real_host_audit/RejectedHosts.lean`.
+They are not default Lake roots or new registered DER nodes. Keep the F2 checks
+above enabled. No compatible constructed real host was identified under the
+current policy; `complete_f2_import` remains false. Review this audit before
+choosing a host construction or changing the dependency/axiom policy.
