@@ -16,6 +16,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T1. Pinned inventory and dual homes
 
+[ran] The [Tower receiving replay](../architecture_foundations_review_2026-11-13.md#tower-receiving-resolver-and-effective-checker-bytes) checked all 396 resolver inputs and isolated the v2 checker-pin refusal on a level 002 record. The 99 corresponding current checkers also share the same assembled source across both pins.
+
 [ran] The [Tower stage audit](../architecture_foundations_review_2026-11-13.md#tower-level-identity-and-versioned-checker-bytes) separates reused adapter syntax across levels and binds v1 and v2 checker digests to distinct source views. The literal v2 target tuples still need replay through the configured resolver.
 
 [ran] The [release-tool custody audit](../architecture_foundations_review_2026-11-13.md#shared-release-tooling-and-frozen-package-custody) traced 4,034 file pairs and checked five paper manifests against pinned trees. The LGGR and PFP Authority Firewall copies share a manifest-valid 33-member ZIP, while their source trees differ.
