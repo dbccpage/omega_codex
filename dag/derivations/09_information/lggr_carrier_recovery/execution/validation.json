@@ -1,0 +1,46 @@
+{
+  "scope": "Required path-scoped builds and focused regressions; not full workspace test execution. Full Lake and product gates not triggered by this slice.",
+  "regression_tests": 42,
+  "checks": [
+    {
+      "name": "workspace",
+      "result": "PASS",
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+      "log": "dag/derivations/09_information/lggr_carrier_recovery/execution/validation-workspace.txt",
+      "sha256": "8a6930fa194e7366936cbbff59f48633c3b90375266bf34a69593d0e5af5c7ca"
+    },
+    {
+      "name": "fisher",
+      "result": "PASS",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+      "log": "dag/derivations/09_information/lggr_carrier_recovery/execution/validation-fisher.txt",
+      "sha256": "1101ba3ecb141cb2288983d228826431fd0799f2e7f7a943b753a08c99ef810a"
+    },
+    {
+      "name": "regressions",
+      "result": "PASS",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_test_gap_catalog --test test_tripartite_correspondence_audit",
+      "log": "dag/derivations/09_information/lggr_carrier_recovery/execution/validation-regressions.txt",
+      "sha256": "161f3a83b247ff5d0b71c0ff55561fc7d0fa6e1835423dbaa85782d5e36e3de9"
+    },
+    {
+      "name": "dag",
+      "result": "PASS",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+      "log": "dag/derivations/09_information/lggr_carrier_recovery/execution/validation-dag.txt",
+      "sha256": "3c8a454fe5678bb885a6a318c93ddda6dd588a3a49f6c0099d80a1fbabc882ff"
+    },
+    {
+      "name": "atlas",
+      "result": "PASS",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "log": "dag/derivations/09_information/lggr_carrier_recovery/execution/validation-atlas.txt",
+      "sha256": "c8d63226272ad075240ed0d371c04287d546199c4958b221fec26c5fcb7c7d94"
+    }
+  ],
+  "earlier_failures": [
+    "Workspace build initially failed because Windows locked a running generator executable; serialized retry passed.",
+    "Initial audit regressions failed with missing standard gated receipt; receipt repair and regeneration restored the expected node classifications.",
+    "One final regression invocation used incorrect crate selectors and executed no tests; corrected selectors passed all 42."
+  ]
+}

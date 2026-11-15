@@ -328,7 +328,7 @@
   "stack_parent_commit": "f5de94290f70cdb6339d3a6b88188ef91f5f8ace",
   "checks": {
     "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_carrier_recovery -- --nocapture",
-    "result": "PENDING_FRESH_REPLAY_WITH_RECEIPT_BOUND_INPUT_PINS",
+    "result": "PASS",
     "actual_lean": true,
     "declarations": 13,
     "axiom_free": 12,
@@ -342,7 +342,20 @@
     "rejected_controls": 9,
     "execution": "dag/derivations/09_information/lggr_carrier_recovery/execution/recovery.txt",
     "execution_sha256": "adf21e4a07988b9e6519f8aa89c753f704f441e5192b23e422cfc71ec32e049f",
-    "prior_result": "PASS on prior source revision; see first-success-manifest.json"
+    "prior_result": "Original detailed output preserved at execution/recovery.txt; final pinned-input replay recorded in the standard receipt.",
+    "standard_receipt": "docs/gated_execution_receipts/test_lggr_carrier_recovery.json",
+    "standard_receipt_sha256": "f667bdfaf66cf4e0fa834131b8bed9252da761282698040099fd2f0814dc2a4e",
+    "pinned_execution": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-pinned.txt",
+    "pinned_execution_sha256": "9b2ddf70c4bd441c39ba688e5eb75dd6ed5fc70d1dec41d7cd7c723ce6036cc8",
+    "tested_commit": "ae7d1cf309bd45957ee571206771ca725ace934a",
+    "proof_output": {
+      "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt",
+      "sha256": "2a9c66f2a063d7c4ff1446a2068571dca5b2ff8e8a6ff624c20e4bb9efe11efe"
+    },
+    "control_outputs": {
+      "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-controls.json",
+      "sha256": "5980b4bb7006de18fc5da4514bb71a1b3df630ed1a8ae64f22e32d1654d3c524"
+    }
   },
   "prior_success": {
     "manifest": "dag/derivations/09_information/lggr_carrier_recovery/execution/first-success-manifest.json",
