@@ -3,7 +3,7 @@
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 590 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
 1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (373 modules, 10060 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 487 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 769 Rust source files covering 243 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 186 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (42 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 487 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 770 Rust source files covering 243 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 186 nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes (42 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
@@ -34,7 +34,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
 | **Facet 1: Lean 4 Formalization** | 497 derived + 3 partial | 90 missing | 10060 theorems across 373 modules |
-| **Facet 2: Rust Mechanization** | 499 derived + 9 owed (243 Rust-mechanized) | 103 missing | 298 Rust checks + 769 Rust kernel files (presence; 42/186 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
+| **Facet 2: Rust Mechanization** | 499 derived + 9 owed (243 Rust-mechanized) | 103 missing | 298 Rust checks + 770 Rust kernel files (presence; 42/186 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
 | **Facet 3: Mathematical Prose** | 590 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
@@ -1341,7 +1341,7 @@ The 115 non-perfected nodes include the following records.
 
 ### 5.2 Rust Mechanization Facet
 - **Rust Checks**: 298 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 487 nodes. The audit does not execute them; 486 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (769 Rust files total, covering 243 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (770 Rust files total, covering 243 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
 - **Coverage**: 478 of 499 DERIVED nodes list Rust checks (243 nodes also carry Rust kernel suites or `rust_modules`). 9 of 81 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 

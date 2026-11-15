@@ -1,0 +1,13 @@
+warn: could not canonicalize path C:\Users\a343o
+    Finished `test` profile [unoptimized] target(s) in 0.14s
+     Running tests\test_f2_interval_domain.rs (C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\deps\test_f2_interval_domain-803a17c9336d68f5.exe)
+
+running 5 tests
+test exact_controls ... ok
+test executable_agreement_and_corruptions ... ok
+test proof_receipt ... ok
+test source_custody_and_anchors ... ok
+test statement_mutations ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 50.36s
+
