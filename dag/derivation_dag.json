@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "cae0b00d8af055ff6fb6bae0eb4f0ea3ba04b41a41cf1ce1933ee00d894376c9"
+          "sha256": "a3cda4fdd9f1db5f0e9701bfe3c27c64f2402389c272fc75199494499f2360a8"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "3dbe55cdf5f0be1bbef4a97d15845daba086f172bf12fa84acb69696230e4e66"
+          "sha256": "cac92d6bfe70b0bf95966a58d38e04bee64afe584b3056c7e7413e0c8d8a5d2f"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -157,6 +157,10 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/post_check_replay.json",
           "sha256": "50d39c4148c5033c1390579f35d52e8226b1a154fe8290987956eb3c0be71ae4"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_evaluator_boundary/receipt.json",
+          "sha256": "27edab4e590a366595de66e2d5ee0be537636323fe359addaa8970ced6e19ccb"
         }
       ],
       "coverage": {

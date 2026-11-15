@@ -82,6 +82,8 @@ The [spine theorem replay](../dag/derivations/architecture_review/2026-11-13/arc
 
 The [v4 workflow status and checker verdict](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) documents how a native-policy stop and a current original-check result can coexist under fixed bindings. A [paired replay receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/post_check_replay.json) records a passing original check followed by a native `HOLD` under `require_pass`, with a blocked workflow and an unchanged checker verdict. The stock daemon and required finish remain open.
 
+The [PFP evaluator replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-delivery-freeze-and-evaluator-inputs) binds 24 fixture assignments to the delivery freeze and records the evaluator inputs and two manifest omissions.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
