@@ -29232,10 +29232,15 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
+          "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "docs/research_map.md",
+          "dag/derivations/09_information/lggr_detector_recovery/README.md",
+          "dag/derivations/09_information/lggr_detector_recovery/recovery.json",
+          "dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean",
+          "dag/derivations/09_information/lggr_detector_recovery/Oracle.lean"
         ]
       }
     },

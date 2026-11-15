@@ -1,0 +1,68 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 3.45s
+     Running tests\test_lggr_detector_recovery.rs (code\rust\target\debug\deps\test_lggr_detector_recovery-181070fb99143212.exe)
+
+running 1 test
+test exact_detector_source_recovery has been running for over 60 seconds
+theorem LggrDetectorRecovery.recover_H2a : ∀ {samples : List EvalTriple} {claims : DetectorStructuralClaims},
+  DetectorStructuralGuard samples claims → classCount isNGDTriple samples < globalFailureCount samples :=
+fun {samples} {claims} guard =>
+  id
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => _a < classCount isGlobalFailureTriple samples)
+          (count_transport samples isNGDTriple WitnessedDifference.EvaluatorGluingDefect.ngd ngd_transport)))
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                  (List.map toOmega samples) <
+                _a)
+            (count_transport samples isGlobalFailureTriple WitnessedDifference.EvaluatorGluingDefect.gfail
+              failure_transport)))
+        ((WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr (List.map toOmega samples)).mpr
+          (Exists.casesOn guard.lrgrWitness fun t h =>
+            And.casesOn h fun member positive =>
+              Exists.intro (toOmega t)
+                ⟨List.mem_map.mpr (Exists.intro t ⟨member, rfl⟩), Eq.trans (Eq.symm (lrgr_transport t)) positive⟩))))
+'LggrDetectorRecovery.count_transport' does not depend on any axioms
+'LggrDetectorRecovery.ngd_transport' does not depend on any axioms
+'LggrDetectorRecovery.lrgr_transport' does not depend on any axioms
+'LggrDetectorRecovery.failure_transport' does not depend on any axioms
+'LggrDetectorRecovery.recover_H2a' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.failure_partition' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.recover_H2b' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.absent_red_counts' does not depend on any axioms
+'LggrDetectorRecovery.egd_transport' does not depend on any axioms
+'LggrDetectorRecovery.pgd_transport' does not depend on any axioms
+'LggrDetectorRecovery.egd_partition' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.recover_H2c' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.delta_transport' does not depend on any axioms
+'LggrDetectorRecovery.recover_H1_aligned' does not depend on any axioms
+'LggrDetectorRecovery.recover_H1_copied' does not depend on any axioms
+'LggrDetectorRecovery.recover_H1_constants' does not depend on any axioms
+'LggrDetectorRecovery.copied_needs_passing_peer' does not depend on any axioms
+
+ROWS 4681 SHA256 fbaaa70f0e41969ba3606069119380f57feecbe8a3243cb3497199515647b054 GREEN 31 STRICT 3900 ALIGNED 341
+REJECTED wrong_global_transport
+REJECTED ngd_is_not_lrgr_witness
+REJECTED wrong_complement
+REJECTED green_condition_required
+REJECTED aligned_defect_wrong
+REJECTED copied_peer_required
+PASS: 4 claim records; 17 theorem axiom audits; 4681 source/canonical/Rust rows and existing warning comparisons; 6 rejected controls
+test exact_detector_source_recovery ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 318.28s
+

@@ -2437,3 +2437,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 
 [DER-9133] extends the canonical F2 calculus with stationarity at local minima and the derivative of arbitrary finite coefficient lists. The interval statement requires a strict interior point. The rational endpoint example and the finite 2,169-row Rust/Lean replay document the checked boundary. [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md)
 
+
+## LGGR detector-family recovery through DER-162
+
+[Exact source recovery](../dag/derivations/09_information/lggr_detector_recovery/README.md) connects H1, H2a, H2b and H2c to existing alignment and count results. The full source structural guard is retained; its LRGR witness is the numerical premise needed for the strict count gap. The existing P3 warning implementation is reused. Actual Lean proof execution and source/canonical/Rust finite comparison are required by the linked test. No new derivation node or detector-adequacy conclusion is introduced.

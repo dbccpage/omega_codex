@@ -194,3 +194,6 @@ dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.jso
 
 # Preserve the F2 minimum and polynomial proof and comparison bytes.
 /dag/derivations/09_information/f2_minimum_polynomial/** -text whitespace=cr-at-eol
+
+# Preserve detector recovery execution logs.
+dag/derivations/09_information/lggr_detector_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof

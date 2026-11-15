@@ -1,0 +1,294 @@
+{
+  "schema": "omega.lggr_detector_recovery/1",
+  "lggr_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "a9de2f454a691e732b8ec0d4d5dc609fd56de8e4",
+  "claims": [
+    {
+      "id": "LGGR-PI-H1",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "H1",
+        "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 94,
+        "end_line": 94,
+        "sha256": "aa62527d8c50e420f22089046701fa65b624891d317147d74214f56bc8ceff67",
+        "text": "| H1 | Finite counterexamples | Constant or tautological evaluator configurations can force an uninformative zero defect. | DetectorAdequacyGuard warnings and finite Lean examples. Python `test_r5_guard_detects_constant_degeneracies`. A warning is not a certificate of adequacy. |",
+        "fields": {
+          "ID": "H1",
+          "Status": "Finite counterexamples",
+          "Statement": "Constant or tautological evaluator configurations can force an uninformative zero defect.",
+          "Evidence and limit": "DetectorAdequacyGuard warnings and finite Lean examples. Python `test_r5_guard_detects_constant_degeneracies`. A warning is not a certificate of adequacy."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L94-L94"
+      },
+      "source_declarations": [],
+      "canonical_nodes": [
+        "DER-162"
+      ],
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION"
+    },
+    {
+      "id": "LGGR-PI-H2a",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "H2a",
+        "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 95,
+        "end_line": 95,
+        "sha256": "7371d442b499402da9392f1c16ebe3086f821791b8424b9914abd34118ea752e",
+        "text": "| H2a | Conditional finite theorem | Under the declared structural detector guard, NGD count is strictly below global-failure count. | Lean H2_structural_guard_implies_ngd_strictly_below_global_failure. The theorem assumes every field of DetectorStructuralGuard. Python `ngd_below_failure_given_both_witnesses` checks the count gap once both witnesses are present. |",
+        "fields": {
+          "ID": "H2a",
+          "Status": "Conditional finite theorem",
+          "Statement": "Under the declared structural detector guard, NGD count is strictly below global-failure count.",
+          "Evidence and limit": "Lean H2_structural_guard_implies_ngd_strictly_below_global_failure. The theorem assumes every field of DetectorStructuralGuard. Python `ngd_below_failure_given_both_witnesses` checks the count gap once both witnesses are present."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L95-L95"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure",
+          "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure : ∀\n  {samples : List PaperAE004.EvalTriple} {claims : PaperAE004.DetectorStructuralClaims},\n  PaperAE004.DetectorStructuralGuard samples claims →\n    PaperAE004.classCount PaperAE004.isNGDTriple samples < PaperAE004.globalFailureCount samples",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "PaperAE004.structural_guard_implies_lrgr_positive",
+          "type": "@PaperAE004.structural_guard_implies_lrgr_positive : ∀ {samples : List PaperAE004.EvalTriple}\n  {claims : PaperAE004.DetectorStructuralClaims},\n  PaperAE004.DetectorStructuralGuard samples claims → 0 < PaperAE004.lrgrCount samples",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "canonical_nodes": [
+        "DER-162"
+      ],
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION"
+    },
+    {
+      "id": "LGGR-PI-H2b",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "H2b",
+        "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 96,
+        "end_line": 96,
+        "sha256": "8dc3df08120b551c1a4c890ff1104c840bbc029a8f9f601a4a9944c86c46e480",
+        "text": "| H2b | Finite theorem | Global failures partition into NGD and local-red/global-red cases. | Lean H2b_one_minus_gpr_eq_ngd_add_lrgr and E18_global_failure_decomposition. Python `failure_partition_holds`. |",
+        "fields": {
+          "ID": "H2b",
+          "Status": "Finite theorem",
+          "Statement": "Global failures partition into NGD and local-red/global-red cases.",
+          "Evidence and limit": "Lean H2b_one_minus_gpr_eq_ngd_add_lrgr and E18_global_failure_decomposition. Python `failure_partition_holds`."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L96-L96"
+      },
+      "source_declarations": [
+        {
+          "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr",
+          "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr : ∀\n  (samples : List PaperAE004.EvalTriple),\n  samples.length - PaperAE004.globalPassCount samples =\n    PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.lrgrCount samples",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "canonical_nodes": [
+        "DER-162"
+      ],
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION"
+    },
+    {
+      "id": "LGGR-PI-H2c",
+      "source_record": {
+        "kind": "CLAIM_LEDGER_ROW",
+        "source_id": "H2c",
+        "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "start_line": 97,
+        "end_line": 97,
+        "sha256": "6f3866eab4b0d6f3b90f8d6c180b5ba9fe1e3d4bab05290a0295a48ece35ddf6",
+        "text": "| H2c | Finite model consequence | If every local product equals one, local-red/global-red and PGD cannot occur, so NGD = EGD = one minus GPR. | Direct specialization of H2b; Python test_vacuous_local_accepts_collapse_defect_counts. This is not an adequacy certificate. |",
+        "fields": {
+          "ID": "H2c",
+          "Status": "Finite model consequence",
+          "Statement": "If every local product equals one, local-red/global-red and PGD cannot occur, so NGD = EGD = one minus GPR.",
+          "Evidence and limit": "Direct specialization of H2b; Python test_vacuous_local_accepts_collapse_defect_counts. This is not an adequacy certificate."
+        },
+        "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L97-L97"
+      },
+      "source_declarations": [],
+      "canonical_nodes": [
+        "DER-162"
+      ],
+      "status": "RECOVERED_LOCAL_PENDING_REMOTE_INTEGRATION"
+    }
+  ],
+  "raw_sources": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+      "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+      "sha256": "a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4"
+    }
+  ],
+  "source_compile_order": [
+    "01_local_green_counterexample",
+    "02_delta_partition",
+    "07_dashboard_insufficiency",
+    "09_defect_class_normal_forms",
+    "10_egd_zero_gate",
+    "11_egd_decomposition",
+    "12_signed_defect_balance",
+    "13_two_rate_dashboard_insufficiency",
+    "14_defect_moment_reconstruction",
+    "15_ngd_exposure_decomposition",
+    "primitive_difference",
+    "08_primitive_difference_bridge",
+    "16_diagnostic_quotient_sufficiency",
+    "17_defect_packet_non_sufficiency",
+    "22_detector_adequacy"
+  ],
+  "audited_theorems": [
+    "count_transport",
+    "ngd_transport",
+    "lrgr_transport",
+    "failure_transport",
+    "recover_H2a",
+    "failure_partition",
+    "recover_H2b",
+    "absent_red_counts",
+    "egd_transport",
+    "pgd_transport",
+    "egd_partition",
+    "recover_H2c",
+    "delta_transport",
+    "recover_H1_aligned",
+    "recover_H1_copied",
+    "recover_H1_constants",
+    "copied_needs_passing_peer"
+  ],
+  "axiom_policy": [
+    "propext",
+    "Quot.sound"
+  ],
+  "original_complement_proof": "PaperAE004.sample_count_eq_global_pass_add_global_failure",
+  "scope": "Exact finite source statements; full structural guard retained, no adequacy certificate. H1 warning behavior reuses the existing P3 Rust implementation.",
+  "new_derivation_nodes": 0,
+  "retirement_eligible": false,
+  "input_pins": [
+    [
+      "dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean",
+      "dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"
+    ],
+    [
+      "dag/derivations/09_information/lggr_detector_recovery/Oracle.lean",
+      "4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"
+    ],
+    [
+      "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    ],
+    [
+      "lean-toolchain",
+      "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    ],
+    [
+      "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
+      "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"
+    ],
+    [
+      "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
+      "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"
+    ]
+  ],
+  "test_sha256_lf": "627a0000286ddd0dc5042c29e68bf4d27c67c75a3c83eef23487a64936229b1a",
+  "checks": {
+    "status": "PASS_LOCAL_STANDARD_RECEIPT_PENDING",
+    "rows": 4681,
+    "row_sha256": "fbaaa70f0e41969ba3606069119380f57feecbe8a3243cb3497199515647b054",
+    "all_green_samples": 31,
+    "strict_gap_samples": 3900,
+    "aligned_samples": 341,
+    "rejected_controls": 6,
+    "audited_theorems": 17,
+    "axiom_free": 12,
+    "propext_and_quot_sound": 5,
+    "execution": "dag/derivations/09_information/lggr_detector_recovery/execution/first-replay.txt",
+    "execution_sha256": "885065ba04682781ea4db5545d5e650c087e9aae5a61248cf4275b5944f46c63"
+  }
+}
