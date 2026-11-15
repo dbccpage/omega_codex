@@ -1,0 +1,25 @@
+'LggrDetectorRecovery.recover_H2a' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.recover_H2b' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.recover_H2c' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem LggrDetectorRecovery.recover_H2a : ∀ {samples : List EvalTriple} {claims : DetectorStructuralClaims},
+  DetectorStructuralGuard samples claims → classCount isNGDTriple samples < globalFailureCount samples :=
+fun {samples} {claims} guard =>
+  id
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => _a < classCount isGlobalFailureTriple samples)
+          (count_transport samples isNGDTriple WitnessedDifference.EvaluatorGluingDefect.ngd ngd_transport)))
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                  (List.map toOmega samples) <
+                _a)
+            (count_transport samples isGlobalFailureTriple WitnessedDifference.EvaluatorGluingDefect.gfail
+              failure_transport)))
+        ((WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr (List.map toOmega samples)).mpr
+          (Exists.casesOn guard.lrgrWitness fun t h =>
+            And.casesOn h fun member positive =>
+              Exists.intro (toOmega t)
+                ⟨List.mem_map.mpr (Exists.intro t ⟨member, rfl⟩), Eq.trans (Eq.symm (lrgr_transport t)) positive⟩))))

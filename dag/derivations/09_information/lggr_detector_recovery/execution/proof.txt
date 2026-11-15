@@ -1,0 +1,39 @@
+theorem LggrDetectorRecovery.recover_H2a : ∀ {samples : List EvalTriple} {claims : DetectorStructuralClaims},
+  DetectorStructuralGuard samples claims → classCount isNGDTriple samples < globalFailureCount samples :=
+fun {samples} {claims} guard =>
+  id
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => _a < classCount isGlobalFailureTriple samples)
+          (count_transport samples isNGDTriple WitnessedDifference.EvaluatorGluingDefect.ngd ngd_transport)))
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                  (List.map toOmega samples) <
+                _a)
+            (count_transport samples isGlobalFailureTriple WitnessedDifference.EvaluatorGluingDefect.gfail
+              failure_transport)))
+        ((WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr (List.map toOmega samples)).mpr
+          (Exists.casesOn guard.lrgrWitness fun t h =>
+            And.casesOn h fun member positive =>
+              Exists.intro (toOmega t)
+                ⟨List.mem_map.mpr (Exists.intro t ⟨member, rfl⟩), Eq.trans (Eq.symm (lrgr_transport t)) positive⟩))))
+'LggrDetectorRecovery.count_transport' does not depend on any axioms
+'LggrDetectorRecovery.ngd_transport' does not depend on any axioms
+'LggrDetectorRecovery.lrgr_transport' does not depend on any axioms
+'LggrDetectorRecovery.failure_transport' does not depend on any axioms
+'LggrDetectorRecovery.recover_H2a' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.failure_partition' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.recover_H2b' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.absent_red_counts' does not depend on any axioms
+'LggrDetectorRecovery.egd_transport' does not depend on any axioms
+'LggrDetectorRecovery.pgd_transport' does not depend on any axioms
+'LggrDetectorRecovery.egd_partition' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.recover_H2c' depends on axioms: [propext, Quot.sound]
+'LggrDetectorRecovery.delta_transport' does not depend on any axioms
+'LggrDetectorRecovery.recover_H1_aligned' does not depend on any axioms
+'LggrDetectorRecovery.recover_H1_copied' does not depend on any axioms
+'LggrDetectorRecovery.recover_H1_constants' does not depend on any axioms
+'LggrDetectorRecovery.copied_needs_passing_peer' does not depend on any axioms

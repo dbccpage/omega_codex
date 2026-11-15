@@ -40,12 +40,12 @@ lean_theorems:
   - "six_negative_hops_do_not_exchange"
   - "local_section_compatibility_necessary"
   - "three_window_frustrated_parity_obstruction"
-rust_oracle: "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs"
+rust_oracle: "code/rust/src/spine/information/local_observation.rs"
 test_tiers:
-  unit: "code/rust/tests/port/wdp/chapters.rs"
-  integration: "code/rust/tests/port/wdp.rs"
-  e2e: "code/rust/tests/port/wdp.rs"
-  mutation: "code/rust/tests/port/wdp/mutations.rs"
+  unit: "code/rust/tests/spine/information.rs"
+  integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+  e2e: "code/rust/tests/spine/information.rs"
+  mutation: "code/rust/tests/spine/information.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -54,23 +54,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-52` (`WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION`) within stage `06_wdp`.
+This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, finite Rust verification, and falsification boundaries for node `DER-52` (`WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.choice-free Lean-core port of local observation completion and multi-window overlap compatibility: establishes constructive section-backed and quotient-level decoding criteria for observation maps obs : E -> R modulo a repair equivalence equiv (decoder_iff, quotient_decoder_iff), concrete 3-bit XOR repair-class recovery vs. blind-observer collision (concrete_binary_decoder, blind_observer_collision), cleared-denominator integer locality, conditioning, and two-state common-report separation bounds (abs_le_iff, abs_triangle, local_readout_bound, conditioning_bound, common_report_error), discrete triangle circulation and exchange-sign identities (triangle_circulation_invariant, corrected_triangle_gradient, actual_exchange_product, six_negative_hops_do_not_exchange), and pairwise overlap agreement for global sections paired with an explicit 3-window parity cycle that is locally satisfiable and pairwise compatible on every shared vertex yet admits no global section (local_section_compatibility_necessary, three_window_frustrated_parity_obstruction).
+In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.choice-free Lean-core port of local observation completion and multi-window overlap compatibility: establishes constructive section-backed and quotient-level decoding criteria for observation maps obs : E -> R modulo a repair equivalence equiv (decoder_iff, quotient_decoder_iff), concrete 3-bit XOR repair-class recovery vs. blind-observer collision (concrete_binary_decoder, blind_observer_collision), cleared-denominator integer locality, conditioning, and two-state common-report separation bounds (abs_le_iff, abs_triangle, local_readout_bound, conditioning_bound, common_report_error), discrete triangle circulation and exchange-sign identities (triangle_circulation_invariant, corrected_triangle_gradient, actual_exchange_product, six_negative_hops_do_not_exchange), and the necessary agreement of any two restrictions of a supplied global section on their overlap (local_section_compatibility_necessary). The Boolean triangle theorem states that each window is satisfiable and the three constraints have no common assignment (three_window_frustrated_parity_obstruction). The Rust three_window_frustration fixture also checks joint satisfiability for each pair of windows. The all-length cycle, arc-cover, and noncontextual-fraction claims in L035-B11 are separate from this finite triangle result.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.LocalCompatibility`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.LocalCompatibility` (`lean4/WitnessedDifference/LocalCompatibility.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch11_intersubjective_descent.py`.
+Separately record the restriction lemma, the Boolean triangle theorem and the Rust pair checks. The restriction lemma takes sections obtained from one global assignment. The triangle theorem takes the three explicit Boolean predicates.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `WitnessedDifference.LocalCompatibility` (`15` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch11_intersubjective_descent.py` within the declared finite discrete model.
-- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
+The overlap concerns the single three-window Boolean example shared with [L035-B11](../../../atlas/archive/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#foc-035-claim-ledger). DER-52 covers this example. The all-length section criterion, arc-cover conclusions and noncontextual fraction in the archived row lie outside this result.
 
 ---
 
@@ -106,30 +103,26 @@ All declarations in `WitnessedDifference.LocalCompatibility` are compiled under 
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch11_intersubjective_descent.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+The [local observation mirror](../../../code/rust/src/spine/information/local_observation.rs) evaluates the three Boolean predicates.
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
+The triangle fixture enumerates all eight assignments to three Boolean vertices. It checks each individual window, each pair and the full triple.
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
-Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+The triangle uses Boolean equality and inequality. The remaining module also tests integer readout bounds and circulation.
 
 ---
 
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.LocalCompatibility` for which the target invariant fails in `code/python/src/wdp/chapters/ch11_intersubjective_descent.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_local_compatibility_verification.json`.
+A Boolean assignment satisfying the two equalities and the closing inequality would refute the triangle obstruction.
 
 ### 4.2 Concrete Negative Controls & Countermodels
-Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+Removing any one window gives a satisfiable pair in the Rust fixture. Requiring all three leaves no satisfying assignment.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_canonical_chapters_06_to_11_unit.py`
-- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
-- **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
+[The spine information target](../../../code/rust/tests/spine/information.rs) runs `three_window_frustration`. [The earlier-layers suite](../../../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs) also checks the three-window case in `test_constructive_decoder_bounds_circulation_and_frustrated_cycle`.
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-11`, `DER-15`, `DER-43`, `DER-51`

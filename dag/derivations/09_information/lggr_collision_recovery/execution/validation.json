@@ -1,0 +1,68 @@
+{
+  "schema": "omega.lggr_collision_validation/1",
+  "base": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+  "proof_test_commit": "4be6a1d1b7c34833af603a294f6d809921205411",
+  "checks": [
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/workspace.txt",
+      "sha256": "579d0568c8a082d7dd862fdb10de34df8c3d46b5ff48554f4fbf5cf0e2b7d105",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/fisher.txt",
+      "sha256": "744399102529ba293c5473a0038e24a14d57045731a0e2815972016db6c554d6",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/gated.txt",
+      "sha256": "e17fb337256b5abfc629e5b43a7256d11272debf988d7629dfda7fd2da0ed5b5",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/audit.txt",
+      "sha256": "860fbc1f0cea29517935ce91c6e2edc1de2a8d0b1d9ea312592a9f2b579ff5db",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/catalog.txt",
+      "sha256": "b298ecf5397653e1b81239fb86f8811ceccf7c7d7ebbae771708b31c39e82c13",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/dag.txt",
+      "sha256": "bc390e44b74d0bffe3ac672eb205d59d2572e99cd4c28762327f9e47b3e28265",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/atlas.txt",
+      "sha256": "7e85e1c9a007783144733596259c62722ffbca782bb86301bb90d62ff00820e3",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/execution/regressions.txt",
+      "sha256": "c1d08282df98fc4f1bcf9283ad4a659d8850e8f9e272645c9a1ce6656da00f40",
+      "result": "PASS"
+    }
+  ],
+  "regressions": [
+    23,
+    13,
+    6
+  ],
+  "review": {
+    "same_node_ids": true,
+    "same_edges": true,
+    "changed_nodes": [
+      "DER-153"
+    ],
+    "node_changes": "Only artifact references; statements, admissions and dependency edges unchanged.",
+    "source_custody_entries": 6,
+    "raw_source_bytes_match": true,
+    "independent_from_pr_202": true
+  },
+  "limits": [
+    "No full workspace test run; required workspace build and path-scoped Fisher compilation passed.",
+    "No whole-module or repository retirement: only four named core records are recovered.",
+    "C02 remains a separate prototype; none of its probe files are part of this PR."
+  ]
+}

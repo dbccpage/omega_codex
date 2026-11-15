@@ -1,0 +1,56 @@
+{
+  "scope": "Required path-scoped builds and focused execution, not a full workspace test run. Full Lake and product gates not triggered.",
+  "checks": [
+    {
+      "name": "workspace",
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+      "status": "PASS",
+      "log": "dag/derivations/09_information/lggr_detector_recovery/execution/workspace.txt",
+      "sha256": "edc6c3fcc0b60d2cc7b67f3b85fc3bd91716d380ec381e33ed27528bfc779a70"
+    },
+    {
+      "name": "fisher",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+      "status": "PASS",
+      "log": "dag/derivations/09_information/lggr_detector_recovery/execution/fisher.txt",
+      "sha256": "e58b161b58d02973ee001a151b2b87b098a531e63a67b744d5e5cabc3ac6e8dd"
+    },
+    {
+      "name": "warnings",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_epk detector_warns_from_actual_cut_and_preserves_flag_order -- --nocapture",
+      "status": "PASS",
+      "log": "dag/derivations/09_information/lggr_detector_recovery/execution/warnings.txt",
+      "sha256": "2b1297d30e9b496f6cb672b1d964976643aef1c86208921e2fa13d5c7da4edd3"
+    },
+    {
+      "name": "regressions",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g07 -p checks_g09 --test test_derivation_dag --test test_test_gap_catalog --test test_tripartite_correspondence_audit",
+      "status": "PASS",
+      "log": "dag/derivations/09_information/lggr_detector_recovery/execution/regressions.txt",
+      "sha256": "0590af9132e2b8d4ed14d0a8fd6756811542ef82ad0163b6c99da9bdf8a4e46c"
+    },
+    {
+      "name": "dag",
+      "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+      "status": "PASS",
+      "log": "dag/derivations/09_information/lggr_detector_recovery/execution/dag.txt",
+      "sha256": "36eb56d0d1e52d10029233eaf2e61a3518cd80228b9af58f4e12d6027af7e089"
+    },
+    {
+      "name": "atlas",
+      "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+      "status": "PASS",
+      "log": "dag/derivations/09_information/lggr_detector_recovery/execution/atlas.txt",
+      "sha256": "7e85e1c9a007783144733596259c62722ffbca782bb86301bb90d62ff00820e3"
+    }
+  ],
+  "regression_tests": 42,
+  "dag_changes": {
+    "new_nodes": 0,
+    "new_edges": 0,
+    "modified_nodes": [
+      "DER-162"
+    ]
+  },
+  "draft_history": "Initial draft compiled with Classical.choice in the all-green specialization; a constructive reduction repair removed it. One intervening draft failed on 0+n reduction; its diagnostic is preserved. Final source and both full executions passed."
+}

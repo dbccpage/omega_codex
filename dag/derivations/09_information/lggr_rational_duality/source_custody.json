@@ -1,0 +1,22 @@
+{
+  "source_repo": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "files": [
+    {
+      "source": "code/rust/src/linear.rs",
+      "destination": "dag/derivations/09_information/lggr_rational_duality/source/rust/linear.rs",
+      "sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2"
+    },
+    {
+      "source": "code/rust/src/lib.rs",
+      "destination": "dag/derivations/09_information/lggr_rational_duality/source/rust/lib.rs",
+      "sha256": "2a23ebc465ac45584bbdf1aebe9ee8dc7cc5365547f13dee77f2dd371ed9b55a"
+    }
+  ],
+  "scope": "The C14 certificate checker and its exact rational support; other functions in the preserved files are not promoted by this recovery.",
+  "license": {
+    "source": "LICENSE",
+    "reused_destination": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+    "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b"
+  }
+}
