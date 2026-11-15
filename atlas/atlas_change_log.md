@@ -510,3 +510,7 @@ Registered DER-9130 as a finite Rust-verified fixture with 15 reused Lean proofs
 ### 2026-11-14 — LGGR I P3 reference engine
 
 Added DER-9131 with the complete declared API inventory, typed Rust port, unchanged Lean reuse and source-bound differential checks. Documented pending stack dependencies and preserved every published source file.
+
+### 2026-11-15 — DER-9133 minimum and polynomial calculus
+
+[DER-9133](atlas_claim_ledger.md#der-9133) reconciles PR #167 with the current F2 imports. Its four scoped Lean theorems and exact Rust comparison preserve the minimum and polynomial claims. [Derivation](../dag/derivations/09_information/f2_minimum_polynomial/README.md)

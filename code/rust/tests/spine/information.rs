@@ -105,3 +105,5 @@ mod lggr_carrier_kernel;
 
 #[path = "../../src/spine/information/lggr_global_failure.rs"]
 mod lggr_global_failure;
+
+#[path = "../../src/spine/information/ordered_field_calculus.rs"]
