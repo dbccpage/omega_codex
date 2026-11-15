@@ -1,0 +1,345 @@
+{
+  "schema": "omega_codex.lggr_p2_producer_inventory/1",
+  "status": "RUST_REPRODUCED_SCOPED_CHECKS_PASSED",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_base_commit": "e46b5b3b372a6ece4ced05965ebcce66faf7a102",
+  "source_claim": "LGGR-PI-P2",
+  "source_claim_status": "Computed fixture",
+  "publication": {
+    "producer": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/generate_figures.py",
+    "sha256": "4f2592e670e885397d80a8917e8563d549f845b47138ac974153a3e59bd2ed2b",
+    "panels": [
+      {
+        "id": "a",
+        "description": "Five signed-defect level sets, 100 points each; illustrative zone thresholds 0.7/0.4.",
+        "identity": "GPR-LPR=mean defect; DER-9106/E2."
+      },
+      {
+        "id": "b",
+        "description": "200 activation points on [0,1], c_base=.5 gamma_c=.5 d_base=0 kappa=.85 gamma_d=1.6, first grid argmax.",
+        "identity": "S=C(1-D); existing activation port reused. Continuous optimum remains separate."
+      },
+      {
+        "id": "c",
+        "description": "Three synthetic NGD/PGD/ZDR triples: [0,0,1],[.4,0,.6],[.15,.25,.6].",
+        "identity": "Partition and signed/absolute moments; DER-9105/E1 and DER-9107/E3."
+      },
+      {
+        "id": "d",
+        "description": "K=1..10; .95^K, 1-.95^K, and synthetic voting curve 1-.96^(0.6*K).",
+        "identity": "First pair sums to one. Voting curve is an imposed synthetic model, not the F5 decision helper or a superiority theorem."
+      }
+    ],
+    "published_files": [
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+        "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
+        "bytes": 55477,
+        "matches": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+        "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a",
+        "bytes": 647458,
+        "matches": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+        "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
+        "bytes": 55477,
+        "matches": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+        "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a",
+        "bytes": 647458,
+        "matches": true
+      }
+    ],
+    "source_aliases_byte_identical": true
+  },
+  "notebooks": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "sha256": "499af69cc96c68d24c22568598a9bdf5944573dce0edcceda2e2eee5b50d27c8",
+      "code_cells": [
+        {
+          "index": 2,
+          "sha256_lf": "f7b7e101c58d374d8bd04a19902020ddd7c0b1b27ce7f235a46cf1d863dcc254",
+          "plots": true,
+          "tables": true
+        },
+        {
+          "index": 4,
+          "sha256_lf": "3cdf15fbb9304a310cfb2b58ca9b76a391cbe28e110b35a1cf2bc7675f464aae",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 6,
+          "sha256_lf": "2d9e45663b87c81f55db86656991f3de85d1aae42d2dfca54394d560ed33f28d",
+          "plots": false,
+          "tables": true
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "sha256": "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "91ebfe9bd91cb55c2327811beeeccb0142b058eb3f308af14cf73494a29d4e16",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 2,
+          "sha256_lf": "09ce642db32b6512ce44c8c1a8ea6ca94db0f5f1d6347c98b34d7b1466809908",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 6,
+          "sha256_lf": "ec59b410c7cdfe9d4a9c1d4b4eb3ebdc0f578127989cff2b60503554feac899e",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 8,
+          "sha256_lf": "90405f758c2fec1c397f7d3c4295d2833959c18fa8a96dfd74873e38e6b78fff",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 9,
+          "sha256_lf": "4b5e4210289fe9dcfb4672c81ee461091975ac5be51ebc964216d086ede8bd60",
+          "plots": true,
+          "tables": false
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "sha256": "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "91ebfe9bd91cb55c2327811beeeccb0142b058eb3f308af14cf73494a29d4e16",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 2,
+          "sha256_lf": "09ce642db32b6512ce44c8c1a8ea6ca94db0f5f1d6347c98b34d7b1466809908",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 5,
+          "sha256_lf": "ba6007c5fc7abd1a8d255523fb24264c30545883c617b42a1729cbc6b30af9ca",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 6,
+          "sha256_lf": "d703f1043da63bf1256adf06a19ef1f2c38060d12e480ccaa71ee906daf62252",
+          "plots": true,
+          "tables": false
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "sha256": "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "91ebfe9bd91cb55c2327811beeeccb0142b058eb3f308af14cf73494a29d4e16",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 2,
+          "sha256_lf": "09ce642db32b6512ce44c8c1a8ea6ca94db0f5f1d6347c98b34d7b1466809908",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 6,
+          "sha256_lf": "f28460154272cf876dbcad8735e010900756cdd5fdccd357ddd3fbaa056f0fe2",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 8,
+          "sha256_lf": "f8720ed00461a930da6a2efabe6f132e4b49d58fbc66dc22d87f10c259c3ec57",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 9,
+          "sha256_lf": "c85c1fe199efe59fd67346d3c7a17d30cee49b40fbfa650f263beff988d88e9e",
+          "plots": true,
+          "tables": false
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "sha256": "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "91ebfe9bd91cb55c2327811beeeccb0142b058eb3f308af14cf73494a29d4e16",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 2,
+          "sha256_lf": "09ce642db32b6512ce44c8c1a8ea6ca94db0f5f1d6347c98b34d7b1466809908",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 5,
+          "sha256_lf": "8f672519fb4afc2c6d25edc51d28f9387b75c99b10aa4b8c7cb51de618de4369",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 6,
+          "sha256_lf": "cd100ec6fccf9252cf2a4e24cb1b66f38e1d3d974b586214b8d3c72da476a6d9",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 7,
+          "sha256_lf": "b880ad420efd1e1e0c8eaa943bd485d43f3d8450a094511a1d5c28f13ac7fb1d",
+          "plots": true,
+          "tables": false
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "sha256": "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "91ebfe9bd91cb55c2327811beeeccb0142b058eb3f308af14cf73494a29d4e16",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 2,
+          "sha256_lf": "09ce642db32b6512ce44c8c1a8ea6ca94db0f5f1d6347c98b34d7b1466809908",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 4,
+          "sha256_lf": "9f13e1de24ad2fb3c9957699c6d5f95b3c046b915e41061e6e7654e554a110f8",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 6,
+          "sha256_lf": "b12ad1829fb698fe7320e27f3689a21bbe517ead56e9e13eb65eb8581dad2cfd",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 8,
+          "sha256_lf": "a5225168813a7ea28cdd436878851cd05560e061b7e332c9ac2af2f44559d3f4",
+          "plots": true,
+          "tables": false
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "sha256": "d7104af6c55bae4eaee3158a308d90392dfda35ca2045e9345daf9834ecd5a02",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "8e4cb7222cdc93ba8a6b340198f41f6afdd5b78b4b84a84414579a06fc68d535",
+          "plots": false,
+          "tables": false
+        },
+        {
+          "index": 3,
+          "sha256_lf": "3719cd54c1a859ab1121418a9b91a2c75b3ce924324be22755a039538c376fde",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 5,
+          "sha256_lf": "6af4a94f0ed82171fec6219d294118bcb02444468186d701b31d2a16691c131a",
+          "plots": true,
+          "tables": true
+        },
+        {
+          "index": 7,
+          "sha256_lf": "91734f2b55a635a37db297a475a8228104d91bbc42ccf917d94624d7f83d9313",
+          "plots": false,
+          "tables": true
+        }
+      ]
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "sha256": "7ab01a155b15552c6ee2d955452efe39c8db671de43ac9d5345e608054cc3bf8",
+      "code_cells": [
+        {
+          "index": 1,
+          "sha256_lf": "91ebfe9bd91cb55c2327811beeeccb0142b058eb3f308af14cf73494a29d4e16",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 2,
+          "sha256_lf": "09ce642db32b6512ce44c8c1a8ea6ca94db0f5f1d6347c98b34d7b1466809908",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 5,
+          "sha256_lf": "7d43e5bd7c0f28555264c46db8a7ffdee391604accb680f02ab986f473000cf6",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 7,
+          "sha256_lf": "d1cc67b7c7176669663f425512ee417c0809d7bb7c7be8f42adbf89a0ee4c828",
+          "plots": true,
+          "tables": true
+        },
+        {
+          "index": 9,
+          "sha256_lf": "d99397db0deda5fa2f63b729e910acce779985b5f9144fb3195b969fc0866233",
+          "plots": false,
+          "tables": true
+        },
+        {
+          "index": 11,
+          "sha256_lf": "d8c12f814cb69d12af3a76711d6092190e26dc9d775e0914257d4d8411a863e0",
+          "plots": false,
+          "tables": true
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "publication_panels": 4,
+    "notebooks": 8,
+    "code_cells": 37
+  },
+  "preservation": "Original publication PNG/PDF and all notebooks remain unchanged. New Rust reproductions must retain numerical data, labels, parameters, source identity and rendering provenance. New render bytes are not presumed identical to Matplotlib originals.",
+  "complete_p2_import": false,
+  "lggr_deletion_eligible": false
+}

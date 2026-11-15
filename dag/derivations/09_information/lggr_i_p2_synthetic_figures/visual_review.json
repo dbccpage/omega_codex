@@ -1,0 +1,87 @@
+{
+  "schema": "omega_codex.lggr_p2_visual_review/1",
+  "method": "Installed headless Chrome at the SVG native dimensions; all nine screenshots inspected by the implementation author.",
+  "figures": [
+    {
+      "figure": "publication.svg",
+      "svg_sha256": "f58b97b64977c5d2aa62390c9443ede0ac6ccd21189817b380ee43f29da24134",
+      "screenshot": "visual_review/publication.png",
+      "screenshot_sha256": "c3d303cda85887d278a27749fc1a019827350a50b0d054600bba3dc8fbcede65",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_00.svg",
+      "svg_sha256": "5329f68acd0e02bbaa3879ae6debbcb7e1c382acf5c5d48d5fcae98442e95043",
+      "screenshot": "visual_review/notebook_00.png",
+      "screenshot_sha256": "9f9c4c76e19cea4505834ad15a40f72f614d43c5b7f645d33c2ee2c236b037cd",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_01.svg",
+      "svg_sha256": "09f1504d76393792a07df594392f9408f814611e231366ce7e8a44984656d133",
+      "screenshot": "visual_review/notebook_01.png",
+      "screenshot_sha256": "699a9f0aadff7944703b5f26be9c848dacf5b1418d0e493ed6b2193f56d8e499",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_02.svg",
+      "svg_sha256": "9ab6a9e0561290f07a4f9f2f39db175a287c563f2bd3d2d84f5f3e8caae1495e",
+      "screenshot": "visual_review/notebook_02.png",
+      "screenshot_sha256": "01b0276a26c3031b09861c8119935c79c134cebd66c4b874b5a337d9ea210011",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_03.svg",
+      "svg_sha256": "c79f8a6b072dc27074714f6858618d533ae6c46b89b98aa3713ee8508a301540",
+      "screenshot": "visual_review/notebook_03.png",
+      "screenshot_sha256": "cef8329891f117e62a635b9e92c14396c0d9cb055cef711cfacbf3b5df78cb58",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_04.svg",
+      "svg_sha256": "2b1398061f5589e15b959ea86cf96d36b239fedf1cba7c0e023c428206323626",
+      "screenshot": "visual_review/notebook_04.png",
+      "screenshot_sha256": "263972f210d966cffee86609e2463ed8e0d830433203c999006a76767d4a5de7",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_05.svg",
+      "svg_sha256": "cdbe1e872bd4839053b512ff3a979a2ff50400619d5e1135dcb1a982d31643b2",
+      "screenshot": "visual_review/notebook_05.png",
+      "screenshot_sha256": "891b1220268187381ae39f08d09ddc937ef45ff573b223072acdeba13baedfd9",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_06.svg",
+      "svg_sha256": "7e4ee57381c3d6df80c9908be03e6385fa32fe2ab74bf843cc24e15b80517b27",
+      "screenshot": "visual_review/notebook_06.png",
+      "screenshot_sha256": "1455e289dc8988a34ac60d16d70fd95b6c88aa7265a5d043e9b13c4c0f823caf",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    },
+    {
+      "figure": "notebook_07.svg",
+      "svg_sha256": "22259f379793ad1b9432977b8fd15990339a7f6ed6e51922c535fbfb881e3fe2",
+      "screenshot": "visual_review/notebook_07.png",
+      "screenshot_sha256": "30e23b61bace161280868790a524afa2576de9e15d83c506445a99cf80083e66",
+      "served_bytes_verified": true,
+      "visually_inspected": true
+    }
+  ],
+  "repairs": [
+    "Added individually colored legends and proper category ticks.",
+    "Replaced text arrowheads with directed geometry; improved node text contrast.",
+    "Initial preview server retained the first bundle; a new server was started and every served SVG was hash-checked against final export bytes before capture."
+  ],
+  "limitations": [
+    "New Rust layout is not byte- or pixel-identical to Matplotlib. Original renderings remain archived."
+  ],
+  "independent_review": false
+}

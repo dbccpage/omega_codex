@@ -1,0 +1,97 @@
+{
+  "schema": "omega_codex.lggr_p2_proof_reuse/1",
+  "source": "Existing Omega modules and their unchanged proofs",
+  "reused": [
+    {
+      "module": "WitnessedDifference.LggrIFiveTrace",
+      "file": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "theorem": "WitnessedDifference.LggrIFiveTrace.B2_exact_rates",
+      "sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0"
+    },
+    {
+      "module": "WitnessedDifference.LggrIKernelComposition",
+      "file": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "theorem": "WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition",
+      "sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
+    },
+    {
+      "module": "WitnessedDifference.LggrIEvaluatorResidual",
+      "file": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "theorem": "WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier",
+      "sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3"
+    },
+    {
+      "module": "WitnessedDifference.LggrIFullResidual",
+      "file": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "theorem": "WitnessedDifference.LggrIFullResidual.pointwise_four_term",
+      "sha256": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820"
+    },
+    {
+      "module": "WitnessedDifference.LggrICancellation",
+      "file": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "theorem": "WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero",
+      "sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b"
+    },
+    {
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "file": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "theorem": "WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition",
+      "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+    },
+    {
+      "module": "WitnessedDifference.LggrIMetricDefinitions",
+      "file": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "theorem": "WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions",
+      "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+    },
+    {
+      "module": "WitnessedDifference.LggrICountGap",
+      "file": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "theorem": "WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum",
+      "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5"
+    },
+    {
+      "module": "WitnessedDifference.LggrILocalDashboard",
+      "file": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "theorem": "WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global",
+      "sha256": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92"
+    },
+    {
+      "module": "WitnessedDifference.EvaluatorGluingDefect",
+      "file": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "theorem": "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel",
+      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    },
+    {
+      "module": "WitnessedDifference.EvaluatorGluingDefect",
+      "file": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "theorem": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd",
+      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    },
+    {
+      "module": "WitnessedDifference.EvaluatorGluingDefect",
+      "file": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "theorem": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
+      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    },
+    {
+      "module": "WitnessedDifference.ProductOfExperts",
+      "file": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "theorem": "WitnessedDifference.ProductOfExperts.normalized_total",
+      "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    },
+    {
+      "module": "WitnessedDifference.ProductOfExperts",
+      "file": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "theorem": "WitnessedDifference.ProductOfExperts.normalized_hard_veto",
+      "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    },
+    {
+      "module": "WitnessedDifference.ProductOfExperts",
+      "file": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "theorem": "WitnessedDifference.ProductOfExperts.disjoint_support_refused",
+      "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    }
+  ],
+  "scope": "Finite count identities, supplied-carrier composition and normalization. No real exponential identity, continuous optimum, detector adequacy or deployment measurement is concluded."
+}

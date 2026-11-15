@@ -1,0 +1,245 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 6.04s
+     Running tests\test_lggr_synthetic_figures.rs (code\rust\target\debug\deps\test_lggr_synthetic_figures-26d43bc638af6771.exe)
+
+running 7 tests
+test actual_lean_reuse_and_count_comparison ... ℹ [3/21] Replayed WitnessedDifference.LggrIFiveTraceSource
+info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:77:0: 'PaperAE004.local_green_global_red_counterexample' does not depend on any axioms
+info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:78:0: 'PaperAE004.deltaEval_range' does not depend on any axioms
+info: lean4/WitnessedDifference/LggrIFiveTraceSource.lean:79:0: 'PaperAE004.phone_identity_global_minus_local' does not depend on any axioms
+ℹ [14/21] Replayed WitnessedDifference.LggrIKernelComposition
+info: lean4/WitnessedDifference/LggrIKernelComposition.lean:321:0: 'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]
+info: lean4/WitnessedDifference/LggrIKernelComposition.lean:322:0: 'WitnessedDifference.LggrIKernelComposition.Example.example_composition' depends on axioms: [propext, Quot.sound]
+ℹ [15/21] Replayed WitnessedDifference.LggrIEvaluatorResidual
+info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:93:0: 'WitnessedDifference.LggrIEvaluatorResidual.pointwise_residual' depends on axioms: [propext]
+info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:216:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_defect_corrected_independent_kernel' depends on axioms: [propext,
+ Quot.sound]
+info: lean4/WitnessedDifference/LggrIEvaluatorResidual.lean:217:0: 'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]
+Build completed successfully (21 jobs).
+
+WitnessedDifference.LggrIFiveTrace.B2_exact_rates :
+  WitnessedDifference.LggrIFiveTrace.localPassRate = { num := 3, den := 5, den_nz := ⋯, reduced := ⋯ } ∧
+    WitnessedDifference.LggrIFiveTrace.globalPassRate = { num := 1, den := 5, den_nz := ⋯, reduced := ⋯ } ∧
+      WitnessedDifference.LggrIFiveTrace.meanDefect = { num := -2, den := 5, den_nz := ⋯, reduced := ⋯ } ∧
+        WitnessedDifference.LggrIFiveTrace.negativeDefectRate = { num := 2, den := 5, den_nz := ⋯, reduced := ⋯ }
+'WitnessedDifference.LggrIFiveTrace.B2_exact_rates' does not depend on any axioms
+WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) [DecidableEq (Path a c)]
+  (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+  (global : WitnessedDifference.LggrIKernelComposition.Corpus (Path a c))
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b))) (wg : Path a c → A)
+  (wr : (b : Boundary) → Path (toState b) c → A) (wl : (b : Boundary) → Path a (toState b) → A) (eg : Path a c → Bool)
+  (er : (b : Boundary) → Path (toState b) c → Bool) (el : (b : Boundary) → Path a (toState b) → Bool)
+  (g2 :
+    ∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), wg (g1.concat r l) = C.mul (wr b r) (wl b l))
+  (g3 : ∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), eg (g1.concat r l) = (er b r && el b l)) :
+  (WitnessedDifference.PathSum.sum C global.items fun p =>
+      WitnessedDifference.LggrIKernelComposition.evaluated C (eg p) (wg p)) =
+    WitnessedDifference.PathSum.sum C bs.items fun b =>
+      C.mul
+        (WitnessedDifference.PathSum.sum C (rights b).items fun r =>
+          WitnessedDifference.LggrIKernelComposition.evaluated C (er b r) (wr b r))
+        (WitnessedDifference.PathSum.sum C (lefts b).items fun l =>
+          WitnessedDifference.LggrIKernelComposition.evaluated C (el b l) (wl b l))
+'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier {State Boundary : Type}
+  {toState : Boundary → State} {a c : State} {Path : State → State → Type} {A : Type}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (neg : A → A) (cancel : ∀ (w : A), C.add w (neg w) = C.zero)
+  [DecidableEq (Path a c)]
+  (g1 : WitnessedDifference.LggrIKernelComposition.G1_BoundarySliceDecomposition State Boundary toState a c Path)
+  (global : WitnessedDifference.LggrIKernelComposition.Corpus (Path a c))
+  (bs : WitnessedDifference.LggrIKernelComposition.Corpus Boundary)
+  (rights : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path (toState b) c))
+  (lefts : (b : Boundary) → WitnessedDifference.LggrIKernelComposition.Corpus (Path a (toState b))) (wg : Path a c → A)
+  (wr : (b : Boundary) → Path (toState b) c → A) (wl : (b : Boundary) → Path a (toState b) → A) (eg : Path a c → Bool)
+  (er : (b : Boundary) → Path (toState b) c → Bool) (el : (b : Boundary) → Path a (toState b) → Bool)
+  (g2 :
+    ∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), wg (g1.concat r l) = C.mul (wr b r) (wl b l)) :
+  (WitnessedDifference.PathSum.sum C global.items fun p =>
+      WitnessedDifference.LggrIKernelComposition.evaluated C (eg p) (wg p)) =
+    C.add
+      (WitnessedDifference.PathSum.sum C bs.items fun b =>
+        C.mul
+          (WitnessedDifference.PathSum.sum C (rights b).items fun r =>
+            WitnessedDifference.LggrIKernelComposition.evaluated C (er b r) (wr b r))
+          (WitnessedDifference.PathSum.sum C (lefts b).items fun l =>
+            WitnessedDifference.LggrIKernelComposition.evaluated C (el b l) (wl b l)))
+      (WitnessedDifference.PathSum.sum C (WitnessedDifference.LggrIKernelComposition.pairCorpus bs rights lefts).items
+        fun p =>
+        WitnessedDifference.LggrIEvaluatorResidual.weightedResidual C neg (eg (g1.concat p.snd.fst p.snd.snd))
+          (er p.fst p.snd.fst && el p.fst p.snd.snd) (C.mul (wr p.fst p.snd.fst) (wl p.fst p.snd.snd)))
+'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIFullResidual.pointwise_four_term (eg er el : Bool) (wg wr wl : Int) :
+  WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps eg wg =
+    WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps er wr *
+            WitnessedDifference.LggrIKernelComposition.evaluated WitnessedDifference.PathSum.intAmps el wl +
+          WitnessedDifference.LggrIEvaluatorResidual.defect eg er el * (wr * wl) +
+        WitnessedDifference.LggrIEvaluatorResidual.bit (er && el) *
+          WitnessedDifference.LggrIFullResidual.weightDefect wg wr wl +
+      WitnessedDifference.LggrIEvaluatorResidual.defect eg er el *
+        WitnessedDifference.LggrIFullResidual.weightDefect wg wr wl
+'WitnessedDifference.LggrIFullResidual.pointwise_four_term' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero :
+  WitnessedDifference.LggrICancellation.Source.cancellationDeltaNeg +
+        WitnessedDifference.LggrICancellation.Source.cancellationDeltaPos =
+      0 ∧
+    WitnessedDifference.LggrICancellation.Source.cancellationDeltaNeg ≠ 0 ∧
+      WitnessedDifference.LggrICancellation.Source.cancellationDeltaPos ≠ 0
+'WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero' does not depend on any axioms
+WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple samples +
+        WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+          WitnessedDifference.LggrIMetricDefinitions.Source.isPGDTriple samples +
+      WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+        WitnessedDifference.LggrIMetricDefinitions.Source.isZDRTriple samples =
+    samples.length
+'WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions
+  (s : WitnessedDifference.LggrIMetricDefinitions.NonemptySample) :
+  (WitnessedDifference.LggrIMetricDefinitions.rates s).lpr =
+      WitnessedDifference.LggrIMetricDefinitions.countRate
+        (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc s.traces)
+        s.traces.length ∧
+    (WitnessedDifference.LggrIMetricDefinitions.rates s).gpr =
+        WitnessedDifference.LggrIMetricDefinitions.countRate
+          (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass s.traces)
+          s.traces.length ∧
+      (WitnessedDifference.LggrIMetricDefinitions.rates s).meanDelta =
+          ↑(WitnessedDifference.EvaluatorGluingDefect.sumDelta s.traces) / ↑s.traces.length ∧
+        (WitnessedDifference.LggrIMetricDefinitions.rates s).ngdAll =
+            WitnessedDifference.LggrIMetricDefinitions.countRate
+              (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd s.traces)
+              s.traces.length ∧
+          (WitnessedDifference.LggrIMetricDefinitions.rates s).pgdRate =
+              WitnessedDifference.LggrIMetricDefinitions.countRate
+                (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd s.traces)
+                s.traces.length ∧
+            (WitnessedDifference.LggrIMetricDefinitions.rates s).zdrRate =
+                WitnessedDifference.LggrIMetricDefinitions.countRate
+                  (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr s.traces)
+                  s.traces.length ∧
+              (WitnessedDifference.LggrIMetricDefinitions.rates s).egdRate =
+                WitnessedDifference.LggrIMetricDefinitions.countRate
+                  (WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                      s.traces +
+                    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd
+                      s.traces)
+                  s.traces.length
+'WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum
+  (samples : List WitnessedDifference.LggrIMetricDefinitions.Source.EvalTriple) :
+  ↑(WitnessedDifference.LggrICountGap.Source.globalPassCount samples) -
+      ↑(WitnessedDifference.LggrICountGap.Source.localPassCount samples) =
+    WitnessedDifference.LggrICountGap.Source.deltaSum samples
+'WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global :
+  WitnessedDifference.LggrICountGap.Source.localPassCount
+        WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen =
+      WitnessedDifference.LggrICountGap.Source.localPassCount
+        WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+    WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen.length =
+        WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed.length ∧
+      WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+          WitnessedDifference.LggrICountGap.Source.globalPassCount
+            WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+        WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+              WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+              WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+            WitnessedDifference.LggrIMetricDefinitions.Source.classCount
+              WitnessedDifference.LggrIMetricDefinitions.Source.isNGDTriple
+              WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed ∧
+          WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrILocalDashboard.Source.singletonAllGreen ≠
+            WitnessedDifference.LggrICountGap.Source.deltaSum
+              WitnessedDifference.LggrILocalDashboard.Source.singletonLocalGreenGlobalRed
+'WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global' does not depend on any axioms
+WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel :
+  WitnessedDifference.EvaluatorGluingDefect.sampleC.length = WitnessedDifference.EvaluatorGluingDefect.sampleD.length ∧
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+          WitnessedDifference.EvaluatorGluingDefect.sampleC =
+        WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+          WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+            WitnessedDifference.EvaluatorGluingDefect.sampleC =
+          WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+            WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+        WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.EvaluatorGluingDefect.sampleC =
+            WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+          WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+              WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+            WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                  WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+                WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                  WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd
+                    WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+                  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd
+                    WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+                WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr
+                    WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+                  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr
+                    WitnessedDifference.EvaluatorGluingDefect.sampleD
+'WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel' does not depend on any axioms
+WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  WitnessedDifference.EvaluatorGluingDefect.sumDelta l =
+    ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l) -
+      ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l)
+'WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple) :
+  WitnessedDifference.EvaluatorGluingDefect.egd l =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l
+'WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd' depends on axioms: [propext, Quot.sound]
+WitnessedDifference.ProductOfExperts.normalized_total.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (rows : List (List R))
+  (hz : 0 < WitnessedDifference.ProductOfExperts.denominator rows) :
+  WitnessedDifference.ProductOfExperts.total
+      (List.map (fun x => x / WitnessedDifference.ProductOfExperts.denominator rows)
+        (WitnessedDifference.ProductOfExperts.masses rows)) =
+    1
+'WitnessedDifference.ProductOfExperts.normalized_total' depends on axioms: [propext]
+WitnessedDifference.ProductOfExperts.normalized_hard_veto.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (rows : List (List R))
+  (_hz : 0 < WitnessedDifference.ProductOfExperts.denominator rows) (r : List R) (_hr : r ∈ rows) (x : R) (hx : x ∈ r)
+  (hx0 : x = 0) :
+  WitnessedDifference.ProductOfExperts.product r / WitnessedDifference.ProductOfExperts.denominator rows = 0
+'WitnessedDifference.ProductOfExperts.normalized_hard_veto' depends on axioms: [propext]
+WitnessedDifference.ProductOfExperts.disjoint_support_refused :
+  WitnessedDifference.ProductOfExperts.normalize WitnessedDifference.ProductOfExperts.disjoint = none
+'WitnessedDifference.ProductOfExperts.disjoint_support_refused' depends on axioms: [propext, Quot.sound]
+P2,phone,5,3,1,-2,2,0,3,2
+P2,system_a,10,6,2,-4,4,0,6,4
+P2,system_b,10,6,2,-4,5,1,4,6
+P2,cancellation,2,1,1,0,1,1,0,2
+P2,clean,1,1,1,0,0,0,1,0
+P2,lggr,1,1,0,-1,1,0,0,1
+P2,bool_000,1,0,0,0,0,0,1,0
+P2,bool_001,1,0,1,1,0,1,0,1
+P2,bool_010,1,0,0,0,0,0,1,0
+P2,bool_011,1,0,1,1,0,1,0,1
+P2,bool_100,1,0,0,0,0,0,1,0
+P2,bool_101,1,0,1,1,0,1,0,1
+P2,bool_110,1,1,0,-1,1,0,0,1
+P2,bool_111,1,1,1,0,0,0,1,0
+
+Lean: 15 existing proofs checked; 14 exact rows matched; 16 altered/missing/duplicate controls rejected.
+ok
+test all_original_tables_and_model_arrays ... P2 keys=185 numbers=35948 exact_atoms=107 bit_differences=0 max_abs=0e0
+ok
+test each_output_rejects_a_semantic_change ... semantic output controls rejected=185
+ok
+test fixture_invariants_and_negative_boundaries ... ok
+test preserved_sources_and_capture_bytes_match_custody ... ok
+test reference_custody_and_coverage_fail_closed ... ok
+test renderer_covers_all_nine_producers_and_changes_with_data ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.48s
+

@@ -1,0 +1,13 @@
+{
+  "file": "p2-complete-check-third.txt.gz",
+  "compression": "gzip",
+  "compressed_sha256": "218909bebb37360691f5b4530a4a083db0edc5e29b652db7db7aa9e3d5ac9581",
+  "raw_bytes": 2066396,
+  "raw_sha256": "e090429c7947a15e66347edcc082bbc9656a0e2c03423e234eb1bd06e014df53",
+  "reason": "Retained failed exact JSON Value comparison. The exporter writes shortest roundtrip decimals; default serde_json float parsing can differ by one ULP. Repair validates freshly serialized canonical output bytes and hashes, with original reference comparison remaining bit exact. Raw log remains locally untouched.",
+  "first_json_reparse_difference": {
+    "offset_in_debug_value": 4967,
+    "left": "06060606061), Number(-0.07070707070707072), Number(-0.08080808080808081), Number(-0.09090909090909093), Number(-0.10101010101010102), Number(-0.11111111111111112), Number(-0.12121212121212122), Number",
+    "right": "06060606061), Number(-0.07070707070707072), Number(-0.08080808080808081), Number(-0.09090909090909091), Number(-0.10101010101010102), Number(-0.11111111111111112), Number(-0.12121212121212122), Number"
+  }
+}

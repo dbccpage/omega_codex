@@ -1,0 +1,101 @@
+    Finished `dev` profile [unoptimized] target(s) in 0.22s
+     Running `code\rust\target\debug\reproduce_lggr_synthetic_figures.exe --output dag/derivations/09_information/lggr_i_p2_synthetic_figures/rust_reproduction`
+{
+  "array_sha256": "303e5a7bf33f59f86596805b74c9b621d013e9da48aa2f2667c7695988c4605c",
+  "capture_sha256": "1cea863cb3d8696a04033d1237349d63d580e725c012405a9ace3d1692735674",
+  "checked_outputs": 185,
+  "comparison_tolerance": "32 epsilon * max(1, abs(reference)); integer counts and strings exact",
+  "complete_p2_import": false,
+  "exact_atoms": 107,
+  "figures": 9,
+  "float_bit_differences": 0,
+  "implementation_inputs": [
+    {
+      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
+      "sha256": "5a06bef719d42609aa49d9f4641f753378268c55e728861f71578581984db55d"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
+      "sha256": "e96f5dcd96eea75ce56ebb0bb6860d0dfa705e9fdacb0bf9738b044187331777"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/bin/reproduce_lggr_synthetic_figures.rs",
+      "sha256": "0f8443c616882cc54cca7ceb0bb4ac414827b34593917f6c3d84efc3da18f6e6"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0"
+    },
+    {
+      "path": "code/rust/Cargo.lock",
+      "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "max_absolute_difference": 0.0,
+  "numbers": 35948,
+  "outputs": [
+    {
+      "bytes": 1027729,
+      "path": "data.json",
+      "sha256": "c723f76e5aefa238a6b07f05bda950fc5e65480bca93c68405b6053143bbfd35"
+    },
+    {
+      "bytes": 4681,
+      "path": "notebook_00.svg",
+      "sha256": "5329f68acd0e02bbaa3879ae6debbcb7e1c382acf5c5d48d5fcae98442e95043"
+    },
+    {
+      "bytes": 4280,
+      "path": "notebook_01.svg",
+      "sha256": "09f1504d76393792a07df594392f9408f814611e231366ce7e8a44984656d133"
+    },
+    {
+      "bytes": 756954,
+      "path": "notebook_02.svg",
+      "sha256": "9ab6a9e0561290f07a4f9f2f39db175a287c563f2bd3d2d84f5f3e8caae1495e"
+    },
+    {
+      "bytes": 3274,
+      "path": "notebook_03.svg",
+      "sha256": "c79f8a6b072dc27074714f6858618d533ae6c46b89b98aa3713ee8508a301540"
+    },
+    {
+      "bytes": 5519,
+      "path": "notebook_04.svg",
+      "sha256": "2b1398061f5589e15b959ea86cf96d36b239fedf1cba7c0e023c428206323626"
+    },
+    {
+      "bytes": 18370,
+      "path": "notebook_05.svg",
+      "sha256": "cdbe1e872bd4839053b512ff3a979a2ff50400619d5e1135dcb1a982d31643b2"
+    },
+    {
+      "bytes": 3681,
+      "path": "notebook_06.svg",
+      "sha256": "7e4ee57381c3d6df80c9908be03e6385fa32fe2ab74bf843cc24e15b80517b27"
+    },
+    {
+      "bytes": 6797,
+      "path": "notebook_07.svg",
+      "sha256": "22259f379793ad1b9432977b8fd15990339a7f6ed6e51922c535fbfb881e3fe2"
+    },
+    {
+      "bytes": 35612,
+      "path": "publication.svg",
+      "sha256": "f58b97b64977c5d2aa62390c9443ede0ac6ccd21189817b380ee43f29da24134"
+    },
+    {
+      "bytes": 2303,
+      "path": "index.html",
+      "sha256": "818a5ba6cae678582e6db35aafc398281f1522afbe259ff0a5bf1613b518959c"
+    }
+  ],
+  "renderer": "Dependency-free deterministic SVG; new layout and heatmap, original Matplotlib layout preserved separately",
+  "schema": "omega_codex.lggr_p2_rust_reproduction/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f"
+}

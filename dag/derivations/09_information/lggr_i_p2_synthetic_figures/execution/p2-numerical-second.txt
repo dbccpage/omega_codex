@@ -1,0 +1,23 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 3.24s
+     Running tests\test_lggr_synthetic_figures.rs (code\rust\target\debug\deps\test_lggr_synthetic_figures-edf2075307dddd86.exe)
+
+running 4 tests
+test fixture_invariants_and_negative_boundaries ... ok
+
+thread 'all_original_tables_and_model_arrays' (35576) panicked at checks\checks_g09\tests\test_lggr_synthetic_figures.rs:8:84:
+called `Result::unwrap()` on an `Err` value: "missing reference /figures/5/axes/0/images/0/array"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test all_original_tables_and_model_arrays ... FAILED
+test reference_custody_and_coverage_fail_closed ... ok
+semantic output controls rejected=173
+test each_output_rejects_a_semantic_change ... ok
+
+failures:
+
+failures:
+    all_original_tables_and_model_arrays
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.96s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_lggr_synthetic_figures`

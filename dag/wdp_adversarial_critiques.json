@@ -4562,6 +4562,15 @@
       "missing_integration": "The actual Lean oracle independently reconstructs all 7770 cases and rejects 20 corrupted tables. Source Python runtime was not replayed for this slice.",
       "missing_e2e": "All dependency receipts and repository gates must pass before remote verification. LGGR deletion remains disabled; no empirical deployment evaluation is claimed.",
       "missing_mutation": "Ten altered Lean statements/definitions are compiled after a successful control. These test source-bound variants, not every possible numerical fault."
+    },
+    "DER-9130": {
+      "soundness": "Author review only. Exact source-pinned finite fixtures; 15 existing Lean proofs are reused but no theorem covers floating transcendental evaluation or rendering. Original Python results and independently computed Rust values agree on the recorded scope.",
+      "prose_vs_code": "All 37 code cells and all nine figure producers have explicit correspondence. P2 remains a computed-fixture claim; no empirical or continuous-optimum promotion.",
+      "boundaries_assumptions": "Supplied Boolean samples, finite path sets, fixture cut classifications, binary64 platform exp/pow and specified grids. Original renderings remain distinct from the new SVG layout.",
+      "missing_unit": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+      "missing_integration": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+      "missing_e2e": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+      "missing_mutation": "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs."
     }
   },
   "ADV2_WDP_NODES": {
@@ -22662,6 +22671,37 @@
       "missing_mutation_tests": [
         "Extend controls if the numerical API or declared input domain expands."
       ]
+    },
+    "DER-9130": {
+      "id": "DER-9130",
+      "code": "LGGR-I-P2-SYNTHETIC-FIGURES",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "title": "LGGR I P2: synthetic figure and notebook reproduction with preserved originals",
+      "review_provenance": "Implementation author reviewed scope, source correspondence and execution; no independent reviewer asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
+          "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
+          "code/rust/checks/checks_g09/src/bin/reproduce_lggr_synthetic_figures.rs"
+        ],
+        "meta_validation_only": false,
+        "incoming_edge_count": 12,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs."
+      ],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [
+        "Main-branch integration is pending user merge; no LGGR retirement."
+      ],
+      "missing_mutation_tests": []
     }
   }
 }

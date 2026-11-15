@@ -147,3 +147,8 @@ dag/derivations/09_information/der_9129/evidence/*.log -text -whitespace
 
 # P1 assessment raw validation logs.
 dag/derivations/archive_review/lggr_volume_i_p1/*.txt -text -whitespace
+
+# Preserve all source-hash-bound P2 capture, export and proof-reuse bytes.
+dag/derivations/09_information/lggr_i_p2_synthetic_figures/** -text
+dag/derivations/09_information/lggr_i_p2_synthetic_figures/execution/*.txt -whitespace
+dag/derivations/09_information/lggr_i_p2_synthetic_figures/original_capture/** -whitespace

@@ -96,14 +96,14 @@
     }
   ],
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 492 derived results (checked by 10124 constructive Lean 4.33.0 theorems across 375 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 493 derived results (checked by 10124 constructive Lean 4.33.0 theorems across 375 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 585-node derivation DAG is explicitly typed as DERIVED (492), OWED (83), or IMAGINED (10), all 10124 theorems across 375 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 586-node derivation DAG is explicitly typed as DERIVED (493), OWED (83), or IMAGINED (10), all 10124 theorems across 375 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File research/unnamed_structure/Check.ps1 from the repository root."
   },
   "buckets": {
     "DERIVED": {
-      "count": 492,
+      "count": 493,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -40801,6 +40801,49 @@
           "dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean"
         ]
       }
+    },
+    {
+      "id": "DER-9130",
+      "code": "LGGR-I-P2-SYNTHETIC-FIGURES",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "LGGR I P2: synthetic figure and notebook reproduction with preserved originals",
+      "statement": "FINITE_COMPUTATION on the exact LGGR I publication generator and eight shipped notebooks at LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f. The original capture executes all 37 code cells and renders nine figures. Independent Rust reproduces 185 named data/output views, including every figure model, both displayed data frames, the five-trace metrics, the two equal-dashboard counterexamples, boundary/action-weight calculations, guard matrix, cancellation and headless Boolean demonstrations. On the recorded Windows toolchain all 35948 compared numeric values have zero bit differences; the portable finite comparison budget is 32 epsilon times max(1, abs(reference)), with exact integer counts and text. Fifteen existing Lean proofs from ten modules are reused unchanged, their statements and axioms are printed, and fourteen exact count rows agree with Rust. No new Lean theorem is asserted for floating pow/exp or rendering. Eight Rust tests include one altered-output control per named view, sixteen altered/missing/duplicate Lean rows, capture-custody failures and data-sensitive rendering checks for all nine figures. Deterministic Rust SVG and numerical exports are source-hash-bound; original Matplotlib renders, publication PNG/PDF, notebooks and paper remain preserved. The published PNG replay is byte-identical; the replay PDF differs and remains a separate artifact. Publication panel D voting is the imposed synthetic curve 1-0.96^(0.6K), not a consequence of the F5 vote theorem. Grid maxima are not continuous optima, sample flags do not certify evaluator adequacy, and these are not deployment measurements. Full Volume I import and LGGR deletion eligibility remain false.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs"
+        ],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
+          "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
+          "code/rust/checks/checks_g09/src/bin/reproduce_lggr_synthetic_figures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/09_information/der_9130_lggr_i_p2_synthetic_figures.md",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/producer_inventory.json",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/cell_correspondence.json",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/source_custody.json",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/proof_reuse.json",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/P2Oracle.lean",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/remote_correspondence.json",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/rust_reproduction/receipt.json",
+          "dag/derivations/09_information/lggr_i_p2_synthetic_figures/validation.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -52023,6 +52066,78 @@
       "to": "DER-9129",
       "kind": "derives",
       "note": "Nonnegative multiplication, reciprocal positivity and order bounds."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9130",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core, Rust toolchain, source-pinned synthetic inputs, IEEE binary64 and platform exp/pow; no empirical or real-analysis promotion."
+    },
+    {
+      "from": "DER-162",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Existing arbitrary-list Boolean count, defect partition, moments and dashboard countermodel proofs support the finite diagnostics."
+    },
+    {
+      "from": "DER-364",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Exact ordered five-trace fixture and original B2 count proofs are reused."
+    },
+    {
+      "from": "DER-9101",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Finite compatible-pair composition under its explicit gluing premises; numerical exponential realization remains separate."
+    },
+    {
+      "from": "DER-9102",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "The supplied-carrier evaluator residual identity explains the synthetic broken-G3 and cancellation views."
+    },
+    {
+      "from": "DER-9103",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Four-term evaluator/weight correction supports the reviewer notebook arithmetic."
+    },
+    {
+      "from": "DER-9104",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Cancellation does not remove pointwise defects."
+    },
+    {
+      "from": "DER-9105",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Exact sample metrics, partition, and kernel-error normalization supply the finite identities."
+    },
+    {
+      "from": "DER-9106",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "The global-minus-local count gap equals the signed defect sum, including repeated occurrences."
+    },
+    {
+      "from": "DER-9107",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Local dashboard non-identification supplies the clean-versus-LGGR contrast."
+    },
+    {
+      "from": "DER-9127",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Reuses the separately validated activation numerical helper with the two exact P2 parameter sets; does not invoke a continuous optimizer."
+    },
+    {
+      "from": "DER-9128",
+      "to": "DER-9130",
+      "kind": "derives",
+      "note": "Reuses finite normalization/hard-veto proofs and the Rust log-domain helper; real exponential construction remains OWE-205."
     }
   ],
   "admissions_catalog": {

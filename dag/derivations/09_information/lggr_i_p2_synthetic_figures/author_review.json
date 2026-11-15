@@ -1,0 +1,77 @@
+{
+  "schema": "omega_codex.lggr_p2_author_review/1",
+  "reviewer": "implementation author",
+  "independent": false,
+  "source_scope": "Four publication panels, eight notebook producers, all 37 source code cells. Published artifacts preserved.",
+  "findings": [
+    {
+      "id": "R1",
+      "status": "repaired",
+      "finding": "The initial RKE expression omitted abs and the 1e-12 normalization epsilon. The zero source fixture did not expose this.",
+      "repair": "Matched original helper formula; a nonzero 1-versus-2 regression requires both abs and epsilon."
+    },
+    {
+      "id": "R2",
+      "status": "repaired",
+      "finding": "The captured heatmap is directly an array descriptor, not an object with an array child; bar heights from integer source inputs need exact integer representations.",
+      "repair": "Fixed pointer and representation, then required a passing baseline before every semantic mutation suite."
+    },
+    {
+      "id": "R3",
+      "status": "repaired",
+      "finding": "Default serde_json float parsing does not guarantee bit-for-bit roundtrip of every shortest decimal; a parsed Value equality failed despite correct export bytes.",
+      "repair": "Exact canonical-byte/hash comparison now binds fresh Rust output to the committed export; original capture comparisons still require exact integers and report all floating differences. Failed log retained losslessly compressed."
+    },
+    {
+      "id": "R4",
+      "status": "repaired",
+      "finding": "Initial charts had insufficient series legends, numeric category ticks and horizontal text arrowheads.",
+      "repair": "Added individually colored legends, categorical/integer ticks, directed triangles and readable node labels; all nine final screenshots inspected."
+    },
+    {
+      "id": "R5",
+      "status": "repaired",
+      "finding": "Preview server closure continued to serve its first captured output directory after the REPL binding changed.",
+      "repair": "Started a fresh server and compared all served SVG bytes to final exported file hashes before final screenshots."
+    },
+    {
+      "id": "R6",
+      "status": "retained distinction",
+      "finding": "Replay PNG bytes equal the published PNG; PDF bytes differ.",
+      "repair": "Preserved both original PDFs untouched and retained replay PDFs separately. No PDF byte-equivalence claim."
+    },
+    {
+      "id": "R7",
+      "status": "retained boundary",
+      "finding": "Panel D imposed voting curve could be confused with F5 weighted-vote theorem; grid maxima could be confused with continuous optimization.",
+      "repair": "DAG, Atlas and derivation explicitly separate these claims; analytic obligations and P3 API remain open."
+    },
+    {
+      "id": "R8",
+      "status": "repaired",
+      "finding": "The new DAG node needed a spine assignment and updates to the explicit DAG/audit census assertions and review-table hash.",
+      "repair": "Assigned B-EXT, retained each failed attempt, and updated only the verified 586-node, 1882-edge, 493-derived and 722-admission expectations. Existing mutation assertions remain in force."
+    },
+    {
+      "id": "R9",
+      "status": "repaired",
+      "finding": "Prose in missing-check fields was counted as additional prescriptions although the scoped checks exist.",
+      "repair": "Used the existing registered-check execution convention. The generic audit does not ingest the P2 scoped execution receipt and does not promote this finite computed-fixture claim to a general Lean theorem."
+    },
+    {
+      "id": "R10",
+      "status": "repaired",
+      "finding": "Staging exposed original capture CRLF lines to Git whitespace warnings.",
+      "repair": "Preserved all original capture bytes and marked that archival subtree exempt from whitespace normalization/checking; no historical bytes were rewritten."
+    }
+  ],
+  "remaining_in_scope": [],
+  "not_claimed": [
+    "Independent external review",
+    "Full Volume I migration",
+    "Empirical evaluator adequacy",
+    "General floating all-input accuracy",
+    "Real exponential realization",
+    "Main-branch integration or LGGR retirement"
+  ]
+}

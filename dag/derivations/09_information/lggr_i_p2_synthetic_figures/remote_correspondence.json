@@ -1,0 +1,185 @@
+{
+  "schema": "omega_codex.lggr_p2_remote_correspondence/1",
+  "remote_main": "58aa45962e5264e775331ad79a5df28dd221219a",
+  "reused_modules_on_main": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "remote_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+      "local_head_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+      "head_matches": true,
+      "working_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "remote_blob": "d222e335015f748652d1496ec2df502393f381e2",
+      "local_head_blob": "d222e335015f748652d1496ec2df502393f381e2",
+      "head_matches": true,
+      "working_sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "remote_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
+      "local_head_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
+      "head_matches": true,
+      "working_sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "remote_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
+      "local_head_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
+      "head_matches": true,
+      "working_sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "remote_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
+      "local_head_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
+      "head_matches": true,
+      "working_sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "remote_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
+      "local_head_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
+      "head_matches": true,
+      "working_sha256": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "remote_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
+      "local_head_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
+      "head_matches": true,
+      "working_sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "remote_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
+      "local_head_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
+      "head_matches": true,
+      "working_sha256": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92",
+      "working_matches_head": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "remote_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
+      "local_head_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
+      "head_matches": true,
+      "working_sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "working_matches_head": true
+    }
+  ],
+  "stack_dependency": {
+    "pull_request": 177,
+    "branch": "codex/lggr-f4-product-experts",
+    "head": "4fe6db17328268f06f276ab861f9006fd2b54af7",
+    "module": "WitnessedDifference.ProductOfExperts",
+    "in_current_main": false
+  },
+  "note": "Existing main proofs are reused unchanged. F4 normalization and activation numerical port are still unmerged stack dependencies; no main-branch completion is claimed.",
+  "current_remote_scan": {
+    "remote_main": "58aa45962e5264e775331ad79a5df28dd221219a",
+    "dag_nodes": 590,
+    "matching_named_nodes": [],
+    "matching_active_producer_paths": [],
+    "scope": "Named DAG title and active Rust path scan; not an exhaustive semantic absence claim."
+  },
+  "pre_publication_refresh": {
+    "remote_main": "cd70d38d21a186f01206cd780baf7a773c29bcf8",
+    "tree_truncated": false,
+    "dag_nodes": 591,
+    "matching_named_nodes": [],
+    "matching_active_producer_paths": [],
+    "proof_blobs": [
+      {
+        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "sha": "a612efe5fb9f423d639cfdef57da96ff2e238238"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "sha": "d222e335015f748652d1496ec2df502393f381e2"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "sha": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "sha": "6b425e0365d5303cba491cb774b2c8ec202727c5"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "sha": "8afa176873b5210eb9766fd8bf2dcb130344e560"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "sha": "69390b0c8d79b15f69efd19c0ea4d4421af01432"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "sha": "8f62a596a877e7e85b9ee10b07fe309913f303e2"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "sha": "2bf3d5979f84e97f821ef7eaef71a170fca32dee"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "sha": "5b2c74b834c12bae5bc0deef4583c1423c5f8241"
+      }
+    ],
+    "proof_matches": [
+      {
+        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "remote_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+        "local_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "remote_blob": "d222e335015f748652d1496ec2df502393f381e2",
+        "local_blob": "d222e335015f748652d1496ec2df502393f381e2"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "remote_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
+        "local_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "remote_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
+        "local_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "remote_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
+        "local_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "remote_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
+        "local_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "remote_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
+        "local_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "remote_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
+        "local_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "remote_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
+        "local_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241"
+      }
+    ]
+  }
+}
