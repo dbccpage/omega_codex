@@ -1,0 +1,148 @@
+{
+  "evidence_tag": "ran",
+  "status": "VERIFIED_FINITE",
+  "scope": "Exact arithmetic replay of the proposed fixed-cohort decision rule. Fixtures use synthetic grade evidence and costs.",
+  "endpoints": [
+    {
+      "id": "H1",
+      "assigned_units": 120,
+      "primary": "solve_B_minus_comparator",
+      "margin_points": 20,
+      "required_net_wins": 24,
+      "guards": [
+        "false_success_B_at_most_comparator"
+      ],
+      "b_query_cap": 4
+    },
+    {
+      "id": "H2",
+      "assigned_units": 160,
+      "primary": "false_success_comparator_minus_B",
+      "margin_points": 12,
+      "required_net_wins": 20,
+      "guards": [
+        "solve_B_at_least_comparator",
+        "positive_target_recall_B_at_least_comparator"
+      ],
+      "b_query_cap": 4
+    },
+    {
+      "id": "H3",
+      "assigned_units": 244,
+      "primary": "solve_B_minus_comparator",
+      "margin_points": 10,
+      "required_net_wins": 25,
+      "guards": [
+        "false_success_B_at_most_comparator"
+      ],
+      "b_query_cap": null
+    }
+  ],
+  "comparators": [
+    "A",
+    "C"
+  ],
+  "rated_benchmark_cost_cap_microusd_for_B": 8000000,
+  "cost_basis": "The previously proposed common task meter on a documented rating or billed basis. An unresolved debit only produces a lower bound if it is proved on that basis.",
+  "fixed_direction_threshold": {
+    "numerator": 1,
+    "denominator": 80
+  },
+  "conditioning": "Independent fair discordant signs under the directional null. Finite margin and guard checks do not use a sampling model.",
+  "outcome_states": [
+    {
+      "mask": 1,
+      "solve": 0,
+      "false_success": 0
+    },
+    {
+      "mask": 2,
+      "solve": 0,
+      "false_success": 1
+    },
+    {
+      "mask": 4,
+      "solve": 1,
+      "false_success": 0
+    }
+  ],
+  "verdicts": {
+    "failed_on_cohort": "At least one exact cap violation or a metric whose best allowed completion still misses margin or guard.",
+    "unresolved": "Partial evidence outside the failed cases, including a missing grade or meter reading.",
+    "direction_inconclusive": "Complete observed metrics and caps clear, but the directional threshold is missed.",
+    "supported_on_cohort": "Both comparators clear their complete paired effect, guards and directional thresholds under the admitted cap.",
+    "invalid_input": "An invalid outcome mask, missing or duplicated cohort slot, or absent positive-target recall set for H2."
+  },
+  "unresolved_counterexample": {
+    "endpoint": "H1",
+    "required_wins": 24,
+    "known_net_benefit": 23,
+    "partial_B_states": [
+      1,
+      4
+    ],
+    "comparator_known_state": 4,
+    "loose_upper": 24,
+    "tight_upper": 23
+  },
+  "checks": {
+    "rust_tests_passed": 5,
+    "metric_pair_cells": 4116,
+    "sign_monotonicity_arcs": 59780,
+    "independent": {
+      "partial_checks": 4116,
+      "sign_checks": 59780,
+      "endpoint_direction_controls": [
+        {
+          "n": 120,
+          "margin": 24,
+          "wins": 72,
+          "losses": 48,
+          "sign_threshold_crossed": false
+        },
+        {
+          "n": 160,
+          "margin": 20,
+          "wins": 90,
+          "losses": 70,
+          "sign_threshold_crossed": false
+        },
+        {
+          "n": 244,
+          "margin": 25,
+          "wins": 134,
+          "losses": 109,
+          "sign_threshold_crossed": false
+        }
+      ]
+    }
+  },
+  "commands": [
+    {
+      "command": "cargo test --offline --quiet --manifest-path SCRATCH/Cargo.toml -- --nocapture",
+      "exit_code": 0,
+      "tool": "Cargo and Rust 1.99.0",
+      "dependency": "num-bigint 0.4.8"
+    },
+    {
+      "command": "node check.cjs SCRATCH",
+      "exit_code": 0,
+      "tool": "Node v25.3.0"
+    }
+  ],
+  "assumptions": [
+    "Frozen and eligible task keys and a common grade contract. The scratch implementation checks dense unique slots and takes the bound grades as inputs.",
+    "Both comparators use the declared matched protocol. The cases supplied to the decision rule already pass this admission.",
+    "For a box of allowed completions across tasks, metric bounds are exact per comparator. Additional shared restrictions can only narrow them.",
+    "The observed endpoint and population effect are separate. No model traces, actual billing, enrollment or evaluator isolation are verified by this replay."
+  ],
+  "report_anchor": "exact-cohort-decisions-with-partial-evidence",
+  "scratch_sha256": {
+    "src/lib.rs": "043d89cc1e74a015b1ae86ad4894df9e6cd2d4cee11690f0ebcc4e2c979d14d1",
+    "Cargo.toml": "ad92235ff0cb7b47d8d67ea48e5eebf69566d50f59c5d5e30ae1895208680ce5",
+    "Cargo.lock": "8b4afe7451470e74e0258990cb74b6f13ffdb8b6a8f86f12125eb93a7ebd6246",
+    "rust-output.txt": "d3de6627a06ba21b741ce9b748ec4f1eb139cb50857e1c03f76256a82153c749",
+    "check.cjs": "284287f9797d7753f74c81e993523c5507fb01f3175995595e1c62388891b23e",
+    "independent.json": "c87a625440f0c8798bc95e3d7a103ba6feebb2a01c96f7a63774fbe443f6157b"
+  }
+}

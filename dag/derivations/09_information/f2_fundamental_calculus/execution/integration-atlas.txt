@@ -1,0 +1,3 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `C:\Users\a343o\source\repos\omega_codex\code\rust\target\debug\atlas_receipts.exe --root . --check`
+Atlas and claim ledger match all 594 DAG nodes. Change log links verified.

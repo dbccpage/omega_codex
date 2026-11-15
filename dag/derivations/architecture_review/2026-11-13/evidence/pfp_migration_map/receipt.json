@@ -1,0 +1,532 @@
+{
+  "evidence_tag": "ran",
+  "scope": "Eight unresolved references in pinned PFP Python rows. Exact path custody and source registration; no build or behavioral parity claim.",
+  "pins": {
+    "pfp": [
+      "proposal_fidelity_protocol_pfp",
+      "0e47e7fe9bdfa39815ee2a73e553f50a224f763f"
+    ],
+    "anomalon": [
+      "anomalon",
+      "063b897e8bd41368c808b0ea7af3033c87079144"
+    ],
+    "tfq": [
+      "theory_of_finite_quantum_mechanics",
+      "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+    ]
+  },
+  "map": {
+    "repository": "proposal_fidelity_protocol_pfp",
+    "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "path": "pfp/documentation/rust_migration/file_map.json",
+    "blob": "0cd7666935df46156015df0c03147a17f705532a",
+    "sha256": "3f9dd7ae89e32155038569512a8ea454423cde53df47244f4af1d83ce0988631",
+    "bytes": 14849480
+  },
+  "declared_baseline_repository": "anomalon",
+  "declared_baseline_commit": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+  "tools": {
+    "git": "git version 2.54.0.windows.1",
+    "node": "v25.3.0"
+  },
+  "commands": [
+    "git ls-tree -rz --name-only PIN -- code/rust ops/engine/crates_rs",
+    "git show SHA:PATH",
+    "git rev-parse SHA:PATH",
+    "git diff --no-index --no-ext-diff --numstat",
+    "git diff --name-status PARENT DELETION -- PATH",
+    "git merge-base --is-ancestor DELETION PIN"
+  ],
+  "layout_rules": [
+    "engine/crates_rs to code/rust",
+    "core_symbol_game or core_symbol_game_runtime to pfp or pfp_runtime",
+    "crate-local tests path to shared code/rust/tests/CRATE if present"
+  ],
+  "counts": {
+    "python_rows_with_targets": 1344,
+    "reference_occurrences": 3539,
+    "workspace_resolved_references": 3531,
+    "references_with_two_candidates": 0,
+    "unresolved_references": 8,
+    "unresolved_distinct_targets": 6,
+    "baseline_anomalon_matches": 6,
+    "deleted_before_anomalon_pin": 2,
+    "registered_anomalon_and_tfq": 4
+  },
+  "results": [
+    {
+      "target": "engine/crates_rs/core_atlas_reconciliation/src/row.rs",
+      "map_refs": [
+        {
+          "map_line": 1463,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/domain/calculus_receipt.py",
+            "blob": "b0e05cdb2d29394725fc61003ddbc2c1810b8533",
+            "sha256": "5aa637897b43ed92fd5b7739e1eb905203fde2c31754e5db15190d46912b5f30",
+            "bytes": 17836
+          },
+          "row_status": "counterpart_unverified",
+          "layout_candidates": [
+            "code/rust/core_atlas_reconciliation/src/row.rs"
+          ],
+          "outer_path_exists": false
+        }
+      ],
+      "baseline": {
+        "repository": "anomalon",
+        "revision": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+        "path": "omega_engine/crates_rs/omega_atlas_reconciliation/src/row.rs",
+        "blob": "6eb53515cc10c51a5c7a6503992819baefbe995a",
+        "sha256": "f12b99b11e860cf597813c4bfc89fdb33ea5b01e461db0916b00c5d6e23af4dd",
+        "bytes": 11809
+      },
+      "predeletion": {
+        "repository": "anomalon",
+        "revision": "1add6752b1e9d40f2912f40691fbe184e4495e87",
+        "path": "omega_engine/crates_rs/omega_atlas_reconciliation/src/row.rs",
+        "blob": "85ca225f9c3213305d5cd08f032c9c233aa8719a",
+        "sha256": "cf178b356136e0ec521aacc718886ed2a42fe8def49cc382ab6730f2851ff2a8",
+        "bytes": 15790
+      },
+      "baseline_to_predeletion": {
+        "identical_blob": false,
+        "lines_added": 147,
+        "lines_removed": 21
+      },
+      "deletion_commit": "fd8747127c4e3708c21695d7b8872ab0569209ce",
+      "classification": "historical Anomalon path deleted before the review pin",
+      "source_assessment": {
+        "evidence_tag": "read",
+        "observed_difference": "The Python calculus receipt aggregates row outcomes from host rederivation. The historical reconciliation row carries authority-ceiling, proof-status and route fields. The map supplies a reference, but no direct replacement relation.",
+        "pfp_source": {
+          "path": "pfp/domain/calculus_receipt.py",
+          "line": 300
+        },
+        "anomalon_line": 228
+      }
+    },
+    {
+      "target": "engine/crates_rs/core_lifts/src/lib.rs",
+      "map_refs": [
+        {
+          "map_line": 6121,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/domain/tower_lift/__init__.py",
+            "blob": "334fc51b47f61096401c8bd256d3a3e29940d17b",
+            "sha256": "c7eea8ccfafc1972f0453fadc8e307780860a0c06238c581ec11e04cca29b8da",
+            "bytes": 330
+          },
+          "row_status": "retire_facade",
+          "layout_candidates": [
+            "code/rust/core_lifts/src/lib.rs"
+          ],
+          "outer_path_exists": false
+        },
+        {
+          "map_line": 6135,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/domain/tower_lift/models.py",
+            "blob": "3d7671e7a493ae158aa89f4349034a2ece855b14",
+            "sha256": "d0029c623a748c5937a350669ce87471dce63d39d0d593503d67a3a3793d4377",
+            "bytes": 4451
+          },
+          "row_status": "gap",
+          "layout_candidates": [
+            "code/rust/core_lifts/src/lib.rs"
+          ],
+          "outer_path_exists": false
+        }
+      ],
+      "baseline": {
+        "repository": "anomalon",
+        "revision": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+        "path": "omega_engine/crates_rs/omega_lifts/src/lib.rs",
+        "blob": "028c945e987f5ef779ccff1846143b701fc01840",
+        "sha256": "f7e376c764ce749984a9ebeb67a1f05a882f02c0656f455ca7719e8de6278a7c",
+        "bytes": 1390
+      },
+      "anomalon": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_lifts/src/lib.rs",
+        "blob": "ee16d549ea6501b3f0140404b50350893f436fe7",
+        "sha256": "45fcf9816bddc89e7eb5720bfb4429971398f3519ceaa3a80f94b9258ae95065",
+        "bytes": 3362
+      },
+      "tfq": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "vendor/engine/engine_lifts/src/lib.rs",
+        "blob": "8a7e7c731f4b41425bd008adc2f415787e0f34fe",
+        "sha256": "9f36b884b9ba098481658f8ba969abae9b330afcebe7fd8aa5b99b1e68df4ec7",
+        "bytes": 3332
+      },
+      "anomalon_registration": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_lifts/Cargo.toml",
+        "blob": "dbbe7650ed4f488e8709a4ea2b2c661167cf248c",
+        "sha256": "379e861974fc40bbed8965932e882cadb07a5ce441172eb40de4e85dd1161403",
+        "bytes": 863,
+        "line": 3
+      },
+      "tfq_registration": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "vendor/engine/engine_lifts/Cargo.toml",
+        "blob": "42ced3644a739328efd6da2fe3122a251101a517",
+        "sha256": "9f13a76300e33b44bd3826895a48540433a91bd83ba62e37f9607e9d1625cd5f",
+        "bytes": 862,
+        "line": 3
+      },
+      "baseline_to_anomalon": {
+        "identical_blob": false,
+        "lines_added": 70,
+        "lines_removed": 3
+      },
+      "anomalon_to_tfq": {
+        "identical_blob": false,
+        "lines_added": 1,
+        "lines_removed": 2
+      },
+      "classification": "historical Anomalon path remains registered at the Anomalon pin, with a registered TFQ comparison",
+      "source_assessment": {
+        "evidence_tag": "read",
+        "observed_difference": "The TFQ facade drops the level_engine export and rewrites the Origin comment. PFP’s LiftExhaustionReceipt compares its digest field against a pinned table. Mapping to the Rust crate root alone does not identify a decoder or replacement.",
+        "pfp_source": {
+          "path": "pfp/domain/tower_lift/models.py",
+          "line": 93
+        },
+        "anomalon_line": 15
+      }
+    },
+    {
+      "target": "engine/crates_rs/core_mub/src/core_native/mub6_cover_tree.rs",
+      "map_refs": [
+        {
+          "map_line": 5631,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/domain/solvers/structure.py",
+            "blob": "60d1bdf24c8cc0cc6b088676ac884c9c58f4f1fe",
+            "sha256": "12b3e0ca32b3ef655a832f4695834af75fcc96068c71e33127c8042308608d57",
+            "bytes": 12732
+          },
+          "row_status": "counterpart_unverified",
+          "layout_candidates": [
+            "code/rust/core_mub/src/core_native/mub6_cover_tree.rs"
+          ],
+          "outer_path_exists": false
+        }
+      ],
+      "baseline": {
+        "repository": "anomalon",
+        "revision": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+        "path": "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_cover_tree.rs",
+        "blob": "9cf74812314dfeb99eae07917830b1df1e9ba5ec",
+        "sha256": "f7449c31e300959d9e293822830b0c4f66503dde53e8c008b9f95151541a6604",
+        "bytes": 32960
+      },
+      "anomalon": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_cover_tree.rs",
+        "blob": "5c5fae1fa282ce5b00154b547442db16135ec9ce",
+        "sha256": "0e58ee895306e62a148cdff768578a167f147c24dd8a1a705bc456cf890bbb76",
+        "bytes": 33959
+      },
+      "tfq": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "code/rust/src/mub/native/mub6_cover_tree.rs",
+        "blob": "51540fa2df2dec8dcef12c0a76663e563c7e1b1f",
+        "sha256": "082a93251a317fc83244a74a94fa1814187ebd7a1698276a64a49d8d4f7e2000",
+        "bytes": 27038
+      },
+      "anomalon_registration": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_mub/src/omega_native/exact/mod.rs",
+        "blob": "bc6b6a8441aa60b8df30f254599e04aa9d89e7e4",
+        "sha256": "f5524a2dc04065a4100e4d2580b921cbe7bbea5378da3da35a20d6b2f6abed98",
+        "bytes": 10323,
+        "line": 68,
+        "path_attribute_line": 67
+      },
+      "tfq_registration": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "code/rust/src/mub/native/exact/mod.rs",
+        "blob": "ea56903653db3671ed64250497b962fb5206223c",
+        "sha256": "10daa77ea996bcab6735780a41cd0e03f361205bba7af28a5687dbafcdfea879",
+        "bytes": 5912,
+        "line": 67,
+        "path_attribute_line": 66
+      },
+      "baseline_to_anomalon": {
+        "identical_blob": false,
+        "lines_added": 74,
+        "lines_removed": 36
+      },
+      "anomalon_to_tfq": {
+        "identical_blob": false,
+        "lines_added": 6,
+        "lines_removed": 132
+      },
+      "classification": "historical Anomalon path remains registered at the Anomalon pin, with a registered TFQ comparison",
+      "source_assessment": {
+        "evidence_tag": "read",
+        "observed_difference": "The PFP file defines finite relational carrier parsing and validation. The Anomalon and TFQ modules carry rational-box and bisection-tree structures. The diff changes imports, comments, a minimum-margin invariant helper and test blocks.",
+        "pfp_source": {
+          "path": "pfp/domain/solvers/structure.py",
+          "line": 69
+        },
+        "anomalon_line": 110
+      }
+    },
+    {
+      "target": "engine/crates_rs/core_mub/src/core_native/mub6_deltoid_cusp.rs",
+      "map_refs": [
+        {
+          "map_line": 208268,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/use_cases/problem_builders/mub6_problem.py",
+            "blob": "c4d487e34a847fed19772fb8242af27f0a454a1e",
+            "sha256": "3c34df620abe8ef55d6bdc092e3b38472c1d4b35d0b9a52f04a529c600deaf30",
+            "bytes": 6842
+          },
+          "row_status": "python-orchestration-native-parity-unestablished",
+          "layout_candidates": [
+            "code/rust/core_mub/src/core_native/mub6_deltoid_cusp.rs"
+          ],
+          "outer_path_exists": false
+        }
+      ],
+      "baseline": {
+        "repository": "anomalon",
+        "revision": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+        "path": "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_deltoid_cusp.rs",
+        "blob": "f11afd7945216a14504a64decb91f328d742ab0b",
+        "sha256": "607b35650d0866edccdbed48ae4127cba039fe08dcc59891641db499ea63af19",
+        "bytes": 22263
+      },
+      "anomalon": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_mub/src/omega_native/mub6_deltoid_cusp.rs",
+        "blob": "9fff0b47b0337757275cba1adbeba4a911e88853",
+        "sha256": "a0023a1568ed91085c68c761c658b596d2ba7ce1ec527c13110435285b920930",
+        "bytes": 23468
+      },
+      "tfq": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
+        "blob": "d10c4bbb040489d9b179449c317d5e5084accf71",
+        "sha256": "3e42e154f93503e3f8f5fc3b328a31c4473109fe1c955745ff9c0e944d15501d",
+        "bytes": 18505
+      },
+      "anomalon_registration": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_mub/src/omega_native/exact/mod.rs",
+        "blob": "bc6b6a8441aa60b8df30f254599e04aa9d89e7e4",
+        "sha256": "f5524a2dc04065a4100e4d2580b921cbe7bbea5378da3da35a20d6b2f6abed98",
+        "bytes": 10323,
+        "line": 80,
+        "path_attribute_line": 79
+      },
+      "tfq_registration": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "code/rust/src/mub/native/exact/mod.rs",
+        "blob": "ea56903653db3671ed64250497b962fb5206223c",
+        "sha256": "10daa77ea996bcab6735780a41cd0e03f361205bba7af28a5687dbafcdfea879",
+        "bytes": 5912,
+        "line": 79,
+        "path_attribute_line": 78
+      },
+      "baseline_to_anomalon": {
+        "identical_blob": false,
+        "lines_added": 44,
+        "lines_removed": 22
+      },
+      "anomalon_to_tfq": {
+        "identical_blob": false,
+        "lines_added": 85,
+        "lines_removed": 157
+      },
+      "classification": "historical Anomalon path remains registered at the Anomalon pin, with a registered TFQ comparison",
+      "source_assessment": {
+        "evidence_tag": "read",
+        "observed_difference": "The PFP task builder creates a six-cycle and converts the margin at the interface. The TFQ source adds a named build_blownup_cusp_cell helper and changes imports and other code. Source custody does not transfer the task builder or establish a shared checker.",
+        "pfp_source": {
+          "path": "pfp/use_cases/problem_builders/mub6_problem.py",
+          "line": 75
+        },
+        "anomalon_line": 48
+      }
+    },
+    {
+      "target": "engine/crates_rs/core_replay/src/canonical_carrier.rs",
+      "map_refs": [
+        {
+          "map_line": 2779,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/domain/exceptions.py",
+            "blob": "8c6b3aead746d8a1f3d204c008095eb8115294bd",
+            "sha256": "c0f7d4b1e65275d7604192e6cc8294d123a6f360e88c314a3eb63c3439429c69",
+            "bytes": 4502
+          },
+          "row_status": "native-candidate-parity-unestablished",
+          "layout_candidates": [
+            "code/rust/core_replay/src/canonical_carrier.rs"
+          ],
+          "outer_path_exists": false
+        },
+        {
+          "map_line": 3579,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/domain/packet_codec.py",
+            "blob": "5dc17bbdfb9607e7609bb697a1722bba71d7691a",
+            "sha256": "3ea6661c9ce87d57ec7a43dd854c336bc113e3eb3992066e14a7dd89a6896204",
+            "bytes": 4850
+          },
+          "row_status": "counterpart_unverified",
+          "layout_candidates": [
+            "code/rust/core_replay/src/canonical_carrier.rs"
+          ],
+          "outer_path_exists": false
+        }
+      ],
+      "baseline": {
+        "repository": "anomalon",
+        "revision": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+        "path": "omega_engine/crates_rs/omega_replay/src/canonical_carrier.rs",
+        "blob": "66a7928cc969b357ff3054996ad24ead5328c19b",
+        "sha256": "4602e74420eac16099101bf9a1621151b25e4e51e6cb6e9645ae6390665fc755",
+        "bytes": 9100
+      },
+      "predeletion": {
+        "repository": "anomalon",
+        "revision": "71ccc443dcd00209f359ebfc4de36345a4396fa9",
+        "path": "omega_engine/crates_rs/omega_replay/src/canonical_carrier.rs",
+        "blob": "66a7928cc969b357ff3054996ad24ead5328c19b",
+        "sha256": "4602e74420eac16099101bf9a1621151b25e4e51e6cb6e9645ae6390665fc755",
+        "bytes": 9100
+      },
+      "baseline_to_predeletion": {
+        "identical_blob": true,
+        "lines_added": 0,
+        "lines_removed": 0
+      },
+      "deletion_commit": "f89bca735e1da59f483e0a01921aff1064705a50",
+      "classification": "historical Anomalon path deleted before the review pin",
+      "source_assessment": {
+        "evidence_tag": "read",
+        "observed_difference": "The historical Rust integer branch writes an ordinary JSON integer. PFP writes the marked int wire with decimal text before hashing. This gives different preimages even for an integer. Preserve the PFP wire contract.",
+        "pfp_source": {
+          "path": "pfp/domain/shared_kernel/canonical.py",
+          "line": 267
+        },
+        "anomalon_line": 164
+      }
+    },
+    {
+      "target": "engine/crates_rs/core_state/src/research_claim_binding.rs",
+      "map_refs": [
+        {
+          "map_line": 208367,
+          "source": {
+            "repository": "proposal_fidelity_protocol_pfp",
+            "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/use_cases/research.py",
+            "blob": "649ddf74812bdae32020dd04f06b263156c6a917",
+            "sha256": "6d20e90562d26d2596efe7bc06c959b4f41d47e407448d8a006ab02f9d4c6d3a",
+            "bytes": 11497
+          },
+          "row_status": "python-orchestration-native-parity-unestablished",
+          "layout_candidates": [
+            "code/rust/core_state/src/research_claim_binding.rs"
+          ],
+          "outer_path_exists": false
+        }
+      ],
+      "baseline": {
+        "repository": "anomalon",
+        "revision": "e8ade84fdf7de6f10072a80e058f3e02f6730b19",
+        "path": "omega_engine/crates_rs/omega_state/src/research_claim_binding.rs",
+        "blob": "5ca6d9ba3bce742b9c2e63460a1dbba6755d3c55",
+        "sha256": "7ae5526a795983558973d184ed9c6f2f7f1855f08ebd8e467d2407ea70aa0ecd",
+        "bytes": 11679
+      },
+      "anomalon": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_state/src/research_claim_binding.rs",
+        "blob": "cd9335488ce17363e92d40981ba78b1819ae7598",
+        "sha256": "c4817214133b9e8098cd05327d55d88d32fd88586bc55d3ac6a8be6d09ea3a57",
+        "bytes": 12952
+      },
+      "tfq": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "vendor/engine/engine_state/src/research_claim_binding.rs",
+        "blob": "2090f69127a727b0f2c4ced02cb07371e205537a",
+        "sha256": "8eecf8add86012c3bbb53180eee9e0604e96f7811e2984dbd2722ecdfa697acb",
+        "bytes": 12945
+      },
+      "anomalon_registration": {
+        "repository": "anomalon",
+        "revision": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine/crates_rs/omega_state/src/lib.rs",
+        "blob": "31258f487cee4aa69b1305c184df03b61cc6ab5b",
+        "sha256": "9c048601dc0c87a9c3ad9fde4b67a5cb6070d9b96099872ac87ada4b1a8b494c",
+        "bytes": 8349,
+        "line": 17
+      },
+      "tfq_registration": {
+        "repository": "theory_of_finite_quantum_mechanics",
+        "revision": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+        "path": "vendor/engine/engine_state/src/lib.rs",
+        "blob": "37359eaa364ca17a382497d1b60a76cb1c2d3a79",
+        "sha256": "0eeb254c06c44157db030f136f395411fa8dc669e652bc8993fa619ca785a2b5",
+        "bytes": 8341,
+        "line": 17
+      },
+      "baseline_to_anomalon": {
+        "identical_blob": false,
+        "lines_added": 33,
+        "lines_removed": 2
+      },
+      "anomalon_to_tfq": {
+        "identical_blob": false,
+        "lines_added": 2,
+        "lines_removed": 2
+      },
+      "classification": "historical Anomalon path remains registered at the Anomalon pin, with a registered TFQ comparison",
+      "source_assessment": {
+        "evidence_tag": "read",
+        "observed_difference": "The current Rust file diff is one AuthorityEffect import change and one Origin comment rewrite. The PFP use case raises ResearchClaimVerifierUnavailable. Source-bound custody and claim verification remain distinct.",
+        "pfp_source": {
+          "path": "pfp/use_cases/research.py",
+          "line": 83
+        },
+        "anomalon_line": 260
+      }
+    }
+  ]
+}

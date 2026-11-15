@@ -1,0 +1,3083 @@
+{
+  "status": "VERIFIED_FINITE",
+  "evidence_tag": "ran",
+  "scope": "Fresh Rust gate and catalog dispatch over original requests from 123 retained Woland batches, at two source revisions. Equality compares sorted JSON result content with numeric kinds and finite decimal roundtrip admission.",
+  "historical_index": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/woland_retained_gate_batches/receipt.json",
+    "sha256": "2692e36d64bb5b0995faa01a2f153d87b0434afb20c4eaa046ef3cb15b3ff36d"
+  },
+  "source_manifests": [
+    {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "manifest": [
+        {
+          "path": "omega_engine/crates_rs/jcs_subset.rs",
+          "blob": "9613f61c364c916d74bb4f4b6e5b2baa11cf6603",
+          "sha256": "66e8eee86a2c2b8add6f21791dd35944f382d32dcc436abe0501307c8ebb7a88"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "blob": "4787c4be2e568a89acc3b251b73197472dbbbe79",
+          "sha256": "1062ac6517fc666fa8d8320fc50e242bdcafc0f185024e90d2e573ea9e37f044"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "blob": "388d5818f9424c9568f8c117399dfc9e2c3274e2",
+          "sha256": "4c8ed96afafcc88ea0bd5fc122c57f788148a75f8d77f398ebbbf52dcb8a150f"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/lib.rs",
+          "blob": "c48050706ad1771679a4b1a01db1d1bd603e1020",
+          "sha256": "c14f0c4350ce0dd5373891b338be11adb4884a0b43fcc775a41ba3c240c671f5"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/port_host.rs",
+          "blob": "e1ab2080aa694d3b1721080963a440cb2617059b",
+          "sha256": "fff65b67982690a051d2ffd4296b4ff1a51730e31d8bcb58142206fdf713fc35"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "blob": "43bf98adf31aa74cbebef39293f5fb993c565067",
+          "sha256": "6e69b8deb276b58b21230a417f98302c8daa3ffe404725e411e747d9ed3e33de"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/lean_verify.rs",
+          "blob": "4caa1833c90a7ce3666b62e4cfbdc032c53b96b1",
+          "sha256": "26fd9f36806a096656d064dbbe3d138e5aadaa6d70dfdb9ab59ee6591c87a7bc"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/refusal.rs",
+          "blob": "10f9ef160f49295f994c3a5df6c482240b06a88e",
+          "sha256": "3b0b4a9d2ca9adf46981164577b897a37e1977ff217f06e1bad7c0964a217be6"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/jcs.rs",
+          "blob": "c32162d8507773f026690b69f21b8fe9d331d592",
+          "sha256": "a86e93039cdc1c051d606681356b75c691fe4ae35a332253bdf77cf644d8aaaa"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/labeled.rs",
+          "blob": "73a985f531f2de3817da06dd5763c488521bd7a3",
+          "sha256": "88bf065260d850866f512b1fddec7774d58f78e6a548c57dcd269ba71c3a74a2"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_alnum_v1.rs",
+          "blob": "c3cb2bf7f225297653f128f80e92febf01531654",
+          "sha256": "513ede2d8c8d8ffa27de303b5f7dfb68e9651aafbf455f6c8b40cb768504c7b2"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_case_v1.rs",
+          "blob": "a36b082ed8acca3010dde399cf49b8dac986b93e",
+          "sha256": "bc1f0e1151f7de91a0272e7702779e20e9a2ac47c29e220a3639bb0eba212158"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_unicode.rs",
+          "blob": "1a659c0fc8fa33f037159ce3f909d5b342865d77",
+          "sha256": "405572d81af9f38143baf00aa5199f0cdc83638a19b5f64e5be22f0b11e40365"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_unicode_v1.rs",
+          "blob": "ce03e897f77e4041c32217830187043e0d5a236d",
+          "sha256": "9ee297881688f88460f153126747a84769ed9710f02cc8a26e9092195dd12d6a"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/evidence.rs",
+          "blob": "b0ba6182262d61ea5ceda9bca6be5199f6647276",
+          "sha256": "5137c734c41b4f6d342c497f7c41bac7b2b69196e0d32bf7ab1974ecad7603c5"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/evidence_parse.rs",
+          "blob": "73771271a5fedbaf1ff88eec4e9e320ea8a7fff4",
+          "sha256": "ce1a84103dd54cbae4a25a55c82cee22c8cd1283e49be9c89ce304075cca3adf"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/exact.rs",
+          "blob": "b973c4a3b18509ec8fb68e69a0f52713aca395ab",
+          "sha256": "c4ffcdc9bbb4b9fbf906d900e763141652ea19edb51e3ada82534212bb01ea1b"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/intergates.rs",
+          "blob": "86dd05ae4e17827bfa20a5fdc3f847f1229918de",
+          "sha256": "18f95865b8950978fab2143176a0111b9144e468cb56f47f3a0531b139eaec73"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "blob": "5af8f4ec003da9289bc087930ce3d30fb3b631ef",
+          "sha256": "ebdc6c85dfd2e30d437c1e4bdde0ff0917c2f27c467ee825d6597417885e33a2"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/kernel_observation.rs",
+          "blob": "0b6a42b8063c951f9ac2c90fef2a703cdb2d9a76",
+          "sha256": "6852ba7a13e40465cc4ae1063816ff10cecc32ba14379596f19b410b32147793"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/model_json.rs",
+          "blob": "57355745c2ce2b31e6d021fa47e84f26ed34fd7b",
+          "sha256": "37ff3629fbd4497ff97ce593c2f174d29699624a6100f7d6168936dae998345b"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/native_gate_summary.rs",
+          "blob": "689fe6a3b6a786637ce01eb771dc7a08fc04d560",
+          "sha256": "da98fa6e36decd9cc0dc6809195d262e8466856c04c7538e84a2e4558a123727"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+          "blob": "9954fd8e7f900733e3d5d2e349473faf84567ae1",
+          "sha256": "a59ebbed1f8a9ae3cbc65fd9b54b35d94c333e679e747814266326bc1239a854"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/process_observation.rs",
+          "blob": "a428b20e91bc3b9cf9cd8a8736575d680c0963c1",
+          "sha256": "916d4db70b21bd538063c6fa4d59ff05ee7e1616284bb1adf7c2438eaffccb36"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/exact.rs",
+          "blob": "cffd168585f954ac263d2931407f40dea8c662f3",
+          "sha256": "21bd98f022898547d2f88e053816c35d40700722e1bf78fee6539e30fc9da6e2"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/packets.rs",
+          "blob": "03b7665634f01c0975ba90f9e7ff64b224d7caf0",
+          "sha256": "6bcdc09040ac084f474bbf1d21981c62184f4ff663515ca5b0f39f5b4fd8f646"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/wire_json.rs",
+          "blob": "539f95fd6653594285871faa9ce2577c77e9e1e9",
+          "sha256": "89a52296afa122f0c21b0d1fec1d7e1793f4b93981b82696bcd412448697a190"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/01_hella_cold_syntax.yaml",
+          "blob": "8bf3656eb8feef2f26b620790800241cabb6180e",
+          "sha256": "ff927a99a0e494cf8248964ee82c27714d1c3cb02d9b956006fc12a88f729f50"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/02_koroviev_nocebo_plunge.yaml",
+          "blob": "6ca471af61909e9ce90de0534484e9c58cc2cb44",
+          "sha256": "a3add43c8abce5474fd0e905de78a8ec0779e4c7b8a6a60c32542ecf91f26845"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/03_begemot_gauge_break.yaml",
+          "blob": "4d05b5dd92f48488baa38dca687670eaea95f042",
+          "sha256": "4e7dd43864c56a574ca2ca5f594cea0c13118577e281b03de99f86747a832b2a"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/04_azazello_scope_assassin.yaml",
+          "blob": "685df26f872d996dbe86bdb29bb83c14ae7acff9",
+          "sha256": "ac2438aa3ef4365564e44bc852fc60efef033fb471226e9fb7949318fafceb9a"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/05_abadonna_terminal_gaze.yaml",
+          "blob": "6a77316188fde7c1670d2bd2516f5ce69d7f8e61",
+          "sha256": "5f924eec5e088d2e63a5d4600293043484b0c00267f5c1b693827dc434aba250"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/06_margarita_primal_dual.yaml",
+          "blob": "15fb09af6816ab238f1e7af27f22b58e240b5bbd",
+          "sha256": "0ce26e123903bae77032b06abde40b18117115d58b5dbb340c49c871dbcbafbd"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/07_the_master_manuscript_truth.yaml",
+          "blob": "50a000b1589d3c8e23e85e4ee56afabbcb99093c",
+          "sha256": "f2dc52507891729ed62d81024c53a675a7fd45e345a81915199062552c920405"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/08_bezdomny_scar_chronicler.yaml",
+          "blob": "acae340570f3027ab8c45916e8ebd7f8f31e1fd9",
+          "sha256": "65a6db7c70810537ee3f425ed1de4e279c24de9eb31ec3078cc2c7456b510a89"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/09_bengalsky_anti_hype.yaml",
+          "blob": "e8bf0f12cdeefe8af9b7c91d9d079457472fc492",
+          "sha256": "0ac1f264681e0628c6806562deb4a4d4dadb85bfa0c058ec6973b358713fbce5"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/10_annushka_oil_spill.yaml",
+          "blob": "502a70b5960b7c57cecee27be37f5c3747a0ddef",
+          "sha256": "da08dbb9e00366ef45c08be15f194a1bb37723b94f39fcf9d9d18ec90fa2dd3e"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/11_stravinsky_quarantine.yaml",
+          "blob": "2354d4e322353eeb25d42beccd155803cd86c446",
+          "sha256": "0a0a3a723fa0ee4a74282d29b4a3c86573c18dc05781e02c1242086a8d604418"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/12_pilate_anti_cowardice.yaml",
+          "blob": "a09b521e72e5d03b577380bc186a6d2e37b80c53",
+          "sha256": "bb4e0730705115b3f56daf35a9c5308d277bc5a2cb61f342a77513e09eb94d93"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/13_woland_terminal_reality.yaml",
+          "blob": "5a795812cb18ac09642121bbccfaa4ffe38d5772",
+          "sha256": "b9ccf6955fcb07b601afdaa6648a917480e65276a9f63a4dca0fca567cce11ee"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/14_natasha_context_transport.yaml",
+          "blob": "a0cdbf76b9e26ac4ce02fb846e026f75ae8ba36b",
+          "sha256": "b1936772de6d03cfc6ffdf861e6794a2feb9bf898d3ec56151a77200d354ecac"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/15_jeremy_ground_reality.yaml",
+          "blob": "2d4cf9c75a6702cbc26611e4c05a20aaa8c0b682",
+          "sha256": "c809df9776608847ce0b50ebad378fe9bc79c96c51ec0bc762e61929ee026dbf"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/16_liudmila_resilience.yaml",
+          "blob": "990d0084715ef0b359819ed392d135f007cbb3ca",
+          "sha256": "097ca4f50c2e26460a4d4ebabf981919f3c648ed1f854f5bbe192bb09cb89a71"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/17_polina_gauge_breaker.yaml",
+          "blob": "bf11fef6ae502f096da1b2ab9fc58f3b100bfdee",
+          "sha256": "2888449fe3fec0eed4a57eb8a55c18b4dfbe53ff34ee0c8b7ea29402b667ea0e"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/18_yaroslava_discipline.yaml",
+          "blob": "d93cf3087bcee804f39666efa8babe69ecda4614",
+          "sha256": "8d3b85ed63b643c88f074b6128991d4b6f06b654f7c8ce11dfb037b5e440a9db"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/19_levy_matvei_custody.yaml",
+          "blob": "a14a38b5233330086fdbcf0d521fc819172649fb",
+          "sha256": "655e4b947188c1cdc35783a878e4d103de82d33c742f3ac87a8c07f74135deb1"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/20_aphranius_covert_verification.yaml",
+          "blob": "0b4afc44646ca4f7515ddf43e188521ea080c5dc",
+          "sha256": "61fab4220cb370635d875f9e0a3e96272ce1f4c0c153d6e1c458196a08f329fb"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/21_yeshua_truth_repair.yaml",
+          "blob": "8b847eab6852ec18ee106651bb4aa7cab7bb9955",
+          "sha256": "cb5e6d0dba9b62b5111b4b3123bf75f6882d258bee5fb709e055ab603db51d3e"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/22_ratslayer_hardware_constraint.yaml",
+          "blob": "b5f662567a47c5e29feb9f00bb59ff8e0291b82f",
+          "sha256": "e92e7126bea84752754f79f53d565bb310298bb36db0273dce3d2e516dc26c62"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/README.md",
+          "blob": "f3ceb9f61decb6f6de23855db2aec6f024062941",
+          "sha256": "7aa16fb7194686ac0a6102d2691610eca9ef563f587d9982d0e6987baf09dba2"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/01_token_amortization_gate.yaml",
+          "blob": "84707dc9c850ecd6de309d6ea9ef013513ec7352",
+          "sha256": "adb93fcf89b95c254c9255531752fcb1b0c19c5aef2586826bb50c2267eacb2a"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/02_injection_containment_gate.yaml",
+          "blob": "e1ab1402095e86a9951837ee32bfe8ebcd2f88ba",
+          "sha256": "8e83ad63c235454a6f45e037279a1b1d0d23e0a5f642412a1be6ec1259fcf3fe"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/03_egraph_preservation_gate.yaml",
+          "blob": "9dc831340eb3e4039d571c571ae7b75f6aa5ec94",
+          "sha256": "14729da125fbfe9ed3253021bab7a27fbcfae76fdace2acb88f1bc005bea57ab"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/README.md",
+          "blob": "7fd5f5e6ef7e3f7801cad83fea7e8fd6311c222c",
+          "sha256": "92b81e364948c89c6fe08737743fcbe7871ab1886f453baa3d39d8faffed4ec4"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/gate_register.yaml",
+          "blob": "308a5728fcbeb998dd85e467ae137fb542d31efa",
+          "sha256": "648d0fc1a8a8f7a987abf8c491490220819292b29252028b97f2b14e91e48e87"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/01_flow_state_hysteresis.yaml",
+          "blob": "9e7bf01138780f03b21371e302dee049c98f8e09",
+          "sha256": "ee25f55119f8fff54399c6d6f9cc162f3c262dee7d65f4a4fb77d1a252e939f9"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/02_epistemic_surprise_break.yaml",
+          "blob": "25f8a4007df3b69018a8a657b74476ad969972de",
+          "sha256": "27ca9fd449e4c09af438f6228c308f708834ef36ffd90beb5ba6dd47bb74fcc3"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/03_cowardice_evasion_filter.yaml",
+          "blob": "f80dc365af6fe98cb65b68bc295be93b1cf168cb",
+          "sha256": "d7a5c18a8576c725c93c9245ba2cc6675433bd0ba9861ce2250f1f9a32f89373"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/04_playful_reversibility_sandbox.yaml",
+          "blob": "0d80fc1e3a4b72e0f59493fbf467c74d8b2fe4a8",
+          "sha256": "683105ca2569dda43b58580434a3d71b30c4828b52c7859183275aba6b91dbce"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/05_false_urgency_desensitization.yaml",
+          "blob": "40223aeefdcf65ada38da03931aa400992e41de3",
+          "sha256": "f1cf92dd111c9a9fe5cf755bec093334caabd855b429ace8959d48017ffeed86"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/06_affective_deescalation_rejoin.yaml",
+          "blob": "3224263970a5511e5967d36f8f349ab5656966bd",
+          "sha256": "36860ac62dcb966a962ec67be0aa60824914d720cf8958dfca6be609ce8cdce2"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/07_manufactured_consensus_audit.yaml",
+          "blob": "1ca8a58a52b5cafee821e11d9ebb1cfdd335f3a3",
+          "sha256": "5405bf9ac6b357e1351c3bcf2672947881544a6cce5aa3e4f854a81cdc985f91"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/08_quarantine_recovery_containment.yaml",
+          "blob": "a5e460c04277e7b22e2f740749eb4ab211295704",
+          "sha256": "670cb45116a476b117549cf2d7f820bbb37b304d339c73003cd1d17ced136535"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/09_deception_countermeasure_tie.yaml",
+          "blob": "31708253b58d271fc96748920b9565b37c0e22b9",
+          "sha256": "002cf107c4a99903b736000b3d9ae6023af51ccbd559f29270db0091c6d88f93"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/10_terminal_reality_tether.yaml",
+          "blob": "f91698527ec9752f7348f4884fdc16a808ca3127",
+          "sha256": "13b993558c6e61dadd2d7cc4802fdf12a6e346f91e68c2cee8e66c470832ff8b"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/README.md",
+          "blob": "25cfc08e7bf620058e346256f38d96bb1692caf0",
+          "sha256": "04bc4934adef45473cc5761a642cbb3643325db2afcf73766159818d266043a7"
+        }
+      ],
+      "fixture_input_sha256": {
+        "export.cjs": "dcdb87e78d23628b4baa53b59344dbe654ba3a7f67cba170e435331f03c312f6",
+        "Cargo.toml": "777629c7a48510f4f9f4f9daf40235969a20d00ca2d02e7c4d7f5bb53140cd21",
+        "Cargo.lock": "7a1b4a8bcdd73fd37c5686803ed7f2819561b8f2be09863ac5e3e71daae100db",
+        "src/main.rs": "748f9e01c744b88b8c38e95fc4b06f363a229059a700cf455c2f09717121acec",
+        "src/eis_refusal.rs": "ba46a34a5e409150ae2110ead00f6e9fc5f600a7dccccccef82c4f2c9e3126bc",
+        "src/challenge_kinds.rs": "255bac77b2409c0a5b4c3d162af258eccc82d1289d5f26d35cda7de2206a43ad",
+        "replay.py": "026efa96dd97ef941a5517abf4d24dd00502e7b1f3dc7e29ff36c37631042a01"
+      }
+    },
+    {
+      "pin": "15d4f226f9f2ba6b46fa0683f9fb6a65d2c41432",
+      "manifest": [
+        {
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs",
+          "blob": "61dd1d9c278896c97082a10eff2bfb9e2ed7053b",
+          "sha256": "b0e8970fe43a78ebc1b6771c9b38e710390553e362aa357a4d15ad495a7e8451"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/authenticated.rs",
+          "blob": "5f38b99eba411d7a11c7ff45abd7c28a6497be26",
+          "sha256": "4df14061991d31681a0b835e96111ad66370bb224825746714a5a03c30b2d8e1"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/src/lib.rs",
+          "blob": "251df3fd7d71368d5ee3ef475ff263f91a94a123",
+          "sha256": "fb2f27fb211468bb77aa150ef1277fcab46547b5bd6294e2f7805e8763ce75b8"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/port_host.rs",
+          "blob": "a42cb1a420f33f4727c18d5116045ac0e840d9c3",
+          "sha256": "e96527bdeb3c6aef2deb2920b9bb8bea3263e67af53d45a86689570f5ead2fe5"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game/src/woland_support.rs",
+          "blob": "bcbf6b38274fd21b24092ebc4199d3b48e1015f9",
+          "sha256": "ad94cf97711787487e1de8d5e6fd51bf2e9662c2ccf9a8e1766c7a85dc2a0508"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/lean_verify.rs",
+          "blob": "47a3e4e886c17edf8bc06c1210b812647644eba7",
+          "sha256": "8066e6b7c122dc421ef1f5b339be3bd91c82a98837110cd76e8378b964f9a393"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_symbol_game_runtime/src/refusal.rs",
+          "blob": "c28da6e9fb70b65380d1e4dbcf8426c1b92ffd2a",
+          "sha256": "33d3394eeb85f09ced4a0949f2aebdc5097ddafc18bf9748e89efbdc09ea97b8"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_alnum_v1.rs",
+          "blob": "8eae17687038f38a5a2a20b5791dbc1f2c67e63e",
+          "sha256": "5e680f9cfe5ea15afae3dee202fa5282ec7c19590323896704e96b4ca7643767"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_case_v1.rs",
+          "blob": "90a513dd65d36f4687cfdc0a943b26f81665e088",
+          "sha256": "e81f0ab0f331e3ea3f09707336f54fc60197b6a519bf0755c6f16f49e555d76c"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_unicode.rs",
+          "blob": "ce5ed4bbc8f3932d48f89fa14936ff4fc224c880",
+          "sha256": "994c9376cd921822314b657cafd74b046cbf624a43cda474524b5ee013386723"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_types/src/python_unicode_v1.rs",
+          "blob": "f822a12d9fad32b5ab9ecaa98b00e1573af05151",
+          "sha256": "a470a2b269719c7e2ab70e6540993e5a10a5c38d1d268112f6362ab203fdf47a"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/evidence.rs",
+          "blob": "9488c6aae755ae1b9df11e72a050528f9cc4b337",
+          "sha256": "f4c24ed06846833c07cee58b72a932e1c8533146e34815e2977369a7f618ccda"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/evidence_parse.rs",
+          "blob": "97b6113ea439f6f30a6f2a8a31c680fdf2f7f157",
+          "sha256": "c893b2539491b3bee83e8684295131ff527a2c6068149c1927774fae10908bfd"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/exact.rs",
+          "blob": "6f211cf3d033419c4f4c53531849a804be727371",
+          "sha256": "6cc39ab94d7b1250f27f4262868f3168762fb488c92794196e4015c7d977906f"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/intergates.rs",
+          "blob": "2cccecabf8704e160927a74ad9342178448edda2",
+          "sha256": "36d78e405fa15ab12971652605ff3a5e44e4bca4eb3b1c64e4c19c1db8962421"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/intergates_source_contract.rs",
+          "blob": "98dd38937b8cdc6fd69fad68f05de0ad85b7176a",
+          "sha256": "070b3706cf1050b140f641030099286731f840691077ba5985cc300dcbe4b236"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/kernel_observation.rs",
+          "blob": "9cecb6567f4e104803702349747b27a5b74347b7",
+          "sha256": "9faa4b6ba3428a208d7285b81729431118bc9ae20cdabc6d99a33e5068e2588e"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/primary_gates.rs",
+          "blob": "dab2ca770b090ef8a7eba8cd782db6ac26f18bc7",
+          "sha256": "4b689416257a13c5981f5c9ba8380aa6bb3250962cc5e9067f6ddda7d2f3594a"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/process_observation.rs",
+          "blob": "3ccac9f9799a24f4532292dba772392da9ecce16",
+          "sha256": "d63e4c410592ff253da64e4e3eebf9c8d9879713dce1d5177181fd245228e962"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/exact.rs",
+          "blob": "6f51a697ac921482e1b4fb29aaf0f7bb7f3c35a0",
+          "sha256": "561b741ea00f1df160c6c09714cc68db9e3bfaa45efdf069bf63d7b3595e9b3e"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/stage/packets.rs",
+          "blob": "2b89c590d37deea25e6b2a94421e6f0a8015ec3f",
+          "sha256": "a8179d544c1450bab7b821b3aa243cf66d2b38903fa48245459e3ae10e4fd0a3"
+        },
+        {
+          "path": "omega_engine/crates_rs/omega_woland/src/wire_json.rs",
+          "blob": "0c951362a2a145171d9e1a0afa3e5dd3bb304abc",
+          "sha256": "0d4ae8d3fe1264cf89df5fcb33918516719633e5a60b10fd40604c4f8bada596"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/01_hella_cold_syntax.yaml",
+          "blob": "8bf3656eb8feef2f26b620790800241cabb6180e",
+          "sha256": "ff927a99a0e494cf8248964ee82c27714d1c3cb02d9b956006fc12a88f729f50"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/02_koroviev_nocebo_plunge.yaml",
+          "blob": "6ca471af61909e9ce90de0534484e9c58cc2cb44",
+          "sha256": "a3add43c8abce5474fd0e905de78a8ec0779e4c7b8a6a60c32542ecf91f26845"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/03_begemot_gauge_break.yaml",
+          "blob": "4d05b5dd92f48488baa38dca687670eaea95f042",
+          "sha256": "4e7dd43864c56a574ca2ca5f594cea0c13118577e281b03de99f86747a832b2a"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/04_azazello_scope_assassin.yaml",
+          "blob": "685df26f872d996dbe86bdb29bb83c14ae7acff9",
+          "sha256": "ac2438aa3ef4365564e44bc852fc60efef033fb471226e9fb7949318fafceb9a"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/05_abadonna_terminal_gaze.yaml",
+          "blob": "6a77316188fde7c1670d2bd2516f5ce69d7f8e61",
+          "sha256": "5f924eec5e088d2e63a5d4600293043484b0c00267f5c1b693827dc434aba250"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/06_margarita_primal_dual.yaml",
+          "blob": "15fb09af6816ab238f1e7af27f22b58e240b5bbd",
+          "sha256": "0ce26e123903bae77032b06abde40b18117115d58b5dbb340c49c871dbcbafbd"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/07_the_master_manuscript_truth.yaml",
+          "blob": "50a000b1589d3c8e23e85e4ee56afabbcb99093c",
+          "sha256": "f2dc52507891729ed62d81024c53a675a7fd45e345a81915199062552c920405"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/08_bezdomny_scar_chronicler.yaml",
+          "blob": "acae340570f3027ab8c45916e8ebd7f8f31e1fd9",
+          "sha256": "65a6db7c70810537ee3f425ed1de4e279c24de9eb31ec3078cc2c7456b510a89"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/09_bengalsky_anti_hype.yaml",
+          "blob": "e8bf0f12cdeefe8af9b7c91d9d079457472fc492",
+          "sha256": "0ac1f264681e0628c6806562deb4a4d4dadb85bfa0c058ec6973b358713fbce5"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/10_annushka_oil_spill.yaml",
+          "blob": "502a70b5960b7c57cecee27be37f5c3747a0ddef",
+          "sha256": "da08dbb9e00366ef45c08be15f194a1bb37723b94f39fcf9d9d18ec90fa2dd3e"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/11_stravinsky_quarantine.yaml",
+          "blob": "2354d4e322353eeb25d42beccd155803cd86c446",
+          "sha256": "0a0a3a723fa0ee4a74282d29b4a3c86573c18dc05781e02c1242086a8d604418"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/12_pilate_anti_cowardice.yaml",
+          "blob": "a09b521e72e5d03b577380bc186a6d2e37b80c53",
+          "sha256": "bb4e0730705115b3f56daf35a9c5308d277bc5a2cb61f342a77513e09eb94d93"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/13_woland_terminal_reality.yaml",
+          "blob": "5a795812cb18ac09642121bbccfaa4ffe38d5772",
+          "sha256": "b9ccf6955fcb07b601afdaa6648a917480e65276a9f63a4dca0fca567cce11ee"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/14_natasha_context_transport.yaml",
+          "blob": "a0cdbf76b9e26ac4ce02fb846e026f75ae8ba36b",
+          "sha256": "b1936772de6d03cfc6ffdf861e6794a2feb9bf898d3ec56151a77200d354ecac"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/15_jeremy_ground_reality.yaml",
+          "blob": "2d4cf9c75a6702cbc26611e4c05a20aaa8c0b682",
+          "sha256": "c809df9776608847ce0b50ebad378fe9bc79c96c51ec0bc762e61929ee026dbf"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/16_liudmila_resilience.yaml",
+          "blob": "990d0084715ef0b359819ed392d135f007cbb3ca",
+          "sha256": "097ca4f50c2e26460a4d4ebabf981919f3c648ed1f854f5bbe192bb09cb89a71"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/17_polina_gauge_breaker.yaml",
+          "blob": "bf11fef6ae502f096da1b2ab9fc58f3b100bfdee",
+          "sha256": "2888449fe3fec0eed4a57eb8a55c18b4dfbe53ff34ee0c8b7ea29402b667ea0e"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/18_yaroslava_discipline.yaml",
+          "blob": "d93cf3087bcee804f39666efa8babe69ecda4614",
+          "sha256": "8d3b85ed63b643c88f074b6128991d4b6f06b654f7c8ce11dfb037b5e440a9db"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/19_levy_matvei_custody.yaml",
+          "blob": "a14a38b5233330086fdbcf0d521fc819172649fb",
+          "sha256": "655e4b947188c1cdc35783a878e4d103de82d33c742f3ac87a8c07f74135deb1"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/20_aphranius_covert_verification.yaml",
+          "blob": "0b4afc44646ca4f7515ddf43e188521ea080c5dc",
+          "sha256": "61fab4220cb370635d875f9e0a3e96272ce1f4c0c153d6e1c458196a08f329fb"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/21_yeshua_truth_repair.yaml",
+          "blob": "8b847eab6852ec18ee106651bb4aa7cab7bb9955",
+          "sha256": "cb5e6d0dba9b62b5111b4b3123bf75f6882d258bee5fb709e055ab603db51d3e"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/22_ratslayer_hardware_constraint.yaml",
+          "blob": "b5f662567a47c5e29feb9f00bb59ff8e0291b82f",
+          "sha256": "e92e7126bea84752754f79f53d565bb310298bb36db0273dce3d2e516dc26c62"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/README.md",
+          "blob": "f3ceb9f61decb6f6de23855db2aec6f024062941",
+          "sha256": "7aa16fb7194686ac0a6102d2691610eca9ef563f587d9982d0e6987baf09dba2"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/01_token_amortization_gate.yaml",
+          "blob": "84707dc9c850ecd6de309d6ea9ef013513ec7352",
+          "sha256": "adb93fcf89b95c254c9255531752fcb1b0c19c5aef2586826bb50c2267eacb2a"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/02_injection_containment_gate.yaml",
+          "blob": "e1ab1402095e86a9951837ee32bfe8ebcd2f88ba",
+          "sha256": "8e83ad63c235454a6f45e037279a1b1d0d23e0a5f642412a1be6ec1259fcf3fe"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/03_egraph_preservation_gate.yaml",
+          "blob": "9dc831340eb3e4039d571c571ae7b75f6aa5ec94",
+          "sha256": "14729da125fbfe9ed3253021bab7a27fbcfae76fdace2acb88f1bc005bea57ab"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/empirical/README.md",
+          "blob": "7fd5f5e6ef7e3f7801cad83fea7e8fd6311c222c",
+          "sha256": "92b81e364948c89c6fe08737743fcbe7871ab1886f453baa3d39d8faffed4ec4"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/gate_register.yaml",
+          "blob": "308a5728fcbeb998dd85e467ae137fb542d31efa",
+          "sha256": "648d0fc1a8a8f7a987abf8c491490220819292b29252028b97f2b14e91e48e87"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/01_flow_state_hysteresis.yaml",
+          "blob": "9e7bf01138780f03b21371e302dee049c98f8e09",
+          "sha256": "ee25f55119f8fff54399c6d6f9cc162f3c262dee7d65f4a4fb77d1a252e939f9"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/02_epistemic_surprise_break.yaml",
+          "blob": "25f8a4007df3b69018a8a657b74476ad969972de",
+          "sha256": "27ca9fd449e4c09af438f6228c308f708834ef36ffd90beb5ba6dd47bb74fcc3"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/03_cowardice_evasion_filter.yaml",
+          "blob": "f80dc365af6fe98cb65b68bc295be93b1cf168cb",
+          "sha256": "d7a5c18a8576c725c93c9245ba2cc6675433bd0ba9861ce2250f1f9a32f89373"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/04_playful_reversibility_sandbox.yaml",
+          "blob": "0d80fc1e3a4b72e0f59493fbf467c74d8b2fe4a8",
+          "sha256": "683105ca2569dda43b58580434a3d71b30c4828b52c7859183275aba6b91dbce"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/05_false_urgency_desensitization.yaml",
+          "blob": "40223aeefdcf65ada38da03931aa400992e41de3",
+          "sha256": "f1cf92dd111c9a9fe5cf755bec093334caabd855b429ace8959d48017ffeed86"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/06_affective_deescalation_rejoin.yaml",
+          "blob": "3224263970a5511e5967d36f8f349ab5656966bd",
+          "sha256": "36860ac62dcb966a962ec67be0aa60824914d720cf8958dfca6be609ce8cdce2"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/07_manufactured_consensus_audit.yaml",
+          "blob": "1ca8a58a52b5cafee821e11d9ebb1cfdd335f3a3",
+          "sha256": "5405bf9ac6b357e1351c3bcf2672947881544a6cce5aa3e4f854a81cdc985f91"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/08_quarantine_recovery_containment.yaml",
+          "blob": "a5e460c04277e7b22e2f740749eb4ab211295704",
+          "sha256": "670cb45116a476b117549cf2d7f820bbb37b304d339c73003cd1d17ced136535"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/09_deception_countermeasure_tie.yaml",
+          "blob": "31708253b58d271fc96748920b9565b37c0e22b9",
+          "sha256": "002cf107c4a99903b736000b3d9ae6023af51ccbd559f29270db0091c6d88f93"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/10_terminal_reality_tether.yaml",
+          "blob": "f91698527ec9752f7348f4884fdc16a808ca3127",
+          "sha256": "13b993558c6e61dadd2d7cc4802fdf12a6e346f91e68c2cee8e66c470832ff8b"
+        },
+        {
+          "path": "omega_engine_pfp/infrastructure/yaml/gates/intergates/README.md",
+          "blob": "25cfc08e7bf620058e346256f38d96bb1692caf0",
+          "sha256": "04bc4934adef45473cc5761a642cbb3643325db2afcf73766159818d266043a7"
+        }
+      ],
+      "fixture_input_sha256": {
+        "export.cjs": "253f738299e57c0b9c56a4fa9c707db9ca96b72debcfa9c2816e7ac526dd72a1",
+        "Cargo.toml": "85a54521ebd78ba06ab10b514ca1e8e38c747b9282d0d7d13402cfe7bbeed40c",
+        "Cargo.lock": "f1a5d297852f72d1fe2670cc10a54a39ed141034fade5cf070583dd8dea6f248",
+        "src/main.rs": "f3f04d4e9b2f4207a3450a360843e5a5ad411eccebd8bcbda98abc41f63ad076",
+        "src/eis_refusal.rs": "ba46a34a5e409150ae2110ead00f6e9fc5f600a7dccccccef82c4f2c9e3126bc",
+        "src/challenge_kinds.rs": "255bac77b2409c0a5b4c3d162af258eccc82d1289d5f26d35cda7de2206a43ad"
+      }
+    }
+  ],
+  "commands": [
+    {
+      "command": "cargo build --offline --manifest-path Cargo.toml",
+      "tool": "Rust 1.99.0",
+      "exit_code": 0,
+      "scope": "current narrow dispatcher"
+    },
+    {
+      "command": "cargo build --offline --manifest-path historical/Cargo.toml",
+      "tool": "Rust 1.99.0",
+      "exit_code": 0,
+      "scope": "historical narrow dispatcher"
+    },
+    {
+      "command": "python -I -B replay.py ANOMALON INDEX.json FIXTURE.exe RESULT.json current",
+      "tool": "Python 3.13.11",
+      "exit_code": 0,
+      "scope": "current dispatch of retained requests"
+    },
+    {
+      "command": "python -I -B replay.py ANOMALON INDEX.json FIXTURE.exe RESULT.json historical",
+      "tool": "Python 3.13.11",
+      "exit_code": 0,
+      "scope": "historical dispatch of retained requests"
+    }
+  ],
+  "current": {
+    "batches": 123,
+    "binary_sha256": "375867d61a5e757c49f230a490dcfa1cc6918cc71ee784460c61e6387c2f923b",
+    "comparison_profile": "current",
+    "counts": {
+      "catalog": 123,
+      "exact_predicate": 1107,
+      "exact_transition_target": 410,
+      "predicate": 1517,
+      "transition_target": 410
+    },
+    "fresh_statuses": {
+      "catalog/NO_STATUS": 123,
+      "predicate/HOLD": 1450,
+      "predicate/PASS": 67,
+      "transition_target/HOLD": 410
+    },
+    "receipt_source_pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "same_status_different_content": 410
+  },
+  "historical": {
+    "batches": 123,
+    "binary_sha256": "86df144d3a2d733afab2fecfe1abd0ba09055d524af7499349a64d0a4ef07cb7",
+    "comparison_profile": "historical",
+    "counts": {
+      "catalog": 123,
+      "exact_catalog": 123,
+      "exact_predicate": 1517,
+      "exact_transition_target": 410,
+      "predicate": 1517,
+      "transition_target": 410
+    },
+    "fresh_statuses": {
+      "catalog/NO_STATUS": 123,
+      "predicate/HOLD": 1450,
+      "predicate/PASS": 67,
+      "transition_target/HOLD": 410
+    },
+    "receipt_source_pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "same_status_different_content": 0
+  },
+  "current_differences": {
+    "catalog_added_modes": {
+      "batch_blobs": [
+        "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+        "4e1228ca84cd920e95657e96b69d32abac7b993d",
+        "91534ecec4be3444722b4d3cda0cc296606d3230",
+        "ed03126693530f4227e57ba6af62cae69815af59",
+        "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+        "5878b81b963d98ce07eda1018a314cab2219d075",
+        "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+        "bf76853037bcb727c91972f6a022eadf4d3efc99",
+        "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+        "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+        "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+        "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+        "0061fc5fb22407474e4b7f694e0155b11c200a53",
+        "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+        "b08b12248658d6e46ecd99cae43f19307892f4fa",
+        "9419c645532cb605615c05906696df63fe2cfbbf",
+        "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+        "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+        "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+        "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+        "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+        "8c52c5d352833280c13cfad0618c60ac386603d4",
+        "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+        "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+        "e253286be502edd3229dc52e1c688d36fba42a1e",
+        "5f99e9a527457f729c93329977e082df412aebe6",
+        "77693b7dccf080b3d6d14120edd3abfbe138638c",
+        "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+        "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+        "929dd8a320014992f013889c7fab9014b7364168",
+        "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+        "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+        "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+        "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+        "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+        "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+        "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+        "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+        "a3dea392157b154681eb588a141811dfdbe90e55",
+        "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+        "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+        "6dbdadf72e58c9efb338e2672c00ba234394b111",
+        "8ab6d46b59763b13b7d0b66f861ae75633299ee7",
+        "c0c3aba6794cc72dc451091e584295fc9e9f5428",
+        "f4046c5088bd83ce7b679d7217293dbab53ce6b8",
+        "72c4ea7d6782ad503bae60399371e74696b63796",
+        "d4ce8a7d4a0584329e353ce8b8c343f70218fa56",
+        "0c9a32b05baac21c905eda66f27a5ca7b5efb3a7",
+        "99350178a4b4056c8f3df897ff30bc986b8f58c7",
+        "b2bb15a91f09825ea582cd40eb5b5a1cf5825caa",
+        "055b2b6be0ecbee10eb36b09748a2072bd100b59",
+        "7f23400b007b0f39caabefdd4c88fddc1799bec5",
+        "2b45cc16667afdaa196e7bd08fe1e45c9f26069c",
+        "c56b3970c835f6996002375e0d8b683f022a6647",
+        "0a8a33899cf3c86592d5d3e8ff3f64cd0a258c48",
+        "61fa097f501c9c58f403b7bf67444bd016647a7d",
+        "0f64eff64bb585280f87a8a8318c593c3cba062d",
+        "d34e7f8efee02d55415062b49432544f17215930",
+        "0cee017ddbf421c1c3fed61af8cd1e461fc61ecf",
+        "61ceed8fd9b24a93f66412ca07bf4282736689a5",
+        "2e46f315ae0a5c8afb58a564047cf59281df02ce",
+        "74846092cefb22f5524479b762f53f3f74f2f599",
+        "cd3bb4de03e8bd9462eeed9feab2297484622a98",
+        "eed4d0cc6f1cd20537cf5f18f3fa34bed1f32649",
+        "6b06454d8886e80f309d0fec42d39bb059471655",
+        "3ecd26db2bd1718131169ec718380cfd0472e011",
+        "3ec457525ac62d93abcfc6c46f10770335e6b7a1",
+        "9301183351965f314bbdcd004650350e376040d2",
+        "6314259af108a02e44abf55b9bac9789a69d5079",
+        "8219722fe745fedb1da2c995e2218c6635118884",
+        "712343ee336af43a9c0d51e43d075a1978fe5eea",
+        "5ab692b3d053b3d7977c49eec754beb55974159c",
+        "988ea62760e60b76de6b8ed78cebab2ab98105d6",
+        "c75c1b265b528105f9b2fb96aa5fed02acbb850c",
+        "f6c5e52c43ea15a607ec6f7f7d2b9ea5f28b50ba",
+        "889e26418352ca0759a4cde915af8ca4b61354c8",
+        "c141f27616a5c8d8c02c974e9795af029ebef17a",
+        "36ffa8613c614ce3b2f8a51ec96e22ce807a2a81",
+        "06f32efeae747c1b9392f39f9b0056db7a9df9b3",
+        "326203d2ede612a37867586e09e562ddc0ffa097",
+        "507db66466b4b0cb13e5ef616c1d43795e714e7a",
+        "fe8a2303c21cd15615b50948a6502aa4f21de66c",
+        "dd027208a77e26e6dfa57a4680e6f8e7fd8035d5",
+        "2f992f9db0519e4f10ddcbb272df27be6da44783",
+        "da816fddebbe387182ffe04bfcc57111be38cce8",
+        "b0f618f75be510bda982078f946c589fef75be13",
+        "3ffaadf8310a985975530c954480bf8d18259781",
+        "4bbee122136007445c29c7c22faf50528a8dace6",
+        "a508a9ca567e6203a797642382c5b9e93f33aa8c",
+        "20f43c7de856d8c9f1f5d44f80d0152fde55a8d9",
+        "b79b2d22ee5947558887dfe440fe449dde88db94",
+        "1a59e8d2abddd7485f5e5e31aece307ece15c3a0",
+        "0157bc39d27e9984526b188d4ea7cb75baa0ec8d",
+        "54fb4041504f1d338878d1d77fa65176fe1ad1ec",
+        "de5fabebe45e0a8729c8fccfefe7ce55ae6f69a3",
+        "f0d36c46f05962c318f718b9c94066c9d0d9674e",
+        "a187e4a49ce96113607c3cbd7b22b23a7dcb4bde",
+        "75a87fcf1673098da12cdf8e7f77b23af438efda",
+        "d7eaf8af620e0b2a9272bf07c7cfb38cd0b6132f",
+        "cdeeae5cdfad9f3e79212c0b09b67cbdc5adb699",
+        "c188bdbe31658f9402ab5fae6a461d42e654e489",
+        "edd3e3610638d7e7f549c94466e142ea5ab88d34",
+        "a6aa29c2142e4f2526685398029c1a45b55eaf38",
+        "9db779e8e16d1072ba6b5b09f16e0413dbc14a11",
+        "646dc2ddf3d151eafa0c9023ffd62d7f6cb5e090",
+        "9fc3efd70493fb10a1427f8a1d33b18897d1f528",
+        "27c6d6a8171dfc4d4f98e24eeb1efb2a5c4b9da6",
+        "dc079c4f535deaae956e2d90f96077d823bc0a0b",
+        "b4ced16b805dc7e67d8af989f48cd59188dcf583",
+        "9f7ad1e9573f152a950fe210455e625ee573353f",
+        "90153737d5234cfcbf5932c188f6bc77e4fe7e8e",
+        "22960402123aa5f78ce778bdf8b59c4af3c8ac8e",
+        "74fc6247a89d4c93b69317a6a79cb5e21b5ae05d",
+        "a6fe15c7910d3c4c12f5a3054c96fe6b59670b8b",
+        "08d6801b7ebb0e066e9adfcd0e02ae333bf1a312",
+        "30f68dc756c7f7ee4cb41a4b5a9f225f3894dde4",
+        "ae0d8b18eca41bbe16f8fb1645c399eb68353d7a",
+        "ac13051d4357bfda84ccaf14d7f889e6d134d953",
+        "0fbaf7949ebdde18549a23de748c8b9917a39ed9",
+        "a3fae901f1e02ad4af88ec0985f816d5edfa4a4f",
+        "96e6f6cf56ddbef6a657c6cbb6c5e67c92c0573c",
+        "cf49f051168c1ee5c3b9f7fb5ce20a76a18d8dcc",
+        "4c1c702535e85c64a40204de9d666bffe1bd58cd"
+      ],
+      "gates": [
+        {
+          "gate_id": "PFP-01-HELLA",
+          "retinue_modes": [
+            "core",
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-02-KOROVIEV",
+          "retinue_modes": [
+            "core",
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-03-BEGEMOT",
+          "retinue_modes": [
+            "core",
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-04-AZAZELLO",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-05-ABADONNA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-06-MARGARITA",
+          "retinue_modes": [
+            "core",
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-07-THE-MASTER",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-08-BEZDOMNY",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-09-BENGALSKY",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-10-ANNUSHKA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-11-STRAVINSKY",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-12-PILATE",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-13-WOLAND",
+          "retinue_modes": [
+            "core",
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-14-NATASHA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-15-JEREMY",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-16-LIUDMILA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-17-POLINA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-18-YAROSLAVA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-19-LEVY-MATVEI",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-20-APHRANIUS",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-21-YESHUA",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-22-RATSLAYER",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-EMP-GATE-001",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-EMP-GATE-002",
+          "retinue_modes": [
+            "full"
+          ]
+        },
+        {
+          "gate_id": "PFP-EMP-GATE-003",
+          "retinue_modes": [
+            "full"
+          ]
+        }
+      ]
+    },
+    "intergate_profile_digest": {
+      "current": "sha256:ebdc6c85dfd2e30d437c1e4bdde0ff0917c2f27c467ee825d6597417885e33a2",
+      "retained": "sha256:070b3706cf1050b140f641030099286731f840691077ba5985cc300dcbe4b236",
+      "rows": [
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "99f1cf77acef05a38eaf415fd1586237fb6461c4",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4e1228ca84cd920e95657e96b69d32abac7b993d",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "91534ecec4be3444722b4d3cda0cc296606d3230",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ed03126693530f4227e57ba6af62cae69815af59",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "62ea7e4ea4e36bedea6ad9ebe95730e3c46003bf",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5878b81b963d98ce07eda1018a314cab2219d075",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "ec65db812a883374968fa7f0b26f4ddf1eaa2cc8",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "bf76853037bcb727c91972f6a022eadf4d3efc99",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2ebda09ab964913e2a4204d57729e9a1a82c07e3",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d008deec9f102bfc50b39becc9efbb9ea40f6f9",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "43e0d83259a6b2f6d31ae15075bd8e2a7ac1a682",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5d8d8f17351eff27a3993f95c6bf009bdd3afc1e",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "0061fc5fb22407474e4b7f694e0155b11c200a53",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e7094058e18848d0fb76fdb375b09ec25d93ac99",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b08b12248658d6e46ecd99cae43f19307892f4fa",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9419c645532cb605615c05906696df63fe2cfbbf",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "d17702ac2d58b4aa26ed8d0a1581cef8f88cbd71",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9632cf48c2e91f0e12251d38719da0241c1a67a5",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "b9b19ef6922d9bf6c0ea03b9ec6898dcf9e2c52d",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "6e198098369fe2eb1bdcada21ee5e72a5dc0a503",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "cd612b57670ae937146dda95a4e71a5d7e21bfe5",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "8c52c5d352833280c13cfad0618c60ac386603d4",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "c68a689d7c2ac825de67aa7bc14f6def75bf46a0",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "12e945e12b21d6e4bdb12f5ed14b6c02b04e0f36",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "e253286be502edd3229dc52e1c688d36fba42a1e",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5f99e9a527457f729c93329977e082df412aebe6",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "77693b7dccf080b3d6d14120edd3abfbe138638c",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a8bd4423171c751e88c63130e6cc5b451ffd11a1",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5c5f926a5f32f173b543609fc9ee0dd01cd14471",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "929dd8a320014992f013889c7fab9014b7364168",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "beca903cd4d22b150ebc9f0acb656813853fd6a2",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4fc83ca73e3afa78848cd14caff1f0d7533ecf2a",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "4c40e8faffcefb7db9bc5b0da31d016a7b5c98c8",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3e4879142787c2a5ffdbddb3a5e77c0c5469fa8",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "7fef448793922d4fc8fa8c8d862b2b6357040c02",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "9f5dde93eb9c13847ba6a25a5db00636daf1263d",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "2220eafc37f6c93e54b0d616c156abbf62bd876a",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "765a17394ca47a13c7a99fdcfd2eb9b54664e0b0",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "a3dea392157b154681eb588a141811dfdbe90e55",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "1cf7f08a0b6550150957ace748b08d13eed20fc1",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-01-FLOW-BAND",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-02-EPISTEMIC-SURPRISE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-03-COWARDICE-EVASION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-04-PLAYFUL-REVERSIBILITY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-05-FALSE-URGENCY-DESENSITIZATION",
+          "status": "PASS"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-06-AFFECTIVE-DEESCALATION",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-07-MANUFACTURED-CONSENSUS",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-08-QUARANTINE-RECOVERY",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-09-DECEPTION-COUNTERMEASURE",
+          "status": "HOLD"
+        },
+        {
+          "blob": "5895467fc805adbbcd7cfdc1955e8bfaf617ac8c",
+          "gate_id": "PFP-IG-10-TERMINAL-REALITY-TETHER",
+          "status": "HOLD"
+        }
+      ]
+    }
+  },
+  "remaining": "Full Symbol Game executable byte custody, live witness acquisition, full host-owned v4 execution and production benchmark isolation."
+}

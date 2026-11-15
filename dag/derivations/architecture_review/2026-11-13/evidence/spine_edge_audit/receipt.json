@@ -1,0 +1,144 @@
+{
+  "scope": "All 47 arrows in the declared 33-node spine. A same-name token observation is confirmed by reading the local declaration before it is treated as a proof application.",
+  "edge_counts": {
+    "OPEN": 36,
+    "CONDITIONAL": 9,
+    "PROVED": 2
+  },
+  "old_top_level_locator_occurrences": 200,
+  "pinned_files": 131,
+  "proof_bindings": {
+    "POINTED_FLOOR→WITNESS_LICENCE": {
+      "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
+      "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "decl_line": 342,
+      "application_line": 344,
+      "applies": "WitnessedDifference.PointedInitiality.d2_initial",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "narrow_scope": "Conjunction of directed initiality and impossibility of a licence in any irreflexive licensed relation on Bool.",
+      "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+      "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:344"
+    },
+    "PRICED_OBSERVATION→HIDDEN_CHORD": {
+      "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
+      "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "decl_line": 207,
+      "application_line": 212,
+      "applies": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "narrow_scope": "The generic optimizer returns the minimum read price in the two-state instance under the two feasibility hypotheses.",
+      "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+      "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:212"
+    }
+  },
+  "local_same_name_bindings": {
+    "CODA→CODA_CS": {
+      "target": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:64",
+      "call": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:66",
+      "local_decl": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:39"
+    },
+    "CODA→CODA_FDA": {
+      "target": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:40",
+      "call": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:42",
+      "local_decl": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Foundations.lean:27"
+    }
+  },
+  "new_lean_reference_count": 2,
+  "lean_version": "4.33.0",
+  "lean_modules": [
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/PricedObservation.lean",
+      "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/EditableChordSquare.lean",
+      "sha256": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+      "sha256": "9e77f974c33cab668767e136baa3383b212f268e435e30a50200c71b13d6a10e"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+    },
+    {
+      "repo": "omega_codex",
+      "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+    }
+  ],
+  "proof_replay_axioms": [
+    "'WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest' depends on axioms: [propext, Quot.sound]",
+    "'WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy' depends on axioms: [propext, Quot.sound]",
+    "'WitnessedDifference.ExternalWitness.exclusion_not_loss' depends on axioms: [Quot.sound]",
+    "'WitnessedDifference.ExternalWitness.licence_three_distinct' does not depend on any axioms",
+    "'WitnessedDifference.ExternalWitness.triad_initial' depends on axioms: [Quot.sound]"
+  ],
+  "exact_edge_ref": {
+    "spine_path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
+    "field": "[].incoming_edge_audit",
+    "check_sha256": "e14325fd8859ebcae663991cd3c749c2ece4760aea85a998cade9a7ba04d5d36"
+  },
+  "commands": [
+    {
+      "command": "node audit.cjs",
+      "exit_code": 0,
+      "scope": "Pinned git cat-file --batch content and locator verification plus lexical candidate scan."
+    },
+    {
+      "command": "lean +leanprover/lean4:v4.33.0 --root=SCRATCH -o MODULE.olean MODULE.lean",
+      "exit_code": 0,
+      "scope": "Nine exported modules in the recorded dependency order."
+    },
+    {
+      "command": "lean +leanprover/lean4:v4.33.0 --root=SCRATCH Probe.lean",
+      "exit_code": 0,
+      "scope": "Five printed axiom lists."
+    }
+  ],
+  "scratch_sha256": {
+    "audit.cjs": "cb4ed5cc2b9f333a3e80bfe18648ac88ddb43dcfc7daa1408448e71d246c43c8",
+    "source-audit.json": "d8ee2144a33aac9119425531fc55a016328dfd12c154ab1d6a56f181cbe5142d",
+    "lean/Probe.lean": "7744b499f0544a26636e26b2a029b5a65123bc42c9457d057880c3b810a14983",
+    "lean/order.txt": "40c09cf751b5a8f6f2548477cf1659a4466db1a845133fdb95da8f41284ee13f"
+  }
+}

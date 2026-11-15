@@ -1,0 +1,56 @@
+{
+  "schema": "omega_codex.f2_interval_registration_validation/1",
+  "integrated_main_commit": "58aa45962e5264e775331ad79a5df28dd221219a",
+  "registered_der_node": "DER-9127",
+  "new_mathematical_theorems": 0,
+  "registered_theorems": 24,
+  "checks": {
+    "rust_workspace_build": "PASS offline locked",
+    "lean_default_build": "PASS 434 jobs",
+    "registration": "PASS 2, including explicit Lean type and axiom replay",
+    "interval": "PASS 5, no ignored: 8 rejected Lean mutants, 40 exact rows, 19 rejected corruptions",
+    "existing_f2": "PASS 5 with OMEGA_TEST_LEAN_MUTATIONS=1",
+    "f2_receipts": "LocalCalculus and ActivationScore verified unchanged",
+    "engine_receipt": "EngineEvidence verified unchanged",
+    "engine_tests": "PASS 10",
+    "fisher": "two targets compiled only",
+    "dag": "PASS 591 nodes, 1869 edges, 374 modules, 10084 theorems",
+    "atlas": "PASS 591 nodes",
+    "graph": "PASS 247 across 10 targets, including transitive-import omission and edit controls",
+    "audit_and_gap_catalog": "regenerated on integrated branch",
+    "spine": "regenerated and checked by graph suite"
+  },
+  "evidence_limits": [
+    "No full Rust workspace test sweep.",
+    "No full live replay of all registered Lean receipts.",
+    "Default Lake build alone excludes the scoped interval source; its Lean replay was explicitly enabled.",
+    "DER-9127 remains NON_PERFECTED in the correspondence audit: the standard schema-2 gated recorder does not enable ignored tests; no standard execution receipts are fabricated.",
+    "No compiler or hardware development, product gate reruns, physical testing, real-host construction or next slice."
+  ],
+  "earlier_attempts": [
+    "Initial workspace build failed on the running audit executable Windows lock; serial retry passed.",
+    "Superseded audit stopped before integrating main; final integrated audit completed.",
+    "Initial type capture rejected pp.width; corrected to format.width before recording.",
+    "Scope preflight detected inherited stale prose counts; repaired and final count checks passed.",
+    "Graph regression rejected automatic gated-status rows on a pending-review node; repaired the assertion to verify those rows against the audit while preserving pending review.",
+    "The audit baseline enumeration initially omitted DER-9127 from NON_PERFECTED; added it without changing the audit classification."
+  ],
+  "preserved": "Original interval proof, oracle, source manifest, evidence, prior F2 receipts, Engine evidence sources and receipts, and ci/gates.toml unchanged from their source commits.",
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "hash_mode": "SHA256 of UTF-8 text with CRLF normalized to LF",
+  "input_sha256": {
+    "dag/derivation_dag.json": "a7794d2aa21c4132a3fa0f5305a30e57f18230e2a8327374b5f66975993a922b",
+    "dag/codex_spine.json": "ada736ae8d7b0443742e2cd9e672d721186c3c894fe6e35843333fe81e66c73c",
+    "dag/tripartite_correspondence_audit.json": "24041a7c4f124cff1a9c64235b464fe00f78607d9b02decceb0e5c71cd685e24",
+    "dag/test_gap_catalog.json": "2c22bb7bbdad2bd5f4cae8b6856400248614f4ce9263193b92b86bdf2ecfe189",
+    "code/rust/checks/checks_g03/src/validate.rs": "74d7249302f239103b21802ec48277d741d4e03979c0dc6e002e811fc07184d3",
+    "code/rust/checks/checks_g05/tests/test_derivation_dag.rs": "831514571cf2c16870cfc3739823f764a9ab3f5623bd14d69ab0044cf0501f55",
+    "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs": "5a3e86745a13f70391cacc4b8d90f04879cbc4b777717f37060a2fbeddf3c54d",
+    "code/rust/checks/checks_g09/tests/test_f2_registration.rs": "c8364cadc9be42cad3a8d6211e0e2fb50094e1dbb9e2970e611cdebca065f289",
+    "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs": "811dc614403247190c71c9416f7fe112572bc841f6f63ee5acb4b7413c352ef3",
+    "dag/derivations/09_information/f2_interval_registration/lean.json": "ad5a6e97135c50507e555210632d2065eb892d321e91a16dac75d0c685c7596b",
+    "dag/derivations/09_information/f2_interval_registration/theorem_types.txt": "8b14f2ee48ee4ffc2be550f7f1e8a3b1f020b3f513dedf253b18822838e72c4a",
+    "dag/derivations/09_information/f2_interval_registration/execution.txt": "5b4c6c4b5a42a168914c07f6352a99072804accfac833be7225acfcd474c4327"
+  }
+}
