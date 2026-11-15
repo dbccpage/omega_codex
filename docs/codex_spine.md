@@ -6,14 +6,14 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 601 nodes: 369 on the seven rungs, 227 in bands off the ladder, 5 unsorted.
+The DAG has 603 nodes: 370 on the seven rungs, 228 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 19 | 6 |
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 28 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 61 | 16 |
-| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 76 | 9 |
+| 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 77 | 9 |
 | 5 | Presentation | For two presentations of one thing, sameness is decided or the price of deciding it is stated. | met for finite presentations over a finite context list with decidable readout equality | 44 | 4 |
 | 6 | Identity of presentations | A univalence statement for finite presentations, or a recorded obstruction to one. | partly met | 48 | 15 |
 | 7 | Own language | The Omega engine builds from the Codex alone. | not met | 21 | 15 |
@@ -22,7 +22,7 @@ The DAG has 601 nodes: 369 on the seven rungs, 227 in bands off the ladder, 5 un
 | --- | --- | --- | --- | --- |
 | Obstruction geometry | Cochains, coboundaries, l1 repair minima and duality certificates. | 67 | 3 | 1 |
 | Physics and quantum comparisons | Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined Cosmos extensions. | 68 | 3 | 8 |
-| Authority and receipts | Authorization boundaries, evaluators, policies. | 29 | 1 | 0 |
+| Authority and receipts | Authorization boundaries, evaluators, policies. | 30 | 1 | 0 |
 | Replay, ledgers and syntheses | Audit records, batch syntheses and bridges between source texts. | 18 | 1 | 0 |
 | Outside models and analysis | Interval enclosures, extrapolation, routing and recurrence results. | 18 | 3 | 0 |
 | Roads tried and not needed | Comparisons that test a rung or rebuild it under a different signature, with the assumptions stated. | 6 | 1 | 0 |
@@ -72,7 +72,7 @@ What it costs to tell things apart: probes, capacity, coding, readouts.
 - Forced, given the admissions: Exact probe cost n(n-1)/2 (DER-122), fixed-width coding N <= 2^w (DER-184), circuit counting (DER-185), side-record minimum (DER-209), counting forces an l1 cost on a declared window (DER-76); Kraft's inequality and its converse for prefix codes (DER-501); the single-shot source coding bound for integer-count sources, n^n <= 2^(sum n_i l_i) * prod n_i^n_i, met within one bit per symbol by Shannon lengths, with no real host (DER-502).
 - Admitted: The cost target (OWE-03), reciprocity and capacity conservation (OWE-14, OWE-15), a real-number host for entropy (OWE-59).
 - Missing: Rates and limits: real-valued entropy, irrational probabilities, block coding and the asymptotic theorem, McMillan's extension to uniquely decodable codes, and the noisy channel theorem (OWE-59). The exact minimum (Huffman) is not carried.
-- Derived nodes (76): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365, DER-9101, DER-9102, DER-9103, DER-9104, DER-9105, DER-9106, DER-9107, DER-9108, DER-9109, DER-9110, DER-9111, DER-9112, DER-9113, DER-9114, DER-9115, DER-9116, DER-9117, DER-9118, DER-9119, DER-9120, DER-9122
+- Derived nodes (77): DER-52, DER-07, DER-11, DER-26, DER-69, DER-70, DER-83, DER-84, DER-85, DER-76, DER-77, DER-78, DER-79, DER-80, DER-81, DER-82, TFQ-0552, TFQ-0553, TFQ-0381, TFQ-0629, TFQ-0646, DER-88, DER-97, DER-98, DER-99, DER-100, DER-101, DER-109, DER-110, DER-111, DER-117, DER-119, DER-122, DER-125, DER-144, DER-148, DER-151, DER-152, DER-153, DER-154, DER-157, DER-160, DER-167, DER-171, DER-184, DER-185, DER-209, DER-213, DER-219, DER-252, DER-336, DER-501, DER-502, DER-364, DER-365, DER-9101, DER-9102, DER-9103, DER-9104, DER-9105, DER-9106, DER-9107, DER-9108, DER-9109, DER-9110, DER-9111, DER-9112, DER-9113, DER-9114, DER-9115, DER-9116, DER-9117, DER-9118, DER-9119, DER-9120, DER-9122, DER-9135
 - Owed nodes (9): OWE-17, OWE-14, OWE-15, OWE-16, OWE-18, OWE-19, OWE-43, OWE-59, OWE-116
 
 ## Rung 5. Presentation
@@ -126,11 +126,11 @@ Contextuality, CHSH, Pauli and CAR algebra, gauge and Regge models, the imagined
 
 IMG-02, IMG-03, IMG-04, IMG-05, IMG-06, IMG-07, IMG-08, IMG-09, DER-61, DER-62, DER-63, DER-65, TFQ-0595, TFQ-0596, TFQ-0579, TFQ-0580, TFQ-1026, TFQ-0293, TFQ-0585, TFQ-0586, TFQ-1027, TFQ-0605, TFQ-0606, TFQ-0608, TFQ-0609, TFQ-0610, TFQ-0611, TFQ-0612, TFQ-0613, TFQ-0615, TFQ-0616, TFQ-0617, TFQ-0618, TFQ-0619, TFQ-0620, TFQ-0621, TFQ-0622, TFQ-0623, TFQ-0624, TFQ-0625, TFQ-0649, TFQ-0651, TFQ-0661, TFQ-0670, TFQ-0675, TFQ-0676, TFQ-0679, TFQ-0680, TFQ-0681, TFQ-0682, TFQ-0683, TFQ-0686, TFQ-0687, TFQ-0688, TFQ-0690, TFQ-0694, TFQ-0695, DER-94, DER-107, DER-113, DER-116, DER-164, OWE-46, OWE-60, OWE-61, DER-200, DER-201, DER-205, DER-257, DER-258, DER-259, DER-260, DER-261, DER-262, DER-263, DER-807, DER-808, DER-809, DER-810
 
-### Authority and receipts (30)
+### Authority and receipts (31)
 
 Authorization boundaries, evaluators, policies. Carried from the governance repositories. Not part of the theory's spine.
 
-TFQ-0589, TFQ-0590, TFQ-0592, TFQ-0570, TFQ-0626, TFQ-0653, TFQ-0684, DER-123, DER-189, DER-190, DER-366, DER-349, OWE-121, DER-367, DER-368, DER-369, DER-370, DER-371, DER-372, DER-373, DER-374, DER-375, DER-376, DER-377, DER-378, DER-379, DER-380, DER-381, DER-382, DER-383
+TFQ-0589, TFQ-0590, TFQ-0592, TFQ-0570, TFQ-0626, TFQ-0653, TFQ-0684, DER-123, DER-189, DER-190, DER-366, DER-349, OWE-121, DER-367, DER-368, DER-369, DER-370, DER-371, DER-372, DER-373, DER-374, DER-375, DER-376, DER-377, DER-378, DER-379, DER-380, DER-381, DER-382, DER-383, DER-9134
 
 ### Replay, ledgers and syntheses (19)
 
