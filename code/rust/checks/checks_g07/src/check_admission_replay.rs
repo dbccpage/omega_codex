@@ -36,6 +36,29 @@ use std::time::{Duration, Instant};
 
 pub const CUSTODY: &str = "dag/derivations/06_wdp/route/2026-11-06-admission-replay-source-custody.json";
 pub const ADAPTER: &str = "lean4/AdmissionReplay.lean";
+
+/// A recognized boundary frame in the DER-33 presentation vocabulary.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum BoundaryReceipt {
+    Mark,
+}
+
+impl BoundaryReceipt {
+    pub fn literal(self) -> &'static str {
+        match self {
+            Self::Mark => "<>",
+        }
+    }
+}
+
+/// Read one supplied frame without normalization or framing inference.
+pub fn receive_boundary_frame(frame: &[u8]) -> Option<BoundaryReceipt> {
+    match frame {
+        [0x3c, 0x3e] => Some(BoundaryReceipt::Mark),
+        _ => None,
+    }
+}
+
 const WALK_SOURCE: &str = r#"import AdmissionReplay
 import Lean
 
@@ -372,8 +395,12 @@ impl Drop for Temp {
 
 /// Materialize the source-bound driver for the lifetime of the Lean process.
 pub fn run_walk() -> Result<String, String> {
+    run_lean_driver(WALK_SOURCE)
+}
+
+pub fn run_lean_driver(source: &str) -> Result<String, String> {
     let temp = Temp::new()?;
-    let walk = temp.write("AdmissionReplayWalk.lean", WALK_SOURCE)?;
+    let walk = temp.write("AdmissionReplayWalk.lean", source)?;
     successful(&["lake", "env", "lean", "--run", &walk])
 }
 

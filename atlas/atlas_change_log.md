@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Boundary receipt
+
+[DER-9148](atlas_claim_ledger.md#der-9148) records exact framed receipt and replay preservation on the existing admission route. [OWE-05](atlas_claim_ledger.md#owe-05) remains open.
+
 ## Derivation evidence relocation
 
 The evidence links now use the derivation tree. The claim ledger also includes the twelve finite repair and return nodes already present in the DAG. [Relocation record](../dag/evidence_relocation.md).
