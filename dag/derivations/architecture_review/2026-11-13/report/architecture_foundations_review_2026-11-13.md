@@ -74,7 +74,7 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T3. Woland mechanisms and their mathematical scope
 
-[read] The [v4 workflow status and checker verdict](../architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) follow separate checks. [inferred] With a current check on unchanged artifacts, a subsequent blocked native gate can stop the workflow while the checker verdict stays `CHECK_PASSED`. The full v4 stop trace remains open.
+[ran] The [v4 post-check replay](../architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) observed `CHECK_PASSED` alongside `blocked` when a newly required native predicate returned `HOLD`. The one-shot replay covers two declared scopes through `native_post`.
 
 | Mechanism | Pinned behavior and remaining obligation |
 | --- | --- |
