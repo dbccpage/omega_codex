@@ -26441,6 +26441,17 @@
         ]
       }
     },
+    "provider_cost_replay": {
+      "status": "VERIFIED_FINITE",
+      "evidence_tag": "ran",
+      "report_anchor": "woland-cost-admission-and-accounting",
+      "receipt": "dag/derivations/architecture_review/2026-11-13/evidence/woland_cost_accounting/receipt.json",
+      "configured_ceiling_microusd": 4000000,
+      "maximum_configuration_milestone_microusd": 3200000,
+      "existing_synthetic_test_count": 11,
+      "ledger_case_count": 8,
+      "scope": "Pinned Anthropic run admission and recorded rated or held outcomes. Provider billing and equivalent operational budgets remain OPEN."
+    },
     "stratified_margin_review": {
       "status": "VERIFIED_FINITE",
       "evidence_tag": "ran",

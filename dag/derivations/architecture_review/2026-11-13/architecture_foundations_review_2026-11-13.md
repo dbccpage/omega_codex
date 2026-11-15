@@ -74,7 +74,7 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 
 ## T4. Falsifiable endpoints
 
-[inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The tested pinned Woland budget path admits at most 4,000,000 micro-USD of host-rated allowance for one run. [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
+[inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The pinned Woland path accepts a configured allowance of at most 4,000,000 micro-USD, applies a lower predispatch milestone, and leaves cached usage unrated. [inferred] The 8,000,000 endpoint ceiling requires a shared task meter with the cost basis fixed before scoring. [Accounting replay](#woland-cost-admission-and-accounting) [Budget and process evidence](#benchmark-adapter-cost-and-checker-boundaries)
 
 | Endpoint and paired unit | Prediction and existing evaluation | Falsifier |
 | --- | --- | --- |
@@ -95,14 +95,14 @@ The [spine records](spine_nodes.json) give every node's hypotheses, source, theo
 - [read] **Confirmed.** Woland has real host checking and Python teamwork orchestration. The protocol migration remains incomplete. The reviewed operad registry has one three-entry transport-failure family. EIS has authenticated observation and capability interfaces. The separately configured swarm also admits a native anti-skill adapter. [Native anti-skill evidence](#native-anti-skill-wire-and-receipt-binding) [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
 - [read] **Refuted or narrowed.** Rust exposes council voting and defense actions. Anomalon uses a pinned Codex Lean snapshot in an evidence gate. The runtime route includes opt-in operad, reuse and observer bindings. The three-clean-seat quorum is optional. The newer pin adds Rust typed findings. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
 - [read] **Unverifiable.** The original paired pilot logs were unavailable, so the 8/8 tie and its token and time ratios remain historical claims. Current full-workspace health, exact billing, private-task contamination, and end-to-end checked learning transfer remain unestablished. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
-- [ran] The earlier sign-test examples check out. Its reported B token profile implies $7.26 before cache writes and tools at the quoted rates. [inferred] The proposed $6–7 cap needs an explicit changed profile or measured billed cost. [Cost and experiment audit](#appendix-e-audit-of-the-earlier-review)
+- [ran] The earlier sign-test examples check out. Its reported B token profile implies $7.26 before cache writes and tools at the quoted rates. [inferred] The proposed $6–7 cap needs an explicit changed profile or measured billed cost. [ran] The stock Anomalon rater also refuses the nonzero cache-read class in that profile. [Accounting replay](#woland-cost-admission-and-accounting) [Cost and experiment audit](#appendix-e-audit-of-the-earlier-review)
 
 ## Ranked next obligations
 
 1. [inferred] **Connect the task-specific refinement to production v4.** The frozen allocation task has a Lean/Rust decoder, a signed observation replay and a stock v3 verdict replay. Bind these stages on the v4 route and preserve an execution-error outcome outside the task verdict. Accept only if the exact checker, candidate, grant and read remain bound across the trace, with false-pass and process-error controls. Estimate after confirming the pinned v4 host is available. [Finite proof and checks](#a-bound-verdict-for-one-lggr-allocation-task) [Stock host replay](#woland-verdicts-for-the-two-allocation-checker-conventions)
 2. [inferred] **Check selective re-review against full review.** Bind the candidate, checker and transitive dependencies. Require parity on stale, shared-dependency and disjoint fixtures, and count saved checks. Two to four days. [Invalidation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_woland/src/research_loop/invalidation.rs#L120)
 3. [inferred] **Pin the closed PFP colour export.** A scratch projection reproduced Anomalon’s workflow colour array byte for byte and passed all 361 membership combinations. The next artifact is a source-pinned consumer with a drift gate on generated bytes and the same ingress checks. Estimate one to two days. [Projection evidence](#pfp-colour-export-into-anomalon-workflow-ingress)
-4. [inferred] **Freeze an offline benchmark package.** The three-arm development replay checks public projections, final deliveries and host grading. Freeze new cohorts, then test the actual arm environments for hidden-grader and private-truth isolation using an injected sentinel and a positive leakage control. Require identical public inputs and observation budgets. Estimate two to three days for the offline integration once the adapters are available. [Development replay](#lggr-three-arm-delivery-and-grading-replay) [Isolation requirements](#benchmark-grader-visibility-and-execution-boundaries)
+4. [inferred] **Freeze an offline benchmark package.** The three-arm development replay checks public projections, final deliveries and host grading. Freeze new cohorts, then test the actual arm environments for hidden-grader and private-truth isolation using an injected sentinel and a positive leakage control. Require identical public inputs and observation budgets. Require the shared meter to account for fresh, cached, rejected and recovered attempts on declared test wires and leave a timeout unresolved. Estimate two to three days for the offline integration once the adapters are available. [Accounting replay](#woland-cost-admission-and-accounting) [Development replay](#lggr-three-arm-delivery-and-grading-replay) [Isolation requirements](#benchmark-grader-visibility-and-execution-boundaries)
 5. [inferred] **Search beyond the lexical index.** Compare ownership and derivation identifiers, normalized statements, contract shapes and explicit source references. Use the pinned inventory as the baseline. Publish the new search scope, reviewed candidates and ownership decisions. Two to four days for the first bounded pass. [Coverage check](#checkpoint-coverage-and-pin-check)
 
 ## Review limits
@@ -3092,7 +3092,7 @@ mod tests {
 
 [read] The earlier review records 8/8 for both arms, about 14× output tokens and 40× wall time. The original paired run data were unavailable in this review. The PFP offline ablation uses a fixed repair map and shows a delivered-outcome benefit from public checks plus one repair. EIS and PCIV leave delivered correctness counts unchanged on those cases. Some token counts differ. The earlier RSI report finds all false accepts in its out-of-model stratum and no gain from letting an agent decide on the same evidence in its L-B comparison. These are baseline controls. H2's proposed improvement depends on a check that can detect an out-of-model or stale witness within the shared budget. Whether one exists in each chosen task is OPEN. Prior review, line 13. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:63](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10)
 
-[inferred] **Common protocol.** Same pinned Opus 5.5 and `high` effort. A is one Claude Code session. C is Claude Code with retries under the same ex ante total cap as B, selected only by public evidence. B is Woland with a pinned host and the named mechanism. Each gets identical visible inputs, public check menu, observation allotment, wall cap and isolated environment. Freeze the vendor harness version, model ID, tool paths, integer price schedule, token and wall limits, outcome parser, task order, sealed truth and exclusions before any calls. A and C get the same separator and candidate-bound check information as B. Assign each arm one final submission. Attribute gains to a particular mechanism only after a same-budget Woland ablation. B versus A and C measures the full architecture effect. Run each arm on every task, counterbalance order and report the full paired outcomes. Any mechanism-off arm shares the same budget and is evaluated separately. [Opus 5.5 model documentation](https://platform.claude.com/docs/en/models/opus-5-5/overview) [Effort controls](https://platform.claude.com/docs/en/build-with-claude/effort)
+[inferred] **Common protocol.** Same pinned Opus 5.5 and `high` effort. A is one Claude Code session. C is Claude Code with retries under the same ex ante total cap as B, selected only by public evidence. B is Woland with a pinned host and the named mechanism. Each gets identical visible inputs, public check menu, observation allotment, wall cap and isolated environment. Freeze the vendor harness version, model ID, tool paths, integer price schedule, token and wall limits, outcome parser, task order, sealed truth and exclusions before any calls. A and C get the same separator and candidate-bound check information as B. Assign each arm one final submission. Attribute gains to a particular mechanism only after a same-budget Woland ablation. B versus A and C measures the full architecture effect. Run each arm on every task, counterbalance order and report the full paired outcomes. Any mechanism-off arm shares the same budget and is evaluated separately. [inferred] Freeze the operational allowance inside the adapters’ supported range and the basis for the 8,000,000 outcome guard. Clock time, tariff rating and charged cost have separate observations. [Cost admission and accounting](#woland-cost-admission-and-accounting) [Opus 5.5 model documentation](https://platform.claude.com/docs/en/models/opus-5-5/overview) [Effort controls](https://platform.claude.com/docs/en/build-with-claude/effort)
 
 | Endpoint, both A and C as comparators | Existing task and hidden evaluation | Falsifier and exact planning |
 | --- | --- | --- |
@@ -5611,6 +5611,82 @@ print(json.dumps(report,indent=2))
 
 </details>
 
+### Woland cost admission and accounting
+
+[read] The 4,000,000 micro-USD stock Anthropic allowance limits the configured run. The gateway compares recorded spend plus the next reservation to the configured limit and then to its 80-percent milestone. At the maximum allowance the second check uses 3,200,000. Both comparisons occur before dispatch. The reservation uses payload bytes plus framing and an output bound. [ran] At recorded spend 3,190,000, a 10,000 reserve reaches the milestone exactly and a 10,002 reserve fails the milestone. Equal tariff spend and equal nominal ceilings can therefore accompany different permission to make the next call. [Factory ceiling](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L244) [Reservation](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L685) [Predispatch checks](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L710) [Arithmetic receipt](evidence/woland_cost_accounting/receipt.json)
+
+[read] The pinned Anthropic rater requires valid standard input and output usage and refuses any nonzero cache read, cache creation or listed server tool count. Its settled record carries rated micro-USD and leaves actual cost empty. [ran] The morning review’s aggregate token profile gives 3,660,000 micro-USD for uncached input and output and 3,600,000 for cache reads, for 7,260,000 before other classes. Any reply contributing positive cache-read tokens lies outside the pinned stock rater’s domain. The pilot profile cannot validate the pinned path’s rated accounting. [Standard usage rating](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L201) [Rated and actual fields](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/estimated_gateway.py#L864) [Quoted profile arithmetic](evidence/woland_cost_accounting/receipt.json)
+
+[ran] Eleven existing tests passed with canned replies and source verified at the review pin. An independent read of eight scratch SQLite ledgers reproduced the rating and matched the retained wire digests wherever a wire existed. A standard reply, recovered reply, and malformed or misbound PFP reply each recorded a 52 micro-USD rating with actual charge absent. The one-cache-token and missing-input cases each held the 5,186 micro-USD reservation, recorded no rating, and blocked a later attempt. The timeout retained the same reservation without a wire. Its action claim was outcome_unknown while the attempt row was reserved. Retrying recovery of a settled action did not send a second provider request or create an additional attempt row. [Standard and recovered cases](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L83) [Held and blocked cases](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L117) [Rejected but rated answers](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L129) [Ledger observations](evidence/woland_cost_accounting/receipt.json)
+
+[inferred] Keep 8,000,000 as the proposed per-task outcome ceiling. A stock-arm design needs a common operational allowance within the stock configuration range and must record the per-arm dispatch rules, including the 80-percent milestone. Freeze the tariff, usage classes and rounding step used for the shared cost metric. Count attempts linked to the assigned task, including rejected replies and retries across any session continuation. Record ratings, held estimates and billed charges separately. A cached or otherwise unrated attempt leaves the shared cost guard unresolved unless a declared common meter supplies the missing observation. A billed guard requires billing evidence linked to the same attempts. Report which costs are included before making a comparison with the pilot. [Cost and checker boundaries](#benchmark-adapter-cost-and-checker-boundaries)
+
+<details>
+<summary>Offline replay commands and arithmetic</summary>
+
+[ran] Python 3.13.11 with pytest 9.1.1 ran the pinned test module with only the selected synthetic cases. Build the source closure from the 183 Git blobs in the receipt, use a scratch-only basetemp, and give the interpreter access to the isolated source and third-party dependencies. Run with -B, -S, disabled plugin autoload, no conftest and no cacheprovider. The first checkout run imported one changed FFI file. The recorded run used the Git-pinned version. Windows sandbox permissions blocked the interpreter launch and scratch-ledger access in the default context. These commands completed with the local execution approval. The read-only Node v25.3.0 SQLite check matched the closed ledger keys, retained wire length and hash and project module hashes. Neither the tests nor that read used a provider. [Commands and source bindings](evidence/woland_cost_accounting/receipt.json)
+
+[ran] Compile this listing with `rustc --edition=2021 --test -C debuginfo=0 arithmetic.rs -o arithmetic.exe` and run the test binary. Rust 1.99.0 exited zero with three tests. The threshold fixture transcribes the two arithmetic guards. The runtime state and refusal fixtures come from the original tests above.
+
+```rust
+#[derive(Debug, PartialEq)]
+enum BudgetGate {
+    Allow,
+    EstimatedBudgetExceeded,
+    FuzzyBudgetMilestoneReached,
+}
+
+fn estimated_gate(limit: u128, spent: u128, reserve: u128) -> BudgetGate {
+    let proposed = spent + reserve;
+    if proposed > limit {
+        return BudgetGate::EstimatedBudgetExceeded;
+    }
+    if proposed > limit * 80 / 100 {
+        return BudgetGate::FuzzyBudgetMilestoneReached;
+    }
+    BudgetGate::Allow
+}
+
+// The quoted USD per million input and output tokens equal integer
+// micro-USD per token. Cache reads use one fifth of a micro-USD per token.
+fn prior_profile_tenths(input: u128, output: u128, cache_reads: u128) -> u128 {
+    40 * input + 200 * output + 2 * cache_reads
+}
+
+#[test]
+fn prior_profile_uses_a_token_class_the_pinned_rater_refuses() {
+    let uncached = prior_profile_tenths(500_000, 83_000, 0);
+    let cached = prior_profile_tenths(500_000, 83_000, 18_000_000);
+    assert_eq!(uncached, 36_600_000);
+    assert_eq!(cached - uncached, 36_000_000);
+    assert_eq!(cached / 10, 7_260_000);
+}
+
+#[test]
+fn common_spend_does_not_determine_the_gate_result() {
+    let limit = 4_000_000;
+    let spent = 3_190_000;
+    assert_eq!(estimated_gate(limit, spent, 10_000), BudgetGate::Allow);
+    assert_eq!(estimated_gate(limit, spent, 10_002), BudgetGate::FuzzyBudgetMilestoneReached);
+    assert_eq!(estimated_gate(limit, spent, 810_000), BudgetGate::FuzzyBudgetMilestoneReached);
+    assert_eq!(estimated_gate(limit, spent, 810_002), BudgetGate::EstimatedBudgetExceeded);
+}
+
+#[test]
+fn rated_amounts_require_a_shared_rounding_convention() {
+    // Exact fixture tariff for claude-haiku-4-5-20251001 in the pinned test.
+    let rated = 12 + 5 * 8;
+    let reservation = 5_186;
+    assert_eq!(rated, 52);
+    assert_eq!(reservation - rated, 5_134);
+    let per_attempt_micro = [2_u128, 2_u128].iter().map(|x| x.div_ceil(10)).sum::<u128>();
+    let task_micro = [2_u128, 2_u128].iter().sum::<u128>().div_ceil(10);
+    assert_eq!((per_attempt_micro, task_micro), (2, 1));
+}
+```
+
+</details>
+
 ### Woland offline transport replay
 
 [ran] The pinned Woland v3 public executor processed canned Anthropic Messages bytes through the real PFP request preparation, reply admission and durable accounting gateway. The objective used the public projection of development case combined/H2/clean/17. One response passed immediately. A misbound first envelope required one retry and the corrected envelope passed. A different run ID on the ledger was refused before the injected sender saw a request. The synthetic tariff rated the immediate case at six micro-USD and the two-attempt case at twelve. The fixture used claude-haiku-5-5 and high effort, with no provider calls. [Public executor](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/infrastructure/teamwork_remote.py#L137) [Reply admission](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork_pfp.py#L467) [Transport injection seam](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/tests/test_anthropic_accounted_turn.py#L42)
@@ -6764,6 +6840,8 @@ fn main() {
 [ran] The cross-language lexical inventory has zero unclassified blob or path pairs. The separate [Markdown crosswalk](#markdown-claim-and-custody-crosswalk) records source dispositions for all 2,751 indexed Markdown path pairs.
 
 ## Execution record
+
+- [ran] The [Woland cost accounting replay](#woland-cost-admission-and-accounting) checked 11 existing synthetic tests, eight SQLite ledgers, 183 pinned Anomalon source blobs and three independent Rust arithmetic tests. The receipt records tool versions, commands and exit codes.
 
 - [ran] The [Anomalon component census](#anomalon-component-counts-at-both-pins) read 132 component rows at the two Anomalon pins. Rust 1.99.0, Git 2.54.0.windows.1 and the independent Node v25.3.0 check exited zero. The independent pass matched both Rust metrics for each of the 116 member-and-pin rows.
 

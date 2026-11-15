@@ -50,6 +50,8 @@ The source review classifies all 3,360 indexed cross-language candidate blob pai
 
 The [Anomalon component census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins) compares both pinned trees and records the declared source and test-marker counts. The receipt distinguishes WDP’s 911 standalone test attributes from the 912 lines containing the literal marker.
 
+The [Woland accounting replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting) traces the configured allowance, spending milestone and unresolved charges to eight synthetic ledgers at the source pin. Its receipt binds the imported sources and the exact usage arithmetic.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>
