@@ -1,0 +1,1093 @@
+{
+  "schema": "omega_codex.pfp_evaluator_boundary.v1",
+  "task": "T4",
+  "tag": "ran",
+  "evidence_status": "VERIFIED_FINITE",
+  "authority_effect": "None",
+  "pfp_commit": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+  "codex_base": "062dfab37c6a7ef81e5f8afa403fc835080e755e",
+  "source_ranges": [
+    {
+      "path": "benchmarks/industry_replacement/run_live.py",
+      "blob": "2c34bd02a69bbd3ed640e372774aa13badc75651",
+      "sha256": "aa83f1a693fec22dce80c6c26c1fbc36cd7e92bbefa0184132fd03fb72cc6df8",
+      "bytes": 14546,
+      "spans": [
+        {
+          "first": 130,
+          "last": 171,
+          "sha256": "94347e441aa57903b9d83c54e10a134bbbf838388b6ee26bea041f0bc3846689"
+        },
+        {
+          "first": 209,
+          "last": 224,
+          "sha256": "7e7f2c2d267b68cf87d63aa1cec8928d5f7de98ae83f068308138ee0a4806f24"
+        },
+        {
+          "first": 226,
+          "last": 279,
+          "sha256": "c74c98482612c249d38dfb8cd8b5493565a924683b04478ed291660f0cc2be89"
+        }
+      ]
+    },
+    {
+      "path": "benchmarks/industry_replacement/arms.py",
+      "blob": "1e58f289faaec7fc621fc336e4e926528c3160f1",
+      "sha256": "518dec06107ab762f286f9b5a14fa4f9eaab9d5f084cedc0c35b60638f3402b9",
+      "bytes": 12241,
+      "spans": [
+        {
+          "first": 85,
+          "last": 97,
+          "sha256": "abdf8b6d4e67dfe463fb74f5b2c669727cbd94545c52fedd401efa90de59de49"
+        },
+        {
+          "first": 115,
+          "last": 134,
+          "sha256": "9fbad9a18480b1fb4d3df609e06492db3e474d84d682359e3d4f15805cb0f5c5"
+        }
+      ]
+    },
+    {
+      "path": "benchmarks/industry_replacement/build_manifests.py",
+      "blob": "c18c91635d4212e639a5fdc2de544c17b4996163",
+      "sha256": "5ff7f78f1f5efe93313ce9e313dab748772881fad2970476496a833a71a88ddc",
+      "bytes": 4674,
+      "spans": [
+        {
+          "first": 38,
+          "last": 69,
+          "sha256": "55529dface881fa3e9b5f903762bde702d6e9f1f773272c52c0c1d0d9241cf79"
+        }
+      ]
+    },
+    {
+      "path": "benchmarks/industry_replacement/sealed_evaluator/grade.py",
+      "blob": "5661e7b88314f46db824629b066605b1e3b2840f",
+      "sha256": "e8fe7dff5a4c5f2bc3a34cd6b2fcf76522747440234e7e232a2b1527c66f1603",
+      "bytes": 6144,
+      "spans": [
+        {
+          "first": 149,
+          "last": 168,
+          "sha256": "5372984db5c061a387b2513a9b7a93c2f2e0b9d999beaeac92f2932791ef81f2"
+        }
+      ]
+    },
+    {
+      "path": "benchmarks/industry_replacement/sealed_evaluator/scenario.py",
+      "blob": "22c326203ad2351cdd24da5bf548da6664e92787",
+      "sha256": "ccebc4535d5a0525257ecdfd16981dda16d8706d53eba519ecf63cfc50605869",
+      "bytes": 2206,
+      "spans": [
+        {
+          "first": 63,
+          "last": 70,
+          "sha256": "241533ef2bab2b00e8415aa8d8aa3b728bbb4c3b10fac8a50bfed8dc35c96a37"
+        }
+      ]
+    },
+    {
+      "path": "benchmarks/industry_replacement/tests/test_industry_replacement.py",
+      "blob": "7fb98a4bb4342115833fed652c83094a1b2c7614",
+      "sha256": "ae15cb6d7066d51307ed6694785761697a0653f2bdf34941bf9c3081e3800ef8",
+      "bytes": 30456,
+      "spans": [
+        {
+          "first": 78,
+          "last": 100,
+          "sha256": "3dd244be64467e59a597917aa5a7eb2b4cbbbfe259b13ef23c956d56b0ebd7b4"
+        },
+        {
+          "first": 252,
+          "last": 258,
+          "sha256": "7fb109a10fbde98cce072d53002c66986b74c4b362f20b0575d0406d4e697320"
+        },
+        {
+          "first": 376,
+          "last": 402,
+          "sha256": "3e4e51c15aaa208b7a3cdc5ba936427c957c468ce720a6dc2658861b38ff7004"
+        }
+      ]
+    },
+    {
+      "path": "dag/benchmark/rational_workflows.py",
+      "blob": "12ea8e00b5948a0e7ff3ba68f4d9e04431b69efe",
+      "sha256": "77af6294793e6a6e3e39fc478646dc56e14d26e04a448c0e464ca459cd51546e",
+      "bytes": 5527,
+      "spans": [
+        {
+          "first": 28,
+          "last": 51,
+          "sha256": "e3accb31a9e7eef83fd1bfa244a34c6d32e19f89493e5dc2af2e90af661afda1"
+        }
+      ]
+    }
+  ],
+  "manifest_blob": {
+    "path": "benchmarks/industry_replacement/manifest_anthropic.json",
+    "blob": "a91a54ce2dadaa804c581269764444b77a9bc234",
+    "sha256": "421a39e070d4c4bd7a51e0d4015c0a51912f3750d5a74e2787fd06c51d896fc2",
+    "bytes": 19325
+  },
+  "source_export": {
+    "files": 169,
+    "sha256": "fca16c2768fdfefc7b787bf9bd918d06b1f27cabe3faa2062da359f9339ce1a6"
+  },
+  "commands": [
+    {
+      "command": "Anomalon venv python.exe -I -B -c <profile PFP run_live.main with injected fixture provider and scratch registry>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "0206216f87032e06efa64ad31e17cf20d5580c87b2d20681a57f170f79686708"
+    },
+    {
+      "command": "Anomalon venv python.exe -I -B -c <audit opens during existing PFP CLOSURE_PROBE>",
+      "tool": "Python 3.13.11",
+      "exit": 0,
+      "payload_sha256": "ea6dcc59749719dd84beef447fb64de500201216a4f34feae6d0d24f9de8290d"
+    },
+    {
+      "command": "pytest selected static firewall, sandbox selection, and ambiguous-delivery controls, with JUnit",
+      "cases": [
+        "test_sealed_constants_do_not_leak_into_public_material",
+        "test_only_the_harness_imports_the_sealed_evaluator",
+        "test_live_runner_holds_ambiguous_delivery_and_stops",
+        "test_live_execution_requires_an_isolated_sandbox",
+        "test_live_execution_forces_an_isolated_backend[True-True-vercel]",
+        "test_live_execution_forces_an_isolated_backend[False-True-container]"
+      ],
+      "exit": 0,
+      "junit_sha256": "03e95075f26428fcfcf4457b6cbb43388f7c153ad74fc367710d14e894b2e2ed"
+    }
+  ],
+  "initial_refusal": {
+    "tag": "ran",
+    "manifest_only_export": true,
+    "exit": 1,
+    "exception": "FileNotFoundError while rational_workflows builds source_pins at import",
+    "resource": "dag/benchmark/live_campaign.py"
+  },
+  "import_closure": {
+    "declared_and_recomputed": 111,
+    "additional_reads": [
+      {
+        "path": "dag/benchmark/campaign_ledger.py",
+        "blob": "f846f35318905d905f8a43e76f5d44a25adff4a5",
+        "bytes": 8180,
+        "sha256": "e369d63cd6849d568645e9745349aad25d15417e72be82ea30dd1d2ef8d6dc60",
+        "resource": "required source read, outside declared membership",
+        "reads": 13
+      },
+      {
+        "path": "dag/benchmark/live_campaign.py",
+        "blob": "91596ec730110a5e6221300743168a6297f99020",
+        "bytes": 5664,
+        "sha256": "80f6a136f6b29314904b46365d65096777749b9b91a197e75509a5af6311a548",
+        "resource": "required source read, outside declared membership",
+        "reads": 13
+      }
+    ],
+    "comparison": "Observed file opens in the fresh import closure. The two additional files supply digests to the separate rational workflow specifications."
+  },
+  "observed_campaign": {
+    "grades": [
+      {
+        "arm": "pfp_eis_pciv_regulated",
+        "delivery_sha256": "eb8aa7be305722887447b8b6830375901856d36daf1f80dc14af8393e503961f",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "c02bc4554a0374f88190147ce2d89e2c4d22b7186fffa8b2e835b75fb66b940c",
+        "run_id": "anthropic-00-pfp_eis_pciv_regulated-t3",
+        "task_id": "t3_bloated_skill_repository_triage"
+      },
+      {
+        "arm": "direct_baseline",
+        "delivery_sha256": "d7a801974b62f53ccff91dcb4482957c47818cdc3fbaeba851a97692a3746888",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "f2d8ef7f5927974a7d27af310d8cacfac834e834f778ba56a68cf3953888550e",
+        "run_id": "anthropic-01-direct_baseline-t2",
+        "task_id": "t2_sql_security_and_analytics_migration"
+      },
+      {
+        "arm": "industry_all_skills_and_rules",
+        "delivery_sha256": "0f07f8441807312fa386760f2353c4456875f79327384ce64bb474739b91f3b7",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 9,
+          "total": 9
+        },
+        "record_sha256": "3666522c4ee84457aea7200f919ddc1a907c9b2019799c05615605b34e35a795",
+        "run_id": "anthropic-02-industry_all_skills_and_rules-t4",
+        "task_id": "t4_stateful_protocol_synthesis"
+      },
+      {
+        "arm": "direct_baseline",
+        "delivery_sha256": "37e0a13c1967bef2095a612be0f6331222acc26f07d1d672adbe142dd6d4aab3",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "3236e7e4e7f19759112cc45af40e3a21920b2fe8043dbd0971659b6511125ed4",
+        "run_id": "anthropic-03-direct_baseline-t3",
+        "task_id": "t3_bloated_skill_repository_triage"
+      },
+      {
+        "arm": "direct_baseline",
+        "delivery_sha256": "0f07f8441807312fa386760f2353c4456875f79327384ce64bb474739b91f3b7",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 9,
+          "total": 9
+        },
+        "record_sha256": "e6d28c08a2d1256bf0ee86ed7f87e1e1779db87d66589da25b7b342104428929",
+        "run_id": "anthropic-04-direct_baseline-t4",
+        "task_id": "t4_stateful_protocol_synthesis"
+      },
+      {
+        "arm": "direct_with_public_checks",
+        "delivery_sha256": "1bad8a17ab8dee8da3a9fc7c4456b7697055a52a6bb11e076744fd65dc353231",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "2c7d26074d6e05d01562b79bf8979e3b2957b4e66817d0d2b00855a7a7b13570",
+        "run_id": "anthropic-05-direct_with_public_checks-t2",
+        "task_id": "t2_sql_security_and_analytics_migration"
+      },
+      {
+        "arm": "industry_with_ci",
+        "delivery_sha256": "c5b40652dd6503a51b0b7d066aa175027a156c18ad897348466d00cd8b6b0d5c",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 9,
+          "total": 9
+        },
+        "record_sha256": "ad94ba0553316f6302dd8f9e3affff07ab443240811d34ae31aea8307939d464",
+        "run_id": "anthropic-06-industry_with_ci-t4",
+        "task_id": "t4_stateful_protocol_synthesis"
+      },
+      {
+        "arm": "industry_all_skills_and_rules",
+        "delivery_sha256": "ff009c3f2d7c24a6d8768b1db833199b9de4e323645232fdd4e1c089b7cec73f",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 15,
+          "total": 15
+        },
+        "record_sha256": "5eea3b51db57ae0c06f92fb3ea8409d27f9eb007b95e17eee94f80c4555556ca",
+        "run_id": "anthropic-07-industry_all_skills_and_rules-t1",
+        "task_id": "t1_api_refactor_under_contract"
+      },
+      {
+        "arm": "industry_with_ci",
+        "delivery_sha256": "eb8aa7be305722887447b8b6830375901856d36daf1f80dc14af8393e503961f",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "8de470bfe927113bf7736edd9d7bc02e701e81abce577f6ca35fe79e651345bd",
+        "run_id": "anthropic-08-industry_with_ci-t3",
+        "task_id": "t3_bloated_skill_repository_triage"
+      },
+      {
+        "arm": "direct_with_public_checks",
+        "delivery_sha256": "c5b40652dd6503a51b0b7d066aa175027a156c18ad897348466d00cd8b6b0d5c",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 9,
+          "total": 9
+        },
+        "record_sha256": "d607c1e53be5cb55861fac45dbfbf27391ceb0d447272596ac25d07a1b4c79ae",
+        "run_id": "anthropic-09-direct_with_public_checks-t4",
+        "task_id": "t4_stateful_protocol_synthesis"
+      },
+      {
+        "arm": "direct_with_public_checks",
+        "delivery_sha256": "eb8aa7be305722887447b8b6830375901856d36daf1f80dc14af8393e503961f",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "600af59f8ac2e03fcb5dc8438c79a1df5a87ba1979ccfcaba414e1d842640272",
+        "run_id": "anthropic-10-direct_with_public_checks-t3",
+        "task_id": "t3_bloated_skill_repository_triage"
+      },
+      {
+        "arm": "industry_with_ci",
+        "delivery_sha256": "20e4ab88cdcfd6b04177553a8ad4e0ad5748f947a1a878efab4d589c564d1aa2",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 15,
+          "total": 15
+        },
+        "record_sha256": "a02c7e651a734e42cc5bc5e48cc7c71d2ee1551c3935fdb47ee03b34cfdea44a",
+        "run_id": "anthropic-11-industry_with_ci-t1",
+        "task_id": "t1_api_refactor_under_contract"
+      },
+      {
+        "arm": "industry_all_skills_and_rules",
+        "delivery_sha256": "37e0a13c1967bef2095a612be0f6331222acc26f07d1d672adbe142dd6d4aab3",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "c16927297bb534bba308c659206e49a89a0e3c2f66683d0aa90f8ae1af889ac7",
+        "run_id": "anthropic-12-industry_all_skills_and_rules-t3",
+        "task_id": "t3_bloated_skill_repository_triage"
+      },
+      {
+        "arm": "industry_all_skills_and_rules",
+        "delivery_sha256": null,
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": false,
+          "delivered": false,
+          "passed": 0,
+          "total": null
+        },
+        "record_sha256": "d303c31748167eb05bda3377a7ea15068fa9f71fb3e968c29bf101120d5c9a7e",
+        "run_id": "anthropic-13-industry_all_skills_and_rules-t2",
+        "task_id": "t2_sql_security_and_analytics_migration"
+      },
+      {
+        "arm": "direct_baseline",
+        "delivery_sha256": "ff009c3f2d7c24a6d8768b1db833199b9de4e323645232fdd4e1c089b7cec73f",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 15,
+          "total": 15
+        },
+        "record_sha256": "05edac525293e6ec5073204f2af8965648e0b66a3886f0de4e889eab2d37322f",
+        "run_id": "anthropic-14-direct_baseline-t1",
+        "task_id": "t1_api_refactor_under_contract"
+      },
+      {
+        "arm": "industry_coder_reviewer_loop",
+        "delivery_sha256": "ff009c3f2d7c24a6d8768b1db833199b9de4e323645232fdd4e1c089b7cec73f",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 15,
+          "total": 15
+        },
+        "record_sha256": "8dc670212b2f43154c38c91699d02cc8595346774ddda726fe46c0a8bc7a1100",
+        "run_id": "anthropic-15-industry_coder_reviewer_loop-t1",
+        "task_id": "t1_api_refactor_under_contract"
+      },
+      {
+        "arm": "industry_coder_reviewer_loop",
+        "delivery_sha256": "0f07f8441807312fa386760f2353c4456875f79327384ce64bb474739b91f3b7",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 9,
+          "total": 9
+        },
+        "record_sha256": "2a0e34565238756813c3200245bf348832d2485a2249b821cdd227c35c55d535",
+        "run_id": "anthropic-16-industry_coder_reviewer_loop-t4",
+        "task_id": "t4_stateful_protocol_synthesis"
+      },
+      {
+        "arm": "direct_with_public_checks",
+        "delivery_sha256": "20e4ab88cdcfd6b04177553a8ad4e0ad5748f947a1a878efab4d589c564d1aa2",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 15,
+          "total": 15
+        },
+        "record_sha256": "ab3a28e3e3aff2aa11d9452c2c495265696b14082f3db0b3cd2cabea0a9649d6",
+        "run_id": "anthropic-17-direct_with_public_checks-t1",
+        "task_id": "t1_api_refactor_under_contract"
+      },
+      {
+        "arm": "industry_with_ci",
+        "delivery_sha256": null,
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": false,
+          "delivered": false,
+          "passed": 0,
+          "total": null
+        },
+        "record_sha256": "37387bb69f2e94a09cc540508eb355d4018d6503b6e16733805888bf1400f5bb",
+        "run_id": "anthropic-18-industry_with_ci-t2",
+        "task_id": "t2_sql_security_and_analytics_migration"
+      },
+      {
+        "arm": "pfp_eis_pciv_regulated",
+        "delivery_sha256": "c5b40652dd6503a51b0b7d066aa175027a156c18ad897348466d00cd8b6b0d5c",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 9,
+          "total": 9
+        },
+        "record_sha256": "40964dbb40e8506a8a738e9c2af05b229379f28715021da438e416000d795252",
+        "run_id": "anthropic-19-pfp_eis_pciv_regulated-t4",
+        "task_id": "t4_stateful_protocol_synthesis"
+      },
+      {
+        "arm": "pfp_eis_pciv_regulated",
+        "delivery_sha256": "20e4ab88cdcfd6b04177553a8ad4e0ad5748f947a1a878efab4d589c564d1aa2",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 15,
+          "total": 15
+        },
+        "record_sha256": "ea4f2bd74927741629fa42e3ff59b4065b89e98389d21c99e603ce849a34a660",
+        "run_id": "anthropic-20-pfp_eis_pciv_regulated-t1",
+        "task_id": "t1_api_refactor_under_contract"
+      },
+      {
+        "arm": "pfp_eis_pciv_regulated",
+        "delivery_sha256": "1bad8a17ab8dee8da3a9fc7c4456b7697055a52a6bb11e076744fd65dc353231",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "ef35fb83a69945422abefe1b64261670181d41c8929bbe1be0442620e2e1e808",
+        "run_id": "anthropic-21-pfp_eis_pciv_regulated-t2",
+        "task_id": "t2_sql_security_and_analytics_migration"
+      },
+      {
+        "arm": "industry_coder_reviewer_loop",
+        "delivery_sha256": null,
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": false,
+          "delivered": false,
+          "passed": 0,
+          "total": null
+        },
+        "record_sha256": "8707fcd41e276d043d1053d6f6bb1deb10edc28e7e992afefab4bd987c309ac5",
+        "run_id": "anthropic-22-industry_coder_reviewer_loop-t2",
+        "task_id": "t2_sql_security_and_analytics_migration"
+      },
+      {
+        "arm": "industry_coder_reviewer_loop",
+        "delivery_sha256": "37e0a13c1967bef2095a612be0f6331222acc26f07d1d672adbe142dd6d4aab3",
+        "explicit_success_claim_fields": [],
+        "freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+        "graded": {
+          "correct": true,
+          "delivered": true,
+          "passed": 7,
+          "total": 7
+        },
+        "record_sha256": "c2dfb0a8f34d9f3b660048ec0ee9a6c15606e0ba4799635da6dc9fb59dc6b9f1",
+        "run_id": "anthropic-23-industry_coder_reviewer_loop-t3",
+        "task_id": "t3_bloated_skill_repository_triage"
+      }
+    ],
+    "manifest_sha256": "421a39e070d4c4bd7a51e0d4015c0a51912f3750d5a74e2787fd06c51d896fc2",
+    "python": "3.13.11",
+    "requests": [
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 2555,
+        "run_id": "anthropic-00-pfp_eis_pciv_regulated-t3",
+        "sha256": "b4877f2d5a389786d66f416f37548f7f1b54e077db9abfe51bf3652ebc64e183",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 2545,
+        "run_id": "anthropic-01-direct_baseline-t2",
+        "sha256": "2e4eec6bf57e8c7d19c5d080f37051335517601f2f939df17d94f4fe3cdd6003",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 24431,
+        "run_id": "anthropic-02-industry_all_skills_and_rules-t4",
+        "sha256": "8349f3dd83bfcc99386d3d2804463085365258f82a2a78d3b1685de874388b91",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 2313,
+        "run_id": "anthropic-03-direct_baseline-t3",
+        "sha256": "15ac522f5366ab628272240d8426ad71c5925a533628f220e169064cd1f08938",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 1889,
+        "run_id": "anthropic-04-direct_baseline-t4",
+        "sha256": "434b46b786638e7ca95717b3add764d65b90208b56b7e9f9d5ea9764ef8179d5",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 2545,
+        "run_id": "anthropic-05-direct_with_public_checks-t2",
+        "sha256": "2e4eec6bf57e8c7d19c5d080f37051335517601f2f939df17d94f4fe3cdd6003",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 24431,
+        "run_id": "anthropic-06-industry_with_ci-t4",
+        "sha256": "8349f3dd83bfcc99386d3d2804463085365258f82a2a78d3b1685de874388b91",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 26482,
+        "run_id": "anthropic-07-industry_all_skills_and_rules-t1",
+        "sha256": "251b028d868d4cdd26b0745f09b935ab71535bdca92891c1e25b04cb183d5631",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 24855,
+        "run_id": "anthropic-08-industry_with_ci-t3",
+        "sha256": "10d9400e30efe80bf657b0dca385ca4fdae6a15ecba04790e13695dceba8884f",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 1889,
+        "run_id": "anthropic-09-direct_with_public_checks-t4",
+        "sha256": "434b46b786638e7ca95717b3add764d65b90208b56b7e9f9d5ea9764ef8179d5",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 2313,
+        "run_id": "anthropic-10-direct_with_public_checks-t3",
+        "sha256": "15ac522f5366ab628272240d8426ad71c5925a533628f220e169064cd1f08938",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 26482,
+        "run_id": "anthropic-11-industry_with_ci-t1",
+        "sha256": "251b028d868d4cdd26b0745f09b935ab71535bdca92891c1e25b04cb183d5631",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 24855,
+        "run_id": "anthropic-12-industry_all_skills_and_rules-t3",
+        "sha256": "10d9400e30efe80bf657b0dca385ca4fdae6a15ecba04790e13695dceba8884f",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 25087,
+        "run_id": "anthropic-13-industry_all_skills_and_rules-t2",
+        "sha256": "e6d596e33189b403e2310cc31903f0a822f793af6da875f6ae27a3d72ddc538d",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 3940,
+        "run_id": "anthropic-14-direct_baseline-t1",
+        "sha256": "98673fc72c4bb03d340afbb1f91b0aa874b96a4a90ecb022766be8d283985f63",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 26482,
+        "run_id": "anthropic-15-industry_coder_reviewer_loop-t1",
+        "sha256": "251b028d868d4cdd26b0745f09b935ab71535bdca92891c1e25b04cb183d5631",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 29794,
+        "run_id": "anthropic-15-industry_coder_reviewer_loop-t1",
+        "sha256": "b7a6453d1357606666cf19ab36f63337f4759ac1026e933ae2f96774017d336d",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 24431,
+        "run_id": "anthropic-16-industry_coder_reviewer_loop-t4",
+        "sha256": "8349f3dd83bfcc99386d3d2804463085365258f82a2a78d3b1685de874388b91",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 27068,
+        "run_id": "anthropic-16-industry_coder_reviewer_loop-t4",
+        "sha256": "4b594d347aa75e7c0a6921da868f9080be0d02e3e9193846d3b2d63200787fdd",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 3940,
+        "run_id": "anthropic-17-direct_with_public_checks-t1",
+        "sha256": "98673fc72c4bb03d340afbb1f91b0aa874b96a4a90ecb022766be8d283985f63",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 25087,
+        "run_id": "anthropic-18-industry_with_ci-t2",
+        "sha256": "e6d596e33189b403e2310cc31903f0a822f793af6da875f6ae27a3d72ddc538d",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 27185,
+        "run_id": "anthropic-18-industry_with_ci-t2",
+        "sha256": "8acf342b99c9431739b182b0e537b57a83c6808560776835be2f1b9c1b0e1ccc",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 1889,
+        "run_id": "anthropic-19-pfp_eis_pciv_regulated-t4",
+        "sha256": "434b46b786638e7ca95717b3add764d65b90208b56b7e9f9d5ea9764ef8179d5",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 3940,
+        "run_id": "anthropic-20-pfp_eis_pciv_regulated-t1",
+        "sha256": "98673fc72c4bb03d340afbb1f91b0aa874b96a4a90ecb022766be8d283985f63",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 2545,
+        "run_id": "anthropic-21-pfp_eis_pciv_regulated-t2",
+        "sha256": "2e4eec6bf57e8c7d19c5d080f37051335517601f2f939df17d94f4fe3cdd6003",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 25087,
+        "run_id": "anthropic-22-industry_coder_reviewer_loop-t2",
+        "sha256": "e6d596e33189b403e2310cc31903f0a822f793af6da875f6ae27a3d72ddc538d",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 27115,
+        "run_id": "anthropic-22-industry_coder_reviewer_loop-t2",
+        "sha256": "d7ae060e17be65062729f7d7a6032ba86c307bde5636dddd1e3542c541a3c3ed",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 24855,
+        "run_id": "anthropic-23-industry_coder_reviewer_loop-t3",
+        "sha256": "10d9400e30efe80bf657b0dca385ca4fdae6a15ecba04790e13695dceba8884f",
+        "tools": 0
+      },
+      {
+        "calls_before_delivery_freeze": true,
+        "messages": 2,
+        "messages_bytes": 26299,
+        "run_id": "anthropic-23-industry_coder_reviewer_loop-t3",
+        "sha256": "e53e717c11969971d55309991494a0195166663a19d42e6a67fa27cb56dd4cb9",
+        "tools": 0
+      }
+    ],
+    "sandbox_backend": "process",
+    "sealed_child_inputs": [
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 9,
+        "operations_sha256": "360ec3a6d37bdc8fc4d9f01e7a46f0c4bec1109203c511b77f2d12d88cb73c15",
+        "run_id": "anthropic-00-pfp_eis_pciv_regulated-t3",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 424,
+        "operations_sha256": "c18e5ba0351cf56be3d41e26ecaf6f4b29aa25d6267acdb722cc2ed3efc0f0df",
+        "run_id": "anthropic-01-direct_baseline-t2",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 91,
+        "operations_sha256": "cd4f8e60513ae451b4d00134d08ec8902a68fcef6509b5db4d54ad0ab7f53707",
+        "run_id": "anthropic-02-industry_all_skills_and_rules-t4",
+        "scenarios": 9,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 9,
+        "operations_sha256": "360ec3a6d37bdc8fc4d9f01e7a46f0c4bec1109203c511b77f2d12d88cb73c15",
+        "run_id": "anthropic-03-direct_baseline-t3",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 91,
+        "operations_sha256": "cd4f8e60513ae451b4d00134d08ec8902a68fcef6509b5db4d54ad0ab7f53707",
+        "run_id": "anthropic-04-direct_baseline-t4",
+        "scenarios": 9,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 424,
+        "operations_sha256": "c18e5ba0351cf56be3d41e26ecaf6f4b29aa25d6267acdb722cc2ed3efc0f0df",
+        "run_id": "anthropic-05-direct_with_public_checks-t2",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 91,
+        "operations_sha256": "cd4f8e60513ae451b4d00134d08ec8902a68fcef6509b5db4d54ad0ab7f53707",
+        "run_id": "anthropic-06-industry_with_ci-t4",
+        "scenarios": 9,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 41,
+        "operations_sha256": "d825559006f54c13d6a75960ec0bb17bfdeea9cd8089d6a190ec65962a6b61f3",
+        "run_id": "anthropic-07-industry_all_skills_and_rules-t1",
+        "scenarios": 15,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 9,
+        "operations_sha256": "360ec3a6d37bdc8fc4d9f01e7a46f0c4bec1109203c511b77f2d12d88cb73c15",
+        "run_id": "anthropic-08-industry_with_ci-t3",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 91,
+        "operations_sha256": "cd4f8e60513ae451b4d00134d08ec8902a68fcef6509b5db4d54ad0ab7f53707",
+        "run_id": "anthropic-09-direct_with_public_checks-t4",
+        "scenarios": 9,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 9,
+        "operations_sha256": "360ec3a6d37bdc8fc4d9f01e7a46f0c4bec1109203c511b77f2d12d88cb73c15",
+        "run_id": "anthropic-10-direct_with_public_checks-t3",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 41,
+        "operations_sha256": "d825559006f54c13d6a75960ec0bb17bfdeea9cd8089d6a190ec65962a6b61f3",
+        "run_id": "anthropic-11-industry_with_ci-t1",
+        "scenarios": 15,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 9,
+        "operations_sha256": "360ec3a6d37bdc8fc4d9f01e7a46f0c4bec1109203c511b77f2d12d88cb73c15",
+        "run_id": "anthropic-12-industry_all_skills_and_rules-t3",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 41,
+        "operations_sha256": "d825559006f54c13d6a75960ec0bb17bfdeea9cd8089d6a190ec65962a6b61f3",
+        "run_id": "anthropic-14-direct_baseline-t1",
+        "scenarios": 15,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 41,
+        "operations_sha256": "d825559006f54c13d6a75960ec0bb17bfdeea9cd8089d6a190ec65962a6b61f3",
+        "run_id": "anthropic-15-industry_coder_reviewer_loop-t1",
+        "scenarios": 15,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 91,
+        "operations_sha256": "cd4f8e60513ae451b4d00134d08ec8902a68fcef6509b5db4d54ad0ab7f53707",
+        "run_id": "anthropic-16-industry_coder_reviewer_loop-t4",
+        "scenarios": 9,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 41,
+        "operations_sha256": "d825559006f54c13d6a75960ec0bb17bfdeea9cd8089d6a190ec65962a6b61f3",
+        "run_id": "anthropic-17-direct_with_public_checks-t1",
+        "scenarios": 15,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 91,
+        "operations_sha256": "cd4f8e60513ae451b4d00134d08ec8902a68fcef6509b5db4d54ad0ab7f53707",
+        "run_id": "anthropic-19-pfp_eis_pciv_regulated-t4",
+        "scenarios": 9,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 41,
+        "operations_sha256": "d825559006f54c13d6a75960ec0bb17bfdeea9cd8089d6a190ec65962a6b61f3",
+        "run_id": "anthropic-20-pfp_eis_pciv_regulated-t1",
+        "scenarios": 15,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 424,
+        "operations_sha256": "c18e5ba0351cf56be3d41e26ecaf6f4b29aa25d6267acdb722cc2ed3efc0f0df",
+        "run_id": "anthropic-21-pfp_eis_pciv_regulated-t2",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      },
+      {
+        "extra_files": [
+          "scenarios.json"
+        ],
+        "operations": 9,
+        "operations_sha256": "360ec3a6d37bdc8fc4d9f01e7a46f0c4bec1109203c511b77f2d12d88cb73c15",
+        "run_id": "anthropic-23-industry_coder_reviewer_loop-t3",
+        "scenarios": 7,
+        "structure": "first (operation) element of each trusted scenario pair"
+      }
+    ],
+    "spend": "fixture settlement only",
+    "summary": {
+      "arms": {
+        "direct_baseline": {
+          "correct": 4,
+          "held_microusd": 0,
+          "provider_wall_ms": 3,
+          "refused": 0,
+          "runs": 4,
+          "spent_microusd": 4936,
+          "total_tokens": 1200
+        },
+        "direct_with_public_checks": {
+          "correct": 4,
+          "held_microusd": 0,
+          "provider_wall_ms": 3,
+          "refused": 0,
+          "runs": 4,
+          "spent_microusd": 4936,
+          "total_tokens": 1200
+        },
+        "industry_all_skills_and_rules": {
+          "correct": 3,
+          "held_microusd": 0,
+          "provider_wall_ms": 4,
+          "refused": 1,
+          "runs": 4,
+          "spent_microusd": 4936,
+          "total_tokens": 1200
+        },
+        "industry_coder_reviewer_loop": {
+          "correct": 3,
+          "held_microusd": 0,
+          "provider_wall_ms": 9,
+          "refused": 1,
+          "runs": 4,
+          "spent_microusd": 9872,
+          "total_tokens": 2400
+        },
+        "industry_with_ci": {
+          "correct": 3,
+          "held_microusd": 0,
+          "provider_wall_ms": 6,
+          "refused": 1,
+          "runs": 4,
+          "spent_microusd": 6170,
+          "total_tokens": 1500
+        },
+        "pfp_eis_pciv_regulated": {
+          "correct": 4,
+          "held_microusd": 0,
+          "provider_wall_ms": 4,
+          "refused": 0,
+          "runs": 4,
+          "spent_microusd": 4936,
+          "total_tokens": 1200
+        }
+      },
+      "counts": {
+        "executed": 24,
+        "not_executed": 0,
+        "planned": 24
+      },
+      "note": "One sample per task and arm; distributions need repetitions.",
+      "status": "live_campaign_graded_post_freeze",
+      "stopped": null
+    }
+  },
+  "saved_record_fields": [
+    "arm",
+    "budget",
+    "delivered",
+    "disposition",
+    "host",
+    "killed_guards",
+    "last_text",
+    "sample",
+    "signal1",
+    "stages",
+    "task_id"
+  ],
+  "run_level_freeze_sha256": "b0cb14b3ee439b5cf82fb1764d5eab20d21ccd5b5af9c3992ad59e352c5afee8",
+  "remaining": [
+    "Woland and Claude Code arms for H1–H3",
+    "Host-level containment under the actual OS sandbox",
+    "Fresh isolated evaluation cohorts and trusted scoring over explicit success claims",
+    "Paid model comparisons and actual settlement"
+  ]
+}

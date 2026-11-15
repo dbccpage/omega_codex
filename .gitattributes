@@ -22,6 +22,11 @@ education/** -text -whitespace
 # Preserve receipt-bound committed bytes; do not renormalize historical files.
 lean4/** -text
 code/rust/** -text
+
+# Preserve the scoped FTC proof, executable oracle and fresh evidence bytes.
+dag/derivations/09_information/f2_fundamental_calculus/** -text
+dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespace=cr-at-eol,-blank-at-eof
+
 docs/*.json -text
 docs/**/*.json -text
 dag/derivation_dag.json -text
@@ -137,13 +142,37 @@ dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json whit
 dag/derivations/09_information/f2_real_host_audit/** -text
 dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-blank-at-eof
 
+# Preserve the scoped interval-domain proof, oracle and receipt bytes.
+dag/derivations/09_information/f2_interval_domain/** -text
+dag/derivations/09_information/f2_interval_domain/*.txt whitespace=cr-at-eol,-blank-at-eof
+# Preserve the separate registration receipt and exact theorem-type census.
+dag/derivations/09_information/f2_interval_registration/** -text
+
+# Process replay inputs kept at the exact tested bytes.
+dag/derivations/06_wdp/effect_ack_crash/replay_* -text
+/dag/derivations/09_information/f3_main_integration/execution/** -text -whitespace
+
+# Preserve F2 correspondence execution logs at their tested bytes.
+dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f3_numeric_main_integration/execution/** -text -whitespace
+
+# F2 helper fixture and raw execution evidence retain their exact bytes.
+dag/derivations/09_information/der_9126/helper_port/** -text
+dag/derivations/09_information/der_9126/helper_port/*_execution.txt -text -whitespace
+
 # F4 raw execution evidence retains exact bytes.
 dag/derivations/09_information/der_9128/evidence/*.txt -text -whitespace
 dag/derivations/09_information/der_9128/evidence/*.log -text -whitespace
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean -text
+dag/derivations/09_information/der_9128/evidence/comparison.tsv -text
+dag/derivations/09_information/der_9128/evidence/lean.json -text
 
 # F5 raw execution evidence retains exact bytes.
 dag/derivations/09_information/der_9129/evidence/*.txt -text -whitespace
 dag/derivations/09_information/der_9129/evidence/*.log -text -whitespace
+dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean -text
+dag/derivations/09_information/der_9129/evidence/comparison.tsv -text
+dag/derivations/09_information/der_9129/evidence/lean.json -text
 
 # P1 assessment raw validation logs.
 dag/derivations/archive_review/lggr_volume_i_p1/*.txt -text -whitespace

@@ -1,0 +1,1573 @@
+{
+  "evidence_tag": "ran",
+  "scope": "Fresh Lean reports for all previously transcriptless spine references and structural verification of the reader deliverables.",
+  "source_hashes": {
+    "prior_spine": "86fa2e15c4642d895fda1cb0821a29ddf5b9c8f0cec7c4cd93c92d908be90325",
+    "updated_spine": "d0296e266e05967dd114f6a3d338611767a04f84ef970dfc18c4a234961e51a4"
+  },
+  "replay": {
+    "checked": 58,
+    "proof_dependency_compilations": 45,
+    "source_groups": 8,
+    "has_sorryAx": 0,
+    "normalized_axiom_set_discrepancies": 0,
+    "commands": [
+      {
+        "command": "lean +TOOLCHAIN --version",
+        "exit_code": 0
+      },
+      {
+        "command": "lean +TOOLCHAIN -o MODULE.olean MODULE.lean",
+        "scope": "45 byte-preserved pinned project modules; fresh scratch import closures plus toolchain standard libraries",
+        "exit_code": 0
+      },
+      {
+        "command": "lean +TOOLCHAIN SpineAudit.lean",
+        "scope": "Eight #check and #print axioms batches, one per source group",
+        "exit_code": 0
+      }
+    ],
+    "adjustments": [
+      {
+        "scope": "Transcript parsing",
+        "detail": "The first parser stopped on a wrapped axiom list although Lean exited zero. A multiline parser recovered the full verbatim output and compared axiom names after dropping displayed universe annotations."
+      },
+      {
+        "scope": "InquiryBoundary import",
+        "detail": "The initial import closure assumed a sibling Core.lean. The pinned source identifies Paper 002 as the provider. Its exact tracked Core.lean was compiled as Core and the retry passed."
+      },
+      {
+        "scope": "Archived OR and FDA",
+        "detail": "The pinned 4.34.0-rc1 was absent from the local installations. The byte-preserved sources were replayed with Lean 4.33.0 in separate scratch roots."
+      }
+    ],
+    "groups": [
+      {
+        "id": 0,
+        "repository": "omega_codex",
+        "revision": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "source_root": "lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.33.0",
+        "toolchain_source": "lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "compiled_sources": [
+          {
+            "file": "lean4/PrimitiveDifference.lean",
+            "mod": "PrimitiveDifference",
+            "blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+            "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/PointedInitiality.lean",
+            "mod": "WitnessedDifference/PointedInitiality",
+            "blob": "bef5c71d32de68c750777af74039049779e7886b",
+            "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/AdmissionReplay.lean",
+            "mod": "AdmissionReplay",
+            "blob": "68c87d877c43e63a86fb783b67fd2bdb5c4efb1f",
+            "sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+            "imports": [
+              "MinimalSeparation",
+              "WitnessedDifference/GenesisConstruction"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/MinimalSeparation.lean",
+            "mod": "MinimalSeparation",
+            "blob": "6f74e03533c177a039a93bcc5300a47460f388cf",
+            "sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+            "imports": [
+              "TorsorAndOperations",
+              "ZeroEquivalence"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/TorsorAndOperations.lean",
+            "mod": "TorsorAndOperations",
+            "blob": "e030d59cceb34e5a6fb669d50e005318e537ada3",
+            "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+            "imports": [
+              "PrimitiveDifference",
+              "MirrorNonIdentification"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/MirrorNonIdentification.lean",
+            "mod": "MirrorNonIdentification",
+            "blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
+            "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+            "imports": [
+              "PrimitiveDifference"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/ZeroEquivalence.lean",
+            "mod": "ZeroEquivalence",
+            "blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+            "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+            "imports": [
+              "PrimitiveDifference"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/GenesisConstruction.lean",
+            "mod": "WitnessedDifference/GenesisConstruction",
+            "blob": "46588ef5be1c1445e745d7b4e216059d120451d7",
+            "sha256": "f1d9c3859de7ed4109600bb93ee59fa9cd3e1d1f2d9585183f8b4afa781a2904",
+            "imports": [
+              "WitnessedDifference/GenerativeHistoryCompression"
+            ],
+            "compile_exit": 0,
+            "compile_output": "'WitnessedDifference.GenesisConstruction.accepted_replay_has_typed_history' depends on axioms: [propext]\n'WitnessedDifference.GenesisConstruction.replay_commutes' does not depend on any axioms\n'WitnessedDifference.GenesisConstruction.replay_refusal_iff' depends on axioms: [propext]\n'WitnessedDifference.GenesisConstruction.replay_exact_result_iff' depends on axioms: [propext]\n'WitnessedDifference.GenesisConstruction.rootedHistory_events' does not depend on any axioms\n'WitnessedDifference.GenesisConstruction.literal_supply_replay' does not depend on any axioms\n'WitnessedDifference.GenesisConstruction.literal_root_construction' depends on axioms: [propext]"
+          },
+          {
+            "file": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+            "mod": "WitnessedDifference/GenerativeHistoryCompression",
+            "blob": "2f877547dff4d1a3ca399a1d5ab94d03a59c2bc4",
+            "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": "'WitnessedDifference.GenerativeHistoryCompression.Path.comp_assoc' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.replay_transitionEvents' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.transitionEvents_comp' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.Path.fold_comp' does not depend on any axioms\n'WitnessedDifference.GenerativeHistoryCompression.Path.fold_unique' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.contextEq_prefix' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.contextEq_suffix' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.greatest_question_preserving_congruence' does not depend on any axioms\n'WitnessedDifference.GenerativeHistoryCompression.compressedComp' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressed_left_identity' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressed_right_identity' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressed_associative' depends on axioms: [propext, Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.contextEq_iff_equal_compressed_classes' depends on axioms: [propext,\n Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.compressedAsk' depends on axioms: [propext]\n'WitnessedDifference.GenerativeHistoryCompression.Path.vertexBoundary_telescopes' depends on axioms: [propext,\n Quot.sound]\n'WitnessedDifference.GenerativeHistoryCompression.parallel_comparison_boundary_zero' depends on axioms: [propext,\n Quot.sound]"
+          },
+          {
+            "file": "lean4/WitnessedDifference/ComponentReports.lean",
+            "mod": "WitnessedDifference/ComponentReports",
+            "blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/ProjectionObstruction/CAQD/Duhamel.lean",
+            "mod": "ProjectionObstruction/CAQD/Duhamel",
+            "blob": "992e9b646b9404b81bb49231ef6a0e7c984d84f8",
+            "sha256": "8391db380b45133c4606e0f7fb6fa57779ab15761a451e5ec43095b6384282a3",
+            "imports": [
+              "ProjectionObstruction/CAQD/Core"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/ProjectionObstruction/CAQD/Core.lean",
+            "mod": "ProjectionObstruction/CAQD/Core",
+            "blob": "5a5d42785ed9fb22f5a3a96121e80c9ad492e959",
+            "sha256": "369c36c00bf5970acd9ab67ee03b073b75d9c95b781823bd123532c4e5490f96",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+            "mod": "WitnessedDifference/NaturalSectionHolonomy",
+            "blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
+            "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+            "imports": [
+              "WitnessedDifference/FamilyClosureNaturality"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+            "mod": "WitnessedDifference/FamilyClosureNaturality",
+            "blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+            "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+            "mod": "WitnessedDifference/ExternalWitness",
+            "blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
+            "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
+            "imports": [
+              "WitnessedDifference/PointedInitiality"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/WitnessRoleAdapter.lean",
+            "mod": "WitnessedDifference/WitnessRoleAdapter",
+            "blob": "efc682cd885ed84bf7f663324b508fdb15753115",
+            "sha256": "986f83414c433102f076703c565d6281625aed75bec70ed0d4a0098aa4a40a87",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/PricedObservation.lean",
+            "mod": "PricedObservation",
+            "blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
+            "sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/EditableChordSquare.lean",
+            "mod": "WitnessedDifference/EditableChordSquare",
+            "blob": "d1c1fe6680c6a93a91205db13b254ac715132d40",
+            "sha256": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
+            "imports": [
+              "WitnessedDifference/ChordSquareRepairPrice"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+            "mod": "WitnessedDifference/ChordSquareRepairPrice",
+            "blob": "f383b3a405889bf39bb7ca67da92f8c5723a4b26",
+            "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+            "imports": [
+              "WitnessedDifference/NaturalSectionHolonomy"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/Computation/AuthorizationBoundary.lean",
+            "mod": "Computation/AuthorizationBoundary",
+            "blob": "30ed0378d7287fb6e01adbcbca5dcfb96e878dcb",
+            "sha256": "45dc8ba72558dcf09be396d390ab15e83d4e9d7cb287bd9b85e20a0291973516",
+            "imports": [
+              "ZeroEquivalence"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/HiddenChordSquare.lean",
+            "mod": "WitnessedDifference/HiddenChordSquare",
+            "blob": "641e255915e1dc941599076065951f01bbf1349b",
+            "sha256": "9e77f974c33cab668767e136baa3383b212f268e435e30a50200c71b13d6a10e",
+            "imports": [
+              "WitnessedDifference/EditableChordSquare"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+            "mod": "WitnessedDifference/PricedHiddenChordSquare",
+            "blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
+            "sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9",
+            "imports": [
+              "PricedObservation",
+              "WitnessedDifference/HiddenChordSquare"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/PointingExtraction.lean",
+            "mod": "WitnessedDifference/PointingExtraction",
+            "blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
+            "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+            "imports": [
+              "WitnessedDifference/LocatedCellPrices"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+            "mod": "WitnessedDifference/LocatedCellPrices",
+            "blob": "d3b372ba25b7d32ec442e07a80715007917e95fb",
+            "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+            "imports": [
+              "WitnessedDifference/PointingFloor"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/PointingFloor.lean",
+            "mod": "WitnessedDifference/PointingFloor",
+            "blob": "35798c1ae1345cd1b8525478c86898b2ee4d0b5b",
+            "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+            "imports": [
+              "WitnessedDifference/NineReadings",
+              "WitnessedDifference/PointedInitiality"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/NineReadings.lean",
+            "mod": "WitnessedDifference/NineReadings",
+            "blob": "d30efd81554ac49322883574e21d37422ecb2b22",
+            "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+            "imports": [
+              "WitnessedDifference/ApartnessSchemaPrices"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+            "mod": "WitnessedDifference/ApartnessSchemaPrices",
+            "blob": "dcbb07aea14e882d5fee928e30b04737a264efde",
+            "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+            "mod": "ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1",
+            "blob": "dd236071490ae109141403dabcdd8d590d63432e",
+            "sha256": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+            "mod": "ProjectionObstruction/GaugeRigidity/CycleQuotient",
+            "blob": "fa42c7807b251f42e88c2560417a0c1f1f6ede34",
+            "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean",
+            "mod": "ProjectionObstruction/Presheaf/SheafContextuality",
+            "blob": "7347c933290876bc884f5645a5ac6ee2592d3f6c",
+            "sha256": "f0fefb6ed1ff0720d0392af906d7611dcd3a6ee51fbe2a6994b7f757be727e5e",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/Core.lean",
+            "mod": "WitnessedDifference/Core",
+            "blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
+            "sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+            "imports": [
+              "Init"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/WitnessedDifference/Probability.lean",
+            "mod": "WitnessedDifference/Probability",
+            "blob": "adec92b2cf97bd81857dcf9fd62b512ba68c8c25",
+            "sha256": "9627c54ef7e34c9fafc110ef2a3609dcb35ea9c6e02c46c31fe2b1d3729c161d",
+            "imports": [
+              "WitnessedDifference/Core"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          }
+        ],
+        "theorems": [
+          {
+            "node": "PRIMITIVE_DIFFERENCE",
+            "theorem": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
+            "source_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'OmegaCodex.PrimitiveDifference.irrefl_iff_soundness' does not depend on any axioms",
+            "checked_type": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness.{u} {α : Type u} (r : α → α → Prop) :\n  OmegaCodex.PrimitiveDifference.Irrefl.{u} r ↔ ∀ (a b : α), r a b → Ne.{u + 1} a b",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PRIMITIVE_DIFFERENCE",
+            "theorem": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:45",
+            "source_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl' does not depend on any axioms",
+            "checked_type": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl :\n  Exists.{1} fun r => r false true ∧ Ne.{1} false true ∧ ¬OmegaCodex.PrimitiveDifference.Irrefl.{0} r",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "POINTED_FLOOR",
+            "theorem": "WitnessedDifference.PointedInitiality.d2_initial",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+            "source_blob": "bef5c71d32de68c750777af74039049779e7886b",
+            "previous_axioms": [
+              "Quot.sound"
+            ],
+            "axioms": [
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.PointedInitiality.d2_initial' depends on axioms: [Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.PointedInitiality.d2_initial :\n  WitnessedDifference.PointedInitiality.Initial WitnessedDifference.PointedInitiality.d2",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "ADMISSION_REPLAY",
+            "theorem": "OmegaCodex.AdmissionReplay.accepted_iff_history",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+            "source_blob": "68c87d877c43e63a86fb783b67fd2bdb5c4efb1f",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'OmegaCodex.AdmissionReplay.accepted_iff_history' depends on axioms: [propext]",
+            "checked_type": "OmegaCodex.AdmissionReplay.accepted_iff_history (events : List.{0} OmegaCodex.MinimalSeparation.Item4)\n  (initial final : OmegaCodex.MinimalSeparation.Regime4) :\n  Eq.{1} (OmegaCodex.MinimalSeparation.applyDelta4 initial events) (some.{0} final) ↔\n    Exists.{1} fun path => Eq.{1} (WitnessedDifference.GenerativeHistoryCompression.transitionEvents.{0, 0} path) events",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "ADMISSION_REPLAY",
+            "theorem": "OmegaCodex.AdmissionReplay.refusal_iff_no_history",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:50",
+            "source_blob": "68c87d877c43e63a86fb783b67fd2bdb5c4efb1f",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'OmegaCodex.AdmissionReplay.refusal_iff_no_history' depends on axioms: [propext]",
+            "checked_type": "OmegaCodex.AdmissionReplay.refusal_iff_no_history (events : List.{0} OmegaCodex.MinimalSeparation.Item4)\n  (initial : OmegaCodex.MinimalSeparation.Regime4) :\n  Eq.{1} (OmegaCodex.MinimalSeparation.applyDelta4 initial events) none.{0} ↔\n    ¬Exists.{1} fun final =>\n        Exists.{1} fun path =>\n          Eq.{1} (WitnessedDifference.GenerativeHistoryCompression.transitionEvents.{0, 0} path) events",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WDP_REPORT",
+            "theorem": "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+            "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant.{u, v, w} {X : Type u} {A : Type v} {B : Type w}\n  (p : X → A) (q : X → B) (sec : WitnessedDifference.ComponentReports.Image.{u, v} p → X)\n  (hsec : ∀ (a : WitnessedDifference.ComponentReports.Image.{u, v} p), Eq.{v + 1} (p (sec a)) (Subtype.val.{v + 1} a)) :\n  (Exists.{max (v + 1) (w + 1)} fun D => WitnessedDifference.ComponentReports.IsDecoder.{u, v, w} p q D) ↔\n    WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WDP_REPORT",
+            "theorem": "WitnessedDifference.ComponentReports.decoder_xor_collision",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:75",
+            "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.ComponentReports.decoder_xor_collision' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.ComponentReports.decoder_xor_collision.{u, v, w} {X : Type u} {A : Type v} {B : Type w} (p : X → A)\n  (q : X → B) [Decidable (WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q)] :\n  (WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q ∨\n      ¬WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q) ∧\n    ¬(WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q ∧\n        WitnessedDifference.ComponentReports.Collision.{u, v, w} p q)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WDP_REPORT",
+            "theorem": "WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:57",
+            "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision.{u, v, w} {X : Type u} {A : Type v} {B : Type w}\n  [DecidableEq.{w + 1} B] (p : X → A) (q : X → B)\n  [Decidable (WitnessedDifference.ComponentReports.Collision.{u, v, w} p q)] :\n  ¬WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q ↔\n    WitnessedDifference.ComponentReports.Collision.{u, v, w} p q",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "OBSERVERS",
+            "theorem": "WitnessedDifference.ComponentReports.glue_exists_unique",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+            "source_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+            "previous_axioms": [
+              "Quot.sound"
+            ],
+            "axioms": [
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.ComponentReports.glue_exists_unique' depends on axioms: [Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.ComponentReports.glue_exists_unique.{u, v, w} {X : Type u} {I : Type v} {B : Type w}\n  (U : I → X → Prop) (s : (i : I) → (Subtype.{u + 1} fun x => U i x) → B)\n  (idx : (y : WitnessedDifference.ComponentReports.Union.{u, v} U) → (i : I) × PLift.{0} (U i (Subtype.val.{u + 1} y)))\n  (hc : WitnessedDifference.ComponentReports.Compatible.{u, v, w} U s) :\n  Exists.{max (u + 1) (w + 1)} fun g =>\n    WitnessedDifference.ComponentReports.Restricts.{u, v, w} U s g ∧\n      ∀ (g' : WitnessedDifference.ComponentReports.Union.{u, v} U → B),\n        WitnessedDifference.ComponentReports.Restricts.{u, v, w} U s g' → Eq.{max (u + 1) (w + 1)} g' g",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PROJECTION",
+            "theorem": "ProjectionObstruction.CAQD.duhamel_observable_bound",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+            "source_blob": "992e9b646b9404b81bb49231ef6a0e7c984d84f8",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.CAQD.duhamel_observable_bound' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.CAQD.duhamel_observable_bound (V : ProjectionObstruction.CAQD.OperatorSpace)\n  (traj : ProjectionObstruction.CAQD.DiscreteTrajectory V) (O : V.Carrier) :\n  LE.le.{0} (ProjectionObstruction.CAQD.stepPairing V traj O traj.steps).natAbs\n    (ProjectionObstruction.CAQD.cumulativeBound V traj O)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "OBSERVERS",
+            "theorem": "WitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/NaturalSectionHolonomy.lean:518",
+            "source_blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section {X R : Type}\n  (O : WitnessedDifference.FamilyClosureNaturality.DiffObs X R)\n  (σ : WitnessedDifference.FamilyClosureNaturality.PresIso O O)\n  (hfree : ∀ (q : WitnessedDifference.FamilyClosureNaturality.NonZeroPair O), Ne.{1} (σ.mapPair q) q) :\n  ¬Exists.{1} fun s =>\n      WitnessedDifference.FamilyClosureNaturality.HIsNatural\n        (WitnessedDifference.NaturalSectionHolonomy.flipFamily O σ WitnessedDifference.NaturalSectionHolonomy.squareAdj)\n        s",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WITNESS_LICENCE",
+            "theorem": "WitnessedDifference.ExternalWitness.licence_three_distinct",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+            "source_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.ExternalWitness.licence_three_distinct' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.ExternalWitness.licence_three_distinct {X : Type} (s : WitnessedDifference.ExternalWitness.Lic X)\n  (hi : WitnessedDifference.ExternalWitness.Irrefl s) {c x y : X} (h : s.L c x y) : Ne.{1} x y ∧ Ne.{1} c x ∧ Ne.{1} c y",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WITNESS_LICENCE",
+            "theorem": "WitnessedDifference.ExternalWitness.triad_initial",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:593",
+            "source_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
+            "previous_axioms": [
+              "Quot.sound"
+            ],
+            "axioms": [
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.ExternalWitness.triad_initial' depends on axioms: [Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.ExternalWitness.triad_initial :\n  WitnessedDifference.ExternalWitness.Initial3 WitnessedDifference.ExternalWitness.triad3",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WITNESS_LICENCE",
+            "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+            "source_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
+            "previous_axioms": [
+              "Quot.sound"
+            ],
+            "axioms": [
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.ExternalWitness.exclusion_not_loss' depends on axioms: [Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.ExternalWitness.exclusion_not_loss :\n  WitnessedDifference.PointedInitiality.Initial WitnessedDifference.PointedInitiality.d2 ∧\n    ∀ (s : WitnessedDifference.ExternalWitness.Lic Bool),\n      WitnessedDifference.ExternalWitness.Irrefl s → ∀ (c x y : Bool), ¬s.L c x y",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WITNESS_GATE",
+            "theorem": "WitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+            "source_blob": "efc682cd885ed84bf7f663324b508fdb15753115",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'WitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared' depends on axioms: [propext]",
+            "checked_type": "WitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared\n  (source target : WitnessedDifference.WitnessRoleAdapter.Role) (different : Ne.{1} source target)\n  (declared :\n    List.{0} (Prod.{0, 0} WitnessedDifference.WitnessRoleAdapter.Role WitnessedDifference.WitnessRoleAdapter.Role)) :\n  Eq.{1} (WitnessedDifference.WitnessRoleAdapter.gate source target declared)\n      WitnessedDifference.WitnessRoleAdapter.GateDecision.pass ↔\n    Membership.mem.{0, 0} declared (Prod.mk.{0, 0} source target)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PRICED_OBSERVATION",
+            "theorem": "OmegaCodex.PricedObservation.V_bellman",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+            "source_blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'OmegaCodex.PricedObservation.V_bellman' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "OmegaCodex.PricedObservation.V_bellman {n k : Nat} {P A M : Type} [DecidableEq.{1} P] [DecidableEq.{1} A]\n  [DecidableEq.{1} M] (inst : OmegaCodex.PricedObservation.Instance n k P A M) (C : List.{0} (Fin n)) :\n  Eq.{1} (OmegaCodex.PricedObservation.V inst C)\n    (ite.{1} (Eq.{1} (OmegaCodex.PricedObservation.qconst inst C) true) (OmegaCodex.PricedObservation.Cost.fin 0)\n      (OmegaCodex.PricedObservation.minList\n        (List.map.{0, 0} (OmegaCodex.PricedObservation.option inst (OmegaCodex.PricedObservation.V inst) C)\n          (OmegaCodex.PricedObservation.shelf k))))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PRICED_OBSERVATION",
+            "theorem": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:1116",
+            "source_blob": "ecdb573fac678fd4a6593341bddaf252083abeb3",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'OmegaCodex.PricedObservation.adaptiveOpt_spec' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "OmegaCodex.PricedObservation.adaptiveOpt_spec {n k : Nat} {P A M : Type} [DecidableEq.{1} P] [DecidableEq.{1} A]\n  [DecidableEq.{1} M] (inst : OmegaCodex.PricedObservation.Instance n k P A M) (v : Nat) :\n  Eq.{1} (OmegaCodex.PricedObservation.adaptiveOpt inst) (OmegaCodex.PricedObservation.Cost.fin v) ↔\n    (Exists.{1} fun σ =>\n        OmegaCodex.PricedObservation.ReportFirstCorrect inst σ ∧\n          Eq.{1} (OmegaCodex.PricedObservation.strategyCost inst σ) v) ∧\n      ∀ (σ : P → OmegaCodex.PricedObservation.Tree k M),\n        OmegaCodex.PricedObservation.ReportFirstCorrect inst σ →\n          LE.le.{0} v (OmegaCodex.PricedObservation.strategyCost inst σ)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "LGGR",
+            "theorem": "WitnessedDifference.EditableChordSquare.local_false_green_iff",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/EditableChordSquare.lean:338",
+            "source_blob": "d1c1fe6680c6a93a91205db13b254ac715132d40",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.EditableChordSquare.local_false_green_iff' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.EditableChordSquare.local_false_green_iff\n  (mask w : WitnessedDifference.EditableChordSquare.EdgeBits) :\n  (WitnessedDifference.EditableChordSquare.LocallyRepairable mask w ∧\n      ¬Exists.{1} fun edit => WitnessedDifference.EditableChordSquare.Repairs mask w edit) ↔\n    Eq.{1} (WitnessedDifference.EditableChordSquare.available mask).first false ∧\n      Eq.{1} (WitnessedDifference.EditableChordSquare.available mask).second false ∧\n        Eq.{1} mask.e03 true ∧\n          Ne.{1} (Prod.fst.{0, 0} (WitnessedDifference.EditableChordSquare.faceDefect w))\n            (Prod.snd.{0, 0} (WitnessedDifference.EditableChordSquare.faceDefect w))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PFP",
+            "theorem": "OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/Computation/AuthorizationBoundary.lean:110",
+            "source_blob": "30ed0378d7287fb6e01adbcbca5dcfb96e878dcb",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization' does not depend on any axioms",
+            "checked_type": "OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization {Proposal Report : Type}\n  (report : Proposal → Report) (valid : Proposal → Bool)\n  (split :\n    Exists.{1} fun left =>\n      Exists.{1} fun right => Eq.{1} (report left) (report right) ∧ Ne.{1} (valid left) (valid right)) :\n  ¬Exists.{1} fun authorize => OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough report valid authorize",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "HIDDEN_CHORD",
+            "theorem": "WitnessedDifference.HiddenChordSquare.observation_resolves_iff",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+            "source_blob": "641e255915e1dc941599076065951f01bbf1349b",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.HiddenChordSquare.observation_resolves_iff' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.HiddenChordSquare.observation_resolves_iff.{u} {Report : Type u} [DecidableEq.{u + 1} Report]\n  (mask : WitnessedDifference.EditableChordSquare.EdgeBits) (outer : WitnessedDifference.HiddenChordSquare.OuterBits)\n  (report : Bool → Report) {n₀ n₁ : Nat}\n  (h₀ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer false))\n      (some.{0} n₀))\n  (h₁ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer true))\n      (some.{0} n₁)) :\n  (Exists.{u + 1} fun choose =>\n      ∀ (chord : Bool),\n        WitnessedDifference.HiddenChordSquare.MinimumEdit mask\n          (WitnessedDifference.HiddenChordSquare.complete outer chord) (choose (report chord))) ↔\n    Ne.{u + 1} (report false) (report true)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "HIDDEN_CHORD",
+            "theorem": "WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:179",
+            "source_blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy\n  (mask : WitnessedDifference.EditableChordSquare.EdgeBits) (outer : WitnessedDifference.HiddenChordSquare.OuterBits)\n  (price : Fin 3 → Nat) {n₀ n₁ : Nat}\n  (h₀ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer false))\n      (some.{0} n₀))\n  (h₁ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer true))\n      (some.{0} n₁)) :\n  (Exists.{1} fun i =>\n      Eq.{1} (price i) (WitnessedDifference.PricedHiddenChordSquare.cheapest price) ∧\n        WitnessedDifference.PricedHiddenChordSquare.RepairCorrect mask outer price\n            (WitnessedDifference.PricedHiddenChordSquare.readOnce i)\n            WitnessedDifference.PricedHiddenChordSquare.bothStates ∧\n          Eq.{1}\n            (OmegaCodex.PricedObservation.wc (WitnessedDifference.PricedHiddenChordSquare.instanceFor outer price)\n              (WitnessedDifference.PricedHiddenChordSquare.readOnce i)\n              WitnessedDifference.PricedHiddenChordSquare.bothStates)\n            (WitnessedDifference.PricedHiddenChordSquare.cheapest price)) ∧\n    ∀ (t : WitnessedDifference.PricedHiddenChordSquare.Policy),\n      WitnessedDifference.PricedHiddenChordSquare.RepairCorrect mask outer price t\n          WitnessedDifference.PricedHiddenChordSquare.bothStates →\n        LE.le.{0} (WitnessedDifference.PricedHiddenChordSquare.cheapest price)\n          (OmegaCodex.PricedObservation.wc (WitnessedDifference.PricedHiddenChordSquare.instanceFor outer price) t\n            WitnessedDifference.PricedHiddenChordSquare.bothStates)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "HIDDEN_CHORD",
+            "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+            "source_blob": "792f7c13ab99b53c364d802cfa5b6de0c2877ff2",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest\n  (mask : WitnessedDifference.EditableChordSquare.EdgeBits) (outer : WitnessedDifference.HiddenChordSquare.OuterBits)\n  (price : Fin 3 → Nat) {n₀ n₁ : Nat}\n  (h₀ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer false))\n      (some.{0} n₀))\n  (h₁ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer true))\n      (some.{0} n₁)) :\n  Eq.{1}\n    (OmegaCodex.PricedObservation.adaptiveOpt (WitnessedDifference.PricedHiddenChordSquare.instanceFor outer price))\n    (OmegaCodex.PricedObservation.Cost.fin (WitnessedDifference.PricedHiddenChordSquare.cheapest price))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "POINTING_EXTRACTION",
+            "theorem": "WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:138",
+            "source_blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice :\n  WitnessedDifference.PointingExtraction.PointingExtraction ↔ WitnessedDifference.PointingExtraction.UniqueChoice",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "POINTING_EXTRACTION",
+            "theorem": "WitnessedDifference.PointingExtraction.one_occurrence_pointing",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:146",
+            "source_blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.PointingExtraction.one_occurrence_pointing' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.PointingExtraction.one_occurrence_pointing {V : Type} (s t : Unit → V) (x y : V) :\n  WitnessedDifference.PointingFloor.qRel s t x y ↔ Eq.{1} x (s ()) ∧ Eq.{1} y (t ())",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "POINTING_EXTRACTION",
+            "theorem": "WitnessedDifference.PointingExtraction.firstEdge_is_pointing",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:185",
+            "source_blob": "f823122fe6d318a3cf0824a5e89c88dbf4b118a1",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'WitnessedDifference.PointingExtraction.firstEdge_is_pointing' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "WitnessedDifference.PointingExtraction.firstEdge_is_pointing {X : Type} (g : X → X → Bool) (l : List.{0} X)\n  (hl : ∀ (x : X), Membership.mem.{0, 0} l x) (a b : X)\n  (hs : ∀ (x y : X), Eq.{1} (g x y) true ↔ Eq.{1} x a ∧ Eq.{1} y b) :\n  Eq.{1} (WitnessedDifference.PointingExtraction.firstEdge g l) (some.{0} (Prod.mk.{0, 0} a b))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GAUGE_UNIFORMITY_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:36",
+            "source_blob": "dd236071490ae109141403dabcdd8d590d63432e",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform :\n  ¬Exists.{1} fun w =>\n      ∀ (x y : Nat),\n        Eq.{1} (HAdd.hAdd.{0, 0, 0} x (HMul.hMul.{0, 0, 0} 2 y)) (HMul.hMul.{0, 0, 0} w (HAdd.hAdd.{0, 0, 0} x y))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GAUGE_UNIFORMITY_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:45",
+            "source_blob": "dd236071490ae109141403dabcdd8d590d63432e",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local' depends on axioms: [propext,\n Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local :\n  ¬Exists.{1} fun f =>\n      Exists.{1} fun g =>\n        ∀ (a b : Nat),\n          Eq.{1} (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} a b) (HMul.hMul.{0, 0, 0} a b))\n            (HAdd.hAdd.{0, 0, 0} (f a) (g b))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GAUGE_UNIFORMITY_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:64",
+            "source_blob": "dd236071490ae109141403dabcdd8d590d63432e",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1' does not depend on any axioms",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1 (w x y : Nat) :\n  Eq.{1} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} w x) (HMul.hMul.{0, 0, 0} w y))\n    (HMul.hMul.{0, 0, 0} w (HAdd.hAdd.{0, 0, 0} x y))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GAUGE_UNIFORMITY_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:69",
+            "source_blob": "dd236071490ae109141403dabcdd8d590d63432e",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform' does not depend on any axioms",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform (w : Nat) (l : List.{0} Nat) :\n  Eq.{1}\n    (List.foldr.{0, 0} (fun x1 x2 => HAdd.hAdd.{0, 0, 0} x1 x2) 0\n      (List.map.{0, 0} (fun x => HMul.hMul.{0, 0, 0} w x) l))\n    (HMul.hMul.{0, 0, 0} w (List.foldr.{0, 0} (fun x1 x2 => HAdd.hAdd.{0, 0, 0} x1 x2) 0 l))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "ROTATION_GAUGE_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.sumDiff_telescope",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:16",
+            "source_blob": "fa42c7807b251f42e88c2560417a0c1f1f6ede34",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.sumDiff_telescope' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.sumDiff_telescope (f : Nat → Int) (k : Nat) :\n  Eq.{1} (ProjectionObstruction.GaugeRigidity.sumDiff f k) (HSub.hSub.{0, 0, 0} (f k) (f 0))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "ROTATION_GAUGE_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:33",
+            "source_blob": "fa42c7807b251f42e88c2560417a0c1f1f6ede34",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero (n : Nat)\n  (P : ProjectionObstruction.GaugeRigidity.PeriodicPotential n) :\n  Eq.{1} (ProjectionObstruction.GaugeRigidity.sumDiff P.f n) 0",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "ROTATION_GAUGE_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:40",
+            "source_blob": "fa42c7807b251f42e88c2560417a0c1f1f6ede34",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance (n : Nat) (primal_circ : Int)\n  (P : ProjectionObstruction.GaugeRigidity.PeriodicPotential n) :\n  Eq.{1} (HAdd.hAdd.{0, 0, 0} primal_circ (ProjectionObstruction.GaugeRigidity.sumDiff P.f n)) primal_circ",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "ROTATION_GAUGE_BRIDGE",
+            "theorem": "ProjectionObstruction.GaugeRigidity.cycle_quotient_uniqueness",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:50",
+            "source_blob": "fa42c7807b251f42e88c2560417a0c1f1f6ede34",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.GaugeRigidity.cycle_quotient_uniqueness' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.GaugeRigidity.cycle_quotient_uniqueness (circ1 circ2 : Int) (h_eq : Eq.{1} circ1 circ2) :\n  Eq.{1} (HSub.hSub.{0, 0, 0} circ1 circ2) 0",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GRAPH_MINIMAX_BRIDGE",
+            "theorem": "ProjectionObstruction.Presheaf.presheaf_marginalization_commutes",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:12",
+            "source_blob": "7347c933290876bc884f5645a5ac6ee2592d3f6c",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.Presheaf.presheaf_marginalization_commutes' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.Presheaf.presheaf_marginalization_commutes (p00 p01 p10 p11 : Int) :\n  have alice_sum := HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} p00 p01) (HAdd.hAdd.{0, 0, 0} p10 p11);\n  have bob_sum := HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} p00 p10) (HAdd.hAdd.{0, 0, 0} p01 p11);\n  Eq.{1} (HSub.hSub.{0, 0, 0} alice_sum bob_sum) 0",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GRAPH_MINIMAX_BRIDGE",
+            "theorem": "ProjectionObstruction.Presheaf.bell_chsh_deterministic_bound",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:27",
+            "source_blob": "7347c933290876bc884f5645a5ac6ee2592d3f6c",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'ProjectionObstruction.Presheaf.bell_chsh_deterministic_bound' does not depend on any axioms",
+            "checked_type": "ProjectionObstruction.Presheaf.bell_chsh_deterministic_bound (a1 a2 b1 b2 : Int) (ha1 : Eq.{1} a1 1 ∨ Eq.{1} a1 (-1))\n  (ha2 : Eq.{1} a2 1 ∨ Eq.{1} a2 (-1)) (hb1 : Eq.{1} b1 1 ∨ Eq.{1} b1 (-1)) (hb2 : Eq.{1} b2 1 ∨ Eq.{1} b2 (-1)) :\n  LE.le.{0} (-2) (ProjectionObstruction.Presheaf.bellCHSH a1 a2 b1 b2) ∧\n    LE.le.{0} (ProjectionObstruction.Presheaf.bellCHSH a1 a2 b1 b2) 2",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GRAPH_MINIMAX_BRIDGE",
+            "theorem": "ProjectionObstruction.Presheaf.pr_box_chsh_parameter",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:51",
+            "source_blob": "7347c933290876bc884f5645a5ac6ee2592d3f6c",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'ProjectionObstruction.Presheaf.pr_box_chsh_parameter' does not depend on any axioms",
+            "checked_type": "ProjectionObstruction.Presheaf.pr_box_chsh_parameter :\n  Eq.{1} (ProjectionObstruction.Presheaf.empiricalCHSH ProjectionObstruction.Presheaf.prBoxCorrelator) 4",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GRAPH_MINIMAX_BRIDGE",
+            "theorem": "ProjectionObstruction.Presheaf.pr_box_violates_classical_bound",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:57",
+            "source_blob": "7347c933290876bc884f5645a5ac6ee2592d3f6c",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.Presheaf.pr_box_violates_classical_bound' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.Presheaf.pr_box_violates_classical_bound : ¬LE.le.{0} 4 2",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GRAPH_MINIMAX_BRIDGE",
+            "theorem": "ProjectionObstruction.Presheaf.pr_box_non_lhv",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:63",
+            "source_blob": "7347c933290876bc884f5645a5ac6ee2592d3f6c",
+            "previous_axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "axiom_output": "'ProjectionObstruction.Presheaf.pr_box_non_lhv' depends on axioms: [propext, Quot.sound.{u}]",
+            "checked_type": "ProjectionObstruction.Presheaf.pr_box_non_lhv (a1 a2 b1 b2 : Int) (ha1 : Eq.{1} a1 1 ∨ Eq.{1} a1 (-1))\n  (ha2 : Eq.{1} a2 1 ∨ Eq.{1} a2 (-1)) (hb1 : Eq.{1} b1 1 ∨ Eq.{1} b1 (-1)) (hb2 : Eq.{1} b2 1 ∨ Eq.{1} b2 (-1)) :\n  Ne.{1} (ProjectionObstruction.Presheaf.bellCHSH a1 a2 b1 b2) 4",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WDP_MULTIPLICITY_NORMALIZATION",
+            "theorem": "WitnessedDifference.sumUniv_div",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Core.lean:128",
+            "source_blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.sumUniv_div' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.sumUniv_div.{u_1} {α : Type u_1} [WitnessedDifference.Fintype.{u_1} α] (f : α → Int) (d : Int) :\n  Eq.{1} (WitnessedDifference.sumUniv.{u_1} fun x => HDiv.hDiv.{0, 0, 0} (f x) d)\n    (HDiv.hDiv.{0, 0, 0} (WitnessedDifference.sumUniv.{u_1} f) d)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "WDP_MULTIPLICITY_NORMALIZATION",
+            "theorem": "WitnessedDifference.Probability.sum_normalizedMultiplicity",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/Probability.lean:30",
+            "source_blob": "adec92b2cf97bd81857dcf9fd62b512ba68c8c25",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'WitnessedDifference.Probability.sum_normalizedMultiplicity' does not depend on any axioms",
+            "checked_type": "WitnessedDifference.Probability.sum_normalizedMultiplicity.{u_1} {Outcome : Type u_1}\n  [WitnessedDifference.Fintype.{u_1} Outcome] (count : Outcome → Nat)\n  (hnonzero : Ne.{1} (WitnessedDifference.Probability.totalMultiplicity.{u_1} count) 0) :\n  Eq.{1}\n    (WitnessedDifference.sumUniv.{u_1} fun outcome =>\n      WitnessedDifference.Probability.normalizedMultiplicity.{u_1} count outcome)\n    1",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "6a5669a5553a2e8401a9cbbddd1ba144157fb28842fe8f64d98f3ba6c043397d",
+          "transcript_sha256": "3ca4df5d0d67bd206fbbecf609b340ef264bd8828cffb86d2cef4c750af684e1",
+          "exit_code": 0,
+          "output": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness.{u} {α : Type u} (r : α → α → Prop) :\n  OmegaCodex.PrimitiveDifference.Irrefl.{u} r ↔ ∀ (a b : α), r a b → Ne.{u + 1} a b\n'OmegaCodex.PrimitiveDifference.irrefl_iff_soundness' does not depend on any axioms\nOmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl :\n  Exists.{1} fun r => r false true ∧ Ne.{1} false true ∧ ¬OmegaCodex.PrimitiveDifference.Irrefl.{0} r\n'OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl' does not depend on any axioms\nWitnessedDifference.PointedInitiality.d2_initial :\n  WitnessedDifference.PointedInitiality.Initial WitnessedDifference.PointedInitiality.d2\n'WitnessedDifference.PointedInitiality.d2_initial' depends on axioms: [Quot.sound.{u}]\nOmegaCodex.AdmissionReplay.accepted_iff_history (events : List.{0} OmegaCodex.MinimalSeparation.Item4)\n  (initial final : OmegaCodex.MinimalSeparation.Regime4) :\n  Eq.{1} (OmegaCodex.MinimalSeparation.applyDelta4 initial events) (some.{0} final) ↔\n    Exists.{1} fun path => Eq.{1} (WitnessedDifference.GenerativeHistoryCompression.transitionEvents.{0, 0} path) events\n'OmegaCodex.AdmissionReplay.accepted_iff_history' depends on axioms: [propext]\nOmegaCodex.AdmissionReplay.refusal_iff_no_history (events : List.{0} OmegaCodex.MinimalSeparation.Item4)\n  (initial : OmegaCodex.MinimalSeparation.Regime4) :\n  Eq.{1} (OmegaCodex.MinimalSeparation.applyDelta4 initial events) none.{0} ↔\n    ¬Exists.{1} fun final =>\n        Exists.{1} fun path =>\n          Eq.{1} (WitnessedDifference.GenerativeHistoryCompression.transitionEvents.{0, 0} path) events\n'OmegaCodex.AdmissionReplay.refusal_iff_no_history' depends on axioms: [propext]\nWitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant.{u, v, w} {X : Type u} {A : Type v} {B : Type w}\n  (p : X → A) (q : X → B) (sec : WitnessedDifference.ComponentReports.Image.{u, v} p → X)\n  (hsec : ∀ (a : WitnessedDifference.ComponentReports.Image.{u, v} p), Eq.{v + 1} (p (sec a)) (Subtype.val.{v + 1} a)) :\n  (Exists.{max (v + 1) (w + 1)} fun D => WitnessedDifference.ComponentReports.IsDecoder.{u, v, w} p q D) ↔\n    WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q\n'WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant' does not depend on any axioms\nWitnessedDifference.ComponentReports.decoder_xor_collision.{u, v, w} {X : Type u} {A : Type v} {B : Type w} (p : X → A)\n  (q : X → B) [Decidable (WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q)] :\n  (WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q ∨\n      ¬WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q) ∧\n    ¬(WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q ∧\n        WitnessedDifference.ComponentReports.Collision.{u, v, w} p q)\n'WitnessedDifference.ComponentReports.decoder_xor_collision' does not depend on any axioms\nWitnessedDifference.ComponentReports.not_fiber_constant_iff_collision.{u, v, w} {X : Type u} {A : Type v} {B : Type w}\n  [DecidableEq.{w + 1} B] (p : X → A) (q : X → B)\n  [Decidable (WitnessedDifference.ComponentReports.Collision.{u, v, w} p q)] :\n  ¬WitnessedDifference.ComponentReports.FiberConstant.{u, v, w} p q ↔\n    WitnessedDifference.ComponentReports.Collision.{u, v, w} p q\n'WitnessedDifference.ComponentReports.not_fiber_constant_iff_collision' does not depend on any axioms\nWitnessedDifference.ComponentReports.glue_exists_unique.{u, v, w} {X : Type u} {I : Type v} {B : Type w}\n  (U : I → X → Prop) (s : (i : I) → (Subtype.{u + 1} fun x => U i x) → B)\n  (idx : (y : WitnessedDifference.ComponentReports.Union.{u, v} U) → (i : I) × PLift.{0} (U i (Subtype.val.{u + 1} y)))\n  (hc : WitnessedDifference.ComponentReports.Compatible.{u, v, w} U s) :\n  Exists.{max (u + 1) (w + 1)} fun g =>\n    WitnessedDifference.ComponentReports.Restricts.{u, v, w} U s g ∧\n      ∀ (g' : WitnessedDifference.ComponentReports.Union.{u, v} U → B),\n        WitnessedDifference.ComponentReports.Restricts.{u, v, w} U s g' → Eq.{max (u + 1) (w + 1)} g' g\n'WitnessedDifference.ComponentReports.glue_exists_unique' depends on axioms: [Quot.sound.{u}]\nProjectionObstruction.CAQD.duhamel_observable_bound (V : ProjectionObstruction.CAQD.OperatorSpace)\n  (traj : ProjectionObstruction.CAQD.DiscreteTrajectory V) (O : V.Carrier) :\n  LE.le.{0} (ProjectionObstruction.CAQD.stepPairing V traj O traj.steps).natAbs\n    (ProjectionObstruction.CAQD.cumulativeBound V traj O)\n'ProjectionObstruction.CAQD.duhamel_observable_bound' depends on axioms: [propext, Quot.sound.{u}]\nWitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section {X R : Type}\n  (O : WitnessedDifference.FamilyClosureNaturality.DiffObs X R)\n  (σ : WitnessedDifference.FamilyClosureNaturality.PresIso O O)\n  (hfree : ∀ (q : WitnessedDifference.FamilyClosureNaturality.NonZeroPair O), Ne.{1} (σ.mapPair q) q) :\n  ¬Exists.{1} fun s =>\n      WitnessedDifference.FamilyClosureNaturality.HIsNatural\n        (WitnessedDifference.NaturalSectionHolonomy.flipFamily O σ WitnessedDifference.NaturalSectionHolonomy.squareAdj)\n        s\n'WitnessedDifference.NaturalSectionHolonomy.squareFlip_no_natural_section' does not depend on any axioms\nWitnessedDifference.ExternalWitness.licence_three_distinct {X : Type} (s : WitnessedDifference.ExternalWitness.Lic X)\n  (hi : WitnessedDifference.ExternalWitness.Irrefl s) {c x y : X} (h : s.L c x y) : Ne.{1} x y ∧ Ne.{1} c x ∧ Ne.{1} c y\n'WitnessedDifference.ExternalWitness.licence_three_distinct' does not depend on any axioms\nWitnessedDifference.ExternalWitness.triad_initial :\n  WitnessedDifference.ExternalWitness.Initial3 WitnessedDifference.ExternalWitness.triad3\n'WitnessedDifference.ExternalWitness.triad_initial' depends on axioms: [Quot.sound.{u}]\nWitnessedDifference.ExternalWitness.exclusion_not_loss :\n  WitnessedDifference.PointedInitiality.Initial WitnessedDifference.PointedInitiality.d2 ∧\n    ∀ (s : WitnessedDifference.ExternalWitness.Lic Bool),\n      WitnessedDifference.ExternalWitness.Irrefl s → ∀ (c x y : Bool), ¬s.L c x y\n'WitnessedDifference.ExternalWitness.exclusion_not_loss' depends on axioms: [Quot.sound.{u}]\nWitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared\n  (source target : WitnessedDifference.WitnessRoleAdapter.Role) (different : Ne.{1} source target)\n  (declared :\n    List.{0} (Prod.{0, 0} WitnessedDifference.WitnessRoleAdapter.Role WitnessedDifference.WitnessRoleAdapter.Role)) :\n  Eq.{1} (WitnessedDifference.WitnessRoleAdapter.gate source target declared)\n      WitnessedDifference.WitnessRoleAdapter.GateDecision.pass ↔\n    Membership.mem.{0, 0} declared (Prod.mk.{0, 0} source target)\n'WitnessedDifference.WitnessRoleAdapter.cross_role_passes_gate_iff_declared' depends on axioms: [propext]\nOmegaCodex.PricedObservation.V_bellman {n k : Nat} {P A M : Type} [DecidableEq.{1} P] [DecidableEq.{1} A]\n  [DecidableEq.{1} M] (inst : OmegaCodex.PricedObservation.Instance n k P A M) (C : List.{0} (Fin n)) :\n  Eq.{1} (OmegaCodex.PricedObservation.V inst C)\n    (ite.{1} (Eq.{1} (OmegaCodex.PricedObservation.qconst inst C) true) (OmegaCodex.PricedObservation.Cost.fin 0)\n      (OmegaCodex.PricedObservation.minList\n        (List.map.{0, 0} (OmegaCodex.PricedObservation.option inst (OmegaCodex.PricedObservation.V inst) C)\n          (OmegaCodex.PricedObservation.shelf k))))\n'OmegaCodex.PricedObservation.V_bellman' depends on axioms: [propext, Quot.sound.{u}]\nOmegaCodex.PricedObservation.adaptiveOpt_spec {n k : Nat} {P A M : Type} [DecidableEq.{1} P] [DecidableEq.{1} A]\n  [DecidableEq.{1} M] (inst : OmegaCodex.PricedObservation.Instance n k P A M) (v : Nat) :\n  Eq.{1} (OmegaCodex.PricedObservation.adaptiveOpt inst) (OmegaCodex.PricedObservation.Cost.fin v) ↔\n    (Exists.{1} fun σ =>\n        OmegaCodex.PricedObservation.ReportFirstCorrect inst σ ∧\n          Eq.{1} (OmegaCodex.PricedObservation.strategyCost inst σ) v) ∧\n      ∀ (σ : P → OmegaCodex.PricedObservation.Tree k M),\n        OmegaCodex.PricedObservation.ReportFirstCorrect inst σ →\n          LE.le.{0} v (OmegaCodex.PricedObservation.strategyCost inst σ)\n'OmegaCodex.PricedObservation.adaptiveOpt_spec' depends on axioms: [propext, Quot.sound.{u}]\nWitnessedDifference.EditableChordSquare.local_false_green_iff\n  (mask w : WitnessedDifference.EditableChordSquare.EdgeBits) :\n  (WitnessedDifference.EditableChordSquare.LocallyRepairable mask w ∧\n      ¬Exists.{1} fun edit => WitnessedDifference.EditableChordSquare.Repairs mask w edit) ↔\n    Eq.{1} (WitnessedDifference.EditableChordSquare.available mask).first false ∧\n      Eq.{1} (WitnessedDifference.EditableChordSquare.available mask).second false ∧\n        Eq.{1} mask.e03 true ∧\n          Ne.{1} (Prod.fst.{0, 0} (WitnessedDifference.EditableChordSquare.faceDefect w))\n            (Prod.snd.{0, 0} (WitnessedDifference.EditableChordSquare.faceDefect w))\n'WitnessedDifference.EditableChordSquare.local_false_green_iff' depends on axioms: [propext, Quot.sound.{u}]\nOmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization {Proposal Report : Type}\n  (report : Proposal → Report) (valid : Proposal → Bool)\n  (split :\n    Exists.{1} fun left =>\n      Exists.{1} fun right => Eq.{1} (report left) (report right) ∧ Ne.{1} (valid left) (valid right)) :\n  ¬Exists.{1} fun authorize => OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough report valid authorize\n'OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization' does not depend on any axioms\nWitnessedDifference.HiddenChordSquare.observation_resolves_iff.{u} {Report : Type u} [DecidableEq.{u + 1} Report]\n  (mask : WitnessedDifference.EditableChordSquare.EdgeBits) (outer : WitnessedDifference.HiddenChordSquare.OuterBits)\n  (report : Bool → Report) {n₀ n₁ : Nat}\n  (h₀ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer false))\n      (some.{0} n₀))\n  (h₁ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer true))\n      (some.{0} n₁)) :\n  (Exists.{u + 1} fun choose =>\n      ∀ (chord : Bool),\n        WitnessedDifference.HiddenChordSquare.MinimumEdit mask\n          (WitnessedDifference.HiddenChordSquare.complete outer chord) (choose (report chord))) ↔\n    Ne.{u + 1} (report false) (report true)\n'WitnessedDifference.HiddenChordSquare.observation_resolves_iff' depends on axioms: [propext, Quot.sound.{u}]\nWitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy\n  (mask : WitnessedDifference.EditableChordSquare.EdgeBits) (outer : WitnessedDifference.HiddenChordSquare.OuterBits)\n  (price : Fin 3 → Nat) {n₀ n₁ : Nat}\n  (h₀ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer false))\n      (some.{0} n₀))\n  (h₁ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer true))\n      (some.{0} n₁)) :\n  (Exists.{1} fun i =>\n      Eq.{1} (price i) (WitnessedDifference.PricedHiddenChordSquare.cheapest price) ∧\n        WitnessedDifference.PricedHiddenChordSquare.RepairCorrect mask outer price\n            (WitnessedDifference.PricedHiddenChordSquare.readOnce i)\n            WitnessedDifference.PricedHiddenChordSquare.bothStates ∧\n          Eq.{1}\n            (OmegaCodex.PricedObservation.wc (WitnessedDifference.PricedHiddenChordSquare.instanceFor outer price)\n              (WitnessedDifference.PricedHiddenChordSquare.readOnce i)\n              WitnessedDifference.PricedHiddenChordSquare.bothStates)\n            (WitnessedDifference.PricedHiddenChordSquare.cheapest price)) ∧\n    ∀ (t : WitnessedDifference.PricedHiddenChordSquare.Policy),\n      WitnessedDifference.PricedHiddenChordSquare.RepairCorrect mask outer price t\n          WitnessedDifference.PricedHiddenChordSquare.bothStates →\n        LE.le.{0} (WitnessedDifference.PricedHiddenChordSquare.cheapest price)\n          (OmegaCodex.PricedObservation.wc (WitnessedDifference.PricedHiddenChordSquare.instanceFor outer price) t\n            WitnessedDifference.PricedHiddenChordSquare.bothStates)\n'WitnessedDifference.PricedHiddenChordSquare.cheapest_adaptive_policy' depends on axioms: [propext, Quot.sound.{u}]\nWitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest\n  (mask : WitnessedDifference.EditableChordSquare.EdgeBits) (outer : WitnessedDifference.HiddenChordSquare.OuterBits)\n  (price : Fin 3 → Nat) {n₀ n₁ : Nat}\n  (h₀ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer false))\n      (some.{0} n₀))\n  (h₁ :\n    Eq.{1}\n      (WitnessedDifference.EditableChordSquare.minimumCost mask\n        (WitnessedDifference.HiddenChordSquare.complete outer true))\n      (some.{0} n₁)) :\n  Eq.{1}\n    (OmegaCodex.PricedObservation.adaptiveOpt (WitnessedDifference.PricedHiddenChordSquare.instanceFor outer price))\n    (OmegaCodex.PricedObservation.Cost.fin (WitnessedDifference.PricedHiddenChordSquare.cheapest price))\n'WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest' depends on axioms: [propext, Quot.sound.{u}]\nWitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice :\n  WitnessedDifference.PointingExtraction.PointingExtraction ↔ WitnessedDifference.PointingExtraction.UniqueChoice\n'WitnessedDifference.PointingExtraction.pointingExtraction_iff_uniqueChoice' does not depend on any axioms\nWitnessedDifference.PointingExtraction.one_occurrence_pointing {V : Type} (s t : Unit → V) (x y : V) :\n  WitnessedDifference.PointingFloor.qRel s t x y ↔ Eq.{1} x (s ()) ∧ Eq.{1} y (t ())\n'WitnessedDifference.PointingExtraction.one_occurrence_pointing' does not depend on any axioms\nWitnessedDifference.PointingExtraction.firstEdge_is_pointing {X : Type} (g : X → X → Bool) (l : List.{0} X)\n  (hl : ∀ (x : X), Membership.mem.{0, 0} l x) (a b : X)\n  (hs : ∀ (x y : X), Eq.{1} (g x y) true ↔ Eq.{1} x a ∧ Eq.{1} y b) :\n  Eq.{1} (WitnessedDifference.PointingExtraction.firstEdge g l) (some.{0} (Prod.mk.{0, 0} a b))\n'WitnessedDifference.PointingExtraction.firstEdge_is_pointing' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform :\n  ¬Exists.{1} fun w =>\n      ∀ (x y : Nat),\n        Eq.{1} (HAdd.hAdd.{0, 0, 0} x (HMul.hMul.{0, 0, 0} 2 y)) (HMul.hMul.{0, 0, 0} w (HAdd.hAdd.{0, 0, 0} x y))\n'ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local :\n  ¬Exists.{1} fun f =>\n      Exists.{1} fun g =>\n        ∀ (a b : Nat),\n          Eq.{1} (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} a b) (HMul.hMul.{0, 0, 0} a b))\n            (HAdd.hAdd.{0, 0, 0} (f a) (g b))\n'ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local' depends on axioms: [propext,\n Quot.sound.{u}]\nProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1 (w x y : Nat) :\n  Eq.{1} (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} w x) (HMul.hMul.{0, 0, 0} w y))\n    (HMul.hMul.{0, 0, 0} w (HAdd.hAdd.{0, 0, 0} x y))\n'ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1' does not depend on any axioms\nProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform (w : Nat) (l : List.{0} Nat) :\n  Eq.{1}\n    (List.foldr.{0, 0} (fun x1 x2 => HAdd.hAdd.{0, 0, 0} x1 x2) 0\n      (List.map.{0, 0} (fun x => HMul.hMul.{0, 0, 0} w x) l))\n    (HMul.hMul.{0, 0, 0} w (List.foldr.{0, 0} (fun x1 x2 => HAdd.hAdd.{0, 0, 0} x1 x2) 0 l))\n'ProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform' does not depend on any axioms\nProjectionObstruction.GaugeRigidity.sumDiff_telescope (f : Nat → Int) (k : Nat) :\n  Eq.{1} (ProjectionObstruction.GaugeRigidity.sumDiff f k) (HSub.hSub.{0, 0, 0} (f k) (f 0))\n'ProjectionObstruction.GaugeRigidity.sumDiff_telescope' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero (n : Nat)\n  (P : ProjectionObstruction.GaugeRigidity.PeriodicPotential n) :\n  Eq.{1} (ProjectionObstruction.GaugeRigidity.sumDiff P.f n) 0\n'ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance (n : Nat) (primal_circ : Int)\n  (P : ProjectionObstruction.GaugeRigidity.PeriodicPotential n) :\n  Eq.{1} (HAdd.hAdd.{0, 0, 0} primal_circ (ProjectionObstruction.GaugeRigidity.sumDiff P.f n)) primal_circ\n'ProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.GaugeRigidity.cycle_quotient_uniqueness (circ1 circ2 : Int) (h_eq : Eq.{1} circ1 circ2) :\n  Eq.{1} (HSub.hSub.{0, 0, 0} circ1 circ2) 0\n'ProjectionObstruction.GaugeRigidity.cycle_quotient_uniqueness' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.Presheaf.presheaf_marginalization_commutes (p00 p01 p10 p11 : Int) :\n  have alice_sum := HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} p00 p01) (HAdd.hAdd.{0, 0, 0} p10 p11);\n  have bob_sum := HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} p00 p10) (HAdd.hAdd.{0, 0, 0} p01 p11);\n  Eq.{1} (HSub.hSub.{0, 0, 0} alice_sum bob_sum) 0\n'ProjectionObstruction.Presheaf.presheaf_marginalization_commutes' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.Presheaf.bell_chsh_deterministic_bound (a1 a2 b1 b2 : Int) (ha1 : Eq.{1} a1 1 ∨ Eq.{1} a1 (-1))\n  (ha2 : Eq.{1} a2 1 ∨ Eq.{1} a2 (-1)) (hb1 : Eq.{1} b1 1 ∨ Eq.{1} b1 (-1)) (hb2 : Eq.{1} b2 1 ∨ Eq.{1} b2 (-1)) :\n  LE.le.{0} (-2) (ProjectionObstruction.Presheaf.bellCHSH a1 a2 b1 b2) ∧\n    LE.le.{0} (ProjectionObstruction.Presheaf.bellCHSH a1 a2 b1 b2) 2\n'ProjectionObstruction.Presheaf.bell_chsh_deterministic_bound' does not depend on any axioms\nProjectionObstruction.Presheaf.pr_box_chsh_parameter :\n  Eq.{1} (ProjectionObstruction.Presheaf.empiricalCHSH ProjectionObstruction.Presheaf.prBoxCorrelator) 4\n'ProjectionObstruction.Presheaf.pr_box_chsh_parameter' does not depend on any axioms\nProjectionObstruction.Presheaf.pr_box_violates_classical_bound : ¬LE.le.{0} 4 2\n'ProjectionObstruction.Presheaf.pr_box_violates_classical_bound' depends on axioms: [propext, Quot.sound.{u}]\nProjectionObstruction.Presheaf.pr_box_non_lhv (a1 a2 b1 b2 : Int) (ha1 : Eq.{1} a1 1 ∨ Eq.{1} a1 (-1))\n  (ha2 : Eq.{1} a2 1 ∨ Eq.{1} a2 (-1)) (hb1 : Eq.{1} b1 1 ∨ Eq.{1} b1 (-1)) (hb2 : Eq.{1} b2 1 ∨ Eq.{1} b2 (-1)) :\n  Ne.{1} (ProjectionObstruction.Presheaf.bellCHSH a1 a2 b1 b2) 4\n'ProjectionObstruction.Presheaf.pr_box_non_lhv' depends on axioms: [propext, Quot.sound.{u}]\nWitnessedDifference.sumUniv_div.{u_1} {α : Type u_1} [WitnessedDifference.Fintype.{u_1} α] (f : α → Int) (d : Int) :\n  Eq.{1} (WitnessedDifference.sumUniv.{u_1} fun x => HDiv.hDiv.{0, 0, 0} (f x) d)\n    (HDiv.hDiv.{0, 0, 0} (WitnessedDifference.sumUniv.{u_1} f) d)\n'WitnessedDifference.sumUniv_div' does not depend on any axioms\nWitnessedDifference.Probability.sum_normalizedMultiplicity.{u_1} {Outcome : Type u_1}\n  [WitnessedDifference.Fintype.{u_1} Outcome] (count : Outcome → Nat)\n  (hnonzero : Ne.{1} (WitnessedDifference.Probability.totalMultiplicity.{u_1} count) 0) :\n  Eq.{1}\n    (WitnessedDifference.sumUniv.{u_1} fun outcome =>\n      WitnessedDifference.Probability.normalizedMultiplicity.{u_1} count outcome)\n    1\n'WitnessedDifference.Probability.sum_normalizedMultiplicity' does not depend on any axioms\n",
+          "transcript_lf_sha256": "3ca4df5d0d67bd206fbbecf609b340ef264bd8828cffb86d2cef4c750af684e1"
+        },
+        "compile_diagnostics_count": 2,
+        "initial_decoder_error": "The input did not match the regular expression /does not depend on any axioms/. Input:\n\n\"'ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local' depends on axioms: [propext,\"\n"
+      },
+      {
+        "id": 1,
+        "repository": "19L57G1",
+        "revision": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+        "source_root": "lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.33.0",
+        "toolchain_source": "lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "compiled_sources": [
+          {
+            "file": "lean4/Derivation/PrimDiff.lean",
+            "mod": "Derivation/PrimDiff",
+            "blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+            "sha256": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/Derivation/Inertia.lean",
+            "mod": "Derivation/Inertia",
+            "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+            "sha256": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+            "imports": [
+              "Derivation/Basic"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "lean4/Derivation/Basic.lean",
+            "mod": "Derivation/Basic",
+            "blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1",
+            "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          }
+        ],
+        "theorems": [
+          {
+            "node": "PRIMITIVE_DIFFERENCE",
+            "theorem": "PrimDiff.selfdiff_consistent",
+            "ref": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/PrimDiff.lean:48",
+            "source_blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'PrimDiff.selfdiff_consistent' does not depend on any axioms",
+            "checked_type": "PrimDiff.selfdiff_consistent : Exists.{1} fun r => r () ()",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GENESIS_INERTIA",
+            "theorem": "Derivation.supply_no_op",
+            "ref": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/Inertia.lean:17",
+            "source_blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'Derivation.supply_no_op' depends on axioms: [propext]",
+            "checked_type": "Derivation.supply_no_op (r : Derivation.Regime) (t : Nat) :\n  Eq.{1} (Derivation.stepE r (Derivation.Event.supply t)) (some.{0} r)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "GENESIS_INERTIA",
+            "theorem": "Derivation.genesis_underivable",
+            "ref": "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/Inertia.lean:21",
+            "source_blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Derivation.genesis_underivable' does not depend on any axioms",
+            "checked_type": "Derivation.genesis_underivable (i : Derivation.Inst) : ¬Derivation.derivable Derivation.genesis i",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "9341c88ee30330787599b2a68c67c37e513f8117ef0845da023951ffee68fc02",
+          "transcript_sha256": "643a3e738e2ed2eb21af89f23fff873f8f5956f3834968290bd1f31261b6afd6",
+          "exit_code": 0,
+          "output": "PrimDiff.selfdiff_consistent : Exists.{1} fun r => r () ()\n'PrimDiff.selfdiff_consistent' does not depend on any axioms\nDerivation.supply_no_op (r : Derivation.Regime) (t : Nat) :\n  Eq.{1} (Derivation.stepE r (Derivation.Event.supply t)) (some.{0} r)\n'Derivation.supply_no_op' depends on axioms: [propext]\nDerivation.genesis_underivable (i : Derivation.Inst) : ¬Derivation.derivable Derivation.genesis i\n'Derivation.genesis_underivable' does not depend on any axioms\n",
+          "transcript_lf_sha256": "643a3e738e2ed2eb21af89f23fff873f8f5956f3834968290bd1f31261b6afd6"
+        },
+        "compile_diagnostics_count": 0,
+        "initial_decoder_error": null
+      },
+      {
+        "id": 2,
+        "repository": "omega_codex",
+        "revision": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "source_root": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.33.0",
+        "toolchain_source": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "compiled_sources": [
+          {
+            "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean",
+            "mod": "Foundations",
+            "blob": "245a8ba4c4018f5bbddb525463a60d931dff2533",
+            "sha256": "d702a117af915d48adeaef5d5c1535227b0e06a505f31f1152fdabb3b770243b",
+            "imports": [
+              "Std"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          }
+        ],
+        "theorems": [
+          {
+            "node": "CODA",
+            "theorem": "Coda.collision_obstructs_factor",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+            "source_blob": "245a8ba4c4018f5bbddb525463a60d931dff2533",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Coda.collision_obstructs_factor' does not depend on any axioms",
+            "checked_type": "Coda.collision_obstructs_factor.{u, v, w} {X : Type u} {P : Type v} {Y : Type w} (p : X → P) (q : X → Y) {x y : X}\n  (same : Eq.{v + 1} (p x) (p y)) (different : Ne.{w + 1} (q x) (q y)) :\n  ¬Exists.{max (v + 1) (w + 1)} fun factor => ∀ (z : X), Eq.{w + 1} (factor (p z)) (q z)",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "3fc3c4d5ea390d29561e39d1ca9aef3edea0da25ff7772829fb8779811b37bde",
+          "transcript_sha256": "29fd907806f288b5e31c74016032cc15d891ccad58c58eb8982368dc728f2061",
+          "exit_code": 0,
+          "output": "Coda.collision_obstructs_factor.{u, v, w} {X : Type u} {P : Type v} {Y : Type w} (p : X → P) (q : X → Y) {x y : X}\n  (same : Eq.{v + 1} (p x) (p y)) (different : Ne.{w + 1} (q x) (q y)) :\n  ¬Exists.{max (v + 1) (w + 1)} fun factor => ∀ (z : X), Eq.{w + 1} (factor (p z)) (q z)\n'Coda.collision_obstructs_factor' does not depend on any axioms\n",
+          "transcript_lf_sha256": "29fd907806f288b5e31c74016032cc15d891ccad58c58eb8982368dc728f2061"
+        },
+        "compile_diagnostics_count": 0,
+        "initial_decoder_error": null
+      },
+      {
+        "id": 3,
+        "repository": "omega_codex",
+        "revision": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "source_root": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.34.0-rc1",
+        "toolchain_source": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "compiled_sources": [
+          {
+            "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean",
+            "mod": "Algebra",
+            "blob": "944aba73046ae725c2328efec7663e2967625aa1",
+            "sha256": "7fb5ce32a86806e39e237eb9de1eaba5be17eb2c2d026fbcc59bbb7cb49f3ccb",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": "Coda.OR.pair_gluing.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {C : Type u_3} (left : A × B) (right : B × C)\n  (h : Coda.OR.Compatible left right) :\n  ∃ t,\n    ((t.fst, t.snd.fst) = left ∧ (t.snd.fst, t.snd.snd) = right) ∧\n      ∀ (y : A × B × C), (y.fst, y.snd.fst) = left ∧ (y.snd.fst, y.snd.snd) = right → y = t\n'Coda.OR.pair_gluing' does not depend on any axioms\nCoda.OR.gluing_requires_overlap.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {C : Type u_3} (left : A × B)\n  (right : B × C) (h : ∃ t, (t.fst, t.snd.fst) = left ∧ (t.snd.fst, t.snd.snd) = right) : Coda.OR.Compatible left right\n'Coda.OR.gluing_requires_overlap' does not depend on any axioms\nCoda.OR.incompatible_countermodel : ¬∃ t, (t.fst, t.snd.fst) = ((), false) ∧ (t.snd.fst, t.snd.snd) = (true, ())\n'Coda.OR.incompatible_countermodel' does not depend on any axioms"
+          }
+        ],
+        "theorems": [
+          {
+            "node": "CODA_OR",
+            "theorem": "Coda.OR.pair_gluing",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:8",
+            "source_blob": "944aba73046ae725c2328efec7663e2967625aa1",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Coda.OR.pair_gluing' does not depend on any axioms",
+            "checked_type": "Coda.OR.pair_gluing.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {C : Type u_3} (left : Prod.{u_1, u_2} A B)\n  (right : Prod.{u_2, u_3} B C) (h : Coda.OR.Compatible.{u_1, u_2, u_3} left right) :\n  Exists.{max (max (u_1 + 1) (u_2 + 1)) (u_3 + 1)} fun t =>\n    (Eq.{max (u_1 + 1) (u_2 + 1)}\n          (Prod.mk.{u_1, u_2} (Prod.fst.{u_1, max u_2 u_3} t) (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} t)))\n          left ∧\n        Eq.{max (u_2 + 1) (u_3 + 1)}\n          (Prod.mk.{u_2, u_3} (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} t))\n            (Prod.snd.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} t)))\n          right) ∧\n      ∀ (y : Prod.{u_1, max u_3 u_2} A (Prod.{u_2, u_3} B C)),\n        Eq.{max (u_1 + 1) (u_2 + 1)}\n              (Prod.mk.{u_1, u_2} (Prod.fst.{u_1, max u_2 u_3} y) (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} y)))\n              left ∧\n            Eq.{max (u_2 + 1) (u_3 + 1)}\n              (Prod.mk.{u_2, u_3} (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} y))\n                (Prod.snd.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} y)))\n              right →\n          Eq.{max (max (u_1 + 1) (u_2 + 1)) (u_3 + 1)} y t",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "CODA_OR",
+            "theorem": "Coda.OR.incompatible_countermodel",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:27",
+            "source_blob": "944aba73046ae725c2328efec7663e2967625aa1",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Coda.OR.incompatible_countermodel' does not depend on any axioms",
+            "checked_type": "Coda.OR.incompatible_countermodel :\n  ¬Exists.{1} fun t =>\n      Eq.{1} (Prod.mk.{0, 0} (Prod.fst.{0, 0} t) (Prod.fst.{0, 0} (Prod.snd.{0, 0} t))) (Prod.mk.{0, 0} () false) ∧\n        Eq.{1} (Prod.mk.{0, 0} (Prod.fst.{0, 0} (Prod.snd.{0, 0} t)) (Prod.snd.{0, 0} (Prod.snd.{0, 0} t)))\n          (Prod.mk.{0, 0} true ())",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "c29b94a15287dde68cb388d0db052764def365327119f982a37a37daac014616",
+          "transcript_sha256": "fbbcda8ebe0143ccdbae8ca378bb3862d6b9481633f40b096f48d95e8cc428d5",
+          "exit_code": 0,
+          "output": "Coda.OR.pair_gluing.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} {C : Type u_3} (left : Prod.{u_1, u_2} A B)\n  (right : Prod.{u_2, u_3} B C) (h : Coda.OR.Compatible.{u_1, u_2, u_3} left right) :\n  Exists.{max (max (u_1 + 1) (u_2 + 1)) (u_3 + 1)} fun t =>\n    (Eq.{max (u_1 + 1) (u_2 + 1)}\n          (Prod.mk.{u_1, u_2} (Prod.fst.{u_1, max u_2 u_3} t) (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} t)))\n          left ∧\n        Eq.{max (u_2 + 1) (u_3 + 1)}\n          (Prod.mk.{u_2, u_3} (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} t))\n            (Prod.snd.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} t)))\n          right) ∧\n      ∀ (y : Prod.{u_1, max u_3 u_2} A (Prod.{u_2, u_3} B C)),\n        Eq.{max (u_1 + 1) (u_2 + 1)}\n              (Prod.mk.{u_1, u_2} (Prod.fst.{u_1, max u_2 u_3} y) (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} y)))\n              left ∧\n            Eq.{max (u_2 + 1) (u_3 + 1)}\n              (Prod.mk.{u_2, u_3} (Prod.fst.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} y))\n                (Prod.snd.{u_2, u_3} (Prod.snd.{u_1, max u_2 u_3} y)))\n              right →\n          Eq.{max (max (u_1 + 1) (u_2 + 1)) (u_3 + 1)} y t\n'Coda.OR.pair_gluing' does not depend on any axioms\nCoda.OR.incompatible_countermodel :\n  ¬Exists.{1} fun t =>\n      Eq.{1} (Prod.mk.{0, 0} (Prod.fst.{0, 0} t) (Prod.fst.{0, 0} (Prod.snd.{0, 0} t))) (Prod.mk.{0, 0} () false) ∧\n        Eq.{1} (Prod.mk.{0, 0} (Prod.fst.{0, 0} (Prod.snd.{0, 0} t)) (Prod.snd.{0, 0} (Prod.snd.{0, 0} t)))\n          (Prod.mk.{0, 0} true ())\n'Coda.OR.incompatible_countermodel' does not depend on any axioms\n",
+          "transcript_lf_sha256": "fbbcda8ebe0143ccdbae8ca378bb3862d6b9481633f40b096f48d95e8cc428d5"
+        },
+        "compile_diagnostics_count": 1,
+        "initial_decoder_error": null
+      },
+      {
+        "id": 4,
+        "repository": "omega_codex",
+        "revision": "368ce91b501b69ef8a09bab567e964514fc33a51",
+        "source_root": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.34.0-rc1",
+        "toolchain_source": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "compiled_sources": [
+          {
+            "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean",
+            "mod": "FDA",
+            "blob": "b45be6e38c1ff60e26a649916ba19c7044ef353a",
+            "sha256": "9cc801790694006f266f2e0bceb16b77a988ec604b5bb90d2359166e5a6c7484",
+            "imports": [
+              "Foundations"
+            ],
+            "compile_exit": 0,
+            "compile_output": ""
+          },
+          {
+            "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Foundations.lean",
+            "mod": "Foundations",
+            "blob": "74d6289f0df79539cda591dfc2a9fcb1a46f40d6",
+            "sha256": "21a29d8bc12fb48731e47bc4c38bf635568abc0cdc100b5045d74cc693171332",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          }
+        ],
+        "theorems": [
+          {
+            "node": "CODA_FDA",
+            "theorem": "Coda.FDA.standing_sound",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:33",
+            "source_blob": "b45be6e38c1ff60e26a649916ba19c7044ef353a",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Coda.FDA.standing_sound' does not depend on any axioms",
+            "checked_type": "Coda.FDA.standing_sound.{u_1, u_2, u_3} {P : Type u_1} {E : Type u_2} {G : Type u_3}\n  (R : Coda.FDA.Regime.{u_1, u_2, u_3} P E G)\n  (verifierSound :\n    ∀ (p : P) (e : E), Coda.FDA.Regime.verifies.{u_1, u_2, u_3} R p e → Coda.FDA.Regime.truth.{u_1, u_2, u_3} R p)\n  (grantSound :\n    ∀ (g : G) (p : P),\n      Coda.FDA.Regime.recordedGrant.{u_1, u_2, u_3} R g p → Coda.FDA.Regime.entitled.{u_1, u_2, u_3} R g p)\n  {g : G} {p : P} (standing : Coda.FDA.Standing.{u_1, u_2, u_3} R g p) :\n  Coda.FDA.Regime.truth.{u_1, u_2, u_3} R p ∧ Coda.FDA.Regime.entitled.{u_1, u_2, u_3} R g p",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "CODA_FDA",
+            "theorem": "Coda.FDA.untrusted_verifier_countermodel",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:45",
+            "source_blob": "b45be6e38c1ff60e26a649916ba19c7044ef353a",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Coda.FDA.untrusted_verifier_countermodel' does not depend on any axioms",
+            "checked_type": "Coda.FDA.untrusted_verifier_countermodel :\n  Exists.{1} fun R => Coda.FDA.Standing.{0, 0, 0} R () () ∧ ¬Coda.FDA.Regime.truth.{0, 0, 0} R ()",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "CODA_FDA",
+            "theorem": "Coda.FDA.routing_refusal_persists",
+            "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:90",
+            "source_blob": "b45be6e38c1ff60e26a649916ba19c7044ef353a",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'Coda.FDA.routing_refusal_persists' depends on axioms: [propext]",
+            "checked_type": "Coda.FDA.routing_refusal_persists.{u_1, u_2, u_3, u_4, u_5, u_6} {P : Type u_1} {S : Type u_2} {X : Type u_3}\n  {E : Type u_4} {T : Type u_5} {F : Type u_6} (R : Coda.FDA.Pipeline.{u_1, u_2, u_3, u_4, u_5, u_6} P S X E T F)\n  {p : P} {f : F}\n  (h :\n    Eq.{max (u_2 + 1) (u_6 + 1)} (Coda.FDA.Pipeline.route.{u_1, u_2, u_3, u_4, u_5, u_6} R p)\n      (Except.error.{u_6, u_2} f)) :\n  Eq.{max (u_5 + 1) (u_6 + 1)} (Coda.FDA.Pipeline.run.{u_1, u_2, u_3, u_4, u_5, u_6} R p) (Except.error.{u_6, u_5} f)",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "7f2787c06f86b3f2e7faead0df478b14f35d49199d2eb9b5cbc1e8ded1fa1cdf",
+          "transcript_sha256": "6b8666edeecd4354d69145082c5d6191d20aa22392a022398d03a8e5832e7ceb",
+          "exit_code": 0,
+          "output": "Coda.FDA.standing_sound.{u_1, u_2, u_3} {P : Type u_1} {E : Type u_2} {G : Type u_3}\n  (R : Coda.FDA.Regime.{u_1, u_2, u_3} P E G)\n  (verifierSound :\n    ∀ (p : P) (e : E), Coda.FDA.Regime.verifies.{u_1, u_2, u_3} R p e → Coda.FDA.Regime.truth.{u_1, u_2, u_3} R p)\n  (grantSound :\n    ∀ (g : G) (p : P),\n      Coda.FDA.Regime.recordedGrant.{u_1, u_2, u_3} R g p → Coda.FDA.Regime.entitled.{u_1, u_2, u_3} R g p)\n  {g : G} {p : P} (standing : Coda.FDA.Standing.{u_1, u_2, u_3} R g p) :\n  Coda.FDA.Regime.truth.{u_1, u_2, u_3} R p ∧ Coda.FDA.Regime.entitled.{u_1, u_2, u_3} R g p\n'Coda.FDA.standing_sound' does not depend on any axioms\nCoda.FDA.untrusted_verifier_countermodel :\n  Exists.{1} fun R => Coda.FDA.Standing.{0, 0, 0} R () () ∧ ¬Coda.FDA.Regime.truth.{0, 0, 0} R ()\n'Coda.FDA.untrusted_verifier_countermodel' does not depend on any axioms\nCoda.FDA.routing_refusal_persists.{u_1, u_2, u_3, u_4, u_5, u_6} {P : Type u_1} {S : Type u_2} {X : Type u_3}\n  {E : Type u_4} {T : Type u_5} {F : Type u_6} (R : Coda.FDA.Pipeline.{u_1, u_2, u_3, u_4, u_5, u_6} P S X E T F)\n  {p : P} {f : F}\n  (h :\n    Eq.{max (u_2 + 1) (u_6 + 1)} (Coda.FDA.Pipeline.route.{u_1, u_2, u_3, u_4, u_5, u_6} R p)\n      (Except.error.{u_6, u_2} f)) :\n  Eq.{max (u_5 + 1) (u_6 + 1)} (Coda.FDA.Pipeline.run.{u_1, u_2, u_3, u_4, u_5, u_6} R p) (Except.error.{u_6, u_5} f)\n'Coda.FDA.routing_refusal_persists' depends on axioms: [propext]\n",
+          "transcript_lf_sha256": "6b8666edeecd4354d69145082c5d6191d20aa22392a022398d03a8e5832e7ceb"
+        },
+        "compile_diagnostics_count": 0,
+        "initial_decoder_error": null
+      },
+      {
+        "id": 5,
+        "repository": "local_green_global_red_lggr",
+        "revision": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+        "source_root": "lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.35.0",
+        "toolchain_source": "lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "compiled_sources": [
+          {
+            "file": "lean4/LggrVII.lean",
+            "mod": "LggrVII",
+            "blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+            "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          }
+        ],
+        "theorems": [
+          {
+            "node": "LGGR",
+            "theorem": "LggrVII.verdict_ceiling_on_collision",
+            "ref": "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+            "source_blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'LggrVII.verdict_ceiling_on_collision' does not depend on any axioms",
+            "checked_type": "LggrVII.verdict_ceiling_on_collision {X A B : Type} [DecidableEq.{1} B] (p : X → A) (q : X → B) (E : A → B) (x y : X)\n  (hcol : LggrVII.IsCollision p q x y) : Ne.{1} (E (p x)) (q x) ∨ Ne.{1} (E (p y)) (q y)",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "2826671d6fd56f9b1811c565b16b2135ea2cf389eca9efa8533a3d775a404e2b",
+          "transcript_sha256": "c89e1fb28417d6c5e85ad4c5134211d64f44f7e195246df1e42cae9ec0a8ebcf",
+          "exit_code": 0,
+          "output": "LggrVII.verdict_ceiling_on_collision {X A B : Type} [DecidableEq.{1} B] (p : X → A) (q : X → B) (E : A → B) (x y : X)\n  (hcol : LggrVII.IsCollision p q x y) : Ne.{1} (E (p x)) (q x) ∨ Ne.{1} (E (p y)) (q y)\n'LggrVII.verdict_ceiling_on_collision' does not depend on any axioms\n",
+          "transcript_lf_sha256": "c89e1fb28417d6c5e85ad4c5134211d64f44f7e195246df1e42cae9ec0a8ebcf"
+        },
+        "compile_diagnostics_count": 0,
+        "initial_decoder_error": null
+      },
+      {
+        "id": 6,
+        "repository": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+        "revision": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+        "source_root": "lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.35.0",
+        "toolchain_source": "lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "compiled_sources": [
+          {
+            "file": "lean4/Institution.lean",
+            "mod": "Institution",
+            "blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "sha256": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+            "imports": [
+              "Std/Tactic"
+            ],
+            "compile_exit": 0,
+            "compile_output": "'Institution.witness_states' does not depend on any axioms\n'Institution.ambiguity' does not depend on any axioms\n'Institution.total_threshold' depends on axioms: [propext, Quot.sound]\n'Institution.no_total_readout' does not depend on any axioms\n'Institution.bit_suffices' depends on axioms: [propext]\n'Institution.transmission_no_promotion' does not depend on any axioms\n'Institution.revision_no_promotion' does not depend on any axioms\n'Institution.authorization_requires_both' depends on axioms: [propext]"
+          },
+          {
+            "file": "lean4/InquiryBoundary.lean",
+            "mod": "InquiryBoundary",
+            "blob": "d00808e3735433e3b416e5255aaa8a480c7e4642",
+            "sha256": "ba472caea95ef82c1e66d08252e559fa38bbd8c2fadd571d9325dc8880285a3a",
+            "imports": [
+              "Core"
+            ],
+            "compile_exit": 0,
+            "compile_output": "'InquiryBoundary.old_questions_ignore_second' depends on axioms: [propext]\n'InquiryBoundary.second_not_old_definable' depends on axioms: [propext]\n'InquiryBoundary.expanded_second' does not depend on any axioms\n'InquiryBoundary.current_recoverable_future_not' depends on axioms: [Classical.choice]\n'InquiryBoundary.postprocess_cannot_repair_collision' depends on axioms: [Classical.choice]\n'InquiryBoundary.calibration_does_not_force_transfer' does not depend on any axioms\n'InquiryBoundary.no_mandate_no_authorization' does not depend on any axioms\n'InquiryBoundary.present_can_be_invalid' does not depend on any axioms"
+          },
+          {
+            "file": "papers/002_institutions_that_can_know/lean4/Core.lean",
+            "mod": "Core",
+            "blob": "316e2b57abf031953dee56b28abf3342af40a085",
+            "sha256": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": ""
+          }
+        ],
+        "theorems": [
+          {
+            "node": "INSTITUTIONS",
+            "theorem": "Institution.no_total_readout",
+            "ref": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:12",
+            "source_blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'Institution.no_total_readout' does not depend on any axioms",
+            "checked_type": "Institution.no_total_readout :\n  ¬Exists.{1} fun d =>\n      ∀ (a b : Int), Institution.Domain a b → Eq.{1} (d (HAdd.hAdd.{0, 0, 0} a b)) (Institution.Target a b)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "INSTITUTIONS",
+            "theorem": "Institution.bit_suffices",
+            "ref": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:20",
+            "source_blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'Institution.bit_suffices' depends on axioms: [propext]",
+            "checked_type": "Institution.bit_suffices (a b : Int) (h : Institution.Domain a b) :\n  Eq.{1} (Institution.Target a b) (decide (LE.le.{0} 0 b))",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "INSTITUTIONS",
+            "theorem": "Institution.authorization_requires_both",
+            "ref": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:32",
+            "source_blob": "0b370cf27ce9b15cf517af8aebbfeed47e066686",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'Institution.authorization_requires_both' depends on axioms: [propext]",
+            "checked_type": "Institution.authorization_requires_both (s : Institution.Admission) :\n  Eq.{1} (Institution.authorized s) true → Eq.{1} s.evaluated true ∧ Eq.{1} s.mandate true",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "INSTITUTIONS",
+            "theorem": "InquiryBoundary.second_not_old_definable",
+            "ref": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/InquiryBoundary.lean:33",
+            "source_blob": "d00808e3735433e3b416e5255aaa8a480c7e4642",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'InquiryBoundary.second_not_old_definable' depends on axioms: [propext]",
+            "checked_type": "InquiryBoundary.second_not_old_definable :\n  ¬Exists.{1} fun q => ∀ (r : Prod.{0, 0} Bool Bool), Eq.{1} (InquiryBoundary.evaluate q r) (Prod.snd.{0, 0} r)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "INSTITUTIONS",
+            "theorem": "InquiryBoundary.calibration_does_not_force_transfer",
+            "ref": "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/InquiryBoundary.lean:79",
+            "source_blob": "d00808e3735433e3b416e5255aaa8a480c7e4642",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'InquiryBoundary.calibration_does_not_force_transfer' does not depend on any axioms",
+            "checked_type": "InquiryBoundary.calibration_does_not_force_transfer :\n  Exists.{1} fun f =>\n    Exists.{1} fun g =>\n      (InquiryBoundary.CheckedOn (fun c => Eq.{1} c false) f g fun x a b => Eq.{1} a b) ∧ Ne.{1} (f true) (g true)",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "27677a34976f5a609051c663eaaf1f29e7862b3ff50f4d5b39a05343498ce592",
+          "transcript_sha256": "b30fb85f23f8e24984582ee622a3450dcae86f6720d1af88244b648eccbb5738",
+          "exit_code": 0,
+          "output": "Institution.no_total_readout :\n  ¬Exists.{1} fun d =>\n      ∀ (a b : Int), Institution.Domain a b → Eq.{1} (d (HAdd.hAdd.{0, 0, 0} a b)) (Institution.Target a b)\n'Institution.no_total_readout' does not depend on any axioms\nInstitution.bit_suffices (a b : Int) (h : Institution.Domain a b) :\n  Eq.{1} (Institution.Target a b) (decide (LE.le.{0} 0 b))\n'Institution.bit_suffices' depends on axioms: [propext]\nInstitution.authorization_requires_both (s : Institution.Admission) :\n  Eq.{1} (Institution.authorized s) true → Eq.{1} s.evaluated true ∧ Eq.{1} s.mandate true\n'Institution.authorization_requires_both' depends on axioms: [propext]\nInquiryBoundary.second_not_old_definable :\n  ¬Exists.{1} fun q => ∀ (r : Prod.{0, 0} Bool Bool), Eq.{1} (InquiryBoundary.evaluate q r) (Prod.snd.{0, 0} r)\n'InquiryBoundary.second_not_old_definable' depends on axioms: [propext]\nInquiryBoundary.calibration_does_not_force_transfer :\n  Exists.{1} fun f =>\n    Exists.{1} fun g =>\n      (InquiryBoundary.CheckedOn (fun c => Eq.{1} c false) f g fun x a b => Eq.{1} a b) ∧ Ne.{1} (f true) (g true)\n'InquiryBoundary.calibration_does_not_force_transfer' does not depend on any axioms\n",
+          "transcript_lf_sha256": "b30fb85f23f8e24984582ee622a3450dcae86f6720d1af88244b648eccbb5738"
+        },
+        "compile_diagnostics_count": 2,
+        "initial_decoder_error": null
+      },
+      {
+        "id": 7,
+        "repository": "proposal_fidelity_protocol_pfp",
+        "revision": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "source_root": "lean4/",
+        "declared_toolchain": "leanprover/lean4:v4.35.0",
+        "toolchain_source": "lean4/lean-toolchain",
+        "toolchain": "leanprover/lean4:v4.35.0",
+        "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "compiled_sources": [
+          {
+            "file": "lean4/FidelityAdequacy.lean",
+            "mod": "FidelityAdequacy",
+            "blob": "eea8c4ed1c4ebd8aa241502c069171f32d588344",
+            "sha256": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+            "imports": [
+              "SLevel"
+            ],
+            "compile_exit": 0,
+            "compile_output": "'PaperER007.fidelity_clause_mem_all' depends on axioms: [propext]\n'PaperER007.replay_fidelity_clause_iff' depends on axioms: [propext]\n'PaperER007.replay_all_eight_fidelity_iff' depends on axioms: [propext]\n'PaperER007.constant_pass_detector_is_total' does not depend on any axioms\n'PaperER007.constant_pass_detector_not_adequate' does not depend on any axioms\n'PaperER007.eight_clause_fidelity_does_not_certify_constant_detector' does not depend on any axioms\n'PaperER007.eight_clause_fidelity_records_no_authority_expansion' does not depend on any axioms\n'PaperER007.detector_adequacy_rejects_constant_detectors' does not depend on any axioms\n'PaperER007.finite_bool_fidelity_adequacy_separation' depends on axioms: [propext]"
+          },
+          {
+            "file": "lean4/SLevel.lean",
+            "mod": "SLevel",
+            "blob": "19d02f21812aeda1ada78734db7563d65dc2276e",
+            "sha256": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+            "imports": [],
+            "compile_exit": 0,
+            "compile_output": "'SnSymbolGameAndPackets.licensed_lift_forces_next_level' does not depend on any axioms\n'SnSymbolGameAndPackets.licensed_lift_consumes_budget' does not depend on any axioms\n'SnSymbolGameAndPackets.licensed_lift_not_silent_on_declared_structure' does not depend on any axioms\n'SnSymbolGameAndPackets.packetization_contract_preserves_fidelity' does not depend on any axioms\n'SnSymbolGameAndPackets.packetization_contract_no_authority' does not depend on any axioms\n'SnSymbolGameAndPackets.packet_shape_forgets_semantic_truth' does not depend on any axioms"
+          }
+        ],
+        "theorems": [
+          {
+            "node": "PFP",
+            "theorem": "PaperER007.eight_clause_fidelity_does_not_certify_constant_detector",
+            "ref": "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:205",
+            "source_blob": "eea8c4ed1c4ebd8aa241502c069171f32d588344",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'PaperER007.eight_clause_fidelity_does_not_certify_constant_detector' does not depend on any axioms",
+            "checked_type": "PaperER007.eight_clause_fidelity_does_not_certify_constant_detector {Case : Type} (seed : PaperER007.FidelitySeed)\n  (packet : PaperER007.FidelityPacket) :\n  PaperER007.EightClauseFidelity seed packet →\n    ¬Nonempty.{1} (PaperER007.DetectorAdequacy PaperER007.constantPassDetector)",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PFP",
+            "theorem": "PaperER007.eight_clause_fidelity_records_no_authority_expansion",
+            "ref": "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:250",
+            "source_blob": "eea8c4ed1c4ebd8aa241502c069171f32d588344",
+            "previous_axioms": [],
+            "axioms": [],
+            "axiom_output": "'PaperER007.eight_clause_fidelity_records_no_authority_expansion' does not depend on any axioms",
+            "checked_type": "PaperER007.eight_clause_fidelity_records_no_authority_expansion (seed : PaperER007.FidelitySeed)\n  (packet : PaperER007.FidelityPacket) (hFidelity : PaperER007.EightClauseFidelity seed packet) :\n  Eq.{1} packet.typed.authorityEffect SnSymbolGameAndPackets.AuthorityEffect.none",
+            "matches_previous_axioms": true
+          },
+          {
+            "node": "PFP",
+            "theorem": "PaperER007.finite_bool_fidelity_adequacy_separation",
+            "ref": "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:237",
+            "source_blob": "eea8c4ed1c4ebd8aa241502c069171f32d588344",
+            "previous_axioms": [
+              "propext"
+            ],
+            "axioms": [
+              "propext"
+            ],
+            "axiom_output": "'PaperER007.finite_bool_fidelity_adequacy_separation' depends on axioms: [propext]",
+            "checked_type": "PaperER007.finite_bool_fidelity_adequacy_separation :\n  PaperER007.EightClauseFidelity PaperER007.finiteSeparationSeed PaperER007.finiteSeparationPacket ∧\n    ¬Nonempty.{1} (PaperER007.DetectorAdequacy PaperER007.constantPassDetector)",
+            "matches_previous_axioms": true
+          }
+        ],
+        "probe": {
+          "source_sha256": "addcf49b2e844fe60a5dd8391988f184daacff7b17c3ff698218c03ad979db10",
+          "transcript_sha256": "fa21b13b670789269d1a0274a09862fedb48549415a92111037d54a4e0f22f8e",
+          "exit_code": 0,
+          "output": "PaperER007.eight_clause_fidelity_does_not_certify_constant_detector {Case : Type} (seed : PaperER007.FidelitySeed)\n  (packet : PaperER007.FidelityPacket) :\n  PaperER007.EightClauseFidelity seed packet →\n    ¬Nonempty.{1} (PaperER007.DetectorAdequacy PaperER007.constantPassDetector)\n'PaperER007.eight_clause_fidelity_does_not_certify_constant_detector' does not depend on any axioms\nPaperER007.eight_clause_fidelity_records_no_authority_expansion (seed : PaperER007.FidelitySeed)\n  (packet : PaperER007.FidelityPacket) (hFidelity : PaperER007.EightClauseFidelity seed packet) :\n  Eq.{1} packet.typed.authorityEffect SnSymbolGameAndPackets.AuthorityEffect.none\n'PaperER007.eight_clause_fidelity_records_no_authority_expansion' does not depend on any axioms\nPaperER007.finite_bool_fidelity_adequacy_separation :\n  PaperER007.EightClauseFidelity PaperER007.finiteSeparationSeed PaperER007.finiteSeparationPacket ∧\n    ¬Nonempty.{1} (PaperER007.DetectorAdequacy PaperER007.constantPassDetector)\n'PaperER007.finite_bool_fidelity_adequacy_separation' depends on axioms: [propext]\n",
+          "transcript_lf_sha256": "fa21b13b670789269d1a0274a09862fedb48549415a92111037d54a4e0f22f8e"
+        },
+        "compile_diagnostics_count": 2,
+        "initial_decoder_error": null
+      }
+    ]
+  },
+  "baseline_deliverable_check": {
+    "evidence_tag": "ran",
+    "source_attachments_sha256": [
+      "030943036a55a478ac4cc838d3d486b0a63314070687b6116ec06722994087fd",
+      "4350a4ab2c66064830f42008eb0c8c74d98e5174275fe4e5e055562904f807d6"
+    ],
+    "registered_artifact_digests": 31,
+    "local_report_links": 451,
+    "summary_bullets": 5,
+    "source_pins": 7,
+    "inventory_records": 1617,
+    "spine": {
+      "nodes": 33,
+      "edges": 47,
+      "proof_references": 75,
+      "proved_nodes": 16
+    },
+    "mechanism_rows": [
+      "Seats and roles",
+      "Schedule and quorum",
+      "Host-check verdict",
+      "Native gates",
+      "Re-review",
+      "Findings",
+      "Learning, operads, EIS and PCIV"
+    ],
+    "endpoints": [
+      {
+        "id": "H1",
+        "units": 120,
+        "margin": 20,
+        "required_net": 24
+      },
+      {
+        "id": "H2",
+        "units": 160,
+        "margin": 12,
+        "required_net": 20
+      },
+      {
+        "id": "H3",
+        "units": 244,
+        "margin": 10,
+        "required_net": 25
+      }
+    ],
+    "attached_review": {
+      "claims": 137,
+      "substantive_lines": 65,
+      "verdicts": {
+        "confirmed": 77,
+        "unverifiable": 41,
+        "refuted": 19
+      }
+    }
+  },
+  "deliverables": [
+    {
+      "task": "T1",
+      "disposition": "partial",
+      "verified_scope": "Seven pinned holdings, named component and copy inventories, 1,617 duplicate inventory records, and measured retained Rust, Lean, and Markdown indices.",
+      "open_scope": "Semantic duplicates outside candidate bounds and equivalence of residual implementations. Cross-repository runtime builds and consumption are scoped."
+    },
+    {
+      "task": "T2",
+      "disposition": "spine documented; proof links scoped",
+      "verified_scope": "33 nodes, 47 acyclic prerequisite edges, 75 theorem references with listed axiom output, explicit dependencies, admissions and checks.",
+      "open_scope": "The 36 open edges and 9 conditional edges remain as documented. Replay verifies named theorems in their declared settings."
+    },
+    {
+      "task": "T3",
+      "disposition": "mechanisms mapped; runtime refinement open",
+      "verified_scope": "The seven requested mechanism rows and the separating-observation prediction are present. Scoped evidence covers individual host functions and a bounded allocation task.",
+      "open_scope": "Runtime-bound support, authenticated observations and resource accounting through the actual v4 route. The roster, quorum and effectiveness assumptions remain open."
+    },
+    {
+      "task": "T4",
+      "disposition": "three proposals; enrollment and isolation pending",
+      "verified_scope": "Three endpoints, paired units, two comparators, false-success and solve measures, exact fixed-cohort decision rules and thresholds.",
+      "open_scope": "Actual arm environments, sealed grader isolation, exact cost meter, fresh cohorts, and scores. MiniF2F is publicly exposed."
+    },
+    {
+      "task": "T5",
+      "disposition": "attached claims classified",
+      "verified_scope": "The attachment SHA-256 is exact and 137 classifications cover 65 distinct substantive source lines. Prior pilot aggregates are clearly distinguished from raw observations.",
+      "open_scope": "The original paired pilot logs and current full-workspace outcomes were unavailable in the audited sources."
+    }
+  ]
+}

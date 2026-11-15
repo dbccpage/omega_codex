@@ -1,0 +1,1526 @@
+{
+  "schema": "omega_codex.architecture_review.json_schema_identity.v1",
+  "task": "T1",
+  "authority_effect": "None",
+  "evidence_tag": "ran",
+  "review_base": "c5ac13691a190ba97d795b6c18e1972ba9a78e3f",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "result": {
+    "scan_by_repository": {
+      "anomalon": {
+        "literal_id_candidates": 147,
+        "parsed_root_ids": 22,
+        "without_root_id": 114,
+        "invalid_json": 0,
+        "larger_than_4MiB": 11
+      },
+      "proposal_fidelity_protocol_pfp": {
+        "literal_id_candidates": 45,
+        "parsed_root_ids": 15,
+        "without_root_id": 28,
+        "invalid_json": 0,
+        "larger_than_4MiB": 2
+      },
+      "local_green_global_red_lggr": {
+        "literal_id_candidates": 0,
+        "parsed_root_ids": 0,
+        "without_root_id": 0,
+        "invalid_json": 0
+      },
+      "omega_codex": {
+        "literal_id_candidates": 0,
+        "parsed_root_ids": 0,
+        "without_root_id": 0,
+        "invalid_json": 0
+      },
+      "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": {
+        "literal_id_candidates": 0,
+        "parsed_root_ids": 0,
+        "without_root_id": 0,
+        "invalid_json": 0
+      },
+      "19L57G1": {
+        "literal_id_candidates": 0,
+        "parsed_root_ids": 0,
+        "without_root_id": 0,
+        "invalid_json": 0
+      },
+      "theory_of_finite_quantum_mechanics": {
+        "literal_id_candidates": 1,
+        "parsed_root_ids": 1,
+        "without_root_id": 0,
+        "invalid_json": 0,
+        "larger_than_4MiB": 0
+      }
+    },
+    "scan_totals": {
+      "occurrences": 38,
+      "distinct_root_ids": 31,
+      "cross_repo_exact_id_groups": 0,
+      "classes": {},
+      "cross_repo_namespace_candidates": 12
+    },
+    "packet_pairs": 12,
+    "schema_families": 11,
+    "data_maps": 1,
+    "parsed_projection_matches": 7,
+    "parsed_projection_differences": 5,
+    "parsed_json_yaml_twin_matches": 16,
+    "fixture_cases": 23,
+    "layers": 6,
+    "fixture_layer_observations": 138
+  },
+  "method": {
+    "scope": "Tracked .json documents at seven pinned revisions, filtered by the literal quoted $id key. Admit a string root identifier after parsing JSON up to 4 MiB.",
+    "projection": "Replace a leading omega. with core. in string values on the Anomalon side of the comparison. Preserve property names, array order and all other strings.",
+    "replay": "Run Draft 2020-12 schema self-check and instance validation on two packet JSON documents, their YAML twins and the PFP normal form. Replay PFP create and from_dict on the same case family. The Anomalon instances project the schema_version string to its host prefix.",
+    "fixtures": "Eight subsets of the three optional fields for each reply-field list, six boundary counts for the optional list, and an undeclared-field control.",
+    "fixture_parameters": {
+      "producer": {
+        "objective": "Compare a supplied finite fixture",
+        "turn_kind": "prose",
+        "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "content_byte_count": 1
+      },
+      "optional_field_mask_least_significant_first": [
+        "task_id",
+        "prompt_artifact_id",
+        "kill_conditions"
+      ],
+      "common_reply_list": "Remove RESIDUAL_COLOUR from the producer reply list, preserving order.",
+      "list_length_values": "On the common case without optional fields, use R-000 through R-(n-1), with each index padded to three decimal digits.",
+      "undeclared_field": "On the common case without optional fields, add extra_review_flag with the value true."
+    }
+  },
+  "readback_sources": {
+    "packet": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/packet_schemas/llm_turn_v1.schema.json",
+      "blob": "d20870a584c67de0f13e4705a6836f33d366eb07",
+      "sha256": "38141949eac05fd67b515c6e13fed4e93562d33a0f3d1c063c1dcd13be0afa6e",
+      "id": "core.symbol-game.llm-turn.v1",
+      "parsed_sha256": "2416e78274c80aadc7e831a10e5a61c65c0d2ea8c8fae61a80c849f6df8e22d0",
+      "dialect": "https://json-schema.org/draft/2020-12/schema",
+      "properties": [
+        "authority_effect",
+        "candidate_budget",
+        "content_byte_count",
+        "content_sha256",
+        "conversation_root_id",
+        "evidence_ceiling",
+        "family",
+        "kill_conditions",
+        "objective",
+        "operation_budget",
+        "parent_packet_id",
+        "prompt_artifact_id",
+        "required_reply_fields",
+        "role",
+        "schema_version",
+        "task_id",
+        "terminal_target",
+        "turn_kind"
+      ],
+      "required": [
+        "authority_effect",
+        "candidate_budget",
+        "content_byte_count",
+        "content_sha256",
+        "conversation_root_id",
+        "evidence_ceiling",
+        "family",
+        "objective",
+        "operation_budget",
+        "parent_packet_id",
+        "required_reply_fields",
+        "role",
+        "schema_version",
+        "terminal_target",
+        "turn_kind"
+      ],
+      "closed": true,
+      "line": 79,
+      "line_end": 79
+    },
+    "normal": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/infrastructure/yaml/normal_forms/llm_turn_v1.schema.json",
+      "blob": "0daad1b0d249299dba623b54df2c25395dd5cfbd",
+      "sha256": "e169e6b79c2d9168357f89dd9168236f710bab7e8fc5b59419b07b9bb33dc996",
+      "id": "core.symbol-game.llm-turn.v1",
+      "parsed_sha256": "6b262003d7034b69dae1f61c7fbffe024f800a922576a2ff2d7ce93f407accf3",
+      "dialect": "https://json-schema.org/draft/2020-12/schema",
+      "properties": [
+        "authority_effect",
+        "candidate_budget",
+        "content_byte_count",
+        "content_sha256",
+        "conversation_root_id",
+        "evidence_ceiling",
+        "family",
+        "objective",
+        "operation_budget",
+        "parent_packet_id",
+        "required_reply_fields",
+        "role",
+        "schema_version",
+        "terminal_target",
+        "turn_kind"
+      ],
+      "required": [
+        "authority_effect",
+        "candidate_budget",
+        "content_byte_count",
+        "content_sha256",
+        "conversation_root_id",
+        "evidence_ceiling",
+        "family",
+        "objective",
+        "operation_budget",
+        "parent_packet_id",
+        "required_reply_fields",
+        "role",
+        "schema_version",
+        "terminal_target",
+        "turn_kind"
+      ],
+      "closed": true,
+      "line": 67,
+      "line_end": 95
+    },
+    "packetBounds": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/packet_schemas/llm_turn_v1.schema.json",
+      "blob": "d20870a584c67de0f13e4705a6836f33d366eb07",
+      "sha256": "38141949eac05fd67b515c6e13fed4e93562d33a0f3d1c063c1dcd13be0afa6e",
+      "id": "core.symbol-game.llm-turn.v1",
+      "parsed_sha256": "2416e78274c80aadc7e831a10e5a61c65c0d2ea8c8fae61a80c849f6df8e22d0",
+      "dialect": "https://json-schema.org/draft/2020-12/schema",
+      "properties": [
+        "authority_effect",
+        "candidate_budget",
+        "content_byte_count",
+        "content_sha256",
+        "conversation_root_id",
+        "evidence_ceiling",
+        "family",
+        "kill_conditions",
+        "objective",
+        "operation_budget",
+        "parent_packet_id",
+        "prompt_artifact_id",
+        "required_reply_fields",
+        "role",
+        "schema_version",
+        "task_id",
+        "terminal_target",
+        "turn_kind"
+      ],
+      "required": [
+        "authority_effect",
+        "candidate_budget",
+        "content_byte_count",
+        "content_sha256",
+        "conversation_root_id",
+        "evidence_ceiling",
+        "family",
+        "objective",
+        "operation_budget",
+        "parent_packet_id",
+        "required_reply_fields",
+        "role",
+        "schema_version",
+        "terminal_target",
+        "turn_kind"
+      ],
+      "closed": true,
+      "line": 109,
+      "line_end": 115
+    },
+    "domainBounds": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/llm_payload.py",
+      "sha256": "118daa94f3f1f42540b5c2099a0c77177163b5a3780f8270c97a926c2384eaad",
+      "line": 254,
+      "line_end": 255
+    },
+    "domainMax": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/llm_payload.py",
+      "sha256": "118daa94f3f1f42540b5c2099a0c77177163b5a3780f8270c97a926c2384eaad",
+      "line": 51,
+      "line_end": 51
+    },
+    "docs": {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/packet_schemas/README.md",
+      "sha256": "8d5e68deeb272ed3e64657435ecbcbd73788d6ba6f3583e5587cc7d97f7aa7e6",
+      "line": 21,
+      "line_end": 36
+    }
+  },
+  "pairs": [
+    {
+      "id": "$host.symbol-game.candidate-artifact.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/candidate_artifact_v1.schema.json",
+        "sha256": "7c92275a7c0aaafbe79239f493e167a52d1e1860ff676a3aa006fa6fe1ce9aa7"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/candidate_artifact_v1.schema.json",
+        "sha256": "03e6d8c1334d20b577bece96226c10ca0ecc137307253bcc8abca9fab7003be6"
+      },
+      "delta_after_prefix_projection": [
+        "/$defs/canonicalBytesHexNode/prefixItems",
+        "/$defs/canonicalEntryNode/prefixItems",
+        "/$defs/canonicalFieldNode/prefixItems",
+        "/$defs/canonicalFloatHexNode/prefixItems",
+        "/$defs/canonicalIntegerNode/prefixItems",
+        "/$defs/canonicalNode/oneOf",
+        "/$defs/canonicalNonEmptyStringNode/prefixItems",
+        "/$defs/canonicalPositiveIntegerNode/prefixItems",
+        "/$defs/canonicalStringNode/prefixItems"
+      ],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/candidate_artifact_v1.schema.yaml",
+            "sha256": "2f39a52226e2f5c5b6c0aafa286e5b84b38ddf625acb09516537fb30246d4824"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/candidate_artifact_v1.schema.yaml",
+            "sha256": "ac6ba676be6c035f709de8e6417a48d3a538196e783d7879ce8741713c91e889"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.symbol-game.coboundary-score.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/coboundary_score_v1.schema.json",
+        "sha256": "024ee3bb3fe23bd58c9d499a43caa7e7086188f97eb62c30bf034ab122702125"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/coboundary_score_v1.schema.json",
+        "sha256": "79b1cd90b8adee4eb3c4bc9231ed9abdb1580ae9ecc1c9b362e85f7c2dae6737"
+      },
+      "delta_after_prefix_projection": [
+        "/properties/prior_residual_norm/description"
+      ],
+      "yaml_twins": []
+    },
+    {
+      "id": "$host.symbol-game.code-change-proposal.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/code_change_proposal_v1.schema.json",
+        "sha256": "fecbe4465e72031b1d02817f2a3ad2d3ab128e1b680a6df824e47887fbb9ad01"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/code_change_proposal_v1.schema.json",
+        "sha256": "1d4787f273f88b614b58ff262fcf7fbc7283f1eb444ccce8ef4500b7b3d241fb"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/code_change_proposal_v1.schema.yaml",
+            "sha256": "3f353ae1d483837415fc39f07c56170e0f37e694e95c729738e8b5c0107ecf1a"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/code_change_proposal_v1.schema.yaml",
+            "sha256": "221a3218fc85d879972305f16b4760453c5891d5f17f23b20554aafb82e4a8ec"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.symbol-game.elimination-receipt.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/elimination_receipt_v1.schema.json",
+        "sha256": "b0b7707fb3552ff8e3449b417f5acb802129e64cbef45642771cf08b9e2967e3"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/elimination_receipt_v1.schema.json",
+        "sha256": "3348d0e4799cd0c035c2bf9c649592add66eb182d1ef7e46cb31f206080000bb"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": []
+    },
+    {
+      "id": "$host.oesos.evaluation-receipt.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/evaluation_receipt_v1.schema.json",
+        "sha256": "57ea5e26512d9a2d2849b3ce3186b47988388a456f3ea97b960a030c662a84b9"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/evaluation_receipt_v1.schema.json",
+        "sha256": "d43d067c9bc6529b982540edeb4eb00aab3ea4e9232f0c932b94120b47b94b85"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/evaluation_receipt_v1.schema.yaml",
+            "sha256": "bc3d65de73a3f34c16b7f1cdcce280b4b3d869a481dc4518a0910dde6d2806ca"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/evaluation_receipt_v1.schema.yaml",
+            "sha256": "b7e7cefc9ef5904a311f0da1b4e5bc596d54ac911b5dba69032f017c7e70c7ef"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.symbol-game.kill-condition-refusal-map.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/kill_condition_refusal_map_v1.json",
+        "sha256": "1ca2ea3a00a5087373da540668ab77ecee6b1c469b17b1eb3ab5da87252fd275"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/kill_condition_refusal_map_v1.json",
+        "sha256": "a057bf9ce32746cbb5f45d69c4438e1d9f97fa955b92090d886e2aa85ad83890"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": []
+    },
+    {
+      "id": "$host.symbol-game.llm-turn.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/llm_turn_v1.schema.json",
+        "sha256": "3173e00e049973cbb3659be9b6b313eeba8bcda0091e38527ad2c4ec54e1ec0b"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/llm_turn_v1.schema.json",
+        "sha256": "38141949eac05fd67b515c6e13fed4e93562d33a0f3d1c063c1dcd13be0afa6e"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/llm_turn_v1.schema.yaml",
+            "sha256": "d95286d2f740267dc3d7e63adc0cc11e1838ca20f73c6fa57b012490d9f1c01f"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/llm_turn_v1.schema.yaml",
+            "sha256": "704bf659929c037c8e9b02c6e91415dba3bfb02c3dccc21d29cb0faa868fed44"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.symbol-game.packet-envelope.v2",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/packet_envelope_v2.schema.json",
+        "sha256": "a47b4cb1d522b939f72139f301caf99d655d052f9abdd7ecf34ea44be118b00b"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/packet_envelope_v2.schema.json",
+        "sha256": "fe7d7df159bf2016e669606f3238267172f2153a49ec58f3a9695c8352e7fda5"
+      },
+      "delta_after_prefix_projection": [
+        "/$defs/canonicalBytesHexNode/prefixItems",
+        "/$defs/canonicalEntryNode/prefixItems",
+        "/$defs/canonicalFieldNode/prefixItems",
+        "/$defs/canonicalFloatHexNode/prefixItems",
+        "/$defs/canonicalIntegerNode/prefixItems",
+        "/$defs/canonicalNode/oneOf",
+        "/$defs/canonicalNonEmptyStringNode/prefixItems",
+        "/$defs/canonicalPositiveIntegerNode/prefixItems",
+        "/$defs/canonicalStringNode/prefixItems"
+      ],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/packet_envelope_v2.schema.yaml",
+            "sha256": "3d1b6643f09c94480937e0f9e2cb4bbef3f13cbce00080d504ea7edbbc68b5b8"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/packet_envelope_v2.schema.yaml",
+            "sha256": "cfe1239e0bb3c865667c5de19d3a22a49a45485ce892796b654914ddbeeb15af"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.symbol-game.prompt-artifact.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/prompt_artifact_v1.schema.json",
+        "sha256": "0bbbfc261c9cc7a216ff23a1cf4f94f8a6553c13d534b408beb3bf1fd84578e6"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/prompt_artifact_v1.schema.json",
+        "sha256": "1b339f47fb6c8ad7a1952b90b09039bac749fb81d751065dd0462b99f6162efe"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": []
+    },
+    {
+      "id": "$host.oesos.rust-prime-host-description.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/rust_prime_host_description_v1.schema.json",
+        "sha256": "ae9642d1c61d4ebcf36fe5c8e11ac36e557a26751d06b6bba752ed372f03e397"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/rust_prime_host_description_v1.schema.json",
+        "sha256": "ab4ac565dc224d2ed3953d06fb2e46806db01e1439acd9688d3919614aeded29"
+      },
+      "delta_after_prefix_projection": [
+        "/properties/logical_id/const"
+      ],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/rust_prime_host_description_v1.schema.yaml",
+            "sha256": "f01983bdae94aa5ce60855573ced9b957638b29878c69e17c81af84629e88539"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/rust_prime_host_description_v1.schema.yaml",
+            "sha256": "c93c23b704d51f14bc609f6effb09293b0089f88571a2ac4e9738eefe5dcb6e4"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.oesos.rust-prime-host-outcome.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/rust_prime_host_outcome_v1.schema.json",
+        "sha256": "a535e0489bb5ac86b014e25dcb6246b21de16bb0050142cefd68ceeca7defa67"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/rust_prime_host_outcome_v1.schema.json",
+        "sha256": "033e91ddb934dbcbd0733fbb45860e189bbfbb8208a9d045910b1913af419a0e"
+      },
+      "delta_after_prefix_projection": [],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/rust_prime_host_outcome_v1.schema.yaml",
+            "sha256": "ee3d07f4f0c496c4f01bc59400abbe17a929771870d8e939eb4ca396ef76aaaf"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/rust_prime_host_outcome_v1.schema.yaml",
+            "sha256": "3a352ce22f09c250fbc1da12e1f77eb04b7b85658c23a3d51df161221782899c"
+          },
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "$host.oesos.rust-prime-host-request.v1",
+      "left": {
+        "repo": "anomalon",
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "path": "omega_engine_pfp/packet_schemas/rust_prime_host_request_v1.schema.json",
+        "sha256": "83375176fcef301785bc0e26eb988bbaaa397c6970003113973fe725c4c69087"
+      },
+      "right": {
+        "repo": "proposal_fidelity_protocol_pfp",
+        "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+        "path": "pfp/packet_schemas/rust_prime_host_request_v1.schema.json",
+        "sha256": "79ff2fd589b926fc443be3f29227d6ee3415e745546bbcbf2dc44131e33f345f"
+      },
+      "delta_after_prefix_projection": [
+        "/$defs/residualInput/properties/before_core_i128",
+        "/$defs/residualInput/properties/before_omega_i128",
+        "/$defs/residualInput/properties/candidate_core_i128",
+        "/$defs/residualInput/properties/candidate_omega_i128",
+        "/$defs/residualInput/required",
+        "/properties/canonicalization_profile/const"
+      ],
+      "yaml_twins": [
+        {
+          "source": {
+            "repo": "anomalon",
+            "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+            "path": "omega_engine_pfp/infrastructure/yaml/schemas/rust_prime_host_request_v1.schema.yaml",
+            "sha256": "64ab05bf98fc9bf6ba2ea8415cba6cf2867e9cb4554bdd9a75d4d27f70e9381c"
+          },
+          "fields": []
+        },
+        {
+          "source": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+            "path": "pfp/infrastructure/yaml/schemas/rust_prime_host_request_v1.schema.yaml",
+            "sha256": "68eae43fdd18c4a014273529fb876e060652c21cc12a7995d8151c7f015db062"
+          },
+          "fields": []
+        }
+      ]
+    }
+  ],
+  "model_runtime_sources": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/llm_payload.py",
+      "sha256": "118daa94f3f1f42540b5c2099a0c77177163b5a3780f8270c97a926c2384eaad"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/exceptions.py",
+      "sha256": "c0f7d4b1e65275d7604192e6cc8294d123a6f360e88c314a3eb63c3439429c69"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/authority_effect.py",
+      "sha256": "48a51a1cf08a0a446473582e391e813589c5f87a99ebbbd192e2d362d68199b7"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/budget.py",
+      "sha256": "1113d4b9160454325b8b2cb1c75f7524fd8c592b9249c8bcb5e6b307ca36655c"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/bytes.py",
+      "sha256": "78d4611542d572b0953be28d2c4b097a179218bccf707be8cecf047a9dfee7ae"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/code.py",
+      "sha256": "7d870f2db4e4d1bfb2e0f700c92073c1f3c3addadf699fc6d5be6f6fb3c4864e"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/content_digest.py",
+      "sha256": "16d572bb281c31ae25486a0cd12f06104b293822faa4875c2eb71233914cb07f"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/id.py",
+      "sha256": "031d40063a492d3b744a43705e9ec682abcd6a6c77ca62a446525c0e79af886f"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/kind.py",
+      "sha256": "526bf1cb99195b43e11c4f4553048346007fb6e7766df1b83be6f99c5c437f0a"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/required_reply_fields.py",
+      "sha256": "d87550772bd12d92d2e2cfecf6ef9f63d9bfbb6cbb92b23c5216173aae985428"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/field.py",
+      "sha256": "e10ff39daca6255b22e90973879d43092e1ac68c84c6c08382632bed3b2aa3d4"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/schema.py",
+      "sha256": "65b16da4dbcfc8036b322d01b6ae795b62ee8afab3d9389a37ba729091d24eb2"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/task_objective.py",
+      "sha256": "b5923c43978aaed63629a0469011b3d7c2f8ed22d7c7fc4b00b25673e173f0cf"
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/domain/shared_kernel/turn.py",
+      "sha256": "667e440124d4c8af94688b6404bf6fab5535fcbdb8fc2e35752fd6326f4c48b9"
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "default_optional_fields_mask_0",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_1",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_2",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_3",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_4",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_5",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_6",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "default_optional_fields_mask_7",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties",
+            "enum"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_0",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_1",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_2",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_3",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_4",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_5",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_6",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "common_optional_fields_mask_7",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "kill_condition_count_0",
+      "py_domain_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "kill_condition_count_1",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "kill_condition_count_32",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": true,
+          "keywords": []
+        },
+        "anomalon_packet_yaml": {
+          "accepted": true,
+          "keywords": []
+        }
+      }
+    },
+    {
+      "name": "kill_condition_count_33",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "pfp_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "anomalon_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        }
+      }
+    },
+    {
+      "name": "kill_condition_count_256",
+      "py_domain_type": {
+        "accepted": true,
+        "recognized_turn_kind": "prose"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "pfp_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "anomalon_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        }
+      }
+    },
+    {
+      "name": "kill_condition_count_257",
+      "py_domain_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "pfp_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        },
+        "anomalon_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "maxItems"
+          ]
+        }
+      }
+    },
+    {
+      "name": "undeclared_field",
+      "py_domain_type": {
+        "accepted": false,
+        "error_type": "CanonicalizationError"
+      },
+      "schema_outcomes": {
+        "pfp_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "pfp_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "pfp_normal_form_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_json": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        },
+        "anomalon_packet_yaml": {
+          "accepted": false,
+          "keywords": [
+            "additionalProperties"
+          ]
+        }
+      }
+    }
+  ],
+  "normal_form_missing_optional_fields": [
+    "kill_conditions",
+    "prompt_artifact_id",
+    "task_id"
+  ],
+  "same_declared_id": true,
+  "normal_form_delta": [
+    "/properties/kill_conditions",
+    "/properties/prompt_artifact_id",
+    "/properties/required_reply_fields/items/enum",
+    "/properties/task_id"
+  ],
+  "tools": {
+    "python": "3.13.11",
+    "jsonschema": "4.26.0",
+    "pyyaml": "6.0.3"
+  },
+  "identity": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/schema_id_index.json.gz",
+    "sha256": "abbd6adf85a04ed46d7395a712abab0a1b7772c09aaa281476ab43d6c6b09ad2",
+    "uncompressed_sha256": "6b79ac7ddbbda9a2743b24e3463576e80ab04e7e932e934d8f476fc4a8e568ca"
+  },
+  "limits": "The native replay covers pinned source and the declared finite cases. The root ID inventory excludes nested identifiers and oversized files. Actual normal-form consumers, arbitrary-instance equivalence and general semantic coverage remain open."
+}

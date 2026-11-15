@@ -1,0 +1,2197 @@
+{
+  "schema": "omega_codex.architecture_review.python_rename_context.v1",
+  "task": "T1",
+  "evidence_tag": "ran",
+  "authority_effect": "None",
+  "review_base": "7060597154f45d94eaf161b33c530b2a9b7de529",
+  "pins": {
+    "anomalon": "063b897e8bd41368c808b0ea7af3033c87079144",
+    "proposal_fidelity_protocol_pfp": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+    "local_green_global_red_lggr": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "omega_codex": "368ce91b501b69ef8a09bab567e964514fc33a51",
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+    "19L57G1": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+    "theory_of_finite_quantum_mechanics": "99eeda8e8f2bcacac60bac36c96c76513c066cae"
+  },
+  "source_index": {
+    "path": "dag/derivations/architecture_review/2026-11-13/evidence/python_definition_matches/candidates.json.gz",
+    "sha256": "65c94ef5e4f802ddf76278691ac8474e20ed7bd91bbf106459ba6616621a9329"
+  },
+  "scope": {
+    "renamed_groups": 30,
+    "previously_reviewed_groups": 8,
+    "newly_reviewed_groups": 22,
+    "newly_measured_renamed_pairs": 117,
+    "tracked_paths": 77,
+    "distinct_blobs": 62
+  },
+  "methodology": [
+    {
+      "tag": "ran",
+      "command": "git rev-parse <pin>:<path> and git cat-file blob <oid>",
+      "tool": "git version 2.54.0.windows.1",
+      "exit": 0,
+      "comparison": "Checked every indexed path in the 22 groups against its pinned blob, and recomputed Git blob hashes."
+    },
+    {
+      "tag": "ran",
+      "command": "node <definition range and line edit measurement>",
+      "tool": "v25.3.0",
+      "exit": 0,
+      "comparison": "Slice inclusive line intervals, hash the LF-normalized definition, and compute additions and removals from the longest common subsequence. Count pairs across distinct repos and blobs with different leaf names."
+    },
+    {
+      "tag": "read",
+      "comparison": "Read representative declarations and their surrounding module context at the exact pins. Ownership and export proposals follow from source role, package and boundary."
+    }
+  ],
+  "golden_fixture_domains": [
+    {
+      "repo": "anomalon",
+      "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "path": "omega_engine_pfp/tests/golden_canonical_vectors.json",
+      "line": 2,
+      "line_end": 4,
+      "sha256": "f99dab5babb64e88cf9ea5e70ace2b2c151bb6175e0b056b8d49ffafb85498f8",
+      "schema_version": "omega.symbol-game.golden-canonical-vectors.v1",
+      "domain": "omega.symbol-game.canonical-parity.v1",
+      "vector_count": 23
+    },
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "path": "pfp/tests/golden_canonical_vectors.json",
+      "line": 2,
+      "line_end": 4,
+      "sha256": "03d33f10afcd53eeff4283a90fac3a3008cadf05dcd7cc3812789de638eac71d",
+      "schema_version": "core.symbol-game.golden-canonical-vectors.v1",
+      "domain": "core.symbol-game.canonical-parity.v1",
+      "vector_count": 23
+    }
+  ],
+  "groups": [
+    {
+      "normalized_syntax_sha256": "0231ca911dfd0c1090e53f0f16eb34af0206848e077f2876912536e007b4f38a",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/test_rfc8785_parity.py"
+          ],
+          "qualname": "test_golden_canonical_vectors_omega_v1",
+          "start": 226,
+          "end": 249,
+          "blob": "7f9f0732aac23b0f56fce16181044a289b49c34c",
+          "line_sha256": "b871c3c9b53a0a6f2060dd1d55f7ed89f39e7b811b173b62fcde632800049baa"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/tests/test_rfc8785_parity.py"
+          ],
+          "qualname": "test_golden_canonical_vectors_core_v1",
+          "start": 224,
+          "end": 247,
+          "blob": "29f2a21a9a5789413831b1f1c4ce7fdf51da2368",
+          "line_sha256": "fc15d4811bff0e2979dc739e159b94e56b792cb8a797562f8c98ac3f738a1ba2"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 2,
+          "removed": 2
+        }
+      ],
+      "classification": "Distinct pinned schema and digest domains",
+      "proposed_owner": "PFP for the canonicalization contract, each host for its digest-domain fixture",
+      "export_policy": "Share the fixture schema and regenerate per domain after exact byte replay.",
+      "source_observation": "The two tests use the same test body and 23-row local vector files. The vectors name different versioned schemas and digest domains. Preserve repository-specific expected digests."
+    },
+    {
+      "normalized_syntax_sha256": "1529cb65f96c2d6e2e19a44de175dfa1187482eecf1ff159ec1f9e9c0f007456",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_poly_inv",
+          "start": 115,
+          "end": 124,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "2b2d4ef69386b7b808540f02ff09d8a7966f66af3b0db1c89a7f0fe49409d3bb"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_inv",
+          "start": 109,
+          "end": 118,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "7d03aadeb0b7bb0f0fae98c2eaf853f6df828550e6d089e61720586389ce72bb"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_poly_inv",
+          "start": 115,
+          "end": 124,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "2b2d4ef69386b7b808540f02ff09d8a7966f66af3b0db1c89a7f0fe49409d3bb"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_inv",
+          "start": 109,
+          "end": 118,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "7d03aadeb0b7bb0f0fae98c2eaf853f6df828550e6d089e61720586389ce72bb"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 3,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 2,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Repeated benchmark support routine",
+      "proposed_owner": "PFP, within each certified challenge package",
+      "export_policy": "Keep frozen checker packages. Evaluate a shared exact-arithmetic helper only within a separately versioned package revision.",
+      "source_observation": "The matched declarations implement the same inverse recurrence within two checker modules. Package context determines inputs and the checks that consume the output."
+    },
+    {
+      "normalized_syntax_sha256": "24fba7995435878c4dea2ba7550ac8b3b5230a92c532a979aeb58141a16e8113",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/immune/oeeis_immune_adapter.py"
+          ],
+          "qualname": "OeeisImmuneAdapter._danger_verdict",
+          "start": 86,
+          "end": 113,
+          "blob": "aa16084406fdd3a5e80edc9ddeb005b03b035b2d",
+          "line_sha256": "aefefcb2331aa0d0201865652f57b53caa25415faa42a2d52ad76143a95f050f"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/immune/oeeis_immune_adapter.py"
+          ],
+          "qualname": "OeeisImmuneAdapter.danger_verdict",
+          "start": 74,
+          "end": 101,
+          "blob": "4c049d54e87bc43ae90efeb1d64fc38934c70a80",
+          "line_sha256": "a17178c4cf29dcf7c2bdb3103d6eb6a5135812746d2ed45895ad0f13b6a75975"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Matching inner body under different caller contracts",
+      "proposed_owner": "PFP for EIS protocol semantics, Anomalon for its host adapter",
+      "export_policy": "Share the inner predicate only after verifying the port and refusal translation.",
+      "source_observation": "The Anomalon public wrapper returns Ok or Err around its private helper. PFP exposes the verdict-returning method and propagates the typed refusal. The body delegates to the two-signal gate."
+    },
+    {
+      "normalized_syntax_sha256": "28fedbdbe99448e4811eb4c4cd9d0ae50d2fbe3f92ba0b408724acc30706d22b",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_matrix_checker.py"
+          ],
+          "qualname": "_verify_matrix_refusal_warranted",
+          "start": 162,
+          "end": 247,
+          "blob": "f2d83c49845678ec636de24cf20e97326c40a9a8",
+          "line_sha256": "5702738d8e6bcb8f7954a55a828e1aa73adeff86b7d8b784ee3cd7f82f0d2d30"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_weight_checker.py"
+          ],
+          "qualname": "_verify_refusal_warranted",
+          "start": 69,
+          "end": 154,
+          "blob": "5b95cf117ba7e247cec1056c4f04c8d6cd5eb745",
+          "line_sha256": "417c2bbf54d033c62e005c718594c66e11f036a1968b6a5d0c838e90f2c6ab44"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_matrix_checker.py"
+          ],
+          "qualname": "_verify_matrix_refusal_warranted",
+          "start": 162,
+          "end": 247,
+          "blob": "fa7235ca556585232084bc373d5ee1c7f47d8b44",
+          "line_sha256": "5702738d8e6bcb8f7954a55a828e1aa73adeff86b7d8b784ee3cd7f82f0d2d30"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_weight_checker.py"
+          ],
+          "qualname": "_verify_refusal_warranted",
+          "start": 69,
+          "end": 154,
+          "blob": "a99ebbfaf88dc173c642e5571e75081c6766fe81",
+          "line_sha256": "417c2bbf54d033c62e005c718594c66e11f036a1968b6a5d0c838e90f2c6ab44"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 3,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 2,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Repeated benchmark refusal routine",
+      "proposed_owner": "PFP, within the certified challenge package",
+      "export_policy": "Retain the pinned independent checker modules and outputs.",
+      "source_observation": "Both definitions check a refusal against a closed code set and supplied case fields. The matched body leaves the enclosing checker, constants and grader contract separate."
+    },
+    {
+      "normalized_syntax_sha256": "508a6991e5489ef9752cdb2bf2047ca7e049a05a926d190d7381f2635774ba69",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_poly_mul",
+          "start": 101,
+          "end": 112,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "bdd2216449b94b3801a7bf75814baab31b51972118f04852fd6cc1fd91cc9067"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_mul",
+          "start": 95,
+          "end": 106,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "456fd3494416629fb528d602184adfc5d6fffb90e0d6ffb19520be09bdda17d1"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_poly_mul",
+          "start": 101,
+          "end": 112,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "bdd2216449b94b3801a7bf75814baab31b51972118f04852fd6cc1fd91cc9067"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_mul",
+          "start": 95,
+          "end": 106,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "456fd3494416629fb528d602184adfc5d6fffb90e0d6ffb19520be09bdda17d1"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 3,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 2,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Repeated benchmark support routine",
+      "proposed_owner": "PFP, within each certified challenge package",
+      "export_policy": "Retain pinned checker source; require package-level controls for any future shared helper.",
+      "source_observation": "Both bodies accumulate coefficients up to the requested degree with exact fractions. Benchmark ownership remains with the checked package."
+    },
+    {
+      "normalized_syntax_sha256": "6f3d1f661fc6cb3cc29b1b0ceba906b865160ac69e282720d7b08f0c2a8e4d42",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_research_papers/use_cases/channel_e_verification.py"
+          ],
+          "qualname": "_resolve_python",
+          "start": 23,
+          "end": 32,
+          "blob": "af88a54f747a51ec492d9b46aa3cde3efeadfca5",
+          "line_sha256": "6742ef090e1458f3943c941b5cba7629e1e8a543b3ab687a9ad9ddbc72f13d82"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_research_papers/use_cases/paper_edition/rebuild.py"
+          ],
+          "qualname": "_get_python_runner",
+          "start": 230,
+          "end": 239,
+          "blob": "6e0935b9292e279bea8c2264867d84bd21902d77",
+          "line_sha256": "bd753b5b6ef20b01b561c53f941ece434f8ea90fdb499bc13a9798af7f0ed62b"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_research_papers/use_cases/paper_review/old_man_red_team.py"
+          ],
+          "qualname": "_get_python_runner",
+          "start": 33,
+          "end": 42,
+          "blob": "3981d6f2a0fd2eb0f90f96c161dad563e5ba8054",
+          "line_sha256": "bd753b5b6ef20b01b561c53f941ece434f8ea90fdb499bc13a9798af7f0ed62b"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_research_papers/use_cases/paper_review/stages/common.py"
+          ],
+          "qualname": "_get_python_runner",
+          "start": 27,
+          "end": 36,
+          "blob": "7d9846add8be7abedbe808225b547c59f47dcec6",
+          "line_sha256": "bd753b5b6ef20b01b561c53f941ece434f8ea90fdb499bc13a9798af7f0ed62b"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "ops/research_papers/use_cases/channel_e_verification.py"
+          ],
+          "qualname": "_resolve_python",
+          "start": 23,
+          "end": 32,
+          "blob": "2a22925335b0a1f2e24cffe128db5142966de08b",
+          "line_sha256": "6742ef090e1458f3943c941b5cba7629e1e8a543b3ab687a9ad9ddbc72f13d82"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 1,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared host policy idiom",
+      "proposed_owner": "Anomalon and PFP for their own process environments",
+      "export_policy": "Preserve host-specific launch and executable provenance.",
+      "source_observation": "The functions prefer the Windows Python 3.12 launcher on the stated version branch and otherwise return the current interpreter. This is host environment policy."
+    },
+    {
+      "normalized_syntax_sha256": "94aa8d15cca1e344bfcfd59dbe24b52ac53fac628637e5f1ff0c6c7ba001a404",
+      "refs": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/code/tests/test_exactsym_coverage.py"
+          ],
+          "qualname": "test_exactsym_float_firewall",
+          "start": 103,
+          "end": 111,
+          "blob": "60486d92b9897a428e66a24b2a122bfe34b63cae",
+          "line_sha256": "eadcfc3f37321ab8820f411054f2b5b4cc4f0cc50e4cb65e97b33330a9667dab"
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "paths": [
+            "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_exactsym_coverage.py"
+          ],
+          "qualname": "test_exactsym_float_firewall",
+          "start": 103,
+          "end": 111,
+          "blob": "60486d92b9897a428e66a24b2a122bfe34b63cae",
+          "line_sha256": "eadcfc3f37321ab8820f411054f2b5b4cc4f0cc50e4cb65e97b33330a9667dab"
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "paths": [
+            "atlas/projection_obstruction/projection_obstruction_paper/code/tests/test_exact_engine_edges.py"
+          ],
+          "qualname": "test_float_is_rejected_by_matrix_and_basic_arithmetic",
+          "start": 38,
+          "end": 49,
+          "blob": "466764475f51be58b58f426b5f57b6c8f6c80742",
+          "line_sha256": "18b9df5fa9c0725ac1ac007a25f0098da5f72ce969341ec8c83f9f1c28183d9b"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 2,
+          "added": 4,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared test across archived paper paths",
+      "proposed_owner": "Omega Codex for the mathematical archive, each edition for its original fixture",
+      "export_policy": "Preserve source editions and check active imports before considering an export.",
+      "source_observation": "Both tests check that four matrix and scalar operations reject floats. The archives bind the test to independent package imports."
+    },
+    {
+      "normalized_syntax_sha256": "9e5eff81f603a5ac8e7947fb86645793b6eee95ecd1f2c7dad8344ef47a10994",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_mobius",
+          "start": 77,
+          "end": 93,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "82c615f45db6a480992a75b67d1773696379d91e8b0fa38d9a434ecb9769f77c"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_mobius",
+          "start": 71,
+          "end": 87,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "ac33f93af29bdfb3f9ca4c914ead44391efbd878cadc955717255021787c0bcd"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/reference_solver/mirror_symmetry.py"
+          ],
+          "qualname": "mobius",
+          "start": 56,
+          "end": 72,
+          "blob": "c042cbb47fbef21fb49e2b1b822584d6c717153d",
+          "line_sha256": "108cb09c341f79f35a95aa387e5a270c9be5e6b2b0595d0761531f0f2f01d641"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_mobius",
+          "start": 77,
+          "end": 93,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "82c615f45db6a480992a75b67d1773696379d91e8b0fa38d9a434ecb9769f77c"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_mobius",
+          "start": 71,
+          "end": 87,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "ac33f93af29bdfb3f9ca4c914ead44391efbd878cadc955717255021787c0bcd"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/reference_solver/mirror_symmetry.py"
+          ],
+          "qualname": "mobius",
+          "start": 56,
+          "end": 72,
+          "blob": "c042cbb47fbef21fb49e2b1b822584d6c717153d",
+          "line_sha256": "108cb09c341f79f35a95aa387e5a270c9be5e6b2b0595d0761531f0f2f01d641"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 0,
+          "right": 5,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 3,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 3,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Repeated benchmark support routine",
+      "proposed_owner": "PFP, within the certified challenge package",
+      "export_policy": "Keep solver and checker package custody distinct.",
+      "source_observation": "The same integer factor loop occurs in a reference solver and two graded checker contexts. The source match is in that arithmetic routine."
+    },
+    {
+      "normalized_syntax_sha256": "a6d7233b1fd41c02ed887963a1e4850f8704a5a9a5deaec020faf32841f509e7",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/domain/bounded_contexts/mathematics/solvers/iso.py"
+          ],
+          "qualname": "serialize",
+          "start": 113,
+          "end": 131,
+          "blob": "c57fe522816aa49aafb63b3af10ce75b0210cb01",
+          "line_sha256": "b70724b38872cb01dae085c1866112aa4d21e7c3ead66ba2799a3214668cca1a"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original/code/derivation/iso.py",
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g04/original/code/derivation/iso.py",
+            "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g07/pinned_python/code/derivation/iso.py"
+          ],
+          "qualname": "serialize",
+          "start": 123,
+          "end": 141,
+          "blob": "f05399fe6bdfbd2311bf34fa6fe927af194f586f",
+          "line_sha256": "b70724b38872cb01dae085c1866112aa4d21e7c3ead66ba2799a3214668cca1a"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/domain/solvers/iso.py"
+          ],
+          "qualname": "serialize",
+          "start": 113,
+          "end": 131,
+          "blob": "c57fe522816aa49aafb63b3af10ce75b0210cb01",
+          "line_sha256": "b70724b38872cb01dae085c1866112aa4d21e7c3ead66ba2799a3214668cca1a"
+        },
+        {
+          "repo": "omega_codex",
+          "rev": "368ce91b501b69ef8a09bab567e964514fc33a51",
+          "paths": [
+            "atlas/finite_obstruction_calculus/genesis/code/derivation/iso.py"
+          ],
+          "qualname": "serialize",
+          "start": 123,
+          "end": 141,
+          "blob": "f05399fe6bdfbd2311bf34fa6fe927af194f586f",
+          "line_sha256": "b70724b38872cb01dae085c1866112aa4d21e7c3ead66ba2799a3214668cca1a"
+        },
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "paths": [
+            "code/derivation/iso.py"
+          ],
+          "qualname": "serialize",
+          "start": 123,
+          "end": 141,
+          "blob": "f05399fe6bdfbd2311bf34fa6fe927af194f586f",
+          "line_sha256": "b70724b38872cb01dae085c1866112aa4d21e7c3ead66ba2799a3214668cca1a"
+        },
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "paths": [
+            "research/limit_and_observer/code/quotient.py"
+          ],
+          "qualname": "serialize_regime",
+          "start": 52,
+          "end": 66,
+          "blob": "273f4c884ee7fcc42ceb72096ee114d48802003b",
+          "line_sha256": "b92e81d23a68963f3b0e463a2d4b656abca0478e8479e68dbfab56b55f940791"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 5,
+          "added": 5,
+          "removed": 9
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "added": 5,
+          "removed": 9
+        },
+        {
+          "left": 2,
+          "right": 5,
+          "added": 5,
+          "removed": 9
+        },
+        {
+          "left": 3,
+          "right": 5,
+          "added": 5,
+          "removed": 9
+        }
+      ],
+      "classification": "Shared Genesis mathematical representation",
+      "proposed_owner": "19L57G1 for the sealed source, Omega Codex for approved mathematical reconstruction",
+      "export_policy": "Retain sealed and archived source links; require explicit type and consumer correspondence before export.",
+      "source_observation": "The serializer reindexes forms and incidence data under two supplied permutations. The Genesis research variant documents the representation as forgetting presentation tokens."
+    },
+    {
+      "normalized_syntax_sha256": "a85e6c6e5f5dfc874c9f13883e13cd611cabb54399c698a3850b093da1dc9f9e",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/test_exact_functional_port.py"
+          ],
+          "qualname": "test_live_k0_fixtures_are_classified_by_omega_functional",
+          "start": 134,
+          "end": 144,
+          "blob": "2e9ad50b3c9b9693d2b91e8450d45e0417ac0685",
+          "line_sha256": "edf274b176ff01aa40a7d60551768667e2c1db54126ec134465cbe7497a76e50"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/tests/test_exact_functional_port.py"
+          ],
+          "qualname": "test_live_k0_fixtures_are_classified_by_core_functional",
+          "start": 134,
+          "end": 144,
+          "blob": "70b3a33de91715d1b75c2cb28098e80cdbb523b2",
+          "line_sha256": "589cdd5e1b5c804ea5724c0b25e841f2a8a0d4323fc60e0636f314494b4245df"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared assertions with independent hosts",
+      "proposed_owner": "PFP for the protocol fixture, each host for its integration test",
+      "export_policy": "Share the fixture recipe with independent host and output receipts.",
+      "source_observation": "Both suites check three expected diagnostic classes and fixture residuals. Each binds its own host locator and adapter, and skips the live check when its binary is unavailable."
+    },
+    {
+      "normalized_syntax_sha256": "b33a4ed4147c283ac3e970a5ea5c9f0b5b00605a4cc07709eaabc124b98e9989",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_woland/tests/test_teamwork_operad_learning.py"
+          ],
+          "qualname": "test_s6_operad_yield_per_dollar_and_retirement_audit",
+          "start": 135,
+          "end": 151,
+          "blob": "253938c1f9f6e5aa5b212d21048b7ca55f5a74cf",
+          "line_sha256": "c9cbe7d84c4b9aba1cc39338e169a07b723b7c48c21790dca9de0c5706b07b8b"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/yardstick/test_arm_yardstick.py"
+          ],
+          "qualname": "test_operad_yield_per_dollar_and_retirement_audit",
+          "start": 171,
+          "end": 187,
+          "blob": "255bc3ed29b19e9639acbc8d26a2aaa77ca52955",
+          "line_sha256": "28044e5b4eaf0f994c5ca079e6a6e163fd40f70d6692456349f6aed2eba89421"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared test body under host-specific imports",
+      "proposed_owner": "PFP for the operad fixture, Anomalon for deployment-side policy and measurements",
+      "export_policy": "Share cases after both imported functions and exact arithmetic agree on the frozen suite.",
+      "source_observation": "Both assertions check exact decimal yield and retain unseen operads below a minimum trial count. A shared fixture leaves the scheduler and operational policy open."
+    },
+    {
+      "normalized_syntax_sha256": "b6dcef74872c3a9da02d1e1178e4cc68d432c4d7d83d2b18146fc9753891a78f",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/domain/anti_skills/json_wire.py"
+          ],
+          "qualname": "_exact_object",
+          "start": 16,
+          "end": 22,
+          "blob": "c521ceeb6741e0b5b5f8ca315b2951be3c56eb48",
+          "line_sha256": "0182512a4d299b866b29999e1178efa72c01d9b5adcb573ef15fc065c1849bc5"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/legacy/use_cases/compile_catalog_v2.py"
+          ],
+          "qualname": "_strict_json_loads.no_duplicates",
+          "start": 316,
+          "end": 322,
+          "blob": "28aa8b1410f4ab0be44d220c184bb61197c9b7fb",
+          "line_sha256": "017bdd4b33e7e2fee4ae77e43c2c7812c00e80421ce6e518a51cbb46b0df890a"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/parser/json_wire.py"
+          ],
+          "qualname": "_exact_object",
+          "start": 18,
+          "end": 24,
+          "blob": "9dcfc6aa965857bde133e75480dc34db29d5cb92",
+          "line_sha256": "0182512a4d299b866b29999e1178efa72c01d9b5adcb573ef15fc065c1849bc5"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_prompt_civilization/domain/canonical.py"
+          ],
+          "qualname": "strict_json_loads.exact_pairs",
+          "start": 183,
+          "end": 189,
+          "blob": "efd99f1b69b043dbf8ed0485c45f8a68e2d634a6",
+          "line_sha256": "a7e7e894629253687b7df8e37439830747d17ed45778210b0387caf8c042f85b"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_research_papers/use_cases/paper_review/adversarial.py"
+          ],
+          "qualname": "_object_without_duplicates",
+          "start": 20,
+          "end": 26,
+          "blob": "d6d3a7c9efe356220facc68848710218990ea539",
+          "line_sha256": "b2c96db2346f4c83fb9225d80185e5ae03c85ef6d376f2966d625ff1884576f9"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_woland/domain/canonical.py"
+          ],
+          "qualname": "strict_json_loads.exact_pairs",
+          "start": 183,
+          "end": 189,
+          "blob": "9c59b66e8e26b44b51efe08c67d220cde365cef1",
+          "line_sha256": "a7e7e894629253687b7df8e37439830747d17ed45778210b0387caf8c042f85b"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_woland/domain/graph_task.py"
+          ],
+          "qualname": "_unique",
+          "start": 39,
+          "end": 45,
+          "blob": "f236b1374c0d08910c72d60c8efe108e40e06135",
+          "line_sha256": "6274aa2b4e3e8a43cccf789d930ab2b9b82da8bdf9d3d670af427de6ea6868bd"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/domain/anti_skills/json_wire.py"
+          ],
+          "qualname": "_exact_object",
+          "start": 13,
+          "end": 19,
+          "blob": "e72284dabab583e07463dc41939411ee9e0a9b97",
+          "line_sha256": "0182512a4d299b866b29999e1178efa72c01d9b5adcb573ef15fc065c1849bc5"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/legacy/use_cases/compile_catalog_v2.py"
+          ],
+          "qualname": "_strict_json_loads.no_duplicates",
+          "start": 316,
+          "end": 322,
+          "blob": "52bcfc0965fd45adcd95c32fc7226629db9f3713",
+          "line_sha256": "017bdd4b33e7e2fee4ae77e43c2c7812c00e80421ce6e518a51cbb46b0df890a"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "ops/adversary/domain/graph_task.py"
+          ],
+          "qualname": "_unique",
+          "start": 39,
+          "end": 45,
+          "blob": "4f8c77067e57ff96926bd81839b7fcda607eacd5",
+          "line_sha256": "6274aa2b4e3e8a43cccf789d930ab2b9b82da8bdf9d3d670af427de6ea6868bd"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "ops/adversary/stage/domain/canonical.py"
+          ],
+          "qualname": "strict_json_loads.exact_pairs",
+          "start": 183,
+          "end": 189,
+          "blob": "7d4e551160340ff35da30acc7b8bc950023575a9",
+          "line_sha256": "a7e7e894629253687b7df8e37439830747d17ed45778210b0387caf8c042f85b"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pciv/domain/canonical.py"
+          ],
+          "qualname": "strict_json_loads.exact_pairs",
+          "start": 183,
+          "end": 189,
+          "blob": "4550a4a01fa315b61c7de26cbdec672a78f6d778",
+          "line_sha256": "a7e7e894629253687b7df8e37439830747d17ed45778210b0387caf8c042f85b"
+        },
+        {
+          "repo": "19L57G1",
+          "rev": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+          "paths": [
+            "research/admission_sign_shadow/test_frozen_compatibility.py"
+          ],
+          "qualname": "strict_object",
+          "start": 13,
+          "end": 19,
+          "blob": "c319068bdff6b4b1bcc59ce2bd6f9d10c9130cdc",
+          "line_sha256": "c7a5b00989a6c7549312422ecaec13050b81e746aa5aed92054f0b7401f37289"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "rev": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+          "paths": [
+            "papers/core/constraint_closure/lean4/verify_manifest.py"
+          ],
+          "qualname": "reject_duplicate_keys",
+          "start": 18,
+          "end": 24,
+          "blob": "537801dfe95df61fa58dedfa7b47269ad4070d29",
+          "line_sha256": "c3d53b708f042fe9460811a529a351dfee104f673e0b51f58bc2e0897eab7d43"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 8,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 0,
+          "right": 9,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 0,
+          "right": 10,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 0,
+          "right": 11,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 0,
+          "right": 12,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 0,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 7,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 1,
+          "right": 9,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 1,
+          "right": 10,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 11,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 12,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 1,
+          "right": 13,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 2,
+          "right": 8,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 2,
+          "right": 9,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 10,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 2,
+          "right": 11,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 2,
+          "right": 12,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 7,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 3,
+          "right": 8,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 9,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 3,
+          "right": 12,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 3,
+          "right": 13,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 4,
+          "right": 7,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 4,
+          "right": 8,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 4,
+          "right": 9,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 4,
+          "right": 10,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 4,
+          "right": 11,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 4,
+          "right": 12,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 4,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 5,
+          "right": 7,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 5,
+          "right": 8,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 5,
+          "right": 9,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 5,
+          "right": 12,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 5,
+          "right": 13,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 6,
+          "right": 7,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 6,
+          "right": 8,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 6,
+          "right": 10,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 6,
+          "right": 11,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 6,
+          "right": 12,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 6,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 7,
+          "right": 12,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 7,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 8,
+          "right": 12,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 8,
+          "right": 13,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 9,
+          "right": 12,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 9,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 10,
+          "right": 12,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 10,
+          "right": 13,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 11,
+          "right": 12,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 11,
+          "right": 13,
+          "added": 7,
+          "removed": 7
+        },
+        {
+          "left": 12,
+          "right": 13,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Common parser idiom across multiple contracts",
+      "proposed_owner": "Each wire and verifier owner",
+      "export_policy": "Retain the local parser and test its own larger admissibility contract.",
+      "source_observation": "All matched callbacks reject repeated keys from the supplied pair stream. They appear in separate parsers and independent archive verifiers."
+    },
+    {
+      "normalized_syntax_sha256": "bc3017b90b8d3aa35907b79579102772fc6e476bd42f07e80dfaf055b19ec457",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/python_development_office/ruff_complexity_analyzer.py"
+          ],
+          "qualname": "RuffComplexityAnalyzer._c901_findings",
+          "start": 17,
+          "end": 54,
+          "blob": "3eb17b82dcea00aafaa1f728efbd1a3baa60b828",
+          "line_sha256": "b338c97b28800e339a36f2cbb3f3d594b9653b49e343d08773c1e07e0969cd9c"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/python_development_office/quality_adapters.py"
+          ],
+          "qualname": "RuffComplexityAnalyzer.c901_findings",
+          "start": 46,
+          "end": 83,
+          "blob": "3e6f4714e5458e92b64530227f76b9df2fa40576",
+          "line_sha256": "33ccc846b7261a39cbcbb555ba939dda32c37390a48cbbf956bd3fd432e67627"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared tool adapter beneath distinct public methods",
+      "proposed_owner": "PFP for the operad tooling contract, Anomalon for its caller adapter",
+      "export_policy": "Keep runtime version, threshold and result wrapper explicit in any generated adapter.",
+      "source_observation": "The helper invokes C901 with an explicit threshold and parses JSON findings. The method is internal in Anomalon and public in the matched PFP adapter."
+    },
+    {
+      "normalized_syntax_sha256": "c1743b62e0249596a45ee21e01a47b25fd9afe3247fc519ce8a90b49cbd4cf09",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/domain/anti_skills/anti_skill_v2_support.py"
+          ],
+          "qualname": "_exact_object",
+          "start": 47,
+          "end": 57,
+          "blob": "3316239cd2c905fe4d30b4853ad1fab5ec9a7a07",
+          "line_sha256": "86b19da28697061bdb3e0f3ffb3e77e8065d6617813082261732d6d1e31e1e91"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/domain/anti_skills/wire_schemas.py"
+          ],
+          "qualname": "_exact_object",
+          "start": 65,
+          "end": 75,
+          "blob": "01439ba76fcf52b5b782fbcbedcd19fcf2835f98",
+          "line_sha256": "c9e54982a3d95f7d24d09dacbdb4038689b70268ac9ddceea6a19207e279002e"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_prompt_civilization/domain/canonical.py"
+          ],
+          "qualname": "exact_object",
+          "start": 19,
+          "end": 29,
+          "blob": "efd99f1b69b043dbf8ed0485c45f8a68e2d634a6",
+          "line_sha256": "e2afd0f5d2c6ca5c845b38a5d5f05da077430b00b94be9f4f0bbdd19e390d575"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_woland/domain/canonical.py"
+          ],
+          "qualname": "exact_object",
+          "start": 19,
+          "end": 29,
+          "blob": "9c59b66e8e26b44b51efe08c67d220cde365cef1",
+          "line_sha256": "e2afd0f5d2c6ca5c845b38a5d5f05da077430b00b94be9f4f0bbdd19e390d575"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/domain/anti_skills/anti_skill_v2.py"
+          ],
+          "qualname": "_exact_object",
+          "start": 72,
+          "end": 82,
+          "blob": "b37ae72dd28e5470ba6cdfdaa4b314d5e257af49",
+          "line_sha256": "c9e54982a3d95f7d24d09dacbdb4038689b70268ac9ddceea6a19207e279002e"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "ops/adversary/stage/domain/canonical.py"
+          ],
+          "qualname": "exact_object",
+          "start": 19,
+          "end": 29,
+          "blob": "7d4e551160340ff35da30acc7b8bc950023575a9",
+          "line_sha256": "e2afd0f5d2c6ca5c845b38a5d5f05da077430b00b94be9f4f0bbdd19e390d575"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pciv/domain/canonical.py"
+          ],
+          "qualname": "exact_object",
+          "start": 19,
+          "end": 29,
+          "blob": "4550a4a01fa315b61c7de26cbdec672a78f6d778",
+          "line_sha256": "e2afd0f5d2c6ca5c845b38a5d5f05da077430b00b94be9f4f0bbdd19e390d575"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 5,
+          "added": 2,
+          "removed": 2
+        },
+        {
+          "left": 0,
+          "right": 6,
+          "added": 2,
+          "removed": 2
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 6,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 4,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Common wire predicate across multiple contracts",
+      "proposed_owner": "Each protocol schema owner, with PFP owning PCIV and operad contracts",
+      "export_policy": "Export only with a pinned schema and consumer test; retain independent validation boundaries.",
+      "source_observation": "The shared body rejects nonexact dictionaries, nonstring keys, missing fields and extra fields against its argument. Its accepted field sets come from the callers."
+    },
+    {
+      "normalized_syntax_sha256": "c8dc4903204f5fbb3ee7bc203d5e3e16ffc0d148e87a1db16ab75d978bd50038",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/fs/woland_operand_source.py"
+          ],
+          "qualname": "read_woland_operand_sources",
+          "start": 21,
+          "end": 72,
+          "blob": "e7c612d9c639452e0f0743db8311b20750901221",
+          "line_sha256": "bf9d8837b28b1e8245c4998692877f84d353aaf14aebd4a03fafbe590ceabfa1"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/fs/adversary_operand_source.py"
+          ],
+          "qualname": "read_adversary_operand_sources",
+          "start": 21,
+          "end": 72,
+          "blob": "28f17699984550738185853330b3f2e1c90eccbf",
+          "line_sha256": "a970195c494e86543054eb936fdbdff83444fca775a42fddf1d6b8e018bc9a15"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Matching body with different bound source roots",
+      "proposed_owner": "PFP for catalogue source, Anomalon for its ingress adapter",
+      "export_policy": "Keep the bound root and selected document hashes when generating a consumer export.",
+      "source_observation": "The implementation walks an explicitly selected ordered list under a module-bound catalogue. PFP binds operads/catalog/operands/v1 and Anomalon binds omega_engine_operads/catalog/operands/v1."
+    },
+    {
+      "normalized_syntax_sha256": "ca113686125affd0cad7dac735f960a57e98f3718df93fcee8d5f1c3bef9a4dd",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_woland/tests/test_rust_cochain_adapter_parity.py"
+          ],
+          "qualname": "_make_4d_regge_spacetime_network",
+          "start": 363,
+          "end": 401,
+          "blob": "ebf18d0a217b81c2bc8648372f7a1d22749c10ee",
+          "line_sha256": "9fe6572e3923ad7bba6af69d5c0c5d5a4a77210199a6ffb38f3ddbba2dd2bb51"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/tests/normal_forms/test_tranche17_regge_bianchi_and_higher_coboundaries.py"
+          ],
+          "qualname": "_make_4d_regge_spacetime_complex",
+          "start": 66,
+          "end": 109,
+          "blob": "4be7e4b94daa10a9bed181da0e0d5d4fa00416ac",
+          "line_sha256": "ea75945da48ce3a9ea0319666c29c064f3398c556cc7e49a8f37ac9a0e3c6c66"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/tests/normal_forms/test_tranche26_unified_retraction_dag_and_regge_synthesis.py"
+          ],
+          "qualname": "_make_regge_complex",
+          "start": 89,
+          "end": 132,
+          "blob": "b3fc9bdd0f823395d2e9683e2872c043fc87e5f6",
+          "line_sha256": "8230a9c60259e44b238433e2b51d7077e0a306e4d4c07d7a56aba34895d26afd"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 20,
+          "removed": 15
+        },
+        {
+          "left": 0,
+          "right": 2,
+          "added": 20,
+          "removed": 15
+        }
+      ],
+      "classification": "Repeated combinatorial test input",
+      "proposed_owner": "PFP for the reference fixture, Anomalon for the native parity consumer",
+      "export_policy": "Share only the pinned combinatorial fixture after checking constructor and ordering.",
+      "source_observation": "All three definitions build the same enumerated simplex fixture. Its constructor and test consumers are edition specific."
+    },
+    {
+      "normalized_syntax_sha256": "d824fd2b52f75e781c2ed717641f2c204a3800e55dd0453d68b5f5173db456aa",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/python_development_office/file_system_python_inventory_repository.py"
+          ],
+          "qualname": "FileSystemPythonInventoryRepository._discover_python",
+          "start": 17,
+          "end": 40,
+          "blob": "d6688543acb61e5c0fc97538998f6b8df3c3f33e",
+          "line_sha256": "a3d04f71150455396401d408652a1a2b80884aa9cc0001a03f854b2a18a9bfca"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/python_development_office/quality_adapters.py"
+          ],
+          "qualname": "FileSystemPythonInventoryRepository.discover_python",
+          "start": 16,
+          "end": 37,
+          "blob": "3e6f4714e5458e92b64530227f76b9df2fa40576",
+          "line_sha256": "5237235aac460aeda5b6a7c334aa29b105c55beddf47c120d2ed304445533d3e"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 4,
+          "removed": 6
+        }
+      ],
+      "classification": "Shared filesystem discovery behavior",
+      "proposed_owner": "PFP for operad tooling, Anomalon for its host caller",
+      "export_policy": "Require explicit root and result contracts before export.",
+      "source_observation": "The body walks admitted paths and orders directory and file enumeration while rejecting symbolic-link Python files. Caller result interfaces are separate."
+    },
+    {
+      "normalized_syntax_sha256": "e6464deb102ab19ade0dc5356f73cda0cb13517201b116d82dcb6f41a7b7e5fb",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/python_development_office/file_system_test_execution_receipt_repository.py"
+          ],
+          "qualname": "FileSystemTestExecutionReceiptRepository._load",
+          "start": 26,
+          "end": 39,
+          "blob": "930ebaa08a7c7af99b9b7101427533d92d415b82",
+          "line_sha256": "baccd386a1b055adbe563f74e47e864f483e9f2c2427f7114a7bf33daa04bcdb"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/python_development_office/test_execution_receipts.py"
+          ],
+          "qualname": "FileSystemTestExecutionReceiptRepository.load",
+          "start": 18,
+          "end": 31,
+          "blob": "bc441493ad334f895700ca01765f60a51b1882ac",
+          "line_sha256": "8f88c7aaadf5e44c67793fbf1f3546d582c9da20b0c2dfbe4b924d34a9e8359c"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared directory read loop with local parser binding",
+      "proposed_owner": "PFP for the receipt contract, Anomalon for host-side custody",
+      "export_policy": "Export only after matching parser, schema and source provenance.",
+      "source_observation": "The body reads sorted JSON receipt files through its local parse function. The call surface and parser binding are distinct."
+    },
+    {
+      "normalized_syntax_sha256": "e991b38769622c83438cfa988c8ae47a76e21d4c978e7b9384b58fb0b27f15e6",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_poly_exp",
+          "start": 127,
+          "end": 136,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "e74eaa9f09569139cb9d3c0a4e1309a796eeaff2e1c33d6032699d52b13eee6b"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_exp",
+          "start": 121,
+          "end": 130,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "15afc3366da204fd9f3461fa089893d239e28a71a52d8564832f8eb8244be821"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_poly_exp",
+          "start": 127,
+          "end": 136,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "e74eaa9f09569139cb9d3c0a4e1309a796eeaff2e1c33d6032699d52b13eee6b"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_exp",
+          "start": 121,
+          "end": 130,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "15afc3366da204fd9f3461fa089893d239e28a71a52d8564832f8eb8244be821"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 3,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 2,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Repeated benchmark support routine",
+      "proposed_owner": "PFP, within each certified challenge package",
+      "export_policy": "Retain pinned grader modules with their case definitions.",
+      "source_observation": "The bodies implement the coefficient recurrence with zero constant term precondition. Surrounding graders retain their own output conditions."
+    },
+    {
+      "normalized_syntax_sha256": "f117fc7c3f5cf2774c91702ad9967a2b4be43532c98cc14750d5ad44db0e2866",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_operads/infrastructure/immune/oeeis_immune_adapter.py"
+          ],
+          "qualname": "OeeisImmuneAdapter._quorum_verdict",
+          "start": 123,
+          "end": 143,
+          "blob": "aa16084406fdd3a5e80edc9ddeb005b03b035b2d",
+          "line_sha256": "206b1c32ae7e7f8171ca2aff86757c3a949e7f3c5654601903c2b488d93bf684"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "operads/infrastructure/immune/oeeis_immune_adapter.py"
+          ],
+          "qualname": "OeeisImmuneAdapter.quorum_verdict",
+          "start": 103,
+          "end": 123,
+          "blob": "4c049d54e87bc43ae90efeb1d64fc38934c70a80",
+          "line_sha256": "a62efc4b57c5bdec92c4d67af7dbc04bcedff8f11049fbffb24c7f97fef5d849"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 1,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Matching inner body under different caller contracts",
+      "proposed_owner": "PFP for EIS protocol semantics, Anomalon for its host adapter",
+      "export_policy": "Compare the port, gate binding and typed refusal translation before creating an export.",
+      "source_observation": "Both bodies deduplicate normalized sensor IDs and invoke the supplied allosteric quorum. Anomalon wraps the private helper in Ok or Err, while PFP's method exposes a verdict or raises."
+    },
+    {
+      "normalized_syntax_sha256": "f82c967bd9011d71f7ffe22a26bac09f8481d1d18f602dda63e7387dda7d4471",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/infrastructure/level_engine/payload/shared.py"
+          ],
+          "qualname": "tmul",
+          "start": 65,
+          "end": 77,
+          "blob": "9fcd14f40b60921fd90ef0ff63472c8b126fc5d8",
+          "line_sha256": "f8d509dd3ca83c0d5c7e4c5c7323ac5215745383e2851bd289a53049202c311c"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/infrastructure/level_engine/payload/size_keeping/spec.py"
+          ],
+          "qualname": "_mul",
+          "start": 76,
+          "end": 87,
+          "blob": "9572cc0df08f662afb7ef8a0a53d7b12bde44480",
+          "line_sha256": "6a378e75e22f861cc8cba391031825fc7f8dea697c20dfcd82fcb9748a76ccf0"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/infrastructure/level_engine/v1/payload/shared.py"
+          ],
+          "qualname": "tmul",
+          "start": 63,
+          "end": 75,
+          "blob": "1d1da507102942a6f6cf8ba0f54d4b6d8ae96b1c",
+          "line_sha256": "f8d509dd3ca83c0d5c7e4c5c7323ac5215745383e2851bd289a53049202c311c"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/infrastructure/level_engine/v1/payload/size_keeping/spec.py"
+          ],
+          "qualname": "_mul",
+          "start": 74,
+          "end": 85,
+          "blob": "756db384c86f57cb0139a704b9b9cbd0b91f146e",
+          "line_sha256": "6a378e75e22f861cc8cba391031825fc7f8dea697c20dfcd82fcb9748a76ccf0"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/infrastructure/tower_evidence/level_engine/v1/payload/shared.py"
+          ],
+          "qualname": "tmul",
+          "start": 63,
+          "end": 75,
+          "blob": "1d1da507102942a6f6cf8ba0f54d4b6d8ae96b1c",
+          "line_sha256": "f8d509dd3ca83c0d5c7e4c5c7323ac5215745383e2851bd289a53049202c311c"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/infrastructure/tower_evidence/level_engine/v1/payload/size_keeping/spec.py"
+          ],
+          "qualname": "_mul",
+          "start": 74,
+          "end": 85,
+          "blob": "756db384c86f57cb0139a704b9b9cbd0b91f146e",
+          "line_sha256": "6a378e75e22f861cc8cba391031825fc7f8dea697c20dfcd82fcb9748a76ccf0"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/infrastructure/tower_research/level_engine/payload/shared.py"
+          ],
+          "qualname": "tmul",
+          "start": 65,
+          "end": 77,
+          "blob": "39b74fc9dc6391c9ddeb61cfaea8a1add5697828",
+          "line_sha256": "f8d509dd3ca83c0d5c7e4c5c7323ac5215745383e2851bd289a53049202c311c"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "pfp/infrastructure/tower_research/level_engine/payload/size_keeping/spec.py"
+          ],
+          "qualname": "_mul",
+          "start": 76,
+          "end": 87,
+          "blob": "b67840332c27536d3d9e3021a87699c54dd5fcbf",
+          "line_sha256": "6a378e75e22f861cc8cba391031825fc7f8dea697c20dfcd82fcb9748a76ccf0"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 5,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 0,
+          "right": 7,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 1,
+          "right": 4,
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 6,
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 5,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 2,
+          "right": 7,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 3,
+          "right": 4,
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 6,
+          "added": 2,
+          "removed": 1
+        }
+      ],
+      "classification": "Shared arithmetic with locally bound carrier and zero",
+      "proposed_owner": "PFP for the tower reference profile, Anomalon for its runtime consumer",
+      "export_policy": "Validate the carrier, arithmetic and replay scope before any source consolidation.",
+      "source_observation": "The definitions accumulate products from a local NOUGHT and assume the supplied square-table carrier. Versioned and research packages remain identifiable separately."
+    },
+    {
+      "normalized_syntax_sha256": "fe4b46ce88273f78aa5db7641ddd4fdeb48dc2222738b548d0fdb46c04093f74",
+      "refs": [
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_is_integer_str",
+          "start": 37,
+          "end": 44,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "86e60f6fb06fd4af1f54c1991bfc8fbb14b2bdcc8555d3ac17c719b95b9ec89a"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_is_integer_str",
+          "start": 38,
+          "end": 45,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "dc6e3ecb690aac973f444d785a43aff7acab1d471ed5fd60377eecf6e7071903"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c037_virasoro_minimal_model_fusion/judge_packet/checkers/combinatorial_fusion_checker.py"
+          ],
+          "qualname": "_c2_is_integer_str",
+          "start": 29,
+          "end": 35,
+          "blob": "eb23de65f03dda1f0be6d39ff8115defd8bae012",
+          "line_sha256": "973d6b3d8fb775575de269486d9d2bc3552c1bbe7958f0903ab50151829183e6"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c037_virasoro_minimal_model_fusion/judge_packet/checkers/verlinde_cyclotomic_checker.py"
+          ],
+          "qualname": "_c1_is_integer_str",
+          "start": 28,
+          "end": 35,
+          "blob": "92c2071f0e05a36723c93bf70cf346601526ccad",
+          "line_sha256": "86e60f6fb06fd4af1f54c1991bfc8fbb14b2bdcc8555d3ac17c719b95b9ec89a"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c038_regge_combinatorial_curvature/judge_packet/checkers/combinatorial_primal_checker.py"
+          ],
+          "qualname": "_c1_is_integer_str",
+          "start": 28,
+          "end": 35,
+          "blob": "a24fa3b17ea5024292b6e08b3ce727212f6e3ae9",
+          "line_sha256": "86e60f6fb06fd4af1f54c1991bfc8fbb14b2bdcc8555d3ac17c719b95b9ec89a"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "paths": [
+            "omega_engine_pfp/tests/demo_004/d_physics_mtheory/c038_regge_combinatorial_curvature/judge_packet/checkers/homology_dual_potential_checker.py"
+          ],
+          "qualname": "_c2_is_integer_str",
+          "start": 29,
+          "end": 36,
+          "blob": "1a32fbb3064c62747c43b9c9b58fdd20281a4be1",
+          "line_sha256": "dc6e3ecb690aac973f444d785a43aff7acab1d471ed5fd60377eecf6e7071903"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/hypergeometric_mirror_checker.py"
+          ],
+          "qualname": "_c1_is_integer_str",
+          "start": 37,
+          "end": 44,
+          "blob": "cf1ae10d5f788a33a70513e270c01343beedc989",
+          "line_sha256": "86e60f6fb06fd4af1f54c1991bfc8fbb14b2bdcc8555d3ac17c719b95b9ec89a"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c036_quintic_gromov_witten_mirror/judge_packet/checkers/picard_fuchs_recurrence_checker.py"
+          ],
+          "qualname": "_c2_is_integer_str",
+          "start": 38,
+          "end": 45,
+          "blob": "95f4bc5dec5ae60cd576a6366ad7b5b0d965be43",
+          "line_sha256": "dc6e3ecb690aac973f444d785a43aff7acab1d471ed5fd60377eecf6e7071903"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c037_virasoro_minimal_model_fusion/judge_packet/checkers/combinatorial_fusion_checker.py"
+          ],
+          "qualname": "_c2_is_integer_str",
+          "start": 29,
+          "end": 35,
+          "blob": "eb23de65f03dda1f0be6d39ff8115defd8bae012",
+          "line_sha256": "973d6b3d8fb775575de269486d9d2bc3552c1bbe7958f0903ab50151829183e6"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c037_virasoro_minimal_model_fusion/judge_packet/checkers/verlinde_cyclotomic_checker.py"
+          ],
+          "qualname": "_c1_is_integer_str",
+          "start": 28,
+          "end": 35,
+          "blob": "92c2071f0e05a36723c93bf70cf346601526ccad",
+          "line_sha256": "86e60f6fb06fd4af1f54c1991bfc8fbb14b2bdcc8555d3ac17c719b95b9ec89a"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c038_regge_combinatorial_curvature/judge_packet/checkers/combinatorial_primal_checker.py"
+          ],
+          "qualname": "_c1_is_integer_str",
+          "start": 28,
+          "end": 35,
+          "blob": "a24fa3b17ea5024292b6e08b3ce727212f6e3ae9",
+          "line_sha256": "86e60f6fb06fd4af1f54c1991bfc8fbb14b2bdcc8555d3ac17c719b95b9ec89a"
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "paths": [
+            "workflows/tasks/certified_challenges/c038_regge_combinatorial_curvature/judge_packet/checkers/homology_dual_potential_checker.py"
+          ],
+          "qualname": "_c2_is_integer_str",
+          "start": 29,
+          "end": 36,
+          "blob": "1a32fbb3064c62747c43b9c9b58fdd20281a4be1",
+          "line_sha256": "dc6e3ecb690aac973f444d785a43aff7acab1d471ed5fd60377eecf6e7071903"
+        }
+      ],
+      "renamed_pairs": [
+        {
+          "left": 0,
+          "right": 7,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 0,
+          "right": 8,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 0,
+          "right": 11,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 6,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 9,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 1,
+          "right": 10,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 6,
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 9,
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "left": 2,
+          "right": 10,
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 7,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 3,
+          "right": 8,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 3,
+          "right": 11,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 4,
+          "right": 7,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 4,
+          "right": 8,
+          "added": 1,
+          "removed": 2
+        },
+        {
+          "left": 4,
+          "right": 11,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 5,
+          "right": 6,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 5,
+          "right": 9,
+          "added": 1,
+          "removed": 1
+        },
+        {
+          "left": 5,
+          "right": 10,
+          "added": 1,
+          "removed": 1
+        }
+      ],
+      "classification": "Repeated lexical helper across multiple challenges",
+      "proposed_owner": "PFP for each certified challenge package",
+      "export_policy": "Preserve the frozen cases and verify each caller's numeric admission before a shared export.",
+      "source_observation": "The same lexical helper appears in three pinned challenge families. Its permissive digit and minus handling is a property of this helper. The caller must establish final numeric admission."
+    }
+  ],
+  "limit": "These are source dispositions for the 30 indexed groups with renamed definitions. Matching syntax does not establish equivalence of callers or the completeness of a semantic duplicate inventory."
+}

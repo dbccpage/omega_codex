@@ -18,7 +18,97 @@ Among the 474 derived nodes, 71 lack a mapped path under the derivation director
 
 **ARCH-REVIEW-2026-11-13** · In progress · AuthorityEffect: None
 
-The source review classifies all 3,360 indexed cross-language candidate blob pairs across 3,721 path pairs, including all 19 candidates with explicit source references in Rust headers. The [decoder checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#semantic-crosswalk-for-report-decoders) checks the cross-repository statements, axiom differences and independent mandate requirement. The [benchmark checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#benchmark-grader-visibility-and-execution-boundaries) traces hidden data in the pinned LGGR and PFP runners and checks a scratch public-field projection against 400 LGGR records. The [overlap checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#semantic-crosswalk-for-three-window-obstructions) checks the LGGR-to-Codex marginal bridge and separates Boolean pair satisfiability from jointly gluing fixed reports. The [Woland WAL replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#recorded-rows-and-domain-coverage) checks the recorded-row decisions and exhibits a collision when a missing state is added. The [source-revision crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-revision-crosswalk-for-information-and-learning) compares adaptive query depth, ballot compression and report-grounded improvement with their pinned sources. The [H1 benchmark checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h1-solve-ceiling-and-historical-headroom) checks the exact-solver ceiling and computes available headroom in the historical controller runs. The [H2 benchmark checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h2-false-accept-headroom-and-certification) measures historical false-accept headroom and the upper bounds for four-unit certification. The [H3 checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h3-lean-statement-and-axiom-admission) checks fixture-level Lean declaration and axiom admission before a sealed benchmark run. The [Lean statement checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lean-statement-candidates-with-renamed-declarations) records 84 renamed candidates and checks the DER-104 and DER-163 correspondences. The [renamed theorem review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#renamed-theorem-adjudication-and-solver-drift) verifies reuse and observer correspondences and distinguishes the two historical solver contracts. The [alias custody checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#alias-custody-and-proof-scope) traces the sealed Genesis copies, primitive descent aliases, and the admission behind succession asymmetry. The [renamed declaration checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#renamed-wrappers-collisions-and-prefix-cost) distinguishes source wrappers from checked report, prefix and cost results. The [renamed Lean candidate dispositions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#disposition-of-the-renamed-lean-candidates) cover all 84 indexed groups and record which comparisons still need a correspondence between models. The [LGGR development preflight](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-development-cohort-preflight) filled the H1 and H2 development quotas and bounds H2 four-unit certification at 94 verdicts and 28 of 48 accepts on those fixtures. The [adapter preflight](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#benchmark-adapter-cost-and-checker-boundaries) records the pinned Woland run allowance and the default checker environment boundary. The [Woland transport replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-offline-transport-replay) exercises synthetic replies through the v3 public executor and records the missing native host for v4. The [RSI and Bell custody audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#rsi-and-bell-package-custody) traces six historical LGGR trees to Institutions and records the independently checked Institutions paper core. The [quorum transcript proof](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#quorum-transcript-and-target-recovery) states the separation condition needed to recover a Boolean target under a deterministic review schedule. The [Codex–TFQ anchor audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#codex-and-tfq-proof-and-check-anchors) binds 60 matched claims to proof and check paths and restores exact historical references for 30 distinct paths. The [earlier-pin audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin) resolves the workflow admission, gate and terminalizer counts against the cited Anomalon revision. The [PFP ablation identification](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-the-offline-ablation-can-measure) records the fixed-signal EIS result and the absence of a measured nonempty PCIV genome in the offline matrix. The [Benchmark assignment freeze](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#freeze-the-benchmark-assignment) distinguishes unordered artifact custody from the paired scoring input. The [H3 statement locks](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-locks-for-h3) bind all 244 pinned miniF2F Test headers and verify one published arithmetic statement in Lean core. The [Markdown claim and custody crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#markdown-claim-and-custody-crosswalk) inventories 2,751 pairs with distinct bytes and records source dispositions for 2,629. The [Operad skill audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-skill-corpus-and-host-projections) compares 301 distinct source blob pairs and confirms the byte-identical Anomalon host copies. The [Operad rename lineage](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-skill-lineage-through-the-pfp-rename) binds 99 additional blob groups to the PFP rewrite commit. [Later Operad edits](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-edits-after-the-pfp-rename) resolves 12 further groups and binds the renamed link targets by blob. The [Operad import tree](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-divergence-from-the-shared-import-tree) resolves the final 136 comparisons, including 66 distinct skill pairs. The [Operad patterns and rules](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-pattern-and-rule-ancestry) checkpoint traces 456 additional path pairs to imported and later-added documents. The [Operad receipt custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-receipt-custody-and-predecessor-manifests) checkpoint traces 69 further pairs and recovers the original revision matching all 13 manifest entries. The [Operad catalog bindings](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-catalog-bindings-and-skill-identity) checkpoint traces 82 further pairs and rechecks 32 local contract fields. The [LGGR cross-paper wording](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-paper-wording-across-distinct-lggr-packages) checkpoint traces 252 pairs to shared documentary language in distinct paper packages. The [PCIV documentation editions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pciv-documentation-and-educational-editions) checkpoint traces 50 PCIV documentation pairs and identifies both stale links to the Rust matching module. The [PFP document and challenge custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-document-imports-and-tower-challenge-identity) checkpoint traces 68 pairs and binds five tower challenge documents by ID. The [PFP education custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-educational-encyclopedia-and-lean-custody) checkpoint resolves 31 pairs and records 22 unresolved Lean file locators. The [Density-lift release custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#density-lift-release-custody-and-lean-censuses) checkpoint compares 65 additional pairs and replays five Lean censuses. The [Institutions paper and WDP custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#institutions-paper-wording-and-wdp-source-custody) checkpoint resolves 57 pairs and binds three archived WDP inputs to their original bytes. The [LGGR paper custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-paper-and-release-custody) compares 19 pinned package pairs and binds 94 members absent from loose release trees to exact ZIP contents. The [Contract Markdown custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#contract-markdown-custody-and-packet-routing) distinguishes source proof lineage from packet-named runtime bindings. The [Rust contract admission](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#rust-contract-crate-admission-comparison) records exact YAML-envelope behavior, namespace refusals, and the additional Anomalon build requirements. The [Challenge package custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#challenge-package-identity-and-checker-custody) records historical ID collisions and exact judge byte custody for three renumbered packages. The [H3 statement-type replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-type-replay) checks all 244 header types under Lean 4.35.0 with reduced imports. The [Minimum re-review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minimum-re-review-at-fixed-input-views) result gives the least additive review cost over complete deterministic views. Broader semantic discovery and the three-arm preflight remain open. The 33-node spine records named Lean and code references, axiom dependencies where checked, and missing edges. The report also records three candidate experiments and a source audit of the earlier architecture review.
+The source review classifies all 3,360 indexed cross-language candidate blob pairs across 3,721 path pairs, including all 19 candidates with explicit source references in Rust headers. The [decoder checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#semantic-crosswalk-for-report-decoders) checks the cross-repository statements, axiom differences and independent mandate requirement. The [benchmark checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#benchmark-grader-visibility-and-execution-boundaries) traces hidden data in the pinned LGGR and PFP runners and checks a scratch public-field projection against 400 LGGR records. The [overlap checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#semantic-crosswalk-for-three-window-obstructions) checks the LGGR-to-Codex marginal bridge and separates Boolean pair satisfiability from jointly gluing fixed reports. The [Woland WAL replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#recorded-rows-and-domain-coverage) checks the recorded-row decisions and exhibits a collision when a missing state is added. The [source-revision crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#source-revision-crosswalk-for-information-and-learning) compares adaptive query depth, ballot compression and report-grounded improvement with their pinned sources. The [H1 benchmark checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h1-solve-ceiling-and-historical-headroom) checks the exact-solver ceiling and computes available headroom in the historical controller runs. The [H2 benchmark checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h2-false-accept-headroom-and-certification) measures historical false-accept headroom and the upper bounds for four-unit certification. The [H3 checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#h3-lean-statement-and-axiom-admission) checks fixture-level Lean declaration and axiom admission before a sealed benchmark run. The [Lean statement checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lean-statement-candidates-with-renamed-declarations) records 84 renamed candidates and checks the DER-104 and DER-163 correspondences. The [renamed theorem review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#renamed-theorem-adjudication-and-solver-drift) verifies reuse and observer correspondences and distinguishes the two historical solver contracts. The [alias custody checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#alias-custody-and-proof-scope) traces the sealed Genesis copies, primitive descent aliases, and the admission behind succession asymmetry. The [renamed declaration checkpoint](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#renamed-wrappers-collisions-and-prefix-cost) distinguishes source wrappers from checked report, prefix and cost results. The [renamed Lean candidate dispositions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#disposition-of-the-renamed-lean-candidates) cover all 84 indexed groups and record which comparisons still need a correspondence between models. The [LGGR development preflight](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-development-cohort-preflight) filled the H1 and H2 development quotas and bounds H2 four-unit certification at 94 verdicts and 28 of 48 accepts on those fixtures. The [adapter preflight](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#benchmark-adapter-cost-and-checker-boundaries) records the pinned Woland run allowance and the default checker environment boundary. The [Woland transport replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-offline-transport-replay) exercises synthetic replies through the v3 public executor and records the missing native host for v4. The [RSI and Bell custody audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#rsi-and-bell-package-custody) traces six historical LGGR trees to Institutions and records the independently checked Institutions paper core. The [quorum transcript proof](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#quorum-transcript-and-target-recovery) states the separation condition needed to recover a Boolean target under a deterministic review schedule. The [Codex–TFQ anchor audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#codex-and-tfq-proof-and-check-anchors) binds 60 matched claims to proof and check paths and restores exact historical references for 30 distinct paths. The [earlier-pin audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin) resolves the workflow admission, gate and terminalizer counts against the cited Anomalon revision. The [PFP ablation identification](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-the-offline-ablation-can-measure) records the fixed-signal EIS result and the absence of a measured nonempty PCIV genome in the offline matrix. The [Benchmark assignment freeze](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#freeze-the-benchmark-assignment) distinguishes unordered artifact custody from the paired scoring input. The [H3 statement locks](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-locks-for-h3) bind all 244 pinned miniF2F Test headers and verify one published arithmetic statement in Lean core. The [Markdown claim and custody crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#markdown-claim-and-custody-crosswalk) inventories 2,751 pairs with distinct bytes and records source dispositions for all 2,751 indexed pairs. The [Operad skill audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-skill-corpus-and-host-projections) compares 301 distinct source blob pairs and confirms the byte-identical Anomalon host copies. The [Operad rename lineage](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-skill-lineage-through-the-pfp-rename) binds 99 additional blob groups to the PFP rewrite commit. [Later Operad edits](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-edits-after-the-pfp-rename) resolves 12 further groups and binds the renamed link targets by blob. The [Operad import tree](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-divergence-from-the-shared-import-tree) resolves the final 136 comparisons, including 66 distinct skill pairs. The [Operad patterns and rules](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-pattern-and-rule-ancestry) checkpoint traces 456 additional path pairs to imported and later-added documents. The [Operad receipt custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-receipt-custody-and-predecessor-manifests) checkpoint traces 69 further pairs and recovers the original revision matching all 13 manifest entries. The [Operad catalog bindings](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-catalog-bindings-and-skill-identity) checkpoint traces 82 further pairs and rechecks 32 local contract fields. The [LGGR cross-paper wording](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-paper-wording-across-distinct-lggr-packages) checkpoint traces 252 pairs to shared documentary language in distinct paper packages. The [PCIV documentation editions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pciv-documentation-and-educational-editions) checkpoint traces 50 PCIV documentation pairs and identifies both stale links to the Rust matching module. The [PFP document and challenge custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-document-imports-and-tower-challenge-identity) checkpoint traces 68 pairs and binds five tower challenge documents by ID. The [PFP education custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-educational-encyclopedia-and-lean-custody) checkpoint resolves 31 pairs and records 22 unresolved Lean file locators. The [Density-lift release custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#density-lift-release-custody-and-lean-censuses) checkpoint compares 65 additional pairs and replays five Lean censuses. The [Institutions paper and WDP custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#institutions-paper-wording-and-wdp-source-custody) checkpoint resolves 57 pairs and binds three archived WDP inputs to their original bytes. The [Host documents and curriculum templates](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operads-and-eis-host-documents-and-curriculum-templates) checkpoint resolves 62 pairs across host documents and curricula. The [Final Markdown dispositions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#final-markdown-source-dispositions) checkpoint resolves the final 60 and verifies exact WDP fixture custody across three repositories. The [LGGR paper custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-paper-and-release-custody) compares 19 pinned package pairs and binds 94 members absent from loose release trees to exact ZIP contents. The [Contract Markdown custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#contract-markdown-custody-and-packet-routing) distinguishes source proof lineage from packet-named runtime bindings. The [Rust contract admission](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#rust-contract-crate-admission-comparison) records exact YAML-envelope behavior, namespace refusals, and the additional Anomalon build requirements. The [Challenge package custody](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#challenge-package-identity-and-checker-custody) records historical ID collisions and exact judge byte custody for three renumbered packages. The [H3 statement-type replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minif2f-statement-type-replay) checks all 244 header types under Lean 4.35.0 with reduced imports. The [Minimum re-review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#minimum-re-review-at-fixed-input-views) result gives the least additive review cost over complete deterministic views. Broader semantic discovery and the three-arm preflight remain open. The 33-node spine records named Lean and code references, axiom dependencies where checked, and missing edges. The report also records three candidate experiments and a source audit of the earlier architecture review.
+
+[The LGGR delivery and grading replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-three-arm-delivery-and-grading-replay) records one finite executable checkpoint under ARCH-REVIEW-2026-11-13. The DAG binds the public development corpus, replay receipt and Rust source by SHA-256. The report links the pinned LGGR reference grader. The replay adds no Lean theorem or axiom dependency.
+
+[The Woland native-intake replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-operation-validation-and-the-v4-intake-gate) adds a finite host-path observation under ARCH-REVIEW-2026-11-13. The gate batch and full host remain open. The observation adds no Lean theorem or axiom dependency.
+
+[The Woland retained gate batch audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-retained-native-gate-batches) records the bound receipt validation and Rust summary replay under ARCH-REVIEW-2026-11-13. The [receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_retained_gate_batches/receipt.json) binds the cited Git blobs, checks and mutations. This observation adds no Lean theorem or axiom dependency.
+
+[The fresh Woland predicate replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#fresh-replay-of-woland-gate-predicates) records a finite executable result under ARCH-REVIEW-2026-11-13. The [receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_predicate_replay/receipt.json) binds both Rust revisions and the original requests. The result adds no Lean theorem or axiom dependency.
+
+[The scholarly metadata audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#scholarly-metadata-and-package-identity) adds a source-custody observation under ARCH-REVIEW-2026-11-13. The receipt links the matched metadata and package drift to the seven pinned trees.
+
+[The bound LGGR allocation verdict](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#a-bound-verdict-for-one-lggr-allocation-task) provides a finite conditional correspondence under ARCH-REVIEW-2026-11-13. Its derivation includes the Lean and Rust scratch listings, and the [receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_refinement/receipt.json) records the theorem axioms, source pins and test counts.
+
+[The authenticated allocation replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#authenticated-process-observations-for-the-allocation-task) records a finite host observation under ARCH-REVIEW-2026-11-13. The [receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_signed_allocation/receipt.json) binds the native verifier, the corpus, the prior Lean/Rust correspondence and the deliberately faulty command control.
+
+[The Woland host-verdict replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-verdicts-for-the-two-allocation-checker-conventions) records the finite verdict correspondence under ARCH-REVIEW-2026-11-13. The [receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_allocation_host_verdict/receipt.json) binds both checker conventions to the earlier proof and observation evidence.
+
+[The pair-equality acquisition crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pair-equality-acquisition-as-priced-observation) links the Genesis actor task to the generic Codex pricing model. It records two exact Lean instances, the four-point Rust census and the pinned Anomalon certificate cases under ARCH-REVIEW-2026-11-13.
+
+[The pointed initiality crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pointed-initiality-and-tfq-claim-aliases) links DER-102, the Genesis source and TFQ-0455. The entry records the exact morphism and Rust check, the Lean toolchain axiom results and the three paper aliases.
+
+[The TFQ Markdown alias review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#section-level-review-of-tfq-markdown-aliases) records the source and target statement, supplementary obligations, and scoped Lean replay for the reviewed authorization declarations. The ownership inventory carries all twelve previously unresolved links.
+
+[The PFP closed-colour export audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-colour-export-into-anomalon-workflow-ingress) records exact generated bytes, workflow-ingress parity, the mutation control, and the remaining host integration boundary.
+
+[The planar export replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#operad-export-through-decoding-and-planar-substitution) binds the generated colour array to pinned Anomalon decoding, substitution and scoped workflow-port checks. The inventory records the wider native catalogue separately from the workflow palette.
+
+[The benchmark mean-margin audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#testing-a-mean-margin-across-independent-strata) links the independent-strata test and exact power calculations to the Woland endpoint plan. The receipt records the assumptions and the frozen-size checks.
+
+The [Anomalon component census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins) compares both pinned trees and records the declared source and test-marker counts. The receipt distinguishes WDP’s 911 standalone test attributes from the 912 lines containing the literal marker.
+
+The [Woland accounting replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting) traces the configured allowance, spending milestone and unresolved charges to eight synthetic ledgers at the source pin. Its receipt binds the imported sources and the exact usage arithmetic.
+
+The [short architecture review](../dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md) gives the seven-repository findings and obligations. The [handoff check](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#review-handoff-check) records the inventory ownership and export dispositions and the bounds of the search.
+
+The [declared-source census and horizon review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#declared-source-links-and-the-horizon-claim) links seven pinned trees, revised source ownership proposals and the exact TFQ-0575 Lean and Rust evidence.
+
+The [spine edge audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts) records the two exact proof applications and a separate check for each remaining connection in the graph.
+
+The [component source census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#component-counts-across-the-seven-pins) gives exact counts by repository role and links fresh scoped PFP, LGGR and Institutions test evidence.
+
+The [prior review claim ledger](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#claim-by-claim-ledger-for-the-attached-review) records each attachment line, scope and evidence. The pilot crosswalk links its reported outcomes to the dated sources and preserves the limits of the available records.
+
+The [cohort decision replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#exact-cohort-decisions-with-partial-evidence) links the three proposed endpoints to exact grade, guard and cap checks on synthetic evidence.
+
+The [PFP outer Rust tree review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-outer-rust-tree-and-active-consumers) links all 42 retained paths to the pinned Git inventory, the Cargo metadata result, and 17 active-source fixture includes. The derivation evidence includes both task-turn fixture versions.
+
+The [PFP migration map audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-migration-map-baseline-and-remaining-targets) traces the eight unresolved references to the original Anomalon baseline and records the exact deletion or registered source pair for each target.
+
+The [Woland–PFP gate rename audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-and-pfp-gate-renames) records 21 source dispositions, exact gate identities and the finite dispatch replay. The host receipt profiles have separate custody.
+
+The [renamed Rust body audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#renamed-rust-body-index) gives source dispositions for all 131 indexed groups and links the exact Rust entry checks for the changed argument order.
+
+The [PCIV, operads and EIS body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#changed-rust-bodies-in-pciv-operads-and-eis) records 65 changed-body comparisons and links the exact EIS request and PCIV repaired-terminal checks.
+
+The [governance contract body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#governance-contract-bodies-and-finding-custody) records 478 changed Rust body comparisons and links the three-variant and seat-identity differential tests.
+
+The [remaining Rust body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#remaining-rust-body-drift-and-lggr-identity-profiles) completes source measurement for the retained 1,349-entry index and records the exact LGGR shape and class identity checks.
+
+The [spine theorem replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#spine-theorem-replay-and-deliverable-check) binds fresh Lean output to the 58 missing transcript entries. The declared admissions and edge statuses retain their original scope.
+
+The [v4 workflow status and checker verdict](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-v4-workflow-status-and-checker-verdict) documents how a native-policy stop and a current original-check result can coexist under fixed bindings. A [paired replay receipt](../dag/derivations/architecture_review/2026-11-13/evidence/woland_v4_check_boundary/post_check_replay.json) records a passing original check followed by a native `HOLD` under `require_pass`, with a blocked workflow and an unchanged checker verdict. The stock daemon and required finish remain open.
+
+The [PFP evaluator replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pfp-delivery-freeze-and-evaluator-inputs) binds 24 fixture assignments to the delivery freeze and records the evaluator inputs and two manifest omissions.
+
+The [Python definition census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#python-definition-matches-and-ownership) links eight reviewed source pairs to the duplicate inventory, with exact definition spans, line differences and proposed ownership.
+
+The [Woland re-review fixture](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-v4-re-review-after-a-dependency-change) records when the pinned full and quorum schedules diverge after changing a dependency, with a disjoint-edit control and the exact Lean criterion for retention.
+
+The [LGGR H2 adaptive policy replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#lggr-h2-adaptive-policy-preflight) records a four-unit development baseline with exact observations, disjoint public projections and independent terminal-support checks.
+
+The [paper-run authorization replay](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#paper-run-authorization-and-the-institutional-mandate) connects the separate native receipt check and the pinned Lean admission model. The [DAG evidence receipt](../dag/derivations/architecture_review/2026-11-13/evidence/paper_run_authorization/receipt.json) records the tested wires, the exact proof references and the open teamwork-to-action edge.
+
+The [renamed Python definition dispositions](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#ownership-of-the-remaining-renamed-python-definitions) trace 22 additional matching groups to pinned contexts and export decisions. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_rename_context/receipt.json) retains the 117 line comparisons and exact source bindings.
+
+The [Tower custody comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#matching-python-definitions-and-tower-custody) binds the six role-specific file maps and the [same-name Python ownership receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_tower_paths/receipt.json) to the seven review pins.
+
+The [paper release custody audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-release-tooling-and-frozen-package-custody) records the exact frozen ZIP and pinned Git tree observations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/paper_release_tool_custody/receipt.json) binds six source families and their per-file drift to the review pins.
+
+The [Tower stage custody audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#tower-level-identity-and-versioned-checker-bytes) connects stage-row identities, adapter copies and exact checker-byte observations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/tower_stage_custody/receipt.json) records the measured level assignments and remaining resolver edge.
+
+The [Tower receiving proof obligations](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#tower-receiving-resolver-and-effective-checker-bytes) connect the literal resolver outcomes, level 002 checker-pin controls, and shared effective source. The [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/tower_receiving_resolver/receipt.json) retains the exact source and preamble hashes.
+
+The [Python export-boundary comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#matching-python-dispatchers-and-export-boundaries) connects the dispatch template to its package-specific route tables. The [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_lazy_export_custody/receipt.json) records the 10,583 decisions and the exact Certified Progress package correspondence.
+
+The [Python package and challenge correspondence audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#python-module-correspondence-and-challenge-package-identity) records exact file drift, role-specific ownership proposals and the [DAG evidence](../dag/derivations/architecture_review/2026-11-13/evidence/python_package_identity/receipt.json).
+
+The [Python module context audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#shared-python-bodies-and-their-module-bindings) links the remaining syntax candidates to source roles and exact declarations. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/python_definition_context/receipt.json) records compiler, package and PCIV import boundaries.
+
+The [packet schema identity review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#packet-schema-identity-and-llm-turn-admission) records 12 namespace pairs and the acceptance differences between the pinned packet schemas, PFP normal form and typed value. The [DAG receipt](../dag/derivations/architecture_review/2026-11-13/evidence/json_schema_identity/receipt.json) binds 138 case-layer outcomes to exact source revisions.
 
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
@@ -9536,9 +9626,170 @@ For supplied field-valued C and D differentiable at a with derivatives c and d, 
 - Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
 
 
+<a id="der-373"></a>
+
+## DER-373 · External journal pins reject shorter histories
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+Given a separately retained head pin, a journal whose record count is strictly shorter fails exact head verification even if the reported head token equals the pinned token.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_373/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-374"></a>
+
+## DER-374 · Single-segment journal recovery separates an unacknowledged tail
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+With a pin at a nonempty position in the current segment, recovery returns a partial result exactly when there is one extra record and its verified predecessor is the pinned head. An absent pin yields unverifiable.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_374/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-375"></a>
+
+## DER-375 · Accepted dispatch reservations preserve three resource limits
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+From a spend vector within its call, token and cost limits, every successful finite run of fresh reservations returns a vector within all three limits.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_375/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-376"></a>
+
+## DER-376 · Pending charges and settlement without overrun
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+A pending reservation continues to consume its reserved amount. Replacing that charge with actual usage at most the reserved amount preserves a previously satisfied limit. An extra reservation that would exceed the pending total is inadmissible.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_376/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-377"></a>
+
+## DER-377 · Learned guard activation requires scoped host evidence
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+After validation of the guard, scope and profile, the projected activation decision is positive exactly when external admission is present, suspension is absent, host health is positive and both observations match the requested subject.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_377/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-378"></a>
+
+## DER-378 · Acknowledged requests replay the stored outcome
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If the first matching key in an acknowledged prefix has outcome a, then appending any suffix preserves the stored-a decision for that key and the replay selects no execution.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_378/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-379"></a>
+
+## DER-379 · Child receipts require every bound parent
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If a child lists a required parent key and digest, and current lookup for that key is missing or differs, then the child's parent binding check fails.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_379/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-380"></a>
+
+## DER-380 · Expired attestations remain expired as time advances
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+The verifier's issue window uses inclusive issuance and exclusive expiry. If the expiry has been reached, the time check refuses at every later supplied time.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_380/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-381"></a>
+
+## DER-381 · False-positive rates require true-negative counts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a fixed positive false-positive count, distinct true-negative counts give unequal false-positive rates by exact cross multiplication. Fixing the reported true-positive and false-positive totals therefore leaves the false-positive rate undetermined without true-negative information.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_381/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
+
+<a id="der-382"></a>
+
+## DER-382 · Pooling preserves a shared false-discovery bound
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+If two count panels meet the same upper bound by exact cross multiplication, the summed panel meets it too. With a positive threshold denominator and nonempty panels, this is a bound on the pooled false-discovery proportion.
+
+- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_382/README.md).
+- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.json).
+
 <a id="der-9127"></a>
 
-## DER-9127 · LGGR F3: strict reversal with an explicit mean-value premise
+## DER-9127 · LGGR F2: interval curves and extension-independent interior derivatives
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 &lt; a &lt; 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.
+
+- [Registration](../dag/derivations/09_information/f2_interval_registration/README.md), [Lean](../dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean), [receipt](../dag/derivations/09_information/f2_interval_registration/lean.json).
+
+<a id="der-383"></a>
+
+## DER-383 · Equal crash evidence blocks exactly-once retry
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
+
+For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+
+- [Derivation and the Anomalon replay](../dag/derivations/06_wdp/effect_ack_crash/README.md).
+- [Lean source](../lean4/WitnessedDifference/EffectAckCrash.lean) and [Lean receipt](../dag/derivations/06_wdp/effect_ack_crash/lean_receipts/effect_ack_crash.json).
+- [Rust check](../code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs) and [Rust receipt](../dag/derivations/06_wdp/effect_ack_crash/rust_verification.json).
+
+### 2026-11-14 — F2 correspondence at the original merge
+
+[The F2 reconciliation record](../dag/derivations/09_information/f2_reconciliation/README.md) binds the DER-9125 and DER-9126 receipts and five passing Rust/Lean tests to e544387c. It pins the alternative calculus and activation branches and dates the outstanding gaps to the replay.
+
+
+<a id="der-9132"></a>
+
+## DER-9132 · LGGR F3: strict reversal with an explicit mean-value premise
 
 **DERIVED** · `DERIVED_CONDITIONALLY` · Outside models and analysis
 
@@ -9546,19 +9797,41 @@ For a supplied decidably ordered field and lo&lt;=star&lt;=hi, derivatives on th
 
 - [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
 
+
+- [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
+
+Current registration: [F3 identifier reconciliation and preserved evidence](../dag/derivations/09_information/f3_main_integration/README.md).
+
+
 <a id="owe-204"></a>
 
 ## OWE-204 · LGGR F3: real-host and mean-value existence obligation
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
 
-Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
+Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9132 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
 
 - [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md).
 
-### 2026-11-14 — DER-9127 published numerical helper port
+### 2026-11-14 — DER-9132 published numerical helper port
 
-[The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9127 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.
+[The F3 numerical supplement](../dag/derivations/09_information/f3_activation_numerics.md) preserves the source curve, clipping, default five-point fixture, 1001-point grid, first-tie/NaN selection and endpoint example. A source-bound capture checks 16,336 original NumPy rows and sixteen optimizer choices. Actual Lean software arithmetic checks 3003 grid rows; the existing twenty Lean theorems and proof receipt remain unchanged. The graph links implementation, tests and evidence. DER-9132 remains conditional and OWE-204 remains open; published papers and LGGR deletion eligibility are unchanged.
+
+### 2026-11-14 — DER-9126 original helper port
+
+[The F2 helper supplement](../dag/derivations/09_information/f2_activation_helper.md) preserves the original two-case scalar binary64 fixture and strict tolerance behavior. The unconditional Rust/Lean software-model check covers 729 declared cases, with three exact rational values from the existing ActivationScore definitions. The DAG links the Rust implementation, checks, custody and execution evidence. The real-valued host gap remains open; no published source or prior receipt is changed, and no LGGR deletion is eligible.
+
+<a id="der-384"></a>
+
+## DER-384 · Finite clock synchronization and its cycle obstruction
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Succession
+
+Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.
+
+- [Derivation](../dag/derivations/06_wdp/clock_comparison/README.md).
+- [Lean source](../lean4/WitnessedDifference/ClockComparison.lean) and [Lean receipt](../dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json).
+- [Rust checks](../code/rust/tests/port/wdp/clock_comparison.rs) and [Rust receipt](../dag/derivations/06_wdp/clock_comparison/rust_verification.json).
 
 <a id="der-9128"></a>
 

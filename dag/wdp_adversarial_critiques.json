@@ -4511,7 +4511,7 @@
     },
     "DER-9126": {
       "soundness": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
-      "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof.",
+      "prose_vs_code": "Source comparisons and exact assumptions are in f2_local_calculus.md. Finite evaluation is separate from the general Lean proof. The original scalar binary64 helper is ported separately; f2_activation_helper.md records operation order, strict tolerance, nonfinite behavior and the exact scope of the 729-case software-model comparison.",
       "boundaries_assumptions": "Supplied decidable linear order and field; no completeness or real specialization. An interior maximum and differentiability are hypotheses, not existence conclusions.",
       "missing_unit": "Finite rational fixtures supplement the general Lean statements; they are not quantified limit evidence.",
       "missing_integration": "Real host compatibility remains open.",
@@ -22485,9 +22485,12 @@
         "lean_theorems_count": 15,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_activation_foc.rs"
         ],
-        "rust_modules": [],
+        "rust_modules": [
+          "code/rust/checks/checks_g09/src/activation_foc.rs"
+        ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
         "outgoing_edge_count": 1
@@ -22502,7 +22505,8 @@
         "Arbitrary maximum existence, uniqueness and empirical curve identification are not established."
       ],
       "missing_mutation_tests": [
-        "The suite covers ten targeted mutations, not every possible weakening."
+        "The suite covers ten targeted mutations, not every possible weakening.",
+        "The helper has eight behavioral counterexamples and fifteen rejected tables; the 729-case execution comparison covers only the declared corpus."
       ]
     },
     "DER-9127": {
