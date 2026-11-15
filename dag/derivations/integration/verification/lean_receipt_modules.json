@@ -4189,6 +4189,13 @@
         "WitnessedDifference.FiniteHermitianization"
       ],
       "receipt": "dag/derivations/09_information/lean_receipts/rational_multiplicity_normalization_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.BoundaryReceipt",
+      "namespace": "WitnessedDifference.BoundaryReceipt.",
+      "allowed_axioms": ["propext"],
+      "imports": ["AdmissionReplay"],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/boundary_receipt_verification.json"
     }
   ]
 }

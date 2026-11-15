@@ -180,8 +180,8 @@
     },
     {
       "path": "lakefile.toml",
-      "bytes": 26681,
-      "sha256": "d7483ea98a55047044b92ab08493b750df537db781d9c0117ee83c7c21659bad"
+      "bytes": 26723,
+      "sha256": "acf7cd81b75dec4ebef5d00d7f69b0569387a42767c549578fa39627ec7d1080"
     },
     {
       "path": "lake-manifest.json",
