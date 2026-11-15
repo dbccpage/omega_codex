@@ -436,6 +436,12 @@ R1 starts with the supplied free single orbit in [OWE-203](atlas_claim_ledger.md
 
 Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits, derivative product rule and necessary interior activation balance, with rational examples and counterexamples. The archived F2 source and previous evidence remain unchanged. Complete real-valued F2 import and LGGR deletion eligibility remain false. See the [slice report](../dag/derivations/09_information/f2_local_calculus.md).
 
+
+## LGGR Volume I F3: conditional single-crossing reversal
+
+The [derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md) proves strict rise, strict fall and a unique maximum under an explicit mean-value premise, reusing current Omega derivative proofs and three archived integer proofs. Twenty checked declarations include constructed rational quadratic witnesses and an endpoint counterexample. Independent Rust and actual Lean compare 606 records with 33 corrupted-table controls and sixteen false proof variants. The paper and source fixtures are preserved.
+
+A source-compatible real host and mean-value existence theorem remain open (OWE-204). The original fractional-power/clipped curve and 1001-point grid optimizer Rust checks also remain pending. The conditional rational proof does not complete real-valued F3; no LGGR deletion is eligible.
 ## 2026-11-14 — F2 interval-domain registration
 
 [DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain

@@ -4517,6 +4517,24 @@
       "missing_integration": "Real host compatibility remains open.",
       "missing_e2e": "No empirical curve identification or performance advantage is established.",
       "missing_mutation": "Ten targeted definition/statement mutants; mutation rejection is elaboration evidence, not a new theorem."
+    },
+    "DER-9127": {
+      "soundness": "For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not port the original floating-point curve/grid optimizer. Full F3 import and LGGR deletion eligibility remain false.",
+      "prose_vs_code": "The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation.",
+      "boundaries_assumptions": "Decidable ordered field, supplied crossing and explicit derivative/mean-value hypotheses. No real host or arbitrary-curve mean-value existence is inferred.",
+      "missing_unit": "The original clipped floating-point curve and optimizer port remain pending.",
+      "missing_integration": "A source-compatible real host and mean-value existence theorem remain open.",
+      "missing_e2e": "No empirical curve identification or primitive sign-condition derivation is claimed.",
+      "missing_mutation": "Sixteen targeted variants are checked for the derived node; they do not cover all possible statement changes."
+    },
+    "OWE-204": {
+      "soundness": "Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.",
+      "prose_vs_code": "The conditional mean-value premise and the separate constructed rational example are explicit in the F3 derivation.",
+      "boundaries_assumptions": "Decidable ordered field, supplied crossing and explicit derivative/mean-value hypotheses. No real host or arbitrary-curve mean-value existence is inferred.",
+      "missing_unit": "The original clipped floating-point curve and optimizer port remain pending.",
+      "missing_integration": "A source-compatible real host and mean-value existence theorem remain open.",
+      "missing_e2e": "No empirical curve identification or primitive sign-condition derivation is claimed.",
+      "missing_mutation": "Sixteen targeted variants are checked for the derived node; they do not cover all possible statement changes."
     }
   },
   "ADV2_WDP_NODES": {
@@ -16267,8 +16285,8 @@
         "python_checks": [],
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 2
       },
       "missing_unit_tests": [
         "Unit tests of the owed statement at its smallest instance.",
@@ -22413,7 +22431,7 @@
         "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "missing_unit_tests": [
         "Run test_f2_calculus with OMEGA_TEST_LEAN_MUTATIONS=1."
@@ -22445,7 +22463,7 @@
         "rust_modules": [],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "missing_unit_tests": [
         "Run test_f2_calculus with OMEGA_TEST_LEAN_MUTATIONS=1."
@@ -22458,6 +22476,67 @@
       ],
       "missing_mutation_tests": [
         "The suite covers ten targeted mutations, not every possible weakening."
+      ]
+    },
+    "DER-9127": {
+      "id": "DER-9127",
+      "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "title": "LGGR F3: strict reversal with an explicit mean-value premise",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 20,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Port the original fractional-power/clipped curve and grid optimizer with their boundary behavior."
+      ],
+      "missing_integration_tests": [
+        "Establish real-host and derivative compatibility."
+      ],
+      "missing_end_to_end_tests": [
+        "Derive the mean-value property for the intended curves; the rational quadratic is an example only."
+      ],
+      "missing_mutation_tests": [
+        "The targeted controls do not exhaust possible hypothesis changes."
+      ]
+    },
+    "OWE-204": {
+      "id": "OWE-204",
+      "code": "LGGR-F3-MEAN-VALUE-HOST",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "LGGR F3: real-host and mean-value existence obligation",
+      "review_provenance": "Implementation author; no independent review asserted.",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "rust_modules": [],
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "missing_unit_tests": [
+        "Port the original fractional-power/clipped curve and grid optimizer with their boundary behavior."
+      ],
+      "missing_integration_tests": [
+        "Establish real-host and derivative compatibility."
+      ],
+      "missing_end_to_end_tests": [
+        "Derive the mean-value property for the intended curves; the rational quadratic is an example only."
+      ],
+      "missing_mutation_tests": [
+        "The targeted controls do not exhaust possible hypothesis changes."
       ]
     }
   }

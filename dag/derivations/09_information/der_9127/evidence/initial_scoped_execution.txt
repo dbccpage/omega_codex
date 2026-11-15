@@ -1,0 +1,11 @@
+    Finished `test` profile [unoptimized] target(s) in 0.11s
+     Running tests\test_single_crossing.rs (code\rust\target\debug\deps\test_single_crossing-187edc6ccffed7fc.exe)
+
+running 4 tests
+test actual_lean_comparison_and_corruptions ... ok
+test custody_and_exact_source_proof_reuse ... ok
+test exact_reversal_and_scope_controls ... ok
+test proof_statements_reject_sixteen_false_variants ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 72.69s
+

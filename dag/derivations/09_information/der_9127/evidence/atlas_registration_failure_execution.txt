@@ -1,0 +1,4 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check`
+FAIL atlas/atlas_claim_ledger.md: entry for DER-9127 differs from the DAG or is out of order
+error: process didn't exit successfully: `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check` (exit code: 1)
