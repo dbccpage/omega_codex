@@ -1,0 +1,132 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 3.92s
+     Running tests\test_lggr_carrier_recovery.rs (code\rust\target\debug\deps\test_lggr_carrier_recovery-41e94cd73a2beb7e.exe)
+
+running 1 test
+theorem LggrCarrierRecovery.recover_I4.{u, v, w, z} : ∀ {A : Type u} {B : Type v} {P : Type w} {Q : Type z} (p : A → P)
+  (q : B → Q) (a : P → Bool) (b : Q → Bool) (g : PaperAE004.Composed A B → Bool) {c c' : PaperAE004.Composed A B},
+  PaperAE004.jointCarrier p q c = PaperAE004.jointCarrier p q c' →
+    PaperAE004.LocallyGreen p q a b c →
+      g c ≠ g c' →
+        ∃ d,
+          (d = c ∨ d = c') ∧
+            PaperAE004.jointCarrier p q d = PaperAE004.jointCarrier p q c ∧ PaperAE004.deltaComposed p q a b g d = -1 :=
+fun {A} {B} {P} {Q} p q a b g {c c'} same green mixed =>
+  Exists.casesOn
+    (WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect p q a b (fun d => g (fromOmega d))
+      same green mixed)
+    fun d h =>
+    And.casesOn h fun member right =>
+      And.casesOn right fun carrier defect =>
+        Exists.intro (fromOmega d)
+          ⟨Or.casesOn member (fun h => Or.inl (congrArg fromOmega h)) fun h => Or.inr (congrArg fromOmega h),
+            ⟨carrier, Eq.mpr (id (congrArg (fun _a => _a = -1) (delta_transport p q a b g (fromOmega d)))) defect⟩⟩
+theorem LggrCarrierRecovery.recover_I5.{u, v, w, z} : ∀ {A : Type u} {B : Type v} {P : Type w} {Q : Type z} (p : A → P)
+  (q : B → Q) (a : P → Bool) (b : Q → Bool) (g : PaperAE004.Composed A B → Bool) {c c' : PaperAE004.Composed A B},
+  PaperAE004.jointCarrier p q c = PaperAE004.jointCarrier p q c' →
+    PaperAE004.LocallyGreen p q a b c →
+      g c ≠ g c' →
+        PaperAE004.b2i (g c) + PaperAE004.b2i (g c') <
+          PaperAE004.localProductComposed p q a b c + PaperAE004.localProductComposed p q a b c' :=
+fun {A} {B} {P} {Q} p q a b g {c c'} same green mixed =>
+  Eq.mpr
+    (id
+      (congrArg
+        (fun _a => PaperAE004.b2i (g c) + PaperAE004.b2i (g c') < _a + PaperAE004.localProductComposed p q a b c')
+        (local_product_transport p q a b c)))
+    (Eq.mpr
+      (id
+        (congrArg
+          (fun _a =>
+            PaperAE004.b2i (g c) + PaperAE004.b2i (g c') <
+              WitnessedDifference.EvaluatorGluingDefect.localC p q a b (toOmega c) + _a)
+          (local_product_transport p q a b c')))
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              _a + PaperAE004.b2i (g c') <
+                WitnessedDifference.EvaluatorGluingDefect.localC p q a b (toOmega c) +
+                  WitnessedDifference.EvaluatorGluingDefect.localC p q a b (toOmega c'))
+            (bool_int_transport (g c))))
+        (Eq.mpr
+          (id
+            (congrArg
+              (fun _a =>
+                WitnessedDifference.EvaluatorGluingDefect.b2i (g c) + _a <
+                  WitnessedDifference.EvaluatorGluingDefect.localC p q a b (toOmega c) +
+                    WitnessedDifference.EvaluatorGluingDefect.localC p q a b (toOmega c'))
+              (bool_int_transport (g c'))))
+          (WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap p q a b (fun d => g (fromOmega d)) same
+            green mixed))))
+'LggrCarrierRecovery.from_to' does not depend on any axioms
+'LggrCarrierRecovery.to_from' does not depend on any axioms
+'LggrCarrierRecovery.bool_int_transport' does not depend on any axioms
+'LggrCarrierRecovery.local_product_transport' does not depend on any axioms
+'LggrCarrierRecovery.delta_transport' does not depend on any axioms
+'LggrCarrierRecovery.recover_I4' does not depend on any axioms
+'LggrCarrierRecovery.recover_I5' does not depend on any axioms
+theorem LggrCarrierRecovery.recover_I1.{u, v} : ∀ {A : Type u} {P : Type v} (p : A → P) (e : P → Bool) (t : A → Bool)
+  {x y : A}, p x = p y → t x ≠ t y → ∃ s, PaperAE004.inducedEvaluator p e s ≠ t s :=
+fun {A} {P} p e t {x y} same different =>
+  Or.casesOn (WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp p t e x y same different)
+    (fun h => Exists.intro x h) fun h => Exists.intro y h
+theorem LggrCarrierRecovery.recover_I2.{u, v} : ∀ {A : Type u} {P : Type v} (p : A → P) (e : P → Bool) {x y : A},
+  p x = p y → PaperAE004.inducedEvaluator p e x = PaperAE004.inducedEvaluator p e y :=
+fun {A} {P} p e {x y} same => congrArg e same
+theorem LggrCarrierRecovery.recover_I3.{u, v, w, z} : ∀ {A : Type u} {B : Type v} {P : Type w} {Q : Type z} (p : A → P)
+  (q : B → Q) (a : P → Bool) (b : Q → Bool),
+  (PaperAE004.jointCarrierPD p q).InvariantCongruent (PaperAE004.localProductComposed p q a b) :=
+fun {A} {B} {P} {Q} p q a b x y same => congrArg (fun pair => PaperAE004.localProduct (a pair.fst) (b pair.snd)) same
+theorem LggrCarrierRecovery.recover_I6.{u, v, w} : ∀ {A : Type u} {P : Type v} {R : Type w} (p : A → P) (f : P → R)
+  {x y : A}, p x = p y → f (p x) = f (p y) :=
+fun {A} {P} {R} p f {x y} same => congrArg f same
+theorem LggrCarrierRecovery.recover_I7a.{u, v, w, z} : ∀ {A : Type u} {B : Type v} {P : Type w} {Q : Type z} (p : A → P)
+  (q : B → Q) (a : P → Bool) (b : Q → Bool) (g : PaperAE004.Composed A B → Bool),
+  (PaperAE004.jointCarrierPD p q).InvariantCongruent g →
+    ∃ f,
+      ∀ (c : PaperAE004.Composed A B),
+        f ((PaperAE004.jointCarrierPD p q).classOf c) = (PaperAE004.localProductComposed p q a b c, g c) :=
+fun {A} {B} {P} {Q} p q a b g invariant =>
+  Exists.intro (diagnosticFactor p q a b g invariant)
+    (OmegaCodex.ZeroEquivalence.unaryFactor_mk (PaperAE004.jointCarrierPD p q).zeroSetoid
+      (fun c => (PaperAE004.localProductComposed p q a b c, g c)) (diagnosticFactor._proof_1 p q a b g invariant))
+theorem LggrCarrierRecovery.recover_I7b.{u, v, w, z} : ∀ {A : Type u} {B : Type v} {P : Type w} {Q : Type z} (p : A → P)
+  (q : B → Q) (g : PaperAE004.Composed A B → Bool) {x y : PaperAE004.Composed A B},
+  PaperAE004.jointCarrier p q x = PaperAE004.jointCarrier p q y →
+    g x ≠ g y → ¬∃ f, ∀ (c : PaperAE004.Composed A B), f ((PaperAE004.jointCarrierPD p q).classOf c) = g c :=
+fun {A} {B} {P} {Q} p q g {x y} same different =>
+  OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness (PaperAE004.jointCarrierPD p q).zeroSetoid g same different
+'LggrCarrierRecovery.recover_I1' does not depend on any axioms
+'LggrCarrierRecovery.recover_I2' does not depend on any axioms
+'LggrCarrierRecovery.recover_I3' does not depend on any axioms
+'LggrCarrierRecovery.recover_I6' does not depend on any axioms
+'LggrCarrierRecovery.recover_I7a' does not depend on any axioms
+'LggrCarrierRecovery.recover_I7b' depends on axioms: [Quot.sound]
+
+test source_carrier_family_recovers_with_actual_lean has been running for over 60 seconds
+ROWS 82176 SHA256 bdcaf7a0331cdad20e768ff4039d1b27b3ac8abe5404c7b43985a155ef3eaaaf ACTIVE 2560 NO_CLASS 960 NO_GREEN 7680 NO_MIXING 3328
+REJECTED wrong_bool_embedding
+REJECTED wrong_defect_sign
+REJECTED missing_same_carrier
+REJECTED missing_green
+REJECTED missing_mixing
+REJECTED wrong_gap_direction
+REJECTED all_traces_wrong
+REJECTED missing_factor_invariance
+REJECTED missing_nonfactor_collision
+PASS: 8 source claims; 13 declaration axiom audits; 82176 exact ordered rows; 9 rejected controls
+test source_carrier_family_recovers_with_actual_lean ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 181.09s
+

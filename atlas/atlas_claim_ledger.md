@@ -9906,3 +9906,7 @@ For a supplied decidably linearly ordered field, a differentiable function has d
 ## LGGR semantic recovery: existing DER-162
 
 [Source-to-canonical recovery](../dag/derivations/09_information/lggr_semantic_recovery/README.md) verifies Volume I B1 and D1 by actual Lean applications of DER-162, using the unchanged published source definitions and an explicit representation bridge. No new derivation node is introduced. The Rust test executes Lean, compares all eight Boolean rows and rejects three false controls. Remaining LGGR claims retain their unresolved correspondence obligations.
+
+## LGGR carrier-family semantic recovery
+
+[Exact source recovery](../dag/derivations/09_information/lggr_carrier_recovery/README.md) checks I1, I2, I3, I4, I5, I6, I7a and I7b as applications of existing DER-153, DER-162, DER-05 and admitted equality congruence. Actual Lean compiles the unchanged archived source and recovered statements; Rust compares 82,176 ordered observations, including constructed quotient factors, and rejects nine false controls. No derivation node is added. The finite pass-gap result does not close the real weighted-mass or empirical obligations.
