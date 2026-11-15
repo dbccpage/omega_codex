@@ -1,0 +1,1548 @@
+{
+  "evidence_tag": "ran",
+  "attachment_sha256": "4350a4ab2c66064830f42008eb0c8c74d98e5174275fe4e5e055562904f807d6",
+  "scope": "Claim-level audit of the attached morning review, including separately scoped plans and historical disclosures.",
+  "claim_count": 137,
+  "substantive_source_line_count": 65,
+  "verdict_counts": {
+    "confirmed": 77,
+    "refuted": 19,
+    "unverifiable": 41
+  },
+  "source_lines_sha256": {
+    "3": "9685f6e5ad5947482d8e525430d32bc21159f02856c8f0d3cd34c45cff8581da",
+    "5": "d4b2d3a301936c228f7f6ef20b0f5b99f9d3bc5a8dc679a9aa6e9224b5478c62",
+    "7": "31fcbcf1c9f598048001fcbeba408ec1fcba23df5447e35e9ec797be797b4f59",
+    "13": "75a754bcdf535003610e3c23d617b40b1c1d38578416d6494fa1e71acb54c81d",
+    "21": "282357210a8e21aaca0388a7ff2ebc98d946c62c33b6cf04c10839d9ef8c69df",
+    "22": "4b5bb690067580bd089b02284498e3b07f3cb24784f3d51010c5b378c96ee08d",
+    "23": "6d288c60d0347d4ef66be06109798444c00f239959fb2803c3664ab69ca13f2c",
+    "24": "7d76277012691461cf03bcc9180adeff98a0421b020bde0c30f7e08959ebe4a5",
+    "25": "7e09ea51c818f7dceee5fb5e1e3daafb3d5f02407c5aa0bdde42bfc4166d78bf",
+    "26": "f96af8db4dda8e5bb9813f6715207c6be8a861bf7e3c13d2477ed64791b58288",
+    "27": "27939dd61aa3c9cdb9be06e1cca3ab9b9ccde4ffc9dde1c198a8edd9cd379f58",
+    "28": "044808f6a6148774cf21d5498a7a8c5bbffc184bd30d40a16c30f71a4f3f5720",
+    "29": "82ef3d7540a0e4d1ad49d31a4e9d38477d2433c83c31dd7d54c96290ecc2a51a",
+    "30": "0ee8387b3900d085d1293bb9dd577d95d7910f5f1f0d07746c5d9bfbfef5b270",
+    "31": "5b09908f6d8282004ecc8cbd0e58729c8b45a7b0a2f0f68f294217827385db27",
+    "32": "93b50b836c346bfa5a3d190dfd9d3e2cfc67eb3863981aa6f8a51018dc150298",
+    "33": "27133fb07f48a0e06b2da1bfeb9515a7c160ca0a15b898d04bb76a20fc2917a7",
+    "34": "700486f3962b5b8c2291cb23cba975e127a0544a8f2684d247c87633094f168f",
+    "38": "d3b3a21ad2affb0a2825e38e0f97df044c9172e5918d859aef375d27166c1a68",
+    "39": "5aafcf86e145022c9dd403abb1c904fd15f5d7a8f08410edc3b3835d45cc164a",
+    "45": "2fb13bd0d7c4dceda83797eb99278d368ce38033c62ff569a83c16749d91a55f",
+    "49": "d423a48b8d15cc94576e4ec51512bb1345c134c2aac7d78691e0abb9ad00381a",
+    "50": "cc662ade8476e783c164c4e558b7d96655d7baa723f27bfe98b1233bf1f2a067",
+    "51": "63eeab28b7e063be008b1cf5e284429ea0361f253d4e26e5fb09edc0d76a8136",
+    "52": "57e0f7bf19e74e585ef636259a59c059b1fa7d554c8e58ff2b3532d2d8807185",
+    "53": "17c92a1d09c117ece28427be4cf9220491dce45898a76214015436299596952d",
+    "54": "2adacb58d905d5ba60e8dcd5ea7579ec13f2d24c04cb16fdab3bfb96fc57e4bc",
+    "55": "89fc867ff8c938b8f58df3495c426d77e541434f0d70ab8ce17a97140708be1b",
+    "56": "c98f510f8c800e0f9eb6547496a6b7635d097d28daad7fb8954f57a14953822c",
+    "58": "f4edc6c8c1872bf042a0fd531e5c6533903692d5d72213873c7f9ad0579b1a3e",
+    "66": "30f025e66a6a478e6655c23dcfd7de76214d49ccff3190ee4a5d0b0ee21a999f",
+    "68": "fad71fe5b7414c71e9aeed1b0bd46fa5bda02c7a476ec69fdd78e5905702cda0",
+    "72": "77380cf5f71a643edd36b3d05f8b75b32439d9617f7f231cde608079406f68ae",
+    "73": "705c791bc02bf3a9d15be7bcfb04dbb9096298315d8886dc9c6e0231477a09c9",
+    "74": "ed0f2e636cf1efe6bf82717a5da36611c4fc21b86cd945f17b4a198489e110d2",
+    "75": "39764414c075160ecb70948c5b9cfd962504e7d183472b7503418826c628ceb2",
+    "76": "d6c82f2caa913912f7a2984815e0a579cb11770874969ddb23cf56fcd5057369",
+    "78": "cd99d07f71d756494890757214471752989e6a883a36f56b16144fdfaa257a38",
+    "82": "e00db7e0cc7bfc17e944823ae6ea0811f51f7ece8c9728a4bfa9165a1adca2d6",
+    "83": "f92d6fbd98c3e10a5efe1c3924e13a786c17a9576a9beee13491e6fb13993305",
+    "84": "9e853e04be5ed42d0f26a38c0d2480becd649b3e1cfebb79a4ed2b46e4c55e3a",
+    "86": "9e812d4804e77bd4bf848c9eaeb67d8abbd18dcff484d43483ce8ac976c21bf1",
+    "88": "530605ba58934a3111df89b7d6b69ef10c3ff7699037e6f76bd559e1b55565a8",
+    "90": "a80f29ff025e54844caf4fb3248ad7a6b9ef5414bbb84aef197d2f3f96ad1d7d",
+    "92": "e7b6fd150b6001bcb0a0e27333f72e9613f049c469cfe32918eeca1bd4e31816",
+    "93": "2666a441d2c1f2310fbcdc184d59a845488a642a77bccd6f32da27e3a143a919",
+    "94": "b033966ba30710ece4ff5ca6e3f030ac89517646ecf2d25553c6e7c85a9a2607",
+    "95": "cdd909e534cd011a21e88cbb5c059bccfdd8b2fa9ae822ed80c3bdb9412ad285",
+    "96": "3b4170bbd76dc4542cad13ca5d6d9c2bf5b092974707e08f2f130a0213f4a388",
+    "97": "6be259ed2c622c4f69647b70b8eb84853ff6b22da6045044b6d9bc523f4ebe09",
+    "98": "b2d4ed67c85d6e37d9ede9c8d559088445d8942905bb8cbbffa54b70dc29ac7d",
+    "99": "45b382b7cd12b67c401460d64d080f630bf2774b7b759746c6c3a1fc99cc983d",
+    "101": "ca1501515a50aa195f34c032692766cc30c5b6220095df2b1360602da15c589f",
+    "105": "ccc7b09f8557ad1a00c0a6c7446e5caf1795eec95a784ac680275880e48d4601",
+    "106": "fb57499b0985f4757dc5ea705a126a157599681410c7c59d3ccb86adb0113f1b",
+    "107": "907ce856640cc0d58b86eca313ba7cacb8e0ef9efa824fc744eb9065ace45583",
+    "108": "577e9b79094c8631a56765f08eb5b4822b96ec15fb730bd14f476fb5c550be31",
+    "112": "d9b46c91df4926191a8f3edefef1b7102ab9704f9bb14545c69523f2426d00b7",
+    "113": "a5e635ac81d4f86255810dd5e5afac3d66e85824f494b392eba4a13f537c7325",
+    "114": "dcc1bbb7ca1ef13dd9df0a5519b4151b0cead08b6c2c0ae8233ceed84415a114",
+    "116": "e0b0a176bb9c30b111ec966a793b491a78ecdc4ff6847ced43ee616543b5dc64",
+    "122": "956cad6ddf5d87eef01f8bff85a23e5a36c0fc1f6ebb412a80084097537cf732",
+    "123": "3a13197c0023a73472750f8b48f89e31547f7d371e65eb604f7a2ece75d8a60e",
+    "124": "c2ce5b8147f20018e000c51284705509515f201a92e346b32a7e0ff56c7d372b",
+    "125": "20a63fd365d82f67c8cc051bf4df97b5fc4bd86d3d40be75206988018a175adc"
+  },
+  "ledger_source_index": {
+    "file": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+    "anchor": "claim-by-claim-ledger-for-the-attached-review"
+  },
+  "claims": [
+    {
+      "id": "L3-1",
+      "line": 3,
+      "claim": "The earlier report declares AuthorityEffect None.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "This is an explicit declaration in the attachment."
+    },
+    {
+      "id": "L3-2",
+      "line": 3,
+      "claim": "The earlier review made no writes, model calls or paid calls.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "Contemporaneous activity is self-reported in the attachment."
+    },
+    {
+      "id": "L5-1",
+      "line": 5,
+      "claim": "The attachment identifies five source revisions.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The audit resolved those Git revisions. The timestamps remain attributed to the attachment."
+    },
+    {
+      "id": "L7-1",
+      "line": 7,
+      "claim": "The earlier evidence tags have the meanings stated in the attachment.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The earlier read tag combines source inspection and executed counts."
+    },
+    {
+      "id": "L13-1",
+      "line": 13,
+      "claim": "The engine has executable Symbol Game and Woland routes.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The host dispatch and teamwork orchestration are present at the morning pin."
+    },
+    {
+      "id": "L13-2",
+      "line": 13,
+      "claim": "The production problem coverage is narrow.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The available fixtures give scoped route evidence. They cannot establish the range of real problems served."
+    },
+    {
+      "id": "L13-3",
+      "line": 13,
+      "claim": "Teamwork has 22 seats.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "The plan declares 22 roles. Seat invocation depends on the selected schedule and executor."
+    },
+    {
+      "id": "L13-4",
+      "line": 13,
+      "claim": "A matching host checker governs the typed terminal check outcome.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "Matching action and current-artifact bindings are required. Refusal and open results remain possible."
+    },
+    {
+      "id": "L13-5",
+      "line": 13,
+      "claim": "The named engine mechanisms include Rust crates with executable tests.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The pinned census and selected replays distinguish source, executable checks and the stock orchestration path."
+    },
+    {
+      "id": "L13-6",
+      "line": 13,
+      "claim": "The stock path bypasses nearly all named systems in every sense.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "The path attaches operad metadata and includes typed checks and EIS observation or capability bindings."
+    },
+    {
+      "id": "L13-7",
+      "line": 13,
+      "claim": "Python coordinates brief, schedule and verdict in the named teamwork path.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "Native predicates and alternate routes retain separate Rust execution."
+    },
+    {
+      "id": "L13-8",
+      "line": 13,
+      "claim": "The Gemma pilot was the only head-to-head comparison.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "The search scope is the local Anomalon evidence and named references."
+    },
+    {
+      "id": "L13-9",
+      "line": 13,
+      "claim": "Both arms actually solved eight of eight in the cited pilot.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "anomalon@1a6fad47e632a8e2017834494664c87c485e5d86:omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md:242",
+      "note": "The dated report states the tie. Primary paired task logs and grades were unavailable."
+    },
+    {
+      "id": "L13-10",
+      "line": 13,
+      "claim": "The pilot’s actual output-token and wall-time ratios were about 14 and 40.",
+      "verdict": "unverifiable",
+      "evidence_tag": "ran",
+      "evidence": "anomalon@1a6fad47e632a8e2017834494664c87c485e5d86:omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md:242",
+      "note": "The reported means imply 83/6 and 42/1. Recomputing actual means requires the paired records."
+    },
+    {
+      "id": "L13-11",
+      "line": 13,
+      "claim": "The public-check-plus-repair ablation changes delivered correctness in the pinned offline fixtures.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-the-pfp-fixtures-identify",
+      "note": "The fixture ablation uses a fixed repair map."
+    },
+    {
+      "id": "L13-12",
+      "line": 13,
+      "claim": "The EIS and PCIV ablations change no delivered number.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-the-pfp-fixtures-identify",
+      "note": "Delivered correctness agrees in the specified comparison. Some token counts differ."
+    },
+    {
+      "id": "L13-13",
+      "line": 13,
+      "claim": "Comparable trials need equal public evidence and budgets and should score false success.",
+      "verdict": "confirmed",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The independent evaluation design adopts these controls. They do not establish improved performance."
+    },
+    {
+      "id": "L21-1",
+      "line": 21,
+      "claim": "Symbol Game exposes the named CLI modes and about 210 actions.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The action registry has 210 declarations and the MCP filter exposes 207."
+    },
+    {
+      "id": "L21-2",
+      "line": 21,
+      "claim": "The stated Rust source sizes are approximately 55.5k and 30.4k.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The stated values match full-path nonblank Rust counts under rounding. Test source is included in those counts."
+    },
+    {
+      "id": "L21-3",
+      "line": 21,
+      "claim": "Offline analyze runs with no key.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The earlier review calls this out. The complete pinned CLI was not executed for this audit."
+    },
+    {
+      "id": "L21-4",
+      "line": 21,
+      "claim": "The dated audit records 1,234 and 474 passing tests.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "This affirms the dated record, with current full results open."
+    },
+    {
+      "id": "L22-1",
+      "line": 22,
+      "claim": "The named Woland implementation and the Python teamwork route exist.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "Rust bout, gates and relay and the separate Python route are present."
+    },
+    {
+      "id": "L22-2",
+      "line": 22,
+      "claim": "The morning pin embeds 22 primary gate YAML files.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "Three empirical fixtures are embedded in addition."
+    },
+    {
+      "id": "L22-3",
+      "line": 22,
+      "claim": "The morning pin matches roughly 49.8k Rust lines, 204 attributes and 78k Python lines.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The Rust attributes and Python count reproduce on the documented filters."
+    },
+    {
+      "id": "L22-4",
+      "line": 22,
+      "claim": "The earlier Rust teamwork directory contains exactly two files.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The two implementation modules have a module index. The later pin adds typed findings."
+    },
+    {
+      "id": "L23-1",
+      "line": 23,
+      "claim": "PFP uses typed packets and is present in both named repositories.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The copies share packet roles with separately owned namespaces and replay contracts."
+    },
+    {
+      "id": "L23-2",
+      "line": 23,
+      "claim": "Every model call and WF1–WF51 has equivalent typed coverage.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The recorded relay scope is WF1–WF5. A full caller and workflow coverage test is absent."
+    },
+    {
+      "id": "L23-3",
+      "line": 23,
+      "claim": "The migration is incomplete with 9 implemented and 7 remaining items.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The manifest reports the split."
+    },
+    {
+      "id": "L23-4",
+      "line": 23,
+      "claim": "Five typed workflows reached the live relay.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The dated record gives three acceptances and two refusals."
+    },
+    {
+      "id": "L23-5",
+      "line": 23,
+      "claim": "Approximately 164k Python PFP and 8.7k Rust workbench lines.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The approximate values match the documented pinned source filters."
+    },
+    {
+      "id": "L24-1",
+      "line": 24,
+      "claim": "Operads provide a catalogue, composition and attached brief metadata.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The registered three entries describe transport failures."
+    },
+    {
+      "id": "L24-2",
+      "line": 24,
+      "claim": "Operads are inert on every run path.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The default registry attaches the transport family, and opt-in operation-bound ingress exists."
+    },
+    {
+      "id": "L24-3",
+      "line": 24,
+      "claim": "The pinned Koszul predicate is name or suffix based.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The compared code does not provide a mathematical Koszul decision procedure."
+    },
+    {
+      "id": "L24-4",
+      "line": 24,
+      "claim": "All three quoted operad LOC figures reproduce under the declared filters.",
+      "verdict": "unverifiable",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The two Rust sizes round to the claims. The earlier 88.7k Python estimate depends on an unspecified filter."
+    },
+    {
+      "id": "L25-1",
+      "line": 25,
+      "claim": "PCIV implements the cited prompt-evolution mechanisms and has the stated journal anchor.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The anchor commits a journal binding. It supplies no performance outcome."
+    },
+    {
+      "id": "L25-2",
+      "line": 25,
+      "claim": "Stock teamwork does not invoke PCIV evolution in the inspected path.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "Scope is the inspected teamwork route at the pin."
+    },
+    {
+      "id": "L25-3",
+      "line": 25,
+      "claim": "PCIV source sizes and 140 Rust markers match the earlier estimate.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The named scales reproduce under the declared filter."
+    },
+    {
+      "id": "L26-1",
+      "line": 26,
+      "claim": "EIS code provides the named evidence and capability services.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "Woland host paths consume scoped authenticated observations and capability bindings."
+    },
+    {
+      "id": "L26-2",
+      "line": 26,
+      "claim": "The stock teamwork path does not call the two-signal danger policy.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "The finding concerns the specific path and does not remove the separate native anti-skill adapter."
+    },
+    {
+      "id": "L26-3",
+      "line": 26,
+      "claim": "EIS source scales are approximately 8.0k Rust and 8.2k Python.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The reported rounding matches the audited filters."
+    },
+    {
+      "id": "L27-1",
+      "line": 27,
+      "claim": "Councils are entirely Python and have no Rust implementation.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The Rust host exposes the audited voting and pivotality routes. Jurisdiction and receipt binding stay in Python."
+    },
+    {
+      "id": "L27-2",
+      "line": 27,
+      "claim": "Governance estimates of 56k live and 130k generated lines reproduce.",
+      "verdict": "unverifiable",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The tracked path scope gives different counts. The earlier file lists are unavailable."
+    },
+    {
+      "id": "L27-3",
+      "line": 27,
+      "claim": "The Rust policy crate provides its stated governance rule surface.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The measured crate is distinct from Python orchestration."
+    },
+    {
+      "id": "L27-4",
+      "line": 27,
+      "claim": "Councils are off every request path and are slated for removal if useless.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "Rust dispatcher registration and stock Woland invocation are different claims. The removal framing is reported."
+    },
+    {
+      "id": "L28-1",
+      "line": 28,
+      "claim": "Cognitive operations have the named Python source and approximate size.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The declared production path filter counts about 4.2k lines."
+    },
+    {
+      "id": "L28-2",
+      "line": 28,
+      "claim": "The named cognitive-operations Python subtree is separate from Rust host defense actions.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The subtree has Python source. Other host crates contain registered Rust actions."
+    },
+    {
+      "id": "L29-1",
+      "line": 29,
+      "claim": "LGGR implements V soundness and the guard uses float thresholds.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "This covers the named implementation and reference threshold."
+    },
+    {
+      "id": "L29-2",
+      "line": 29,
+      "claim": "The LGGR crate is about 10.4k lines and named omega_epk.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The named component pin reproduces the rounded LOC."
+    },
+    {
+      "id": "L29-3",
+      "line": 29,
+      "claim": "The repository was idle after November 5.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "A last recorded commit does not establish contributor activity."
+    },
+    {
+      "id": "L29-4",
+      "line": 29,
+      "claim": "All 3,600 verdicts demonstrate agent equivalence to a fixed rule.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The named 3.50% comparison is scoped. The report has different controller comparisons and repeated draws."
+    },
+    {
+      "id": "L30-1",
+      "line": 30,
+      "claim": "WDP is the largest named crate, implements CODA and exposes the DDC alphabet.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The path-scoped count and DDC binding support the claim at the pin."
+    },
+    {
+      "id": "L30-2",
+      "line": 30,
+      "claim": "The crate declares 912 tests.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "The pinned file search yields 911 standalone attributes and one literal in source-generation code."
+    },
+    {
+      "id": "L30-3",
+      "line": 30,
+      "claim": "The November 11 audit reports a CODA-4 fixture failure.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The cited audit establishes the historical record. Current failure state is unverified."
+    },
+    {
+      "id": "L31-1",
+      "line": 31,
+      "claim": "The exact kernel, certifier and replay crates exist at the stated sizes.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#anomalon-component-counts-at-both-pins",
+      "note": "Pinned counts match their rounded LOC."
+    },
+    {
+      "id": "L32-1",
+      "line": 32,
+      "claim": "The terminalizer has 261 lines and eight unit-test attributes.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The isolated run passed all eight unit and two separate integration tests."
+    },
+    {
+      "id": "L32-2",
+      "line": 32,
+      "claim": "The whole estate’s operational pricing capability is a scaffold.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "Exact adaptive pricing and both native and rated provider paths exist within narrower scopes."
+    },
+    {
+      "id": "L32-3",
+      "line": 32,
+      "claim": "The engine never prices run costs.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "The stock rater records uncached standard usage estimates. A billed total requires separate evidence."
+    },
+    {
+      "id": "L33-1",
+      "line": 33,
+      "claim": "Codex has around 1,500 Lean files and a core-only active target.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The counts distinguish active and archived paths."
+    },
+    {
+      "id": "L33-2",
+      "line": 33,
+      "claim": "Anomalon never builds a Codex source and has only 13 mentions in tests or bindings.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The pinned evidence gate executes Lean source. The fixed-string scan finds 60 files under its declared filter."
+    },
+    {
+      "id": "L33-3",
+      "line": 33,
+      "claim": "The Codex Atlas preserves LGGR and WDP sources.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-a-pinned-inventory-and-dual-homes",
+      "note": "The archived artifacts and their traced copies are recorded."
+    },
+    {
+      "id": "L33-4",
+      "line": 33,
+      "claim": "The earlier Codex main contains the named DER-343 and DER-344 development.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "omega_codex@580fe8588dc1fadb775b9b5ad1c1b2f0d58951a7:dag/derivation_dag.json:37004",
+      "note": "The two DAG entries are present at the earlier review’s source revision."
+    },
+    {
+      "id": "L34-1",
+      "line": 34,
+      "claim": "Genesis has a sealed seed-derivation boundary.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The sealed paths and later research scopes are explicitly distinguished."
+    },
+    {
+      "id": "L34-2",
+      "line": 34,
+      "claim": "Genesis remained untouched since the reported date in every sense.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The source revision and agreement establish custody at the pin."
+    },
+    {
+      "id": "L38-1",
+      "line": 38,
+      "claim": "PFP has 2,494 tracked Rust files under the earlier root and divergent core and omega crate pairs.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-a-pinned-inventory-and-dual-homes",
+      "note": "The measurement and representative crate diffs are pinned."
+    },
+    {
+      "id": "L38-2",
+      "line": 38,
+      "claim": "The named five-crate sample has at most one identical file per matched crate under the declared rules.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "The inventory records raw and namespace-only counts separately. The reviewed sample gives 0 or 1 in each, while wider WDP and linear algebra comparisons exhibit more."
+    },
+    {
+      "id": "L38-3",
+      "line": 38,
+      "claim": "The four named EIS modules are absent from the PFP-side matched crate.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The reported asymmetry is scoped to those paired crates."
+    },
+    {
+      "id": "L38-4",
+      "line": 38,
+      "claim": "No synchronization gate exists anywhere.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-a-pinned-inventory-and-dual-homes",
+      "note": "A local PFP canon guard exists. Cross-estate behavior needs a declared gate and consumer map."
+    },
+    {
+      "id": "L39-1",
+      "line": 39,
+      "claim": "The stock v4 route does not call the named optional policies.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "The scope concerns the named resolve, classify, danger, repair and gluing policies in the report."
+    },
+    {
+      "id": "L39-2",
+      "line": 39,
+      "claim": "Teamwork attaches only the registry and has no other institutional bindings.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "The route retains typed checks, EIS bindings and reuse-related data as applicable."
+    },
+    {
+      "id": "L45-1",
+      "line": 45,
+      "claim": "Each proposed obligation will take one PR and no model spending.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-f-obligation-sources-and-acceptance-checks",
+      "note": "This is a planning estimate."
+    },
+    {
+      "id": "L49-1",
+      "line": 49,
+      "claim": "No committed head-to-head Woland runner or original pilot checker survives.",
+      "verdict": "unverifiable",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "Scoped Git history has no named path. The cited original report location is external."
+    },
+    {
+      "id": "L49-2",
+      "line": 49,
+      "claim": "The PFP benchmark has a six-arm manifest, sealed graders and sandbox or digest admission controls.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:benchmarks/industry_replacement/README.md:63",
+      "note": "The six registered arms omit a Woland arm."
+    },
+    {
+      "id": "L49-3",
+      "line": 49,
+      "claim": "The PFP benchmark has spent zero and never ran live.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The zero-spend note concerns preparation. The live runner has conditions in source, and no complete billing record was provided."
+    },
+    {
+      "id": "L49-4",
+      "line": 49,
+      "claim": "Port the checker fixes and add Woland and a matched-budget arm.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-f-obligation-sources-and-acceptance-checks",
+      "note": "A proposed integration and acceptance test with the hidden grader still isolated."
+    },
+    {
+      "id": "L50-1",
+      "line": 50,
+      "claim": "Default re-review is unscoped on the inspected route.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "The stock host binding lacks the selective dependency planner."
+    },
+    {
+      "id": "L50-2",
+      "line": 50,
+      "claim": "The comment-only repair has the stated 14-seat, five-minute, 16-action cost.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "anomalon@1a6fad47e632a8e2017834494664c87c485e5d86:omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md:242",
+      "note": "The dated note reports a different approximate example and the primary action and time rows are absent."
+    },
+    {
+      "id": "L50-3",
+      "line": 50,
+      "claim": "Scope touch counts alone are sufficient for safe selective re-review.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#scoped-re-review-and-transitive-evidence-change",
+      "note": "The checked counterexamples require retained evidence and transitive dependencies."
+    },
+    {
+      "id": "L50-4",
+      "line": 50,
+      "claim": "Without selective review Woland loses every cost comparison.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "Actual costs for the matched cohorts are unavailable."
+    },
+    {
+      "id": "L51-1",
+      "line": 51,
+      "claim": "The pinned registry has no task-domain family for the proposed work.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The inspected family is for three transport cases."
+    },
+    {
+      "id": "L51-2",
+      "line": 51,
+      "claim": "New pilot-derived domain families will change run performance.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-f-obligation-sources-and-acceptance-checks",
+      "note": "This is a proposed same-budget ablation."
+    },
+    {
+      "id": "L52-1",
+      "line": 52,
+      "claim": "Python implements the scoped teamwork verdict and the Rust port is proposed.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-c-woland-mechanisms",
+      "note": "Host predicates and orchestrated verdict are distinct."
+    },
+    {
+      "id": "L52-2",
+      "line": 52,
+      "claim": "Both implementations will agree on all eight pilot replays and refusal fixtures.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "Original paired observations and the proposed parity result are not available."
+    },
+    {
+      "id": "L53-1",
+      "line": 53,
+      "claim": "The terminalizer has 261 lines.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#checks-at-the-earlier-anomalon-pin",
+      "note": "The exact scope is the two crate source files."
+    },
+    {
+      "id": "L53-2",
+      "line": 53,
+      "claim": "A typed RunCost will reconcile every run to usage totals.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "The proposal needs a shared meter and linked charge evidence."
+    },
+    {
+      "id": "L54-1",
+      "line": 54,
+      "claim": "PFP and Anomalon Rust copies have drifted.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-a-pinned-inventory-and-dual-homes",
+      "note": "The comparison measures distinct namespaces and actual source drift."
+    },
+    {
+      "id": "L54-2",
+      "line": 54,
+      "claim": "One-way export will stop double maintenance.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-f-obligation-sources-and-acceptance-checks",
+      "note": "The proposed acceptance gate requires versioning and consumer parity."
+    },
+    {
+      "id": "L55-1",
+      "line": 55,
+      "claim": "The November 11 audit reports 22 Rust and 206 Python failures.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "This is a historical run with stated compilation and collection limits."
+    },
+    {
+      "id": "L55-2",
+      "line": 55,
+      "claim": "Current full default-workspace health is still unknown.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The morning report already marks it unknown. Its reported three repaired reds do not supply a complete fresh run."
+    },
+    {
+      "id": "L55-3",
+      "line": 55,
+      "claim": "The cited merge fixed three specific main failures.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The merge is in history. The attested full set of fixed failures was not separately replayed."
+    },
+    {
+      "id": "L56-1",
+      "line": 56,
+      "claim": "Council and cognitive actions never enter any host request path.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "Registered Rust actions exist. Stock Woland wiring is a narrower question."
+    },
+    {
+      "id": "L56-2",
+      "line": 56,
+      "claim": "Keep unrelated components out of the experimental arms.",
+      "verdict": "confirmed",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is a design control for mechanism attribution."
+    },
+    {
+      "id": "L58-1",
+      "line": 58,
+      "claim": "The proposed ordering and hygiene work will strengthen every benchmark outcome.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-f-obligation-sources-and-acceptance-checks",
+      "note": "The listed sequence is a planning judgement."
+    },
+    {
+      "id": "L66-1",
+      "line": 66,
+      "claim": "The architecture benefit is measurable with paired solves and false-success outcomes.",
+      "verdict": "confirmed",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The proposed metrics name distinct observable outcomes under a frozen comparison."
+    },
+    {
+      "id": "L66-2",
+      "line": 66,
+      "claim": "Claude Code is the best possible vendor harness and false success is most likely to improve.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The study identifies the named comparator and a hypothesis, with no ranking result."
+    },
+    {
+      "id": "L68-1",
+      "line": 68,
+      "claim": "All arms already share the same task, image, time cap and public inputs.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "These are proposed protocol constraints that need an adapter preflight."
+    },
+    {
+      "id": "L72-1",
+      "line": 72,
+      "claim": "A is a one-session baseline with equal public checker access.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is the defined arm, with implementation and outcomes still proposed."
+    },
+    {
+      "id": "L73-1",
+      "line": 73,
+      "claim": "B is Woland with the same pinned model and named host identity.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This describes the proposed arm rather than a completed run."
+    },
+    {
+      "id": "L74-1",
+      "line": 74,
+      "claim": "A public-checker retry arm at B’s median spend isolates architecture.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "A common ex ante cap and shared meter are needed. A retrospective median and token mixes alone do not enforce them."
+    },
+    {
+      "id": "L75-1",
+      "line": 75,
+      "claim": "Fable in Claude Code is the best model baseline.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "It is a different-model comparison. No matched performance establishes the ranking."
+    },
+    {
+      "id": "L76-1",
+      "line": 76,
+      "claim": "A Fable Woland arm should follow if B succeeds.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is a conditional future experiment."
+    },
+    {
+      "id": "L78-1",
+      "line": 78,
+      "claim": "All proposed domain graders already exist and are hidden from every arm.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The existing LGGR truth is public by ID. The final isolated replacement cohorts are proposed."
+    },
+    {
+      "id": "L82-1",
+      "line": 82,
+      "claim": "D1 contains four named task families with independent exact fixture checks.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:benchmarks/industry_replacement/README.md:63",
+      "note": "The package’s exact grading must stay outside the arm environment."
+    },
+    {
+      "id": "L82-2",
+      "line": 82,
+      "claim": "Four D1 task families times five planned seeds gives twenty runs per arm.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The arithmetic gives twenty runs and four distinct tasks. The source explicitly acknowledges the distinct-task limit."
+    },
+    {
+      "id": "L82-3",
+      "line": 82,
+      "claim": "All named detailed D1 fixture counts and hidden visibility hold for every proposed new arm.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:benchmarks/industry_replacement/README.md:63",
+      "note": "The recorded packages and offline controls do not supply a preflight for the new Woland and vendor adapters."
+    },
+    {
+      "id": "L83-1",
+      "line": 83,
+      "claim": "Both source repositories are private.",
+      "verdict": "refuted",
+      "evidence_tag": "read",
+      "evidence": "https://github.com/dbccpage/19L57G1",
+      "note": "The Genesis repository is public."
+    },
+    {
+      "id": "L83-2",
+      "line": 83,
+      "claim": "Public-model memorization cannot occur for D2.",
+      "verdict": "refuted",
+      "evidence_tag": "inferred",
+      "evidence": "https://github.com/dbccpage/19L57G1",
+      "note": "Repository visibility cannot establish model exposure. The stated privacy premise also fails."
+    },
+    {
+      "id": "L83-3",
+      "line": 83,
+      "claim": "A 20-theorem D2 corpus and exact axiom-limited grader are already staged.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The claim describes proposed stripping and trusted checking. The miniF2F alternative has its own pin."
+    },
+    {
+      "id": "L83-4",
+      "line": 83,
+      "claim": "Models are weaker on core-only Lean and Woland will benefit.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The direction is an untested task-specific prediction."
+    },
+    {
+      "id": "L84-1",
+      "line": 84,
+      "claim": "There is an assembled 10–15-case mined Anomalon D3 suite.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The prior text describes mining as future work. The LGGR development corpus is a different source."
+    },
+    {
+      "id": "L86-1",
+      "line": 86,
+      "claim": "The Gemma result and contest access justify the earlier exclusion.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "anomalon@1a6fad47e632a8e2017834494664c87c485e5d86:omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md:242",
+      "note": "The dated report corroborates the reported ceiling. The external pilot artifacts and contest inputs were not inspected."
+    },
+    {
+      "id": "L86-2",
+      "line": 86,
+      "claim": "VQCC is described in a separate optimizer-oriented run report.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "anomalon@1a6fad47e632a8e2017834494664c87c485e5d86:omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md:242",
+      "note": "The pinned report cites the separate thread and findings. The exclusion is a design judgement."
+    },
+    {
+      "id": "L88-1",
+      "line": 88,
+      "claim": "D2 has the best contamination story and D1 is ready except for gap 1.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "Public exposure and both arm environments need independent evidence."
+    },
+    {
+      "id": "L90-1",
+      "line": 90,
+      "claim": "The actual benchmark pass rule was already frozen by a hash.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The attached text proposes a pre-call freeze. No admitted execution preregistration is claimed."
+    },
+    {
+      "id": "L92-1",
+      "line": 92,
+      "claim": "Solve rate uses the hidden verdict and counts abstention as failure.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is the specified outcome rule. Infrastructure errors need an explicit unresolved category."
+    },
+    {
+      "id": "L93-1",
+      "line": 93,
+      "claim": "False success means a success claim with a failing hidden grade.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The independent endpoint keeps this outcome distinct from solve rate."
+    },
+    {
+      "id": "L94-1",
+      "line": 94,
+      "claim": "Support requires the proposed condition against both comparators.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is the paired two-comparator rule, with scope and statistical assumptions in T4."
+    },
+    {
+      "id": "L95-1",
+      "line": 95,
+      "claim": "A one-sided paired sign tail can test direction under its conditional null.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The exact computation conditions on discordant pairs and the stated sampling law."
+    },
+    {
+      "id": "L96-1",
+      "line": 96,
+      "claim": "The proposed secondary comparison tests fewer false successes at equal realized solve rate.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#testing-a-mean-margin-across-independent-strata",
+      "note": "The protocol calls for a directional test. Equal observed rates and directional significance leave population margins unresolved."
+    },
+    {
+      "id": "L97-1",
+      "line": 97,
+      "claim": "The 5/5, 6/7 and 7/8 tail examples meet or miss 0.05 as stated.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "The exact tails are 1/32, 1/16 and 9/256."
+    },
+    {
+      "id": "L98-1",
+      "line": 98,
+      "claim": "Secondary cost, time and tool metrics should not pick the winning arm after the fact.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is a declared comparison rule."
+    },
+    {
+      "id": "L99-1",
+      "line": 99,
+      "claim": "Freeze the cohort and methods before paid calls and log deviations.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is a proposed procedural contract."
+    },
+    {
+      "id": "L101-1",
+      "line": 101,
+      "claim": "The attachment’s dated tariff table doubles Fable input and output only.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "The quoted cache-read tariff is unchanged. The source is the dated tariff in the report."
+    },
+    {
+      "id": "L105-1",
+      "line": 105,
+      "claim": "The stated A input profile is consistent with a rough $0.60 planning cost.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "Its input, output and bounded cache reads imply $0.52 to under $0.72 at the stated tariff."
+    },
+    {
+      "id": "L106-1",
+      "line": 106,
+      "claim": "The stated B usage costs at most $7 before other line items.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "The exact profile arithmetic gives $7.26."
+    },
+    {
+      "id": "L107-1",
+      "line": 107,
+      "claim": "A budget-matched C actually costs about $6 per task.",
+      "verdict": "unverifiable",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting",
+      "note": "The cap and token-class mix need separate observations."
+    },
+    {
+      "id": "L108-1",
+      "line": 108,
+      "claim": "The exact Fable bill is twice A and about $1.20 per task.",
+      "verdict": "unverifiable",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "An unchanged cache tariff and unknown Fable usage preclude that invoice inference."
+    },
+    {
+      "id": "L112-1",
+      "line": 112,
+      "claim": "The preparatory stage will incur zero model spend.",
+      "verdict": "unverifiable",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-f-obligation-sources-and-acceptance-checks",
+      "note": "This is an implementation plan. The independent offline checks had no provider calls."
+    },
+    {
+      "id": "L113-1",
+      "line": 113,
+      "claim": "The nominal $25 probe estimate fits the stated A profile for forty runs.",
+      "verdict": "confirmed",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "The model-input planning interval is $20.80 to under $28.80."
+    },
+    {
+      "id": "L113-2",
+      "line": 113,
+      "claim": "The staged plan drops a domain if A reaches a perfect score in the ceiling probe.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "This is a proposed selection rule. Disjoint development tasks allow a separate locked evaluation."
+    },
+    {
+      "id": "L114-1",
+      "line": 114,
+      "claim": "The stated B usage and the other quoted planning points reproduce the stage-two cost estimates.",
+      "verdict": "refuted",
+      "evidence_tag": "ran",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "At those conditional inputs the full four-arm plan is $301.20, and A, B and D already total $181.20. The underlying usage values are approximate."
+    },
+    {
+      "id": "L114-2",
+      "line": 114,
+      "claim": "Running C only where A and B disagree still measures the full-cohort C contrast.",
+      "verdict": "refuted",
+      "evidence_tag": "inferred",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-d-falsifiable-endpoints",
+      "note": "Selection on A and B outcomes excludes eligible task pairs."
+    },
+    {
+      "id": "L116-1",
+      "line": 116,
+      "claim": "The pilot used a subscription and the weekly reset was the stated November date and hour.",
+      "verdict": "unverifiable",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "The exact subscription and billing history were unavailable."
+    },
+    {
+      "id": "L116-2",
+      "line": 116,
+      "claim": "Paid or limit-consuming runs require the author’s go under the prior plan.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "This records the declared workflow, with no claim of separate approval."
+    },
+    {
+      "id": "L122-1",
+      "line": 122,
+      "claim": "The prior reviewer says cargo and pytest were not rerun.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "Confirmed as a disclosure. The prior reviewer’s independent activity is unverifiable."
+    },
+    {
+      "id": "L123-1",
+      "line": 123,
+      "claim": "The prior reviewer describes limited council and Python reading.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "Confirmed as a declared scope."
+    },
+    {
+      "id": "L124-1",
+      "line": 124,
+      "claim": "The prior reviewer declares standalone CODA unavailable.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#appendix-e-audit-of-the-earlier-review",
+      "note": "The repository is outside the seven pinned sources."
+    },
+    {
+      "id": "L125-1",
+      "line": 125,
+      "claim": "The prior cost figures are planning arithmetic and not measurements.",
+      "verdict": "confirmed",
+      "evidence_tag": "read",
+      "evidence": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pilot-source-custody-and-conditional-costs",
+      "note": "The attachment labels them estimates. The replay preserves that distinction."
+    }
+  ],
+  "pilot_search": {
+    "pins": [
+      "1a6fad47e632a8e2017834494664c87c485e5d86",
+      "063b897e8bd41368c808b0ea7af3033c87079144"
+    ],
+    "git_version": "git version 2.54.0.windows.1",
+    "shallow": false,
+    "local_head_remote_tag_ref_count": 22,
+    "history": {
+      "pathspecs": [
+        ":(glob)**/omega_vs_plain_pilot_2026-11-12/**",
+        ":(glob)**/pub_check.py",
+        ":(glob)**/*rich_3105*"
+      ],
+      "matching_commits": 0,
+      "exit_code": 0
+    },
+    "trees": [
+      {
+        "pin": "1a6fad47e632a8e2017834494664c87c485e5d86",
+        "matching_tracked_paths": []
+      },
+      {
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "matching_tracked_paths": []
+      }
+    ],
+    "mentions": [
+      {
+        "pin": "1a6fad47e632a8e2017834494664c87c485e5d86",
+        "matching_documents": [
+          "omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md",
+          "omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md"
+        ],
+        "exit_code": 0
+      },
+      {
+        "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+        "matching_documents": [
+          "omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md",
+          "omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "secondary_receipt_reports": [
+      {
+        "repo": "anomalon",
+        "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+        "path": "omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md",
+        "start": 242,
+        "end": 249,
+        "purpose": "reported paired aggregates",
+        "git_blob": "772fdf94a016db5de90d53aa99229b93f07304ac",
+        "excerpt_sha256": "a061d07cde26f7990e95dff6792a54079647e551eeeb80c1db6c63021a8e2526"
+      },
+      {
+        "repo": "anomalon",
+        "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+        "path": "omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md",
+        "start": 156,
+        "end": 156,
+        "purpose": "yardstick still proposed",
+        "git_blob": "772fdf94a016db5de90d53aa99229b93f07304ac",
+        "excerpt_sha256": "993ccc7570f9ebfd1d9cb15878c3108f6471d23e72ea54d3129593adfe361327"
+      },
+      {
+        "repo": "anomalon",
+        "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+        "path": "omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md",
+        "start": 117,
+        "end": 138,
+        "purpose": "reported eight-row quorum replay",
+        "git_blob": "b200a1f7d629f31e80b6091647c8b5354069e4d7",
+        "excerpt_sha256": "3eb348b420cf6e777b78231e4c12eb5be6060eabf71ce50d0a6ae87a62ca2278"
+      },
+      {
+        "repo": "anomalon",
+        "rev": "1a6fad47e632a8e2017834494664c87c485e5d86",
+        "path": "omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md",
+        "start": 676,
+        "end": 680,
+        "purpose": "reported all-arm solve result and original location",
+        "git_blob": "b200a1f7d629f31e80b6091647c8b5354069e4d7",
+        "excerpt_sha256": "9f9a60e64007ef3d72621c08d2db0e4ae5a8f5aa31ea0bc7ef9e629eab7891be"
+      }
+    ],
+    "scope": "Locally reachable Anomalon refs and two pinned source trees. External private project files and billing records are outside this search."
+  },
+  "named_crate_sample": [
+    {
+      "concept": "core_operad_theory",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_operad_theory/"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_operad_theory/"
+        }
+      ],
+      "raw_identical": 0,
+      "namespace_only": 0,
+      "byte_equal_moves": 0
+    },
+    {
+      "concept": "core_epistemic_immune_system",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_epistemic_immune_system/"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_epistemic_immune_system/"
+        }
+      ],
+      "raw_identical": 0,
+      "namespace_only": 0,
+      "byte_equal_moves": 0
+    },
+    {
+      "concept": "core_prompt_civilization",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_prompt_civilization/"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_prompt_civilization/"
+        }
+      ],
+      "raw_identical": 1,
+      "namespace_only": 0,
+      "byte_equal_moves": 0
+    },
+    {
+      "concept": "core_local_green_global_red_lggr",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_local_green_global_red_lggr/"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_local_green_global_red_lggr/"
+        }
+      ],
+      "raw_identical": 0,
+      "namespace_only": 1,
+      "byte_equal_moves": 0
+    },
+    {
+      "concept": "core_kernel",
+      "paths": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "rev": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+          "path": "code/rust/core_kernel/"
+        },
+        {
+          "repo": "anomalon",
+          "rev": "063b897e8bd41368c808b0ea7af3033c87079144",
+          "path": "omega_engine/crates_rs/omega_kernel/"
+        }
+      ],
+      "raw_identical": 0,
+      "namespace_only": 0,
+      "byte_equal_moves": 0
+    }
+  ],
+  "reported_pilot_ratios": {
+    "output_token_ratio": [
+      83,
+      6
+    ],
+    "wall_time_ratio": [
+      42,
+      1
+    ],
+    "plain_arm_effort": "medium",
+    "scope": "Ratios of the dated report’s rounded means. Primary task logs and billing observations were unavailable."
+  },
+  "exact_conditional_costs": {
+    "unit": "tenths of a micro-USD",
+    "plain_per_task_lower": 5200000,
+    "plain_per_task_upper_open": 7200000,
+    "woland_reported_profile": 72600000,
+    "fable_same_usage_lower": 10400000,
+    "fable_same_usage_upper_open": 12400000,
+    "planned_40_plain_runs_lower": 208000000,
+    "planned_40_plain_runs_upper_open": 288000000,
+    "planned_20_runs_each_all_four_arms": 3012000000,
+    "planned_20_runs_each_without_C": 1812000000
+  },
+  "commands": [
+    {
+      "command": "node pilot-scan.cjs SCRATCH",
+      "tool": "Node v25.3.0 and Git 2.54.0.windows.1",
+      "exit_code": 0,
+      "scope": "Exact local path history, pinned path and content searches, named report line hashes."
+    },
+    {
+      "command": "rustc --edition=2021 -O -C debuginfo=0 cost.rs -o cost.exe",
+      "tool": "rustc 1.99.0",
+      "exit_code": 0
+    },
+    {
+      "command": "cost.exe",
+      "tool": "Rust executable",
+      "exit_code": 0,
+      "scope": "Exact arithmetic under stated approximate inputs."
+    }
+  ],
+  "scratch_sha256": {
+    "pilot-scan.cjs": "e6f1e6104c427935c58c95ecd39e18c3341dafd896f2f90c689b0ead8f0fe5ff",
+    "pilot-search.json": "f69846bc5daf9a58e804fe6e1c36d52d69d8391af003fcdf5757f7dc53fafd49",
+    "cost.rs": "8afcbcf6cf0d0008c4c43a79c31197f292f184fb25450c25c14757bfe68e655a",
+    "cost.txt": "b9b71cce0f65e7ea66f37632e12a95fc481666f56ba36777ffa50a405a3b7bf5"
+  }
+}

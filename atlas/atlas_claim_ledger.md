@@ -60,6 +60,8 @@ The [spine edge audit](../dag/derivations/architecture_review/2026-11-13/archite
 
 The [component source census](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#component-counts-across-the-seven-pins) gives exact counts by repository role and links fresh scoped PFP, LGGR and Institutions test evidence.
 
+The [prior review claim ledger](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#claim-by-claim-ledger-for-the-attached-review) records each attachment line, scope and evidence. The pilot crosswalk links its reported outcomes to the dated sources and preserves the limits of the available records.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

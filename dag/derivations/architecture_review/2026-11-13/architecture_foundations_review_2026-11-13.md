@@ -96,9 +96,11 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 ## T5. Audit of the earlier review
 
+[ran] The [claim ledger](#claim-by-claim-ledger-for-the-attached-review) covers all 65 substantive lines of the attached review. The [pilot source audit](#pilot-source-custody-and-conditional-costs) distinguishes the reported aggregates from their unavailable paired observations.
+
 - [read] **Confirmed.** Woland has real host checking and Python teamwork orchestration. The protocol migration remains incomplete. The reviewed operad registry has one three-entry transport-failure family. EIS has authenticated observation and capability interfaces. The separately configured swarm also admits a native anti-skill adapter. [Native anti-skill evidence](#native-anti-skill-wire-and-receipt-binding) [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
 - [read] **Refuted or narrowed.** Rust exposes council voting and defense actions. Anomalon uses a pinned Codex Lean snapshot in an evidence gate. The runtime route includes opt-in operad, reuse and observer bindings. The three-clean-seat quorum is optional. The newer pin adds Rust typed findings. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
-- [read] **Unverifiable.** The original paired pilot logs were unavailable, so the 8/8 tie and its token and time ratios remain historical claims. Current full-workspace health, exact billing, private-task contamination, and end-to-end checked learning transfer remain unestablished. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
+- [read] **Unverifiable.** Two pinned reports attribute the 8/8 tie and pilot costs to the Gemma thread. The paired logs, exact billing and primary outcomes remain unverified. Current full-workspace health, exact billing, private-task contamination, and end-to-end checked learning transfer remain unestablished. [Claim-by-claim audit](#appendix-e-audit-of-the-earlier-review)
 - [ran] The earlier sign-test examples check out. Its reported B token profile implies $7.26 before cache writes and tools at the quoted rates. [inferred] The proposed $6–7 cap needs an explicit changed profile or measured billed cost. [ran] The stock Anomalon rater also refuses the nonzero cache-read class in that profile. [Accounting replay](#woland-cost-admission-and-accounting) [Cost and experiment audit](#appendix-e-audit-of-the-earlier-review)
 
 ## Ranked next obligations
@@ -3422,7 +3424,7 @@ mod tests {
 
 ## Appendix D. Falsifiable endpoints
 
-[read] The earlier review records 8/8 for both arms, about 14× output tokens and 40× wall time. The original paired run data were unavailable in this review. The PFP offline ablation uses a fixed repair map and shows a delivered-outcome benefit from public checks plus one repair. EIS and PCIV leave delivered correctness counts unchanged on those cases. Some token counts differ. The earlier RSI report finds all false accepts in its out-of-model stratum and no gain from letting an agent decide on the same evidence in its L-B comparison. These are baseline controls. H2's proposed improvement depends on a check that can detect an out-of-model or stale witness within the shared budget. Whether one exists in each chosen task is OPEN. Prior review, line 13. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:63](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10)
+[read] The earlier review records 8/8 for both arms, about 14× output tokens and 40× wall time. Two pinned Anomalon reports corroborate those historical reports. The original paired run data were unavailable. [Pilot sources](#pilot-source-custody-and-conditional-costs) The PFP offline ablation uses a fixed repair map and shows a delivered-outcome benefit from public checks plus one repair. EIS and PCIV leave delivered correctness counts unchanged on those cases. Some token counts differ. The earlier RSI report finds all false accepts in its out-of-model stratum and no gain from letting an agent decide on the same evidence in its L-B comparison. These are baseline controls. H2's proposed improvement depends on a check that can detect an out-of-model or stale witness within the shared budget. Whether one exists in each chosen task is OPEN. Prior review, line 13. [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:63](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) [PFP@0e47e7fe:benchmarks/industry_replacement/README.md:91](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L91) [LGGR@0b026fac:experiments/lggr_rsi_swarm/REPORT.md:10](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/experiments/lggr_rsi_swarm/REPORT.md#L10)
 
 [inferred] **Common protocol.** Same pinned Opus 5.5 and `high` effort. A is one Claude Code session. C is Claude Code with retries under the same ex ante total cap as B, selected only by public evidence. B is Woland with a pinned host and the named mechanism. Each gets identical visible inputs, public check menu, observation allotment, wall cap and isolated environment. Freeze the vendor harness version, model ID, tool paths, integer price schedule, token and wall limits, outcome parser, task order, sealed truth and exclusions before any calls. A and C get the same separator and candidate-bound check information as B. Assign each arm one final submission. Attribute gains to a particular mechanism only after a same-budget Woland ablation. B versus A and C measures the full architecture effect. Run each arm on every task, counterbalance order and report the full paired outcomes. Any mechanism-off arm shares the same budget and is evaluated separately. [inferred] Freeze the operational allowance inside the adapters’ supported range and the basis for the 8,000,000 outcome guard. Clock time, tariff rating and charged cost have separate observations. [Cost admission and accounting](#woland-cost-admission-and-accounting) [Opus 5.5 model documentation](https://platform.claude.com/docs/en/models/opus-5-5/overview) [Effort controls](https://platform.claude.com/docs/en/build-with-claude/effort)
 
@@ -6943,6 +6945,204 @@ fn main() {
 
 [read] PFP lists a prepared 24-run campaign per provider over six arms and treats repeated trials as later work. Its zero-spend note is scoped to building the benchmark. [inferred] Four task types × five seeds is a proposed sizing, and the bounded manifest and note cannot establish total campaign spend. [ran] The earlier Anomalon tree contained no tracked paths matching omega_vs_plain, pub_check.py or rich_3105. The reported paired pilot outcome is still unverifiable from this check. [Prepared campaign and repetitions](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L112) [Zero-spend scope](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L49)
 
+### Claim-by-claim ledger for the attached review
+
+[ran] The ledger binds the attachment by SHA-256 and maps 137 scoped assertions, estimates, proposals and disclosures to its 65 substantive source lines. Each row records a verdict and the evidence tag. Confirmed reports what the cited scope supports, including a proposal when the row states a proposal. Refuted identifies a source or arithmetic contradiction in the stated scope. Unverifiable means this review lacks the evidence needed for that claim. [Machine-readable ledger](evidence/prior_review_claim_audit/receipt.json)
+
+<details>
+<summary>Claim dispositions at the review pins</summary>
+
+| Attachment line | Claim under review | Finding | Evidence and scope |
+| --- | --- | --- | --- |
+| L3-1 | The earlier report declares AuthorityEffect None. | [read] confirmed | This is an explicit declaration in the attachment. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L3-2 | The earlier review made no writes, model calls or paid calls. | [read] unverifiable | Contemporaneous activity is self-reported in the attachment. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L5-1 | The attachment identifies five source revisions. | [ran] confirmed | The audit resolved those Git revisions. The timestamps remain attributed to the attachment. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L7-1 | The earlier evidence tags have the meanings stated in the attachment. | [read] confirmed | The earlier read tag combines source inspection and executed counts. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L13-1 | The engine has executable Symbol Game and Woland routes. | [read] confirmed | The host dispatch and teamwork orchestration are present at the morning pin. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L13-2 | The production problem coverage is narrow. | [inferred] unverifiable | The available fixtures give scoped route evidence. They cannot establish the range of real problems served. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L13-3 | Teamwork has 22 seats. | [read] confirmed | The plan declares 22 roles. Seat invocation depends on the selected schedule and executor. [Evidence](#appendix-c-woland-mechanisms) |
+| L13-4 | A matching host checker governs the typed terminal check outcome. | [read] confirmed | Matching action and current-artifact bindings are required. Refusal and open results remain possible. [Evidence](#appendix-c-woland-mechanisms) |
+| L13-5 | The named engine mechanisms include Rust crates with executable tests. | [ran] confirmed | The pinned census and selected replays distinguish source, executable checks and the stock orchestration path. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L13-6 | The stock path bypasses nearly all named systems in every sense. | [read] refuted | The path attaches operad metadata and includes typed checks and EIS observation or capability bindings. [Evidence](#appendix-c-woland-mechanisms) |
+| L13-7 | Python coordinates brief, schedule and verdict in the named teamwork path. | [read] confirmed | Native predicates and alternate routes retain separate Rust execution. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L13-8 | The Gemma pilot was the only head-to-head comparison. | [inferred] unverifiable | The search scope is the local Anomalon evidence and named references. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L13-9 | Both arms actually solved eight of eight in the cited pilot. | [read] unverifiable | The dated report states the tie. Primary paired task logs and grades were unavailable. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L13-10 | The pilot’s actual output-token and wall-time ratios were about 14 and 40. | [ran] unverifiable | The reported means imply 83/6 and 42/1. Recomputing actual means requires the paired records. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L13-11 | The public-check-plus-repair ablation changes delivered correctness in the pinned offline fixtures. | [read] confirmed | The fixture ablation uses a fixed repair map. [Evidence](#what-the-pfp-fixtures-identify) |
+| L13-12 | The EIS and PCIV ablations change no delivered number. | [ran] refuted | Delivered correctness agrees in the specified comparison. Some token counts differ. [Evidence](#what-the-pfp-fixtures-identify) |
+| L13-13 | Comparable trials need equal public evidence and budgets and should score false success. | [inferred] confirmed | The independent evaluation design adopts these controls. They do not establish improved performance. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L21-1 | Symbol Game exposes the named CLI modes and about 210 actions. | [ran] confirmed | The action registry has 210 declarations and the MCP filter exposes 207. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L21-2 | The stated Rust source sizes are approximately 55.5k and 30.4k. | [ran] confirmed | The stated values match full-path nonblank Rust counts under rounding. Test source is included in those counts. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L21-3 | Offline analyze runs with no key. | [read] unverifiable | The earlier review calls this out. The complete pinned CLI was not executed for this audit. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L21-4 | The dated audit records 1,234 and 474 passing tests. | [read] confirmed | This affirms the dated record, with current full results open. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L22-1 | The named Woland implementation and the Python teamwork route exist. | [read] confirmed | Rust bout, gates and relay and the separate Python route are present. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L22-2 | The morning pin embeds 22 primary gate YAML files. | [ran] confirmed | Three empirical fixtures are embedded in addition. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L22-3 | The morning pin matches roughly 49.8k Rust lines, 204 attributes and 78k Python lines. | [ran] confirmed | The Rust attributes and Python count reproduce on the documented filters. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L22-4 | The earlier Rust teamwork directory contains exactly two files. | [ran] refuted | The two implementation modules have a module index. The later pin adds typed findings. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L23-1 | PFP uses typed packets and is present in both named repositories. | [read] confirmed | The copies share packet roles with separately owned namespaces and replay contracts. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L23-2 | Every model call and WF1–WF51 has equivalent typed coverage. | [read] unverifiable | The recorded relay scope is WF1–WF5. A full caller and workflow coverage test is absent. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L23-3 | The migration is incomplete with 9 implemented and 7 remaining items. | [read] confirmed | The manifest reports the split. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L23-4 | Five typed workflows reached the live relay. | [read] confirmed | The dated record gives three acceptances and two refusals. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L23-5 | Approximately 164k Python PFP and 8.7k Rust workbench lines. | [ran] confirmed | The approximate values match the documented pinned source filters. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L24-1 | Operads provide a catalogue, composition and attached brief metadata. | [read] confirmed | The registered three entries describe transport failures. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L24-2 | Operads are inert on every run path. | [read] refuted | The default registry attaches the transport family, and opt-in operation-bound ingress exists. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L24-3 | The pinned Koszul predicate is name or suffix based. | [read] confirmed | The compared code does not provide a mathematical Koszul decision procedure. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L24-4 | All three quoted operad LOC figures reproduce under the declared filters. | [ran] unverifiable | The two Rust sizes round to the claims. The earlier 88.7k Python estimate depends on an unspecified filter. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L25-1 | PCIV implements the cited prompt-evolution mechanisms and has the stated journal anchor. | [read] confirmed | The anchor commits a journal binding. It supplies no performance outcome. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L25-2 | Stock teamwork does not invoke PCIV evolution in the inspected path. | [read] confirmed | Scope is the inspected teamwork route at the pin. [Evidence](#appendix-c-woland-mechanisms) |
+| L25-3 | PCIV source sizes and 140 Rust markers match the earlier estimate. | [ran] confirmed | The named scales reproduce under the declared filter. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L26-1 | EIS code provides the named evidence and capability services. | [read] confirmed | Woland host paths consume scoped authenticated observations and capability bindings. [Evidence](#appendix-c-woland-mechanisms) |
+| L26-2 | The stock teamwork path does not call the two-signal danger policy. | [read] confirmed | The finding concerns the specific path and does not remove the separate native anti-skill adapter. [Evidence](#appendix-c-woland-mechanisms) |
+| L26-3 | EIS source scales are approximately 8.0k Rust and 8.2k Python. | [ran] confirmed | The reported rounding matches the audited filters. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L27-1 | Councils are entirely Python and have no Rust implementation. | [read] refuted | The Rust host exposes the audited voting and pivotality routes. Jurisdiction and receipt binding stay in Python. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L27-2 | Governance estimates of 56k live and 130k generated lines reproduce. | [ran] unverifiable | The tracked path scope gives different counts. The earlier file lists are unavailable. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L27-3 | The Rust policy crate provides its stated governance rule surface. | [read] confirmed | The measured crate is distinct from Python orchestration. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L27-4 | Councils are off every request path and are slated for removal if useless. | [read] unverifiable | Rust dispatcher registration and stock Woland invocation are different claims. The removal framing is reported. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L28-1 | Cognitive operations have the named Python source and approximate size. | [ran] confirmed | The declared production path filter counts about 4.2k lines. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L28-2 | The named cognitive-operations Python subtree is separate from Rust host defense actions. | [read] confirmed | The subtree has Python source. Other host crates contain registered Rust actions. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L29-1 | LGGR implements V soundness and the guard uses float thresholds. | [read] confirmed | This covers the named implementation and reference threshold. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L29-2 | The LGGR crate is about 10.4k lines and named omega_epk. | [ran] confirmed | The named component pin reproduces the rounded LOC. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L29-3 | The repository was idle after November 5. | [read] unverifiable | A last recorded commit does not establish contributor activity. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L29-4 | All 3,600 verdicts demonstrate agent equivalence to a fixed rule. | [read] refuted | The named 3.50% comparison is scoped. The report has different controller comparisons and repeated draws. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L30-1 | WDP is the largest named crate, implements CODA and exposes the DDC alphabet. | [ran] confirmed | The path-scoped count and DDC binding support the claim at the pin. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L30-2 | The crate declares 912 tests. | [ran] refuted | The pinned file search yields 911 standalone attributes and one literal in source-generation code. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L30-3 | The November 11 audit reports a CODA-4 fixture failure. | [read] confirmed | The cited audit establishes the historical record. Current failure state is unverified. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L31-1 | The exact kernel, certifier and replay crates exist at the stated sizes. | [ran] confirmed | Pinned counts match their rounded LOC. [Evidence](#anomalon-component-counts-at-both-pins) |
+| L32-1 | The terminalizer has 261 lines and eight unit-test attributes. | [ran] confirmed | The isolated run passed all eight unit and two separate integration tests. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L32-2 | The whole estate’s operational pricing capability is a scaffold. | [ran] refuted | Exact adaptive pricing and both native and rated provider paths exist within narrower scopes. [Evidence](#woland-cost-admission-and-accounting) |
+| L32-3 | The engine never prices run costs. | [ran] refuted | The stock rater records uncached standard usage estimates. A billed total requires separate evidence. [Evidence](#woland-cost-admission-and-accounting) |
+| L33-1 | Codex has around 1,500 Lean files and a core-only active target. | [ran] confirmed | The counts distinguish active and archived paths. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L33-2 | Anomalon never builds a Codex source and has only 13 mentions in tests or bindings. | [ran] refuted | The pinned evidence gate executes Lean source. The fixed-string scan finds 60 files under its declared filter. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L33-3 | The Codex Atlas preserves LGGR and WDP sources. | [read] confirmed | The archived artifacts and their traced copies are recorded. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L33-4 | The earlier Codex main contains the named DER-343 and DER-344 development. | [read] confirmed | The two DAG entries are present at the earlier review’s source revision. [Evidence](https://github.com/dbccpage/omega_codex/blob/580fe8588dc1fadb775b9b5ad1c1b2f0d58951a7/dag/derivation_dag.json#L37004) |
+| L34-1 | Genesis has a sealed seed-derivation boundary. | [read] confirmed | The sealed paths and later research scopes are explicitly distinguished. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L34-2 | Genesis remained untouched since the reported date in every sense. | [read] unverifiable | The source revision and agreement establish custody at the pin. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L38-1 | PFP has 2,494 tracked Rust files under the earlier root and divergent core and omega crate pairs. | [ran] confirmed | The measurement and representative crate diffs are pinned. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L38-2 | The named five-crate sample has at most one identical file per matched crate under the declared rules. | [ran] confirmed | The inventory records raw and namespace-only counts separately. The reviewed sample gives 0 or 1 in each, while wider WDP and linear algebra comparisons exhibit more. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L38-3 | The four named EIS modules are absent from the PFP-side matched crate. | [read] confirmed | The reported asymmetry is scoped to those paired crates. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L38-4 | No synchronization gate exists anywhere. | [inferred] unverifiable | A local PFP canon guard exists. Cross-estate behavior needs a declared gate and consumer map. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L39-1 | The stock v4 route does not call the named optional policies. | [read] confirmed | The scope concerns the named resolve, classify, danger, repair and gluing policies in the report. [Evidence](#appendix-c-woland-mechanisms) |
+| L39-2 | Teamwork attaches only the registry and has no other institutional bindings. | [read] refuted | The route retains typed checks, EIS bindings and reuse-related data as applicable. [Evidence](#appendix-c-woland-mechanisms) |
+| L45-1 | Each proposed obligation will take one PR and no model spending. | [inferred] unverifiable | This is a planning estimate. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L49-1 | No committed head-to-head Woland runner or original pilot checker survives. | [ran] unverifiable | Scoped Git history has no named path. The cited original report location is external. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L49-2 | The PFP benchmark has a six-arm manifest, sealed graders and sandbox or digest admission controls. | [read] confirmed | The six registered arms omit a Woland arm. [Evidence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) |
+| L49-3 | The PFP benchmark has spent zero and never ran live. | [read] unverifiable | The zero-spend note concerns preparation. The live runner has conditions in source, and no complete billing record was provided. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L49-4 | Port the checker fixes and add Woland and a matched-budget arm. | [inferred] unverifiable | A proposed integration and acceptance test with the hidden grader still isolated. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L50-1 | Default re-review is unscoped on the inspected route. | [read] confirmed | The stock host binding lacks the selective dependency planner. [Evidence](#appendix-c-woland-mechanisms) |
+| L50-2 | The comment-only repair has the stated 14-seat, five-minute, 16-action cost. | [read] unverifiable | The dated note reports a different approximate example and the primary action and time rows are absent. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L50-3 | Scope touch counts alone are sufficient for safe selective re-review. | [ran] refuted | The checked counterexamples require retained evidence and transitive dependencies. [Evidence](#scoped-re-review-and-transitive-evidence-change) |
+| L50-4 | Without selective review Woland loses every cost comparison. | [inferred] unverifiable | Actual costs for the matched cohorts are unavailable. [Evidence](#woland-cost-admission-and-accounting) |
+| L51-1 | The pinned registry has no task-domain family for the proposed work. | [read] confirmed | The inspected family is for three transport cases. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L51-2 | New pilot-derived domain families will change run performance. | [inferred] unverifiable | This is a proposed same-budget ablation. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L52-1 | Python implements the scoped teamwork verdict and the Rust port is proposed. | [read] confirmed | Host predicates and orchestrated verdict are distinct. [Evidence](#appendix-c-woland-mechanisms) |
+| L52-2 | Both implementations will agree on all eight pilot replays and refusal fixtures. | [inferred] unverifiable | Original paired observations and the proposed parity result are not available. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L53-1 | The terminalizer has 261 lines. | [ran] confirmed | The exact scope is the two crate source files. [Evidence](#checks-at-the-earlier-anomalon-pin) |
+| L53-2 | A typed RunCost will reconcile every run to usage totals. | [inferred] unverifiable | The proposal needs a shared meter and linked charge evidence. [Evidence](#woland-cost-admission-and-accounting) |
+| L54-1 | PFP and Anomalon Rust copies have drifted. | [ran] confirmed | The comparison measures distinct namespaces and actual source drift. [Evidence](#appendix-a-pinned-inventory-and-dual-homes) |
+| L54-2 | One-way export will stop double maintenance. | [inferred] unverifiable | The proposed acceptance gate requires versioning and consumer parity. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L55-1 | The November 11 audit reports 22 Rust and 206 Python failures. | [read] confirmed | This is a historical run with stated compilation and collection limits. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L55-2 | Current full default-workspace health is still unknown. | [read] confirmed | The morning report already marks it unknown. Its reported three repaired reds do not supply a complete fresh run. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L55-3 | The cited merge fixed three specific main failures. | [read] unverifiable | The merge is in history. The attested full set of fixed failures was not separately replayed. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L56-1 | Council and cognitive actions never enter any host request path. | [read] refuted | Registered Rust actions exist. Stock Woland wiring is a narrower question. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L56-2 | Keep unrelated components out of the experimental arms. | [inferred] confirmed | This is a design control for mechanism attribution. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L58-1 | The proposed ordering and hygiene work will strengthen every benchmark outcome. | [inferred] unverifiable | The listed sequence is a planning judgement. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L66-1 | The architecture benefit is measurable with paired solves and false-success outcomes. | [inferred] confirmed | The proposed metrics name distinct observable outcomes under a frozen comparison. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L66-2 | Claude Code is the best possible vendor harness and false success is most likely to improve. | [inferred] unverifiable | The study identifies the named comparator and a hypothesis, with no ranking result. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L68-1 | All arms already share the same task, image, time cap and public inputs. | [inferred] unverifiable | These are proposed protocol constraints that need an adapter preflight. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L72-1 | A is a one-session baseline with equal public checker access. | [read] confirmed | This is the defined arm, with implementation and outcomes still proposed. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L73-1 | B is Woland with the same pinned model and named host identity. | [read] confirmed | This describes the proposed arm rather than a completed run. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L74-1 | A public-checker retry arm at B’s median spend isolates architecture. | [inferred] unverifiable | A common ex ante cap and shared meter are needed. A retrospective median and token mixes alone do not enforce them. [Evidence](#woland-cost-admission-and-accounting) |
+| L75-1 | Fable in Claude Code is the best model baseline. | [inferred] unverifiable | It is a different-model comparison. No matched performance establishes the ranking. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L76-1 | A Fable Woland arm should follow if B succeeds. | [inferred] unverifiable | This is a conditional future experiment. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L78-1 | All proposed domain graders already exist and are hidden from every arm. | [read] refuted | The existing LGGR truth is public by ID. The final isolated replacement cohorts are proposed. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L82-1 | D1 contains four named task families with independent exact fixture checks. | [read] confirmed | The package’s exact grading must stay outside the arm environment. [Evidence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) |
+| L82-2 | Four D1 task families times five planned seeds gives twenty runs per arm. | [ran] confirmed | The arithmetic gives twenty runs and four distinct tasks. The source explicitly acknowledges the distinct-task limit. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L82-3 | All named detailed D1 fixture counts and hidden visibility hold for every proposed new arm. | [read] unverifiable | The recorded packages and offline controls do not supply a preflight for the new Woland and vendor adapters. [Evidence](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/benchmarks/industry_replacement/README.md#L63) |
+| L83-1 | Both source repositories are private. | [read] refuted | The Genesis repository is public. [Evidence](https://github.com/dbccpage/19L57G1) |
+| L83-2 | Public-model memorization cannot occur for D2. | [inferred] refuted | Repository visibility cannot establish model exposure. The stated privacy premise also fails. [Evidence](https://github.com/dbccpage/19L57G1) |
+| L83-3 | A 20-theorem D2 corpus and exact axiom-limited grader are already staged. | [read] unverifiable | The claim describes proposed stripping and trusted checking. The miniF2F alternative has its own pin. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L83-4 | Models are weaker on core-only Lean and Woland will benefit. | [inferred] unverifiable | The direction is an untested task-specific prediction. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L84-1 | There is an assembled 10–15-case mined Anomalon D3 suite. | [read] unverifiable | The prior text describes mining as future work. The LGGR development corpus is a different source. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L86-1 | The Gemma result and contest access justify the earlier exclusion. | [read] unverifiable | The dated report corroborates the reported ceiling. The external pilot artifacts and contest inputs were not inspected. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L86-2 | VQCC is described in a separate optimizer-oriented run report. | [read] confirmed | The pinned report cites the separate thread and findings. The exclusion is a design judgement. [Evidence](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) |
+| L88-1 | D2 has the best contamination story and D1 is ready except for gap 1. | [inferred] unverifiable | Public exposure and both arm environments need independent evidence. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L90-1 | The actual benchmark pass rule was already frozen by a hash. | [inferred] unverifiable | The attached text proposes a pre-call freeze. No admitted execution preregistration is claimed. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L92-1 | Solve rate uses the hidden verdict and counts abstention as failure. | [read] confirmed | This is the specified outcome rule. Infrastructure errors need an explicit unresolved category. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L93-1 | False success means a success claim with a failing hidden grade. | [read] confirmed | The independent endpoint keeps this outcome distinct from solve rate. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L94-1 | Support requires the proposed condition against both comparators. | [read] confirmed | This is the paired two-comparator rule, with scope and statistical assumptions in T4. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L95-1 | A one-sided paired sign tail can test direction under its conditional null. | [ran] confirmed | The exact computation conditions on discordant pairs and the stated sampling law. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L96-1 | The proposed secondary comparison tests fewer false successes at equal realized solve rate. | [read] confirmed | The protocol calls for a directional test. Equal observed rates and directional significance leave population margins unresolved. [Evidence](#testing-a-mean-margin-across-independent-strata) |
+| L97-1 | The 5/5, 6/7 and 7/8 tail examples meet or miss 0.05 as stated. | [ran] confirmed | The exact tails are 1/32, 1/16 and 9/256. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L98-1 | Secondary cost, time and tool metrics should not pick the winning arm after the fact. | [read] confirmed | This is a declared comparison rule. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L99-1 | Freeze the cohort and methods before paid calls and log deviations. | [read] confirmed | This is a proposed procedural contract. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L101-1 | The attachment’s dated tariff table doubles Fable input and output only. | [read] confirmed | The quoted cache-read tariff is unchanged. The source is the dated tariff in the report. [Evidence](#woland-cost-admission-and-accounting) |
+| L105-1 | The stated A input profile is consistent with a rough $0.60 planning cost. | [ran] confirmed | Its input, output and bounded cache reads imply $0.52 to under $0.72 at the stated tariff. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L106-1 | The stated B usage costs at most $7 before other line items. | [ran] refuted | The exact profile arithmetic gives $7.26. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L107-1 | A budget-matched C actually costs about $6 per task. | [ran] unverifiable | The cap and token-class mix need separate observations. [Evidence](#woland-cost-admission-and-accounting) |
+| L108-1 | The exact Fable bill is twice A and about $1.20 per task. | [ran] unverifiable | An unchanged cache tariff and unknown Fable usage preclude that invoice inference. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L112-1 | The preparatory stage will incur zero model spend. | [inferred] unverifiable | This is an implementation plan. The independent offline checks had no provider calls. [Evidence](#appendix-f-obligation-sources-and-acceptance-checks) |
+| L113-1 | The nominal $25 probe estimate fits the stated A profile for forty runs. | [ran] confirmed | The model-input planning interval is $20.80 to under $28.80. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L113-2 | The staged plan drops a domain if A reaches a perfect score in the ceiling probe. | [read] confirmed | This is a proposed selection rule. Disjoint development tasks allow a separate locked evaluation. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L114-1 | The stated B usage and the other quoted planning points reproduce the stage-two cost estimates. | [ran] refuted | At those conditional inputs the full four-arm plan is $301.20, and A, B and D already total $181.20. The underlying usage values are approximate. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L114-2 | Running C only where A and B disagree still measures the full-cohort C contrast. | [inferred] refuted | Selection on A and B outcomes excludes eligible task pairs. [Evidence](#appendix-d-falsifiable-endpoints) |
+| L116-1 | The pilot used a subscription and the weekly reset was the stated November date and hour. | [read] unverifiable | The exact subscription and billing history were unavailable. [Evidence](#pilot-source-custody-and-conditional-costs) |
+| L116-2 | Paid or limit-consuming runs require the author’s go under the prior plan. | [read] confirmed | This records the declared workflow, with no claim of separate approval. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L122-1 | The prior reviewer says cargo and pytest were not rerun. | [read] confirmed | Confirmed as a disclosure. The prior reviewer’s independent activity is unverifiable. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L123-1 | The prior reviewer describes limited council and Python reading. | [read] confirmed | Confirmed as a declared scope. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L124-1 | The prior reviewer declares standalone CODA unavailable. | [read] confirmed | The repository is outside the seven pinned sources. [Evidence](#appendix-e-audit-of-the-earlier-review) |
+| L125-1 | The prior cost figures are planning arithmetic and not measurements. | [read] confirmed | The attachment labels them estimates. The replay preserves that distinction. [Evidence](#pilot-source-custody-and-conditional-costs) |
+
+</details>
+
+### Pilot source custody and conditional costs
+
+[read] A November 12 Anomalon report records the Gemma rerun as 8/8 for both arms, with about 83,000 Woland output tokens and 42 minutes per task versus about 6,000 and one minute for plain Opus at medium effort. A second pinned report attributes the all-arm solve result to the same original pilot. These are secondary reports. The yardstick replay was still proposed in the dated review. [Reported aggregates](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L242) [Proposed yardstick](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_review_2026-11-12/report.md#L156) [Quorum replay scope](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md#L117) [Pilot source location](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md#L676)
+
+[ran] The reported means imply ratios 83/6 and 42/1. Both Anomalon pinned trees match two source documents under the stated content search. No tracked primary pilot path or checker matches the declared name patterns in either tree. A path-scoped Git history query over locally reachable refs also returned no matches. The original logs, grades and invoices are unavailable within this search. The reported Opus effort was medium. T4 proposes a common high-effort comparison. [Search command and source pins](evidence/prior_review_claim_audit/receipt.json)
+
+[ran] At the prior quoted tariff and token profiles, plain Opus costs $0.52 to under $0.72 per task, so 40 planned plain runs cost $20.80 to under $28.80. Woland’s 500,000 input, 83,000 output and 18 million cache-read tokens price to $7.26 before other classes. Adding the attachment’s $0.60, $6 and $1.20 planning points gives $301.20 for 20 runs per arm. A, B and D alone give $181.20. These totals follow the stated planning inputs and leave actual billed spend open. [Cost inputs and exact arithmetic](evidence/prior_review_claim_audit/receipt.json)
+
+[ran] The earlier five-crate claim holds on its named comparison. In order, operad theory, EIS, PCIV, LGGR and kernel have 0, 0, 1, 0 and 0 raw identical same-path Rust files. LGGR has one additional namespace-only match. The raw and translated results are tracked separately. The broader matched estate contains larger counts, with WDP and linear algebra as examples. [Named sample and paths](evidence/prior_review_claim_audit/receipt.json) [Full inventory](dual_homes.json.gz)
+
+<details>
+<summary>Exact arithmetic replay</summary>
+
+[ran] Rust 1.99.0 compiled the following listing with rustc --edition=2021 -O -C debuginfo=0 cost.rs -o cost.exe. The program exited zero. Values are tenths of a micro-USD. [Calculation receipt](evidence/prior_review_claim_audit/receipt.json)
+
+```rust
+// Usage and cost arithmetic from the attached review.
+// In the cost model below, all values are tenths of a micro-USD.
+fn rated(input: u64, output: u64, cache_reads: u64, multiplier: u64) -> u64 {
+    multiplier * (40 * input + 200 * output) + 2 * cache_reads
+}
+
+fn main() {
+    let a_lo = rated(100_000, 6_000, 0, 1);
+    let a_hi_open = rated(100_000, 6_000, 1_000_000, 1);
+    let d_lo_if_same_usage = rated(100_000, 6_000, 0, 2);
+    let d_hi_open_if_same_usage = rated(100_000, 6_000, 1_000_000, 2);
+    let b = rated(500_000, 83_000, 18_000_000, 1);
+    let ceiling_probe = (40 * a_lo, 40 * a_hi_open);
+    let a_table = 6_000_000;
+    let c_table = 60_000_000;
+    let d_table = 12_000_000;
+    let all_arms = 20 * (a_table + b + c_table + d_table);
+    let without_c = 20 * (a_table + b + d_table);
+    let output_token_ratio = (83, 6);
+    let wall_time_ratio = (42, 1);
+    assert_eq!(b, 72_600_000);
+    assert_eq!(ceiling_probe, (208_000_000, 288_000_000));
+    assert_eq!(all_arms, 3_012_000_000);
+    assert_eq!(without_c, 1_812_000_000);
+    assert_eq!((d_lo_if_same_usage, d_hi_open_if_same_usage), (10_400_000, 12_400_000));
+    println!("a={a_lo}..{a_hi_open} b={b} d_if_same_usage={d_lo_if_same_usage}..{d_hi_open_if_same_usage}");
+    println!("probe={}..{} all_arms={all_arms} without_c={without_c}", ceiling_probe.0, ceiling_probe.1);
+    println!("token_ratio={}/{} time_ratio={}/{}", output_token_ratio.0, output_token_ratio.1, wall_time_ratio.0, wall_time_ratio.1);
+}
+```
+
+</details>
+
 ### Anomalon component counts at both pins
 
 [ran] A Rust census read regular Git blobs for all 58 manifest entries and seven Python roots, with the governance _law subtree listed separately. The morning pin is 1a6fad47e632a8e2017834494664c87c485e5d86 and the review pin is 063b897e8bd41368c808b0ea7af3033c87079144. The receipt contains all 132 component rows. [Workspace manifest](https://github.com/dbccpage/anomalon/blob/1a6fad47e632a8e2017834494664c87c485e5d86/omega_engine/crates_rs/Cargo.toml#L3) [Census receipt](evidence/anomalon_review_component_census/receipt.json)
@@ -7180,6 +7380,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] The [prior review claim audit](#claim-by-claim-ledger-for-the-attached-review) bound the attached lines by SHA-256, rechecked the two pilot reports and local Git search, and reran exact cost arithmetic under the recorded planning inputs.
 
 - [ran] The [component census](#component-counts-across-the-seven-pins) matched independent Git counts in all 37 new scopes. Four PFP vocabulary tests, 28 LGGR guard tests and 13 Institutions inquiry tests passed offline on the listed Git blobs, with the command and tool versions in the [receipt](evidence/component_scope_census/receipt.json).
 
