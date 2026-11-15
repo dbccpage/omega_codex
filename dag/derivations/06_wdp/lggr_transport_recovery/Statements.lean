@@ -1,0 +1,6 @@
+import TransportRecovery
+#check LggrTransportRecovery.recover_retraction
+#check LggrTransportRecovery.recover_noninjective
+#check LggrTransportRecovery.recover_streaming
+#check LggrTransportRecovery.recover_exactness_collision
+#check LggrTransportRecovery.noninjective_can_reflect
