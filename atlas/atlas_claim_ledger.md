@@ -56,6 +56,8 @@ The [short architecture review](../dag/derivations/architecture_review/2026-11-1
 
 The [declared-source census and horizon review](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#declared-source-links-and-the-horizon-claim) links seven pinned trees, revised source ownership proposals and the exact TFQ-0575 Lean and Rust evidence.
 
+The [spine edge audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts) records the two exact proof applications and a separate check for each remaining connection in the graph.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

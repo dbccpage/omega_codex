@@ -42,7 +42,7 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T2. Mathematical spine
 
-[read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Lean connects priced observation to the hidden-chord policy directly. The other arrows identify the assumptions or bridges each step needs, including the projection, CODA, observer, institutional and Woland correspondences.
+[read] The [33-node dependency DAG](../architecture_foundations_review_2026-11-13.md#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](../architecture_foundations_review_2026-11-13.md#what-each-spine-arrow-asserts)
 
 | Step and present → proposed mathematical home | Exact scope, theorem and code | Missing link |
 | --- | --- | --- |

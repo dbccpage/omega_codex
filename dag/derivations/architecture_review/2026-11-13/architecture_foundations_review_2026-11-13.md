@@ -42,7 +42,7 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 ## T2. Mathematical spine
 
-[read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Lean connects priced observation to the hidden-chord policy directly. The other arrows identify the assumptions or bridges each step needs, including the projection, CODA, observer, institutional and Woland correspondences.
+[read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](#what-each-spine-arrow-asserts)
 
 | Step and present → proposed mathematical home | Exact scope, theorem and code | Missing link |
 | --- | --- | --- |
@@ -2428,7 +2428,7 @@ fn signed_total_is_essential_even_inside_the_bound() {
 
 [read] The sealed Genesis experiment fixes its authorized source order. Codex distinguishes the opaque `<>` inscription, the admitted relation witness, a structural obstruction and a performed witness. S0 supplies host logic, equality and representation. S1 supplies an off-diagonal pair, S2 symmetry, S3 composition, S4 retention and S5 additive cost where used. Enlarging the carrier, indexing presentations or supplying transition steps are named admissions. Indexed stages, geometry or metric, probability, Hilbert space and an external checker enter only with their stated assumptions. [Genesis@217130a6:CLAUDE.md:15](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/CLAUDE.md#L15) [Codex@368ce91b:docs/research_map.md:7](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/docs/research_map.md#L7) [Codex@368ce91b:lean4/MinimalSeparation.lean:29](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/MinimalSeparation.lean#L29)
 
-[inferred] The arrows are prerequisite and proposed interpretation links. A solid arrow marks an explicit formal specialization in this review. Dashed arrows require additional admissions, refinements or evidence. The companion spine has each node's source, exact theorem and axioms, executable reference, owners and missing edge.
+[inferred] The arrows are prerequisite and proposed interpretation links. A solid arrow marks a direct use of the source theorem in the indicated target declaration. Dashed arrows require additional admissions, refinements or evidence. The companion spine has each node's source, exact theorem and axioms, executable reference, owners and missing edge.
 
 ```mermaid
 flowchart LR
@@ -2485,7 +2485,7 @@ flowchart LR
   CODA -.-> CODA_GTLA
   WDP_REPORT -.-> OBSERVERS
   CODA_OR -.-> OBSERVERS
-  POINTED_FLOOR -.-> WITNESS_LICENCE
+  POINTED_FLOOR --> WITNESS_LICENCE
   WDP_REPORT -.-> WITNESS_GATE
   WDP_REPORT -.-> PRICED_OBSERVATION
   OBSERVERS -.-> PRICED_OBSERVATION
@@ -2527,6 +2527,18 @@ flowchart LR
 [ran] **Three proof-to-prose gaps.** Each cited Lean module elaborated. TFQ-0603's two theorems give finite counterexamples to uniform weighting and edge separability over naturals. The common-weight identities assume the weight is already uniform. The prose asserts a uniform-weight classification under maximal symmetry. TFQ-0604's declarations prove telescoping and circulation invariance for periodic integer potentials. Its prose also asserts local SO(k) norm selection and an outer ℓ₁ law. TFQ-0611 proves CHSH = 4 for the given PR-box correlator and `¬ 4 ≤ 2`. Its prose asserts a graph-state minimax bound. The proof-to-prose edges are OPEN. See the claim records for exact missing hypotheses and suggested corrections. [Codex@368ce91b:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:36](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean#L36) [Codex@368ce91b:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:33](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean#L33) [Codex@368ce91b:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:51](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean#L51)
 
 [ran] **Integer normalization.** Codex's `sumUniv_div` and `sum_normalizedMultiplicity` elaborate with no axioms and a local `Fintype` assumption. Lean 4.33.0 proved `Fintype Bool → False` because the required integer division law fails on two counts of one. The pinned TFQ import normalizes rational multiplicities. In an isolated Lean 4.35.0 probe, a concrete Bool instance supplies the required rational laws, and the theorem gives a sum of one for all two-outcome natural counts with nonzero total. Both TFQ declarations and the Bool proof use `propext`, `Classical.choice` and `Quot.sound`. Correspondence to the active Codex Rust reduced fractions remains OPEN for valid indices and a positive total representable in `u64`. [TFQ rational theorem](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/99eeda8e8f2bcacac60bac36c96c76513c066cae/lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean#L38) [Codex Rust fraction](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L81) [Codex@368ce91b:lean4/WitnessedDifference/Core.lean:117](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/Core.lean#L117) [Codex@368ce91b:dag/derivation_dag.json:9842](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/dag/derivation_dag.json#L9842) [Codex@368ce91b:code/rust/src/spine/information/local_observation.rs:226](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/code/rust/src/spine/information/local_observation.rs#L226)
+
+### What each spine arrow asserts
+
+[ran] Every incoming arrow now has its own machine-readable scope, source anchors and next check. The 47 edges include two checked proof applications, nine conditional CODA layer correspondences and 36 open connections. The statuses classify the drawn links. A proved endpoint can still have an open connection to another node. [Spine edge records](spine_nodes.json) [Source audit](evidence/spine_edge_audit/receipt.json)
+
+[ran] The pricing edge lands on adaptiveOpt_eq_cheapest, which directly uses adaptiveOpt_spec. The specialized theorem returns the cheapest of the three prices on the admitted two-state instance. The adjacent cheapest_adaptive_policy theorem establishes the concrete policy result independently. Lean 4.33.0 reports propext and Quot.sound for both. [Exact application](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PricedHiddenChordSquare.lean#L212)
+
+[ran] The pointing-to-licence edge lands on exclusion_not_loss. The proof supplies d2_initial as the first conjunct and uses the two-point obstruction for the second. Lean reports Quot.sound. The licence distinctness theorem uses no axioms, and triad_initial uses Quot.sound. The comparison gives no grant or performed witness. [Exact comparison](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/ExternalWitness.lean#L344)
+
+[read] Two further same-name references resolve to local declarations. The CS finite-shadow collision calls its own collision_obstructs_factor in Algebra.lean. The FDA authority-observation obstruction imports the FDA package’s own Foundations.lean. Both express a collision obstruction within their stated carriers. Those source links leave the runtime transports conditional. [CS declaration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean#L39) [FDA declaration](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Foundations.lean#L27)
+
+[inferred] The six incoming Woland edges require different evidence. PFP needs a bound packet and verdict. LGGR needs a mixed report fiber and an admissible separator. Actor pooling needs a transcript-to-ballot comparison. The nominal gate requires a typed payload. Priced observation needs a meter and an authentic read. Witness licensing needs a current grant and evidence of performance. Treating one of those checks as completion of the others would leave their missing premises untested. [Woland edges](spine_nodes.json)
 
 ### CODA layer correspondence
 
@@ -6936,9 +6948,9 @@ fn main() {
 
 ### Checkpoint coverage and pin check
 
-[ran] The 33 spine nodes and 47 dependency arrows match the machine-readable graph. All 199 top-level Lean, executable and definition references resolve to nonblank lines in 129 files at the seven source pins. All 73 Lean references anchor their named declarations. The marginalization statement excerpt now includes the complete result type. The axiom lists record prior scoped Lean elaboration.
+[ran] The 33 spine nodes and 47 dependency arrows match the machine-readable graph. The edge audit rechecked 200 top-level Lean, executable and definition locator occurrences in 131 pinned files. Its two additional Lean locators were bound to the freshly elaborated proof applications. The axiom lists distinguish the checked declarations from their prose or implementation correspondences.
 
-[read] The single solid arrow has a direct proof application. The priced hidden-chord proof applies the priced-observation specification at its concrete instance. In the other 46 links the report records a prerequisite or a proposed correspondence and names the missing admission or refinement where needed. [Pinned proof application](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/lean4/WitnessedDifference/PricedHiddenChordSquare.lean#L212)
+[ran] The [incoming edge audit](#what-each-spine-arrow-asserts) identifies two proof applications and scopes their conclusion. The other 45 edges state the precise admission or binding still owed, including the nine conditional CODA layer checks.
 
 [read] The standalone handoff carries this report, the spine JSON, the uncompressed duplicate inventory and the registered review evidence. Citations to checkout-only Atlas, Lean and Rust files link to an immutable Codex revision. The report links to the compressed copy of the duplicate inventory, whose unpacked bytes equal the standalone JSON.
 
@@ -6953,6 +6965,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] The [spine edge audit](#what-each-spine-arrow-asserts) re-read 200 top-level locators in 131 pinned files, checked the 47 diagram edges and elaborated nine unchanged Lean modules. Lean 4.33.0 printed axioms for the two exact application targets and three neighboring statements. The [source receipt](evidence/spine_edge_audit/receipt.json) records the commands, source bindings and scope.
 
 - [ran] The [declared-source audit](#declared-source-links-and-the-horizon-claim) checked 314 foreign Markdown locators and 18 distinct file diffs. It elaborated the pinned Codex and TFQ horizon declarations, passed four isolated Rust tests, and verified 508,077 report cells. The receipt records source hashes, tool versions and commands.
 

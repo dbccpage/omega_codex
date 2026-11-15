@@ -17,7 +17,8 @@
     ],
     "hypotheses": [
       "The inscription is supplied. Host syntax, types and logic are S0. The off-diagonal pair is S1."
-    ]
+    ],
+    "incoming_edge_audit": []
   },
   {
     "id": "PRIMITIVE_DIFFERENCE",
@@ -125,7 +126,22 @@
       ],
       "evidence_tag": "ran",
       "finding": "The Anomalon and PFP Lean blobs are identical. Lean resolves OmegaCore.PrimitiveDifference in that source and rejects CoreCore.PrimitiveDifference there. The TFQ top-level variant resolves ObstructionCore.PrimitiveDifference. These probes load the named source files in isolation."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "MARK",
+        "to": "PRIMITIVE_DIFFERENCE",
+        "status": "OPEN",
+        "relation": "Opaque inscription and typed relation",
+        "next_check": "Choose one representation of the inscription that admits a witness pair. Prove a representation map into the supplied relation before applying irreflexivity.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:prompt/seed_prompt.md:15",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp_genesis_bridges/primitive_floor.rs:9"
+        ]
+      }
+    ]
   },
   {
     "id": "POINTED_FLOOR",
@@ -183,6 +199,21 @@
     },
     "hypotheses": [
       "Supplied directed edge and pointed morphism class. The canonical map is injective exactly when the designated endpoints differ. Target irreflexivity suffices."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "PRIMITIVE_DIFFERENCE",
+        "to": "POINTED_FLOOR",
+        "status": "OPEN",
+        "relation": "Unpointed relation to pointed universal property",
+        "next_check": "Supply a designated directed edge and the preserving morphisms. Compare the pointed constructor with the proposed selection on one admissible presentation.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PrimitiveDifference.lean:24",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/floor.rs:270"
+        ]
+      }
     ]
   },
   {
@@ -227,6 +258,21 @@
     ],
     "hypotheses": [
       "Explicit transitions, opaque tokens, retained challenge inputs and metatheory. Ordered stages belong to the experiment."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "MARK",
+        "to": "GENESIS_INERTIA",
+        "status": "OPEN",
+        "relation": "Opaque inscription and typed supply event",
+        "next_check": "Fix the byte encoding of the mark and prove it produces the asserted Supply event under the recorded Genesis ingestion rule.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:prompt/seed_prompt.md:15",
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/Inertia.lean:17",
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:code/derivation/engine.py:134"
+        ]
+      }
     ]
   },
   {
@@ -272,6 +318,34 @@
     ],
     "hypotheses": [
       "S3 composition, S4 retention, S5 additive cost when priced. M1 more points, M2 indexed family or M3 supplied steps are named unfreezing choices. External transitions and regime constructors are declared."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "POINTED_FLOOR",
+        "to": "ADMISSION_REPLAY",
+        "status": "OPEN",
+        "relation": "Pointed carrier and replay state",
+        "next_check": "Define how the chosen edge and carrier enter Regime4. Check one accepting event trace and one refusal from the encoded starting state.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g07/src/bin/check_admission_replay.rs:5"
+        ]
+      },
+      {
+        "from": "GENESIS_INERTIA",
+        "to": "ADMISSION_REPLAY",
+        "status": "OPEN",
+        "relation": "Two admission semantics",
+        "next_check": "Compare the Genesis supply transition and Codex typed history on a declared shared event encoding. Include a supply step and a challenge step.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:lean4/Derivation/Inertia.lean:17",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g07/src/bin/check_admission_replay.rs:5"
+        ]
+      }
     ]
   },
   {
@@ -371,7 +445,22 @@
       },
       "cases": 508077,
       "open": "Atlas and derivation prose mismatch and the exact Rust link need the documented repair."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "ADMISSION_REPLAY",
+        "to": "WDP_REPORT",
+        "status": "OPEN",
+        "relation": "Accepted history to declared report fiber",
+        "next_check": "Bind one accepted event list to a concrete report and independently specified target. Decide if two replayed histories can share the report and disagree on that target.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/AdmissionReplay.lean:34",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp_standalone_calculi/calculi.rs:202"
+        ]
+      }
+    ]
   },
   {
     "id": "PROJECTION",
@@ -432,7 +521,22 @@
       ],
       "scope": "The Rust quotient checker uses exact rationals. The theorem is on the declared integer carrier. The separate standard-LP verifier checks primal feasibility and objective recomputation.",
       "missing_edge": "State and prove denominator clearing for the same finite rows, weights, transported witness and comparison class, then bind that map to one Rust quotient receipt."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "WDP_REPORT",
+        "to": "PROJECTION",
+        "status": "OPEN",
+        "relation": "Report determinacy and trajectory estimate",
+        "next_check": "Specify the observable pairing and residual for a single rational executable trajectory. Check that its chosen target and one-step residual satisfy the Duhamel premises.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/po/caqd.rs:60"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA",
@@ -565,7 +669,35 @@
         "authority_effect": "None",
         "premise_source": "declared"
       }
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "WDP_REPORT",
+        "to": "CODA",
+        "status": "OPEN",
+        "relation": "Fiber obstruction across presentations",
+        "next_check": "Choose one common state carrier, report and target. Transport the equality and target-difference witnesses between the two definitions.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42"
+        ]
+      },
+      {
+        "from": "PROJECTION",
+        "to": "CODA",
+        "status": "OPEN",
+        "relation": "Trajectory residual crossing the layer boundary",
+        "next_check": "Pass a rational trajectory residual and its norm to one CODA stage. Verify that the stage charges the same residual bound on the same input.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/pipeline.rs:42"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_FOC",
@@ -607,7 +739,22 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| FOC | [read] `Coda.FOC.repair_refl` `[propext, Quot.sound]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/FOC.lean#L12) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/axiom_report.txt#L52) | [read] Repair equivalence is reflexive in the supplied repair submodule. The runtime FOC stage has an exact rational residual contract. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer1_foc.rs#L30) | [inferred] Supply the repair image, coordinate norms and weights. Compare exact primal and dual certificates with the declared repair quotient; the archived real-norm statement is broader. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/README.md#L1) |"
+    "correspondence_evidence": "| FOC | [read] `Coda.FOC.repair_refl` `[propext, Quot.sound]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/FOC.lean#L12) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/axiom_report.txt#L52) | [read] Repair equivalence is reflexive in the supplied repair submodule. The runtime FOC stage has an exact rational residual contract. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer1_foc.rs#L30) | [inferred] Supply the repair image, coordinate norms and weights. Compare exact primal and dual certificates with the declared repair quotient; the archived real-norm statement is broader. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/README.md#L1) |",
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_FOC",
+        "status": "CONDITIONAL",
+        "relation": "Finite rational implementation of a repair layer",
+        "next_check": "Match one supplied repair image and weight vector to the Rust oracle. Replay a primal and dual certificate for that quotient.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/FOC.lean:12",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer1_foc.rs:30"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_MUR",
@@ -785,7 +932,22 @@
         }
       ],
       "missing_edge": "Construct the two supplied actions and composite action certificates for one runtime handoff and prove the decoder equations."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_MUR",
+        "status": "CONDITIONAL",
+        "relation": "Finite transport composition",
+        "next_check": "Bind the runtime’s two action certificates and composite to one typed action. Test the equality of their outputs and refusal on a mismatched middle boundary.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T01CertificatePasting.lean:79",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer2_mur.rs:14"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_CS",
@@ -876,7 +1038,27 @@
       ],
       "binary_tables_per_copy": 5460,
       "scope": "The Lean decoder equivalence uses a section of the realized report image. Extracting a collision from failed fiber constancy assumes decidable output equality and decidable collision. Rust checks the collision predicate on supplied aligned tables. Runtime use needs to bind state, witness and query to the same carrier."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_CS",
+        "status": "CONDITIONAL",
+        "relation": "Local collision proof and coarse-to-fine runtime map",
+        "next_check": "Identify a declared coarse report, fine report and target in the native carrier. Replay the Bool-pair collision and one factorable input on that map.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:31",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer3_cs.rs:78"
+        ],
+        "same_name_local_proof": {
+          "target": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:64",
+          "call": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:66",
+          "local_decl": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean:39"
+        }
+      }
+    ]
   },
   {
     "id": "CODA_CS_Q",
@@ -915,7 +1097,22 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| CS–Q | [read] `Coda.CSQ.lipschitz_access` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Algebra.lean#L156) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/axiom_report.txt#L26) | [read] An assumed Lipschitz bound, monotone scale and distance-to-sample bound imply the scaled query error bound. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer4_cs_q.rs#L125) | [inferred] Admit a distance/order and an adequacy bound. Compare declared-separation and refusal branches; an observed coordinate gap does not select a continuum decoder. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/README.md#L1) |"
+    "correspondence_evidence": "| CS–Q | [read] `Coda.CSQ.lipschitz_access` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Algebra.lean#L156) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/axiom_report.txt#L26) | [read] An assumed Lipschitz bound, monotone scale and distance-to-sample bound imply the scaled query error bound. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer4_cs_q.rs#L125) | [inferred] Admit a distance/order and an adequacy bound. Compare declared-separation and refusal branches; an observed coordinate gap does not select a continuum decoder. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/README.md#L1) |",
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_CS_Q",
+        "status": "CONDITIONAL",
+        "relation": "Assumed Lipschitz bound and runtime separation",
+        "next_check": "Give one exact metric, scale and approximation bound with a known separating pair. Prove the runtime predicate uses that bound before claiming a decoder.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Algebra.lean:156",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer4_cs_q.rs:125"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_Q",
@@ -958,7 +1155,22 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| Q | [read] `Coda.Q.completion_complete` `[propext, Classical.choice, Quot.sound]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Algebra.lean#L8) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/axiom_report.txt#L12) | [read] The metric completion of an admitted metric space is complete under the archived Mathlib construction. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer5_q.rs#L16) | [inferred] Supply the metric, completion, target and sound enclosure map. Rational interval order alone cannot establish the limit or a physical interpretation. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/README.md#L1) |"
+    "correspondence_evidence": "| Q | [read] `Coda.Q.completion_complete` `[propext, Classical.choice, Quot.sound]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Algebra.lean#L8) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/axiom_report.txt#L12) | [read] The metric completion of an admitted metric space is complete under the archived Mathlib construction. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer5_q.rs#L16) | [inferred] Supply the metric, completion, target and sound enclosure map. Rational interval order alone cannot establish the limit or a physical interpretation. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/README.md#L1) |",
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_Q",
+        "status": "CONDITIONAL",
+        "relation": "Completion theorem and interval execution",
+        "next_check": "Provide an explicit embedding into the admitted completion and a sound enclosure map. Replay one exact boundary on the resulting representation.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Algebra.lean:8",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer5_q.rs:16"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_A",
@@ -999,7 +1211,22 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| A | [read] `Coda.A.residual_zero_iff` `[propext]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/A.lean#L120) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/axiom_report.txt#L65) | [read] The residual x − Cx vanishes iff the supplied linear map fixes x. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer6_a.rs#L17) | [inferred] Identify the projection, kernel, and quotient split. Positive residual and terminal standing are different predicates. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/README.md#L1) |"
+    "correspondence_evidence": "| A | [read] `Coda.A.residual_zero_iff` `[propext]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/A.lean#L120) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/axiom_report.txt#L65) | [read] The residual x − Cx vanishes iff the supplied linear map fixes x. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer6_a.rs#L17) | [inferred] Identify the projection, kernel, and quotient split. Positive residual and terminal standing are different predicates. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/README.md#L1) |",
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_A",
+        "status": "CONDITIONAL",
+        "relation": "Algebraic projection and dispatch residual",
+        "next_check": "Bind the implemented fixed-point predicate to the projection and its kernel. Include a nonzero-residual case and a separate check on standing.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/A.lean:120",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer6_a.rs:17"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_OR",
@@ -1071,7 +1298,22 @@
         "fda_tokens": 0,
         "overlap_control_pairs": 1
       }
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_OR",
+        "status": "CONDITIONAL",
+        "relation": "Checked overlap and received flags",
+        "next_check": "Represent the sections and restrictions behind one overlap record. Check compatible, incompatible and empty-cover controls against the claimed gluing condition.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:21",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer7_or.rs:18"
+        ]
+      }
+    ]
   },
   {
     "id": "CODA_FDA",
@@ -1199,7 +1441,27 @@
         "fda_tokens": 0,
         "overlap_control_pairs": 1
       }
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_FDA",
+        "status": "CONDITIONAL",
+        "relation": "Local obstruction and routed standing",
+        "next_check": "Bind a supplied checker and an independently verified grant to the same artifact and act. Compare a truth failure with a mandate failure in the terminal result.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:74",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer8_fda.rs:37"
+        ],
+        "same_name_local_proof": {
+          "target": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:40",
+          "call": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean:42",
+          "local_decl": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Foundations.lean:27"
+        }
+      }
+    ]
   },
   {
     "id": "CODA_GTLA",
@@ -1238,7 +1500,22 @@
     "hypotheses": [
       "The corresponding component archive supplies its mathematical carrier and laws. The current runtime implements a finite contract."
     ],
-    "correspondence_evidence": "| GTLA | [read] `CodaGtla.eraseTrace_comp` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T01SpanPullback.lean#L36) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/axiom_report.txt#L24) | [read] The archived trace erasure commutes with composition of the supplied traces. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer9_coda_gtla.rs#L22) | [inferred] Supply trace/span representations and cost. Prove erasure and terminal classification correspond for one runtime trace; intensional work is not a provider invoice. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/README.md#L1) |"
+    "correspondence_evidence": "| GTLA | [read] `CodaGtla.eraseTrace_comp` `[]`. [Lean](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T01SpanPullback.lean#L36) [axiom report](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/axiom_report.txt#L24) | [read] The archived trace erasure commutes with composition of the supplied traces. [Rust](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_wdp/src/coda/layer9_coda_gtla.rs#L22) | [inferred] Supply trace/span representations and cost. Prove erasure and terminal classification correspond for one runtime trace; intensional work is not a provider invoice. [source](https://github.com/dbccpage/omega_codex/blob/368ce91b501b69ef8a09bab567e964514fc33a51/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/README.md#L1) |",
+    "incoming_edge_audit": [
+      {
+        "from": "CODA",
+        "to": "CODA_GTLA",
+        "status": "CONDITIONAL",
+        "relation": "Erasure and runtime composition",
+        "next_check": "Map two recorded traces to the admitted span objects and compare erasure before and after composition. Freeze the cost label separately.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean:50",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T01SpanPullback.lean:36",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine/crates_rs/omega_wdp/src/coda/layer9_coda_gtla.rs:22"
+        ]
+      }
+    ]
   },
   {
     "id": "OBSERVERS",
@@ -1639,7 +1916,35 @@
           "line": 382
         }
       ]
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "WDP_REPORT",
+        "to": "OBSERVERS",
+        "status": "OPEN",
+        "relation": "Single report fiber and compatible report family",
+        "next_check": "Specify the common carrier and the union cover with its selector. Prove that the compatible local functions define the same target as the global report on one declared task.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g04/src/holonomy_census.rs:55"
+        ]
+      },
+      {
+        "from": "CODA_OR",
+        "to": "OBSERVERS",
+        "status": "OPEN",
+        "relation": "Pair overlaps and a selectable cover",
+        "next_check": "Turn the native overlap records into local functions with verified overlap equality and a selector on the union. Replay an incomplete cover.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:21",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g04/src/holonomy_census.rs:55"
+        ]
+      }
+    ]
   },
   {
     "id": "WITNESS_LICENCE",
@@ -1665,6 +1970,16 @@
         "evidence_tag": "ran",
         "axiom_ref": null,
         "signature_excerpt": "theorem triad_initial : Initial3 triad3"
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+        "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
+        "axioms": [
+          "Quot.sound"
+        ],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "signature_excerpt": "theorem exclusion_not_loss :\n    Initial d2 ∧ (∀ s : Lic Bool, Irrefl s → ∀ c x y, ¬ s.L c x y)"
       }
     ],
     "code_ref": [
@@ -1681,6 +1996,36 @@
     ],
     "hypotheses": [
       "L implies endpoint distinction and SelD distinguishes the licensor from both endpoints. The licensed structure also carries symmetry and no reverse licence. The side branch supplies the licence."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "POINTED_FLOOR",
+        "to": "WITNESS_LICENCE",
+        "status": "PROVED",
+        "relation": "Formal comparison of two different witness classes",
+        "next_check": "The established comparison retains directed initiality while excluding a licence on Bool. For a new typed witness, supply the licensor, the directed ends and an invocation grant.",
+        "evidence_tag": "ran",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs:1",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:344"
+        ],
+        "formal_application": {
+          "theorem": "WitnessedDifference.ExternalWitness.exclusion_not_loss",
+          "file": "lean4/WitnessedDifference/ExternalWitness.lean",
+          "decl_line": 342,
+          "application_line": 344,
+          "applies": "WitnessedDifference.PointedInitiality.d2_initial",
+          "axioms": [
+            "Quot.sound"
+          ],
+          "narrow_scope": "Conjunction of directed initiality and impossibility of a licence in any irreflexive licensed relation on Bool.",
+          "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:342",
+          "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:344"
+        }
+      }
     ]
   },
   {
@@ -1715,6 +2060,21 @@
     ],
     "hypotheses": [
       "Seven supplied tags and ordered declarations. The checked predicate is gate admission, before payload construction."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "WDP_REPORT",
+        "to": "WITNESS_GATE",
+        "status": "OPEN",
+        "relation": "Nominal tag admission and observation evidence",
+        "next_check": "Define the typed payload of one declared tag adapter. Prove equality and target preservation on one admitted report and refusal on a misbound payload.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/wdp/chapters/ch02_residuals_witness.rs:106"
+        ]
+      }
     ]
   },
   {
@@ -1927,7 +2287,35 @@
           "line": 219
         }
       ]
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "WDP_REPORT",
+        "to": "PRICED_OBSERVATION",
+        "status": "OPEN",
+        "relation": "Fiber criterion and a finite query model",
+        "next_check": "Encode the realized image and target as the initial report and target in one priced instance. Specify exactly which queries split a mixed fiber.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g09/tests/priced_observation_digests.rs:13"
+        ]
+      },
+      {
+        "from": "OBSERVERS",
+        "to": "PRICED_OBSERVATION",
+        "status": "OPEN",
+        "relation": "Observation model and purchasable reads",
+        "next_check": "Identify one callable authenticated observer with a deterministic outcome and integer cost. Check that the supplied selector corresponds to observations the policy can obtain.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g09/tests/priced_observation_digests.rs:13"
+        ]
+      }
+    ]
   },
   {
     "id": "LGGR",
@@ -2391,7 +2779,48 @@
       "runtime_measures": "Weighted L1 cost of the supplied edit. For D=I and Q assembled from selected edge-coordinate rows, rank(QD)=rank(D) exactly when every coordinate is selected. An empty selection supplies the zero row.",
       "relation": "The Lean integer fixture and native exact rank test both exhibit coordinate invisibility, on distinct admitted spaces.",
       "missing_edge": "Identify the image of the actual Woland defect presentation and prove the selected report map separates target values on that image. Connect the resulting witnesses to an admitted Woland verdict and benchmark intervention. The declared graph route and integer fixture leave this open."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "PROJECTION",
+        "to": "LGGR",
+        "status": "OPEN",
+        "relation": "Residual estimate and a local-to-global decision",
+        "next_check": "Give a task with a projection residual and a prescribed local rule. Exhibit a mixed verdict fiber or prove the residual threshold separates it.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lggr/descent.py:33"
+        ]
+      },
+      {
+        "from": "WDP_REPORT",
+        "to": "LGGR",
+        "status": "OPEN",
+        "relation": "Report collision and the runtime local verdict",
+        "next_check": "Exhibit two admitted cases that share the implemented local report and differ on the global validity predicate. Bind the separator to its recorded report.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lggr/descent.py:33"
+        ]
+      },
+      {
+        "from": "CODA_OR",
+        "to": "LGGR",
+        "status": "OPEN",
+        "relation": "Gluing and global validity",
+        "next_check": "Use a real shared boundary to test gluing. Separately show that the global evaluator factors into the local checks, or give a compatible family rejected by the global evaluator.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean:21",
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lggr/descent.py:33"
+        ]
+      }
+    ]
   },
   {
     "id": "ACTORS_POOL",
@@ -2532,7 +2961,35 @@
       "scope": "Exact worst-case unit-cost acquisition of every actor on n points by adaptive pair-equality probes with a readout. For the finite Rust test, every represented four-point family was checked.",
       "remaining": "Woland correspondence of task, family, observable and price.",
       "evidence_tag": "ran"
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "OBSERVERS",
+        "to": "ACTORS_POOL",
+        "status": "OPEN",
+        "relation": "Reported evidence and seat presentations",
+        "next_check": "Map two runtime seat observations with authentication and restrictions to the finite presentation maps used by Knows.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:188",
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/lean/ResearchInstitutionForces/Joint.lean:35",
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/model.py:39"
+        ]
+      },
+      {
+        "from": "LGGR",
+        "to": "ACTORS_POOL",
+        "status": "OPEN",
+        "relation": "Local verdicts and pooled knowledge",
+        "next_check": "Use a pair sharing local verdicts to test whether the joint presentation or the recorded ballot map separates the intended target.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/lean/ResearchInstitutionForces/Joint.lean:35",
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/model.py:39"
+        ]
+      }
+    ]
   },
   {
     "id": "INSTITUTIONS",
@@ -2892,7 +3349,35 @@
         "evidence_tag": "inferred",
         "statement": "A Woland-to-institution bridge still needs a consuming action that binds the candidate, evaluator, action and scope to an independently issued mandate. Identify the evaluation and mandate as separately verifiable inputs, and reject stale candidates, transferred testimony and mismatched action scopes. The report operation establishes a useful bound transition path on its own task."
       }
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "ACTORS_POOL",
+        "to": "INSTITUTIONS",
+        "status": "OPEN",
+        "relation": "Joint information and institutional evidence",
+        "next_check": "Map the declared joint reports into one institutional evidence state. Check how withdrawal changes available information without changing the independent grant rule.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/lean/ResearchInstitutionForces/Joint.lean:35",
+          "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:12",
+          "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:witnessed_decisions/institution.py:159"
+        ]
+      },
+      {
+        "from": "PRICED_OBSERVATION",
+        "to": "INSTITUTIONS",
+        "status": "OPEN",
+        "relation": "Read budget and institutional action",
+        "next_check": "Use one finite evidence request with an admitted outcome and cost. Bind the acquisition result separately to the institution’s evaluation and authorization rules.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:12",
+          "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:witnessed_decisions/institution.py:159"
+        ]
+      }
+    ]
   },
   {
     "id": "PFP",
@@ -3576,7 +4061,35 @@
       },
       "graph_scope": "Graph shape accepts the declared candidate reference and a well-formed rational vector. The challenge action checks the dual bound and rejects a zero value for consistency.",
       "missing_edge": "Show that the Woland caller keeps the candidate and exact mathematical check bound to the same frozen task. A V2 decode receipt carries no generation-enforcement assertion."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "INSTITUTIONS",
+        "to": "PFP",
+        "status": "OPEN",
+        "relation": "Institutional grants and packet authority",
+        "next_check": "Encode one proposal, assessment and grant in a declared packet. Prove the adapter cannot authorize the proposal when approval evidence or mandate is absent.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@16e81caa5226b4b97bd4c92bcb55b2b85719d64d:lean4/Institution.lean:12",
+          "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:205",
+          "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:pfp/use_cases/pfp_proposal.py:48"
+        ]
+      },
+      {
+        "from": "WDP_REPORT",
+        "to": "PFP",
+        "status": "OPEN",
+        "relation": "Candidate comparison and detector adequacy",
+        "next_check": "Specify the report consumed by one PFP checker and the target on candidate states. Test a same-report pair with divergent truth.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ComponentReports.lean:37",
+          "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:205",
+          "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:pfp/use_cases/pfp_proposal.py:48"
+        ]
+      }
+    ]
   },
   {
     "id": "WOLAND",
@@ -28676,7 +29189,87 @@
       "tests_passed": 2,
       "scope": "Two extracted decision methods. WAL I/O and the runtime call path are outside this test.",
       "missing_edge": "Bind carrier, report and target to the frozen task and prove coverage or completeness. Bind constant names to actual overlap elements and evaluate the joint target."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "PFP",
+        "to": "WOLAND",
+        "status": "OPEN",
+        "relation": "Packet admission and bound host verdict",
+        "next_check": "Follow one v4 action from typed request to current candidate and retained checker receipt. Require rejection of a stale action, candidate or reply binding.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "proposal_fidelity_protocol_pfp@0e47e7fe9bdfa39815ee2a73e553f50a224f763f:lean4/FidelityAdequacy.lean:205",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
+        ]
+      },
+      {
+        "from": "LGGR",
+        "to": "WOLAND",
+        "status": "OPEN",
+        "relation": "Separating reports and empirical solve gain",
+        "next_check": "Freeze a task with a mixed public-report fiber and an admitted paid separator. Compare the host’s classification against the frozen exact target and measure the gain separately.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
+        ]
+      },
+      {
+        "from": "ACTORS_POOL",
+        "to": "WOLAND",
+        "status": "OPEN",
+        "relation": "Reports, quorum ballots and decision adequacy",
+        "next_check": "Encode the specified seat transcripts and ballots. Find a clean-quorum transcript with a wrong target or prove the declared transcript class excludes it.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/institution_forces/lean/ResearchInstitutionForces/Joint.lean:35",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
+        ]
+      },
+      {
+        "from": "WITNESS_GATE",
+        "to": "WOLAND",
+        "status": "OPEN",
+        "relation": "Seven tags and the seat-role adapter",
+        "next_check": "Map one configured seat and operation to a versioned tag permission. Verify the constructed payload and current grant after the nominal gate passes.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/WitnessRoleAdapter.lean:27",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
+        ]
+      },
+      {
+        "from": "PRICED_OBSERVATION",
+        "to": "WOLAND",
+        "status": "OPEN",
+        "relation": "Exact policy and measured host costs",
+        "next_check": "Bind the requested read to the actual report and meter. Compare the reported worst-case query cost and billed or rated run cost on a declared basis.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
+        ]
+      },
+      {
+        "from": "WITNESS_LICENCE",
+        "to": "WOLAND",
+        "status": "OPEN",
+        "relation": "Distinct endpoints and performed witnessing",
+        "next_check": "Fix the authenticated licensor, two endpoints and their artifact binding for one invocation. Show evidence of performance and current authority independently of nominal roles.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/ExternalWitness.lean:140",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_ppo/architecture_review/woland_quorum_checker_redesign_2026-11-12/report.md:1142",
+          "anomalon@063b897e8bd41368c808b0ea7af3033c87079144:omega_engine_woland/use_cases/teamwork/verdict.py:126"
+        ]
+      }
+    ]
   },
   {
     "id": "TFQ_SIDE",
@@ -28784,7 +29377,35 @@
         "observed": 0
       },
       "missing_edge": "State the native graph admission and prove that its walk-to-edge map preserves each oriented edge identity. With parallel edges, require edge IDs in the walk or use a separate verified constructor. This side branch supplies no inference about Woland."
-    }
+    },
+    "incoming_edge_audit": [
+      {
+        "from": "PROJECTION",
+        "to": "TFQ_SIDE",
+        "status": "OPEN",
+        "relation": "Discrete estimate and real norm setting",
+        "next_check": "Specify a concrete embedding and prove preservation of the norm and pairing laws needed for the selected real-space theorem.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:84",
+          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:code/rust/src/chsh_norm_admission/tests/replay.rs:19"
+        ]
+      },
+      {
+        "from": "CODA_Q",
+        "to": "TFQ_SIDE",
+        "status": "OPEN",
+        "relation": "Metric completion and quantum-structural premises",
+        "next_check": "Supply the real geometry and parallelogram premise explicitly. Check which completion maps preserve those laws on the selected carrier.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Algebra.lean:8",
+          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:lean4/CHSHNormAdmission.lean:84",
+          "theory_of_finite_quantum_mechanics@99eeda8e8f2bcacac60bac36c96c76513c066cae:code/rust/src/chsh_norm_admission/tests/replay.rs:19"
+        ]
+      }
+    ]
   },
   {
     "id": "HIDDEN_CHORD",
@@ -28814,6 +29435,17 @@
         "evidence_tag": "ran",
         "axiom_ref": null,
         "signature_excerpt": "theorem cheapest_adaptive_policy (mask : EdgeBits) (outer : OuterBits) (price : Fin 3 → Nat)\n    {n₀ n₁ : Nat} (h₀ : minimumCost mask (complete outer false) = some n₀)\n    (h₁ : minimumCost mask (complete outer true) = some n₁) :\n    (∃ i, price i = cheapest price ∧ RepairCorrect mask outer price (readOnce i) bothStates ∧\n      wc (instanceFor outer price) (readOnce i) bothStates = cheapest price) ∧\n    ∀ t, RepairCorrect mask outer price t bothStates →\n      cheapest price ≤ wc (instanceFor outer price) t bothStates"
+      },
+      {
+        "ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+        "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "evidence_tag": "ran",
+        "axiom_ref": null,
+        "signature_excerpt": "theorem adaptiveOpt_eq_cheapest (mask : EdgeBits) (outer : OuterBits) (price : Fin 3 → Nat)\n    {n₀ n₁ : Nat} (h₀ : minimumCost mask (complete outer false) = some n₀)\n    (h₁ : minimumCost mask (complete outer true) = some n₁) :\n    adaptiveOpt (instanceFor outer price) = .fin (cheapest price)"
       }
     ],
     "code_ref": [
@@ -28839,6 +29471,50 @@
     "evidence_tag": "ran",
     "verification_ref": [
       "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md:84"
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "LGGR",
+        "to": "HIDDEN_CHORD",
+        "status": "OPEN",
+        "relation": "Locally repairable square and hidden completion",
+        "next_check": "Give an explicit comparison between the editable square’s common-edit obstruction and the two-completion observation report. State which two visible inputs and permissions are identified.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11:lean4/LggrVII.lean:56",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g08/tests/test_editable_chord_square.rs:269"
+        ]
+      },
+      {
+        "from": "PRICED_OBSERVATION",
+        "to": "HIDDEN_CHORD",
+        "status": "PROVED",
+        "relation": "Formal specialization of adaptive optimization",
+        "next_check": "The application is established at the supplied two-state instance. A new graph requires its own finite state space, observers, edit targets and cost model.",
+        "evidence_tag": "ran",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/PricedObservation.lean:697",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/HiddenChordSquare.lean:92",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g08/tests/test_editable_chord_square.rs:269",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:212"
+        ],
+        "formal_application": {
+          "theorem": "WitnessedDifference.PricedHiddenChordSquare.adaptiveOpt_eq_cheapest",
+          "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+          "decl_line": 207,
+          "application_line": 212,
+          "applies": "OmegaCodex.PricedObservation.adaptiveOpt_spec",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "narrow_scope": "The generic optimizer returns the minimum read price in the two-state instance under the two feasibility hypotheses.",
+          "theorem_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:207",
+          "application_ref": "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PricedHiddenChordSquare.lean:212"
+        }
+      }
     ]
   },
   {
@@ -28893,6 +29569,21 @@
     ],
     "hypotheses": [
       "Supplied proposition-valued single-edge relation, one-occurrence quiver or enumerated Boolean presentation with completeness as appropriate. The principle of unique choice appears inside the theorem statement."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "POINTED_FLOOR",
+        "to": "POINTING_EXTRACTION",
+        "status": "OPEN",
+        "relation": "Universal pointed object and extraction of a point",
+        "next_check": "Specify a complete enumerated presentation or uniform uniqueness-choice hypothesis for the supplied relation. The initial pointed object assumes the pointing as data.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointedInitiality.lean:160",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/WitnessedDifference/PointingExtraction.lean:138",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/src/spine/supply.rs:1"
+        ]
+      }
     ]
   },
   {
@@ -28956,6 +29647,21 @@
     ],
     "hypotheses": [
       "Natural inputs and a supplied common weight for the equal-weight identities. The prose separately admits linear gauges and graph automorphisms."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "PROJECTION",
+        "to": "GAUGE_UNIFORMITY_BRIDGE",
+        "status": "OPEN",
+        "relation": "Residual bound and norm classification",
+        "next_check": "State one admissible Banach presheaf, compatible gauge class and bounded-linear symmetry condition. Check whether they exclude the weighted and cross-edge controls.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:36",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs:39"
+        ]
+      }
     ]
   },
   {
@@ -29025,6 +29731,21 @@
     ],
     "hypotheses": [
       "An integer potential with periodic endpoint equality. The archived norm argument additionally supplies Euclidean stalks, homogeneity, faithfulness, rotation transitivity and outer additivity."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "GAUGE_UNIFORMITY_BRIDGE",
+        "to": "ROTATION_GAUGE_BRIDGE",
+        "status": "OPEN",
+        "relation": "Gauge classification and rotation-invariant norm",
+        "next_check": "Prove transitivity on the declared stalk’s equal-radius points and separately derive additivity over the prescribed outer components.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean:36",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:16",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs:39"
+        ]
+      }
     ]
   },
   {
@@ -29099,6 +29820,21 @@
     ],
     "hypotheses": [
       "Supplied deterministic ±1 outcomes and the defined PR-box correlator. The graph-state prose additionally needs a state, trajectory, time, marginals and metric."
+    ],
+    "incoming_edge_audit": [
+      {
+        "from": "PROJECTION",
+        "to": "GRAPH_MINIMAX_BRIDGE",
+        "status": "OPEN",
+        "relation": "Trajectory estimate and graph-state minimax",
+        "next_check": "Define the graph-state trajectory, accessible marginals, metric and competitors. Prove the minimax lower bound for that declared class.",
+        "evidence_tag": "inferred",
+        "source_refs": [
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/CAQD/Duhamel.lean:75",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:12",
+          "omega_codex@368ce91b501b69ef8a09bab567e964514fc33a51:code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs:39"
+        ]
+      }
     ]
   },
   {
@@ -29191,6 +29927,7 @@
         "'ReviewNormalization.boolCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]",
         "'ReviewNormalization.twoOutcomeNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]"
       ]
-    }
+    },
+    "incoming_edge_audit": []
   }
 ]
