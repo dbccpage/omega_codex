@@ -1,0 +1,501 @@
+F2ScoreBounds.addModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (w v : F2FundamentalCalculus.Modulus R) (t : R) :
+  (F2ScoreBounds.addModulus w v).value t = w.value t + v.value t
+F2ScoreBounds.scaleModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) (hc : 0 ≤ c)
+  (w : F2FundamentalCalculus.Modulus R) (t : R) : (F2ScoreBounds.scaleModulus c hc w).value t = c * w.value t
+F2ScoreBounds.lipschitzModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (L : R) (hL : 0 ≤ L) (t : R) :
+  (F2ScoreBounds.lipschitzModulus L hL).value t = L * t
+F2ScoreBounds.boundedBy_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : F2IntervalDomain.UnitPoint R → R} {B : R}
+  (hf : F2ScoreBounds.BoundedBy f B) : 0 ≤ B
+F2ScoreBounds.boundedBy_mono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : F2IntervalDomain.UnitPoint R → R} {B B' : R}
+  (hf : F2ScoreBounds.BoundedBy f B) (hle : B ≤ B') : F2ScoreBounds.BoundedBy f B'
+F2ScoreBounds.boundedBy_const.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) :
+  F2ScoreBounds.BoundedBy (fun x => c) (WitnessedDifference.LocalCalculus.mag c)
+F2ScoreBounds.boundedBy_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : F2ScoreBounds.BoundedBy (fun x => 0) 0
+F2ScoreBounds.boundedBy_one.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : F2ScoreBounds.BoundedBy (fun x => 1) 1
+F2ScoreBounds.unitPoint_mag_le_one.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x : F2IntervalDomain.UnitPoint R) :
+  WitnessedDifference.LocalCalculus.mag x.val ≤ 1
+F2ScoreBounds.boundedBy_val.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] : F2ScoreBounds.BoundedBy (fun x => x.val) 1
+F2ScoreBounds.boundedBy_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : F2IntervalDomain.UnitPoint R → R} {B : R}
+  (hf : F2ScoreBounds.BoundedBy f B) : F2ScoreBounds.BoundedBy (fun x => -f x) B
+F2ScoreBounds.boundedBy_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : F2IntervalDomain.UnitPoint R → R} {Bf Bg : R}
+  (hf : F2ScoreBounds.BoundedBy f Bf) (hg : F2ScoreBounds.BoundedBy g Bg) :
+  F2ScoreBounds.BoundedBy (fun x => f x + g x) (Bf + Bg)
+F2ScoreBounds.boundedBy_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : F2IntervalDomain.UnitPoint R → R} {Bf Bg : R}
+  (hf : F2ScoreBounds.BoundedBy f Bf) (hg : F2ScoreBounds.BoundedBy g Bg) :
+  F2ScoreBounds.BoundedBy (fun x => f x - g x) (Bf + Bg)
+F2ScoreBounds.boundedBy_scale.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) {f : F2IntervalDomain.UnitPoint R → R}
+  {B : R} (hf : F2ScoreBounds.BoundedBy f B) :
+  F2ScoreBounds.BoundedBy (fun x => c * f x) (WitnessedDifference.LocalCalculus.mag c * B)
+F2ScoreBounds.boundedBy_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f g : F2IntervalDomain.UnitPoint R → R} {Bf Bg : R}
+  (hf : F2ScoreBounds.BoundedBy f Bf) (hg : F2ScoreBounds.BoundedBy g Bg) :
+  F2ScoreBounds.BoundedBy (fun x => f x * g x) (Bf * Bg)
+F2ScoreBounds.boundedBy_one_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {D : F2IntervalDomain.UnitPoint R → R} {BD : R}
+  (hD : F2ScoreBounds.BoundedBy D BD) : F2ScoreBounds.BoundedBy (fun x => 1 - D x) (1 + BD)
+F2ScoreBounds.boundedBy_one_sub_unit.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {D : F2IntervalDomain.UnitPoint R → R}
+  (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ D x) (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), D x ≤ 1) :
+  F2ScoreBounds.BoundedBy (fun x => 1 - D x) 1
+F2ScoreBounds.unit_step_mag_le_one.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : F2IntervalDomain.UnitPoint R) :
+  WitnessedDifference.LocalCalculus.mag (y.val - x.val) ≤ 1
+F2ScoreBounds.const_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun x => c) (fun x => 0) x y = 0
+F2ScoreBounds.const_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) :
+  F2FundamentalCalculus.LinearControl (fun x => c) (fun x => 0) F2FundamentalCalculus.zeroModulus
+F2ScoreBounds.val_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => t.val) (fun x => 1) x y = 0
+F2ScoreBounds.val_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] :
+  F2FundamentalCalculus.LinearControl (fun t => t.val) (fun x => 1) F2FundamentalCalculus.zeroModulus
+F2ScoreBounds.control_congr.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F F' g g' : F2IntervalDomain.UnitPoint R → R}
+  {w : F2FundamentalCalculus.Modulus R} (hF : ∀ (x : F2IntervalDomain.UnitPoint R), F x = F' x)
+  (hg : ∀ (x : F2IntervalDomain.UnitPoint R), g x = g' x) (hc : F2FundamentalCalculus.LinearControl F g w) :
+  F2FundamentalCalculus.LinearControl F' g' w
+F2ScoreBounds.control_mono_modulus.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F g : F2IntervalDomain.UnitPoint R → R}
+  {w v : F2FundamentalCalculus.Modulus R} (hc : F2FundamentalCalculus.LinearControl F g w)
+  (hle : ∀ (t : R), 0 ≤ t → w.value t ≤ v.value t) : F2FundamentalCalculus.LinearControl F g v
+F2ScoreBounds.remainder_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F G g h : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => F t + G t) (fun t => g t + h t) x y =
+    F2FundamentalCalculus.remainder F g x y + F2FundamentalCalculus.remainder G h x y
+F2ScoreBounds.remainder_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => -F t) (fun t => -g t) x y = -F2FundamentalCalculus.remainder F g x y
+F2ScoreBounds.remainder_scale.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) (F g : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => c * F t) (fun t => c * g t) x y =
+    c * F2FundamentalCalculus.remainder F g x y
+F2ScoreBounds.one_sub_increment.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (D : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) : 1 - D y - (1 - D x) = -(D y - D x)
+F2ScoreBounds.one_sub_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (D h : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => 1 - D t) (fun t => -h t) x y = -F2FundamentalCalculus.remainder D h x y
+F2ScoreBounds.control_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F G g h : F2IntervalDomain.UnitPoint R → R}
+  {w v : F2FundamentalCalculus.Modulus R} (hF : F2FundamentalCalculus.LinearControl F g w)
+  (hG : F2FundamentalCalculus.LinearControl G h v) :
+  F2FundamentalCalculus.LinearControl (fun t => F t + G t) (fun t => g t + h t) (F2ScoreBounds.addModulus w v)
+F2ScoreBounds.control_neg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F g : F2IntervalDomain.UnitPoint R → R}
+  {w : F2FundamentalCalculus.Modulus R} (hF : F2FundamentalCalculus.LinearControl F g w) :
+  F2FundamentalCalculus.LinearControl (fun t => -F t) (fun t => -g t) w
+F2ScoreBounds.control_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F G g h : F2IntervalDomain.UnitPoint R → R}
+  {w v : F2FundamentalCalculus.Modulus R} (hF : F2FundamentalCalculus.LinearControl F g w)
+  (hG : F2FundamentalCalculus.LinearControl G h v) :
+  F2FundamentalCalculus.LinearControl (fun t => F t - G t) (fun t => g t - h t) (F2ScoreBounds.addModulus w v)
+F2ScoreBounds.control_scale.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) {F g : F2IntervalDomain.UnitPoint R → R}
+  {w : F2FundamentalCalculus.Modulus R} (hF : F2FundamentalCalculus.LinearControl F g w) :
+  F2FundamentalCalculus.LinearControl (fun t => c * F t) (fun t => c * g t)
+    (F2ScoreBounds.scaleModulus (WitnessedDifference.LocalCalculus.mag c) ⋯ w)
+F2ScoreBounds.one_sub_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {D h : F2IntervalDomain.UnitPoint R → R}
+  {v : F2FundamentalCalculus.Modulus R} (hD : F2FundamentalCalculus.LinearControl D h v) :
+  F2FundamentalCalculus.LinearControl (fun t => 1 - D t) (fun t => -h t) v
+F2ScoreBounds.lipConst_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {g : F2IntervalDomain.UnitPoint R → R} {Bg : R}
+  (hg : F2ScoreBounds.BoundedBy g Bg) (w : F2FundamentalCalculus.Modulus R) : 0 ≤ F2ScoreBounds.lipConst Bg w
+F2ScoreBounds.increment_bound_of_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F g : F2IntervalDomain.UnitPoint R → R} {Bg : R}
+  {w : F2FundamentalCalculus.Modulus R} (hF : F2FundamentalCalculus.LinearControl F g w)
+  (hg : F2ScoreBounds.BoundedBy g Bg) (x y : F2IntervalDomain.UnitPoint R) :
+  WitnessedDifference.LocalCalculus.mag (F2FundamentalCalculus.increment F x y) ≤
+    F2ScoreBounds.lipConst Bg w * WitnessedDifference.LocalCalculus.mag (y.val - x.val)
+F2ScoreBounds.linear_three_sub.{u} {S : Type u} [Lean.Grind.CommRing S] (p q r lg lh : S) :
+  p + q + r - (lg + lh) = q - lg + (r - lh) + p
+F2ScoreBounds.remainder_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F G g h : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => F t * G t) (fun t => g t * G t + F t * h t) x y =
+    F2FundamentalCalculus.remainder F g x y * G x + F x * F2FundamentalCalculus.remainder G h x y +
+      F2FundamentalCalculus.increment F x y * F2FundamentalCalculus.increment G x y
+F2ScoreBounds.productModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F G g h : F2IntervalDomain.UnitPoint R → R}
+  {BF BG Bg Bh : R} (hBF : F2ScoreBounds.BoundedBy F BF) (hBG : F2ScoreBounds.BoundedBy G BG)
+  (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh) (w v : F2FundamentalCalculus.Modulus R)
+  (t : R) :
+  (F2ScoreBounds.productModulus hBF hBG hBg hBh w v).value t =
+    BG * w.value t + BF * v.value t + F2ScoreBounds.lipConst Bg w * F2ScoreBounds.lipConst Bh v * t
+F2ScoreBounds.control_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {F G g h : F2IntervalDomain.UnitPoint R → R}
+  {BF BG Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R} (hF : F2FundamentalCalculus.LinearControl F g w)
+  (hG : F2FundamentalCalculus.LinearControl G h v) (hBF : F2ScoreBounds.BoundedBy F BF)
+  (hBG : F2ScoreBounds.BoundedBy G BG) (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh) :
+  F2FundamentalCalculus.LinearControl (fun t => F t * G t) (fun t => g t * G t + F t * h t)
+    (F2ScoreBounds.productModulus hBF hBG hBg hBh w v)
+F2ScoreBounds.scoreSlope_eq_mul.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (C D g h : F2IntervalDomain.UnitPoint R → R)
+  (x : F2IntervalDomain.UnitPoint R) : g x * (1 - D x) + C x * -h x = F2ScoreBounds.scoreSlope C D g h x
+F2ScoreBounds.score_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (C D g h : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (F2IntervalDomain.score C D) (F2ScoreBounds.scoreSlope C D g h) x y =
+    F2FundamentalCalculus.remainder C g x y * (1 - D x) - C x * F2FundamentalCalculus.remainder D h x y -
+      F2FundamentalCalculus.increment C x y * F2FundamentalCalculus.increment D x y
+F2ScoreBounds.scoreModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D g h : F2IntervalDomain.UnitPoint R → R}
+  {BC BD Bg Bh : R} (hBC : F2ScoreBounds.BoundedBy C BC) (hBD : F2ScoreBounds.BoundedBy D BD)
+  (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh) (w v : F2FundamentalCalculus.Modulus R)
+  (t : R) :
+  (F2ScoreBounds.scoreModulus hBC hBD hBg hBh w v).value t =
+    (1 + BD) * w.value t + BC * v.value t + F2ScoreBounds.lipConst Bg w * F2ScoreBounds.lipConst Bh v * t
+F2ScoreBounds.score_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D g h : F2IntervalDomain.UnitPoint R → R}
+  {BC BD Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R} (hC : F2FundamentalCalculus.LinearControl C g w)
+  (hD : F2FundamentalCalculus.LinearControl D h v) (hBC : F2ScoreBounds.BoundedBy C BC)
+  (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh) :
+  F2FundamentalCalculus.LinearControl (F2IntervalDomain.score C D) (F2ScoreBounds.scoreSlope C D g h)
+    (F2ScoreBounds.scoreModulus hBC hBD hBg hBh w v)
+F2ScoreBounds.scoreUnitDefectModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D g h : F2IntervalDomain.UnitPoint R → R}
+  {BC Bg Bh : R} (hBC : F2ScoreBounds.BoundedBy C BC) (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ D x)
+  (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), D x ≤ 1) (hBg : F2ScoreBounds.BoundedBy g Bg)
+  (hBh : F2ScoreBounds.BoundedBy h Bh) (w v : F2FundamentalCalculus.Modulus R) (t : R) :
+  (F2ScoreBounds.scoreUnitDefectModulus hBC hD0 hD1 hBg hBh w v).value t =
+    1 * w.value t + BC * v.value t + F2ScoreBounds.lipConst Bg w * F2ScoreBounds.lipConst Bh v * t
+F2ScoreBounds.score_control_unit_defect.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D g h : F2IntervalDomain.UnitPoint R → R}
+  {BC Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R} (hC : F2FundamentalCalculus.LinearControl C g w)
+  (hD : F2FundamentalCalculus.LinearControl D h v) (hBC : F2ScoreBounds.BoundedBy C BC)
+  (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ D x) (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), D x ≤ 1)
+  (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh) :
+  F2FundamentalCalculus.LinearControl (F2IntervalDomain.score C D) (F2ScoreBounds.scoreSlope C D g h)
+    (F2ScoreBounds.scoreUnitDefectModulus hBC hD0 hD1 hBg hBh w v)
+F2ScoreBounds.score_controlled_unit_deriv.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D g h : F2IntervalDomain.UnitPoint R → R}
+  {BC BD Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R} (hC : F2FundamentalCalculus.LinearControl C g w)
+  (hD : F2FundamentalCalculus.LinearControl D h v) (hBC : F2ScoreBounds.BoundedBy C BC)
+  (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh)
+  (a : F2IntervalDomain.UnitPoint R) :
+  F2IntervalDomain.HasUnitDerivAt (F2IntervalDomain.score C D) a (F2ScoreBounds.scoreSlope C D g h a)
+F2ScoreBounds.unit_interior_max_deriv_zero.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {f : F2IntervalDomain.UnitPoint R → R}
+  {a : F2IntervalDomain.UnitPoint R} {v : R} (ha : 0 < a.val) (ha1 : a.val < 1)
+  (hd : F2IntervalDomain.HasUnitDerivAt f a v) (hm : F2IntervalDomain.UnitMax f a) : v = 0
+F2ScoreBounds.score_controlled_interior_balance.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  {C D g h : F2IntervalDomain.UnitPoint R → R} {BC BD Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R}
+  (hC : F2FundamentalCalculus.LinearControl C g w) (hD : F2FundamentalCalculus.LinearControl D h v)
+  (hBC : F2ScoreBounds.BoundedBy C BC) (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg)
+  (hBh : F2ScoreBounds.BoundedBy h Bh) {a : F2IntervalDomain.UnitPoint R} (ha : 0 < a.val) (ha1 : a.val < 1)
+  (hm : F2IntervalDomain.UnitMax (F2IntervalDomain.score C D) a) : g a * (1 - D a) = C a * h a
+F2ScoreBounds.score_dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {C D g h : F2IntervalDomain.UnitPoint R → R}
+  {BC BD Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R} (hC : F2FundamentalCalculus.LinearControl C g w)
+  (hD : F2FundamentalCalculus.LinearControl D h v) (hBC : F2ScoreBounds.BoundedBy C BC)
+  (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh)
+  {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2IntervalDomain.score C D b - F2IntervalDomain.score C D a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear (F2ScoreBounds.scoreSlope C D g h))) ≤
+    (b.val - a.val) *
+      (F2ScoreBounds.scoreModulus hBC hBD hBg hBh w v).value
+        ((b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.score_oriented_dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  {C D g h : F2IntervalDomain.UnitPoint R → R} {BC BD Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R}
+  (hC : F2FundamentalCalculus.LinearControl C g w) (hD : F2FundamentalCalculus.LinearControl D h v)
+  (hBC : F2ScoreBounds.BoundedBy C BC) (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg)
+  (hBh : F2ScoreBounds.BoundedBy h Bh) (x y : F2IntervalDomain.UnitPoint R) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2FundamentalCalculus.increment (F2IntervalDomain.score C D) x y -
+        F2DyadicSchedules.orientedDyadicSum (F2ScoreBounds.scoreSlope C D g h) x y n) ≤
+    WitnessedDifference.LocalCalculus.mag (y.val - x.val) *
+      (F2ScoreBounds.scoreModulus hBC hBD hBg hBh w v).value
+        (WitnessedDifference.LocalCalculus.mag (y.val - x.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.score_dyadic_converges.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R)
+  {C D g h : F2IntervalDomain.UnitPoint R → R} {BC BD Bg Bh : R} {w v : F2FundamentalCalculus.Modulus R}
+  (hC : F2FundamentalCalculus.LinearControl C g w) (hD : F2FundamentalCalculus.LinearControl D h v)
+  (hBC : F2ScoreBounds.BoundedBy C BC) (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg)
+  (hBh : F2ScoreBounds.BoundedBy h Bh) {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n =>
+      (F2DyadicSchedules.dyadicPartition a b hle n).sum
+        (F2FundamentalCalculus.linear (F2ScoreBounds.scoreSlope C D g h)))
+    (F2IntervalDomain.score C D b - F2IntervalDomain.score C D a)
+F2ScoreBounds.score_ftc_accumulation.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (hArch : F2DyadicSchedules.Archimedean R)
+  (K : F2FundamentalCalculus.Completion R) {C D g h : F2IntervalDomain.UnitPoint R → R} {BC BD Bg Bh : R}
+  {w v : F2FundamentalCalculus.Modulus R} (hC : F2FundamentalCalculus.LinearControl C g w)
+  (hD : F2FundamentalCalculus.LinearControl D h v) (hBC : F2ScoreBounds.BoundedBy C BC)
+  (hBD : F2ScoreBounds.BoundedBy D BD) (hBg : F2ScoreBounds.BoundedBy g Bg) (hBh : F2ScoreBounds.BoundedBy h Bh)
+  {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.accumulation K (F2DyadicSchedules.dyadicSchedule hArch a b hle)
+      (F2ScoreBounds.scoreSlope C D g h)
+      (F2FundamentalCalculus.doubled (F2ScoreBounds.scoreModulus hBC hBD hBg hBh w v)) ⋯ =
+    F2IntervalDomain.score C D b - F2IntervalDomain.score C D a
+F2ScoreBounds.horner_extends.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) :
+  F2IntervalDomain.Extends (F2MinimumPolynomial.polynomial cs) (F2ScoreBounds.hornerCurve cs)
+F2ScoreBounds.horner_unit_deriv_from_der9133.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) (a : F2IntervalDomain.UnitPoint R) :
+  F2IntervalDomain.HasUnitDerivAt (F2ScoreBounds.hornerCurve cs) a (F2ScoreBounds.hornerSlope cs a)
+F2ScoreBounds.polyUnitBound_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) : 0 ≤ F2ScoreBounds.polyUnitBound cs
+F2ScoreBounds.hornerCurve_bounded.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) :
+  F2ScoreBounds.BoundedBy (F2ScoreBounds.hornerCurve cs) (F2ScoreBounds.polyUnitBound cs)
+F2ScoreBounds.polyDerivUnitBound_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) :
+  0 ≤ F2ScoreBounds.polyDerivUnitBound cs
+F2ScoreBounds.hornerSlope_bounded.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) :
+  F2ScoreBounds.BoundedBy (F2ScoreBounds.hornerSlope cs) (F2ScoreBounds.polyDerivUnitBound cs)
+F2ScoreBounds.polyRemLip_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) : 0 ≤ F2ScoreBounds.polyRemLip cs
+F2ScoreBounds.polyRemLip_const.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) : F2ScoreBounds.polyRemLip [c] = 0
+F2ScoreBounds.polyRemLip_affine.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c0 c1 : R) : F2ScoreBounds.polyRemLip [c0, c1] = 0
+F2ScoreBounds.polyRemLip_quadratic.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c0 c1 c2 : R) :
+  F2ScoreBounds.polyRemLip [c0, c1, c2] = WitnessedDifference.LocalCalculus.mag c2
+F2ScoreBounds.horner_cons_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) (cs : List R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (F2ScoreBounds.hornerCurve (c :: cs)) (F2ScoreBounds.hornerSlope (c :: cs)) x y =
+    (y.val - x.val) * F2FundamentalCalculus.increment (F2ScoreBounds.hornerCurve cs) x y +
+      x.val * F2FundamentalCalculus.remainder (F2ScoreBounds.hornerCurve cs) (F2ScoreBounds.hornerSlope cs) x y
+F2ScoreBounds.hornerModulus_value.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) (t : R) :
+  (F2ScoreBounds.hornerModulus cs).value t = F2ScoreBounds.polyRemLip cs * t
+F2ScoreBounds.horner_linear_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (cs : List R) :
+  F2FundamentalCalculus.LinearControl (F2ScoreBounds.hornerCurve cs) (F2ScoreBounds.hornerSlope cs)
+    (F2ScoreBounds.hornerModulus cs)
+F2ScoreBounds.polyScoreLip_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R) :
+  0 ≤ F2ScoreBounds.polyScoreLip csC csD
+F2ScoreBounds.hornerScoreModulus_eq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R) (t : R) :
+  (F2ScoreBounds.scoreModulus ⋯ ⋯ ⋯ ⋯ (F2ScoreBounds.hornerModulus csC) (F2ScoreBounds.hornerModulus csD)).value t =
+    (F2ScoreBounds.hornerScoreModulus csC csD).value t
+F2ScoreBounds.horner_score_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R) :
+  F2FundamentalCalculus.LinearControl
+    (F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD))
+    (F2ScoreBounds.scoreSlope (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD)
+      (F2ScoreBounds.hornerSlope csC) (F2ScoreBounds.hornerSlope csD))
+    (F2ScoreBounds.hornerScoreModulus csC csD)
+F2ScoreBounds.horner_score_dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R)
+  {a b : F2IntervalDomain.UnitPoint R} (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD) b -
+          F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD) a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear
+            (F2ScoreBounds.scoreSlope (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD)
+              (F2ScoreBounds.hornerSlope csC) (F2ScoreBounds.hornerSlope csD)))) ≤
+    F2ScoreBounds.polyScoreLip csC csD *
+      ((b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.polyScoreUnitDefectLip_nonneg.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R) :
+  0 ≤ F2ScoreBounds.polyScoreUnitDefectLip csC csD
+F2ScoreBounds.hornerScoreUnitDefectModulus_eq.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R)
+  (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ F2ScoreBounds.hornerCurve csD x)
+  (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), F2ScoreBounds.hornerCurve csD x ≤ 1) (t : R) :
+  (F2ScoreBounds.scoreUnitDefectModulus ⋯ hD0 hD1 ⋯ ⋯ (F2ScoreBounds.hornerModulus csC)
+          (F2ScoreBounds.hornerModulus csD)).value
+      t =
+    (F2ScoreBounds.hornerScoreUnitDefectModulus csC csD).value t
+F2ScoreBounds.horner_score_unit_defect_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R)
+  (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ F2ScoreBounds.hornerCurve csD x)
+  (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), F2ScoreBounds.hornerCurve csD x ≤ 1) :
+  F2FundamentalCalculus.LinearControl
+    (F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD))
+    (F2ScoreBounds.scoreSlope (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD)
+      (F2ScoreBounds.hornerSlope csC) (F2ScoreBounds.hornerSlope csD))
+    (F2ScoreBounds.hornerScoreUnitDefectModulus csC csD)
+F2ScoreBounds.horner_score_unit_defect_dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R)
+  (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ F2ScoreBounds.hornerCurve csD x)
+  (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), F2ScoreBounds.hornerCurve csD x ≤ 1) {a b : F2IntervalDomain.UnitPoint R}
+  (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD) b -
+          F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD) a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear
+            (F2ScoreBounds.scoreSlope (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD)
+              (F2ScoreBounds.hornerSlope csC) (F2ScoreBounds.hornerSlope csD)))) ≤
+    F2ScoreBounds.polyScoreUnitDefectLip csC csD *
+      ((b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.horner_score_unit_defect_oriented_dyadic_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (csC csD : List R)
+  (hD0 : ∀ (x : F2IntervalDomain.UnitPoint R), 0 ≤ F2ScoreBounds.hornerCurve csD x)
+  (hD1 : ∀ (x : F2IntervalDomain.UnitPoint R), F2ScoreBounds.hornerCurve csD x ≤ 1) (x y : F2IntervalDomain.UnitPoint R)
+  (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2FundamentalCalculus.increment
+          (F2IntervalDomain.score (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD)) x y -
+        F2DyadicSchedules.orientedDyadicSum
+          (F2ScoreBounds.scoreSlope (F2ScoreBounds.hornerCurve csC) (F2ScoreBounds.hornerCurve csD)
+            (F2ScoreBounds.hornerSlope csC) (F2ScoreBounds.hornerSlope csD))
+          x y n) ≤
+    F2ScoreBounds.polyScoreUnitDefectLip csC csD *
+      (WitnessedDifference.LocalCalculus.mag (y.val - x.val) * WitnessedDifference.LocalCalculus.mag (y.val - x.val) /
+        ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.sq_nonneg_field.{u} {S : Type u} [Lean.Grind.Field S] [LE S] [LT S] [Std.LawfulOrderLT S]
+  [Std.IsLinearOrder S] [Lean.Grind.OrderedRing S] [DecidableLE S] (y : S) : 0 ≤ y * y
+F2ScoreBounds.poly3_eval.{u} {S : Type u} [Lean.Grind.Field S] (c0 c1 c2 y : S) :
+  F2MinimumPolynomial.polynomial [c0, c1, c2] y = c0 + y * (c1 + y * (c2 + y * 0))
+F2ScoreBounds.quadDef_nonneg (x : F2IntervalDomain.UnitPoint Rat) : 0 ≤ F2ScoreBounds.quadDef x
+F2ScoreBounds.quadDef_le_one (x : F2IntervalDomain.UnitPoint Rat) : F2ScoreBounds.quadDef x ≤ 1
+F2ScoreBounds.quadScore_both_terms_active :
+  F2ScoreBounds.quadCapSlope F2IntervalDomain.leftEnd * (1 - F2ScoreBounds.quadDef F2IntervalDomain.leftEnd) =
+      F2ScoreBounds.qLit 18 25 ⋯ ∧
+    F2ScoreBounds.quadCapSlope F2IntervalDomain.midpoint * (1 - F2ScoreBounds.quadDef F2IntervalDomain.midpoint) =
+        F2ScoreBounds.qLit 319 800 ⋯ ∧
+      F2ScoreBounds.quadCapSlope F2IntervalDomain.rightEnd * (1 - F2ScoreBounds.quadDef F2IntervalDomain.rightEnd) =
+          F2ScoreBounds.qLit 3 25 ⋯ ∧
+        -(F2ScoreBounds.quadCap F2IntervalDomain.leftEnd * F2ScoreBounds.quadDefSlope F2IntervalDomain.leftEnd) =
+            F2ScoreBounds.qLit (-1) 25 ⋯ ∧
+          -(F2ScoreBounds.quadCap F2IntervalDomain.midpoint * F2ScoreBounds.quadDefSlope F2IntervalDomain.midpoint) =
+              F2ScoreBounds.qLit (-43) 160 ⋯ ∧
+            -(F2ScoreBounds.quadCap F2IntervalDomain.rightEnd * F2ScoreBounds.quadDefSlope F2IntervalDomain.rightEnd) =
+                F2ScoreBounds.qLit (-3) 5 ⋯ ∧
+              F2ScoreBounds.quadScoreSlope F2IntervalDomain.leftEnd > 0 ∧
+                F2ScoreBounds.quadScoreSlope F2IntervalDomain.rightEnd < 0
+F2ScoreBounds.quadScore_lip_constants :
+  F2ScoreBounds.polyScoreLip F2ScoreBounds.quadCapCoeffs F2ScoreBounds.quadDefCoeffs = F2ScoreBounds.qLit 62 25 ⋯ ∧
+    F2ScoreBounds.polyScoreUnitDefectLip F2ScoreBounds.quadCapCoeffs F2ScoreBounds.quadDefCoeffs =
+      F2ScoreBounds.qLit 233 100 ⋯
+F2ScoreBounds.quadScore_dyadic_error_bound {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2ScoreBounds.quadScore b - F2ScoreBounds.quadScore a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear F2ScoreBounds.quadScoreSlope)) ≤
+    F2ScoreBounds.qLit 233 100 ⋯ *
+      ((b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.quadScore_dyadic_converges {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n =>
+      (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear F2ScoreBounds.quadScoreSlope))
+    (F2ScoreBounds.quadScore b - F2ScoreBounds.quadScore a)
+F2ScoreBounds.balancedDef_nonneg (x : F2IntervalDomain.UnitPoint Rat) : 0 ≤ F2ScoreBounds.balancedDef x
+F2ScoreBounds.balancedDef_le_one (x : F2IntervalDomain.UnitPoint Rat) : F2ScoreBounds.balancedDef x ≤ 1
+F2ScoreBounds.diff_of_squares.{u} {S : Type u} [Lean.Grind.CommRing S] (a b : S) : (a + b) * (a - b) = a * a - b * b
+F2ScoreBounds.balancedCap_ring_id.{u} {S : Type u} [Lean.Grind.CommRing S] (c xv : S) :
+  c + xv * (c + c + xv * c) = c * ((1 + xv) * (1 + xv))
+F2ScoreBounds.balancedDef_ring_id.{u} {S : Type u} [Lean.Grind.CommRing S] (c xv : S) :
+  c + c + c + c - xv * (c + c + c + c + xv * -c) = c * ((1 + 1 - xv) * (1 + 1 - xv))
+F2ScoreBounds.balancedCap_factored_val (xv : Rat) :
+  F2ScoreBounds.qLit 1 4 ⋯ + xv * (F2ScoreBounds.qLit 1 2 ⋯ + xv * (F2ScoreBounds.qLit 1 4 ⋯ + xv * 0)) =
+    F2ScoreBounds.qLit 1 4 ⋯ * ((1 + xv) * (1 + xv))
+F2ScoreBounds.one_sub_balancedDef_factored_val (xv : Rat) :
+  1 - (0 + xv * (1 + xv * (F2ScoreBounds.qLit (-1) 4 ⋯ + xv * 0))) = F2ScoreBounds.qLit 1 4 ⋯ * ((2 - xv) * (2 - xv))
+F2ScoreBounds.balanced_quad_step_val (xv : Rat) :
+  (1 + xv) * (2 - xv) = F2ScoreBounds.qLit 9 4 ⋯ - (xv - F2ScoreBounds.qLit 1 2 ⋯) * (xv - F2ScoreBounds.qLit 1 2 ⋯)
+F2ScoreBounds.balancedScore_factored (x : F2IntervalDomain.UnitPoint Rat) :
+  F2ScoreBounds.balancedScore x =
+    F2ScoreBounds.qLit 1 16 ⋯ *
+      ((F2ScoreBounds.qLit 9 4 ⋯ -
+          (x.val - WitnessedDifference.ActivationScore.mid) * (x.val - WitnessedDifference.ActivationScore.mid)) *
+        (F2ScoreBounds.qLit 9 4 ⋯ -
+          (x.val - WitnessedDifference.ActivationScore.mid) * (x.val - WitnessedDifference.ActivationScore.mid)))
+F2ScoreBounds.balancedScore_le_midpoint (x : F2IntervalDomain.UnitPoint Rat) :
+  F2ScoreBounds.balancedScore x ≤ F2ScoreBounds.balancedScore F2IntervalDomain.midpoint
+F2ScoreBounds.balancedScore_unit_maximum :
+  F2IntervalDomain.UnitMax F2ScoreBounds.balancedScore F2IntervalDomain.midpoint
+F2ScoreBounds.balancedScore_both_terms_active :
+  F2ScoreBounds.balancedCapSlope F2IntervalDomain.leftEnd * (1 - F2ScoreBounds.balancedDef F2IntervalDomain.leftEnd) =
+      F2ScoreBounds.qLit 1 2 ⋯ ∧
+    F2ScoreBounds.balancedCapSlope F2IntervalDomain.midpoint *
+          (1 - F2ScoreBounds.balancedDef F2IntervalDomain.midpoint) =
+        F2ScoreBounds.qLit 27 64 ⋯ ∧
+      F2ScoreBounds.balancedCapSlope F2IntervalDomain.rightEnd *
+            (1 - F2ScoreBounds.balancedDef F2IntervalDomain.rightEnd) =
+          F2ScoreBounds.qLit 1 4 ⋯ ∧
+        -(F2ScoreBounds.balancedCap F2IntervalDomain.leftEnd *
+                F2ScoreBounds.balancedDefSlope F2IntervalDomain.leftEnd) =
+            F2ScoreBounds.qLit (-1) 4 ⋯ ∧
+          -(F2ScoreBounds.balancedCap F2IntervalDomain.midpoint *
+                  F2ScoreBounds.balancedDefSlope F2IntervalDomain.midpoint) =
+              F2ScoreBounds.qLit (-27) 64 ⋯ ∧
+            -(F2ScoreBounds.balancedCap F2IntervalDomain.rightEnd *
+                  F2ScoreBounds.balancedDefSlope F2IntervalDomain.rightEnd) =
+              F2ScoreBounds.qLit (-1) 2 ⋯
+F2ScoreBounds.balancedScore_interior_balance :
+  F2ScoreBounds.balancedCapSlope F2IntervalDomain.midpoint * (1 - F2ScoreBounds.balancedDef F2IntervalDomain.midpoint) =
+      F2ScoreBounds.balancedCap F2IntervalDomain.midpoint * F2ScoreBounds.balancedDefSlope F2IntervalDomain.midpoint ∧
+    F2ScoreBounds.balancedCapSlope F2IntervalDomain.midpoint *
+        (1 - F2ScoreBounds.balancedDef F2IntervalDomain.midpoint) =
+      F2ScoreBounds.qLit 27 64 ⋯
+F2ScoreBounds.balancedScore_dyadic_error_bound {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2ScoreBounds.balancedScore b - F2ScoreBounds.balancedScore a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear F2ScoreBounds.balancedScoreSlope)) ≤
+    F2ScoreBounds.qLit 43 16 ⋯ * ((b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.balancedScore_dyadic_converges {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n =>
+      (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear F2ScoreBounds.balancedScoreSlope))
+    (F2ScoreBounds.balancedScore b - F2ScoreBounds.balancedScore a)
+F2ScoreBounds.polyRemLip_cubic.{u} {S : Type u} [Lean.Grind.Field S] [LE S] [LT S] [Std.LawfulOrderLT S]
+  [Std.IsLinearOrder S] [Lean.Grind.OrderedRing S] [DecidableLE S] (c0 c1 c2 c3 : S) :
+  F2ScoreBounds.polyRemLip [c0, c1, c2, c3] =
+    WitnessedDifference.LocalCalculus.mag c2 +
+      (WitnessedDifference.LocalCalculus.mag c3 + WitnessedDifference.LocalCalculus.mag c3 +
+        (WitnessedDifference.LocalCalculus.mag c3 + WitnessedDifference.LocalCalculus.mag c3))
+F2ScoreBounds.hornerCurve_nonneg_of_coeffs.{u} {S : Type u} [Lean.Grind.Field S] [LE S] [LT S] [Std.LawfulOrderLT S]
+  [Std.IsLinearOrder S] [Lean.Grind.OrderedRing S] [DecidableLE S] (cs : List S) :
+  (∀ (c : S), List.Mem c cs → 0 ≤ c) → ∀ (x : F2IntervalDomain.UnitPoint S), 0 ≤ F2ScoreBounds.hornerCurve cs x
+F2ScoreBounds.cubicDef_nonneg (x : F2IntervalDomain.UnitPoint Rat) : 0 ≤ F2ScoreBounds.cubicDef x
+F2ScoreBounds.cubicDef_le_one (x : F2IntervalDomain.UnitPoint Rat) : F2ScoreBounds.cubicDef x ≤ 1
+F2ScoreBounds.cubicScore_both_terms_active :
+  F2ScoreBounds.cubicCapSlope F2IntervalDomain.leftEnd * (1 - F2ScoreBounds.cubicDef F2IntervalDomain.leftEnd) =
+      F2ScoreBounds.qLit 7 16 ⋯ ∧
+    F2ScoreBounds.cubicCapSlope F2IntervalDomain.rightEnd * (1 - F2ScoreBounds.cubicDef F2IntervalDomain.rightEnd) =
+        F2ScoreBounds.qLit 33 64 ⋯ ∧
+      -(F2ScoreBounds.cubicCap F2IntervalDomain.leftEnd * F2ScoreBounds.cubicDefSlope F2IntervalDomain.leftEnd) =
+          F2ScoreBounds.qLit (-1) 32 ⋯ ∧
+        -(F2ScoreBounds.cubicCap F2IntervalDomain.rightEnd * F2ScoreBounds.cubicDefSlope F2IntervalDomain.rightEnd) =
+          F2ScoreBounds.qLit (-7) 8 ⋯
+F2ScoreBounds.cubicScore_lip_constants :
+  F2ScoreBounds.polyRemLip F2ScoreBounds.cubicCapCoeffs = F2ScoreBounds.qLit 3 4 ⋯ ∧
+    F2ScoreBounds.polyRemLip F2ScoreBounds.cubicDefCoeffs = F2ScoreBounds.qLit 5 8 ⋯ ∧
+      F2ScoreBounds.polyScoreUnitDefectLip F2ScoreBounds.cubicCapCoeffs F2ScoreBounds.cubicDefCoeffs =
+        F2ScoreBounds.qLit 73 16 ⋯
+F2ScoreBounds.cubicScore_dyadic_error_bound {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) (n : Nat) :
+  WitnessedDifference.LocalCalculus.mag
+      (F2ScoreBounds.cubicScore b - F2ScoreBounds.cubicScore a -
+        (F2DyadicSchedules.dyadicPartition a b hle n).sum
+          (F2FundamentalCalculus.linear F2ScoreBounds.cubicScoreSlope)) ≤
+    F2ScoreBounds.qLit 73 16 ⋯ * ((b.val - a.val) * (b.val - a.val) / ↑(WitnessedDifference.DyadicPresentation.order n))
+F2ScoreBounds.cubicScore_dyadic_converges {a b : F2IntervalDomain.UnitPoint Rat} (hle : a.val ≤ b.val) :
+  F2FundamentalCalculus.SeqLimit
+    (fun n =>
+      (F2DyadicSchedules.dyadicPartition a b hle n).sum (F2FundamentalCalculus.linear F2ScoreBounds.cubicScoreSlope))
+    (F2ScoreBounds.cubicScore b - F2ScoreBounds.cubicScore a)

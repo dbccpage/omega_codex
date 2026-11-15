@@ -257,3 +257,8 @@ required-features = ["grp_c"]
 name = "test_f2_minimum_polynomial"
 path = "tests/test_f2_minimum_polynomial.rs"
 required-features = ["grp_d"]
+
+[[test]]
+name = "test_f2_score_bounds"
+path = "tests/test_f2_score_bounds.rs"
+required-features = ["grp_d"]

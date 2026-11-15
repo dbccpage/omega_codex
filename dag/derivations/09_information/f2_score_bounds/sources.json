@@ -1,0 +1,132 @@
+{
+  "schema": "omega_codex.f2_score_bounds_sources/1",
+  "omega_parent_commit": "01dc430ad958aea9ea7274370d6d63140c24963c",
+  "lggr_i_source_revision": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "claim": "Quantitative LinearControl algebra, F2 activation score remainder moduli under explicit visible bounds, recursive Horner polynomial controls reusing DER-9133, and certified dyadic error bounds and Q-convergence on nontrivial rational polynomial curves",
+  "hash_mode": "SHA256 of raw bytes",
+  "formal_imports": [
+    "dag.derivations.09_information.f2_dyadic_schedules.DyadicSchedules",
+    "dag.derivations.09_information.f2_minimum_polynomial.MinimumPolynomial"
+  ],
+  "theorem_count": 106,
+  "inputs": [
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
+      "sha256": "f42bc9cd971e1c53e0af8d06034d68cac462698dc424cb4dd055416b3afef266"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/textscan.rs",
+      "sha256": "4f53992bdb0bf74032cc6be89a64c0168276ce7468b39470df9ca6502dfdd367"
+    },
+    {
+      "path": "code/rust/checks/common/src/lib.rs",
+      "sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550"
+    },
+    {
+      "path": "code/rust/src/spine/information/f2_score_bounds.rs",
+      "sha256": "22eb22a7d9b785d0497864d79612719235967b63afaad25d656cab2c25cdabba"
+    },
+    {
+      "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+      "sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean",
+      "sha256": "9e721b91a732ad054191062ca45652f57411cb7168691ff54f991c506bbbd126"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
+      "sha256": "ba5ea714a14a5e934986bf5d2189866da51a067d187fbcf3cc3577bb32ac8cae"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
+      "sha256": "0e0b8c9b343c86844fa18895d06e410f2bec4d81dff8cc4991bfe3e7c83e771f"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+      "sha256": "0d7877091506699b8bce07411c0e50db92d821394a10620fb77b3bd86fd74110"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_minimum_polynomial/sources.json",
+      "sha256": "5e13d10b563804acd91952e3343aaee3594da27df29407c897cb7dba3840b5fe"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_score_bounds/OracleSuffix.lean",
+      "sha256": "b9b93a34881b4a79de6ebf84238354e94afc044b4d846062e1f4c311f1558b9f"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_score_bounds/ScoreBounds.lean",
+      "sha256": "9d564064d0bcbf5d4d64831d6b7665e8bb8fb6851f9679dd6a965fc0534677a1"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_score_bounds/axioms.txt",
+      "sha256": "6c34c6b72dd3e95700bdfdb8cb399c7a2ff5d0431eb1499a6040b62a34ef933a"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_score_bounds/comparison.tsv",
+      "sha256": "e64979840cdaa255dff35f7ec0935d4f41a12bc886af20dd484bbe0f1bd6e198"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_score_bounds/theorem_types.txt",
+      "sha256": "6a77bb5b8bb6e3b85cdd61d1171a171d2ad8036005ef9ab369b45202d6ba5145"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "c78a8082baf6b8317a797ed36b049f469c7d3acf47169a07b378941d89f1c37b"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    }
+  ],
+  "score_linear_control_constructed": true,
+  "horner_linear_control_constructed": true,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "real_host_constructed": false,
+  "completion_constructed": false
+}
