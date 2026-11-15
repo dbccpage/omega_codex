@@ -2,7 +2,7 @@
 
 LGGR-C14 states three consequences of a supplied dual vector: a lower bound for
 every potential, optimality when the supplied potential attains that bound, and
-nonrepairability when the bound is positive. The source had a triangle-grid Rust
+nonrepairability when the bound is positive. The source record cites a triangle-grid Rust
 test and no general Lean theorem. [RationalDuality.lean](RationalDuality.lean)
 now proves all three for arbitrary finite rational matrices and vectors. This
 closes the mathematical weak-duality component of LGGR-O02; its multi-point
@@ -108,3 +108,5 @@ The original failed elaboration attempt is retained in
 the conjunction-by-conjunction correspondence, source pins and remaining gaps.
 LGGR deletion remains disabled. No complete Python/CLI/publication migration,
 whole-repository recovery, or O02 minimax completion is claimed.
+
+The [standard execution receipt](../../../../docs/gated_execution_receipts/test_lggr_rational_duality.json) records two passing tests with no skips at commit cee2c54096f3e5ac504a56e74f848a683efee53d. Its check-source hash binds the 23-file manifest. After integrating main 4f1dcb2473269e29b13a7fb70654f09c721e003d, all 23 proof/runtime inputs still match. [Final validation](execution/validation.json) records the required workspace build, Fisher test compilation, 42 repository regressions, five existing runtime regressions, and successful DAG/Atlas/audit/catalog checks. This does not claim a full workspace test run. The older DER-115 integer mutation receipt retains its historical Python status; the new native execution evidence is specifically C14.

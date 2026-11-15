@@ -10,7 +10,7 @@
   ],
   "new_derivation_nodes": 0,
   "new_dependency_edges": 3,
-  "status": "LOCAL_REPLAY_PASSED_PENDING_INTEGRATION_REVIEW_AND_REMOTE",
+  "status": "LOCAL_VERIFIED_PENDING_AUTHORIZED_REMOTE_INTEGRATION",
   "retirement_eligible": false,
   "source_records": [
     {
@@ -107,7 +107,7 @@
       "RationalMatrix::transpose",
       "verify_dual_witness_certificate"
     ],
-    "source_proof": "LGGR C14 has no general Lean proof to import."
+    "source_proof": "The C14 source record supplies no general Lean proof to import."
   },
   "checks": {
     "native_theorem_axiom_reports": 8,
@@ -137,12 +137,14 @@
     "Strong duality or general witness existence",
     "Constructed real host and real-valued specialization",
     "Python JSON wrapper, parser, CLI, full publication custody and consumer migration",
-    "Review, remote publication, authorized merge and remote-main verification"
+    "Authorized merge and exact remote-main verification"
   ],
   "limits": [
     "The runtime preserves the typed source Rust API, including its stricter positive-weight/nonempty domain. It does not claim complete Python-wrapper equivalence.",
     "Finite runtime/Lean replay is not a formal compiler or all-input implementation refinement proof.",
     "C14 mathematical recovery does not authorize removal of any source file, shared module or publication.",
     "Full LGGR semantic equivalence audit remains unfinished."
-  ]
+  ],
+  "integrated_main": "4f1dcb2473269e29b13a7fb70654f09c721e003d",
+  "validation": "dag/derivations/09_information/lggr_rational_duality/execution/validation.json"
 }

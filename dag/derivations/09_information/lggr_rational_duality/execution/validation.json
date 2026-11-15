@@ -1,0 +1,99 @@
+{
+  "schema": "omega.lggr_rational_duality_validation/1",
+  "initial_base": "c6322cb5f224c5a6b8e55c04a69c56bd1d2d3d9b",
+  "integrated_main": "4f1dcb2473269e29b13a7fb70654f09c721e003d",
+  "integration_commit": "884f85427debbf574646ff9ee30bac029f2cb944",
+  "native_test_commit": "cee2c54096f3e5ac504a56e74f848a683efee53d",
+  "checks": [
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/replay.txt",
+      "sha256": "5917f99ab4a5d2591c40774fd00bb7628ca411525089f0fb46cc5261260c1704",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/workspace.txt",
+      "sha256": "49a6abde79df9c8314c34e5517ff45dbec445cd0b2297f3d6f75af61aab8736e",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/integrated-workspace.txt",
+      "sha256": "8e19c54063fd933fde1a3f6dba129ba3ecffd9be01a5d9d2d88d8e115bff71ec",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/fisher.txt",
+      "sha256": "e8475d46212ddf4c4f6fe64e0583724619ec2725bf8d4cbe6a4462696a1e738d",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/gated.txt",
+      "sha256": "54cbc21bffba82bbfc42609ea8b9a993c6cb1ecbe7b1b9e0910eeac367378820",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/audit.txt",
+      "sha256": "9d5c72577871826b7f891c3fc73fa7e954bda5e254f9e0c3e40891a65af69a08",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/catalog.txt",
+      "sha256": "25d8883e06368b4f8aca860ada6440ff27584e270d3ec7d387c1f9a2caf2f8f2",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/dag.txt",
+      "sha256": "bd79281a3496049c7c656cc8ae71f8c5275347c22715fb6406ac060ebcd0ed7c",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/atlas.txt",
+      "sha256": "6def1f36b2d76da87c35eafd3ded13cb093563a2e76f74c03fe0d76290f3d4b8",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/regressions.txt",
+      "sha256": "0e4ea3af7d161aec6b9c554ec044ab9e08d38d3e0e0c9607c806fe048afa5b50",
+      "result": "PASS"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_rational_duality/execution/runtime-regressions.txt",
+      "sha256": "8402603386559b8eab713bca12888417d760fdca2ba98f372f98c892864de7a5",
+      "result": "PASS"
+    }
+  ],
+  "regressions": [
+    23,
+    13,
+    6
+  ],
+  "existing_runtime_regressions": [
+    3,
+    1,
+    1
+  ],
+  "review": {
+    "new_nodes": 0,
+    "new_edges": 3,
+    "changed_nodes_vs_integrated_main": [
+      "DER-115"
+    ],
+    "acyclic": true,
+    "all_23_bound_inputs_unchanged_after_integration": true,
+    "original_integer_proof_and_receipt_unchanged": true,
+    "source_rust_files_raw_equal": true,
+    "source_license_reused": true,
+    "claim_scope": "All three C14 mathematical conjuncts over finite rational data. Only the weak-duality component of O02; typed source Rust API, not Python wrapper equivalence.",
+    "repairs": [
+      "Corrected initial Lean sum-law elaboration with explicit existing carrier laws; retained initial failure.",
+      "Replaced prohibited registry wording after the audit rejected it; retained failure.",
+      "Synchronized the complete registry statement as one ledger paragraph after the Atlas validator rejected a paragraph split; retained failure.",
+      "Normalized newly generated catalog line endings to repository LF without changing JSON content."
+    ],
+    "coarse_audit_limit": "DER-115 remains PERFECTED under the existing coarse inventory. Its older integer mutation receipt remains recorded under Python; only the C14 check has new native Rust/Lean execution evidence."
+  },
+  "limits": [
+    "No full workspace test run or full default Lake build is claimed. The scoped proof and all its canonical dependencies were freshly compiled by native replay; required workspace build and path-scoped Fisher test compilation passed.",
+    "No LGGR deletion, whole-file migration or repository retirement.",
+    "No general strong duality, real-host construction, C22 minimax or JSON/CLI migration."
+  ]
+}
