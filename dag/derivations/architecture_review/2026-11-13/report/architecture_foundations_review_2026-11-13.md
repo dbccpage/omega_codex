@@ -100,6 +100,8 @@ The [spine records](../spine_nodes.json) give every node's hypotheses, source, t
 
 ## T4. Falsifiable endpoints
 
+[ran] A [four-unit H2 policy replay](../architecture_foundations_review_2026-11-13.md#lggr-h2-adaptive-policy-preflight) certified 43 of 160 development cases, including eight accepts. All 425 gateway replies matched. The new finite baseline leaves the empirical comparison open.
+
 [ran] The [PFP evaluator replay](../architecture_foundations_review_2026-11-13.md#pfp-delivery-freeze-and-evaluator-inputs) verified assignment-to-delivery custody on all 24 fixture runs and found two import-time source reads that the manifest omits. The proposed Woland and Claude Code arms still need their own containment and success-claim checks.
 
 [inferred] Freeze the same Opus 5.5 model ID and high effort, public tools, task inputs and check menu across arms. A is one Claude Code session. C is Claude Code with retries inside the same total cap as B and selection by public evidence. B is Woland with a pinned host and declared mechanism. Compare B with both A and C. Run any mechanism ablation at the same budget. All endpoints cap B at 8,000,000 micro-USD per task, and the LGGR endpoints cap observation acquisition at four units. [ran] The pinned Woland path accepts a configured allowance of at most 4,000,000 micro-USD, applies a lower predispatch milestone, and leaves cached usage unrated. [inferred] The 8,000,000 endpoint ceiling requires a shared task meter with the cost basis fixed before scoring. [Accounting replay](../architecture_foundations_review_2026-11-13.md#woland-cost-admission-and-accounting) [Budget and process evidence](../architecture_foundations_review_2026-11-13.md#benchmark-adapter-cost-and-checker-boundaries)
