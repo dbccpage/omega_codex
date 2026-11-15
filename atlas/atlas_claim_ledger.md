@@ -9534,3 +9534,24 @@ For supplied field-valued C and D differentiable at a with derivatives c and d, 
 
 - [Derivation](../dag/derivations/09_information/f2_local_calculus.md), [Lean](../lean4/WitnessedDifference/ActivationScore.lean), [receipt](../dag/derivations/09_information/der_9126/evidence/lean.json).
 - Source, assumptions, checks and unresolved real-host specialization are explicit. No full F2 completion or deletion eligibility is claimed.
+
+
+<a id="der-9127"></a>
+
+## DER-9127 · LGGR F3: strict reversal with an explicit mean-value premise
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Outside models and analysis
+
+For a supplied decidably ordered field and lo&lt;=star&lt;=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not port the original floating-point curve/grid optimizer. Full F3 import and LGGR deletion eligibility remain false.
+
+- [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md). [Lean](../lean4/WitnessedDifference/SingleCrossing.lean), [receipt](../dag/derivations/09_information/der_9127/evidence/lean.json).
+
+<a id="owe-204"></a>
+
+## OWE-204 · LGGR F3: real-host and mean-value existence obligation
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
+
+Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9127 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original fractional-power/clipped curve and grid optimizer Rust port remains open. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted.
+
+- [Derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md).

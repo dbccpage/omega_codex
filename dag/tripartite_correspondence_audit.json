@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 580 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 459 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 115 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 582 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 459 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 117 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 459 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 243 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 68 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 69 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 580,
+    "total_nodes": 582,
     "perfected_count": 459,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 115,
+    "non_perfected_count": 117,
     "bucket_counts": {
-      "DERIVED": 489,
-      "OWED": 81,
+      "DERIVED": 490,
+      "OWED": 82,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 487,
+      "lean_verified": 488,
       "lean_partial": 3,
-      "lean_missing": 90,
-      "checks_present": 477,
-      "checks_missing": 103,
-      "gated_nodes": 186,
+      "lean_missing": 91,
+      "checks_present": 478,
+      "checks_missing": 104,
+      "gated_nodes": 187,
       "gated_execution_verified": 42,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 243,
-      "prose_documented": 580,
+      "prose_documented": 582,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 476
+      "nodes_with_ungated_checks": 477
     },
-    "lean_formalized_total_theorems": 10048,
-    "lean_formalized_total_modules": 372,
-    "unique_rust_checks": 297,
-    "nodes_with_rust_checks_count": 477,
+    "lean_formalized_total_theorems": 10068,
+    "lean_formalized_total_modules": 373,
+    "unique_rust_checks": 298,
+    "nodes_with_rust_checks_count": 478,
     "rust_verified": true,
-    "rust_files_present": 768,
+    "rust_files_present": 769,
     "rust_mechanized_nodes_count": 243
   },
   "perfected_nodes": [
@@ -636,7 +636,9 @@
     "DER-810",
     "DER-811",
     "DER-812",
-    "OWE-203"
+    "OWE-203",
+    "DER-9127",
+    "OWE-204"
   ],
   "nodes": [
     {
@@ -60093,6 +60095,181 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9127",
+      "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "LGGR F3: strict reversal with an explicit mean-value premise",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in docs/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_single_crossing.rs (GATED_NO_RECEIPT). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SingleCrossing",
+          "source_file": "lean4/WitnessedDifference/SingleCrossing.lean",
+          "receipt_file": "dag/derivations/09_information/der_9127/evidence/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 20,
+          "theorems": [
+            "secant_from_derivative",
+            "increasing_before",
+            "decreasing_after",
+            "strict_maximum",
+            "maximum_unique",
+            "unit_maximum",
+            "unit_crossing_stationary",
+            "derivative_of_nearby_agreement",
+            "activation_reversal",
+            "sign_positive_before_single_crossing",
+            "sign_negative_after_single_crossing",
+            "always_positive_derivative_has_no_negative_side",
+            "peak_derivative_on",
+            "peak_mean_value",
+            "peak_strict_crossing",
+            "peak_strict_global_maximum",
+            "peak_unique_maximizer",
+            "endpoint_spike_derivative",
+            "endpoint_spike_wins",
+            "endpoint_spike_not_mean_value"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
+          "gated_checks": [
+            {
+              "check": "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "status": "GATED_NO_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md",
+            "dag/derivations/09_information/der_9127/evidence/source_custody.json",
+            "dag/derivations/09_information/der_9127/evidence/validation.json",
+            "dag/derivations/09_information/der_9127/evidence/CrossingOracle.lean"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "f3_mean_value_witness_admission"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": [
+          "OWE-204"
+        ]
+      }
+    },
+    {
+      "id": "OWE-204",
+      "code": "LGGR-F3-MEAN-VALUE-HOST",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "LGGR F3: real-host and mean-value existence obligation",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-204). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "real_analysis_host_admission"
+        ],
+        "defines_admissions": [
+          "f3_mean_value_witness_admission"
+        ],
+        "open_bridge_dependencies": [
+          "OWE-46"
+        ]
       }
     }
   ]

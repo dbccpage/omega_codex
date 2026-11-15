@@ -2237,6 +2237,8 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-203 · Supplied U0 Carrier and Free Single Orbit](atlas_claim_ledger.md#owe-203) | OWED | Floor | Yes |
 | [DER-9125 · Local epsilon-delta calculus over an ordered field](atlas_claim_ledger.md#der-9125) | DERIVED | Outside models and analysis | Yes |
 | [DER-9126 · LGGR F2: derivative and necessary interior condition](atlas_claim_ledger.md#der-9126) | DERIVED | Outside models and analysis | Yes |
+| [DER-9127 · LGGR F3: strict reversal with an explicit mean-value premise](atlas_claim_ledger.md#der-9127) | DERIVED | Outside models and analysis | Yes |
+| [OWE-204 · LGGR F3: real-host and mean-value existence obligation](atlas_claim_ledger.md#owe-204) | OWED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2336,3 +2338,12 @@ Omega's existing rational quotient now carries the standard constructive field a
 ## LGGR Volume I F2: local calculus
 
 [DER-9125](atlas_claim_ledger.md#der-9125) proves epsilon–delta limit laws, the product rule and the necessary interior-maximum condition over a supplied decidably ordered field. [DER-9126](atlas_claim_ledger.md#der-9126) applies them to C(1-D), retains the integer algebraic baseline, and supplies rational examples and hypothesis counterexamples. The [derivation](../dag/derivations/09_information/f2_local_calculus.md) distinguishes this analytic progress from the still-open literal real-valued specialization. Compiler and hardware work remains parked.
+
+
+## LGGR Volume I F3: conditional single-crossing reversal
+
+[DER-9127](atlas_claim_ledger.md#der-9127) carries the conditional result; [OWE-204](atlas_claim_ledger.md#owe-204) records the missing analytic premise.
+
+The [derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md) proves strict rise, strict fall and a unique maximum under an explicit mean-value premise, reusing current Omega derivative proofs and three archived integer proofs. Twenty checked declarations include constructed rational quadratic witnesses and an endpoint counterexample. Independent Rust and actual Lean compare 606 records with 33 corrupted-table controls and sixteen false proof variants. The paper and source fixtures are preserved.
+
+A source-compatible real host and mean-value existence theorem remain open (OWE-204). The original fractional-power/clipped curve and 1001-point grid optimizer Rust checks also remain pending. The conditional rational proof does not complete real-valued F3; no LGGR deletion is eligible.

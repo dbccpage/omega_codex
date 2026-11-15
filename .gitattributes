@@ -121,3 +121,9 @@ dag/derivations/09_information/der_9125/evidence/** -text
 dag/derivations/09_information/der_9126/evidence/** -text
 dag/derivations/09_information/der_9125/evidence/theorem_types.txt whitespace=cr-at-eol
 dag/derivations/09_information/der_9126/evidence/theorem_types.txt whitespace=cr-at-eol
+
+# Preserve new F3 proof, oracle and execution evidence.
+dag/derivations/09_information/der_9127/evidence/** -text
+dag/derivations/09_information/der_9127/evidence/*execution.txt -whitespace
+
+research/products/2026-11-13_omega_products/s4/review/f3_single_crossing/** -text

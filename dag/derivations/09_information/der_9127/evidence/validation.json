@@ -1,0 +1,72 @@
+{
+  "schema": "omega_codex.lggr_f3_single_crossing_validation/1",
+  "status": "SCOPED_VERIFIED_INTEGRATION_PENDING",
+  "source_claim": "LGGR-PI-F3",
+  "omega_base_commit": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "published_source_comparison": [
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "matches": true
+    }
+  ],
+  "lean": {
+    "theorems": 20,
+    "axiom_free": 3,
+    "propext_only": 1,
+    "propext_and_quot_sound": 16,
+    "receipt": "dag/derivations/09_information/der_9127/evidence/lean.json"
+  },
+  "scoped": {
+    "passed": 4,
+    "ignored": 0,
+    "exit_code": 0,
+    "comparison_rows": 606,
+    "point_rows": 33,
+    "pair_rows": 528,
+    "integer_rows": 45,
+    "rejected_corrupted_tables": 33,
+    "rejected_proof_variants": 16,
+    "unconditional_lean": true
+  },
+  "source_custody": "dag/derivations/09_information/der_9127/evidence/source_custody.json",
+  "integration_pending": true,
+  "review": {
+    "kind": "same_author",
+    "independent": false
+  },
+  "complete_f3_import": false,
+  "lggr_deletion_eligible": false,
+  "remaining": [
+    "Real host and compatibility with the paper derivative.",
+    "Mean-value existence for the intended curves from continuity/differentiability under an explicit analysis host.",
+    "Original floating-point activation_density_curve and 1001-point optimizer ports, including clipping, powers, endpoint and tie behavior; the rational quadratic is a theorem witness, not that source fixture.",
+    "Deriving the sign condition from primitive capability/defect assumptions is not claimed by the paper or this import."
+  ]
+}
