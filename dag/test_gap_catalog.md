@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1939 | N/A |
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 143 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 144 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 156 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -24911,7 +24911,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-219` — CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH: Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 37 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs', 'code/rust/tests/spine/information.rs']`
+- **Current Coverage**: 37 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs', 'code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.DecoderMinimax under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 9, "{}": 9, ...
@@ -24955,6 +24955,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 

@@ -1,0 +1,4 @@
+warn: could not canonicalize path C:\Users\a343o
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check`
+Atlas and claim ledger match all 601 DAG nodes. Change log links verified.

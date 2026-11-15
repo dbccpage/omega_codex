@@ -79,7 +79,8 @@
     ],
     "comparison": "Compile unchanged source minimax.rs; compare scaled source widths, midpoint errors and integer predictor errors with exact arithmetic. Independently compare pairwise diameters and native Lean constructed-Q values.",
     "admissions": "Finite table and exact BigRational; canonical i64 operations checked before use. Explicit scaled-target, width, midpoint-sum and doubled-error overflow refusals strengthen the unchecked source contract.",
-    "integer_rounding": "i128 arithmetic, Euclidean division, u64 radius; every ordered i64 endpoint pair."
+    "integer_rounding": "i128 arithmetic, Euclidean division, u64 radius; every ordered i64 endpoint pair.",
+    "interface_limit": "The checked rational API exposes occupied midpoints and the global width/radius; it does not replace every historical per-fiber, Python or CLI interface."
   },
   "proof_boundary": {
     "carrier": "Constructed FiniteHermitianization.Q; finite List X; DecidableEq report type; Lean core host.",
@@ -237,5 +238,19 @@
       "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b",
       "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c/LICENSE"
     }
+  ],
+  "native_receipt": {
+    "path": "docs/gated_execution_receipts/test_lggr_minimax_recovery.json",
+    "commit": "d1bd840bf4783e4adbf7c1390da0fc5502652499",
+    "result": "PASS",
+    "tests_run": 2,
+    "skipped": 0,
+    "inputs": 26,
+    "audited_declarations": 11
+  },
+  "review_repairs": [
+    "Preserved the initial Lean elaboration and Rust inference failures.",
+    "Exact byte binding caught Rustfmt following the source path module; restored the pinned source bytes, marked the import rustfmt::skip, preserved the failed receipt and reran successfully.",
+    "Strictly audit the complete allowed axiom set for all eleven result declarations."
   ]
 }

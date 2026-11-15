@@ -54,8 +54,8 @@ fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
     assert_eq!(summary.total_nodes, 601);
-    // C14 rational extension: finite sums, scalar absolute values, constructed Q.
-    assert_eq!(summary.total_edges, 1921);
+    // Rational minimax transport adds constructed-Q and scalar-calculus dependencies.
+    assert_eq!(summary.total_edges, 1923);
     assert_eq!(summary.requires_admission_edges, 737);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
     assert_eq!(counts, vec![("DERIVED", 508), ("IMAGINED", 10), ("OWED", 83)]);

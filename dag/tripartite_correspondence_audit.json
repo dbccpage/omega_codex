@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10185,
     "lean_formalized_total_modules": 380,
-    "unique_rust_checks": 315,
+    "unique_rust_checks": 316,
     "nodes_with_rust_checks_count": 496,
     "rust_verified": true,
-    "rust_files_present": 808,
+    "rust_files_present": 810,
     "rust_mechanized_nodes_count": 252
   },
   "perfected_nodes": [
@@ -48200,11 +48200,12 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs",
-            "code/rust/tests/spine/information.rs"
+            "code/rust/tests/spine/information.rs",
+            "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -48230,6 +48231,21 @@
               "skipped": 0,
               "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
+              "commit": "d1bd840bf4783e4adbf7c1390da0fc5502652499",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_minimax_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 2
             }
           ],
           "ungated_checks": [
@@ -48239,17 +48255,25 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/information/decoder_minimax.rs"
+              "code/rust/src/spine/information/decoder_minimax.rs",
+              "code/rust/src/spine/information/lggr_minimax.rs"
             ]
           }
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 10,
           "doc_files": [
             "docs/research_map.md",
             "research/integration/legacy_2026-11-10/WAVEC_REPORT.md",
-            "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md"
+            "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
+            "dag/derivations/09_information/lggr_minimax_recovery/README.md",
+            "dag/derivations/09_information/lggr_minimax_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_minimax_recovery/source_custody.json",
+            "dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean",
+            "dag/derivations/09_information/lggr_minimax_recovery/SourceBridge.lean",
+            "dag/derivations/09_information/lggr_minimax_recovery/Oracle.lean",
+            "dag/derivations/09_information/lggr_minimax_recovery/inputs.json"
           ],
           "research_map_refs": [
             "N14",

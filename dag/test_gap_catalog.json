@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 601 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T11:37:25.636812+00:00",
+  "generated_at": "2026-11-15T12:39:11.499230+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 143,
+    "existing_tests_with_sufficient_execution_evidence": 144,
     "existing_tests_with_insufficient_execution_evidence": 156
   },
   "nodes": {
@@ -29665,7 +29665,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs",
-          "code/rust/tests/spine/information.rs"
+          "code/rust/tests/spine/information.rs",
+          "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -29720,6 +29721,12 @@
           "item": "Gated suite execution evidence.",
           "execution_status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
           "sufficient": false
+        },
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

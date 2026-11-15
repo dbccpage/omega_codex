@@ -110,3 +110,7 @@ Remote integration, complete publication editions, Python/CLI interfaces and
 other source claims remain separate. No LGGR deletion or retirement is
 authorized. PR #202 remains open. The execution validation record reports
 actual checks; no full workspace test run is claimed.
+
+The [standard native receipt](../../../../docs/gated_execution_receipts/test_lggr_minimax_recovery.json) records two passing tests with zero skips at commit d1bd840bf4783e4adbf7c1390da0fc5502652499. It binds the test, whose literal manifest hash binds all 26 proof/runtime inputs. A custody failure caused by recursive formatting was retained and repaired with a formatting exclusion; the restored source matches its pinned Git blob. [The committed run](execution/committed-run/) preserves the final native axiom reports and negative-control diagnostics. The checked rational API does not replace every historical per-fiber or Python/CLI interface.
+
+[Final validation](execution/validation.json) records the required Rust workspace build and Fisher test compilation, 42 repository regressions, eight existing decoder runtime tests, and successful DAG/Atlas/audit/catalog checks. The canonical integer proof, receipt and runtime kernel are unchanged. No blocking review findings remain for this stated scope.
