@@ -17,3 +17,9 @@ For every table of length zero through five over three reports and two answers, 
 The test is gated by OMEGA_TEST_LEAN_MUTATIONS=1 because it requires native Lean. A normal ungated Cargo pass is not evidence of this recovery. Successful executions are preserved in [the replay](execution/first-replay.txt), [proof output](execution/proof.txt) and [control diagnostics](execution/controls.json).
 
 [Recovery metadata](recovery.json) preserves the full LGGR source record and refers to the source custody package from PR #203. This branch depends on #203 and is independent of #202. Original parser/CLI interfaces and all other claims in the copied source modules remain outside this claim's completion. The registered test covers C02's decoder correspondence, not every unrelated RT-05/RT-10 obligation in DER-11. No published paper or LGGR file is changed or deleted.
+
+The standard source-bound replay at b880fe0ea6caa261429d3edfaa4d5919be3eb1e8 passed one test with zero skips: [execution receipt](../../../../docs/gated_execution_receipts/test_lggr_finite_decoder_recovery.json). This receipt records native Lean execution with the gate enabled.
+
+The generated tripartite audit now labels DER-11 PERFECTED because its documented presence/receipt facets pass. That classification explicitly does not certify correspondence across every theorem and test. This C02 receipt must not be used to close the separate RT-05 global-congruence or other uncovered obligations.
+
+[Validation](execution/validation.json) records the required workspace build, Fisher test compilation, DAG/Atlas checks and 42 passing graph/catalog regressions. The first regression run caught an accidental DER-805 baseline identifier edit; that failed log is preserved, the identifier was restored, and the full 42-test selection passed. No proof or runtime input changed during that repair.

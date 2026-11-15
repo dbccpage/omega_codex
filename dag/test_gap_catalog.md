@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 601 | 100.0% |
-| Unconditionally Perfected Nodes | 473 | 78.7% |
+| Unconditionally Perfected Nodes | 474 | 78.9% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 120 | 20.0% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 119 | 19.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1939 | N/A |
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 142 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 143 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 156 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -6148,8 +6148,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11` — OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION: Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in RetentionAndRefusal.lean. Establishes choice-free report factorization through canonical quotient projections. Vulnerability:...
@@ -6193,6 +6193,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-11).
 - [Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-11 inputs).
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-11 causes check failure).
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -27001,7 +27004,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 7 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-09` | `WDP-CH02-FIVE-MODE-REFUSAL-HIERARCHY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | YES | 5 | 4 | 4 | 6 | **19** |
 | `DER-10` | `OQ-03-RT-02-MEMORY-PACKET-16-OF-1024` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 9 | NO | 5 | 4 | 4 | 6 | **19** |
-| `DER-11` | `OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 7 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-11` | `OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 7 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-12` | `RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CONDITIONALLY_PERFECTED` | 8 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-13` | `OQ-02-RT-04-SIMPLICIAL-COBOUNDARY-AND-VORTEX` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 9 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-14` | `OQ-07-RT-11-L1-WEIGHT-SYMMETRY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 4 | NO | 5 | 4 | 4 | 5 | **18** |

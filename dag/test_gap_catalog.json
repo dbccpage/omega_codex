@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 601 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T10:20:25.693809+00:00",
+  "generated_at": "2026-11-15T10:39:48.476466+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 601,
-    "perfected_nodes": 473,
+    "perfected_nodes": 474,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 120,
+    "non_perfected_nodes": 119,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2394,
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 142,
+    "existing_tests_with_sufficient_execution_evidence": 143,
     "existing_tests_with_insufficient_execution_evidence": 156
   },
   "nodes": {
@@ -1386,13 +1386,15 @@
       "code": "OQ-06-RT-05-RT-10-CHOICE-FREE-REPORT-FACTORIZATION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)",
       "current_coverage": {
         "lean_theorems_count": 7,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "rust_checks": [
+          "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 1
@@ -1442,7 +1444,14 @@
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-11 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-11 causes check failure)."
       ],
-      "existing_tests_execution_evidence": []
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
     },
     "DER-12": {
       "id": "DER-12",

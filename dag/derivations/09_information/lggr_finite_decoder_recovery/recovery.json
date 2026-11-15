@@ -94,10 +94,19 @@
     "rejected_controls": 4,
     "output_sha256": "ea611524b9696542f3f3a72f00067614a2c1a8f4f78aa95082d399af2e67b2e5",
     "execution": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/first-replay.txt",
-    "execution_sha256": "803d65578e17400746ec9a3d9a343cde3502cd2946da8430b2078868c0663bcc"
+    "execution_sha256": "803d65578e17400746ec9a3d9a343cde3502cd2946da8430b2078868c0663bcc",
+    "receipt": {
+      "path": "docs/gated_execution_receipts/test_lggr_finite_decoder_recovery.json",
+      "sha256": "943c25ec6cfde8ace89d5f31e03f990aa40aa0910a28264961ed8856bf087fac",
+      "commit": "b880fe0ea6caa261429d3edfaa4d5919be3eb1e8",
+      "result": "PASS",
+      "tests_run": 1,
+      "skipped": 0
+    }
   },
   "new_derivation_nodes": 0,
-  "status": "LOCAL_REPLAY_PASSED_PENDING_REMOTE",
+  "status": "LOCAL_REPLAY_AND_REVIEW_PASSED_PENDING_REMOTE",
   "retirement_eligible": false,
-  "scope": "General finite-list dichotomy with an Option-valued decoder exactly on occupied reports; no inhabited output type, no Classical.choice. Rust checked on enumerated finite tables; not a verification of all Rust inputs or all DER-11 claims."
+  "scope": "General finite-list dichotomy with an Option-valued decoder exactly on occupied reports; no inhabited output type, no Classical.choice. Rust checked on enumerated finite tables; not a verification of all Rust inputs or all DER-11 claims.",
+  "validation": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/validation.json"
 }
