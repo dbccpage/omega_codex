@@ -7945,6 +7945,25 @@ fn main() {
 
 [inferred] Generate an export only where the surrounding contract is also bound. The source dispositions cover the renamed groups from this index. The 7,081 other indexed groups and semantically similar definitions outside the scan have a separate coverage boundary. [Receipt and measured pairs](evidence/python_rename_context/receipt.json)
 
+### Matching Python definitions and Tower custody
+
+[ran] The 7,081 Python groups with no renamed pair represent 45,134 cross-repository definition pairs and 53,702 alias path pairs. At the previous inventory revision, 1,111 alias pairs had two exact paths in one row and 1,236 had corresponding directory roots and equal relative paths in one row. A further 1,155 shared an inventory row without that suffix binding. The other 50,200 lacked a path link in the prior inventory. [Previous inventory join](evidence/python_tower_paths/prior_path_links.json.gz) [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+[ran] A role-preserving map paired 3,808 Tower files between Anomalon and PFP. Of these, 3,132 had the same Git blob and 676 changed. The map adds exact file links for 351 alias pairs in the Python census and increases the number of definition pairs with every alias path linked from 2,142 to 2,493. The large search clusters include 12,680 currently unlinked path pairs across different mapped roles and 11,708 within a role with a different relative path. Those are syntax candidates with unresolved file correspondence. [Per-file custody and drift](evidence/python_tower_paths/tower_file_pairs.json.gz) [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+| Role | Paired files | Identical blobs | Changed blobs | Line edits, Anomalon to PFP |
+| --- | ---: | ---: | ---: | --- |
+| Level Engine v1 frozen evidence | 1864 | 1754 | 110 | +110 / −110 |
+| Level Engine v2 package resources | 1038 | 708 | 330 | +1331 / −1331 |
+| Versioned Level Engine evidence resolver | 1 | 0 | 1 | +2 / −2 |
+| Tower Level Engine research producer | 773 | 655 | 118 | +543 / −558 |
+| Tower reach records and replay | 131 | 14 | 117 | +132 / −138 |
+| Moved reach injection record | 1 | 1 | 0 | +0 / −0 |
+
+[read] Both resolvers use the full recorded revision for v1 and installed resources for v2. The v2 branch rejects a recorded revision, and the optional digest binds the actual bytes returned. The two files differ on two import lines. [ran] Among the changed files, 109 in v1 and 108 in reach differ only by one canonicalization profile marker. Those changes still distinguish the recorded bytes. The reach injection record has one shared blob at its two explicit paths. [PFP resolver](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/resolver.py#L37-L72) [Anomalon resolver](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_pfp/infrastructure/level_engine/resolver.py#L37-L72) [Historical producer](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_evidence/level_engine/v1/README.md#L1-L17) [Receiving ledger](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/pfp/infrastructure/tower_research/reach/README.md#L1-L30) [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
+[inferred] Put the reference producer and versioning contract in PFP. Keep Anomalon responsible for the resource binding and deployed adapters. Preserve each historical digest and the pinned edition that resolves it. Any generated package must be admitted with its own resource manifest and checked output on the consuming host. [Receipts and file map](evidence/python_tower_paths/receipt.json)
+
 ### Woland v4 re-review after a dependency change
 
 [ran] Paired the default full schedule with `quorum3` on two repairs. In both pairs Polina flagged the primary file and Annushka was initially clean. The full schedule ran 15 post-repair reviews per case, and `quorum3` ran three. When the repair also changed the dependency Annushka checks, full review recorded her finding and requested another repair. `quorum3` recorded `REPAIR_COHORT_SCOPE` for her seat and advanced to `native_pre`. When the dependency stayed fixed, both schedules advanced to `native_pre`. The four runs reached this boundary with `OPEN_RESIDUAL` and zero original-check episodes. [Trace and source custody](evidence/woland_rereview_view/receipt.json) [Pinned quorum policy](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/the_master_and_margarita/retinue_schedules.yaml#L29-L36) [Cohort assignment](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L575-L588)
