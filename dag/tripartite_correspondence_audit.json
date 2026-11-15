@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10185,
     "lean_formalized_total_modules": 380,
-    "unique_rust_checks": 309,
+    "unique_rust_checks": 310,
     "nodes_with_rust_checks_count": 496,
     "rust_verified": true,
-    "rust_files_present": 799,
+    "rust_files_present": 800,
     "rust_mechanized_nodes_count": 251
   },
   "perfected_nodes": [
@@ -37429,10 +37429,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -37458,6 +37459,21 @@
               "skipped": 0,
               "status": "GATED_RECEIPT_RECORDED_UNDER_PYTHON",
               "tests_run": 2
+            },
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs",
+              "commit": "4c424691b33e13a65bf9831438072739858edfa1",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_lggr_detector_recovery.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [
@@ -37468,9 +37484,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 5,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/lggr_detector_recovery/README.md",
+            "dag/derivations/09_information/lggr_detector_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean",
+            "dag/derivations/09_information/lggr_detector_recovery/Oracle.lean"
           ],
           "research_map_refs": [
             "N18",
