@@ -2,7 +2,7 @@
   "schema": "omega_codex.f3_numerical_validation/1",
   "status": "LOCAL_VERIFIED_NUMERICAL_PORT_ANALYTICAL_IMPORT_INCOMPLETE",
   "reviewed_at": "2026-11-15T00:55:32.293Z",
-  "stack_base_commit": "ebac995de81a772340efd08600f2eb8695b2fae6",
+  "stack_base_commit": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
   "remote_main_checked": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "toolchain": {
@@ -175,6 +175,26 @@
       "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-bit-review.txt",
       "sha256": "5d565f2089d68929a62f05b2b12c533d33b9967a7881c21ab4dda26bc9b3e240",
       "bytes": 510
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_scoped_execution.txt",
+      "sha256": "9a0d177c24e2e8de00b3edcbadbc70bce5a8d1178ae3988344fdef6adfaf0a50",
+      "bytes": 1382
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_dag_execution.txt",
+      "sha256": "102a87ec75da01b6c176097e9424a7c19db29b7718421307e87ad70f60cbf49a",
+      "bytes": 833
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_atlas_execution.txt",
+      "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4",
+      "bytes": 235
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_regressions_execution.txt",
+      "sha256": "e30d4894f98c12094f2eb8d01d4b36438fcd08f4e4c726d6dbcb7304b3db18b4",
+      "bytes": 4464
     }
   ],
   "bit_review_driver_sha256": "6b65b804240a54ef013d356fdd7b8e7e982e0bb62b8fa84595c0cb1d25d8497e",
@@ -187,5 +207,20 @@
     "OWE-204"
   ],
   "independent_review": false,
-  "review": "dag/derivations/09_information/der_9127/numerical_port/author_review.md"
+  "review": "dag/derivations/09_information/der_9127/numerical_port/author_review.md",
+  "initial_tested_base_commit": "ebac995de81a772340efd08600f2eb8695b2fae6",
+  "main_integration": {
+    "main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+    "parent": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+    "conflict": ".gitattributes append-only raw evidence rules; all three blocks retained",
+    "code_and_proof_inputs_unchanged": true
+  },
+  "source_binding_commit": "8cc4ba9c41510a8b99cac818eb166c6c4f645868",
+  "final_integration_checks": {
+    "scoped_passed": 6,
+    "regressions_passed": 53,
+    "dag_exit": 0,
+    "atlas_exit": 0,
+    "all_input_hashes_unchanged": true
+  }
 }

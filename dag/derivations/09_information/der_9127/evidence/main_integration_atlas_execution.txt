@@ -1,0 +1,3 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s
+     Running `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check`
+Atlas and claim ledger match all 582 DAG nodes. Change log links verified.

@@ -1,6 +1,6 @@
 # LGGR I F3 numerical curve and grid search
 
-This supplement ports the published float64 activation-density curve and its 1,001-point grid search to Rust. It is stacked on the conditional F3 derivation (PR #174, head ebac995de81a772340efd08600f2eb8695b2fae6). Remote main was refreshed to fd8ce2aa37ef211c7d6059a1844ea56b4ba53521; the intervening PR #171 is a host-compatibility audit, not a supplied real host. No pull request is merged by this work.
+This supplement ports the published float64 activation-density curve and its 1,001-point grid search to Rust. It is stacked on the conditional F3 derivation (PR #174, current head be7fb44d340ebb52ee7dce2868a71ebb08d53cf3; original proof/test head ebac995de81a772340efd08600f2eb8695b2fae6). Remote main was refreshed to fd8ce2aa37ef211c7d6059a1844ea56b4ba53521; the intervening PR #171 is a host-compatibility audit, not a supplied real host. No pull request is merged by this work.
 
 ## Source behavior retained
 

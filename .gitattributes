@@ -132,3 +132,7 @@ research/products/2026-11-13_omega_products/s4/review/f3_single_crossing/** -tex
 dag/derivations/09_information/der_9127/numerical_port/** -text
 dag/derivations/09_information/der_9127/numerical_port/*.txt -whitespace
 dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json whitespace=cr-at-eol
+
+# Preserve source-bound real-host audit fixtures and fresh execution evidence.
+dag/derivations/09_information/f2_real_host_audit/** -text
+dag/derivations/09_information/f2_real_host_audit/*.txt whitespace=cr-at-eol,-blank-at-eof
