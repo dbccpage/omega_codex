@@ -1,0 +1,206 @@
+{
+  "schema": "omega_codex.lggr_p3_execution_manifest/1",
+  "files": [
+    {
+      "path": "api-fifth.txt",
+      "bytes": 167934,
+      "sha256": "505b9a59cbcf7af8851031fefa08f8eb59618599469c554ab84d2831ca3f4a4d"
+    },
+    {
+      "path": "api-first.txt",
+      "bytes": 1937,
+      "sha256": "ea70e6a49408ec818eb470b3980e8d91754a5a5caa583370126473f00a95544e"
+    },
+    {
+      "path": "api-fourth.txt",
+      "bytes": 170006,
+      "sha256": "f58d5bc7eb64fe9341415d5094bd14de51e2ca24a322a3c034c9634064c0ffcf"
+    },
+    {
+      "path": "api-second.txt",
+      "bytes": 3651,
+      "sha256": "f66b8f7cf12d3bc0bda58efdc97a33bc5e30cb5f58c532ef8a9708405d869f35"
+    },
+    {
+      "path": "api-sixth.txt",
+      "bytes": 167387,
+      "sha256": "c109442c397089c15771eb332dd6d188ae61c03c0bf5c2ab42b81f9a43f63f5a"
+    },
+    {
+      "path": "api-third.txt",
+      "bytes": 166844,
+      "sha256": "4f5438fcf4dbf113cecca5ab654167b821de1c1822bd2b56a180dec39d0c0c09"
+    },
+    {
+      "path": "capture-first.txt",
+      "bytes": 237,
+      "sha256": "049f947658156bbf42e4dca601d59ff3894cd445ff0d6eb886c841c2a8ba4f91"
+    },
+    {
+      "path": "capture_driver.py.txt",
+      "bytes": 7188,
+      "sha256": "919f8f471a27104fe0f20b49ee211efae233a8698f608a8373b6eaa4bb0a21e3"
+    },
+    {
+      "path": "compile-first.txt",
+      "bytes": 703,
+      "sha256": "91be798ae337073f331350d01d3860d66cdeaac96354f798f470ad3b3edc7821"
+    },
+    {
+      "path": "differential-first.txt",
+      "bytes": 858,
+      "sha256": "b9f7c03ba0d03b30ed34eaa93bbef4c3c08640d105a9a8331bbd4c6fecec8cc8"
+    },
+    {
+      "path": "differential-second.txt",
+      "bytes": 1149,
+      "sha256": "56e8f8428f60e967095063cf4c501db32ac81613b4addcb79b3a82cd5cbc79be"
+    },
+    {
+      "path": "disposable_symbols.json",
+      "bytes": 34617,
+      "sha256": "c363c1998e99f2266e719c4a97f90dd4e52d44fee2c024e29d16b6a2fde19aab"
+    },
+    {
+      "path": "final-test_adversarial_dag_stress.txt",
+      "bytes": 2590,
+      "sha256": "49996469ff9d52ea9d4d1789bc11d7c5ca13a53e36c05d806fbb7a2684bd88b6"
+    },
+    {
+      "path": "final-test_build_dag.txt",
+      "bytes": 586,
+      "sha256": "586300208ac3d91e6e75bfee7a34229987ce059ad31dc88d6a5f8c41aa8e59af"
+    },
+    {
+      "path": "final-test_codex_spine.txt",
+      "bytes": 918,
+      "sha256": "6fdecb2a4adf20581bfc2b17874603bba45531a840d8c26475c4e6389cb42920"
+    },
+    {
+      "path": "final-test_dag_mutations.txt",
+      "bytes": 4274,
+      "sha256": "3d3e684a3807d4b4b5238870dba50882c72d448b87a70b6f3b1b3aee0641eafd"
+    },
+    {
+      "path": "final-test_dag_scope_counts.txt",
+      "bytes": 568,
+      "sha256": "d9c5148444933986e50eceec64a49bcdbb133ba968a3d71ce0fae83a434f78bd"
+    },
+    {
+      "path": "final-test_derivation_dag.txt",
+      "bytes": 2696,
+      "sha256": "cc911e2f0f7130f40a44ba8e6f5e34fd9b47a27716228824dc16d18abc79d4ee"
+    },
+    {
+      "path": "final-test_e2e_wdp_suite.txt",
+      "bytes": 14934,
+      "sha256": "efd8b8980b1fa4bae0107b25824cfb4b8851b89a264874bf9d13bbdcbb6c7284"
+    },
+    {
+      "path": "final-test_single_crossing.txt",
+      "bytes": 658,
+      "sha256": "e6969a0f5c05a3bd3049c54a429424fb4ed0b2e3f9e03a2776691f1b52578500"
+    },
+    {
+      "path": "final-test_test_gap_catalog.txt",
+      "bytes": 1524,
+      "sha256": "22560523360f4ea5a157e26503a5d55379f1852e705da112dc67bc8b81268236"
+    },
+    {
+      "path": "final-test_tripartite_correspondence_audit.txt",
+      "bytes": 822,
+      "sha256": "3975355daeed2c2ca0b9b4fbf061640a32ee5012848cd669509f22e687586059"
+    },
+    {
+      "path": "final-wdp_adversarial_critiques.txt",
+      "bytes": 1316,
+      "sha256": "cd0cc837d83baa0db30862a34945e376541120679891dab747d9f566c8a43d2a"
+    },
+    {
+      "path": "final_executables.json",
+      "bytes": 2354,
+      "sha256": "dbd9c68f5f8215b77281fd6148c2074de6cddf8759df80ba683631abb4fc5ec7"
+    },
+    {
+      "path": "final_executables.ps1.txt",
+      "bytes": 4199,
+      "sha256": "09cb268a22c9052bce042c607d4ce6c8e44f9e62357edba6ca77d05c3df29dbd"
+    },
+    {
+      "path": "gate-atlas-generate.txt",
+      "bytes": 1212,
+      "sha256": "018760a233aae744444ab05d33285e827b58396058e5dfe728e37d43aca842dc"
+    },
+    {
+      "path": "gate-atlas.txt",
+      "bytes": 1228,
+      "sha256": "8a8c7285ad048277a219d19b766ee102f85005db5e9d2bc3c34644e11cd63479"
+    },
+    {
+      "path": "gate-audit.txt",
+      "bytes": 3148,
+      "sha256": "629b1f3d1a0dead3e24b7e335bd654af858aa13bed25b8a330f82010209ff05e"
+    },
+    {
+      "path": "gate-catalog.txt",
+      "bytes": 2804,
+      "sha256": "174d9896acbff60bdad4fafe92e004f273b86a68852f490c0452cae6b8366c62"
+    },
+    {
+      "path": "gate-dag.txt",
+      "bytes": 2666,
+      "sha256": "b94248f921fe4a3bcc32d67ac3449278b087499a7ed1b7adc17eb2e8de573f2d"
+    },
+    {
+      "path": "gate-fisher-compile.txt",
+      "bytes": 3120,
+      "sha256": "67f13cb0a3675029ebdfec3583ee43be2def0a62f8725c05f29a2c3174bd4cae"
+    },
+    {
+      "path": "gate-regressions-first.txt",
+      "bytes": 6090,
+      "sha256": "06f3624c8d16dafc7849f049e3b5738adf229bba8cacf0c47e37d8710dcbcec5"
+    },
+    {
+      "path": "gate-regressions.txt",
+      "bytes": 16264,
+      "sha256": "31991509efecc750591f928996fb3b00b6f1646a26bb36ef415aae94c83e0363"
+    },
+    {
+      "path": "gate-rust-build.txt",
+      "bytes": 3994,
+      "sha256": "2227265db07be4957f52c1baa73e4c8081c8387d2b7733deabbe2b97c267d340"
+    },
+    {
+      "path": "gate-spine.txt",
+      "bytes": 1300,
+      "sha256": "f46f950707289f97095bb7e4fdbc1f1b1b9076d12391b3984e7bc3b112cdc599"
+    },
+    {
+      "path": "gates.ps1.txt",
+      "bytes": 2300,
+      "sha256": "1d62c01212f3aba64421aa20fb9512272a095bf4366841ad4186a12405488f92"
+    },
+    {
+      "path": "inventory_driver.py.txt",
+      "bytes": 1970,
+      "sha256": "2c40e92dd8d165eea4554934a930d95e835adbf543b504f8580e807540905897"
+    },
+    {
+      "path": "lean-first.txt",
+      "bytes": 163524,
+      "sha256": "b28e8973f1bc0b0e8059ed48a2bc3764390aeb835995e885e4de5e9fdf6500b0"
+    },
+    {
+      "path": "original-tests-first.txt",
+      "bytes": 924,
+      "sha256": "854f62d7dad27b9eaebf36939edbe0d6897fe5f51a08ca11e71eba277be0c851"
+    },
+    {
+      "path": "prerequisite-replay.txt",
+      "bytes": 20955,
+      "sha256": "be7497cc59b41a56021e0094f6d4f46d24ff1bd266f7ab1281cba361cae272da"
+    }
+  ],
+  "preservation": "Raw attempts retained, including compile/parser/schema/storage failures. Final passing checks are selected explicitly by validation.json."
+}

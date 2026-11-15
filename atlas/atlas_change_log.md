@@ -454,3 +454,7 @@ Added [DER-9129](atlas_claim_ledger.md#der-9129): reused finite sum/scaling and 
 ## LGGR Volume I P2 synthetic reproduction
 
 Registered DER-9130 as a finite Rust-verified fixture with 15 reused Lean proofs, complete producer/cell inventory, original reference capture, canonical numerical exports and nine deterministic SVG views. Original publication artifacts remain unchanged; different PDF replay bytes are disclosed. No empirical or continuous-analytic claim is added, and LGGR deletion remains disabled.
+
+### 2026-11-14 — LGGR I P3 reference engine
+
+Added DER-9131 with the complete declared API inventory, typed Rust port, unchanged Lean reuse and source-bound differential checks. Documented pending stack dependencies and preserved every published source file.

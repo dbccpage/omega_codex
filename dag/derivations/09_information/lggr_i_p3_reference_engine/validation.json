@@ -1,0 +1,250 @@
+{
+  "schema": "omega_codex.lggr_p3_validation/1",
+  "source_claim": "LGGR-PI-P3",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main": "cd70d38d21a186f01206cd780baf7a773c29bcf8",
+  "branch": "codex/lggr-p3-reference-engine",
+  "base_branch": "codex/lggr-p2-synthetic-figures",
+  "base_commit": "35c41faaa93ea947298339b9cbb4c7cdd275bc7e",
+  "status": "SCOPED_AND_REQUIRED_GATES_PASSED",
+  "scoped": {
+    "tests": 12,
+    "passed": 12,
+    "ignored": 0,
+    "api_items": 139,
+    "source_test_functions": 130,
+    "original_pytest_passed": 94,
+    "original_pytest_deselected": 3,
+    "ordered_samples": 4680,
+    "boundary_cases": 1377,
+    "detector_cases": 657,
+    "kernel_residual_pairs": 480,
+    "feasibility_cases": 754,
+    "two_boundary_compositions": 48,
+    "lean_proofs_reused": 21,
+    "lean_modules": 13,
+    "lean_rows": 4680,
+    "altered_lean_rows_rejected": 4680,
+    "missing_duplicate_census_controls": 2,
+    "source_file_controls": 45,
+    "rate_and_weight_bit_differences": 0,
+    "execution": "execution/api-sixth.txt",
+    "axiom_output": [
+      "'WitnessedDifference.LggrIFiveTrace.B2_exact_rates' does not depend on any axioms",
+      "'WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIFullResidual.pointwise_four_term' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero' does not depend on any axioms",
+      "'WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global' does not depend on any axioms",
+      "'WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel' does not depend on any axioms",
+      "'WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.ProductOfExperts.normalized_total' depends on axioms: [propext]",
+      "'WitnessedDifference.ProductOfExperts.normalized_hard_veto' depends on axioms: [propext]",
+      "'WitnessedDifference.ProductOfExperts.disjoint_support_refused' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrINgdExposure.E11_ngd_bounded_by_local_pass_count' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIGlobalFailure.E18_global_failure_decomposition' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.LggrIGlobalFailure.source_guarded_strict_gap' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.ExpertAggregation.hard_iff_all' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.ExpertAggregation.hard_accept_implies_vote' depends on axioms: [propext, Quot.sound]",
+      "'WitnessedDifference.ExpertAggregation.score_scaled' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "main_integration_verified": false,
+  "lggr_deletion_eligible": false,
+  "required_gates": [
+    {
+      "name": "rust-build",
+      "exit_code": 0,
+      "execution": "execution/gate-rust-build.txt"
+    },
+    {
+      "name": "fisher-compile",
+      "exit_code": 0,
+      "execution": "execution/gate-fisher-compile.txt"
+    },
+    {
+      "name": "dag",
+      "exit_code": 0,
+      "execution": "execution/gate-dag.txt"
+    },
+    {
+      "name": "audit",
+      "exit_code": 0,
+      "execution": "execution/gate-audit.txt"
+    },
+    {
+      "name": "catalog",
+      "exit_code": 0,
+      "execution": "execution/gate-catalog.txt"
+    },
+    {
+      "name": "spine",
+      "exit_code": 0,
+      "execution": "execution/gate-spine.txt"
+    },
+    {
+      "name": "atlas-generate",
+      "exit_code": 0,
+      "execution": "execution/gate-atlas-generate.txt"
+    },
+    {
+      "name": "atlas",
+      "exit_code": 0,
+      "execution": "execution/gate-atlas.txt"
+    }
+  ],
+  "gate_policy": {
+    "rust_workspace_build": "required and passed",
+    "fisher_compile": "required and passed",
+    "full_lake_build": "not path-triggered in P3-only diff; actual thirteen-module build performed by P3 test",
+    "autop_s1_s2_s3_s4": "not path-triggered in P3-only diff",
+    "runner": "local-gate unavailable; direct repository commands executed",
+    "full_workspace_tests_run": false,
+    "hosted_actions_used": false
+  },
+  "reused_model_replays": {
+    "activation_tests": 6,
+    "expert_aggregation_tests": 5,
+    "product_of_experts_tests": 5,
+    "execution": "execution/api-fourth.txt",
+    "original_p2_tests": 8,
+    "p2_execution": "execution/prerequisite-replay.txt"
+  },
+  "review": {
+    "reviewer": "implementation author",
+    "independent": false,
+    "record": "author_review.json"
+  },
+  "failed_attempts": [
+    "differential-first: default metadata type mismatch; corrected",
+    "api-first: tiny PoE expected-ratio bound too tight; scoped numerical tolerance documented",
+    "api-second: Lean type-header parser; corrected",
+    "api-fifth: source_custody.json not yet emitted; corrected and api-sixth passed",
+    "gate-regressions-first: ADV1 schema metadata fields; corrected",
+    "gate-regressions and prerequisite-replay: disk full; interrupted runs not counted as successful",
+    "original inventory launcher: restricted Python launcher unavailable; authorized native execution succeeded"
+  ],
+  "repository_regressions": [
+    {
+      "target": "wdp_adversarial_critiques",
+      "passed": 11,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-wdp_adversarial_critiques.txt"
+    },
+    {
+      "target": "test_adversarial_dag_stress",
+      "passed": 21,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_adversarial_dag_stress.txt"
+    },
+    {
+      "target": "test_build_dag",
+      "passed": 3,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_build_dag.txt"
+    },
+    {
+      "target": "test_dag_mutations",
+      "passed": 32,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_dag_mutations.txt"
+    },
+    {
+      "target": "test_e2e_wdp_suite",
+      "passed": 126,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_e2e_wdp_suite.txt"
+    },
+    {
+      "target": "test_derivation_dag",
+      "passed": 22,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_derivation_dag.txt"
+    },
+    {
+      "target": "test_test_gap_catalog",
+      "passed": 13,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_test_gap_catalog.txt"
+    },
+    {
+      "target": "test_codex_spine",
+      "passed": 7,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_codex_spine.txt"
+    },
+    {
+      "target": "test_dag_scope_counts",
+      "passed": 5,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_dag_scope_counts.txt"
+    },
+    {
+      "target": "test_tripartite_correspondence_audit",
+      "passed": 6,
+      "ignored": 0,
+      "exit_code": 0,
+      "execution": "execution/final-test_tripartite_correspondence_audit.txt"
+    }
+  ],
+  "repository_regressions_passed": 246,
+  "f3_formal_replay": {
+    "target": "test_single_crossing",
+    "passed": 4,
+    "ignored": 0,
+    "exit_code": 0,
+    "execution": "execution/final-test_single_crossing.txt"
+  },
+  "toolchain": {
+    "lean": "4.33.0 d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "rustc": "1.99.0 b940084d7",
+    "cargo": "1.99.0 5f94df478",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.4.2"
+  },
+  "audit_summary": {
+    "total_nodes": 587,
+    "perfected_count": 460,
+    "conditionally_perfected_count": 8,
+    "non_perfected_count": 119,
+    "bucket_counts": {
+      "DERIVED": 494,
+      "OWED": 83,
+      "IMAGINED": 10
+    },
+    "facet_counts": {
+      "lean_verified": 490,
+      "lean_partial": 3,
+      "lean_missing": 94,
+      "checks_present": 482,
+      "checks_missing": 105,
+      "gated_nodes": 189,
+      "gated_execution_verified": 45,
+      "gated_recorded_under_python": 144,
+      "rust_mechanized": 248,
+      "prose_documented": 587,
+      "prose_missing": 0,
+      "nodes_with_ungated_checks": 481
+    },
+    "lean_formalized_total_theorems": 10124,
+    "lean_formalized_total_modules": 375,
+    "unique_rust_checks": 303,
+    "nodes_with_rust_checks_count": 482,
+    "rust_verified": true,
+    "rust_files_present": 784,
+    "rust_mechanized_nodes_count": 248
+  }
+}

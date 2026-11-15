@@ -1,0 +1,177 @@
+{
+  "schema": "omega_codex.lggr_p3_remote_correspondence/1",
+  "remote_main": "cd70d38d21a186f01206cd780baf7a773c29bcf8",
+  "remote_tree": "1b3a14926f2c38850e5a4ad0c47bae6f00fc9dfa",
+  "remote_dag_nodes": 591,
+  "existing_active_epk_module": false,
+  "compared": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+      "working_sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+      "working_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
+      "remote_blob": "8afa176873b5210eb9766fd8bf2dcb130344e560",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "working_sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+      "working_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
+      "remote_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "working_sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
+      "working_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
+      "remote_blob": "6b425e0365d5303cba491cb774b2c8ec202727c5",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+      "working_sha256": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820",
+      "working_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
+      "remote_blob": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "working_sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+      "working_blob": "d222e335015f748652d1496ec2df502393f381e2",
+      "remote_blob": "d222e335015f748652d1496ec2df502393f381e2",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "working_sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "working_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
+      "remote_blob": "5b2c74b834c12bae5bc0deef4583c1423c5f8241",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "working_sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "working_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
+      "remote_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+      "working_sha256": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92",
+      "working_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
+      "remote_blob": "2bf3d5979f84e97f821ef7eaef71a170fca32dee",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "working_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+      "working_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+      "remote_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "working_sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
+      "working_blob": "f48954be702e0be3a8fc0294559087f71dfde0d0",
+      "remote_blob": null,
+      "matches_main": false,
+      "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+      "working_sha256": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
+      "working_blob": "c9ae7b6ac172cd76aac70cca4e952bcbfa06ea3b",
+      "remote_blob": "c9ae7b6ac172cd76aac70cca4e952bcbfa06ea3b",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+      "working_sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+      "working_blob": "cb249e752d20308234ec5b3933b032ba22178073",
+      "remote_blob": "cb249e752d20308234ec5b3933b032ba22178073",
+      "matches_main": true,
+      "source": "CURRENT_REMOTE_MAIN"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+      "working_sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+      "working_blob": "fa863ef56efaaf5f2d0570e30c5399dc794446cc",
+      "remote_blob": null,
+      "matches_main": false,
+      "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "working_sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
+      "working_blob": "d7ba48337874b530ea30436acbc0cc9f94a02bf5",
+      "remote_blob": null,
+      "matches_main": false,
+      "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "working_sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0",
+      "working_blob": "9db307c7160bb17c68cee92d2c049dd41476de1c",
+      "remote_blob": null,
+      "matches_main": false,
+      "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "working_sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
+      "working_blob": "1204fa70f9e45b0a068204c5fcb6956e6681ba68",
+      "remote_blob": null,
+      "matches_main": false,
+      "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
+    }
+  ],
+  "stack_dependencies": [
+    {
+      "pr": 175,
+      "branch": "codex/lggr-f3-numerics",
+      "head": "e2f41295a95f1c3bc4f3a75fc7f9c722a52cdb3c",
+      "role": "activation numerical helper"
+    },
+    {
+      "pr": 177,
+      "branch": "codex/lggr-f4-product-experts",
+      "head": "4fe6db17328268f06f276ab861f9006fd2b54af7",
+      "role": "PoE proof and runtime"
+    },
+    {
+      "pr": 178,
+      "branch": "codex/lggr-f5-expert-tradeoff",
+      "head": "2dcf7e52789aeec1763e6f56385305e2596f7e04",
+      "role": "expert aggregation proof and runtime"
+    },
+    {
+      "pr": 183,
+      "branch": "codex/lggr-p2-synthetic-figures",
+      "head": "35c41faaa93ea947298339b9cbb4c7cdd275bc7e",
+      "role": "immediate stack base; producer coverage"
+    }
+  ],
+  "main_integration_verified": false,
+  "lggr_deletion_eligible": false,
+  "merge_authorization": {
+    "scope": "User authorized reviewing and merging the required prerequisite PRs in order, then P3 into main; pause the goal after verified P3 merge.",
+    "required_prs": [
+      174,
+      175,
+      177,
+      178,
+      179,
+      183
+    ],
+    "not_a_deletion_authorization": true
+  }
+}

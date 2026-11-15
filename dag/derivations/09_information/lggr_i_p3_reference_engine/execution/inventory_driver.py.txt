@@ -1,0 +1,31 @@
+import ast, json, hashlib
+from pathlib import Path
+root = Path.cwd()
+d = root / 'dag/derivations/09_information/lggr_i_p3_reference_engine'
+p = root / 'atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py'
+s = p.read_text(encoding='utf-8-sig')
+tree = ast.parse(s)
+rows = []
+def walk(body, prefix=''):
+    for n in body:
+        if isinstance(n, (ast.ClassDef, ast.FunctionDef)):
+            name = prefix + n.name
+            row = dict(name=name, kind='class' if isinstance(n,ast.ClassDef) else 'function', start_line=n.lineno, end_line=n.end_lineno, decorators=[ast.unparse(x) for x in n.decorator_list])
+            if isinstance(n,ast.FunctionDef):
+                row['signature'] = ast.unparse(n.args)
+                row['returns'] = ast.unparse(n.returns) if n.returns else None
+            else:
+                row['bases'] = [ast.unparse(x) for x in n.bases]
+            rows.append(row)
+            if isinstance(n,ast.ClassDef): walk(n.body,name+'.')
+        elif isinstance(n,(ast.Assign,ast.AnnAssign)):
+            targets = n.targets if isinstance(n,ast.Assign) else [n.target]
+            for target in targets:
+                if not isinstance(target,ast.Name): continue
+                rows.append(dict(name=prefix+target.id,kind='field' if isinstance(n,ast.AnnAssign) else 'assignment', start_line=n.lineno,end_line=n.end_lineno,annotation=ast.unparse(n.annotation) if isinstance(n,ast.AnnAssign) else None,value=ast.unparse(n.value) if n.value else None))
+walk(tree.body)
+old = json.loads((d/'api_inventory.json').read_text(encoding='utf-8'))
+old['api'] = rows
+old['inventory_method'] = 'Python 3.12 AST, module and direct class declarations, assignments and annotated fields; imported dependency names are not engine declarations.'
+(d/'api_inventory.json').write_text(json.dumps(old,indent=2)+'\n',encoding='utf-8')
+print('API declarations:',len(rows),'source tests:',len(old['tests']))

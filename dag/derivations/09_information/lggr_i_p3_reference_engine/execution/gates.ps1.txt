@@ -1,0 +1,23 @@
+$ErrorActionPreference='Stop'
+$env:PATH='C:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin;'+$env:PATH
+$env:CARGO_BUILD_JOBS='1'
+$env:TEMP=Join-Path (Get-Location) '.lake/tmp'
+$env:TMP=$env:TEMP
+function Run-P3([string]$Label,[string[]]$Arguments){
+ Write-Output ('START '+$Label)
+ $ErrorActionPreference='Continue'
+ & cargo @Arguments *> ('.lake/p3-gate-'+$Label+'.log')
+ $code=$LASTEXITCODE
+ $ErrorActionPreference='Stop'
+ Write-Output ($Label+' exit='+$code)
+ if($code -ne 0){throw ('FAILED '+$Label+'; inspect .lake/p3-gate-'+$Label+'.log')}
+}
+Run-P3 'rust-build' @('build','--offline','--locked','--manifest-path','code/rust/Cargo.toml','--workspace')
+Run-P3 'fisher-compile' @('test','--offline','--locked','--manifest-path','code/rust/Cargo.toml','-p','checks_g07','-p','checks_g09','--test','test_check_discrete_fisher','--test','test_discrete_fisher_mutations','--no-run')
+Run-P3 'dag' @('run','--offline','--locked','--manifest-path','code/rust/Cargo.toml','-p','checks_g03','--bin','validate_derivation_dag')
+Run-P3 'audit' @('run','--offline','--locked','--manifest-path','code/rust/Cargo.toml','-p','checks_g04','--bin','generate_tripartite_correspondence_audit')
+Run-P3 'catalog' @('run','--offline','--locked','--manifest-path','code/rust/Cargo.toml','-p','checks_g05','--bin','generate_test_gap_catalog')
+Run-P3 'spine' @('run','--offline','--locked','--manifest-path','code/rust/Cargo.toml','-p','checks_g08','--bin','generate_codex_spine')
+Run-P3 'atlas-generate' @('run','--offline','--locked','--manifest-path','tools/atlas_receipts/Cargo.toml','--','--root','.')
+Run-P3 'atlas' @('run','--offline','--locked','--manifest-path','tools/atlas_receipts/Cargo.toml','--','--root','.','--check')
+Run-P3 'regressions' @('test','--offline','--locked','--manifest-path','code/rust/Cargo.toml','-p','checks_g01','-p','checks_g03','-p','checks_g05','-p','checks_g07','-p','checks_g08','-p','checks_g09','--test','wdp_adversarial_critiques','--test','test_adversarial_dag_stress','--test','test_build_dag','--test','test_dag_mutations','--test','test_e2e_wdp_suite','--test','test_derivation_dag','--test','test_test_gap_catalog','--test','test_codex_spine','--test','test_dag_scope_counts','--test','test_tripartite_correspondence_audit','--','--test-threads=1')

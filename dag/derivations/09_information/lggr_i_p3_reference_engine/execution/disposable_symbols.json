@@ -1,0 +1,775 @@
+{
+  "scope": "Removed only regenerated compiler debug symbols from this run; no source, executable or evidence removed.",
+  "files": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\audit_po_derivation_papers.pdb",
+      "bytes": 1609728,
+      "modified": "2026-11-15T04:08:44.184Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\audit_wdp_derivation_papers.pdb",
+      "bytes": 1855488,
+      "modified": "2026-11-15T04:08:19.029Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\author_m4_papers.pdb",
+      "bytes": 1642496,
+      "modified": "2026-11-15T04:01:46.769Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\author_m5_papers.pdb",
+      "bytes": 1683456,
+      "modified": "2026-11-15T04:08:44.537Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\bench_behavioral_quotient.pdb",
+      "bytes": 1740800,
+      "modified": "2026-11-15T04:02:32.193Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\bench_incremental_repair.pdb",
+      "bytes": 1699840,
+      "modified": "2026-11-15T04:01:40.799Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\build_dag.pdb",
+      "bytes": 1708032,
+      "modified": "2026-11-15T04:05:30.559Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\build_registry.pdb",
+      "bytes": 1732608,
+      "modified": "2026-11-15T04:02:46.197Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_admission_replay.pdb",
+      "bytes": 2363392,
+      "modified": "2026-11-15T04:02:30.414Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_car_jordan_wigner.pdb",
+      "bytes": 2084864,
+      "modified": "2026-11-15T04:08:17.709Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_cayley_menger_volume.pdb",
+      "bytes": 2043904,
+      "modified": "2026-11-15T04:02:31.012Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_certificate_refusal.pdb",
+      "bytes": 1814528,
+      "modified": "2026-11-15T04:02:43.508Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_cf_negative_mass.pdb",
+      "bytes": 1806336,
+      "modified": "2026-11-15T04:05:27.224Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_chord_square_repair_census.pdb",
+      "bytes": 1781760,
+      "modified": "2026-11-15T04:08:46.815Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_claim_scope_receipts.pdb",
+      "bytes": 2060288,
+      "modified": "2026-11-15T04:08:18.553Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_complexity_small_instances.pdb",
+      "bytes": 1667072,
+      "modified": "2026-11-15T04:02:42.982Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_cycle_balance_phi1.pdb",
+      "bytes": 2125824,
+      "modified": "2026-11-15T04:08:17.168Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_discrete_fisher.pdb",
+      "bytes": 1708032,
+      "modified": "2026-11-15T04:02:41.218Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_drop_one_imports.pdb",
+      "bytes": 2248704,
+      "modified": "2026-11-15T04:08:15.863Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_environment_axiom_census.pdb",
+      "bytes": 2428928,
+      "modified": "2026-11-15T04:02:40.740Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_exchange_sign_character.pdb",
+      "bytes": 1576960,
+      "modified": "2026-11-15T04:08:44.950Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_f2_degree_tower.pdb",
+      "bytes": 1912832,
+      "modified": "2026-11-15T04:01:39.673Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_fixed_basis_fit.pdb",
+      "bytes": 1830912,
+      "modified": "2026-11-15T04:02:39.749Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_ftc_discretization_defect.pdb",
+      "bytes": 1470464,
+      "modified": "2026-11-15T04:05:28.015Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_ftc_interval_calculus.pdb",
+      "bytes": 1667072,
+      "modified": "2026-11-15T04:05:23.198Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_ftc_neville_extrapolation.pdb",
+      "bytes": 1789952,
+      "modified": "2026-11-15T04:05:35.367Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_gamma_reconciliation.pdb",
+      "bytes": 2486272,
+      "modified": "2026-11-15T04:01:45.864Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_identification_undo_census.pdb",
+      "bytes": 1855488,
+      "modified": "2026-11-15T04:02:40.231Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_l1_cochain_classifier.pdb",
+      "bytes": 1822720,
+      "modified": "2026-11-15T04:08:12.344Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_leibnizian_graph.pdb",
+      "bytes": 2125824,
+      "modified": "2026-11-15T04:02:44.083Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_local_tomography.pdb",
+      "bytes": 2658304,
+      "modified": "2026-11-15T04:01:41.761Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_minimum_hitting_set_retraction.pdb",
+      "bytes": 1863680,
+      "modified": "2026-11-15T04:02:39.110Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_morphism_classes.pdb",
+      "bytes": 1716224,
+      "modified": "2026-11-15T04:08:46.482Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_mutation_census.pdb",
+      "bytes": 1757184,
+      "modified": "2026-11-15T04:08:43.715Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_natural_section_holonomy_census.pdb",
+      "bytes": 1921024,
+      "modified": "2026-11-15T04:01:43.355Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_no_cloning_storage.pdb",
+      "bytes": 1822720,
+      "modified": "2026-11-15T04:08:11.930Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_obstruction_readings_census.pdb",
+      "bytes": 1798144,
+      "modified": "2026-11-15T04:01:44.820Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_one_way_of_seeing.pdb",
+      "bytes": 1470464,
+      "modified": "2026-11-15T04:08:45.297Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_orbit_periodicity_census.pdb",
+      "bytes": 1732608,
+      "modified": "2026-11-15T04:02:35.540Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_pointing_floor.pdb",
+      "bytes": 1863680,
+      "modified": "2026-11-15T04:02:29.837Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_presentation_identity.pdb",
+      "bytes": 1560576,
+      "modified": "2026-11-15T04:08:45.633Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_primitive_difference.pdb",
+      "bytes": 2330624,
+      "modified": "2026-11-15T04:01:37.359Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_probe_acquisition_census.pdb",
+      "bytes": 1855488,
+      "modified": "2026-11-15T04:02:41.736Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_record_reading_lift.pdb",
+      "bytes": 1921024,
+      "modified": "2026-11-15T04:02:32.882Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_relative_holonomy_bridge.pdb",
+      "bytes": 1994752,
+      "modified": "2026-11-15T04:08:11.487Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_relative_phase_witness.pdb",
+      "bytes": 1937408,
+      "modified": "2026-11-15T04:08:11.064Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_sharp_observer_census.pdb",
+      "bytes": 2150400,
+      "modified": "2026-11-15T04:08:10.542Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_snf_certificates.pdb",
+      "bytes": 2592768,
+      "modified": "2026-11-15T04:08:18.162Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_source_coding.pdb",
+      "bytes": 2134016,
+      "modified": "2026-11-15T04:02:38.232Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_spanning_forest_phi1.pdb",
+      "bytes": 2297856,
+      "modified": "2026-11-15T04:02:36.913Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_succession_naturals.pdb",
+      "bytes": 2437120,
+      "modified": "2026-11-15T04:02:34.525Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\check_tsirelson_sos.pdb",
+      "bytes": 2076672,
+      "modified": "2026-11-15T04:08:16.484Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\gated_execution.pdb",
+      "bytes": 3092480,
+      "modified": "2026-11-15T04:02:29.227Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\generate_all_missing_derivation_papers.pdb",
+      "bytes": 1830912,
+      "modified": "2026-11-15T04:01:38.639Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\generate_codex_spine.pdb",
+      "bytes": 1642496,
+      "modified": "2026-11-15T04:08:06.376Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\generate_test_gap_catalog.pdb",
+      "bytes": 2068480,
+      "modified": "2026-11-15T04:07:52.276Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\generate_tripartite_correspondence_audit.pdb",
+      "bytes": 3633152,
+      "modified": "2026-11-15T04:02:54.797Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\generate_wdp_derivation_papers.pdb",
+      "bytes": 1650688,
+      "modified": "2026-11-15T04:01:47.387Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\generate_wdp_wave2_derivation_papers.pdb",
+      "bytes": 1650688,
+      "modified": "2026-11-15T04:01:42.505Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\migrate_dag_to_rust_checks.pdb",
+      "bytes": 1626112,
+      "modified": "2026-11-15T04:05:29.237Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\migrate_papers_to_rust.pdb",
+      "bytes": 1609728,
+      "modified": "2026-11-15T04:08:13.327Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\priced_observation_digests.pdb",
+      "bytes": 1994752,
+      "modified": "2026-11-15T04:02:45.473Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\register_m5_dag_nodes.pdb",
+      "bytes": 1691648,
+      "modified": "2026-11-15T04:02:44.449Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\register_wave2_dag_nodes.pdb",
+      "bytes": 1708032,
+      "modified": "2026-11-15T04:08:43.341Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\reproduce_lggr_synthetic_figures.pdb",
+      "bytes": 2306048,
+      "modified": "2026-11-15T04:02:45.033Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\select_checks.pdb",
+      "bytes": 2715648,
+      "modified": "2026-11-15T04:02:33.629Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_adversarial_dag_stress-fb3728a28da117a1.pdb",
+      "bytes": 3420160,
+      "modified": "2026-11-15T04:08:41.499Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_build_dag-cf4352760f2d8269.pdb",
+      "bytes": 3559424,
+      "modified": "2026-11-15T04:08:38.455Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_check_discrete_fisher-c03f3421f03897f7.pdb",
+      "bytes": 3452928,
+      "modified": "2026-11-15T04:02:42.465Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_dag_mutations-c63922ef0861c22f.pdb",
+      "bytes": 3420160,
+      "modified": "2026-11-15T04:08:23.465Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_dag_scope_counts-f2e11219a32417c1.pdb",
+      "bytes": 3371008,
+      "modified": "2026-11-15T04:08:42.105Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_derivation_dag-4c1232841d7393fa.pdb",
+      "bytes": 3526656,
+      "modified": "2026-11-15T04:08:09.983Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_discrete_fisher_mutations-8bdca2f57f922b48.pdb",
+      "bytes": 3346432,
+      "modified": "2026-11-15T04:02:45.895Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_e2e_wdp_suite-912b9a6a0b57908f.pdb",
+      "bytes": 3469312,
+      "modified": "2026-11-15T04:08:35.188Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_lggr_epk-2449f91a79ca9081.pdb",
+      "bytes": 3911680,
+      "modified": "2026-11-15T03:58:08.416Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_lggr_synthetic_figures-26d43bc638af6771.pdb",
+      "bytes": 4157440,
+      "modified": "2026-11-15T04:08:47.899Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_single_crossing-9ee50365f619424e.pdb",
+      "bytes": 3420160,
+      "modified": "2026-11-15T04:08:48.532Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_test_gap_catalog-7e23e65727374d07.pdb",
+      "bytes": 3485696,
+      "modified": "2026-11-15T04:08:19.781Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\test_tripartite_correspondence_audit-d296f0e104062acc.pdb",
+      "bytes": 3387392,
+      "modified": "2026-11-15T04:08:42.910Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\trotter_characteristic_polynomials.pdb",
+      "bytes": 1560576,
+      "modified": "2026-11-15T04:01:36.955Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\validate_derivation_dag.pdb",
+      "bytes": 1945600,
+      "modified": "2026-11-15T04:02:47.375Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\verify_genesis_record.pdb",
+      "bytes": 2248704,
+      "modified": "2026-11-15T04:08:46.029Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\wdp_adversarial_critiques-dd3bb746419ed941.pdb",
+      "bytes": 3567616,
+      "modified": "2026-11-15T04:09:41.420Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\deps\\wdp_adversarial_critiques.pdb",
+      "bytes": 1765376,
+      "modified": "2026-11-15T04:08:08.190Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\audit_po_derivation_papers.pdb",
+      "bytes": 1609728,
+      "modified": "2026-11-15T04:08:44.184Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\audit_wdp_derivation_papers.pdb",
+      "bytes": 1855488,
+      "modified": "2026-11-15T04:08:19.029Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\author_m4_papers.pdb",
+      "bytes": 1642496,
+      "modified": "2026-11-15T04:01:46.769Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\author_m5_papers.pdb",
+      "bytes": 1683456,
+      "modified": "2026-11-15T04:08:44.537Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\bench_behavioral_quotient.pdb",
+      "bytes": 1740800,
+      "modified": "2026-11-15T04:02:32.193Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\bench_incremental_repair.pdb",
+      "bytes": 1699840,
+      "modified": "2026-11-15T04:01:40.799Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\build_dag.pdb",
+      "bytes": 1708032,
+      "modified": "2026-11-15T04:05:30.559Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\build_registry.pdb",
+      "bytes": 1732608,
+      "modified": "2026-11-15T04:02:46.197Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_admission_replay.pdb",
+      "bytes": 2363392,
+      "modified": "2026-11-15T04:02:30.414Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_car_jordan_wigner.pdb",
+      "bytes": 2084864,
+      "modified": "2026-11-15T04:08:17.709Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_cayley_menger_volume.pdb",
+      "bytes": 2043904,
+      "modified": "2026-11-15T04:02:31.012Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_certificate_refusal.pdb",
+      "bytes": 1814528,
+      "modified": "2026-11-15T04:02:43.508Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_cf_negative_mass.pdb",
+      "bytes": 1806336,
+      "modified": "2026-11-15T04:05:27.224Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_chord_square_repair_census.pdb",
+      "bytes": 1781760,
+      "modified": "2026-11-15T04:08:46.815Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_claim_scope_receipts.pdb",
+      "bytes": 2060288,
+      "modified": "2026-11-15T04:08:18.553Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_complexity_small_instances.pdb",
+      "bytes": 1667072,
+      "modified": "2026-11-15T04:02:42.982Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_cycle_balance_phi1.pdb",
+      "bytes": 2125824,
+      "modified": "2026-11-15T04:08:17.168Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_discrete_fisher.pdb",
+      "bytes": 1708032,
+      "modified": "2026-11-15T04:02:41.218Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_drop_one_imports.pdb",
+      "bytes": 2248704,
+      "modified": "2026-11-15T04:08:15.863Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_environment_axiom_census.pdb",
+      "bytes": 2428928,
+      "modified": "2026-11-15T04:02:40.740Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_exchange_sign_character.pdb",
+      "bytes": 1576960,
+      "modified": "2026-11-15T04:08:44.950Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_f2_degree_tower.pdb",
+      "bytes": 1912832,
+      "modified": "2026-11-15T04:01:39.673Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_fixed_basis_fit.pdb",
+      "bytes": 1830912,
+      "modified": "2026-11-15T04:02:39.749Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_ftc_discretization_defect.pdb",
+      "bytes": 1470464,
+      "modified": "2026-11-15T04:05:28.015Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_ftc_interval_calculus.pdb",
+      "bytes": 1667072,
+      "modified": "2026-11-15T04:05:23.198Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_ftc_neville_extrapolation.pdb",
+      "bytes": 1789952,
+      "modified": "2026-11-15T04:05:35.367Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_gamma_reconciliation.pdb",
+      "bytes": 2486272,
+      "modified": "2026-11-15T04:01:45.864Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_identification_undo_census.pdb",
+      "bytes": 1855488,
+      "modified": "2026-11-15T04:02:40.231Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_l1_cochain_classifier.pdb",
+      "bytes": 1822720,
+      "modified": "2026-11-15T04:08:12.344Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_leibnizian_graph.pdb",
+      "bytes": 2125824,
+      "modified": "2026-11-15T04:02:44.083Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_local_tomography.pdb",
+      "bytes": 2658304,
+      "modified": "2026-11-15T04:01:41.761Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_minimum_hitting_set_retraction.pdb",
+      "bytes": 1863680,
+      "modified": "2026-11-15T04:02:39.110Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_morphism_classes.pdb",
+      "bytes": 1716224,
+      "modified": "2026-11-15T04:08:46.482Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_mutation_census.pdb",
+      "bytes": 1757184,
+      "modified": "2026-11-15T04:08:43.715Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_natural_section_holonomy_census.pdb",
+      "bytes": 1921024,
+      "modified": "2026-11-15T04:01:43.355Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_no_cloning_storage.pdb",
+      "bytes": 1822720,
+      "modified": "2026-11-15T04:08:11.930Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_obstruction_readings_census.pdb",
+      "bytes": 1798144,
+      "modified": "2026-11-15T04:01:44.820Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_one_way_of_seeing.pdb",
+      "bytes": 1470464,
+      "modified": "2026-11-15T04:08:45.297Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_orbit_periodicity_census.pdb",
+      "bytes": 1732608,
+      "modified": "2026-11-15T04:02:35.540Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_pointing_floor.pdb",
+      "bytes": 1863680,
+      "modified": "2026-11-15T04:02:29.837Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_presentation_identity.pdb",
+      "bytes": 1560576,
+      "modified": "2026-11-15T04:08:45.633Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_primitive_difference.pdb",
+      "bytes": 2330624,
+      "modified": "2026-11-15T04:01:37.359Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_probe_acquisition_census.pdb",
+      "bytes": 1855488,
+      "modified": "2026-11-15T04:02:41.736Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_record_reading_lift.pdb",
+      "bytes": 1921024,
+      "modified": "2026-11-15T04:02:32.882Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_relative_holonomy_bridge.pdb",
+      "bytes": 1994752,
+      "modified": "2026-11-15T04:08:11.487Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_relative_phase_witness.pdb",
+      "bytes": 1937408,
+      "modified": "2026-11-15T04:08:11.064Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_sharp_observer_census.pdb",
+      "bytes": 2150400,
+      "modified": "2026-11-15T04:08:10.542Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_snf_certificates.pdb",
+      "bytes": 2592768,
+      "modified": "2026-11-15T04:08:18.162Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_source_coding.pdb",
+      "bytes": 2134016,
+      "modified": "2026-11-15T04:02:38.232Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_spanning_forest_phi1.pdb",
+      "bytes": 2297856,
+      "modified": "2026-11-15T04:02:36.913Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_succession_naturals.pdb",
+      "bytes": 2437120,
+      "modified": "2026-11-15T04:02:34.525Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\check_tsirelson_sos.pdb",
+      "bytes": 2076672,
+      "modified": "2026-11-15T04:08:16.484Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\gated_execution.pdb",
+      "bytes": 3092480,
+      "modified": "2026-11-15T04:02:29.227Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\generate_all_missing_derivation_papers.pdb",
+      "bytes": 1830912,
+      "modified": "2026-11-15T04:01:38.639Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\generate_codex_spine.pdb",
+      "bytes": 1642496,
+      "modified": "2026-11-15T04:08:06.376Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\generate_test_gap_catalog.pdb",
+      "bytes": 2068480,
+      "modified": "2026-11-15T04:07:52.276Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\generate_tripartite_correspondence_audit.pdb",
+      "bytes": 3633152,
+      "modified": "2026-11-15T04:02:54.797Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\generate_wdp_derivation_papers.pdb",
+      "bytes": 1650688,
+      "modified": "2026-11-15T04:01:47.387Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\generate_wdp_wave2_derivation_papers.pdb",
+      "bytes": 1650688,
+      "modified": "2026-11-15T04:01:42.505Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\migrate_dag_to_rust_checks.pdb",
+      "bytes": 1626112,
+      "modified": "2026-11-15T04:05:29.237Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\migrate_papers_to_rust.pdb",
+      "bytes": 1609728,
+      "modified": "2026-11-15T04:08:13.327Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\priced_observation_digests.pdb",
+      "bytes": 1994752,
+      "modified": "2026-11-15T04:02:45.473Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\register_m5_dag_nodes.pdb",
+      "bytes": 1691648,
+      "modified": "2026-11-15T04:02:44.449Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\register_wave2_dag_nodes.pdb",
+      "bytes": 1708032,
+      "modified": "2026-11-15T04:08:43.341Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\reproduce_lggr_synthetic_figures.pdb",
+      "bytes": 2306048,
+      "modified": "2026-11-15T04:02:45.033Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\select_checks.pdb",
+      "bytes": 2715648,
+      "modified": "2026-11-15T04:02:33.629Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\trotter_characteristic_polynomials.pdb",
+      "bytes": 1560576,
+      "modified": "2026-11-15T04:01:36.955Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\validate_derivation_dag.pdb",
+      "bytes": 1945600,
+      "modified": "2026-11-15T04:02:47.375Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\verify_genesis_record.pdb",
+      "bytes": 2248704,
+      "modified": "2026-11-15T04:08:46.029Z"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\lggr\\.lake\\omega-b2-import\\code\\rust\\target\\debug\\wdp_adversarial_critiques.pdb",
+      "bytes": 1765376,
+      "modified": "2026-11-15T04:08:08.190Z"
+    }
+  ]
+}

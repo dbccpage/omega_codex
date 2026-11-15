@@ -2243,6 +2243,7 @@ Each row corresponds to one DAG node. The ledger carries its exact recorded stat
 | [OWE-205 · LGGR F4: real exponential realization of the Gibbs weight](atlas_claim_ledger.md#owe-205) | OWED | Outside models and analysis | Yes |
 | [DER-9129 · LGGR F5 companion: hard conjunction and weighted-vote error tradeoff](atlas_claim_ledger.md#der-9129) | DERIVED | Outside models and analysis | Yes |
 | [DER-9130 · LGGR I P2: synthetic figure and notebook reproduction with preserved originals](atlas_claim_ledger.md#der-9130) | DERIVED | Outside models and analysis | Yes |
+| [DER-9131 · LGGR I P3: source-bound reference engine API with explicit Rust adaptations](atlas_claim_ledger.md#der-9131) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2371,3 +2372,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR Volume I P2 synthetic figures
 
 [DER-9130](atlas_claim_ledger.md#der-9130) reproduces all four publication panels and eight notebook producers, with 37 code-cell mappings, exact source comparison, 15 reused Lean proofs and nine Rust SVG exports. It remains finite synthetic computation; the original paper, notebooks and figures are preserved. [Derivation and boundaries](../dag/derivations/09_information/der_9130_lggr_i_p2_synthetic_figures.md).
+
+## LGGR Volume I P3 reference engine
+
+[DER-9131](atlas_claim_ledger.md#der-9131) maps the complete declared reference API to typed Rust, reuses 21 existing Lean proofs and compares 4,680 ordered samples with actual Lean. The 139-item inventory and 130-test classification preserve source defaults, aliases, metadata semantics and warning limits. [Evidence and host adaptations](../dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md) keep finite implementation checks separate from general formal equivalence. Published papers remain unchanged and deletion remains disabled.
