@@ -83,7 +83,7 @@ Draw the symmetric card (two dots, an arrow each way) and try to say which dot i
 ## Where this lives
 
 - [Pointed initiality (DER-102)](../../../lean4/WitnessedDifference/PointedInitiality.lean)
-- [Occurrence ladder, which feeds the occurrence-first class (DER-86)](../../../docs/occurrence_ladder.md)
+- [Occurrence ladder, which feeds the occurrence-first class (DER-86)](../../../dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md)
 - [Derivation graph with OWE-01, OWE-44, DER-102, DER-103, DER-112](../../../dag/derivation_dag.json)
 - [Status words](../how_we_know/status_words.md)
 - [The verdict](../../../dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), [the question it answers](../../../dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_PROMPT.md) and [the Lean check file](../../../lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean), a research record, not a registered node

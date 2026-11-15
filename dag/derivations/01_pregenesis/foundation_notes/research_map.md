@@ -10,7 +10,7 @@ Our target remains: account for a nontrivial internally supported distinction wh
 
 ## Implemented quotient bridge
 
-The approved [zero-equivalence, descent, and refusal slice](zero_equivalence.md) adds `lean4/ZeroEquivalence.lean` and its [source-bound receipt](../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json). Omega Codex now has three Lean modules with 26, 19, and 62 checked theorem declarations, respectively. Only the new quotient module permits `Quot.sound` alongside `propext`; the previous modules retain their stricter allowance. No preserved evidence or earlier mathematical source changed.
+The approved [zero-equivalence, descent, and refusal slice](zero_equivalence.md) adds `lean4/ZeroEquivalence.lean` and its [source-bound receipt](../lean_receipts/zero_equivalence_verification.json). Omega Codex now has three Lean modules with 26, 19, and 62 checked theorem declarations, respectively. Only the new quotient module permits `Quot.sound` alongside `propext`; the previous modules retain their stricter allowance. No preserved evidence or earlier mathematical source changed.
 
 The new checked path starts by supplying carrier/value types, a difference function, a zero predicate, and equivalence laws. E is the largest identification relation preserving the declared zero-status. Exact values and named readouts can require finer identifications. Four finite fixtures separate quotient subsingleton status from exact descent. A symmetric edge with an isolated third position defeats a general reverse bridge from symmetric irreflexive relations. Supplied bijective relabeling preserves the quotient and descent judgments; a static quotient does not select a continuation rule.
 
@@ -87,7 +87,7 @@ At the pinned baseline there are **101 tracked files**, including 76 preserved e
 | `scripts/` | `check_primitive_difference.py`, `mirror_models.py`, `verify_genesis_record.py`. Build/census, finite decoder enumeration, and offline archive verification. |
 | `tests/` | Two files containing ten tests: five archive custody/corruption cases and five mirror-model cases. |
 | `docs/` at baseline | Discussion transcript; migration record; PR review response; symmetric-difference report; mirror report; two source-bound Lean verification receipts. Seven files. This map is additional documentation. |
-| [DER-20 seed audit](../dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md) | Frozen 76-file experiment and audit archive with its migration inventory. It contains the exact protocol, 25 answers, nine histories, 25 requests and 25 responses, ledger, settings, historical checks, source-development snapshot, and manifests. |
+| [DER-20 seed audit](../der_20_evidence_seed_audit_baseline.md) | Frozen 76-file experiment and audit archive with its migration inventory. It contains the exact protocol, 25 answers, nine histories, 25 requests and 25 responses, ledger, settings, historical checks, source-development snapshot, and manifests. |
 | `.github/workflows/` | Two CI jobs: offline archive plus Python tests; Lean build plus separate theorem-dependency censuses. |
 | Ignored local setup | `.venv` and `.lake` are working environment/build products, not mathematical evidence or imported legacy trees. |
 
@@ -103,7 +103,7 @@ There is no implemented dependency path from these modules to the legacy Regime,
 
 ### What the two modules establish
 
-[PrimitiveDifference](../lean4/PrimitiveDifference.lean) establishes:
+[PrimitiveDifference](../../../../lean4/PrimitiveDifference.lean) establishes:
 
 - Irreflexivity iff every related pair has unequal endpoints, uniformly over any admitted type and relation. A condition on relations guarantees that universal property iff it entails irreflexivity.
 - A distinct designated pair does not force global irreflexivity; the counterexample permits loops elsewhere.
@@ -112,7 +112,7 @@ There is no implemented dependency path from these modules to the legacy Regime,
 - Pushing an admitted related pair through an identifying map violates protected irreflexivity.
 - An explicitly supplied collapse detector and register update are correct. The same static relation also permits an always-no-refusal policy extension, so the relation alone does not determine the response policy.
 
-[MirrorNonIdentification](../lean4/MirrorNonIdentification.lean) establishes:
+[MirrorNonIdentification](../../../../lean4/MirrorNonIdentification.lean) establishes:
 
 - Two presentation positions can project to one referent or two, while exposing the same complete accessible relation table.
 - No deterministic total decoder using only that table can answer both stipulated referent-identity targets correctly.
@@ -124,7 +124,7 @@ The 45 declarations are not 45 independent discoveries. Some proofs use standard
 
 ### What the archived experiment established
 
-The [25-answer audit](../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md) concerns one OpenRouter GPT-6.1 Sol run, organized into seven rounds and nine separate conversation histories. It records notation-sensitive baseline answers, compliant opaque-input answers, and conditional witnessing/persistence constructions. All four presentation-clarification replies overcorrected the scope of their earlier wording.
+The [25-answer audit](../der_20_seed_audit/seed_audit_2026-11-01/audit.md) concerns one OpenRouter GPT-6.1 Sol run, organized into seven rounds and nine separate conversation histories. It records notation-sensitive baseline answers, compliant opaque-input answers, and conditional witnessing/persistence constructions. All four presentation-clarification replies overcorrected the scope of their earlier wording.
 
 Its strongest narrow mathematical result is inclusion-minimality of three axioms under a fixed deletion class, with countermodels for the deletions. It did not establish a globally minimal foundation, derive a physical universe, or show that anything is forced by an uninterpreted inscription. The prompt-development snapshot contains four retrieved turns, not a demonstrated verbatim origin of the entire final run sheet.
 
@@ -338,7 +338,7 @@ After incorporating the follow-up torsor review, both existing Lean modules were
 
 ### Quotient implementation validation
 
-The three Lean libraries build under Lean 4.33.0. The fresh censuses cover 26 + 19 + 62 = 107 theorem declarations. The existing ten Python tests and the 76-file anchored archive verifier passed. The new [receipt](../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json) lists every quotient theorem and its actual dependencies; no `Classical.choice` occurs. The updated conceptual graph has 34 nodes and 48 edges. These are local checks of the approved slice, separate from the historical hosted-CI records above.
+The three Lean libraries build under Lean 4.33.0. The fresh censuses cover 26 + 19 + 62 = 107 theorem declarations. The existing ten Python tests and the 76-file anchored archive verifier passed. The new [receipt](../lean_receipts/zero_equivalence_verification.json) lists every quotient theorem and its actual dependencies; no `Classical.choice` occurs. The updated conceptual graph has 34 nodes and 48 edges. These are local checks of the approved slice, separate from the historical hosted-CI records above.
 
 ### Symmetry-review follow-up
 
@@ -396,6 +396,6 @@ characterization (`swap23_invariant_iff_orbit_constant`,
 `three_edge_symmetry_weight_hierarchy`, `weightedL1Gen_unitCochain`,
 `symmetry_forces_step_equal_weights_general`,
 `symmetry_forces_orbit_equal_weights_general`, `uniform_weights_factor_l1_general`,
-`transitive_action_forces_uniform_weights_general`), narrowing `OWE-09`; and Section 6 (`DER-30`) establishes simplicial cochain exactness on $\Delta^2$ over $\mathbb{F}_2$ and $\mathbb{Z}$ (`triangle_f2_exact_iff`, `triangle_int_exact_iff`) and on $\Delta^3$ over $\mathbb{Z}$ (`tet_int_exact_iff`) together with the primal–dual $L^1$ minimum defect theorem $\min_{c \in C^0} \|h - d_0 c\|_1 = |d_1 h|$ on $\Delta^2$ (`d1SignedCycInt_residual_invariant`, `triangle_l1_weak_duality_bound`, `triangle_l1_strong_duality_attained`), narrowing `OWE-10` and grounding `IMG-01`. In `lean4/TorsorAndOperations.lean` (`DER-29`), Section 7 constructs the 4-element pair space `Bool × Bool` with `diagSwap` and `transposePair` (`diagSwap_involutive_and_free`, `transposePair_fixed_iff_diagonal`) and exhibits surjective 3-class quotients `pairToFin3` and `pairToFin3Dual` onto `Fin 3` (`pairToFin3_surjective`, `pairToFin3_kernel_iff`) intertwining `swap3` and `offer12` (`pairToFin3_intertwines_swap3_and_offer12`, `pairToFin3Dual_intertwines_swap3`), narrowing `OWE-06`. In `lean4/InternalMetatheory.lean` (`DER-28`), Section 6 establishes multi-step `FullWDPWorld` trace replay commutation (`oq08_full_guard_trace_commutes_at_zero_adm_ret_cost`) and the singleton-view embedding `embedHWorld : HWorld → Bool → World` with exact `addView` guard equivalence (`embedHWorld_commutes_admit_require_budget`, `embedHWorld_addView_commutes_of_novel_separating_licensed`, `embedHWorld_addView_accepted_iff`), narrowing `OWE-12` in [`dag/derivation_dag.json`](../dag/derivation_dag.json) (52 nodes, 138 directed edges, 64 `requires_admission` edges).
+`transitive_action_forces_uniform_weights_general`), narrowing `OWE-09`; and Section 6 (`DER-30`) establishes simplicial cochain exactness on $\Delta^2$ over $\mathbb{F}_2$ and $\mathbb{Z}$ (`triangle_f2_exact_iff`, `triangle_int_exact_iff`) and on $\Delta^3$ over $\mathbb{Z}$ (`tet_int_exact_iff`) together with the primal–dual $L^1$ minimum defect theorem $\min_{c \in C^0} \|h - d_0 c\|_1 = |d_1 h|$ on $\Delta^2$ (`d1SignedCycInt_residual_invariant`, `triangle_l1_weak_duality_bound`, `triangle_l1_strong_duality_attained`), narrowing `OWE-10` and grounding `IMG-01`. In `lean4/TorsorAndOperations.lean` (`DER-29`), Section 7 constructs the 4-element pair space `Bool × Bool` with `diagSwap` and `transposePair` (`diagSwap_involutive_and_free`, `transposePair_fixed_iff_diagonal`) and exhibits surjective 3-class quotients `pairToFin3` and `pairToFin3Dual` onto `Fin 3` (`pairToFin3_surjective`, `pairToFin3_kernel_iff`) intertwining `swap3` and `offer12` (`pairToFin3_intertwines_swap3_and_offer12`, `pairToFin3Dual_intertwines_swap3`), narrowing `OWE-06`. In `lean4/InternalMetatheory.lean` (`DER-28`), Section 6 establishes multi-step `FullWDPWorld` trace replay commutation (`oq08_full_guard_trace_commutes_at_zero_adm_ret_cost`) and the singleton-view embedding `embedHWorld : HWorld → Bool → World` with exact `addView` guard equivalence (`embedHWorld_commutes_admit_require_budget`, `embedHWorld_addView_commutes_of_novel_separating_licensed`, `embedHWorld_addView_accepted_iff`), narrowing `OWE-12` in [`dag/derivation_dag.json`](../../../derivation_dag.json) (52 nodes, 138 directed edges, 64 `requires_admission` edges).
 
 

@@ -164,4 +164,4 @@ it later.
 
 The follow-up derivation assumes two distinct occupants per incidence and
 characterizes cross-incidence identity under those assumptions. [Local
-noncollapse and global occupant identity](../../../docs/incidence_identity.md)
+noncollapse and global occupant identity](../../../dag/derivations/09_information/incidence_identity.md)

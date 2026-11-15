@@ -105,7 +105,7 @@ fn tetrahedron_degree2_zero_duality_gap() {
 fn existing_receipts_replay() {
     let root = repo_root();
     use omega_codex_kernels::po::receipts::{parse_json, Json};
-    let registry = parse_json(&fs::read_to_string(root.join("docs/lean_receipt_modules.json")).unwrap()).unwrap();
+    let registry = parse_json(&fs::read_to_string(root.join("dag/derivations/integration/verification/lean_receipt_modules.json")).unwrap()).unwrap();
     let Some(Json::Array(modules)) = registry.get("modules") else {
         panic!("Lean receipt registry must list modules");
     };

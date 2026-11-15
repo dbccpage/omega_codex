@@ -50,9 +50,9 @@ undirected graphs with loops allowed on up to four vertices and budgets
 
 ## §4. Provenance and scope
 
-The construction follows [DER-346](../../../docs/incidence_budgets.md) at
+The construction follows [DER-346](incidence_budgets.md) at
 `368ce91b501b69ef8a09bab567e964514fc33a51`. It uses the existing
-[incidence model](../../../docs/incidence_identity.md) and the
+[incidence model](../09_information/incidence_identity.md) and the
 pigeonhole theorem in `WitnessedDifference.ObserverResolution` (TFQ-0553).
 The graph and its encoding are supplied data. This correspondence makes
 no complexity claim and gives witness no access to these inputs.

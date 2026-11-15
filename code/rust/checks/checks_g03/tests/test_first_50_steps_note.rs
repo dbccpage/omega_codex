@@ -495,10 +495,11 @@ fn header_numbers_match_the_receipt() {
         deps.len()
     );
     assert!(note().text.contains(&sentence), "{sentence}");
+    // The source note records the registration path at the time of the review.
     let registration =
         format!("registered as {NODE} (`lean4/WitnessedDifference/Beginning.lean`, page `docs/wdp_beginning.md`)");
     assert!(note().text.contains(&registration));
-    assert!(Source::repo().is_file("docs/wdp_beginning.md"));
+    assert!(Source::repo().is_file("dag/derivations/06_wdp/notes/wdp_beginning.md"));
 }
 
 #[test]

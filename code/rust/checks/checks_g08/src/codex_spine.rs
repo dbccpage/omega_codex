@@ -11,7 +11,7 @@ use std::collections::BTreeSet;
 
 pub const SPINE: &str = "dag/codex_spine.json";
 pub const DAG: &str = "dag/derivation_dag.json";
-pub const PAGE: &str = "docs/codex_spine.md";
+pub const PAGE: &str = "dag/derivations/08_spine/codex_spine.md";
 pub const GENERATOR: &str = "generate_codex_spine";
 /// Second paragraph of the page. It still names the Python generator this binary replaces,
 /// so that the committed page stays byte-identical; change it here and regenerate the page
@@ -211,10 +211,10 @@ pub fn main(args: &[String]) -> i32 {
         if args.iter().any(|a| a == "--check") {
             let current = std::fs::read_to_string(&page).map(|t| t.replace("\r\n", "\n")).unwrap_or_default();
             if current != text {
-                println!("docs/codex_spine.md is out of date; run {GENERATOR}");
+                println!("dag/derivations/08_spine/codex_spine.md is out of date; run {GENERATOR}");
                 return Ok(1);
             }
-            println!("docs/codex_spine.md is current");
+            println!("dag/derivations/08_spine/codex_spine.md is current");
             return Ok(0);
         }
         std::fs::write(&page, text.as_bytes()).map_err(|e| e.to_string())?;

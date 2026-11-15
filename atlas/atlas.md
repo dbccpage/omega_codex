@@ -2,7 +2,7 @@
 
 *A story of the cosmos in which every step carries its receipt, and every debt is written where it was incurred.*
 
-This book follows the seven rungs of the [Codex spine](../docs/codex_spine.md), then the work that sits beside them.
+This book follows the seven rungs of the [Codex spine](../dag/derivations/08_spine/codex_spine.md), then the work that sits beside them.
 
 ## Reading the Atlas
 
@@ -1687,6 +1687,10 @@ For supplied incidences with two poles and declared links, agreement on local eq
 With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs. [DER-9141]. [Derivation](../dag/derivations/09_information/der_9141_energy_slope_recovery.md).
 
 For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise. [DER-9142]. [Derivation](../dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md).
+
+### Finite repair and return derivations
+
+The finite repair results cover rational weight blocks and the joint attainment of cycle minima [DER-9136, DER-9137, DER-9138, DER-9139]. The supplied weights and repairs also support Gaussian-rational width, sector readouts, and a pairing that the aggregate repair cost can erase [DER-9200, DER-9201, DER-9202, DER-9203]. The paired-cycle and return derivations check polarization, the four-position identity, and the additional premises for an exact four-step orbit [DER-9144, DER-9145, DER-9146, DER-9147].
 
 ## DAG index
 

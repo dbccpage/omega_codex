@@ -78,7 +78,7 @@ pub const GATE_SOURCE: &str = "code/rust/checks/checks_g02/src/lean_checker.rs";
 /// The gate function that holds the lexical rule.
 pub const GATE_LEXICAL_FN: &str = "fn has_unsupported_declaration";
 /// The gate's module table, relative to the repository root (of the real or the temporary tree).
-pub const GATE_TABLE: &str = "docs/lean_receipt_modules.json";
+pub const GATE_TABLE: &str = "dag/derivations/integration/verification/lean_receipt_modules.json";
 /// The first line the gate executable prints on a refusal starts with this.
 pub const GATE_ERROR_PREFIX: &str = "RuntimeError: ";
 

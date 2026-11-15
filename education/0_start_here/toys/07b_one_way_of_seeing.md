@@ -65,9 +65,9 @@ Add a third jar and see whether you can still find a pair of sortings whose comp
 - **Admission**: an assumption taken on purpose, with a stated price.
 
 ## Where this lives
-- [One Way of Seeing README](../../../docs/one_way_of_seeing/README.md)
-- [Glossary](../../../docs/one_way_of_seeing/02_glossary.md)
-- [Master chain](../../../docs/one_way_of_seeing/03_master_chain.md)
+- [One Way of Seeing README](../../../dag/derivations/08_spine/one_way_of_seeing/README.md)
+- [Glossary](../../../dag/derivations/08_spine/one_way_of_seeing/02_glossary.md)
+- [Master chain](../../../dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md)
 - [CountingCost](../../../lean4/WitnessedDifference/CountingCost.lean)
 - [CountingFailure](../../../lean4/WitnessedDifference/CountingFailure.lean)
 - [ReadoutPlurality](../../../lean4/WitnessedDifference/ReadoutPlurality.lean)

@@ -12,11 +12,11 @@ The [beginner wiki](education/0_start_here/README.md) teaches each idea through 
 
 ## Current research map
 
-The [research map and adversarial review](docs/research_map.md) collects the current repository inventory, the idea DAG rooted at `<>`, legacy source links, and proposed paths. It distinguishes checked results from additional admissions and open witnessing obligations. The map now includes the checked quotient bridge and its information-loss limits. The proposed two-position C2 torsor bridge remains deferred.
+The [research map and adversarial review](dag/derivations/01_pregenesis/foundation_notes/research_map.md) collects the current repository inventory, the idea DAG rooted at `<>`, legacy source links, and proposed paths. It distinguishes checked results from additional admissions and open witnessing obligations. The map now includes the checked quotient bridge and its information-loss limits. The proposed two-position C2 torsor bridge remains deferred.
 
 ## Zero-equivalence and specified preservation
 
-The [zero-equivalence report](docs/zero_equivalence.md) records the new 62-theorem Lean slice. E is the largest identification relation preserving its declared zero-status; exact values and named readouts have separate descent conditions. Four finite cases, an isolated-edge counterexample, relabeling invariance, and a continuation comparison expose the limits of this characterization. Its [dependency receipt](dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json) permits only `propext` and `Quot.sound`. The next discussion will adversarially review the coarsest-identification theorem and the four-case classification.
+The [zero-equivalence report](dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md) records the new 62-theorem Lean slice. E is the largest identification relation preserving its declared zero-status; exact values and named readouts have separate descent conditions. Four finite cases, an isolated-edge counterexample, relabeling invariance, and a continuation comparison expose the limits of this characterization. Its [dependency receipt](dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json) permits only `propext` and `Quot.sound`. The next discussion will adversarially review the coarsest-identification theorem and the four-case classification.
 
 ## Approved mirror investigation
 
@@ -30,7 +30,7 @@ The [symmetric primitive difference investigation](dag/derivations/01_pregenesis
 
 The [Lean module](lean4/PrimitiveDifference.lean) contains 26 checked theorems and uses Lean core only. A separately admitted transition records a refusal bit; the static relation does not force that behavior. Whether structural obstruction itself deserves the name witnessing remains open.
 
-The earlier [discussion of questions and judgment](docs/genesis_discussion.md) preserves the candidate with two admitted items and one unary question, followed by the user's challenge that a performed judgment may already assume witnessing. Its formal separability result does not by itself establish an executing or registering subsystem.
+The earlier [discussion of questions and judgment](dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md) preserves the candidate with two admitted items and one unary question, followed by the user's challenge that a performed judgment may already assume witnessing. Its formal separability result does not by itself establish an executing or registering subsystem.
 
 ## Existing evidence
 
@@ -40,7 +40,7 @@ The [Atlas seed audit claim](atlas/atlas_claim_ledger.md#der-20) describes DER-2
 
 The [DER-20 migration record](dag/derivations/01_pregenesis/der_20_seed_audit/migration.md) describes source custody, the frozen archive, and the offline verification command.
 
-The [PR 1 review response](docs/pr1_review_response.md) records the verification repairs and the limit of the first-publication provenance anchor.
+The [PR 1 review response](dag/derivations/01_pregenesis/der_20_seed_audit/pr1_review_response.md) records the verification repairs and the limit of the first-publication provenance anchor.
 
 ## Research discipline
 

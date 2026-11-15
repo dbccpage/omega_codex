@@ -4389,7 +4389,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md"
         ],
@@ -4448,7 +4448,7 @@
           "code/rust/checks/checks_g06/src/bin/check_regge_rational_turn.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_53_wdp_discrete_gauss_bonnet_and_regge_curvature_split.md"
         ]
@@ -4512,7 +4512,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_54_wdp_finite_window_obstruction_and_diagnostic_trichotomy.md"
         ]
@@ -4574,7 +4574,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_55_wdp_higher_simplicial_cohomology_and_pentachoron_exactness.md"
         ]
@@ -4666,7 +4666,7 @@
           "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_56_wdp_bridge_obligation_reductions_owe05_to_owe13.md"
         ]
@@ -4692,7 +4692,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
         ]
       },
@@ -5161,7 +5161,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
         ],
         "doc_refs": [
-          "docs/zero_equivalence.md",
+          "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md",
           "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
           "dag/derivations/09_information/lggr_carrier_recovery/README.md",
@@ -5867,8 +5867,8 @@
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
           "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
           "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md",
-          "docs/genesis_discussion.md",
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -5926,7 +5926,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md"
         ],
@@ -5974,7 +5974,7 @@
           "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_22_slice_ix_ten_stick_residual_and_phase_lift_models.md"
         ]
@@ -6048,7 +6048,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md"
         ],
@@ -6125,7 +6125,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md"
         ]
       },
@@ -6171,7 +6171,7 @@
           "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_25_slice_x_holonomy_period_four_and_stick_threshold_characterizatio.md"
         ]
@@ -6214,7 +6214,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_26_slice_xi_multi_round_capacity_scaling_and_adaptive_horizon.md"
         ],
@@ -6267,7 +6267,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md"
         ]
@@ -6314,7 +6314,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md"
         ]
@@ -6358,7 +6358,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_symmetry_floor_bridge.md"
         ],
@@ -6410,7 +6410,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/01_pregenesis/der_30_slice_xv_simplicial_cochain_exactness_and_primal_dual_l1_min.md"
         ]
@@ -6470,7 +6470,7 @@
         ],
         "doc_refs": [
           "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_31_wdp_generative_history_compression.md"
         ],
@@ -6517,7 +6517,7 @@
         ],
         "doc_refs": [
           "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_32_wdp_genesis_construction_literal_root.md"
         ]
@@ -6600,7 +6600,7 @@
         ],
         "doc_refs": [
           "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_33_omega_admission_replay_wdp_bridge.md"
         ]
@@ -6673,7 +6673,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md"
         ],
@@ -6734,7 +6734,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_35_wdp_relational_retention_bisimulation_and_acyclic_reachability.md"
         ],
@@ -6793,7 +6793,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_36_wdp_retention_choices_and_nontransitive_tolerance.md"
         ],
@@ -6845,7 +6845,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_37_wdp_source25_pair_transport_and_paid_trace_preservation.md"
         ],
@@ -6890,7 +6890,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md",
           "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
@@ -6958,7 +6958,7 @@
           "code/rust/tests/presentation/observers.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md"
         ],
@@ -7012,7 +7012,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md"
         ],
@@ -7073,7 +7073,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md"
         ],
@@ -7124,7 +7124,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_42_wdp_guarded_history_coherence_exact_boundaries.md"
         ]
@@ -7166,7 +7166,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md"
         ]
@@ -7223,7 +7223,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_44_wdp_original_genesis_observer_six_field_signature.md"
         ],
@@ -7273,7 +7273,7 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md"
         ],
@@ -7325,7 +7325,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_46_wdp_primitive_context_floor_separation.md"
         ],
@@ -7382,7 +7382,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_47_wdp_root_gauge_normalization_spanning_tree.md"
         ]
@@ -7465,7 +7465,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_48_wdp_sparse_chain_transport_operator_bounds.md"
         ]
@@ -7537,7 +7537,7 @@
           "code/rust/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_49_wdp_trotter_char_poly_spectral_invariance.md"
         ]
@@ -7595,7 +7595,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_50_wdp_batch9_primal_dual_repair_synthesis.md"
         ]
@@ -7668,7 +7668,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_51_wdp_obstruction_cohomology_and_weak_strong_duality.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
@@ -7701,7 +7701,7 @@
       "statement": "OWED: In lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. The mark is received at the presentation boundary. Receipt supplies no exterior object or authority. DER-9143 checks conditional denotation when the occurrence is supplied. The semantic license to supply the occurrence remains open.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
         ],
         "rust_checks": []
@@ -7731,7 +7731,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md"
         ]
       },
@@ -7756,7 +7756,7 @@
       "statement": "OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), on any non-empty homogeneous carrier List Nat (1 <= data.length) fresh-length slot allocation untaggedReflStep increments carrier cardinality and emits an irreflexive off-diagonal pair (data.length - 1, data.length) without any 2-constructor (tok vs. receipt) tag split (untagged_length_allocation_acquires_witness_vs_dedup_obstruction), prefix-escaping witness acquisition acquiresFreshAt is realized autonomously at both steps 1 and 2 on Fin 3 via cyclic stepFin3 before closing its orbit at step 3 (endogenous_fresh_witness_iff_escapes_prefix), and internal imbalance-guarded execution endogenousRun halts at equilibrium (guard s = false) and autonomously advances k steps to s + k under belowTargetGuard (s + k) without an external schedule (self_triggering_guard_invocation_vs_passive_idle_obstruction). Conversely, autonomous iteration at a fixed point produces constant observations (internal_fixed_point_cannot_acquire_witness), any 2-state carrier Bool or period-2 involution repeats by step 2 (two_state_autonomous_orbit_exhausted_by_step_two), reusing the refused token index collapses to (t, t) under tag erasure while idempotent deduplication stays stuck at cardinality 1, and passive external scheduling under an all-false command tape stays stuck at s0, keeping fresh-slot allocation or >= 3-state carrier multiplicity and active internal imbalance-guard polling explicit owed admissions.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
           "atlas/archive/mark_i_mark_ii_witness/README.md"
         ],
@@ -7789,7 +7789,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md"
         ]
       },
@@ -7829,7 +7829,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
         ]
       },
@@ -7859,7 +7859,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md"
         ]
       },
@@ -7930,7 +7930,7 @@
           "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -7975,7 +7975,7 @@
       "statement": "Construct the functor from finite posets of local observer windows (causal diamonds) to residual quotients and transport holonomies, deriving relational proper-time ticks from irreducible state-update counts.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8001,7 +8001,7 @@
       "statement": "Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80). OmegaCodex carrier: the pairing exists under capacity conservation (DER-84, DER-85: pairing_from_law); capacity conservation is a priced admission (OWE-15) refuted by the counting capacity (DER-85: countCapacity_violates_law); this node stays IMAGINED.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8026,7 +8026,7 @@
       "statement": "Connect the Omega Codex minimal chain to finite-dimensional quantum probability: frame-function additivity, Born rule weights, Stinespring dilation, and completely positive trace-preserving (CPTP) channel dynamics. Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting readouts by s^2 <= 8, full frame additivity across multi-outcome projectors still requires discharging frame_additivity_admission.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8050,7 +8050,7 @@
       "statement": "Derive composite system tensor products, finite Weyl-Heisenberg clock-and-shift operators, mutually unbiased bases (including prime-power constructions; in dimension 6 the existence of 4 MUBs is open), and non-factorizable joint states.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8075,7 +8075,7 @@
       "statement": "Formulate discrete variational path sums over finite cochain histories, deriving discrete Noether currents and conjugate position-momentum commutation relations.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8100,7 +8100,7 @@
       "statement": "Extend C2 link holonomy on simplicial 2-complexes to non-abelian gauge groupoids, Wilson plaquette actions, discrete Gauss law constraints, and anomaly cancellation checks.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8125,7 +8125,7 @@
       "statement": "Building on the tetrahedral Bianchi identity, OBL-R03 cochain-curvature vs. Regge-deficit split, and combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) in DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean), couple dynamical edge-length assignments on 3D/4D triangulations to form a discrete Regge-Barbero-Immirzi variational action.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_checks": []
       },
@@ -8151,7 +8151,7 @@
       "statement": "Connect the 16/1024 memory retention laws, merger erasure (merger_erases), and strict measure monotonicity (strict_measure_no_return) to finite constructor tasks, admissible vs obstructed transformations, and thermodynamic erasure bounds.",
       "artifacts": {
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md"
         ],
         "rust_checks": []
@@ -8250,7 +8250,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_57_wdp_guarded_schedule_topology_and_one_bit_retention.md"
         ]
@@ -8306,7 +8306,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_58_wdp_foundational_bridges_and_substrate_certificates.md"
         ]
@@ -8369,7 +8369,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_59_wdp_observer_adapter_completeness_and_readout_factorization.md"
         ],
@@ -8463,7 +8463,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_60_wdp_additive_tensor_completion_and_grothendieck_factorization.md"
         ],
@@ -8519,7 +8519,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_61_wdp_dagger_observer_pairing_and_adjoint_involution.md"
         ]
@@ -8581,7 +8581,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_62_wdp_gaussian_int_quantum_readout_and_finite_model_discharges.md"
         ]
@@ -8631,7 +8631,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_63_wdp_complex_tensor_balancing_and_phase_equivalence.md"
         ]
@@ -8689,7 +8689,7 @@
           "code/rust/checks/checks_g06/src/bin/check_tree_dominant_chord.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_64_wdp_marked_gauge_transport_and_tree_defect_invariance.md"
         ]
@@ -8745,7 +8745,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_65_wdp_meron_thermo_limit_constants_and_wilson_action_bounds.md"
         ]
@@ -8809,7 +8809,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_66_wdp_finite_constraint_representation_and_canonical_cover.md"
         ],
@@ -8865,7 +8865,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_67_wdp_dyadic_presentation_and_refinement_tower_projective_limits.md"
         ],
@@ -8916,7 +8916,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_68_wdp_self_reference_bridges_and_linked_report_factorization.md"
         ]
@@ -8965,7 +8965,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_69_wdp_functional_classification_and_blind_spot_linkage.md"
         ],
@@ -9017,7 +9017,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md"
         ]
@@ -9066,7 +9066,7 @@
           "code/rust/checks/checks_g06/tests/test_pair_excess_counts.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_71_wdp_balance_preserving_edits_and_cycle_space_invariance.md"
         ]
@@ -9122,7 +9122,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md"
         ]
@@ -9172,7 +9172,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md"
         ]
@@ -9229,7 +9229,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md"
         ]
@@ -9282,7 +9282,7 @@
           "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_75_wdp_batch_13_terminal_capstone_synthesis.md"
         ]
@@ -9389,9 +9389,9 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/one_way_of_seeing/02_glossary.md",
-          "docs/one_way_of_seeing/seam_slices.md",
-          "docs/one_way_of_seeing/03_master_chain.md",
+          "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
+          "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
+          "dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md",
           "dag/derivations/06_wdp/der_83/evidence/04_module_map.md",
           "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md"
         ],
@@ -9465,9 +9465,9 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/one_way_of_seeing/02_glossary.md",
-          "docs/one_way_of_seeing/seam_slices.md",
-          "docs/one_way_of_seeing/03_master_chain.md",
+          "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
+          "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
+          "dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md",
           "dag/derivations/06_wdp/der_84_ows_recovery_capacity_bound_and_two_moves.md"
         ],
         "rust_modules": [
@@ -9547,9 +9547,9 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/one_way_of_seeing/02_glossary.md",
-          "docs/one_way_of_seeing/seam_slices.md",
-          "docs/one_way_of_seeing/03_master_chain.md",
+          "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
+          "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
+          "dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md",
           "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
           "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
         ],
@@ -9589,8 +9589,8 @@
           "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs"
         ],
         "doc_refs": [
-          "docs/one_way_of_seeing/02_glossary.md",
-          "docs/one_way_of_seeing/seam_slices.md"
+          "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
+          "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md"
         ]
       },
       "unpriced_inputs_or_admissions": [
@@ -9627,7 +9627,7 @@
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -9658,7 +9658,7 @@
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -9689,7 +9689,7 @@
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -9728,7 +9728,7 @@
           "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_76_wdp_counting_cost_forced_declared_window.md"
         ]
@@ -9769,7 +9769,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_77_wdp_counting_account_ceiling_four_and_defect.md"
         ],
@@ -9809,7 +9809,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_78_wdp_counting_cost_one_way_independence.md"
         ],
@@ -9853,7 +9853,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_79_wdp_witness_capacity_violation_and_bound.md"
         ],
@@ -9902,7 +9902,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_80_wdp_readout_plurality_quartic_and_qs2_conjugate.md"
         ],
@@ -9943,7 +9943,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_81_wdp_reducible_bookkeeping_and_finite_symmetry_obstruction.md"
         ],
@@ -9994,7 +9994,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md"
         ],
@@ -10059,7 +10059,7 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
         ],
         "rust_modules": [
@@ -10116,7 +10116,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md"
         ],
         "rust_modules": [
@@ -10222,7 +10222,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md"
         ]
       }
@@ -10275,7 +10275,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md"
         ]
       }
@@ -10356,7 +10356,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md"
         ],
         "rust_modules": [
@@ -10467,7 +10467,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md"
         ]
       }
@@ -10574,7 +10574,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md"
         ]
       }
@@ -10681,7 +10681,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0546_wdp_exact_sequence_h1_q1.md"
         ]
       }
@@ -10788,7 +10788,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0548_wdp_filled_triangle.md"
         ]
       }
@@ -10868,7 +10868,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md"
         ],
         "rust_modules": [
@@ -10951,7 +10951,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md"
         ],
         "rust_modules": [
@@ -11004,7 +11004,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md"
         ],
         "rust_modules": [
@@ -11087,7 +11087,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md"
         ],
         "rust_modules": [
@@ -11165,7 +11165,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0588_wdp_ch11_intersubjective_presentation_descent.md"
         ]
       }
@@ -11218,7 +11218,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0589_wdp_ch12_observation_ladder_and_evaluator_receipts.md"
         ]
       }
@@ -11271,7 +11271,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md"
         ]
       }
@@ -11324,7 +11324,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0591_wdp_ch14_self_reference_awareness_boundary.md"
         ]
       }
@@ -11413,7 +11413,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
         ]
       }
@@ -11478,7 +11478,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0593_wdp_ch16_spatial_curved_complex_retraction.md"
         ]
       }
@@ -11530,7 +11530,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md"
         ],
         "rust_modules": [
@@ -11592,7 +11592,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0595_wdp_ch18_quantum_reconstruction_classical_corner.md"
         ]
       }
@@ -11645,7 +11645,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0596_wdp_ch19_unpaid_quantum_interfaces_contextuality.md"
         ]
       }
@@ -11730,7 +11730,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md"
         ],
         "rust_modules": [
@@ -11814,7 +11814,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md"
         ]
       }
@@ -11941,7 +11941,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0557_wdp_synthesis_trunk_tiers.md"
         ]
       }
@@ -12040,7 +12040,7 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
         ],
         "rust_modules": [
@@ -12140,7 +12140,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0547_wdp_trichotomy_bounds.md"
         ]
       }
@@ -12242,7 +12242,7 @@
           "code/rust/checks/checks_g06/src/bin/check_dossier_homology.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md"
         ]
       }
@@ -12339,7 +12339,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0571_wdp_out_1_sharp_observer_completion.md"
         ],
         "rust_modules": [
@@ -12458,7 +12458,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0572_wdp_out_2_guarded_swap_coherence.md"
         ]
       }
@@ -12569,7 +12569,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0573_wdp_out_3_realizable_future_observation.md"
         ],
         "rust_modules": [
@@ -12684,7 +12684,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md"
         ],
         "rust_modules": [
@@ -12798,7 +12798,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0575_wdp_out_5_future_faithful_compression.md"
         ],
         "rust_modules": [
@@ -12912,7 +12912,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0579_wdp_born_rule_nonselection.md"
         ]
       }
@@ -13023,7 +13023,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0580_wdp_exact_scalar_hadamard_obstruction.md"
         ]
       }
@@ -13134,7 +13134,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md"
         ]
       }
@@ -13245,7 +13245,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0391_sameness_refinement_ledgers.md"
         ]
       }
@@ -13358,7 +13358,7 @@
           "code/rust/checks/checks_g05/tests/test_l1_cochain_classifier.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0544_wdp_phi_well_defined_l1_duality.md"
         ]
       }
@@ -13469,7 +13469,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md"
         ],
         "rust_modules": [
@@ -13555,7 +13555,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0293_complex_field_as_a_declared_carrier.md"
         ]
       }
@@ -13638,7 +13638,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md"
         ]
       }
@@ -13721,7 +13721,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0555_wdp_bridge_ongoing_to_window.md"
         ]
       }
@@ -13804,7 +13804,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0558_wdp_handoff_to_l1.md"
         ]
       }
@@ -13887,7 +13887,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears.md"
         ]
       }
@@ -13976,7 +13976,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0581_wdp_affine_thickening_conjecture.md"
         ]
       }
@@ -14065,7 +14065,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0585_wdp_meron_m4_native_adapters.md"
         ]
       }
@@ -14154,7 +14154,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0586_wdp_meron_m5_toric_noise_repair.md"
         ]
       }
@@ -14243,7 +14243,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0566_wdp_bridge_o01_carrier_cut_genesis.md"
         ]
       }
@@ -14332,7 +14332,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0568_wdp_bridge_o03_guarded_history_coherence.md"
         ]
       }
@@ -14421,7 +14421,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0567_wdp_bridge_o02_observer_repair.md"
         ]
       }
@@ -14510,7 +14510,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0570_wdp_bridge_o05_authorization_firewall.md"
         ]
       }
@@ -14576,7 +14576,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0451_no_endogenous_demand_generator.md"
         ],
         "rust_modules": [
@@ -14645,7 +14645,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0452_identity_is_index_not_profile.md"
         ],
         "rust_modules": [
@@ -14714,7 +14714,7 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0453_minimal_or_initial_refused.md"
         ],
         "rust_modules": [
@@ -14782,7 +14782,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0454_sealed_terminal_statement.md"
         ]
       }
@@ -14847,7 +14847,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0516_sn4_policy_closure_cycle_space.md"
         ]
       }
@@ -14914,7 +14914,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md"
         ]
       }
@@ -14982,7 +14982,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0381_cost_two_first_separation.md"
         ],
         "rust_modules": [
@@ -15052,7 +15052,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0353_edgewise_weighted_l1.md"
         ]
       }
@@ -15119,7 +15119,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md"
         ]
       }
@@ -15185,7 +15185,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0449_closed_baseline_terminates.md"
         ],
         "rust_modules": [
@@ -15244,7 +15244,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md"
         ]
       }
@@ -15303,7 +15303,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0319_certified_term_map_from_sealed_derivation_into_carrier.md"
         ]
       }
@@ -15358,7 +15358,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0320_raw_distinction_without_treating_two_marks.md"
         ]
       }
@@ -15413,7 +15413,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0321_declared_zero_laws_independent_of_raw_mark.md"
         ]
       }
@@ -15470,7 +15470,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0322_carrier_comparison_residual_and_observer_gauge_extra_data.md"
         ],
         "rust_modules": [
@@ -15532,7 +15532,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0323_declared_report_fibers_and_section_separate_data.md"
         ],
         "rust_modules": [
@@ -15594,7 +15594,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md"
         ],
         "rust_modules": [
@@ -15656,7 +15656,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0325_primitive_difference_walk_distinct_from_paper_0.md"
         ]
       }
@@ -15706,7 +15706,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0326_import_finite_obstruction_host_only_after_cochain_quotient.md"
         ]
       }
@@ -15774,7 +15774,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md"
         ]
       }
@@ -15838,7 +15838,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md"
         ]
       }
@@ -15895,7 +15895,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0602_gs000_coordinate_wise_additivity_and_local_l1_gauge.md"
         ]
       }
@@ -15952,7 +15952,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0603_gs001_m_compatible_gauge_classification.md"
         ]
       }
@@ -16005,7 +16005,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0604_gs002_so_k_invariant_gauge_rigidity.md"
         ]
       }
@@ -16078,7 +16078,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0605_gs003_vector_and_quantum_observer_geometries.md"
         ]
       }
@@ -16125,7 +16125,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0606_po033_certified_adaptive_quantum_dynamics.md"
         ]
       }
@@ -16180,7 +16180,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0607_po034_higher_cell_cochain_projection_and_retraction.md"
         ]
       }
@@ -16225,7 +16225,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0608_po035_zero_container_relational_spacetime_and_witness_holonomy.md"
         ]
       }
@@ -16430,7 +16430,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md"
         ]
       }
@@ -16481,7 +16481,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md"
         ]
       }
@@ -16534,7 +16534,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md"
         ]
       }
@@ -16593,7 +16593,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0612_po000_jordan_lie_algebra_and_trace_geometry.md"
         ]
       }
@@ -16730,7 +16730,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0613_po000_connected_cumulants_steiner_tree_onset.md"
         ]
       }
@@ -16781,7 +16781,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md"
         ]
       }
@@ -16922,7 +16922,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0615_wdp_qs01_amplitude_bridge_and_phase_holonomy.md"
         ]
       }
@@ -16977,7 +16977,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0616_wdp_qs02_car_response_witness_state_discrimination.md"
         ]
       }
@@ -17284,7 +17284,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0617_wdp_qs03_finite_hermitianization_sesquilinear_pairing.md"
         ]
       }
@@ -17345,7 +17345,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0618_wdp_qs04_projective_frame_rigidity_spectral_resolution.md"
         ]
       }
@@ -17448,7 +17448,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0619_wdp_qs05_finite_state_effect_readout_trace_bounds.md"
         ]
       }
@@ -17497,7 +17497,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md"
         ]
       }
@@ -17552,7 +17552,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0621_wdp_qs07_rational_phase_boundary_measurement_bounds.md"
         ]
       }
@@ -17615,7 +17615,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md"
         ]
       }
@@ -17710,7 +17710,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0623_wdp_qs09_rational_unitary_reachability_two_squares.md"
         ]
       }
@@ -17785,7 +17785,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0624_wdp_qs10_trotter_observable_filtering_entanglement_witness.md"
         ]
       }
@@ -17896,7 +17896,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0625_wdp_qs11_trotter_characteristic_polynomial_capacity_bounds.md"
         ]
       }
@@ -17973,7 +17973,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0626_wdp_gb01_proposal_admission_fiber_constancy.md"
         ]
       }
@@ -18055,7 +18055,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md"
         ],
         "rust_modules": [
@@ -18123,7 +18123,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0628_wdp_gb03_source25_pair_transport_and_partial_execution.md"
         ],
         "rust_modules": [
@@ -18195,7 +18195,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0629_wdp_gb04_admission_count_aggregate_monotonicity.md"
         ]
       }
@@ -18257,7 +18257,7 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md"
         ],
         "rust_modules": [
@@ -18328,7 +18328,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md"
         ],
         "rust_modules": [
@@ -18408,7 +18408,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0632_wdp_gb07_root_gauge_normalization_gradient_shift.md"
         ]
       }
@@ -18491,7 +18491,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0633_wdp_gb08_marked_gauge_transport_cyclic_diagnostic.md"
         ]
       }
@@ -18550,7 +18550,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0634_wdp_gb09_genesis_construction_history_replay.md"
         ]
       }
@@ -18631,7 +18631,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md"
         ],
         "rust_modules": [
@@ -18689,7 +18689,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0636_wdp_gb11_legacy_observer_adapters_repair_annihilation.md"
         ],
         "rust_modules": [
@@ -18753,7 +18753,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0637_wdp_gb12_policy_observer_adapter_infimum_reindexing.md"
         ],
         "rust_modules": [
@@ -18855,7 +18855,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0638_wdp_gb13_observer_adapter_completeness_unique_factorization.md"
         ],
         "rust_modules": [
@@ -18983,7 +18983,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0639_wdp_gb14_guarded_chain_transport_additive_vector_cancellation.md"
         ]
       }
@@ -19049,7 +19049,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0640_wdp_gb15_guarded_history_coherence_swap_invariance.md"
         ]
       }
@@ -19152,7 +19152,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0641_wdp_gb16_guarded_schedule_topology_prefix_safety.md"
         ]
       }
@@ -19201,7 +19201,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0642_wdp_gb17_presentation_completion_relative_control.md"
         ],
         "rust_modules": [
@@ -19253,7 +19253,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0643_wdp_gb18_presentation_duality_character_lipschitz_extension.md"
         ],
         "rust_modules": [
@@ -19305,7 +19305,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0644_wdp_gb19_protected_character_quotient_annihilator_closure.md"
         ],
         "rust_modules": [
@@ -19367,7 +19367,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0645_wdp_gb20_refinement_factorization_kernel_condition.md"
         ],
         "rust_modules": [
@@ -19440,7 +19440,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md"
         ],
         "rust_modules": [
@@ -19508,7 +19508,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0647_wdp_gb22_self_reference_bridges_linked_report_availability.md"
         ]
       }
@@ -19661,7 +19661,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md"
         ],
         "rust_modules": [
@@ -19740,7 +19740,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0649_wdp_sc02_dagger_observer_pairing_gram_radical.md"
         ]
       }
@@ -19829,7 +19829,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md"
         ],
         "rust_modules": [
@@ -19943,7 +19943,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0651_wdp_sc04_certified_preservers_unit_norm_phase.md"
         ]
       }
@@ -20035,7 +20035,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0652_wdp_sc05_certified_progress_ranked_termination.md"
         ],
         "rust_modules": [
@@ -20115,7 +20115,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0653_wdp_sc06_belief_game_quotient_budget_transport.md"
         ]
       }
@@ -20174,7 +20174,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md"
         ],
         "rust_modules": [
@@ -20261,7 +20261,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0655_wdp_sc08_faithful_representation_sound_transport.md"
         ],
         "rust_modules": [
@@ -20360,7 +20360,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0656_wdp_sc09_finite_constraint_representation_gluing.md"
         ],
         "rust_modules": [
@@ -20449,7 +20449,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md"
         ],
         "rust_modules": [
@@ -20543,7 +20543,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0658_wdp_sc11_component_completion_rational_bisection.md"
         ],
         "rust_modules": [
@@ -20627,7 +20627,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0659_wdp_sc12_component_repair_raw_quotient_weak_duality.md"
         ]
       }
@@ -20730,7 +20730,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0660_wdp_sc13_component_reports_decoder_presheaf_gluing.md"
         ]
       }
@@ -20841,7 +20841,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0661_wdp_sc14_component_quantum_pauli_sos_choi_transpose.md"
         ]
       }
@@ -20916,7 +20916,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0662_wdp_sc15_dyadic_presentation_inclusion_injectivity.md"
         ],
         "rust_modules": [
@@ -20970,7 +20970,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0663_wdp_sc16_dyadic_compact_open_circle_tendsto.md"
         ],
         "rust_modules": [
@@ -21090,7 +21090,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0664_wdp_sc17_native_future_compression_automata_quotient.md"
         ],
         "rust_modules": [
@@ -21228,7 +21228,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0665_wdp_sc18_sparse_chain_transport_geometric_balance.md"
         ]
       }
@@ -21296,7 +21296,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0666_wdp_sc19_distinct_image_completion_kernel_defect.md"
         ],
         "rust_modules": [
@@ -21364,7 +21364,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0667_wdp_sc20_empirical_repair_integer_primal_dual_duality.md"
         ]
       }
@@ -21447,7 +21447,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0668_wdp_sc21_relational_retention_strong_bisimulation.md"
         ],
         "rust_modules": [
@@ -21529,7 +21529,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md"
         ],
         "rust_modules": [
@@ -21604,7 +21604,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0670_wdp_sc23_complex_tensor_balancing_integer_coefficient_laws.md"
         ]
       }
@@ -21673,7 +21673,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0671_wdp_sc24_complex_growth_subdivision_residual_invariance.md"
         ]
       }
@@ -21738,7 +21738,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0672_wdp_sc25_balance_preserving_edits_gradient_cycle_laws.md"
         ]
       }
@@ -21790,7 +21790,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0673_wdp_sc26_cochain_transport_repair_retraction_square.md"
         ]
       }
@@ -21840,7 +21840,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0674_wdp_sc27_finite_routing_stationary_fixed_points.md"
         ]
       }
@@ -21897,7 +21897,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0675_wdp_sc28_instrument_repeatability_matrix_numerator.md"
         ]
       }
@@ -21978,7 +21978,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0676_wdp_sc29_meron_thermo_limit_kotecky_preiss_convergence.md"
         ]
       }
@@ -22050,7 +22050,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md"
         ],
         "rust_modules": [
@@ -22109,7 +22109,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0678_wdp_sc31_observer_descent_sheaf_separated_gluing.md"
         ]
       }
@@ -22160,7 +22160,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0679_caqd_certified_tolerance_and_refinement_monotonicity.md"
         ]
       }
@@ -22211,7 +22211,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0680_caqd_trajectory_residual_edge_sum_decomposition.md"
         ]
       }
@@ -22262,7 +22262,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0681_caqd_single_step_and_leading_linear_short_time_rate.md"
         ]
       }
@@ -22311,7 +22311,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0682_discrete_regge_bianchi_identity_and_flat_system.md"
         ]
       }
@@ -22394,7 +22394,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0683_discrete_su2_quaternion_holonomy_and_plaquette_curvature.md"
         ]
       }
@@ -22459,7 +22459,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md"
         ]
       }
@@ -22514,7 +22514,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0685_higher_cell_tangent_isolation_and_local_projector_support.md"
         ]
       }
@@ -22617,7 +22617,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0686_classical_corner_stochastic_preservation_and_signed_witness.md"
         ]
       }
@@ -22704,7 +22704,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0687_classical_package_markov_composition_and_lumpability.md"
         ]
       }
@@ -22780,7 +22780,7 @@
           "code/rust/tests/port/standalone_calculi.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0688_composition_local_recoverability_and_witness_non_transitivity.md"
         ]
       }
@@ -22838,7 +22838,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0689_wdp_core_finite_carrier_swap_and_summation_primitives.md"
         ],
         "rust_diagnostics": [
@@ -22932,7 +22932,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0690_empirical_model_marginal_compatibility_and_chsh_separation.md"
         ]
       }
@@ -23013,7 +23013,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0691_executable_reasoning_boolean_horn_derivations_and_soundness.md"
         ],
         "rust_modules": [
@@ -23110,7 +23110,7 @@
           "code/rust/tests/port/standalone_calculi.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0692_genesis_incidence_oriented_triangle_nilpotence_and_cycle_span.md"
         ]
       }
@@ -23160,7 +23160,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0693_history_prefix_suffix_decomposition_and_weight_additivity.md"
         ],
         "rust_modules": [
@@ -23241,7 +23241,7 @@
           "code/rust/tests/port/standalone_calculi.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0694_instrument_adapter_quadratic_variation_and_calibration_bounds.md"
         ]
       }
@@ -23312,7 +23312,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0695_quantum_imports_unforced_structural_assumptions_and_isometries.md"
         ]
       }
@@ -23419,7 +23419,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0696_rejection_reuse_retraction_chain_and_pullback_soundness.md"
         ],
         "rust_modules": [
@@ -23479,7 +23479,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0697_relation_laws_coordinate_retention_and_destructive_overwrite.md"
         ],
         "rust_modules": [
@@ -23531,7 +23531,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0698_routing_profile_compatibility_and_refuted_route_separation.md"
         ]
       }
@@ -23586,7 +23586,7 @@
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0699_semiring_transport_distributivity_and_telescoping_holonomy.md"
         ]
       }
@@ -23683,7 +23683,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0700_tolerance_adapter_pseudometric_laws_and_non_transitivity.md"
         ],
         "rust_modules": [
@@ -23744,7 +23744,7 @@
           "code/rust/tests/port/standalone_calculi.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0701_transfer_laws_observer_lift_compatibility_and_countermodels.md"
         ],
         "rust_modules": [
@@ -23822,7 +23822,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0702_witnessed_reasoning_horn_closure_completeness_and_soundness.md"
         ],
         "rust_modules": [
@@ -23919,8 +23919,8 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/occurrence_ladder.md",
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md"
         ],
         "rust_modules": [
@@ -23969,7 +23969,7 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -24102,7 +24102,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/README.md",
           "dag/derivations/09_information/der_88_pair_excess_exact_change_minimum.md"
         ],
@@ -24157,7 +24157,7 @@
           "code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/observers/rewriting.rs"
@@ -24201,7 +24201,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -24264,7 +24264,7 @@
           "code/rust/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -24307,7 +24307,7 @@
           "code/rust/checks/checks_g10/tests/test_requirement_channel_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -24350,7 +24350,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md"
         ],
         "rust_modules": [
@@ -24403,7 +24403,7 @@
           "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -24519,7 +24519,7 @@
           "code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_95_obstruction_readings_refuse_perform_rename_cost.md"
         ]
       }
@@ -24582,7 +24582,7 @@
           "code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_96_obstruction_protocol_witnesses_refusal_memory_guard.md"
         ]
       }
@@ -24800,7 +24800,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_97_gauge_cost_n_plus_least_shift_sum.md"
         ],
         "rust_modules": [
@@ -24855,7 +24855,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_98_triangle_blindness_and_cone_deciding_sets.md"
         ],
         "rust_modules": [
@@ -24933,7 +24933,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_99_two_relation_change_cost_equals_size.md"
         ],
         "rust_modules": [
@@ -25016,7 +25016,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_100_coloured_window_capacity_local_strategy_class.md"
         ],
         "rust_modules": [
@@ -25112,7 +25112,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_101_family_knowledge_exceeds_correspondence_ballot.md"
         ],
         "rust_modules": [
@@ -25172,7 +25172,7 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -25353,7 +25353,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -25407,7 +25407,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -25504,7 +25504,7 @@
           "code/rust/checks/checks_g10/tests/test_regime4_renaming_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -25650,7 +25650,7 @@
           "code/rust/checks/checks_g10/tests/test_rung_iso_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -25722,7 +25722,7 @@
           "code/rust/checks/checks_g09/tests/test_discrete_noether_ladder_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -25765,7 +25765,7 @@
           "code/rust/checks/checks_g10/tests/test_diagonal_flip_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -25832,7 +25832,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_109_seat_redundancy_robustness_threshold.md"
         ],
         "rust_modules": [
@@ -25894,7 +25894,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md"
         ],
         "rust_modules": [
@@ -25957,7 +25957,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_111_phase_multiplicity_reversal_orbit_count.md"
         ],
         "rust_modules": [
@@ -26017,7 +26017,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -26068,7 +26068,7 @@
           "code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -26148,7 +26148,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
           "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
@@ -26209,7 +26209,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/lggr_rational_duality/README.md",
           "dag/derivations/09_information/lggr_rational_duality/recovery.json",
           "dag/derivations/09_information/lggr_rational_duality/source_custody.json",
@@ -26273,7 +26273,7 @@
           "code/rust/checks/checks_g10/tests/test_context_parity_certificates_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -26331,7 +26331,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_117_action_sufficiency_helly2_act1_id11.md"
         ],
         "rust_modules": [
@@ -26379,7 +26379,7 @@
           "code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/observers/kernels.rs"
@@ -26444,7 +26444,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_119_representative_calibration_minimum_probes.md"
         ],
         "rust_modules": [
@@ -26497,7 +26497,7 @@
           "code/rust/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -26552,7 +26552,7 @@
           "code/rust/checks/checks_g09/tests/test_tolerance_holonomy_bound_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -26617,7 +26617,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md"
         ],
         "rust_modules": [
@@ -26687,7 +26687,7 @@
           "code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -26770,7 +26770,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -26841,7 +26841,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_125_path_dependent_cost_additive_vs_exact.md"
         ],
         "rust_modules": [
@@ -26922,7 +26922,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_126_prefix_threads_twin_quotient_orbit_periodicity.md"
         ],
         "rust_modules": [
@@ -27000,7 +27000,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_127_simulation_cycle_collapse_counter_encoding.md"
         ],
         "rust_modules": [
@@ -27088,7 +27088,7 @@
           "code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -27150,7 +27150,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_129_cancellation_certificate_domination.md"
         ],
         "rust_modules": [
@@ -27214,7 +27214,7 @@
           "code/rust/checks/checks_g09/tests/test_family_closure_naturality_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -27259,7 +27259,7 @@
           "code/rust/checks/checks_g10/tests/test_family_embedding_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -27340,7 +27340,7 @@
           "code/rust/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -27426,7 +27426,7 @@
           "code/rust/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -27512,7 +27512,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md"
         ],
         "rust_modules": [
@@ -27583,7 +27583,7 @@
           "code/rust/checks/checks_g08/tests/test_genesis_iso_transport_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -27644,7 +27644,7 @@
           "code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_136_stake_demand_inertia_wf_contexts.md"
         ]
       }
@@ -27717,7 +27717,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_137_two_ness_floor_and_step_keep.md"
         ],
         "rust_modules": [
@@ -27773,7 +27773,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -27827,7 +27827,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_139_rung_succession_count_exact_changing.md"
         ],
         "rust_modules": [
@@ -27889,7 +27889,7 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -27992,7 +27992,7 @@
           "code/rust/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -28037,7 +28037,7 @@
           "code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -28115,7 +28115,7 @@
           "code/rust/checks/checks_g08/tests/test_interpreter_verdict_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -28205,7 +28205,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_144_feedback_record_cost.md"
         ],
         "rust_modules": [
@@ -28272,7 +28272,7 @@
           "code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_145_feedback_record_reach.md"
         ]
       }
@@ -28338,7 +28338,7 @@
           "code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md"
         ]
       }
@@ -28397,7 +28397,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md"
         ],
         "rust_modules": [
@@ -28539,7 +28539,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_148_filled_mark_cost.md"
         ],
         "rust_modules": [
@@ -28662,7 +28662,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_149_additive_reach_containment.md"
         ],
         "rust_modules": [
@@ -28725,7 +28725,7 @@
           "code/rust/checks/checks_g09/tests/test_po_dual_witness_certificate_countermodels_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -28779,7 +28779,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md"
         ],
         "rust_modules": [
@@ -28832,7 +28832,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_152_adaptive_query_budget_depth_2_versus_fixed_3.md"
         ],
         "rust_modules": [
@@ -28905,7 +28905,7 @@
           "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_153_fiber_minimax_greatest_sound_acceptor_k_pair_floor.md",
           "dag/derivations/09_information/lggr_carrier_recovery/README.md",
           "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
@@ -28963,7 +28963,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md"
         ],
         "rust_modules": [
@@ -29046,7 +29046,7 @@
           "code/rust/checks/checks_g09/tests/test_signed_graph_balance_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -29104,7 +29104,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_156_involution_cancellation_survivors.md"
         ],
         "rust_modules": [
@@ -29183,7 +29183,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_157_detector_admission_lemmas_a_b_c.md"
         ],
         "rust_modules": [
@@ -29238,7 +29238,7 @@
           "code/rust/checks/checks_g10/tests/test_kernel_join_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/observers/kernels.rs"
@@ -29296,7 +29296,7 @@
           "code/rust/checks/checks_g10/tests/test_annulus_repair_minimum_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -29344,7 +29344,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_160_record_relative_determination_operator.md"
         ],
         "rust_modules": [
@@ -29403,7 +29403,7 @@
           "code/rust/checks/checks_g09/tests/test_tseitin_parity_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -29498,7 +29498,7 @@
           "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/lggr_semantic_recovery/README.md",
           "dag/derivations/09_information/lggr_semantic_recovery/recovery.json",
           "dag/derivations/09_information/lggr_semantic_recovery/BooleanRecovery.lean",
@@ -29562,7 +29562,7 @@
           "code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/component.rs"
@@ -29628,7 +29628,7 @@
           "code/rust/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -30906,8 +30906,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/characters.rs"
@@ -30960,8 +30960,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/characters.rs"
@@ -31023,8 +31023,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/characters.rs"
@@ -31073,8 +31073,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/characters.rs"
@@ -31116,8 +31116,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ]
       }
     },
@@ -31157,8 +31157,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ]
       }
     },
@@ -31197,8 +31197,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ]
       }
     },
@@ -31234,8 +31234,8 @@
           "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/ftc_finite_to_continuum.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
         ]
       }
     },
@@ -32883,8 +32883,8 @@
           "code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_relative_phase_witness.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md"
         ]
       }
     },
@@ -32961,8 +32961,8 @@
           "code/rust/checks/checks_g08/tests/test_relative_holonomy_bridge_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_relative_holonomy_bridge.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md"
         ]
       }
     },
@@ -33028,8 +33028,8 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_exchange_sign_character.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
@@ -33061,7 +33061,7 @@
           "code/rust/checks/checks_g08/tests/test_group_plaquette_holonomy_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ],
         "lean_theorems": [
@@ -33190,7 +33190,7 @@
           "code/rust/checks/checks_g10/tests/test_walk_transport_covariance_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33294,7 +33294,7 @@
           "code/rust/checks/checks_g09/tests/test_discrete_hodge_split_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33395,7 +33395,7 @@
           "code/rust/checks/checks_g09/tests/test_chsh_repair_floor_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33511,7 +33511,7 @@
           "code/rust/checks/checks_g08/tests/test_contextual_fraction_certificates_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33604,7 +33604,7 @@
           "code/rust/checks/checks_g09/tests/test_linear_certificates_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33686,7 +33686,7 @@
           "code/rust/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33747,7 +33747,7 @@
           "code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33813,7 +33813,7 @@
           "code/rust/checks/checks_g08/tests/test_toric_code_small_surfaces_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33871,7 +33871,7 @@
           "code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -33956,7 +33956,7 @@
           "code/rust/checks/checks_g09/tests/test_forward_difference_certificates_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -34021,7 +34021,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
           "dag/derivations/08_succession/lggr_history_recovery/README.md",
@@ -34115,7 +34115,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md"
         ],
@@ -34190,7 +34190,7 @@
           "code/rust/checks/checks_g09/tests/test_separated_words_state_bound_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -34269,7 +34269,7 @@
           "code/rust/checks/checks_g09/tests/test_sorting_network_obstructions_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -34343,7 +34343,7 @@
           "code/rust/checks/checks_g08/tests/test_minkowski_repair_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -34425,7 +34425,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md"
         ],
@@ -34459,7 +34459,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
           "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
@@ -34589,7 +34589,7 @@
           "code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -34667,7 +34667,7 @@
           "code/rust/checks/checks_g09/tests/test_cross_nonneg.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/06_wdp/der_216_forced_sign_slackness.md"
         ]
@@ -34700,7 +34700,7 @@
           "code/rust/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ],
         "lean_theorems": [
@@ -34819,7 +34819,7 @@
           "code/rust/checks/checks_g09/tests/test_rational_repair_minima_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       }
@@ -34890,7 +34890,7 @@
           "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
           "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
           "dag/derivations/09_information/lggr_minimax_recovery/README.md",
@@ -35003,8 +35003,8 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/occurrence_ladder.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
           "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
           "atlas/archive/mark_i_mark_ii_witness/README.md"
         ],
@@ -35114,7 +35114,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_251_sink_totalised_partial_dynamics.md"
         ],
         "rust_modules": [
@@ -35182,7 +35182,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_252_retention_and_functional_signature_census.md"
         ],
         "rust_modules": [
@@ -35269,7 +35269,7 @@
           "code/rust/checks/checks_g05/tests/test_snf_certificates.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -35368,7 +35368,7 @@
           "code/rust/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -35477,7 +35477,7 @@
           "code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -35555,7 +35555,7 @@
           "code/rust/checks/checks_g08/tests/test_groupoid_coordinates_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -35584,7 +35584,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_exchange_sign_character.md"
+          "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md"
         ]
       }
     },
@@ -35659,8 +35659,8 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_pointing_floor.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_pointing_floor.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -35674,7 +35674,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n",
-      "statement": "In lean4/WitnessedDifference/LeibnizianGraph.lean (new statements for the third slice of the study 'Three action principles, one witness?' of 2026-11-11, revised after the review of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, whose definitions are Supplied from a paraphrase and three short quoted fragments and were not checked against the text word for word, see docs/wdp_leibnizian_graph.md (OWE-111); the statements are formal distinctions on a finite adjacency table; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation, an action or a variation). Declared presentation: a graph is a symmetric Boolean adjacency table on Fin n with a false diagonal; Within G m i v says v is reached from i in at most m steps; the marked m-step neighbourhood of i is read as the induced table on those vertices with i marked; a marked isomorphism of the m-step neighbourhoods of i and j is a pair of maps, inverse to each other on the two neighbourhoods, sending i to j and keeping adjacency (IsNbhdIso, NbhdIso). A symmetry sigma gives a marked isomorphism of the neighbourhoods of i and sigma i at every m (aut_gives_nbhdIso, using IsAut.inv and IsAut.within); when every vertex is within m steps of i and of j, a marked isomorphism at m is a symmetry sending i to j (nbhdIso_gives_aut); a connected graph has one m within which every vertex reaches every vertex (connected_covers, from bound_all and within_add). If every two distinct vertices are told apart at some m, the only symmetry is the identity, with no connectedness assumed (leibnizian_asymmetric); in a connected graph whose only symmetry is the identity every two distinct vertices are told apart (asymmetric_leibnizian); so for a connected graph the two are equivalent (leibnizian_iff_asymmetric). Task, comparison class and cost measure of the one minimum: task: tell vertex i from vertex j; comparison class: all marked isomorphisms between the m-step neighbourhoods of i and j; cost measure: the least m at which none exists (IsK). Zero-step neighbourhoods are always isomorphic (nbhdIso_zero), so a relative indifference is at least 1 (isK_pos) and a pair has at most one (isK_unique). The absolute indifference IsR G i r requires every other vertex to have a relative indifference with i and r to be the largest of them; an absolute indifference is at least 1 (isR_pos). On the path 0 - 1 - 2 the ends are exchanged by a symmetry (path3Flip_aut), so they are never told apart (path3_ends_iso), neither end has an absolute indifference (path3_end_no_R) and the path is not a graph with every pair told apart (path3_not_leibnizian), while K_01 = 1 (path3_K01): without the first clause of IsR the end 0 would get the value 1. Existence: the maps Fin k -> Fin n are listed and every map is in the list (mem_funs), so a marked isomorphism is decided by a search of the list (isNbhdIso_iff, nbhdIso_iff_listed, instances decWithin, decIsNbhdIso, decNbhdIso); a decided property that fails somewhere fails first somewhere (least_failure); so two vertices told apart at some m have a relative indifference (isK_exists, leibnizian_isK), a vertex with another vertex and a relative indifference with each other vertex has an absolute indifference (isR_exists, exists_other), and in a graph on at least two vertices with every pair told apart every vertex has one (leibnizian_isR), chosen one vertex at a time (fin_choice), without Classical.choice. With harm the sum of 1/r over a list kept as (numerator, denominator) without reduction, numerator <= length * denominator and the denominator is positive when every entry is at least 1 (harm_le); so when each vertex i has absolute indifference r i, the sum of the 1/(r i) is at most n (variety_le), and in a graph on at least two vertices with every pair told apart such r exists (leibnizian_variety_le). Not stated: the bound n - 1 on K_ij and a decision procedure faster than the search of n ^ n maps (OWE-112), the equivalence for graphs that are not connected (OWE-113), any relation to the behavioural quotient of DER-39 (OWE-114), any large-n statement about the variety (OWE-115). Finite computation with exact integers and fractions in code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs: over every graph on 1 to 6 vertices up to relabelling (1, 2, 4, 11, 34, 156 graphs; 1, 1, 2, 6, 21, 112 connected), 'every pair told apart' and 'no symmetry but the identity' never disagree, connected or not; the connected graphs with every pair told apart number 1, 0, 0, 0, 0, 8; at 6 vertices the largest sum of 1/R_i is 6, on one graph; on the path 0 - 1 - 2 the total reading of R refuses both ends and the partial reading gives every vertex 1; on one 12-vertex graph with 3 neighbours at every vertex and no symmetry every pair is told apart while the neighbour-count partition has 1 part and the reach-size reading has 5 parts. Mutations in code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs: 12 mutants fail to compile, 5 of them refuted inside the mutant by a named counterexample.",
+      "statement": "In lean4/WitnessedDifference/LeibnizianGraph.lean (new statements for the third slice of the study 'Three action principles, one witness?' of 2026-11-11, revised after the review of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, whose definitions are Supplied from a paraphrase and three short quoted fragments and were not checked against the text word for word, see dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md (OWE-111); the statements are formal distinctions on a finite adjacency table; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation, an action or a variation). Declared presentation: a graph is a symmetric Boolean adjacency table on Fin n with a false diagonal; Within G m i v says v is reached from i in at most m steps; the marked m-step neighbourhood of i is read as the induced table on those vertices with i marked; a marked isomorphism of the m-step neighbourhoods of i and j is a pair of maps, inverse to each other on the two neighbourhoods, sending i to j and keeping adjacency (IsNbhdIso, NbhdIso). A symmetry sigma gives a marked isomorphism of the neighbourhoods of i and sigma i at every m (aut_gives_nbhdIso, using IsAut.inv and IsAut.within); when every vertex is within m steps of i and of j, a marked isomorphism at m is a symmetry sending i to j (nbhdIso_gives_aut); a connected graph has one m within which every vertex reaches every vertex (connected_covers, from bound_all and within_add). If every two distinct vertices are told apart at some m, the only symmetry is the identity, with no connectedness assumed (leibnizian_asymmetric); in a connected graph whose only symmetry is the identity every two distinct vertices are told apart (asymmetric_leibnizian); so for a connected graph the two are equivalent (leibnizian_iff_asymmetric). Task, comparison class and cost measure of the one minimum: task: tell vertex i from vertex j; comparison class: all marked isomorphisms between the m-step neighbourhoods of i and j; cost measure: the least m at which none exists (IsK). Zero-step neighbourhoods are always isomorphic (nbhdIso_zero), so a relative indifference is at least 1 (isK_pos) and a pair has at most one (isK_unique). The absolute indifference IsR G i r requires every other vertex to have a relative indifference with i and r to be the largest of them; an absolute indifference is at least 1 (isR_pos). On the path 0 - 1 - 2 the ends are exchanged by a symmetry (path3Flip_aut), so they are never told apart (path3_ends_iso), neither end has an absolute indifference (path3_end_no_R) and the path is not a graph with every pair told apart (path3_not_leibnizian), while K_01 = 1 (path3_K01): without the first clause of IsR the end 0 would get the value 1. Existence: the maps Fin k -> Fin n are listed and every map is in the list (mem_funs), so a marked isomorphism is decided by a search of the list (isNbhdIso_iff, nbhdIso_iff_listed, instances decWithin, decIsNbhdIso, decNbhdIso); a decided property that fails somewhere fails first somewhere (least_failure); so two vertices told apart at some m have a relative indifference (isK_exists, leibnizian_isK), a vertex with another vertex and a relative indifference with each other vertex has an absolute indifference (isR_exists, exists_other), and in a graph on at least two vertices with every pair told apart every vertex has one (leibnizian_isR), chosen one vertex at a time (fin_choice), without Classical.choice. With harm the sum of 1/r over a list kept as (numerator, denominator) without reduction, numerator <= length * denominator and the denominator is positive when every entry is at least 1 (harm_le); so when each vertex i has absolute indifference r i, the sum of the 1/(r i) is at most n (variety_le), and in a graph on at least two vertices with every pair told apart such r exists (leibnizian_variety_le). Not stated: the bound n - 1 on K_ij and a decision procedure faster than the search of n ^ n maps (OWE-112), the equivalence for graphs that are not connected (OWE-113), any relation to the behavioural quotient of DER-39 (OWE-114), any large-n statement about the variety (OWE-115). Finite computation with exact integers and fractions in code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs: over every graph on 1 to 6 vertices up to relabelling (1, 2, 4, 11, 34, 156 graphs; 1, 1, 2, 6, 21, 112 connected), 'every pair told apart' and 'no symmetry but the identity' never disagree, connected or not; the connected graphs with every pair told apart number 1, 0, 0, 0, 0, 8; at 6 vertices the largest sum of 1/R_i is 6, on one graph; on the path 0 - 1 - 2 the total reading of R refuses both ends and the partial reading gives every vertex 1; on one 12-vertex graph with 3 neighbours at every vertex and no symmetry every pair is told apart while the neighbour-count partition has 1 part and the reach-size reading has 5 parts. Mutations in code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs: 12 mutants fail to compile, 5 of them refuted inside the mutant by a named counterexample.",
       "research_map_refs": [
         "N30",
         "N31"
@@ -35730,8 +35730,8 @@
           "code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_leibnizian_graph.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
         ]
       }
     },
@@ -35746,7 +35746,7 @@
         "N30",
         "N31"
       ],
-      "statement": "OWED: the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+      "statement": "OWED: the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
       "unpriced_inputs_or_admissions": [
         "marked_neighbourhood_graph_source_text"
       ],
@@ -35761,7 +35761,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
         ]
       }
     },
@@ -35790,7 +35790,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
         ]
       }
     },
@@ -35819,7 +35819,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
         ]
       }
     },
@@ -35848,7 +35848,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
         ]
       }
     },
@@ -35877,7 +35877,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_leibnizian_graph.md"
+          "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md"
         ]
       }
     },
@@ -35945,8 +35945,8 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_morphism_classes.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_morphism_classes.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -36019,8 +36019,8 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_beginning.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_beginning.md"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
@@ -36158,7 +36158,7 @@
           "code/rust/checks/checks_g05/tests/test_tsirelson_sos.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36243,7 +36243,7 @@
           "code/rust/checks/checks_g05/tests/test_no_cloning_storage.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36356,7 +36356,7 @@
           "code/rust/checks/checks_g04/tests/test_local_tomography.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36425,7 +36425,7 @@
           "code/rust/checks/checks_g08/tests/test_pauli_strings_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36526,7 +36526,7 @@
           "code/rust/checks/checks_g05/tests/test_car_jordan_wigner.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36612,7 +36612,7 @@
           "code/rust/checks/checks_g05/tests/test_drop_one_imports.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36766,7 +36766,7 @@
           "code/rust/checks/checks_g05/tests/test_shadow_descent.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ]
       }
     },
@@ -36777,7 +36777,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
-      "statement": "In lean4/WitnessedDifference/DiscreteFisher.lean (new statements for the fourth slice of the study 'Three action principles, one witness?' of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: L. Smolin, arXiv:1506.02938 v1, eq. (31) and eq. (52), Supplied as read from a text extraction and recorded in docs/wdp_discrete_fisher.md; the statements are formal identities on finite integer tables; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a derivative, a limit or an equation of motion). Declared presentation: a table a of integers stands for the square roots of a positive table rho, rho_k = a_k * a_k; pair x y is the square of y - x; energy a n is the sum of pair (a k) (a (k+1)) for k < n; bump a j e moves entry j by e. Four times energy is one finite form of the integrand of the source's eq. (31). Moving the middle of three entries p, c, q by e changes the two terms that contain it by exactly e * (2 * (2c - p - q)) + 2 * e^2 (amp_step), and on a chain the whole sum changes by the same amount when an interior entry is moved (energy_bump, from energy_bump_before, energy_bump_at, energy_bump_after, bump_at, bump_off); the coefficient of e is minus twice the second difference and nothing remains beyond 2 * e^2. That coefficient is zero exactly when p + q = 2c (first_order_zero_iff); then no move lowers the two terms (amp_step_min) and every nonzero move raises them (amp_step_min_strict, using sq_nonneg and sq_pos); when p + q is not 2c the moves by +1 and by -1 give different values (amp_step_not_flat). Task, comparison class and cost measure of this one minimum: task: choose the middle entry given its two neighbours; comparison class: all integer moves of that entry; cost measure: the sum of the two squared differences that contain it. Moving a square root c by e moves its square by e * (2c) + e^2 (rho_step). The two first-order coefficients are linked cross-multiplied, over the integers with no division (these coefficients are for the sum itself, G = energy; the finite check reports slopes of 4 G): d * (2c) = 2 * (2c - p - q) iff d * c + (p + q - 2c) = 0 (density_coeff_cross), equivalently e * (2 * (2c - p - q)) = d * (e * (2c)) for every integer move e (density_coeff_all_moves); for c nonzero there is at most one such d (density_coeff_unique) and, given the equation, it is zero exactly when p + q = 2c (density_coeff_zero_iff); without c nonzero uniqueness fails, with c = p = q = 0, d = 0 and d = 1 (density_coeff_unique_needs_nonzero); and for p = 0, c = 2, q = 1 no integer d exists, since it would need d * 2 = 3 (density_coeff_not_integral), so the coefficient is a fraction in general and the integer statement is the cross-multiplied one. Three ways to write one term of the sum from the squares alone, compared with 4 * pair a b: (b^2 - a^2)^2 = pair a b * (a + b)^2, so dividing by the square of the mean of the two square roots gives 4 * pair a b with no remainder (mid_exact); (b^2 - a^2)^2 = 4 * pair a b * a^2 + (b - a)^3 * (b + 3a), so dividing by the left square leaves a remainder of third order in the difference (forward_split), positive on the table 1, 2 and negative on the table 2, 1 (forward_defect_positive, forward_defect_negative); 2 * (b^2 - a^2)^2 = 4 * pair a b * (a^2 + b^2) - 2 * (pair a b)^2, so dividing by the mean of the two squares leaves a remainder of fourth order (mean_split) that is never positive (mean_le). Six supporting lemmas write 2x, 3x, 4x as sums for the term-by-term comparison used in the proofs. Not established: the sum around a closed ring in Lean, any statement with the division carried out, the quotient -4 * (second difference) / a_j as a fraction in Lean (only its cross-multiplied form is stated), the particle form of the source's variety (its eqs. 6 to 9), its error term, which way of writing the term the source intends, any limit, and any equation of motion (OWE-116). Finite computation with exact fractions in code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs over the 1080 rings of 3 to 6 points with entries 1, 2, 3: the ring form of the step holds in 29970 of 29970 cases; the mid form equals four times the sum on every ring; the forward remainder is positive on 925 rings, negative on 143 and zero on the 12 constant rings; the mean remainder is positive on none; the rings with zero second difference at every site are the 12 constant rings; the exact first-order change per unit of rho_j equals -4 * (second difference) / a_j at 5994 of 5994 sites for the mid form and at 666 of 5994 sites for each of the other two; on the three rings (M, M+1, M, M-1) with M = 10, 100, 1000 the relative difference for the forward form is 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000. Mutations in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs: 15 mutants fail to compile; 14 of them are refuted in the mutant file by concrete integers (8 of the 9 older mutants and all 6 mutants M10 to M15 of the density-coefficient theorems). The finite check in code/rust/checks/checks_g07 also checks, as exact integers at all 5994 sites, that the coefficient of 4 G in a_j is -8 times the second difference, that of rho_j is 2 a_j, and slope * a_j = -4 * (second difference) for the first form, with 0 failures; the slope (of 4 G per unit of rho_j) is not an integer at 1332 sites.",
+      "statement": "In lean4/WitnessedDifference/DiscreteFisher.lean (new statements for the fourth slice of the study 'Three action principles, one witness?' of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: L. Smolin, arXiv:1506.02938 v1, eq. (31) and eq. (52), Supplied as read from a text extraction and recorded in dag/derivations/06_wdp/notes/wdp_discrete_fisher.md; the statements are formal identities on finite integer tables; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a derivative, a limit or an equation of motion). Declared presentation: a table a of integers stands for the square roots of a positive table rho, rho_k = a_k * a_k; pair x y is the square of y - x; energy a n is the sum of pair (a k) (a (k+1)) for k < n; bump a j e moves entry j by e. Four times energy is one finite form of the integrand of the source's eq. (31). Moving the middle of three entries p, c, q by e changes the two terms that contain it by exactly e * (2 * (2c - p - q)) + 2 * e^2 (amp_step), and on a chain the whole sum changes by the same amount when an interior entry is moved (energy_bump, from energy_bump_before, energy_bump_at, energy_bump_after, bump_at, bump_off); the coefficient of e is minus twice the second difference and nothing remains beyond 2 * e^2. That coefficient is zero exactly when p + q = 2c (first_order_zero_iff); then no move lowers the two terms (amp_step_min) and every nonzero move raises them (amp_step_min_strict, using sq_nonneg and sq_pos); when p + q is not 2c the moves by +1 and by -1 give different values (amp_step_not_flat). Task, comparison class and cost measure of this one minimum: task: choose the middle entry given its two neighbours; comparison class: all integer moves of that entry; cost measure: the sum of the two squared differences that contain it. Moving a square root c by e moves its square by e * (2c) + e^2 (rho_step). The two first-order coefficients are linked cross-multiplied, over the integers with no division (these coefficients are for the sum itself, G = energy; the finite check reports slopes of 4 G): d * (2c) = 2 * (2c - p - q) iff d * c + (p + q - 2c) = 0 (density_coeff_cross), equivalently e * (2 * (2c - p - q)) = d * (e * (2c)) for every integer move e (density_coeff_all_moves); for c nonzero there is at most one such d (density_coeff_unique) and, given the equation, it is zero exactly when p + q = 2c (density_coeff_zero_iff); without c nonzero uniqueness fails, with c = p = q = 0, d = 0 and d = 1 (density_coeff_unique_needs_nonzero); and for p = 0, c = 2, q = 1 no integer d exists, since it would need d * 2 = 3 (density_coeff_not_integral), so the coefficient is a fraction in general and the integer statement is the cross-multiplied one. Three ways to write one term of the sum from the squares alone, compared with 4 * pair a b: (b^2 - a^2)^2 = pair a b * (a + b)^2, so dividing by the square of the mean of the two square roots gives 4 * pair a b with no remainder (mid_exact); (b^2 - a^2)^2 = 4 * pair a b * a^2 + (b - a)^3 * (b + 3a), so dividing by the left square leaves a remainder of third order in the difference (forward_split), positive on the table 1, 2 and negative on the table 2, 1 (forward_defect_positive, forward_defect_negative); 2 * (b^2 - a^2)^2 = 4 * pair a b * (a^2 + b^2) - 2 * (pair a b)^2, so dividing by the mean of the two squares leaves a remainder of fourth order (mean_split) that is never positive (mean_le). Six supporting lemmas write 2x, 3x, 4x as sums for the term-by-term comparison used in the proofs. Not established: the sum around a closed ring in Lean, any statement with the division carried out, the quotient -4 * (second difference) / a_j as a fraction in Lean (only its cross-multiplied form is stated), the particle form of the source's variety (its eqs. 6 to 9), its error term, which way of writing the term the source intends, any limit, and any equation of motion (OWE-116). Finite computation with exact fractions in code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs over the 1080 rings of 3 to 6 points with entries 1, 2, 3: the ring form of the step holds in 29970 of 29970 cases; the mid form equals four times the sum on every ring; the forward remainder is positive on 925 rings, negative on 143 and zero on the 12 constant rings; the mean remainder is positive on none; the rings with zero second difference at every site are the 12 constant rings; the exact first-order change per unit of rho_j equals -4 * (second difference) / a_j at 5994 of 5994 sites for the mid form and at 666 of 5994 sites for each of the other two; on the three rings (M, M+1, M, M-1) with M = 10, 100, 1000 the relative difference for the forward form is 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000. Mutations in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs: 15 mutants fail to compile; 14 of them are refuted in the mutant file by concrete integers (8 of the 9 older mutants and all 6 mutants M10 to M15 of the density-coefficient theorems). The finite check in code/rust/checks/checks_g07 also checks, as exact integers at all 5994 sites, that the coefficient of 4 G in a_j is -8 times the second difference, that of rho_j is 2 a_j, and slope * a_j = -4 * (second difference) for the first form, with 0 failures; the slope (of 4 G per unit of rho_j) is not an integer at 1332 sites.",
       "research_map_refs": [
         "N30",
         "N31"
@@ -36832,8 +36832,8 @@
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_discrete_fisher.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
           "dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md"
         ],
         "rust_modules": [
@@ -36848,7 +36848,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "title": "The External Witness as a Side Branch: Given an Asserted Licence, SelD, Irreflexivity and the No-Both-Orientations Law Need Three Places; Two-Point Carriers Are Excluded from That Licensed Class While d2 Stays Initial in Its Own; Inside the Licensed Class the Triad Is Initial Once the Licensor Is Pointed",
-      "statement": "In lean4/WitnessedDifference/ExternalWitness.lean (new statements; source of the admission: Omnisyndetics, Volume I v2.1, T. G. Anderson, 2 March 2026, sections 0.3 and 1.9, read from a text extraction and recorded in docs/wdp_external_witness.md; only import DER-102 PointedInitiality; formal distinctions only, none an operational specification or a performed witnessing). Off the spine: a side branch recording a road tried and shown unnecessary for the floor. The licensor of this node is the source's external witness component of a licence; it is neither the source's closure witness (Inv, not formalised) nor the Codex's use of witness for what might precede the ability to distinguish, about which nothing is stated. A licensed relation Lic X has a symmetric distinction D and a licence L c x y (c licenses x to y) with licence implies distinction, no licensor licensing both orientations (L-par), and SelD: L c x y implies D c x and D c y; irreflexivity C1 is kept apart. Licence existence is separate from SelD: the symmetric two-point relation S2 of DER-102 with the empty licence is an irreflexive licensed relation on Bool, so SelD holds on two places when no licence is asserted (selD_without_licence). The three-place result with every assumption named, over bare relations: from an asserted licence, SelD, C1 and L-par, the licensor and both ends are pairwise distinct (three_distinct_of; licence_three_distinct for Lic); licence-implies-distinction with C1 can replace L-par at the ends (ends_ne_of_ld; licence_ends_ne uses L-par alone); symmetry is not used. Each assumption is needed, by fixtures on Bool: no licence (selD_without_licence), no SelD (needs_selD), no C1 (selD_needs_irrefl), neither L-par nor licence-implies-distinction (needs_par_or_ld). Exclusion, not loss of initiality: an irreflexive licensed relation with an asserted licence has no injection of its carrier into Bool (two_points_excluded, from no_licence_of_inj_bool, no_three_in_bool, no_licence_on_bool, unc_empty_on_bool); d2 remains initial in the class of DER-102, a different class (exclusion_not_loss). The directed comparison: the edge D2 is irreflexive and one way on two places while no irreflexive licensed relation on Bool has a directed site (orientation_without_third; compare DER-333 third_not_forced); D2 is not itself a licensed relation, being neither symmetric nor licensed. Inside the licensed classes only: pointed at the two ends of a licence, no irreflexive object is initial among irreflexive ones (no_initial_two_pointed: two maps into the doubling P.X x Prop differ at the licensor; no choice; with hom2_ext, double_irrefl), though the triad is weakly initial (triad2_weakly_initial); pointed at the licensor too, the triad (three places, distinction off the diagonal, c licensing a to b only; triad_irrefl) has exactly one map into every irreflexive object (triad_initial, hom3_ext), each of its distinction edges is forced by its one licence (triad_D_forced), and every irreflexive initial object has a carrier in bijection with three places (initial_carrier_tri, initial3_unique_endo). The triad's directed site is the one-way edge a to b (triad_unc_iff), equal to D2 on the ends (triad_site_iso_d2), and not initial as a DER-102 pointed relation (triad_site_not_initial). Pinned source definitions: Unc uses NoRev of Vol I section 1.9; under L-par the Glossary's NoRev gives the same directed site (unc_glossary_iff); the two versions of Nons (Vol I: opposition; Glossary: opposition or no licence) differ on a pair with no licence (nons_definitions_differ) and Nons is used nowhere else. SelD and cotransitivity, the three-place law priced in DER-90, are independent (cotrans_without_licence, licence_without_cotrans). Carried: SelD is an admission (OWE-117); given an asserted licence, SelD, C1 and L-par it costs one more place than the two-point floor, and one more pointing where a unique map out is wanted. Statement mutations: the 19 mutants of code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs each fail to compile. Not claimed: any minimum across a common class of objects, any statement of the source's closure layer, that a later step forces or excludes an external witness, or anything about witness before distinction.",
+      "statement": "In lean4/WitnessedDifference/ExternalWitness.lean (new statements; source of the admission: Omnisyndetics, Volume I v2.1, T. G. Anderson, 2 March 2026, sections 0.3 and 1.9, read from a text extraction and recorded in dag/derivations/06_wdp/notes/wdp_external_witness.md; only import DER-102 PointedInitiality; formal distinctions only, none an operational specification or a performed witnessing). Off the spine: a side branch recording a road tried and shown unnecessary for the floor. The licensor of this node is the source's external witness component of a licence; it is neither the source's closure witness (Inv, not formalised) nor the Codex's use of witness for what might precede the ability to distinguish, about which nothing is stated. A licensed relation Lic X has a symmetric distinction D and a licence L c x y (c licenses x to y) with licence implies distinction, no licensor licensing both orientations (L-par), and SelD: L c x y implies D c x and D c y; irreflexivity C1 is kept apart. Licence existence is separate from SelD: the symmetric two-point relation S2 of DER-102 with the empty licence is an irreflexive licensed relation on Bool, so SelD holds on two places when no licence is asserted (selD_without_licence). The three-place result with every assumption named, over bare relations: from an asserted licence, SelD, C1 and L-par, the licensor and both ends are pairwise distinct (three_distinct_of; licence_three_distinct for Lic); licence-implies-distinction with C1 can replace L-par at the ends (ends_ne_of_ld; licence_ends_ne uses L-par alone); symmetry is not used. Each assumption is needed, by fixtures on Bool: no licence (selD_without_licence), no SelD (needs_selD), no C1 (selD_needs_irrefl), neither L-par nor licence-implies-distinction (needs_par_or_ld). Exclusion, not loss of initiality: an irreflexive licensed relation with an asserted licence has no injection of its carrier into Bool (two_points_excluded, from no_licence_of_inj_bool, no_three_in_bool, no_licence_on_bool, unc_empty_on_bool); d2 remains initial in the class of DER-102, a different class (exclusion_not_loss). The directed comparison: the edge D2 is irreflexive and one way on two places while no irreflexive licensed relation on Bool has a directed site (orientation_without_third; compare DER-333 third_not_forced); D2 is not itself a licensed relation, being neither symmetric nor licensed. Inside the licensed classes only: pointed at the two ends of a licence, no irreflexive object is initial among irreflexive ones (no_initial_two_pointed: two maps into the doubling P.X x Prop differ at the licensor; no choice; with hom2_ext, double_irrefl), though the triad is weakly initial (triad2_weakly_initial); pointed at the licensor too, the triad (three places, distinction off the diagonal, c licensing a to b only; triad_irrefl) has exactly one map into every irreflexive object (triad_initial, hom3_ext), each of its distinction edges is forced by its one licence (triad_D_forced), and every irreflexive initial object has a carrier in bijection with three places (initial_carrier_tri, initial3_unique_endo). The triad's directed site is the one-way edge a to b (triad_unc_iff), equal to D2 on the ends (triad_site_iso_d2), and not initial as a DER-102 pointed relation (triad_site_not_initial). Pinned source definitions: Unc uses NoRev of Vol I section 1.9; under L-par the Glossary's NoRev gives the same directed site (unc_glossary_iff); the two versions of Nons (Vol I: opposition; Glossary: opposition or no licence) differ on a pair with no licence (nons_definitions_differ) and Nons is used nowhere else. SelD and cotransitivity, the three-place law priced in DER-90, are independent (cotrans_without_licence, licence_without_cotrans). Carried: SelD is an admission (OWE-117); given an asserted licence, SelD, C1 and L-par it costs one more place than the two-point floor, and one more pointing where a unique map out is wanted. Statement mutations: the 19 mutants of code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs each fail to compile. Not claimed: any minimum across a common class of objects, any statement of the source's closure layer, that a later step forces or excludes an external witness, or anything about witness before distinction.",
       "research_map_refs": [
         "N03",
         "N05"
@@ -36900,8 +36900,8 @@
           "code/rust/checks/checks_g09/tests/test_external_witness_mutations.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_external_witness.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_external_witness.md"
         ]
       }
     },
@@ -36916,7 +36916,7 @@
         "N30",
         "N31"
       ],
-      "statement": "OWED: DER-336 states, for integer tables, the exact change of the sum of squared differences of neighbouring entries when one interior entry of a chain is moved, and three identities comparing ways to write one term from the squares of the entries. Not established: (1) eqs. (31) and (52) of arXiv:1506.02938 v1 against the published text word for word; they were read from a text extraction; discharge: the exact quotations recorded in docs/wdp_discrete_fisher.md; (2) the step identity for a closed ring as a core Lean statement; the finite check finds no failure on 1080 rings of 3 to 6 points, but no Lean statement exists; (3) a core Lean statement of the first-order change per unit of rho_j as -4 times the second difference of a over a_j, which needs rational numbers or a cross-multiplied form with a declared positivity hypothesis; (4) the particle form of the source's variety (its eqs. 6 to 9) and its relation to the integrand of eq. (31), including the term of order N^(-2/d); (5) which of the three ways of writing a term, if any, the source intends, and a price for the remainders of the forward and mean forms beyond the finite counts; (6) any statement about a limit of many points, a continuum density, an equation of motion, or whether the remainders factor through the relative holonomy of DER-195. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge this node.",
+      "statement": "OWED: DER-336 states, for integer tables, the exact change of the sum of squared differences of neighbouring entries when one interior entry of a chain is moved, and three identities comparing ways to write one term from the squares of the entries. Not established: (1) eqs. (31) and (52) of arXiv:1506.02938 v1 against the published text word for word; they were read from a text extraction; discharge: the exact quotations recorded in dag/derivations/06_wdp/notes/wdp_discrete_fisher.md; (2) the step identity for a closed ring as a core Lean statement; the finite check finds no failure on 1080 rings of 3 to 6 points, but no Lean statement exists; (3) a core Lean statement of the first-order change per unit of rho_j as -4 times the second difference of a over a_j, which needs rational numbers or a cross-multiplied form with a declared positivity hypothesis; (4) the particle form of the source's variety (its eqs. 6 to 9) and its relation to the integrand of eq. (31), including the term of order N^(-2/d); (5) which of the three ways of writing a term, if any, the source intends, and a price for the remainders of the forward and mean forms beyond the finite counts; (6) any statement about a limit of many points, a continuum density, an equation of motion, or whether the remainders factor through the relative holonomy of DER-195. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge this node.",
       "unpriced_inputs_or_admissions": [
         "discrete_fisher_form_open_items"
       ],
@@ -36930,7 +36930,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_discrete_fisher.md",
+          "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
           "dag/derivations/09_information/owe_116_discrete_fisher_open_items.md"
         ]
       }
@@ -36960,7 +36960,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_external_witness.md"
+          "dag/derivations/06_wdp/notes/wdp_external_witness.md"
         ]
       }
     },
@@ -37067,7 +37067,7 @@
           "steps_eq_duration"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/08_succession/der_500_naturals_from_succession.md"
         ],
         "rust_modules": [
@@ -37127,7 +37127,7 @@
           "fixture_code_prefix_free"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/09_information/der_501_kraft_inequality.md"
         ],
         "rust_modules": [
@@ -37201,7 +37201,7 @@
           "fixture_zero_count"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/09_information/der_502_integer_source_coding_bound.md"
         ],
         "rust_modules": [
@@ -37236,7 +37236,7 @@
         "receipt_json": null,
         "lean_theorems": [],
         "doc_refs": [
-          "docs/codex_spine.md"
+          "dag/derivations/08_spine/codex_spine.md"
         ],
         "rust_checks": []
       }
@@ -37262,7 +37262,7 @@
         "receipt_json": null,
         "lean_theorems": [],
         "doc_refs": [
-          "docs/codex_spine.md"
+          "dag/derivations/08_spine/codex_spine.md"
         ],
         "rust_checks": []
       }
@@ -37394,7 +37394,7 @@
           "parity2_not_same_isThree4"
         ],
         "doc_refs": [
-          "docs/codex_spine.md"
+          "dag/derivations/08_spine/codex_spine.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/sameness.rs"
@@ -37474,7 +37474,7 @@
           "code/rust/src/spine/supply.rs"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md"
         ],
         "rust_checks": [
@@ -37545,7 +37545,7 @@
           "code/rust/src/spine/supply.rs"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md"
         ],
         "rust_checks": [
@@ -37595,7 +37595,7 @@
           "code/rust/src/spine/supply.rs"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/06_wdp/der_402_pointing_extraction_unique_choice.md"
         ],
         "rust_checks": [
@@ -37645,7 +37645,7 @@
           "code/rust/src/spine/supply.rs"
         ],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md"
         ],
         "rust_checks": [
@@ -37678,7 +37678,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
           "dag/derivations/01_pregenesis/owe_200/README.md"
         ]
@@ -37707,7 +37707,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/codex_spine.md"
+          "dag/derivations/08_spine/codex_spine.md"
         ]
       }
     },
@@ -37734,7 +37734,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/codex_spine.md",
+          "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md"
         ]
       }
@@ -37847,7 +37847,7 @@
         "N17",
         "N18"
       ],
-      "statement": "OWED: for finite presentations (DiffObs with PresIso, DER-700), the map from identifications of two presentations to their isomorphisms is an equivalence, every isomorphism kept, not only their existence. DER-701 states the truncated form in Lean and shows that with Lean's equality the untruncated form holds only at presentations whose sole automorphism is refl (xorObs_aut_not_from_host_eq): a limit of the host, since a Lean equality has at most one proof. Planned track (docs/cubical_agda_track.md): restate DiffObs, Bij and PresIso in Cubical Agda, where univalence is a theorem of the host, and state the structure identity principle for presentations there; separately, ask whether the Codex's own notion of identification (rung 7) yields it without a univalent host. Nothing is installed or built for this track yet. Admission: the univalent host, named here and not used by any derived node. Discharge: a checked Cubical Agda statement of the equivalence for finite presentations, with xorObs as the worked case, or a Codex-native derivation.",
+      "statement": "OWED: for finite presentations (DiffObs with PresIso, DER-700), the map from identifications of two presentations to their isomorphisms is an equivalence, every isomorphism kept, not only their existence. DER-701 states the truncated form in Lean and shows that with Lean's equality the untruncated form holds only at presentations whose sole automorphism is refl (xorObs_aut_not_from_host_eq): a limit of the host, since a Lean equality has at most one proof. Planned track (dag/derivations/08_finite_to_continuum/cubical_agda_track.md): restate DiffObs, Bij and PresIso in Cubical Agda, where univalence is a theorem of the host, and state the structure identity principle for presentations there; separately, ask whether the Codex's own notion of identification (rung 7) yields it without a univalent host. Nothing is installed or built for this track yet. Admission: the univalent host, named here and not used by any derived node. Discharge: a checked Cubical Agda statement of the equivalence for finite presentations, with xorObs as the worked case, or a Codex-native derivation.",
       "unpriced_inputs_or_admissions": [
         "univalent_identity_host_admission"
       ],
@@ -37861,7 +37861,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/cubical_agda_track.md"
+          "dag/derivations/08_finite_to_continuum/cubical_agda_track.md"
         ]
       }
     },
@@ -38168,7 +38168,7 @@
         "doc_refs": [
           "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
           "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
-          "docs/priced_observation_statement_digests.json",
+          "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json",
           "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json"
         ],
         "rust_correspondence": "External OBL-04 closure evidence for the declared finite scope. Execution record archived in PR #97 (https://github.com/dbccpage/omega_codex/pull/97): dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json. Pinned Anomalon mutation report: https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_contracts/evidence/obl04_correspondence.md#mutations-each-inside-f-each-failed-by-name-and-passed-when-reverted"
@@ -38310,7 +38310,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
           "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md"
         ],
@@ -38365,8 +38365,8 @@
           "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_path_sum.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_path_sum.md",
           "dag/derivations/08_succession/der_344_path_sum_composition.md",
           "dag/derivations/09_information/lggr_proposal_recovery/README.md",
           "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
@@ -38403,7 +38403,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_path_sum.md",
+          "dag/derivations/06_wdp/notes/wdp_path_sum.md",
           "dag/derivations/08_succession/der_344_path_sum_composition.md"
         ]
       }
@@ -38456,7 +38456,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
           "dag/derivations/08_succession/der_347_quadratic_middle_sum.md"
         ],
@@ -38499,7 +38499,7 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/wdp_path_sum_extensions.md"
+          "dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md"
         ]
       }
     },
@@ -38532,8 +38532,8 @@
           "code/rust/tests/spine/distinction.rs"
         ],
         "doc_refs": [
-          "docs/incidence_budgets.md",
-          "docs/incidence_identity.md"
+          "dag/derivations/08_spine/incidence_budgets.md",
+          "dag/derivations/09_information/incidence_identity.md"
         ]
       }
     },
@@ -38680,8 +38680,8 @@
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
-          "docs/wdp_relabel_noether.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/06_wdp/notes/wdp_relabel_noether.md",
           "dag/derivations/08_succession/der_348_relabel_noether.md"
         ],
         "rust_modules": [
@@ -38714,7 +38714,7 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "docs/wdp_action_continuum_owed.md"
+          "dag/derivations/06_wdp/notes/wdp_action_continuum_owed.md"
         ]
       }
     },
@@ -38970,7 +38970,7 @@
           "code/rust/src/spine/information/accountability.rs"
         ],
         "doc_refs": [
-          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/der_349_accountability_instances.md",
           "dag/derivations/integration/accountability_fixtures.json"
         ]
@@ -42142,7 +42142,7 @@
         "rust_modules": [],
         "doc_refs": [
           "dag/derivations/09_information/der_9140_incidence_identity.md",
-          "docs/incidence_identity.md"
+          "dag/derivations/09_information/incidence_identity.md"
         ]
       }
     },
@@ -51379,7 +51379,7 @@
       "from": "DER-250",
       "to": "DER-86",
       "kind": "motivates_bridge",
-      "note": "docs/occurrence_ladder.md cites PrimitivePassage:retention_persists and refineOk as legacy sources of invariant_run/log_mem_persists and guarded_run_retains_observable; both now resolve to declarations in this module. Not imported by OccurrenceLadder."
+      "note": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md cites PrimitivePassage:retention_persists and refineOk as legacy sources of invariant_run/log_mem_persists and guarded_run_retains_observable; both now resolve to declarations in this module. Not imported by OccurrenceLadder."
     },
     {
       "from": "OWE-01",
@@ -54823,7 +54823,7 @@
   "buckets": {
     "DERIVED": {
       "count": 526,
-      "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts in docs/."
+      "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
       "count": 83,

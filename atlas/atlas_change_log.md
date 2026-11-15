@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Derivation evidence relocation
+
+The evidence links now use the derivation tree. The claim ledger also includes the twelve finite repair and return nodes already present in the DAG. [Relocation record](../dag/evidence_relocation.md).
+
 ## The inscription and the supplied floor
 
 Registered the propositional two-ended occurrence, its relation to the supplied partner, and the conditional interpretation of the literal token [DER-9143](atlas_claim_ledger.md#der-9143). The semantic admission remains open [OWE-05](atlas_claim_ledger.md#owe-05). [Independent reviews and synthesis](../dag/derivations/01_pregenesis/owe_05/review.md).

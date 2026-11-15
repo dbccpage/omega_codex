@@ -26,13 +26,13 @@ Some things you computed stop changing once the ring is fine enough. In the arro
 | Over the integers there is no primitive 2^n-th root for n at least 2 | PROVED | `no_integer_dyadic_root`, same file |
 | The inverse-of-three thread is the thread of no integer; every finite prefix agrees with a natural number | PROVED | `third_thread_not_integer`, `third_prefix_is_natural`, `DyadicDualThreads.lean` |
 | Maps commuting with both coboundaries fix the top zero | PROVED | `symmetry_fixes_zero2`, `CochainSymmetry.lean` |
-| Interval and trapezoid algebra (for example the trapezoid error on x squared is exactly 1/(6N^2)); the Python checks themselves are not shown correct in Lean | PROVED (anchor); the computations are checks | `EnclosureAlgebra.lean`, `docs/ftc_finite_to_continuum.md` |
+| Interval and trapezoid algebra (for example the trapezoid error on x squared is exactly 1/(6N^2)); the Python checks themselves are not shown correct in Lean | PROVED (anchor); the computations are checks | `EnclosureAlgebra.lean`, `dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md` |
 | Selecting the integers inside the thread group, and giving them the discrete topology | OWED (two admissions) | OWE-47 |
 | The circle and its integral of characters | OWED | OWE-48 |
 | One ring with primitive 2^n-th roots for every n | OWED | OWE-49 |
 | A true bound on the error of a named observable | OWED | OWE-50 |
 
-The six modules carry 103 theorems and are core Lean only, with axioms `propext` and `Quot.sound` (`docs/ftc_finite_to_continuum.md`).
+The six modules carry 103 theorems and are core Lean only, with axioms `propext` and `Quot.sound` (`dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md`).
 
 The source programme also contained code that was not carried: for example the experimental float host and two files that import a missing model. The report says 16 source files (8 sources and their custody notes) were deleted on 2026-11-11 with the owner's approval, each carried by a node or listed as not carried, and six files were kept (including `circle_haar.lean`, the only Haar statement, which uses Mathlib). The reports do not mention the commit id; they name main `100541f` as the last commit that has the deleted files.
 
@@ -56,7 +56,7 @@ Redo the arrow game on a ring with 6 ticks (not a power of 2) and with frequency
 - **Admission:** an assumption taken on purpose, with its price written down.
 
 ## Where this lives
-- [Derivation note](../../../docs/ftc_finite_to_continuum.md)
+- [Derivation note](../../../dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md)
 - [Wave report](../../../dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md)
 - [Owed items](../../../dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md)
 - [Finite cyclic duality](../../../lean4/FiniteToContinuum/FiniteCyclicDuality.lean)

@@ -1169,17 +1169,61 @@ impl<'a> JsonParser<'a> {
     }
 }
 
-fn verify_file_digest(root: &Path, rel_path: &str, expected_hex: &str) -> Outcome<Vec<u8>> {
-    let full = root.join(rel_path);
-    let bytes =
-        fs::read(&full).map_err(|e| inv_err(format!("Failed reading {}: {e}", full.display())))?;
-    let actual = dual_sha256_hex(&bytes)?;
+const M1_SNAPSHOT: &str = "87d5cd2a9510235793ad9b21ff037ab2d763bd36";
+const M1_RECEIPT_PATH: &str =
+    "dag/derivations/architecture_review/2026-11-13/evidence/m1_starting_point_receipt.json";
+const M1_RELOCATED_NOTES: [(&str, &str); 3] = [
+    ("docs/incidence_identity.md", "dag/derivations/09_information/incidence_identity.md"),
+    ("docs/rational_lorentz_boost.md", "dag/derivations/09_information/rational_lorentz_boost.md"),
+    (
+        "docs/u0_to_clock_starting_point.md",
+        "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md",
+    ),
+];
+
+fn verify_digest_bytes(rel_path: &str, bytes: &[u8], expected_hex: &str) -> Outcome<()> {
+    let actual = dual_sha256_hex(bytes)?;
     if actual != expected_hex {
         return Err(cert_err(format!(
             "SHA-256 mismatch for {rel_path}: expected {expected_hex}, got {actual}"
         )));
     }
+    Ok(())
+}
+
+fn verify_file_digest(root: &Path, rel_path: &str, expected_hex: &str) -> Outcome<Vec<u8>> {
+    let current_path = M1_RELOCATED_NOTES
+        .iter()
+        .find_map(|&(recorded, current)| (recorded == rel_path).then_some(current))
+        .unwrap_or(rel_path);
+    let full = root.join(current_path);
+    let bytes =
+        fs::read(&full).map_err(|e| inv_err(format!("Failed reading {}: {e}", full.display())))?;
+    verify_digest_bytes(rel_path, &bytes, expected_hex)?;
     Ok(bytes)
+}
+
+fn m1_snapshot_blob(root: &Path, rel_path: &str) -> Outcome<Vec<u8>> {
+    let object = format!("{M1_SNAPSHOT}:{rel_path}");
+    let output = Command::new("git")
+        .current_dir(root)
+        .args(["cat-file", "blob", &object])
+        .output()
+        .map_err(|e| inv_err(format!("Failed reading M1 Git object {object}: {e}")))?;
+    if !output.status.success() {
+        return Err(cert_err(format!("Missing M1 Git object {object}")));
+    }
+    Ok(output.stdout)
+}
+
+fn m1_receipt_text(root: &Path) -> Outcome<String> {
+    let bytes = fs::read(root.join(M1_RECEIPT_PATH))
+        .map_err(|e| inv_err(format!("Failed reading {M1_RECEIPT_PATH}: {e}")))?;
+    let recorded = m1_snapshot_blob(root, "docs/evidence/m1_starting_point_receipt.json")?;
+    if bytes != recorded {
+        return Err(cert_err("The relocated M1 receipt differs from the recorded Git blob"));
+    }
+    String::from_utf8(bytes).map_err(|e| cert_err(format!("Invalid M1 receipt text: {e}")))
 }
 
 fn verify_allowed_axioms(lean_receipt: &Value) -> Outcome<()> {
@@ -1775,7 +1819,7 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
 }
 
 #[test]
-fn group_d_dag_and_atlas_alignment_for_five_target_nodes() {
+fn group_d_dag_and_atlas_alignment_for_target_nodes() {
     let root = repo_root();
     let dag_text = fs::read_to_string(root.join("dag/derivation_dag.json")).unwrap();
     JsonParser::parse_all(&dag_text)
@@ -1793,7 +1837,9 @@ fn group_d_dag_and_atlas_alignment_for_five_target_nodes() {
         let id = n.get("id").and_then(Json::as_str).unwrap();
         assert!(by_id.insert(id, n).is_none(), "duplicate node id {id}");
         if let Some(lf) = n.get("artifacts").and_then(|a| a.get("lean_file")).and_then(Json::as_str) {
-            assert_ne!(lf, "lean4/IncidenceIdentity.lean");
+            if lf == "lean4/IncidenceIdentity.lean" {
+                assert_eq!(id, "DER-9140", "unexpected owner for IncidenceIdentity");
+            }
             assert_ne!(lf, "lean4/WitnessedDifference/RationalLorentzBoost.lean");
         }
     }
@@ -1811,6 +1857,24 @@ fn group_d_dag_and_atlas_alignment_for_five_target_nodes() {
         assert_eq!(thms.len(), expected_theorems);
     };
     check_derived("DER-384", "lean4/WitnessedDifference/ClockComparison.lean", 18);
+    check_derived("DER-9140", "lean4/IncidenceIdentity.lean", 17);
+    let incidence = by_id["DER-9140"].get("artifacts").unwrap();
+    assert_eq!(
+        incidence.get("receipt_json").and_then(Json::as_str),
+        Some("dag/derivations/integration/lean_receipts/incidence_identity_verification.json")
+    );
+    assert!(incidence
+        .get("rust_checks")
+        .unwrap()
+        .as_string_list()
+        .unwrap()
+        .contains(&"code/rust/tests/spine/distinction.rs"));
+    assert!(incidence
+        .get("doc_refs")
+        .unwrap()
+        .as_string_list()
+        .unwrap()
+        .contains(&"dag/derivations/09_information/der_9140_incidence_identity.md"));
     check_derived("DER-53", "lean4/WitnessedDifference/DiscreteGaussBonnet.lean", 15);
     check_derived(
         "TFQ-0682",
@@ -1862,6 +1926,7 @@ fn group_d_dag_and_atlas_alignment_for_five_target_nodes() {
     let atlas = fs::read_to_string(root.join("atlas/atlas.md")).unwrap();
     for (id, anchor) in [
         ("DER-384", "<a id=\"der-384\"></a>"),
+        ("DER-9140", "<a id=\"der-9140\"></a>"),
         ("DER-53", "<a id=\"der-53\"></a>"),
         ("TFQ-0682", "<a id=\"tfq-0682\"></a>"),
         ("IMG-02", "<a id=\"img-02\"></a>"),
@@ -2081,7 +2146,7 @@ fn is_safe_repo_rel_path(rel: &str) -> bool {
 }
 
 /// Full ungated & gated structural, axiom (`D3a`), environment/check (`D3b`), and SHA-256
-/// custody validator for `docs/evidence/m1_starting_point_receipt.json`.
+/// Validate the historical M1 receipt against its recorded source snapshot.
 fn validate_m1_evidence_receipt(receipt: &Value, repo: &Path) -> Outcome<()> {
     let Value::Map(rm) = receipt else {
         return Err(inv_err("M1 receipt root must be a JSON object"));
@@ -2335,10 +2400,20 @@ fn validate_m1_evidence_receipt(receipt: &Value, repo: &Path) -> Outcome<()> {
         {
             return Err(cert_err(format!("Malformed SHA-256 hex digest for '{rel}'")));
         }
-        let bytes = verify_file_digest(repo, rel, expected_sha)?;
+        // The record binds source at publication, including the then-current audit
+        // program and Lake configuration. Read those exact Git blobs.
+        let bytes = m1_snapshot_blob(repo, rel)?;
+        verify_digest_bytes(rel, &bytes, expected_sha)?;
         if bytes.is_empty() {
             return Err(cert_err(format!("Bound file '{rel}' must be non-empty")));
         }
+    }
+    for (recorded, _) in M1_RELOCATED_NOTES {
+        let expected = bound_map
+            .get(recorded)
+            .and_then(Value::as_str)
+            .ok_or_else(|| cert_err(format!("Missing digest for relocated M1 note {recorded}")))?;
+        verify_file_digest(repo, recorded, expected)?;
     }
     Ok(())
 }
@@ -2365,12 +2440,12 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
     );
 
     let root = repo_root();
-    let doc_rel = "docs/u0_to_clock_starting_point.md";
-    let receipt_rel = "docs/evidence/m1_starting_point_receipt.json";
+    let doc_rel = "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md";
+    let receipt_rel = M1_RECEIPT_PATH;
     let self_rel = "code/rust/tests/m1_starting_point_audit.rs";
 
     let doc_text = fs::read_to_string(root.join(doc_rel)).unwrap();
-    let receipt_text = fs::read_to_string(root.join(receipt_rel)).unwrap();
+    let receipt_text = m1_receipt_text(&root).unwrap();
     let self_text = fs::read_to_string(root.join(self_rel)).unwrap();
     assert!(!doc_text.contains('\r'), "{doc_rel} must use LF line endings");
     assert!(
@@ -2511,7 +2586,7 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         );
     }
 
-    // Parse and fully validate `docs/evidence/m1_starting_point_receipt.json` (`D3a` + `D3b` + custody).
+    // Parse and validate the preserved M1 receipt (D3a, D3b and snapshot custody).
     let receipt_val = JsonParser::parse_all(&receipt_text).unwrap();
     validate_m1_evidence_receipt(&receipt_val, &root).unwrap();
 
@@ -2715,19 +2790,23 @@ fn group_d_m1_doc_and_evidence_receipt_custody_and_claim_hygiene() {
         }
     }
 
-    // 1-byte mutation negative control on the M1 note and this test file.
+    // One-byte mutation controls for the note and audit source bound by the receipt.
     let Value::Map(rm) = &receipt_val else {
         panic!("expected receipt object");
     };
     let Value::Map(bound_map) = rm.get("bound_sha256").unwrap() else {
         panic!("expected bound_sha256 object");
     };
-    for target in [doc_rel, self_rel] {
+    for target in ["docs/u0_to_clock_starting_point.md", self_rel] {
         let expected = bound_map[target].as_str().unwrap();
-        let mut bytes = fs::read(root.join(target)).unwrap();
+        let mut bytes = m1_snapshot_blob(&root, target).unwrap();
+        verify_digest_bytes(target, &bytes, expected).unwrap();
         let mid = bytes.len() / 2;
         bytes[mid] ^= 0x01;
-        assert_ne!(dual_sha256_hex(&bytes).unwrap(), expected);
+        assert_eq!(
+            verify_digest_bytes(target, &bytes, expected).unwrap_err().code,
+            RefusalCode::CertificateMismatch
+        );
     }
 }
 
@@ -2750,8 +2829,7 @@ fn group_d_live_lean_axiom_and_type_audit_matches_receipt() {
     }
 
     // 2. Load and validate M1 evidence receipt (`D3a` + `D3b` + custody) before running live Lean.
-    let receipt_text =
-        fs::read_to_string(root.join("docs/evidence/m1_starting_point_receipt.json")).unwrap();
+    let receipt_text = m1_receipt_text(&root).unwrap();
     let receipt_val = JsonParser::parse_all(&receipt_text).unwrap();
     validate_m1_evidence_receipt(&receipt_val, &root).unwrap();
     let Value::Map(rm) = &receipt_val else {

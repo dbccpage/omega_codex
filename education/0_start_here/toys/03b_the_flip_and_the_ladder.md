@@ -80,7 +80,7 @@ Take a card with two dots and two arrows, left to right and right to left. Flip 
 
 ## Where this lives
 
-- [Occurrence ladder document](../../../docs/occurrence_ladder.md)
+- [Occurrence ladder document](../../../dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md)
 - [Occurrence ladder Lean module](../../../lean4/OccurrenceLadder.lean)
 - [Pointed initiality](../../../lean4/WitnessedDifference/PointedInitiality.lean)
 - [Derivation graph, DER-86 and DER-102](../../../dag/derivation_dag.json)

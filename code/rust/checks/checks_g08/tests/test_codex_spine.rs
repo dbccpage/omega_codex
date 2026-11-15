@@ -64,7 +64,7 @@ fn test_page_is_current() {
     let page = std::fs::read_to_string(repo_path(gen::PAGE)).unwrap().replace("\r\n", "\n");
     assert!(
         page == gen::render(&spine, &dag).unwrap(),
-        "docs/codex_spine.md is out of date; run generate_codex_spine"
+        "dag/derivations/08_spine/codex_spine.md is out of date; run generate_codex_spine"
     );
 }
 

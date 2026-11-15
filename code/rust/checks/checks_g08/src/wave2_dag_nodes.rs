@@ -130,7 +130,7 @@ pub fn build() -> Result<(Vec<J>, Vec<J>), String> {
                 "receipt_json" => J::Null,
                 "lean_theorems" => Vec::<String>::new(),
                 "rust_checks" => vec!["code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs", "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs"],
-                "doc_refs" => vec!["docs/research_map.md".to_string(), format!("dag/derivations/06_wdp/{paper_name}")],
+                "doc_refs" => vec!["dag/derivations/01_pregenesis/foundation_notes/research_map.md".to_string(), format!("dag/derivations/06_wdp/{paper_name}")],
             },
         });
     }

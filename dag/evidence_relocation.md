@@ -1,5 +1,27 @@
 # Evidence relocation map
 
+## Root documentation directory retired
+
+The remaining 256 files from the root documentation directory have moved into the derivation tree. The active DAG and claim ledger link to the new locations. The original directory and historical path strings remain identifiable in Git history and in the receipt relocation map.
+
+- [Foundation notes and research map](derivations/01_pregenesis/foundation_notes/research_map.md)
+- [Codex spine and reading sequence](derivations/08_spine/codex_spine.md)
+- [Witnessed Difference notes](derivations/06_wdp/notes/)
+- [Finite-to-continuum study](derivations/08_finite_to_continuum/ftc_finite_to_continuum.md)
+- [Cross-incidence identity](derivations/09_information/incidence_identity.md)
+- [Historical architecture and review evidence](derivations/architecture_review/)
+- [Shared verification registry and receipts](derivations/integration/verification/)
+
+The inventory and planning notes below describe the earlier consolidation. The shared verifier still reads the gated receipts as a unit from their new directory. Historical receipts keep their original byte bindings and recorded paths.
+
+The M1 audit validates all 58 historical digests against the Git blobs at
+`87d5cd2a9510235793ad9b21ff037ab2d763bd36`. It also compares the relocated receipt
+with that commit's receipt and checks the relocated source notes at their
+current paths. The live DAG check follows [DER-9140](../atlas/atlas_claim_ledger.md#der-9140)
+through its Lean receipt and Rust check. The clock-comparison note and Rust
+receipt retain their recorded LF bytes on checkout.
+Replaying M1 requires the pinned snapshot in local Git history.
+
 The [inventory](evidence_relocation_inventory.tsv) classifies all 1,929 tracked files under `docs/`, `research/`, and `audit/` in the Atlas consolidation worktree based on `e7aef57f`. Each row gives the explicit DAG owners, proposed destination where one was identified, and observed consumers.
 
 | Directory | Moved | Destination review | Shared evidence | Owner review | Path or evidence review | Total |

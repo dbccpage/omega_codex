@@ -244,7 +244,7 @@ fn chapter_node(c: Chapter, receipts: &Receipts) -> Result<J, String> {
                 ("receipt_json", J::Str(rec_rel)),
                 ("lean_theorems", J::strs(&theorems)),
                 ("rust_checks", J::strs(&checks)),
-                ("doc_refs", J::strs(&["docs/research_map.md".to_string(), c.doc_rel])),
+                ("doc_refs", J::strs(&["dag/derivations/01_pregenesis/foundation_notes/research_map.md".to_string(), c.doc_rel])),
             ]),
         ),
     ]);
@@ -569,7 +569,7 @@ pub fn wave2_and_po_extension(inputs: &J, src: &Source) -> Result<(Vec<J>, Vec<J
                         &["scripts/check_primitive_difference.py".to_string(), "tests/test_occurrence_ladder_mutations.py".to_string()],
                     )?),
                 ),
-                ("doc_refs", J::strs(&["docs/occurrence_ladder.md", "docs/research_map.md"])),
+                ("doc_refs", J::strs(&["dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md", "dag/derivations/01_pregenesis/foundation_notes/research_map.md"])),
             ]),
         ),
     ]));
