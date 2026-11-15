@@ -4,6 +4,22 @@ use checks_g09::lean_mutation::{run_captured, Compiled};
 use std::{env, fs, path::Path, process::Command, time::{Duration, SystemTime, UNIX_EPOCH}};
 const DIR: &str = "dag/derivations/09_information/lggr_carrier_recovery";
 const ARCHIVE: &str = "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4";
+// These literals are bound by the standard execution receipt through this test file.
+// Editing a separate manifest cannot silently change the checked proof/oracle/source inputs.
+const PINNED_LF_INPUTS: &[(&str, &str)] = &[
+    ("dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
+    ("dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
+    ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean", "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"),
+    ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean", "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
+    ("lean4/ZeroEquivalence.lean", "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"),
+    ("lean4/PrimitiveDifference.lean", "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"),
+    ("lean-toolchain", "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
+];
+const PINNED_RAW_SOURCES: &[(&str, &str)] = &[
+    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean", "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
+    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
+    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
+];
 fn lean(root: &Path, scratch: &Path, args: &[&str]) -> Compiled {
     let mut cmd = Command::new("lean");
     cmd.args(args).current_dir(root).env("LEAN_PATH", env::join_paths([scratch, &root.join(".lake/build/lib/lean")]).unwrap());
@@ -20,6 +36,13 @@ fn signed(local: usize, global: usize) -> i32 { match (local,global) { (1,0) => 
 #[test]
 fn source_carrier_family_recovers_with_actual_lean() {
     let root = repo_root();
+    for (path, digest) in PINNED_LF_INPUTS {
+        let bytes = fs::read_to_string(root.join(path)).unwrap().replace("\r\n", "\n");
+        assert_eq!(sha256_hex(bytes.as_bytes()), *digest, "receipt-bound input changed: {path}");
+    }
+    for (path, digest) in PINNED_RAW_SOURCES {
+        assert_eq!(sha256_hex(&fs::read(root.join(path)).unwrap()), *digest, "receipt-bound published source changed: {path}");
+    }
     let manifest: serde_json::Value = serde_json::from_slice(&fs::read(root.join(DIR).join("recovery.json")).unwrap()).unwrap();
     for (path, expected) in manifest["inputs_sha256_lf"].as_object().unwrap() {
         let source = fs::read_to_string(root.join(path)).unwrap().replace("\r\n", "\n");

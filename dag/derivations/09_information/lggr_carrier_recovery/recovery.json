@@ -317,7 +317,7 @@
   "inputs_sha256_lf": {
     "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
     "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean": "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604",
-    "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs": "e794f289d38622f836382f9dd14b03d1134fa86f0e0a59f4c9a0cc79a65404b9",
+    "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs": "cbd24151c9d45199b297436702797698e1ad68e137986aa9076d1638f9901ebe",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
     "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
@@ -328,7 +328,7 @@
   "stack_parent_commit": "f5de94290f70cdb6339d3a6b88188ef91f5f8ace",
   "checks": {
     "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_carrier_recovery -- --nocapture",
-    "result": "PENDING_FRESH_REPLAY_AFTER_DIAGNOSTIC_CAPTURE_CHANGE",
+    "result": "PENDING_FRESH_REPLAY_WITH_RECEIPT_BOUND_INPUT_PINS",
     "actual_lean": true,
     "declarations": 13,
     "axiom_free": 12,
@@ -348,5 +348,11 @@
     "manifest": "dag/derivations/09_information/lggr_carrier_recovery/execution/first-success-manifest.json",
     "omega_source_commit": "5dbce83a22c39dfca7051aff120fee796dd00950"
   },
-  "failed_receipt": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-first-failure.json"
+  "failed_receipt": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-first-failure.json",
+  "standard_receipt_before_pins": {
+    "path": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-before-input-pins.json",
+    "result": "PASS",
+    "commit": "d9850cb4604acf0a4c32a2a765c3553844d30757"
+  },
+  "receipt_binding": "The test contains literal hashes of the recovery proof, oracle, canonical inputs, toolchain and three raw published sources; the standard execution receipt binds that test file."
 }
