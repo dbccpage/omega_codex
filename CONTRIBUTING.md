@@ -239,4 +239,21 @@ rejects eight mutants, and runs the exact Rust/Lean extension comparison.
 The three ignored Lean tests must be enabled; `lake build` alone does not cover
 this scoped module. This command is not automatically selected by the shared
 `ci/gates.toml` catalog, whose bytes are bound into historical product receipts.
-Real-host specialization and DER registration remain open.
+Real-host specialization remains open. The subsequent DER-9127 registration
+uses a separate receipt; the original slice evidence remains unchanged.
+
+## F2 interval registration
+
+[DER-9127](dag/derivations/09_information/f2_interval_registration/README.md)
+registers the 24 existing scoped theorems, with explicit source/import hashes,
+theorem types and axiom dependencies. Run all three suites with Lean enabled:
+
+```powershell
+$env:OMEGA_TEST_LEAN_MUTATIONS='1'
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_registration --test test_f2_interval_domain --test test_f2_calculus -- --include-ignored --test-threads=1
+```
+
+Also run the F2 receipt verifications, Rust workspace and Lean builds, DAG/Atlas
+checks and graph regressions above. The source remains outside the default Lake
+roots, so `lake build` alone does not check it. Historical receipts and the shared
+product-gate catalog remain unchanged. Real-host specialization is still open.

@@ -442,3 +442,12 @@ Added DER-9125 (44 theorems) and DER-9126 (15 theorems): actual punctured limits
 The [derivation](../dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md) proves strict rise, strict fall and a unique maximum under an explicit mean-value premise, reusing current Omega derivative proofs and three archived integer proofs. Twenty checked declarations include constructed rational quadratic witnesses and an endpoint counterexample. Independent Rust and actual Lean compare 606 records with 33 corrupted-table controls and sixteen false proof variants. The paper and source fixtures are preserved.
 
 A source-compatible real host and mean-value existence theorem remain open (OWE-204). The original fractional-power/clipped curve and 1001-point grid optimizer Rust checks also remain pending. The conditional rational proof does not complete real-valued F3; no LGGR deletion is eligible.
+## 2026-11-14 — F2 interval-domain registration
+
+[DER-9127](atlas_claim_ledger.md#der-9127) registers the 24 reviewed interval-domain
+theorems from PR #180 with a separate source-bound receipt and type census.
+The original proof and historical evidence are unchanged. The Atlas and ledger
+now cover 592 DAG nodes after integrating the ten Engine evidence nodes and the
+crash-window result. Real-host specialization remains open; no complete F2
+import or deletion eligibility is claimed. See the
+[registration report](../dag/derivations/09_information/f2_interval_registration/README.md).
