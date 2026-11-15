@@ -94,6 +94,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 [read] The Woland CLI can exit zero with an IDE action pending. A bound successful checker can also record a typed clarification with `NOT_SOLVED`. [inferred] Use the same frozen outcome adapter for every arm. Count a submitted candidate with a hidden pass as solved, including silent correct submissions. Count an explicit success claim with a hidden failure as false success. Score missing output and checked clarification as unsolved. An unavailable hidden grade leaves the pair unresolved. [ran] A temporary scoring probe passed 60 combinations. [IDE output](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/entrypoints/teamwork_cli.py#L720) [Checked clarification](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/trace_v3.py#L195) [Scoring evidence](#appendix-d-falsifiable-endpoints)
 
+[ran] The [cohort decision replay](#exact-cohort-decisions-with-partial-evidence) tests both comparators, exact grade bounds, the solve and recall guards, and the treatment of unsettled costs. It distinguishes a known cohort failure from an unresolved outcome or an inconclusive directional test.
+
 ## T5. Audit of the earlier review
 
 [ran] The [claim ledger](#claim-by-claim-ledger-for-the-attached-review) covers all 65 substantive lines of the attached review. The [pilot source audit](#pilot-source-custody-and-conditional-costs) distinguishes the reported aggregates from their unavailable paired observations.
@@ -6733,6 +6735,331 @@ run_cmd do
 
 [inferred] Check whether the observed margin is even attainable on the locked cohort. H1 needs at least 24 additional solves, so a comparator above 96 of 120 solves leaves too little headroom. H3 needs 25 additional solves and has the same problem above 219 of 244. H2 needs at least 20 fewer false successes, so a comparator with fewer than 20 false successes leaves too little room. These are arithmetic feasibility limits. They also explain why the reported 8/8 ceiling pilot and the PFP public-check control matter when choosing the cohort and matched comparator.
 
+### Exact cohort decisions with partial evidence
+
+[inferred] Apply this decision only after validating the frozen cohort, matched arm settings, task keys and grader bindings. For each assigned task retain the possible values of the pair (solve, false success) under its observed candidate, success claim and hidden grade. Valid values are (0,0), (0,1) and (1,0). An ungraded submitted candidate with no success claim supplies possible solves and a known zero false-success indicator. A valid confirmation of no output supplies zero solves. Missing evidence about what was returned needs its own unresolved record. A/B and C/B share B’s grade and claim. Keep LGGR’s semantic accept target separate from the explicit assertion of success. H2 recall counts correct deliveries among the locked accept targets, with the same positive denominator for all arms. [Pinned LGGR grader](https://github.com/dbccpage/local_green_global_red_lggr/blob/0b026fac77076df047bcc77f2dfd6533d9e91f11/code/operations/swarm/grading.py#L12) [Outcome and adapter scope](#appendix-d-falsifiable-endpoints)
+
+[inferred] For each metric and comparator, minimize and maximize B’s signed benefit over the allowed outcomes in each assigned row. Add the row minima and maxima and keep the full assigned denominator, or the full locked positive denominator for recall. These bounds are sharp for that comparison when the per-task choices can vary independently. Joint constraints can narrow them. The generic interval that charges every unresolved pair one possible win and one possible loss remains conservative. When the comparator solved and B lacks its grade, the upper benefit on solves is zero. [Decision rules and scope](evidence/endpoint_decisions/receipt.json)
+
+[inferred] A smaller one-sided sign tail means stronger evidence in the favorable direction. Replacing a loss with a tie removes a Bernoulli draw without raising the success threshold. Replacing a tie with a win adds a draw and raises the threshold by one. Coupling each replacement with the original draws shows that neither change increases the tail. Thus the sum of row lower extrema and the sign tally built from those extrema provide conservative sensitivity calculations. The direction check retains the earlier conditional null and the threshold 1/80 against each comparator. [Direction and population margin](#testing-a-mean-margin-across-independent-strata)
+
+| Cohort result | Rule |
+| --- | --- |
+| [inferred] Failed on cohort | A certified cost or query lower bound exceeds its cap, or even the best allowed completion against A or C falls short of a primary margin or required guard. |
+| [inferred] Unresolved | The evidence remains partial after excluding known cohort failures. For a cost guard an unsettled lower bound at or below the cap remains unresolved. |
+| [inferred] Direction inconclusive | The complete finite-cohort metrics and guards meet the thresholds, and at least one sign tail misses the direction threshold. |
+| [inferred] Supported on cohort | Complete identified grades and costs meet the primary margin, guards and directional threshold against both comparators. |
+
+[inferred] For H1 and H3, guards prohibit increased false success. For H2, guards prohibit lower solve rate and lower recall on accept targets. The operational caps use the same task-level accounting basis across the admitted arms. Only a known cap breach can fail the cap from a lower bound, and exact equality is admissible. Missing charge observations cannot turn a hold or reserve into a charge. A protocol admission failure keeps the endpoint outside this decision. Population effect margins retain their separate inference rule. [Accounting boundary](#woland-cost-admission-and-accounting) [Effect-margin rule](#paired-effect-margins-and-unresolved-grades)
+
+[ran] In a constructed H1 fixture, 23 known net wins and a single unresolved B grade leave an upper bound of 23 because both comparators solved the unresolved row. The looser unresolved envelope reaches 24. The tight bound establishes cohort failure. A separate H2 fixture keeps the solve total and clears the primary margin while failing the accept-recall guard. For H1, H2 and H3 the fixtures with (wins, losses) = (72,48), (90,70), and (134,109) each reach the observed margin and miss 1/80, so direction stays inconclusive. These are synthetic outcomes. [Exact controls](evidence/endpoint_decisions/receipt.json)
+
+[ran] Five Rust tests passed, including 4,116 partial-row metric comparisons across three arms and 59,780 sign-tail monotonicity inequalities through 244 discordant pairs. An independent BigInt computation confirmed the counts and direction fixtures using direct binomial summation. No model or provider call was made. [Arithmetic replay receipt](evidence/endpoint_decisions/receipt.json)
+
+<details>
+<summary>Rust decision replay</summary>
+
+[ran] Save this listing as src/lib.rs in a Rust 2021 scratch crate with num-bigint pinned to 0.4.8. Cargo and Rust 1.99.0 ran cargo test --offline --quiet --manifest-path SCRATCH/Cargo.toml -- --nocapture with exit zero. The direct check used Node v25.3.0 and exited zero. [Commands and hashes](evidence/endpoint_decisions/receipt.json)
+
+```rust
+#![cfg(test)]
+use num_bigint::BigUint;
+use std::collections::BTreeSet;
+
+const COST_CAP: u64 = 8_000_000;
+const QUERY_CAP: u64 = 4;
+const SIGN_DENOMINATOR: u32 = 80;
+
+#[derive(Clone, Copy)]
+enum Endpoint { H1, H2, H3 }
+
+impl Endpoint {
+    fn size(self) -> usize {
+        match self { Self::H1 => 120, Self::H2 => 160, Self::H3 => 244 }
+    }
+    fn margin(self) -> i32 {
+        match self { Self::H1 => 24, Self::H2 => 20, Self::H3 => 25 }
+    }
+    fn is_h2(self) -> bool { matches!(self, Self::H2) }
+    fn has_queries(self) -> bool { !matches!(self, Self::H3) }
+}
+
+// Outcome bits: neither, false success, solve. The fourth combination is impossible.
+const NEITHER: u8 = 1;
+const FALSE_SUCCESS: u8 = 2;
+const SOLVE: u8 = 4;
+const OUTCOMES: [u8; 3] = [NEITHER, FALSE_SUCCESS, SOLVE];
+
+#[derive(Clone, Copy)]
+enum Meter { Exact(u64), LowerBound(u64) }
+
+#[derive(Clone, Copy)]
+struct Case {
+    id: usize,
+    accept_target: bool,
+    arms: [u8; 3], // A, B, C. One unresolved B is shared by both contrasts.
+    b_cost: Meter,
+    b_query: Meter,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Status { SupportedOnCohort, FailedOnCohort, DirectionInconclusive, Unresolved }
+
+#[derive(Clone, Copy)]
+struct Bounds {
+    low: i32,
+    high: i32,
+}
+
+impl Bounds {
+    const ZERO: Self = Self { low: 0, high: 0 };
+    fn push(&mut self, one: Self) {
+        self.low += one.low;
+        self.high += one.high;
+    }
+}
+
+#[derive(Clone, Copy)]
+enum Metric { Solve, FewerFalseSuccesses, AcceptRecall }
+
+fn score(metric: Metric, outcome: u8, accept_target: bool) -> i32 {
+    match metric {
+        Metric::Solve => i32::from(outcome == SOLVE),
+        Metric::FewerFalseSuccesses => -i32::from(outcome == FALSE_SUCCESS),
+        Metric::AcceptRecall => i32::from(accept_target && outcome == SOLVE),
+    }
+}
+
+fn row_bounds(metric: Metric, case: Case, comp: usize) -> Bounds {
+    let scores = OUTCOMES.map(|x| score(metric, x, case.accept_target));
+    let extrema = |mask: u8| {
+        let selected = scores.into_iter().zip(OUTCOMES).filter_map(|(s, x)| (mask & x != 0).then_some(s));
+        Bounds { low: selected.clone().min().unwrap(), high: selected.max().unwrap() }
+    };
+    let b = extrema(case.arms[1]);
+    let a = extrema(case.arms[comp]);
+    Bounds { low: b.low - a.high, high: b.high - a.low }
+}
+
+fn pascal(n: usize) -> Vec<Vec<BigUint>> {
+    let mut triangle: Vec<Vec<BigUint>> = vec![vec![BigUint::from(1_u32)]];
+    for row in 1..=n {
+        let mut next = vec![BigUint::from(1_u32); row + 1];
+        for (column, entry) in next.iter_mut().enumerate().take(row).skip(1) {
+            *entry = &triangle[row - 1][column - 1] + &triangle[row - 1][column];
+        }
+        triangle.push(next);
+    }
+    triangle
+}
+
+fn sign_tail(grid: &[Vec<BigUint>], wins: usize, losses: usize) -> (BigUint, usize) {
+    let n = wins + losses;
+    (grid[n][wins..].iter().sum(), n)
+}
+
+fn sign_crosses(grid: &[Vec<BigUint>], wins: usize, losses: usize) -> bool {
+    let (num, n) = sign_tail(grid, wins, losses);
+    num * SIGN_DENOMINATOR <= BigUint::from(1_u32) << n
+}
+
+fn assess(which: Endpoint, cases: &[Case], grid: &[Vec<BigUint>]) -> Result<Status, &'static str> {
+    if cases.len() != which.size()
+        || cases.iter().any(|case| case.id >= which.size())
+        || cases.iter().map(|r| r.id).collect::<BTreeSet<_>>().len() != cases.len()
+    {
+        return Err("wrong cohort size or repeated case");
+    }
+    if cases.iter().any(|r| r.arms.iter().any(|&mask| !(1..=7).contains(&mask))) {
+        return Err("invalid outcome mask");
+    }
+    if which.is_h2() && !cases.iter().any(|r| r.accept_target) {
+        return Err("no positive recall targets");
+    }
+
+    let mut incomplete = cases.iter().any(|case| case.arms.iter().any(|m| m.count_ones() != 1));
+    for case in cases {
+        for meter in std::iter::once((case.b_cost, COST_CAP))
+            .chain(which.has_queries().then_some((case.b_query, QUERY_CAP))) {
+            let (reading, cap) = meter;
+            match reading {
+                Meter::Exact(v) | Meter::LowerBound(v) if v > cap => return Ok(Status::FailedOnCohort),
+                Meter::LowerBound(_) => incomplete = true,
+                Meter::Exact(_) => {}
+            }
+        }
+    }
+
+    let primary = if which.is_h2() { Metric::FewerFalseSuccesses } else { Metric::Solve };
+    let guards: &[Metric] = if which.is_h2() { &[Metric::Solve, Metric::AcceptRecall] }
+                            else { &[Metric::FewerFalseSuccesses] };
+    let mut sign_ok = true;
+    for comp in [0, 2] {
+        let mut bounds = Bounds::ZERO;
+        let (mut wins, mut losses) = (0, 0);
+        for &case in cases {
+            let one = row_bounds(primary, case, comp);
+            bounds.push(one);
+            // Row lower extrema also give the one-comparator worst completion for direction.
+            wins += usize::from(one.low > 0);
+            losses += usize::from(one.low < 0);
+        }
+        if bounds.high < which.margin() {
+            return Ok(Status::FailedOnCohort);
+        }
+        for &guard in guards {
+            let mut bounds = Bounds::ZERO;
+            for &case in cases { bounds.push(row_bounds(guard, case, comp)); }
+            if bounds.high < 0 {
+                return Ok(Status::FailedOnCohort);
+            }
+        }
+        sign_ok &= sign_crosses(grid, wins, losses);
+    }
+
+    if incomplete { return Ok(Status::Unresolved); }
+    Ok(if sign_ok { Status::SupportedOnCohort } else { Status::DirectionInconclusive })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn case(id: usize, arms: [u8; 3]) -> Case {
+        Case { id, accept_target: id % 2 == 0, arms,
+               b_cost: Meter::Exact(COST_CAP), b_query: Meter::Exact(QUERY_CAP) }
+    }
+
+    #[test]
+    fn marginal_bounds_match_direct_completions() {
+        let mut comparisons = 0;
+        for a in 1..=7 {
+            for b in 1..=7 {
+                for c in 1..=7 {
+                    for accepts in [false, true] {
+                        let mut current = case(0, [a,b,c]);
+                        current.accept_target = accepts;
+                        for (comp, mask) in [(0, a), (2, c)] {
+                            for metric in [Metric::Solve, Metric::FewerFalseSuccesses, Metric::AcceptRecall] {
+                                let mut scores = Vec::new();
+                                for x in OUTCOMES.into_iter().filter(|x| b & x != 0) {
+                                    for y in OUTCOMES.into_iter().filter(|y| mask & y != 0) {
+                                        scores.push(score(metric, x, accepts) - score(metric, y, accepts));
+                                    }
+                                }
+                                let derived = row_bounds(metric, current, comp);
+                                assert_eq!(derived.low, *scores.iter().min().unwrap());
+                                assert_eq!(derived.high, *scores.iter().max().unwrap());
+                                comparisons += 1;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        println!("partial_metric_comparisons={comparisons}");
+    }
+
+    #[test]
+    fn exact_sign_tail_is_monotone_under_adverse_completion() {
+        let grid = pascal(244);
+        let mut checks = 0;
+        for n in 0..=244 {
+            for wins in 0..=n {
+                let losses = n - wins;
+                let (baseline, _) = sign_tail(&grid, wins, losses);
+                if losses > 0 {
+                    let (better, _) = sign_tail(&grid, wins, losses - 1);
+                    assert!((better << 1_usize) <= baseline);
+                    checks += 1;
+                }
+                if n < 244 {
+                    let (better, _) = sign_tail(&grid, wins + 1, losses);
+                    assert!(better <= (&baseline << 1_usize));
+                    checks += 1;
+                }
+            }
+        }
+        println!("sign_monotonicity_checks={checks}");
+    }
+
+    #[test]
+    fn named_endpoints_distinguish_failure_direction_and_unresolved() {
+        let grid = pascal(244);
+        for which in [Endpoint::H1, Endpoint::H2, Endpoint::H3] {
+            let favored = if which.is_h2() { [FALSE_SUCCESS, NEITHER, FALSE_SUCCESS] }
+                          else { [NEITHER, SOLVE, NEITHER] };
+            let mut sample: Vec<_> = (0..which.size()).map(|i| case(i, favored)).collect();
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::SupportedOnCohort));
+            sample[0].b_cost = Meter::LowerBound(COST_CAP);
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::Unresolved));
+            sample[0].b_cost = Meter::LowerBound(COST_CAP + 1);
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::FailedOnCohort));
+            sample[0].b_cost = Meter::Exact(COST_CAP);
+            sample[0].arms[1] = NEITHER | SOLVE;
+            assert_eq!(assess(which, &sample, &grid), Ok(Status::Unresolved));
+
+            let flipped = [favored[1], favored[0], favored[1]];
+            // Positive margin exactly at its threshold, but too many losses to establish direction.
+            let wins = (which.size() as i32 + which.margin()) / 2;
+            let losses = wins - which.margin();
+            let marginal: Vec<_> = (0..which.size()).map(|i| {
+                let arms = if (i as i32) < wins { favored }
+                    else if (i as i32) < wins + losses { flipped }
+                    else { [NEITHER; 3] };
+                case(i, arms)
+            }).collect();
+            assert_eq!(assess(which, &marginal, &grid), Ok(Status::DirectionInconclusive));
+
+            let no_advantage: Vec<_> = (0..which.size()).map(|i| case(i, [NEITHER; 3])).collect();
+            assert_eq!(assess(which, &no_advantage, &grid), Ok(Status::FailedOnCohort));
+            let mut duplicated = no_advantage;
+            duplicated[1].id = duplicated[0].id;
+            assert_eq!(assess(which, &duplicated, &grid), Err("wrong cohort size or repeated case"));
+        }
+    }
+
+    #[test]
+    fn metric_specific_headroom_can_refute_with_a_missing_grade() {
+        let grid = pascal(244);
+        let mut rows: Vec<_> = (0..120).map(|i| {
+            case(i, if i < 23 { [NEITHER, SOLVE, NEITHER] } else { [NEITHER; 3] })
+        }).collect();
+        rows[119].arms = [SOLVE, NEITHER | SOLVE, SOLVE];
+        assert_eq!(assess(Endpoint::H1, &rows, &grid), Ok(Status::FailedOnCohort));
+    }
+
+    #[test]
+    fn comparator_guard_and_query_failures_remain_distinct_from_direction() {
+        let grid = pascal(244);
+        let mut h2: Vec<_> = (0..160).map(|i| {
+            let mut r = case(i, [FALSE_SUCCESS, NEITHER, FALSE_SUCCESS]);
+            r.accept_target = i == 0;
+            r
+        }).collect();
+        h2[0].arms = [SOLVE, NEITHER, SOLVE];
+        h2[1].arms = [FALSE_SUCCESS, SOLVE, FALSE_SUCCESS];
+        assert_eq!(assess(Endpoint::H2, &h2, &grid), Ok(Status::FailedOnCohort));
+        h2[0].arms = [SOLVE; 3];
+        assert_eq!(assess(Endpoint::H2, &h2, &grid), Ok(Status::SupportedOnCohort));
+        h2[1].b_query = Meter::Exact(QUERY_CAP + 1);
+        assert_eq!(assess(Endpoint::H2, &h2, &grid), Ok(Status::FailedOnCohort));
+
+        let mut h1: Vec<_> = (0..120).map(|i| case(i, [NEITHER, SOLVE, NEITHER])).collect();
+        h1[0].arms[1] = FALSE_SUCCESS;
+        assert_eq!(assess(Endpoint::H1, &h1, &grid), Ok(Status::FailedOnCohort));
+        for row in &mut h1 { row.arms = [NEITHER, SOLVE, SOLVE]; }
+        assert_eq!(assess(Endpoint::H1, &h1, &grid), Ok(Status::FailedOnCohort));
+
+        let mut h3: Vec<_> = (0..244).map(|i| case(i, [NEITHER, SOLVE, NEITHER])).collect();
+        h3[0].b_query = Meter::Exact(QUERY_CAP + 1);
+        assert_eq!(assess(Endpoint::H3, &h3, &grid), Ok(Status::SupportedOnCohort));
+    }
+}
+```
+
+</details>
+
 ### Testing a mean margin across independent strata
 
 [inferred] For a population claim, take the paired score X_i to be +1 for a favorable outcome against one comparator, −1 for an unfavorable outcome, and 0 for a tie. For independently sampled task-level pairs with fixed quotas, the target is the average of their expectations under the declared sampling plan. The expectations can differ by family and stratum. Fix the number of assigned task units and the rule before seeing outcomes. Within-task repeats require an aggregation rule and remain within the same task unit.
@@ -7380,6 +7707,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] The [fixed-cohort decision replay](#exact-cohort-decisions-with-partial-evidence) passed five offline Rust tests and independent BigInt checks for all 4,116 partial metric comparisons and 59,780 directional inequalities. The receipt retains the proposed scoring boundaries and versions.
 
 - [ran] The [prior review claim audit](#claim-by-claim-ledger-for-the-attached-review) bound the attached lines by SHA-256, rechecked the two pilot reports and local Git search, and reran exact cost arithmetic under the recorded planning inputs.
 
