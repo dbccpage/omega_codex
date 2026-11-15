@@ -31,12 +31,12 @@ existing field interface. No legacy files or evidence are changed.
 [sources.json](sources.json) binds the raw bytes of the proofs, oracle, Rust
 checker, recorded outputs, transitive repository Lean imports, pinned toolchain and
 comparison sources. No new DER node or default Lake root is registered. The
-registered census stays at 594 nodes, 376 modules and 10,107 theorems; the 70
-scoped theorems below are additional and explicitly checked by their own target.
-This integrated slice observes 777 Rust source files, including its one new test target.
-The preserved tripartite audit still records its earlier 776-file snapshot;
-neither that audit nor its regression expectations are refreshed here. The
-new count is not a fresh tripartite execution audit or a perfection finding.
+registered census was 594 nodes, 376 modules and 10,107 theorems at the
+recorded integration base. The 70 scoped theorems below are additional and
+are explicitly checked by their own target. That run observed 777 Rust
+source files, including its one new test target, alongside the earlier
+776-file tripartite audit snapshot. The scoped replay leaves that snapshot
+and its regression expectations in place.
 
 ## Assumptions and symbols
 
