@@ -1,0 +1,333 @@
+F2FundamentalCalculus.telescope.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y z : R) : y - x + (z - y) = z - x
+F2FundamentalCalculus.shared_right_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y c : R) : x + c - (y + c) = x - y
+F2FundamentalCalculus.shared_left_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y c : R) : c + x - (c + y) = x - y
+F2FundamentalCalculus.sub_mono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b c d : R} (hab : a ≤ b) (hcd : c ≤ d) :
+  a - d ≤ b - c
+F2FundamentalCalculus.weighted_telescope.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (k x y z : R) :
+  k * (y - x) + k * (z - y) = k * (z - x)
+F2FundamentalCalculus.exchange_subs.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b c d : R) : a - b - (c - d) = a - c - (b - d)
+F2FundamentalCalculus.increment_flat.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F : F2IntervalDomain.UnitPoint R → R)
+  (x y z : F2IntervalDomain.UnitPoint R) : F2FundamentalCalculus.defect (F2FundamentalCalculus.increment F) x y z = 0
+F2FundamentalCalculus.linear_defect.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (g : F2IntervalDomain.UnitPoint R → R)
+  (x y z : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.defect (F2FundamentalCalculus.linear g) x y z = (g y - g x) * (z.val - y.val)
+F2FundamentalCalculus.remainder_cancels_defect.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (x y z : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.defect (F2FundamentalCalculus.remainder F g) x y z =
+    -F2FundamentalCalculus.defect (F2FundamentalCalculus.linear g) x y z
+F2FundamentalCalculus.fine_mono.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) {d e : R} (hp : p.Fine d) (hde : d ≤ e) : p.Fine e
+F2FundamentalCalculus.fine_mesh.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) : p.Fine p.mesh
+F2FundamentalCalculus.partition_le.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) : a.val ≤ b.val
+F2FundamentalCalculus.sum_append.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b c : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (q : F2FundamentalCalculus.Partition b c)
+  (A : F2IntervalDomain.UnitPoint R → F2IntervalDomain.UnitPoint R → R) : (p.append q).sum A = p.sum A + q.sum A
+F2FundamentalCalculus.fine_append.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b c : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (q : F2FundamentalCalculus.Partition b c) {d : R} (hp : p.Fine d)
+  (hq : q.Fine d) : (p.append q).Fine d
+F2FundamentalCalculus.sum_increment.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F : F2IntervalDomain.UnitPoint R → R)
+  {a b : F2IntervalDomain.UnitPoint R} (p : F2FundamentalCalculus.Partition a b) :
+  p.sum (F2FundamentalCalculus.increment F) = F b - F a
+F2FundamentalCalculus.sum_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (A B : F2IntervalDomain.UnitPoint R → F2IntervalDomain.UnitPoint R → R) :
+  (p.sum fun x y => A x y - B x y) = p.sum A - p.sum B
+F2FundamentalCalculus.sum_width.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (k : R) : (p.sum fun x y => k * (y.val - x.val)) = k * (b.val - a.val)
+F2FundamentalCalculus.finite_ftc.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  {a b : F2IntervalDomain.UnitPoint R} (p : F2FundamentalCalculus.Partition a b) :
+  F b - F a = p.sum (F2FundamentalCalculus.linear g) + p.sum (F2FundamentalCalculus.remainder F g)
+F2FundamentalCalculus.refinement_prepend.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b c d : F2IntervalDomain.UnitPoint R}
+  {q : F2FundamentalCalculus.Partition b d} {p : F2FundamentalCalculus.Partition c d} (hab : a.val < b.val)
+  (hbc : b.val < c.val) (hr : F2FundamentalCalculus.Refines q (F2FundamentalCalculus.Partition.cons hbc p)) :
+  F2FundamentalCalculus.Refines (F2FundamentalCalculus.Partition.cons hab q) (F2FundamentalCalculus.Partition.cons ⋯ p)
+F2FundamentalCalculus.common_refinement.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p q : F2FundamentalCalculus.Partition a b) :
+  ∃ r, F2FundamentalCalculus.Refines r p ∧ F2FundamentalCalculus.Refines r q
+F2FundamentalCalculus.sum_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (A : F2IntervalDomain.UnitPoint R → F2IntervalDomain.UnitPoint R → R)
+  (k d : R) (hf : p.Fine d)
+  (hA :
+    ∀ (x y : F2IntervalDomain.UnitPoint R),
+      a.val ≤ x.val →
+        y.val ≤ b.val →
+          x.val < y.val → y.val - x.val ≤ d → WitnessedDifference.LocalCalculus.mag (A x y) ≤ k * (y.val - x.val)) :
+  WitnessedDifference.LocalCalculus.mag (p.sum A) ≤ k * (b.val - a.val)
+F2FundamentalCalculus.fine_two.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) : p.Fine (1 + 1)
+F2FundamentalCalculus.linear_sum_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p : F2FundamentalCalculus.Partition a b) (g : F2IntervalDomain.UnitPoint R → R) (c k : R)
+  (hg :
+    ∀ (x : F2IntervalDomain.UnitPoint R),
+      a.val ≤ x.val → x.val ≤ b.val → WitnessedDifference.LocalCalculus.mag (g x - c) ≤ k) :
+  WitnessedDifference.LocalCalculus.mag (p.sum (F2FundamentalCalculus.linear g) - c * (b.val - a.val)) ≤
+    k * (b.val - a.val)
+F2FundamentalCalculus.refinement_error.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  {q p : F2FundamentalCalculus.Partition a b} (hr : F2FundamentalCalculus.Refines q p)
+  (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) {d : R} (hf : p.Fine d) :
+  WitnessedDifference.LocalCalculus.mag
+      (q.sum (F2FundamentalCalculus.linear g) - p.sum (F2FundamentalCalculus.linear g)) ≤
+    w.value d * (b.val - a.val)
+F2FundamentalCalculus.mag_triangle.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y z : R) :
+  WitnessedDifference.LocalCalculus.mag (x - z) ≤
+    WitnessedDifference.LocalCalculus.mag (x - y) + WitnessedDifference.LocalCalculus.mag (y - z)
+F2FundamentalCalculus.partition_comparison.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p q : F2FundamentalCalculus.Partition a b) (g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w) {d e : R} (hp : p.Fine d)
+  (hq : q.Fine e) :
+  WitnessedDifference.LocalCalculus.mag
+      (p.sum (F2FundamentalCalculus.linear g) - q.sum (F2FundamentalCalculus.linear g)) ≤
+    (w.value d + w.value e) * (b.val - a.val)
+F2FundamentalCalculus.finite_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  {a b : F2IntervalDomain.UnitPoint R} (p : F2FundamentalCalculus.Partition a b) {d : R} (hf : p.Fine d) :
+  WitnessedDifference.LocalCalculus.mag (F b - F a - p.sum (F2FundamentalCalculus.linear g)) ≤
+    w.value d * (b.val - a.val)
+F2FundamentalCalculus.curvature_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w)
+  (x y z : F2IntervalDomain.UnitPoint R) (hxy : x.val ≤ y.val) (hyz : y.val ≤ z.val) :
+  WitnessedDifference.LocalCalculus.mag (F2FundamentalCalculus.defect (F2FundamentalCalculus.linear g) x y z) ≤
+    w.value (y.val - x.val) * (z.val - y.val)
+F2FundamentalCalculus.finite_mesh_error.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  {a b : F2IntervalDomain.UnitPoint R} (p : F2FundamentalCalculus.Partition a b) :
+  WitnessedDifference.LocalCalculus.mag (F b - F a - p.sum (F2FundamentalCalculus.linear g)) ≤
+    w.value p.mesh * (b.val - a.val)
+F2FundamentalCalculus.width_le_one.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (a b : F2IntervalDomain.UnitPoint R) :
+  b.val - a.val ≤ 1
+F2FundamentalCalculus.modulus_small_positive.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (w : F2FundamentalCalculus.Modulus R) {e : R}
+  (he : 0 < e) : ∃ d, 0 < d ∧ w.value d < e
+F2FundamentalCalculus.comparison_small.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (p q : F2FundamentalCalculus.Partition a b) (g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w) {d e : R} (hd : 0 < d)
+  (hw : w.value d < WitnessedDifference.LocalCalculus.half e) (hp : p.Fine d) (hq : q.Fine d) :
+  WitnessedDifference.LocalCalculus.mag
+      (p.sum (F2FundamentalCalculus.linear g) - q.sum (F2FundamentalCalculus.linear g)) <
+    e
+F2FundamentalCalculus.seq_unique.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {s : Nat → R} {l m : R}
+  (hl : F2FundamentalCalculus.SeqLimit s l) (hm : F2FundamentalCalculus.SeqLimit s m) : l = m
+F2FundamentalCalculus.seq_add.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {s t : Nat → R} {l m : R}
+  (hl : F2FundamentalCalculus.SeqLimit s l) (hm : F2FundamentalCalculus.SeqLimit t m) :
+  F2FundamentalCalculus.SeqLimit (fun n => s n + t n) (l + m)
+F2FundamentalCalculus.seq_closed_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {s : Nat → R} {l c B : R}
+  (hl : F2FundamentalCalculus.SeqLimit s l) (hb : ∀ (n : Nat), WitnessedDifference.LocalCalculus.mag (s n - c) ≤ B) :
+  WitnessedDifference.LocalCalculus.mag (l - c) ≤ B
+F2FundamentalCalculus.sums_cauchy.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (S : F2FundamentalCalculus.Schedule a b) (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) :
+  F2FundamentalCalculus.Cauchy fun n => (S.partition n).sum (F2FundamentalCalculus.linear g)
+F2FundamentalCalculus.sum_limit_sequence.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  {g : F2IntervalDomain.UnitPoint R → R} {l : R} (hl : F2FundamentalCalculus.SumLimit g a b l)
+  (S : F2FundamentalCalculus.Schedule a b) :
+  F2FundamentalCalculus.SeqLimit (fun n => (S.partition n).sum (F2FundamentalCalculus.linear g)) l
+F2FundamentalCalculus.sequence_sum_limit.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {a b : F2IntervalDomain.UnitPoint R}
+  (S : F2FundamentalCalculus.Schedule a b) (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) {l : R}
+  (hl : F2FundamentalCalculus.SeqLimit (fun n => (S.partition n).sum (F2FundamentalCalculus.linear g)) l) :
+  F2FundamentalCalculus.SumLimit g a b l
+F2FundamentalCalculus.accumulation_sequence.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  {a b : F2IntervalDomain.UnitPoint R} (S : F2FundamentalCalculus.Schedule a b) (g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w) :
+  F2FundamentalCalculus.SeqLimit (fun n => (S.partition n).sum (F2FundamentalCalculus.linear g))
+    (F2FundamentalCalculus.accumulation K S g w hg)
+F2FundamentalCalculus.accumulation_limit.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  {a b : F2IntervalDomain.UnitPoint R} (S : F2FundamentalCalculus.Schedule a b) (g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w) :
+  F2FundamentalCalculus.SumLimit g a b (F2FundamentalCalculus.accumulation K S g w hg)
+F2FundamentalCalculus.accumulation_independent.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K L : F2FundamentalCalculus.Completion R)
+  {a b : F2IntervalDomain.UnitPoint R} (S T : F2FundamentalCalculus.Schedule a b) (g : F2IntervalDomain.UnitPoint R → R)
+  (w v : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w)
+  (hg' : F2FundamentalCalculus.Variation g v) :
+  F2FundamentalCalculus.accumulation K S g w hg = F2FundamentalCalculus.accumulation L T g v hg'
+F2FundamentalCalculus.primitive_sum_limit.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  (a b : F2IntervalDomain.UnitPoint R) : F2FundamentalCalculus.SumLimit g a b (F b - F a)
+F2FundamentalCalculus.integrate_derivative.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  {a b : F2IntervalDomain.UnitPoint R} (S : F2FundamentalCalculus.Schedule a b) (F g : F2IntervalDomain.UnitPoint R → R)
+  (w v : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w)
+  (hF : F2FundamentalCalculus.LinearControl F g v) : F2FundamentalCalculus.accumulation K S g w hg = F b - F a
+F2FundamentalCalculus.accumulation_additive.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  {a b c : F2IntervalDomain.UnitPoint R} (S : F2FundamentalCalculus.Schedule a b)
+  (T : F2FundamentalCalculus.Schedule b c) (U : F2FundamentalCalculus.Schedule a c)
+  (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) :
+  F2FundamentalCalculus.accumulation K U g w hg =
+    F2FundamentalCalculus.accumulation K S g w hg + F2FundamentalCalculus.accumulation K T g w hg
+F2FundamentalCalculus.accumulation_reference_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (K : F2FundamentalCalculus.Completion R) {a b : F2IntervalDomain.UnitPoint R} (S : F2FundamentalCalculus.Schedule a b)
+  (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) (c k : R)
+  (hb :
+    ∀ (x : F2IntervalDomain.UnitPoint R),
+      a.val ≤ x.val → x.val ≤ b.val → WitnessedDifference.LocalCalculus.mag (g x - c) ≤ k) :
+  WitnessedDifference.LocalCalculus.mag (F2FundamentalCalculus.accumulation K S g w hg - c * (b.val - a.val)) ≤
+    k * (b.val - a.val)
+F2FundamentalCalculus.quotient_error_bound.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] {A h v B : R} (hn : h ≠ 0)
+  (hb : WitnessedDifference.LocalCalculus.mag (A - v * h) ≤ WitnessedDifference.LocalCalculus.mag h * B) :
+  WitnessedDifference.LocalCalculus.mag (A / h - v) ≤ B
+F2FundamentalCalculus.controlled_derivative.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w)
+  (a : F2IntervalDomain.UnitPoint R) : F2IntervalDomain.HasUnitDerivAt F a (g a)
+F2FundamentalCalculus.primitive_forward.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  (M : F2FundamentalCalculus.MeshFamily R) (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) (x y : F2IntervalDomain.UnitPoint R) (hxy : x.val ≤ y.val) :
+  F2FundamentalCalculus.primitive K M g w hg y - F2FundamentalCalculus.primitive K M g w hg x =
+    F2FundamentalCalculus.accumulation K (M.schedule x y hxy) g w hg
+F2FundamentalCalculus.primitive_difference.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  (M : F2FundamentalCalculus.MeshFamily R) (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.primitive K M g w hg y - F2FundamentalCalculus.primitive K M g w hg x =
+    F2FundamentalCalculus.oriented K M g w hg x y
+F2FundamentalCalculus.variation_interval.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hg : F2FundamentalCalculus.Variation g w)
+  {a b c : F2IntervalDomain.UnitPoint R} (hac : a.val ≤ c.val) (hcb : c.val ≤ b.val) (x : F2IntervalDomain.UnitPoint R)
+  (hax : a.val ≤ x.val) (hxb : x.val ≤ b.val) :
+  WitnessedDifference.LocalCalculus.mag (g x - g c) ≤ w.value (b.val - a.val)
+F2FundamentalCalculus.primitive_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  (M : F2FundamentalCalculus.MeshFamily R) (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) :
+  F2FundamentalCalculus.LinearControl (F2FundamentalCalculus.primitive K M g w hg) g w
+F2FundamentalCalculus.differentiate_accumulation.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (K : F2FundamentalCalculus.Completion R) (M : F2FundamentalCalculus.MeshFamily R)
+  (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) (a : F2IntervalDomain.UnitPoint R) :
+  F2IntervalDomain.HasUnitDerivAt (F2FundamentalCalculus.primitive K M g w hg) a (g a)
+F2FundamentalCalculus.interior_extension_derivative.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (K : F2FundamentalCalculus.Completion R) (M : F2FundamentalCalculus.MeshFamily R)
+  (g : F2IntervalDomain.UnitPoint R → R) (w : F2FundamentalCalculus.Modulus R)
+  (hg : F2FundamentalCalculus.Variation g w) (a : F2IntervalDomain.UnitPoint R) (ha : 0 < a.val) (ha1 : a.val < 1) :
+  WitnessedDifference.LocalCalculus.HasDerivAt (F2IntervalDomain.extend (F2FundamentalCalculus.primitive K M g w hg))
+    a.val (g a)
+F2FundamentalCalculus.controlled_variation.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w) :
+  F2FundamentalCalculus.Variation g (F2FundamentalCalculus.doubled w)
+F2FundamentalCalculus.ftc_local_linear.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (K : F2FundamentalCalculus.Completion R)
+  {a b : F2IntervalDomain.UnitPoint R} (S : F2FundamentalCalculus.Schedule a b) (F g : F2IntervalDomain.UnitPoint R → R)
+  (w : F2FundamentalCalculus.Modulus R) (hF : F2FundamentalCalculus.LinearControl F g w) :
+  (∀ (x : F2IntervalDomain.UnitPoint R), F2IntervalDomain.HasUnitDerivAt F x (g x)) ∧
+    F2FundamentalCalculus.accumulation K S g (F2FundamentalCalculus.doubled w) ⋯ = F b - F a
+F2FundamentalCalculus.affine_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c b : R) (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => c * t.val + b) (fun x => c) x y = 0
+F2FundamentalCalculus.affine_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c b : R) :
+  F2FundamentalCalculus.LinearControl (fun x => c * x.val + b) (fun x => c) F2FundamentalCalculus.zeroModulus
+F2FundamentalCalculus.square_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder F2FundamentalCalculus.squareCurve F2FundamentalCalculus.squareSlope x y =
+    (y.val - x.val) * (y.val - x.val)
+F2FundamentalCalculus.remainder_sub.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (F G g h : F2IntervalDomain.UnitPoint R → R)
+  (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (fun t => F t - G t) (fun t => g t - h t) x y =
+    F2FundamentalCalculus.remainder F g x y - F2FundamentalCalculus.remainder G h x y
+F2FundamentalCalculus.peak_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder F2FundamentalCalculus.peakCurve F2FundamentalCalculus.peakSlope x y =
+    -((y.val - x.val) * (y.val - x.val))
+F2FundamentalCalculus.bowl_remainder.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) (x y : F2IntervalDomain.UnitPoint R) :
+  F2FundamentalCalculus.remainder (F2FundamentalCalculus.bowlCurve c) (F2FundamentalCalculus.bowlSlope c) x y =
+    (y.val - x.val) * (y.val - x.val)
+F2FundamentalCalculus.square_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] :
+  F2FundamentalCalculus.LinearControl F2FundamentalCalculus.squareCurve F2FundamentalCalculus.squareSlope
+    F2FundamentalCalculus.identityModulus
+F2FundamentalCalculus.peak_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] :
+  F2FundamentalCalculus.LinearControl F2FundamentalCalculus.peakCurve F2FundamentalCalculus.peakSlope
+    F2FundamentalCalculus.identityModulus
+F2FundamentalCalculus.bowl_control.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R] [Std.LawfulOrderLT R]
+  [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R] (c : R) :
+  F2FundamentalCalculus.LinearControl (F2FundamentalCalculus.bowlCurve c) (F2FundamentalCalculus.bowlSlope c)
+    F2FundamentalCalculus.identityModulus
+F2FundamentalCalculus.positive_constant_not_small.{u} {R : Type u} [Lean.Grind.Field R] [LE R] [LT R]
+  [Std.LawfulOrderLT R] [Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] [DecidableLE R]
+  (w : F2FundamentalCalculus.Modulus R) {c : R} (hc : 0 < c) (h : ∀ (t : R), w.value t = c) : False
+F2FundamentalCalculus.jump_aligned_and_coarse :
+  F2FundamentalCalculus.aligned.sum (F2FundamentalCalculus.linear F2FundamentalCalculus.jumpDensity) =
+      F2FundamentalCalculus.increment F2FundamentalCalculus.jumpPrimitive F2IntervalDomain.leftEnd
+        F2IntervalDomain.rightEnd ∧
+    F2FundamentalCalculus.coarse.sum (F2FundamentalCalculus.linear F2FundamentalCalculus.jumpDensity) ≠
+      F2FundamentalCalculus.increment F2FundamentalCalculus.jumpPrimitive F2IntervalDomain.leftEnd
+        F2IntervalDomain.rightEnd
+F2FundamentalCalculus.jump_opposite_slopes :
+  F2FundamentalCalculus.increment F2FundamentalCalculus.jumpPrimitive F2FundamentalCalculus.quarter
+          F2IntervalDomain.midpoint /
+        (F2IntervalDomain.midpoint.val - F2FundamentalCalculus.quarter.val) =
+      1 ∧
+    F2FundamentalCalculus.increment F2FundamentalCalculus.jumpPrimitive F2IntervalDomain.midpoint
+          F2FundamentalCalculus.threeQuarters /
+        (F2FundamentalCalculus.threeQuarters.val - F2IntervalDomain.midpoint.val) =
+      -1
+F2FundamentalCalculus.jump_no_derivative :
+  ¬∃ v, F2IntervalDomain.HasUnitDerivAt F2FundamentalCalculus.jumpPrimitive F2IntervalDomain.midpoint v
+F2FundamentalCalculus.jump_no_vanishing_control (g : F2IntervalDomain.UnitPoint Rat → Rat)
+  (w : F2FundamentalCalculus.Modulus Rat) : ¬F2FundamentalCalculus.LinearControl F2FundamentalCalculus.jumpPrimitive g w
+F2FundamentalCalculus.peak_and_bowl_at_midpoint :
+  F2FundamentalCalculus.peakSlope F2IntervalDomain.midpoint = 0 ∧
+    F2FundamentalCalculus.bowlSlope WitnessedDifference.ActivationScore.mid F2IntervalDomain.midpoint = 0 ∧
+      F2FundamentalCalculus.remainder F2FundamentalCalculus.peakCurve F2FundamentalCalculus.peakSlope
+            F2IntervalDomain.midpoint F2FundamentalCalculus.threeQuarters <
+          0 ∧
+        0 <
+          F2FundamentalCalculus.remainder (F2FundamentalCalculus.bowlCurve WitnessedDifference.ActivationScore.mid)
+            (F2FundamentalCalculus.bowlSlope WitnessedDifference.ActivationScore.mid) F2IntervalDomain.midpoint
+            F2FundamentalCalculus.threeQuarters

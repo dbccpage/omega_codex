@@ -1,0 +1,343 @@
+{
+  "status": "VERIFIED_FINITE",
+  "evidence_tag": "ran",
+  "scope": "Exact offline arithmetic for specified planning distributions and a conditional analytical test. No agent outcomes were measured.",
+  "analysis": {
+    "score": [
+      "favorable=1",
+      "unfavorable=-1",
+      "tie=0"
+    ],
+    "fixed_assigned_units": true,
+    "assumptions": [
+      "Independent pairs or predeclared independent bounded cluster units",
+      "Population target equals the average of the assigned units’ expectations",
+      "Null and multipliers fixed before outcomes"
+    ],
+    "grid_multipliers": [
+      2,
+      4,
+      8,
+      12
+    ],
+    "component_multipliers": {
+      "numerators": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "denominator": 8
+    },
+    "rejection_e_value": 240,
+    "tail_tests": 12,
+    "family_error_upper_ratio": {
+      "numerator": 1,
+      "denominator": 20
+    }
+  },
+  "planning_distributions": [
+    {
+      "id": "H1",
+      "margin": "1/5",
+      "n": 120,
+      "original": [
+        30,
+        10,
+        60
+      ],
+      "strong": [
+        34,
+        6,
+        60
+      ],
+      "zero": [
+        20,
+        20,
+        60
+      ]
+    },
+    {
+      "id": "H2",
+      "margin": "3/25",
+      "n": 160,
+      "original": [
+        16,
+        4,
+        80
+      ],
+      "strong": [
+        25,
+        5,
+        70
+      ],
+      "zero": [
+        10,
+        10,
+        80
+      ]
+    },
+    {
+      "id": "H3",
+      "margin": "1/10",
+      "n": 244,
+      "original": [
+        15,
+        5,
+        80
+      ],
+      "strong": [
+        20,
+        5,
+        75
+      ],
+      "zero": [
+        10,
+        10,
+        80
+      ]
+    }
+  ],
+  "distribution_weight_order": [
+    "win",
+    "loss",
+    "tie"
+  ],
+  "heterogeneous_fixture_probabilities_per_20": [
+    [
+      0,
+      0,
+      20
+    ],
+    [
+      0,
+      10,
+      10
+    ],
+    [
+      0,
+      20,
+      0
+    ],
+    [
+      5,
+      5,
+      10
+    ],
+    [
+      10,
+      0,
+      10
+    ],
+    [
+      20,
+      0,
+      0
+    ]
+  ],
+  "probabilities": [
+    {
+      "id": "H1",
+      "case_id": "boundary",
+      "n": 120,
+      "basis_points_rounded_down": 1
+    },
+    {
+      "id": "H1",
+      "case_id": "strong",
+      "n": 120,
+      "basis_points_rounded_down": 186
+    },
+    {
+      "id": "H1",
+      "case_id": "refute-zero",
+      "n": 120,
+      "basis_points_rounded_down": 4002
+    },
+    {
+      "id": "H1",
+      "case_id": "strong",
+      "n": 240,
+      "basis_points_rounded_down": 696
+    },
+    {
+      "id": "H1",
+      "case_id": "strong",
+      "n": 480,
+      "basis_points_rounded_down": 2470
+    },
+    {
+      "id": "H1",
+      "case_id": "strong",
+      "n": 960,
+      "basis_points_rounded_down": 7556
+    },
+    {
+      "id": "H1",
+      "case_id": "strong",
+      "n": 1440,
+      "basis_points_rounded_down": 9498
+    },
+    {
+      "id": "H2",
+      "case_id": "boundary",
+      "n": 160,
+      "basis_points_rounded_down": 1
+    },
+    {
+      "id": "H2",
+      "case_id": "strong",
+      "n": 160,
+      "basis_points_rounded_down": 499
+    },
+    {
+      "id": "H2",
+      "case_id": "refute-zero",
+      "n": 160,
+      "basis_points_rounded_down": 3499
+    },
+    {
+      "id": "H2",
+      "case_id": "strong",
+      "n": 320,
+      "basis_points_rounded_down": 2007
+    },
+    {
+      "id": "H2",
+      "case_id": "strong",
+      "n": 640,
+      "basis_points_rounded_down": 6003
+    },
+    {
+      "id": "H2",
+      "case_id": "strong",
+      "n": 1280,
+      "basis_points_rounded_down": 9772
+    },
+    {
+      "id": "H3",
+      "case_id": "boundary",
+      "n": 244,
+      "basis_points_rounded_down": 1
+    },
+    {
+      "id": "H3",
+      "case_id": "strong",
+      "n": 244,
+      "basis_points_rounded_down": 239
+    },
+    {
+      "id": "H3",
+      "case_id": "refute-zero",
+      "n": 244,
+      "basis_points_rounded_down": 3877
+    },
+    {
+      "id": "H3",
+      "case_id": "strong",
+      "n": 488,
+      "basis_points_rounded_down": 833
+    },
+    {
+      "id": "H3",
+      "case_id": "strong",
+      "n": 976,
+      "basis_points_rounded_down": 3528
+    },
+    {
+      "id": "H3",
+      "case_id": "strong",
+      "n": 1952,
+      "basis_points_rounded_down": 8335
+    },
+    {
+      "id": "H3",
+      "case_id": "strong",
+      "n": 2928,
+      "basis_points_rounded_down": 9752
+    }
+  ],
+  "frontier_count_cells": 50557,
+  "independent": {
+    "locked_probabilities": [
+      {
+        "id": "H1",
+        "n": 120,
+        "label": "boundary",
+        "basis_points_rounded_down": 1
+      },
+      {
+        "id": "H1",
+        "n": 120,
+        "label": "strong",
+        "basis_points_rounded_down": 186
+      },
+      {
+        "id": "H1",
+        "n": 120,
+        "label": "refute-zero",
+        "basis_points_rounded_down": 4002
+      },
+      {
+        "id": "H2",
+        "n": 160,
+        "label": "boundary",
+        "basis_points_rounded_down": 1
+      },
+      {
+        "id": "H2",
+        "n": 160,
+        "label": "strong",
+        "basis_points_rounded_down": 499
+      },
+      {
+        "id": "H2",
+        "n": 160,
+        "label": "refute-zero",
+        "basis_points_rounded_down": 3499
+      },
+      {
+        "id": "H3",
+        "n": 244,
+        "label": "boundary",
+        "basis_points_rounded_down": 1
+      },
+      {
+        "id": "H3",
+        "n": 244,
+        "label": "strong",
+        "basis_points_rounded_down": 239
+      },
+      {
+        "id": "H3",
+        "n": 244,
+        "label": "refute-zero",
+        "basis_points_rounded_down": 3877
+      }
+    ],
+    "heterogeneous_tuples": 7776,
+    "tuples_under_mean_bound": 3888
+  },
+  "toolchain": {
+    "cargo": "1.99.0",
+    "rustc": "1.99.0",
+    "num_bigint": "0.4.8",
+    "node": "25.3.0"
+  },
+  "commands": [
+    {
+      "command": "cargo run --offline --quiet --manifest-path SCRATCH/Cargo.toml",
+      "exit_code": 0
+    },
+    {
+      "command": "node ./check.cjs",
+      "exit_code": 0
+    }
+  ],
+  "scratch_sha256": {
+    "src/main.rs": "e975656808f9429b654a98146314718ac2829d4e824f78b4b2bebf90cc7231a0",
+    "Cargo.toml": "2e5a835f9b2c3c7ba13f6ef92434c37d88827e09d7a2085192fdcabe7344956b",
+    "check.cjs": "049357a989c50ba0e33878958d0e20a09e506738652a37905fda6c5710d3c1ac",
+    "results.tsv": "fd76a1cfd6cebe6f86046fd5a11faae0156f273afd8b9f0cb4beb3a6ed5d355b"
+  }
+}

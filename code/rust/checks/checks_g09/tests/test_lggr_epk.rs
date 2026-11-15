@@ -1080,7 +1080,7 @@ fn bound_bytes(bytes: &[u8], row: &Value) -> bool {
 fn source_inventory_and_execution_inputs_have_complete_custody() {
     use sha2::{Digest, Sha256};
     let manifest: Value =
-        serde_json::from_slice(&fs::read(root().join(DIR).join("source_custody.json")).unwrap())
+        serde_json::from_slice(&fs::read(root().join(DIR).join("p3_integration_source_custody.json")).unwrap())
             .unwrap();
     assert_eq!(
         manifest["source_commit"],

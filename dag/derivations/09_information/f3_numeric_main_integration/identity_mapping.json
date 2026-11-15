@@ -1,0 +1,21 @@
+{
+  "schema": "omega.lggr.scoped_identifier_mapping/1",
+  "historical_f3": {
+    "repository": "dbccpage/omega_codex",
+    "commit": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+    "id": "DER-9127",
+    "code": "LGGR-F3-CONDITIONAL-SINGLE-CROSSING"
+  },
+  "current_f3": {
+    "id": "DER-9132",
+    "introduced_by_pr": 174,
+    "verified_merge": "0de37892dd09d70472475ded5ed134c96b9f806b"
+  },
+  "current_f2": {
+    "id": "DER-9127",
+    "introduced_by_pr": 184,
+    "merge": "bc63c8707b54d93cf05c54ca6444547be3dc56e3"
+  },
+  "rule": "Resolve historical F3 identifiers only with their recorded commit. DER-9127 on current main denotes F2. This record changes no theorem or historical receipt.",
+  "lggr_deletion_eligible": false
+}

@@ -84,7 +84,7 @@ The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 Normal checks leave committed receipts unchanged. The S4 capability extension
 changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
+`s4/review/f5_main_integration/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
 historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
 the separate PR stack integration regression/circuit receipts after a source review. Do not use it
 to refresh historical receipts or to conceal a failing comparison.
@@ -222,3 +222,57 @@ They are not default Lake roots or new registered DER nodes. Keep the F2 checks
 above enabled. No compatible constructed real host was identified under the
 current policy; `complete_f2_import` remains false. Review this audit before
 choosing a host construction or changing the dependency/axiom policy.
+
+## F2 interval-domain slice
+
+[The interval-domain report](dag/derivations/09_information/f2_interval_domain/README.md)
+states the subtype derivative, extension-independence theorem, interior F2 result
+and boundary counterexamples. Run this required slice check explicitly:
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_interval_domain -- --include-ignored --test-threads=1
+```
+
+The check builds the existing ActivationScore dependency and explicitly compiles
+the scoped module, checks all 24 theorem axiom reports and source bindings,
+rejects eight mutants, and runs the exact Rust/Lean extension comparison.
+The three ignored Lean tests must be enabled; `lake build` alone does not cover
+this scoped module. This command is not automatically selected by the shared
+`ci/gates.toml` catalog, whose bytes are bound into historical product receipts.
+Real-host specialization remains open. The subsequent DER-9127 registration
+uses a separate receipt; the original slice evidence remains unchanged.
+
+## F2 interval registration
+
+[DER-9127](dag/derivations/09_information/f2_interval_registration/README.md)
+registers the 24 existing scoped theorems, with explicit source/import hashes,
+theorem types and axiom dependencies. Run all three suites with Lean enabled:
+
+```powershell
+$env:OMEGA_TEST_LEAN_MUTATIONS='1'
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_registration --test test_f2_interval_domain --test test_f2_calculus -- --include-ignored --test-threads=1
+```
+
+Also run the F2 receipt verifications, Rust workspace and Lean builds, DAG/Atlas
+checks and graph regressions above. The source remains outside the default Lake
+roots, so `lake build` alone does not check it. Historical receipts and the shared
+product-gate catalog remain unchanged. Real-host specialization is still open.
+
+## F2 fundamental theorem of calculus
+
+[The scoped FTC report](dag/derivations/09_information/f2_fundamental_calculus/README.md)
+states the finite telescope, mesh error bound, refinement theorem and both
+conditional FTC directions. Completion, cofinal schedules and uniform local
+control are explicit inputs; no real host is constructed. Run:
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_fundamental_calculus -- --include-ignored --test-threads=1
+```
+
+This command compiles the scoped dependency and proof, audits all 70 theorem
+types/axioms, executes 787 exact Lean/Rust comparison rows and rejects the
+specified source and table corruptions. The module is not a default Lake root
+or registered DER node. Also run the existing F2 registration/interval/calculus
+checks above, both registered F2 receipt verifications, the Rust workspace and
+Lean builds, Fisher test compilation and DAG/Atlas regressions. Normal tests
+preserve all receipts. Report the results and remaining gaps before proceeding.

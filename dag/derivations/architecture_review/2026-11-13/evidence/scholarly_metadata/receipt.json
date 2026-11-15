@@ -1,0 +1,2065 @@
+{
+  "status": "VERIFIED_FINITE",
+  "evidence_tag": "ran",
+  "scope": "Git-tree citation and release-metadata identity across seven pinned repositories. Package comparisons use regular tracked relative paths, Git blobs and file modes.",
+  "tools": [
+    "Git 2.54.0.windows.1",
+    "Node.js 25.3.0"
+  ],
+  "commands": [
+    {
+      "command": "node inventory.cjs DAG.json REPOS CODEX OUTPUT.json",
+      "exit_code": 0
+    },
+    {
+      "command": "node metadata.cjs DAG.json REPOS CODEX OUTPUT.json",
+      "exit_code": 0
+    },
+    {
+      "command": "node join.cjs METADATA.json REPOS CODEX OUTPUT.json",
+      "exit_code": 0
+    },
+    {
+      "command": "node packages.cjs CROSSWALK.json REPOS CODEX OUTPUT.json",
+      "exit_code": 0
+    }
+  ],
+  "scratch_scripts_sha256": {
+    "inventory.cjs": "62b97c93b38fb5bacf613b776206ef46df126e81e9784e2da20a022106d619aa",
+    "metadata.cjs": "6ad11c4c2e34e4ca27c4bb899417ad46c38394a5e2373a7a0c8f7f1cdef26730",
+    "join.cjs": "01c76b879615d6e5b411bdfded360438f4c0ba6bf43f7e396f64f35d7d8fe084",
+    "packages.cjs": "0d5f3cafc69f05bb9d71117a42c3eab9761b9a090e08e9881837c04647ba98a2"
+  },
+  "repositories": {
+    "anomalon": {
+      "pin": "063b897e8bd41368c808b0ea7af3033c87079144",
+      "cff_files": 2,
+      "doi_fields": 0,
+      "zenodo_metadata_files": 2
+    },
+    "proposal_fidelity_protocol_pfp": {
+      "pin": "0e47e7fe9bdfa39815ee2a73e553f50a224f763f",
+      "cff_files": 2,
+      "doi_fields": 2,
+      "zenodo_metadata_files": 39
+    },
+    "local_green_global_red_lggr": {
+      "pin": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+      "cff_files": 3,
+      "doi_fields": 3,
+      "zenodo_metadata_files": 21
+    },
+    "omega_codex": {
+      "pin": "368ce91b501b69ef8a09bab567e964514fc33a51",
+      "cff_files": 10,
+      "doi_fields": 6,
+      "zenodo_metadata_files": 36
+    },
+    "cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence": {
+      "pin": "16e81caa5226b4b97bd4c92bcb55b2b85719d64d",
+      "cff_files": 1,
+      "doi_fields": 0,
+      "zenodo_metadata_files": 5
+    },
+    "19L57G1": {
+      "pin": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+      "cff_files": 0,
+      "doi_fields": 0,
+      "zenodo_metadata_files": 0
+    },
+    "theory_of_finite_quantum_mechanics": {
+      "pin": "99eeda8e8f2bcacac60bac36c96c76513c066cae",
+      "cff_files": 3,
+      "doi_fields": 1,
+      "zenodo_metadata_files": 6
+    }
+  },
+  "doi_fields": 12,
+  "unique_cff_dois": 8,
+  "shared_cff_dois": [
+    {
+      "doi": "10.5281/zenodo.23604900",
+      "classification": "identical_citation_bytes",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff",
+          "blob": "33044e8eb12d865830c208dddac7a07af69aa7ae",
+          "sha256": "66bebae72db5784b9c427c9e01b0f5c2e5ce22bbee9e0ef75b26f32588af27d9",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604900",
+          "doi_line": 10,
+          "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+          "version": "2.0.5",
+          "type": "article"
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/CITATION.cff",
+          "blob": "33044e8eb12d865830c208dddac7a07af69aa7ae",
+          "sha256": "66bebae72db5784b9c427c9e01b0f5c2e5ce22bbee9e0ef75b26f32588af27d9",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604900",
+          "doi_line": 10,
+          "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+          "version": "2.0.5",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23604797",
+      "classification": "identical_citation_bytes",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/CITATION.cff",
+          "blob": "b8eec9c96af66bc74d11824ffde4435212a3d156",
+          "sha256": "590de1f3ea216ac09f26b7369e18a1e12b0d97260d4581524504f3d93ea106ad",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604797",
+          "doi_line": 10,
+          "title": "Observer-relative control of cochain residuals",
+          "version": "2.1.3",
+          "type": "article"
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/019_observer_robust_control_of_obstruction_diagnostics/CITATION.cff",
+          "blob": "b8eec9c96af66bc74d11824ffde4435212a3d156",
+          "sha256": "590de1f3ea216ac09f26b7369e18a1e12b0d97260d4581524504f3d93ea106ad",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604797",
+          "doi_line": 10,
+          "title": "Observer-relative control of cochain residuals",
+          "version": "2.1.3",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.23604860",
+      "classification": "identical_citation_bytes",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
+          "blob": "283b50a8256c4db56d032c200b892edad2c0f8f6",
+          "sha256": "369d97c66bf0b434ae2dd49a2d3a1c7f2d10fa5cba0086c80a4c5900bb068635",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604860",
+          "doi_line": 10,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "version": "2.0.5",
+          "type": "article"
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
+          "blob": "283b50a8256c4db56d032c200b892edad2c0f8f6",
+          "sha256": "369d97c66bf0b434ae2dd49a2d3a1c7f2d10fa5cba0086c80a4c5900bb068635",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604860",
+          "doi_line": 10,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "version": "2.0.5",
+          "type": "article"
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff",
+          "blob": "283b50a8256c4db56d032c200b892edad2c0f8f6",
+          "sha256": "369d97c66bf0b434ae2dd49a2d3a1c7f2d10fa5cba0086c80a4c5900bb068635",
+          "nonblank_lines": 12,
+          "doi": "10.5281/zenodo.23604860",
+          "doi_line": 10,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "version": "2.0.5",
+          "type": "article"
+        }
+      ]
+    }
+  ],
+  "metadata_fields_read": 109,
+  "normalized_title_groups": [
+    {
+      "title": "Discrete Deformation Calculus: A Finite Trace Calculus for Obstruction Handling",
+      "items": [
+        {
+          "repo": "anomalon",
+          "path": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/zenodo_metadata.json",
+          "blob": "7336a0e1097929fcf84299f179fdfd5b64116332",
+          "sha256": "af6e509244ca2e189aadd2549ec70429884a5d8a108cfd4ab56e00264cbc22ac",
+          "lines": 41,
+          "title": "Discrete Deformation Calculus: A Finite Trace Calculus for Obstruction Handling",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/zenodo_metadata.json",
+          "blob": "7336a0e1097929fcf84299f179fdfd5b64116332",
+          "sha256": "af6e509244ca2e189aadd2549ec70429884a5d8a108cfd4ab56e00264cbc22ac",
+          "lines": 41,
+          "title": "Discrete Deformation Calculus: A Finite Trace Calculus for Obstruction Handling",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "anomalon",
+            "root": "omega_engine_research_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package",
+            "tracked_files": 86
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package",
+            "tracked_files": 82
+          },
+          "same_relative_path_bytes": 77,
+          "changed_relative_paths": [
+            {
+              "path": "CITATION.cff",
+              "from": "8d9b6da91e03d5e0004bd93efdd575bd489422ee",
+              "to": "bcbcb771debd058fc8a5314acc6d14bdb544e292",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "discrete_deformation_calculus.tex",
+              "from": "069aadc7a11b4401380e0f27d25015b1d4d9b2b2",
+              "to": "0b717f9a562e32a4c60f2f9026959efe9ed67959",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "discrete_deformation_calculus_change_log.md.txt",
+              "from": "c41eee37cf989db433f19687e094fd283f8e5efa",
+              "to": "18c7f9f54a9a99fa1cfc4dec30ecedb280b38290",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "docs/eadc.yaml",
+              "from": "2c17017967109c5b599e5568e5e86de2212c8e95",
+              "to": "a0afbfa0450162bd99c26099ee36b437d2412520",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "docs/references.md",
+              "from": "e1a9bb862144cbfb852f1d379f6625cb81209145",
+              "to": "ba4a868fa2af8c255ffd7ecb40471c8725b14b43",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            ".gitattributes",
+            ".gitignore",
+            "discrete_deformation_calculus_2026-10-03.zip",
+            "lean4/.gitignore"
+          ],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "omega_codex",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Algorithm Prime Triad: Candidate Intake, Adapter Descent, and Continuation Control",
+      "items": [
+        {
+          "repo": "anomalon",
+          "path": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/zenodo_metadata.json",
+          "blob": "3fe344c9988abcb8729bf5406094eeaaca79f363",
+          "sha256": "96194b99be17a85a8e6ae8c9372ed4632c23f3f27e5ec43ba9b9895ea53ad60a",
+          "lines": 33,
+          "title": "Algorithm Prime Triad: Candidate Intake, Adapter Descent, and Continuation Control",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/zenodo_metadata.json",
+          "blob": "3fe344c9988abcb8729bf5406094eeaaca79f363",
+          "sha256": "96194b99be17a85a8e6ae8c9372ed4632c23f3f27e5ec43ba9b9895ea53ad60a",
+          "lines": 33,
+          "title": "Algorithm Prime Triad: Candidate Intake, Adapter Descent, and Continuation Control",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "anomalon",
+            "root": "omega_engine_research_papers/infrastructure/workbench/reference_sources/prime_algorithm_package",
+            "tracked_files": 48
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package",
+            "tracked_files": 46
+          },
+          "same_relative_path_bytes": 44,
+          "changed_relative_paths": [
+            {
+              "path": "CITATION.cff",
+              "from": "06b7827c90b47e22524c431f42dbd53c9cd68b80",
+              "to": "4c287528b341ef62c317ce21b7870d87166e7fea",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "code/oe_prime_algorithms.py",
+              "from": "b853d4ab7b30e288b63eccff40c620b3603a3f54",
+              "to": "ea3be1ed2d06f1a7b64b55116fbe692fd1af1f6d",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            "lean4/.gitignore",
+            "oe_prime_algorithms_1.0.0_deposit.zip"
+          ],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "omega_codex",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/zenodo_metadata.json",
+          "blob": "f161824ead1aa913459c3214c9f6f6947f71f94f",
+          "sha256": "19f3068c02154f1da03e66d030f9eac829cd98bfb2b5a0822250f0942e15e61f",
+          "lines": 49,
+          "title": "From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/zenodo_metadata.json",
+          "blob": "4210e1a8de8986838486d3dcd078ddc800a86e00",
+          "sha256": "d4742a4be68144f636d2f982abefb7f5bfc2744c89de725582133bccc1828e52",
+          "lines": 49,
+          "title": "From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [
+        {
+          "from": "f161824ead1aa913459c3214c9f6f6947f71f94f",
+          "to": "4210e1a8de8986838486d3dcd078ddc800a86e00",
+          "json_fields": [
+            "/related_identifiers/2/identifier"
+          ],
+          "from_nonblank_lines": 49,
+          "to_nonblank_lines": 49,
+          "raw_line_diff": {
+            "removed": 1,
+            "added": 1,
+            "changed_lines": [
+              {
+                "from_line": 43,
+                "to_line": 43
+              }
+            ]
+          }
+        }
+      ],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects",
+            "tracked_files": 107
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves",
+            "tracked_files": 106
+          },
+          "same_relative_path_bytes": 91,
+          "changed_relative_paths": [
+            {
+              "path": "MANIFEST.sha256",
+              "from": "32918776f863998dadf0b328f33a0ce9a9119b7a",
+              "to": "9f81b31c8bea671448e4ced42c886b0a43c6ac44",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "README.md",
+              "from": "e4c8e1456dc1427ad10d0463390818745cd02b0a",
+              "to": "07b8bd4770a481edc278a3c36fc0f16622b341c9",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "SHA256SUMS",
+              "from": "8f6dae7467b7f1ba3d15cdda41d3578fe726ff6a",
+              "to": "3d5ca45aaf23493af1b3137a8451eccb4a535a1c",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "code/five_derivations_verification.json",
+              "from": "d00f72896736ae706623c905a6edac32fc67a499",
+              "to": "db59264a9c5b6795a41c23fc0c4cdfa8c08e01dd",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "code/loss_incidence_angles_verification.json",
+              "from": "b85b50975a86d9c73958b29cf8f54f8efa7d73f3",
+              "to": "19d416acbaa803cd7297ed986eeda0057197f253",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "code/monograph_narrative_harmonizer.py",
+              "from": "a8818752797f00ea35ded6fc55443b770df5d09c",
+              "to": "582658ec151a2aa503576de2ad93ce5e776e9509",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "code/operator_incidence_pr_review.json",
+              "from": "f250c38187bc6eacb44db0fa2172b4598b0d9285",
+              "to": "f5931688d02ec1fca60dfb5f131d04dd72b6d16b",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "code/operator_incidence_verification.json",
+              "from": "f13e00b62d7ae0bbe046304df060f8f48600e2c9",
+              "to": "2a5fc99ec9e8f8ec458120c2c5dd29aa57e02a4e",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "covering_edge_descent_change_log.md",
+              "from": "f217dfe40fc709948f8341eaad99d4f2bd1cc0f1",
+              "to": "f8b5544c83c611ccbb234c8020e5b3df9aa0f096",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "lean4/Census.lean",
+              "from": "741a127f1d255cb0157bc927082128ef552566a9",
+              "to": "badab4eced19c6d84529ef135fda9e130a625350",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "lean4/manifest.json",
+              "from": "2a597e90275534b69ab6842c15f21931129f2187",
+              "to": "a190f954e7c2633164c1e5a6bc23e05c56e8a237",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "scripts/rebuild_release.py",
+              "from": "5f38ae25026531267f0d308063a0954c1b5950e3",
+              "to": "bb87fe97ccd28cc394c69896014f1f031acc0d8b",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "scripts/verify_package.py",
+              "from": "64a4763e8f5386f5a85bd7fd6c00fd374276f647",
+              "to": "ff5a9be158a43c05e4fb21eb384ddf0f788888a1",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "zenodo_metadata.json",
+              "from": "f161824ead1aa913459c3214c9f6f6947f71f94f",
+              "to": "4210e1a8de8986838486d3dcd078ddc800a86e00",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            "001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects.md",
+            "001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects.zip"
+          ],
+          "second_only": [
+            "covering_edge_descent_to_functorial_presheaves.md"
+          ],
+          "renamed_only_path_matches": [
+            [
+              "001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects.md",
+              "covering_edge_descent_to_functorial_presheaves.md"
+            ]
+          ]
+        }
+      ],
+      "proposed_owner": "omega_codex",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Operator Lifts Trace Metrics and Representation Limits",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/005_operator_lifts_trace_metrics_and_representation_limits/zenodo_metadata.json",
+          "blob": "4a93a82958a376643004d68ee718a062a3b33ed7",
+          "sha256": "3e4916eedceebb9a643e5846cea8a7af9ab0a9e5324280daf11770e0bd81cba2",
+          "lines": 35,
+          "title": "Operator Lifts Trace Metrics and Representation Limits",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/013_operator_lifts_trace_metrics_and_representation_limits/zenodo_metadata.json",
+          "blob": "4a93a82958a376643004d68ee718a062a3b33ed7",
+          "sha256": "3e4916eedceebb9a643e5846cea8a7af9ab0a9e5324280daf11770e0bd81cba2",
+          "lines": 35,
+          "title": "Operator Lifts Trace Metrics and Representation Limits",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/005_operator_lifts_trace_metrics_and_representation_limits",
+            "tracked_files": 33
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/013_operator_lifts_trace_metrics_and_representation_limits",
+            "tracked_files": 45
+          },
+          "same_relative_path_bytes": 33,
+          "changed_relative_paths": [],
+          "first_only": [],
+          "second_only": [
+            "LICENSE",
+            "code/deposit_paths.py",
+            "code/tests/__init__.py",
+            "code/verify_witnesses.py",
+            "docs/quick_start.md",
+            "docs/witnesses/check_receipt.json",
+            "docs/witnesses/cycle_certificates.json",
+            "lean4/lean-toolchain",
+            "scripts/build_pdf.py",
+            "scripts/obstruction-preamble.tex",
+            "scripts/regen_sha256sums.py",
+            "tools/rebuild_release.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/zenodo_metadata.json",
+          "blob": "5a18c8fafed26dc8c901840895206bfd0a45a1df",
+          "sha256": "a0f2eb0972372cb8b826577d918b569927658312bfd18dd166f63b6521fb5495",
+          "lines": 49,
+          "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/zenodo_metadata.json",
+          "blob": "479caa611b86020a45c3af6a6b11d5c72dc89001",
+          "sha256": "ef57df821ba2ed956e29698a1b0bab584433dc607a5d37ed7d7acb45c67b2227",
+          "lines": 50,
+          "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+          "doi": "10.5281/zenodo.23604900",
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/zenodo_metadata.json",
+          "blob": "5a18c8fafed26dc8c901840895206bfd0a45a1df",
+          "sha256": "a0f2eb0972372cb8b826577d918b569927658312bfd18dd166f63b6521fb5495",
+          "lines": 49,
+          "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/zenodo_metadata.json",
+          "blob": "479caa611b86020a45c3af6a6b11d5c72dc89001",
+          "sha256": "ef57df821ba2ed956e29698a1b0bab584433dc607a5d37ed7d7acb45c67b2227",
+          "lines": 50,
+          "title": "Proposal selection and continuation-stable diagnostics on finite graphs",
+          "doi": "10.5281/zenodo.23604900",
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems",
+            "tracked_files": 70
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems",
+            "tracked_files": 78
+          },
+          "same_relative_path_bytes": 63,
+          "changed_relative_paths": [
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/final_verification.txt",
+              "from": "b9bea846ad2601cc96072577f22c27973d710234",
+              "to": "1f9774c6d7edb5d83491f58e16e9e4a1e05cd1d1",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/staged_rebuild.txt",
+              "from": "e99b201f05a6dd03967a897244697b142d08a1cc",
+              "to": "fffc307f47540bef38285cf14e9f50c3d6d968ae",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/staged_repeat_build.txt",
+              "from": "e99b201f05a6dd03967a897244697b142d08a1cc",
+              "to": "fffc307f47540bef38285cf14e9f50c3d6d968ae",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/staged_tests.txt",
+              "from": "e7c5c1054e0f70381ed629e533b283dd64e55a0c",
+              "to": "5ccbbf65603691ba3b3d1b600906cfccad893e31",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/staged_verification.txt",
+              "from": "e46b71a354e772e2fe923458dcfc896a4fa42713",
+              "to": "464e559670b7226dbb07b901e4fcdaa7c041bb94",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/unchanged_lean_sources.json",
+              "from": "2afff8add4f4067247f9890e2d1b2793008e9e16",
+              "to": "1801b178755dbba0b4a76c79a338413638bc810d",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604900/verification.json",
+              "from": "aaaeab64066b0cda8748fcad63f01454f5432022",
+              "to": "0cde4ada9fb6be9818cd9d8e83472ad3b59fe469",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [
+            ".gitattributes",
+            "LICENSE",
+            "LICENSE-CODE",
+            "_support/history/previous_code_init.py.txt",
+            "code/deposit_paths.py",
+            "code/tests/__init__.py",
+            "lean4/lean-toolchain",
+            "operator_proposals.aux"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Candidate selection with residual and constraint diagnostics",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/zenodo_metadata.json",
+          "blob": "8c982f8bbfcc78bcc18be3ac1d0e0794c6ce525d",
+          "sha256": "8e819238bb222181352e3ee6dfa6fb0d3e3600bebcac3e570bcd7520c6178b5a",
+          "lines": 49,
+          "title": "Candidate selection with residual and constraint diagnostics",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/zenodo_metadata.json",
+          "blob": "8c982f8bbfcc78bcc18be3ac1d0e0794c6ce525d",
+          "sha256": "8e819238bb222181352e3ee6dfa6fb0d3e3600bebcac3e570bcd7520c6178b5a",
+          "lines": 49,
+          "title": "Candidate selection with residual and constraint diagnostics",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+            "tracked_files": 43
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+            "tracked_files": 49
+          },
+          "same_relative_path_bytes": 43,
+          "changed_relative_paths": [],
+          "first_only": [],
+          "second_only": [
+            "LICENSE",
+            "LICENSE-TOOLS",
+            "code/deposit_paths.py",
+            "code/tests/__init__.py",
+            "constraint_regulation.aux",
+            "lean4/lean-toolchain"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Observer-relative control of cochain residuals",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/zenodo_metadata.json",
+          "blob": "bef7f3b8c156ed1ba9b5ada6235a22d391b706ad",
+          "sha256": "052d27d9e8bbfa4143cfa0764d4fdbbcc2d76d34a55432f3b12bee50f7a47b97",
+          "lines": 51,
+          "title": "Observer-relative control of cochain residuals",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/zenodo_metadata.json",
+          "blob": "d1bda5e4d684745c96a56a50a180ba43bbdd2611",
+          "sha256": "e3ed728f1d7ad887076e57600b5f44218f74afb156621c78f156e194ad9c2e64",
+          "lines": 46,
+          "title": "Observer-relative control of cochain residuals",
+          "doi": "10.5281/zenodo.23604797",
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/019_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/zenodo_metadata.json",
+          "blob": "bef7f3b8c156ed1ba9b5ada6235a22d391b706ad",
+          "sha256": "052d27d9e8bbfa4143cfa0764d4fdbbcc2d76d34a55432f3b12bee50f7a47b97",
+          "lines": 51,
+          "title": "Observer-relative control of cochain residuals",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/019_observer_robust_control_of_obstruction_diagnostics/zenodo_metadata.json",
+          "blob": "d1bda5e4d684745c96a56a50a180ba43bbdd2611",
+          "sha256": "e3ed728f1d7ad887076e57600b5f44218f74afb156621c78f156e194ad9c2e64",
+          "lines": 46,
+          "title": "Observer-relative control of cochain residuals",
+          "doi": "10.5281/zenodo.23604797",
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics",
+            "tracked_files": 71
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/019_observer_robust_control_of_obstruction_diagnostics",
+            "tracked_files": 78
+          },
+          "same_relative_path_bytes": 64,
+          "changed_relative_paths": [
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/final_verification.txt",
+              "from": "b9bea846ad2601cc96072577f22c27973d710234",
+              "to": "1f9774c6d7edb5d83491f58e16e9e4a1e05cd1d1",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/staged_rebuild.txt",
+              "from": "2edfc9c27a387011f3a2c666cb626ece5498a82f",
+              "to": "ff94f47243c60cc246fd6c559cbd48713e47fa7f",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/staged_repeat_build.txt",
+              "from": "2edfc9c27a387011f3a2c666cb626ece5498a82f",
+              "to": "ff94f47243c60cc246fd6c559cbd48713e47fa7f",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/staged_tests.txt",
+              "from": "37b52682117ac9faddc2ad153096ca56a2136937",
+              "to": "36fb757f6a0accc67f2baca840202a5637b86edc",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/staged_verification.txt",
+              "from": "e46b71a354e772e2fe923458dcfc896a4fa42713",
+              "to": "464e559670b7226dbb07b901e4fcdaa7c041bb94",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/unchanged_lean_sources.json",
+              "from": "3724fffec64e1fc38571dfe37b558056b556525d",
+              "to": "e18834932b8f33d4c4d4a2c89921aa411c502e71",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604797/verification.json",
+              "from": "f337572b8998e7f41b2ab170165d15777c7d0fe2",
+              "to": "ceb5711e0152d289a3d7a27c3bf06fc5cd68e170",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [
+            ".gitattributes",
+            "LICENSE",
+            "LICENSE-CODE",
+            "code/deposit_paths.py",
+            "code/tests/__init__.py",
+            "lean4/lean-toolchain",
+            "observer_control.aux"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "The Authority Firewall: A Machine-Checked Separation of Evidence from Authority in Finite Systems",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/zenodo_metadata.json",
+          "blob": "8da0c1dc12ecaa90b4f8b1e40a20df910fcf0815",
+          "sha256": "19e915f2f9ee70382839e1a587a1b85368e58aa71eca89acad0aef2b18ccb25e",
+          "lines": 28,
+          "title": "The Authority Firewall: A Machine-Checked Separation of Evidence from Authority in Finite Systems",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/zenodo_metadata.json",
+          "blob": "8da0c1dc12ecaa90b4f8b1e40a20df910fcf0815",
+          "sha256": "19e915f2f9ee70382839e1a587a1b85368e58aa71eca89acad0aef2b18ccb25e",
+          "lines": 28,
+          "title": "The Authority Firewall: A Machine-Checked Separation of Evidence from Authority in Finite Systems",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
+            "tracked_files": 28
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
+            "tracked_files": 36
+          },
+          "same_relative_path_bytes": 24,
+          "changed_relative_paths": [
+            {
+              "path": "authority_firewall_math_spine.md",
+              "from": "6bbeedb6341f8610443883eb7989962f633ef72a",
+              "to": "b211df2f76e1e51e99e542553c1ea4403e44128a",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "authority_firewall_monograph.tex",
+              "from": "98f21ba493f14abc68fe1b22d7f2407b40d46c03",
+              "to": "7fd3b4560ddca294cf55c54e57dcbcc54b1d2809",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "authority_firewall_monograph.txt",
+              "from": "e80b7e6f5e2d47a28659d1c1fd062404eb1d3df4",
+              "to": "dfc83adb1193cbb0aaa996ae875dab7932f5dc0a",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "docs/rendered_text.txt",
+              "from": "7611ab89c70dab49b100e6ad0758558629e391ff",
+              "to": "e900e6b0ee5303f41d43326e015b4cc4eca42545",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [
+            "LICENSE",
+            "LICENSE-CODE",
+            "code/deposit_paths.py",
+            "lean4/lean-toolchain",
+            "scripts/build_pdf.py",
+            "scripts/paper_spine.py",
+            "scripts/regen_sha256sums.py",
+            "tools/rebuild_release.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/011_authority_firewall_and_verification_limits/zenodo_metadata.json",
+          "blob": "08dab34b7d6f87406efefc126bb81f3818381fee",
+          "sha256": "9ee103265809e1fde2557da04cf6d4d12fdc3ed77979c871995d4eda11848540",
+          "lines": 29,
+          "title": "The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility",
+          "doi": "10.5281/zenodo.pending",
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/030_authority_firewall_and_verification_limits/zenodo_metadata.json",
+          "blob": "08dab34b7d6f87406efefc126bb81f3818381fee",
+          "sha256": "9ee103265809e1fde2557da04cf6d4d12fdc3ed77979c871995d4eda11848540",
+          "lines": 29,
+          "title": "The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility",
+          "doi": "10.5281/zenodo.pending",
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/011_authority_firewall_and_verification_limits",
+            "tracked_files": 21
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/030_authority_firewall_and_verification_limits",
+            "tracked_files": 26
+          },
+          "same_relative_path_bytes": 21,
+          "changed_relative_paths": [],
+          "first_only": [],
+          "second_only": [
+            "LICENSE",
+            "code/deposit_paths.py",
+            "lean4/lean-toolchain",
+            "scripts/regen_sha256sums.py",
+            "tools/rebuild_release.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "The Omega Tower: Role Non-Impersonation and Authority Preservation in Agentic AI",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/zenodo_metadata.json",
+          "blob": "e10be7d2d181cecbc75a197f481439a803ebb584",
+          "sha256": "6ba5b421afa63f318dfc25cfbea593537167e55778629d2ab8f02401d4e375c5",
+          "lines": 39,
+          "title": "The Omega Tower: Role Non-Impersonation and Authority Preservation in Agentic AI",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/004_role_non_impersonation_and_authority_preservation/zenodo_metadata.json",
+          "blob": "e10be7d2d181cecbc75a197f481439a803ebb584",
+          "sha256": "6ba5b421afa63f318dfc25cfbea593537167e55778629d2ab8f02401d4e375c5",
+          "lines": 39,
+          "title": "The Omega Tower: Role Non-Impersonation and Authority Preservation in Agentic AI",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation",
+            "tracked_files": 51
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/004_role_non_impersonation_and_authority_preservation",
+            "tracked_files": 62
+          },
+          "same_relative_path_bytes": 51,
+          "changed_relative_paths": [],
+          "first_only": [],
+          "second_only": [
+            "LICENSE",
+            "code/reproduce_proved.py",
+            "code/verify_witnesses.py",
+            "docs/quick_start.md",
+            "docs/witnesses/check_receipt.json",
+            "docs/witnesses/cycle_certificates.json",
+            "lean4/lean-toolchain",
+            "scripts/build_paper_artifacts.py",
+            "scripts/build_pdf.py",
+            "scripts/paper_spine.py",
+            "tools/rebuild_release.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Finite Authority and Non-Terminal Computation",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/014_finite_authority_and_non_terminal_computation/zenodo_metadata.json",
+          "blob": "c92138b3ca1546cc249d561aa42334a856736f7c",
+          "sha256": "ce9bdaa07ade0d70a0b2eabb564a0b63f0c34aa866958a52805ed9a7731bc060",
+          "lines": 28,
+          "title": "Finite Authority and Non-Terminal Computation",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/028_finite_authority_and_non_terminal_computation/zenodo_metadata.json",
+          "blob": "c92138b3ca1546cc249d561aa42334a856736f7c",
+          "sha256": "ce9bdaa07ade0d70a0b2eabb564a0b63f0c34aa866958a52805ed9a7731bc060",
+          "lines": 28,
+          "title": "Finite Authority and Non-Terminal Computation",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/014_finite_authority_and_non_terminal_computation",
+            "tracked_files": 28
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/028_finite_authority_and_non_terminal_computation",
+            "tracked_files": 36
+          },
+          "same_relative_path_bytes": 23,
+          "changed_relative_paths": [
+            {
+              "path": "docs/rendered_text.txt",
+              "from": "a12b7b77ce3ddce6f90a654703b5288066aa791e",
+              "to": "0cc0bc7d755e46b7a7d293a3de23e270b00aa06d",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "finite_authority_and_non_terminal_computation_math_spine.md",
+              "from": "4297159cef1ce7d6f8595c675d7d602385964ccb",
+              "to": "e872eaa1cdf4068408edd471bd8c92d14f6e6601",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "finite_authority_and_non_terminal_computation_monograph.tex",
+              "from": "feaa8b252b37ac4377edfeec2d7747a1c529e484",
+              "to": "58a65c7b7738fa1587f406975fd5d846a1fcd374",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "finite_authority_and_non_terminal_computation_monograph.txt",
+              "from": "c37f8ba6dd8f07a5bb1da90d3fb8cb2af23a665e",
+              "to": "b118631307eb7e194d1d7725301de33b259075b0",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            "028_finite_authority_and_non_terminal_computation_2026-10-23.zip"
+          ],
+          "second_only": [
+            "LICENSE",
+            "LICENSE-CODE",
+            "code/deposit_paths.py",
+            "lean4/lean-toolchain",
+            "scripts/build_pdf.py",
+            "scripts/paper_spine.py",
+            "scripts/regen_sha256sums.py",
+            "tools/rebuild_release.py",
+            "verify_deposit.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Representation Abundance Is Not Physical Authority: Finite Selectors, Witnessed Differences, and the Local-Green Boundary",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/015_representation_abundance_is_not_physical_authority/zenodo_metadata.json",
+          "blob": "ded30cf5d760b5d55f855f367077fb06cc1f0cd1",
+          "sha256": "957572d93ca97ddf74db6cfc868af84cedfb8de9adff3b419deb66c91b27adc7",
+          "lines": 35,
+          "title": "Representation Abundance Is Not Physical Authority: Finite Selectors, Witnessed Differences, and the Local-Green Boundary",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/003_representation_abundance_is_not_physical_authority/zenodo_metadata.json",
+          "blob": "ded30cf5d760b5d55f855f367077fb06cc1f0cd1",
+          "sha256": "957572d93ca97ddf74db6cfc868af84cedfb8de9adff3b419deb66c91b27adc7",
+          "lines": 35,
+          "title": "Representation Abundance Is Not Physical Authority: Finite Selectors, Witnessed Differences, and the Local-Green Boundary",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/015_representation_abundance_is_not_physical_authority",
+            "tracked_files": 35
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/003_representation_abundance_is_not_physical_authority",
+            "tracked_files": 46
+          },
+          "same_relative_path_bytes": 35,
+          "changed_relative_paths": [],
+          "first_only": [],
+          "second_only": [
+            "LICENSE",
+            "LICENSE-CODE",
+            "code/verify_witnesses.py",
+            "docs/quick_start.md",
+            "docs/witnesses/check_receipt.json",
+            "docs/witnesses/cycle_certificates.json",
+            "lean4/lean-toolchain",
+            "scripts/build_paper_artifacts.py",
+            "scripts/build_pdf.py",
+            "scripts/obstruction-preamble.tex",
+            "scripts/paper_spine.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "The Anomalon Boundary: Primitive Difference, Structure, and the Authority Boundary of Meaning",
+      "items": [
+        {
+          "repo": "proposal_fidelity_protocol_pfp",
+          "path": "papers/non_pfp/016_the_anomalon_boundary/zenodo_metadata.json",
+          "blob": "efc38c6e3ada71dcb25d27f18f7db9507458d68f",
+          "sha256": "81e7fc05ee31d5311a6d4fab7ae9b9b69fbe9335a3fa392faf743b909214d6a5",
+          "lines": 28,
+          "title": "The Anomalon Boundary: Primitive Difference, Structure, and the Authority Boundary of Meaning",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/029_the_anomalon_boundary/zenodo_metadata.json",
+          "blob": "efc38c6e3ada71dcb25d27f18f7db9507458d68f",
+          "sha256": "81e7fc05ee31d5311a6d4fab7ae9b9b69fbe9335a3fa392faf743b909214d6a5",
+          "lines": 28,
+          "title": "The Anomalon Boundary: Primitive Difference, Structure, and the Authority Boundary of Meaning",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "proposal_fidelity_protocol_pfp",
+            "root": "papers/non_pfp/016_the_anomalon_boundary",
+            "tracked_files": 28
+          },
+          "second": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/029_the_anomalon_boundary",
+            "tracked_files": 37
+          },
+          "same_relative_path_bytes": 23,
+          "changed_relative_paths": [
+            {
+              "path": "docs/rendered_text.txt",
+              "from": "714b75f7dff07b424bac63426653266621fbd817",
+              "to": "8a6f6f3035bc735219f7c944e3580cabd35aa355",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "the_anomalon_boundary_math_spine.md",
+              "from": "f549a5b37cc6a8c2afc5934b0dc624c6babcfd57",
+              "to": "64194dbfde3683fc9ad23c0c5e8213c9c79556d4",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "the_anomalon_boundary_monograph.tex",
+              "from": "260916d56bb71a81339bb37a1ed09b7c7129acb1",
+              "to": "06f6825a016bb211e3eef614b5e1e8c342edc3cf",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "the_anomalon_boundary_monograph.txt",
+              "from": "a3098dd93a81ac3426a6bc65bb4c7f42aa4264f1",
+              "to": "eeff9bbbd5eb534ed65f7c662d1755d514350685",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            "029_the_anomalon_boundary_2026-10-23.zip"
+          ],
+          "second_only": [
+            "LICENSE",
+            "LICENSE-CODE",
+            "code/deposit_paths.py",
+            "lean4/OntologyBasic.lean",
+            "lean4/lean-toolchain",
+            "scripts/build_pdf.py",
+            "scripts/paper_spine.py",
+            "scripts/regen_sha256sums.py",
+            "tools/rebuild_release.py",
+            "verify_deposit.py"
+          ],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Conditional density lifts and a primal–dual alignment statistic",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json",
+          "blob": "5d20d4050687c1dd910cedea4f149fe5e46379f9",
+          "sha256": "476e7640198d13b9b0a962b33e628918dc0ad08a99e6066c3474c9bf42d3a933",
+          "lines": 49,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
+          "blob": "3ca1f49124b225faa0c680c60534c37cfa3aee2c",
+          "sha256": "21e559feec27a273be63b45ec279a3f3fe0813db303e7a5afc3273cff1ae61b8",
+          "lines": 50,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "doi": "10.5281/zenodo.23604860",
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json",
+          "blob": "5d20d4050687c1dd910cedea4f149fe5e46379f9",
+          "sha256": "476e7640198d13b9b0a962b33e628918dc0ad08a99e6066c3474c9bf42d3a933",
+          "lines": 49,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
+          "blob": "3ca1f49124b225faa0c680c60534c37cfa3aee2c",
+          "sha256": "21e559feec27a273be63b45ec279a3f3fe0813db303e7a5afc3273cff1ae61b8",
+          "lines": 50,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "doi": "10.5281/zenodo.23604860",
+          "title_line": 2
+        },
+        {
+          "repo": "theory_of_finite_quantum_mechanics",
+          "path": "papers/009_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json",
+          "blob": "3ca1f49124b225faa0c680c60534c37cfa3aee2c",
+          "sha256": "21e559feec27a273be63b45ec279a3f3fe0813db303e7a5afc3273cff1ae61b8",
+          "lines": 50,
+          "title": "Conditional density lifts and a primal–dual alignment statistic",
+          "doi": "10.5281/zenodo.23604860",
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "tracked_files": 79
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional",
+            "tracked_files": 72
+          },
+          "same_relative_path_bytes": 64,
+          "changed_relative_paths": [
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
+              "from": "1f9774c6d7edb5d83491f58e16e9e4a1e05cd1d1",
+              "to": "b9bea846ad2601cc96072577f22c27973d710234",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
+              "from": "77e1a011e06ba020e33b8d1b1bad9b9381343883",
+              "to": "20e761c30d9fe296c7ff77171139c6f67acdf5b8",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
+              "from": "77e1a011e06ba020e33b8d1b1bad9b9381343883",
+              "to": "20e761c30d9fe296c7ff77171139c6f67acdf5b8",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
+              "from": "c46e0b59c236435c2f5ff7b32f7a9ec7603d902e",
+              "to": "67d64323876653610f6ef294f181426af2686a48",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
+              "from": "464e559670b7226dbb07b901e4fcdaa7c041bb94",
+              "to": "e46b71a354e772e2fe923458dcfc896a4fa42713",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
+              "from": "42bf09ec9043cebdfd206ef3f0a1ca18b5b3db20",
+              "to": "cb3027720974d142d256dd14c200fc11ce8e69a3",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/verification.json",
+              "from": "a0c66c35c041c4b6a4dabc2570dc7140d8e29768",
+              "to": "3264a5143dde43d0fcb466d32efbc78700825b46",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/verification_results.json",
+              "from": "78c16563cc4f61e0588ef0314dd17da805b47a5f",
+              "to": "8d425a018ccd738a3852281a0fbf069a0590083e",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            ".gitattributes",
+            "LICENSE",
+            "LICENSE-TOOLS",
+            "code/deposit_paths.py",
+            "code/tests/__init__.py",
+            "density_lift.aux",
+            "lean4/lean-toolchain"
+          ],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        },
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "tracked_files": 79
+          },
+          "second": {
+            "repo": "theory_of_finite_quantum_mechanics",
+            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "tracked_files": 49
+          },
+          "same_relative_path_bytes": 41,
+          "changed_relative_paths": [
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
+              "from": "1f9774c6d7edb5d83491f58e16e9e4a1e05cd1d1",
+              "to": "b9bea846ad2601cc96072577f22c27973d710234",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
+              "from": "77e1a011e06ba020e33b8d1b1bad9b9381343883",
+              "to": "20e761c30d9fe296c7ff77171139c6f67acdf5b8",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
+              "from": "77e1a011e06ba020e33b8d1b1bad9b9381343883",
+              "to": "20e761c30d9fe296c7ff77171139c6f67acdf5b8",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
+              "from": "c46e0b59c236435c2f5ff7b32f7a9ec7603d902e",
+              "to": "67d64323876653610f6ef294f181426af2686a48",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
+              "from": "464e559670b7226dbb07b901e4fcdaa7c041bb94",
+              "to": "e46b71a354e772e2fe923458dcfc896a4fa42713",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
+              "from": "42bf09ec9043cebdfd206ef3f0a1ca18b5b3db20",
+              "to": "cb3027720974d142d256dd14c200fc11ce8e69a3",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/doi_assignment_2026_10_23_23604860/verification.json",
+              "from": "a0c66c35c041c4b6a4dabc2570dc7140d8e29768",
+              "to": "3264a5143dde43d0fcb466d32efbc78700825b46",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "_support/verification_results.json",
+              "from": "78c16563cc4f61e0588ef0314dd17da805b47a5f",
+              "to": "8d425a018ccd738a3852281a0fbf069a0590083e",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [
+            ".gitattributes",
+            "LICENSE",
+            "LICENSE-TOOLS",
+            "_support/doi_assignment_2026_10_23_23604860/before/MANIFEST.sha256",
+            "_support/doi_assignment_2026_10_23_23604860/before/README.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/SHA256SUMS",
+            "_support/doi_assignment_2026_10_23_23604860/before/code/tests/test_release_envelope.py",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift.tex",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift.zip.sha256",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift_change_log.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/docs/descriptions.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/docs/quick_start.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/release_identity.json",
+            "_support/doi_assignment_2026_10_23_23604860/before/render_binding.json",
+            "_support/doi_assignment_2026_10_23_23604860/before/tools/validate_release.py",
+            "_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json",
+            "_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.pdf",
+            "_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.zip",
+            "_support/history/previous_change_log.md",
+            "_support/history/previous_claim_ledger.md",
+            "_support/history/previous_code_init.py.txt",
+            "_support/history/previous_manuscript.md",
+            "_support/history/previous_metadata.json",
+            "_support/history/previous_release.zip",
+            "_support/history/registry_record.json",
+            "code/deposit_paths.py",
+            "code/tests/__init__.py",
+            "density_lift.aux",
+            "lean4/lean-toolchain"
+          ],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        },
+        {
+          "first": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional",
+            "tracked_files": 72
+          },
+          "second": {
+            "repo": "theory_of_finite_quantum_mechanics",
+            "root": "papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+            "tracked_files": 49
+          },
+          "same_relative_path_bytes": 49,
+          "changed_relative_paths": [],
+          "first_only": [
+            "_support/doi_assignment_2026_10_23_23604860/before/MANIFEST.sha256",
+            "_support/doi_assignment_2026_10_23_23604860/before/README.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/SHA256SUMS",
+            "_support/doi_assignment_2026_10_23_23604860/before/code/tests/test_release_envelope.py",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift.tex",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift.zip.sha256",
+            "_support/doi_assignment_2026_10_23_23604860/before/density_lift_change_log.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/docs/descriptions.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/docs/quick_start.md",
+            "_support/doi_assignment_2026_10_23_23604860/before/release_identity.json",
+            "_support/doi_assignment_2026_10_23_23604860/before/render_binding.json",
+            "_support/doi_assignment_2026_10_23_23604860/before/tools/validate_release.py",
+            "_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json",
+            "_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.pdf",
+            "_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.zip",
+            "_support/history/previous_change_log.md",
+            "_support/history/previous_claim_ledger.md",
+            "_support/history/previous_code_init.py.txt",
+            "_support/history/previous_manuscript.md",
+            "_support/history/previous_metadata.json",
+            "_support/history/previous_release.zip",
+            "_support/history/registry_record.json"
+          ],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Local Green, Global Red I: Evaluated Path Kernels for Composed Agent Reliability",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_i_evaluated_path_kernels/zenodo_metadata.json",
+          "blob": "3874e5a85177f96c9738cf11f97dd650d209c091",
+          "sha256": "a3f4bfd4774bf850aa9ded3810386d8b939ec0362d79840b833ac5f072cf311d",
+          "lines": 36,
+          "title": "Local Green, Global Red I: Evaluated Path Kernels for Composed Agent Reliability",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/zenodo_metadata.json",
+          "blob": "3874e5a85177f96c9738cf11f97dd650d209c091",
+          "sha256": "a3f4bfd4774bf850aa9ded3810386d8b939ec0362d79840b833ac5f072cf311d",
+          "lines": 36,
+          "title": "Local Green, Global Red I: Evaluated Path Kernels for Composed Agent Reliability",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/lggr_i_evaluated_path_kernels",
+            "tracked_files": 87
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels",
+            "tracked_files": 87
+          },
+          "same_relative_path_bytes": 80,
+          "changed_relative_paths": [
+            {
+              "path": "docs/claim_code_map.yaml",
+              "from": "8a4d98887146c7805e30ff3fd5a839f77b0862e6",
+              "to": "1124aa4f6b7985a6e0690616c88685d09a9619d0",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+              "from": "f1b3f6a99c453f385fe3ca5558dcce1742caea26",
+              "to": "d884106d93670f46696bdf0e2ed6faf3a4215ca5",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+              "from": "4441952edccfa6ee9d15d055439d1e2b76a619ad",
+              "to": "d91113c5c5990a048f3c259e0a2ae13253ec874b",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+              "from": "3afc5d3ab525354b64bc8e5c98d34c422f9a38b2",
+              "to": "bd6b8686cee326df5ede9be1e857f1ab12548cf2",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+              "from": "a9ebb2aea42d6cff6a40afe223d84bfb88961ba3",
+              "to": "8f5d650d5ee78c1f83b039bc68b5134313a498d4",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+              "from": "d903c4924aca1d7fdbe0034c5d55b6a20f697134",
+              "to": "83ab845a4e71ed43d7fe8c150c36fe61e24976f8",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "lean4/lggr_i_evaluated_path_kernels.lean",
+              "from": "9d7129c7c4ee11a69d105e62d074265b6538da60",
+              "to": "29854ddc9867bbec202141aabdf6ecee78c7f7a7",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Local Green, Global Red II: Organizational Evaluator Gluing",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_ii_organizational_gluing/zenodo_metadata.json",
+          "blob": "dcaf2caa3dfcabcadf58579f108939592f7a451a",
+          "sha256": "82061279f8178591d5abeb7735e9674ea0f91b0fff55eb5f6b8eb009052b33cf",
+          "lines": 30,
+          "title": "Local Green, Global Red II: Organizational Evaluator Gluing",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing/zenodo_metadata.json",
+          "blob": "dcaf2caa3dfcabcadf58579f108939592f7a451a",
+          "sha256": "82061279f8178591d5abeb7735e9674ea0f91b0fff55eb5f6b8eb009052b33cf",
+          "lines": 30,
+          "title": "Local Green, Global Red II: Organizational Evaluator Gluing",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/lggr_ii_organizational_gluing",
+            "tracked_files": 50
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing",
+            "tracked_files": 50
+          },
+          "same_relative_path_bytes": 49,
+          "changed_relative_paths": [
+            {
+              "path": "jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
+              "from": "fc4632d1de8de0ae17adad5375bc5fccbe9f7819",
+              "to": "757943eec5af5e09bdaacee81c8609faa236c571",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Local Green, Global Red III: A finite evaluator overlay across six system roles",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_iii_epk_gtla_overlay/zenodo_metadata.json",
+          "blob": "090f4a60282e696cfe3df37b149dfda299928080",
+          "sha256": "0ce6a5be38b4d38b69c3cd405e823ce8e53d9382f9faca293e22650bfa3d7be6",
+          "lines": 38,
+          "title": "Local Green, Global Red III: A finite evaluator overlay across six system roles",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay/zenodo_metadata.json",
+          "blob": "090f4a60282e696cfe3df37b149dfda299928080",
+          "sha256": "0ce6a5be38b4d38b69c3cd405e823ce8e53d9382f9faca293e22650bfa3d7be6",
+          "lines": 38,
+          "title": "Local Green, Global Red III: A finite evaluator overlay across six system roles",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/lggr_iii_epk_gtla_overlay",
+            "tracked_files": 53
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay",
+            "tracked_files": 53
+          },
+          "same_relative_path_bytes": 53,
+          "changed_relative_paths": [],
+          "first_only": [],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Local Green, Global Red IV: Finite-Stage Solvability and Completion-Relative Obstruction",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+          "blob": "bfe692d7ab3cda8aed83caec1247adc831f9732d",
+          "sha256": "8e159ff6bb8d9c9d59a9ca1b4385150b49d4966cfb6a79ab06387574e5f0e68b",
+          "lines": 39,
+          "title": "Local Green, Global Red IV: Finite-Stage Solvability and Completion-Relative Obstruction",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+          "blob": "febe1e4c35d7b84948a0bc2cbca6100d00b5a5e9",
+          "sha256": "971b5c4d5301ace670e9218ae4062544dd8ff2b2780da577a0b674369c1221e3",
+          "lines": 39,
+          "title": "Local Green, Global Red IV: Finite-Stage Solvability and Completion-Relative Obstruction",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [
+        {
+          "from": "bfe692d7ab3cda8aed83caec1247adc831f9732d",
+          "to": "febe1e4c35d7b84948a0bc2cbca6100d00b5a5e9",
+          "json_fields": [
+            "/related_identifiers/0/identifier"
+          ],
+          "from_nonblank_lines": 39,
+          "to_nonblank_lines": 39,
+          "raw_line_diff": {
+            "removed": 1,
+            "added": 1,
+            "changed_lines": [
+              {
+                "from_line": 33,
+                "to_line": 33
+              }
+            ]
+          }
+        }
+      ],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/lggr_iv_finite_presentations_completion_relative",
+            "tracked_files": 40
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative",
+            "tracked_files": 40
+          },
+          "same_relative_path_bytes": 38,
+          "changed_relative_paths": [
+            {
+              "path": "lggr_iv_finite_presentations_completion_relative_change_log.md",
+              "from": "d9a3e943b0bcdfc0f724e03607990d9f3cfc9fae",
+              "to": "a245da0be4627e136cffaf6f45934281fcc3181f",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "zenodo_metadata.json",
+              "from": "bfe692d7ab3cda8aed83caec1247adc831f9732d",
+              "to": "febe1e4c35d7b84948a0bc2cbca6100d00b5a5e9",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Local Green, Global Red: Detection and Recovery in Finite Linear Evaluation Models",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_v_local_green_global_red/.zenodo.json",
+          "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
+          "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
+          "lines": 48,
+          "title": "Local Green, Global Red: Detection and Recovery in Finite Linear Evaluation Models",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_v_local_green_global_red/zenodo_metadata.json",
+          "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
+          "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
+          "lines": 48,
+          "title": "Local Green, Global Red: Detection and Recovery in Finite Linear Evaluation Models",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/.zenodo.json",
+          "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
+          "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
+          "lines": 48,
+          "title": "Local Green, Global Red: Detection and Recovery in Finite Linear Evaluation Models",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/zenodo_metadata.json",
+          "blob": "23e09bde6b43c1838ef625644a7e2f2d8006709e",
+          "sha256": "f2bc70fee3148b62a69a20a5e86eefe0a64f8c387c148fbcff213bf5616636fb",
+          "lines": 48,
+          "title": "Local Green, Global Red: Detection and Recovery in Finite Linear Evaluation Models",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/lggr_v_local_green_global_red",
+            "tracked_files": 56
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red",
+            "tracked_files": 56
+          },
+          "same_relative_path_bytes": 51,
+          "changed_relative_paths": [
+            {
+              "path": "lean4/PROVENANCE.md",
+              "from": "57895bdf135c36b6b697fbcef5071d4d0523b184",
+              "to": "3eee8ac6504b5d9ab8c7eea29afb54c88c76e456",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "lggr_v_local_green_global_red.md",
+              "from": "9c5342d6b4c67e710eebce33776fd155a810cd1f",
+              "to": "7280341b116a44460bd49e7a8a3ac4973c2cc541",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "lggr_v_local_green_global_red_change_log.md",
+              "from": "5e35682684edca9df1dc14285cefafd68263170f",
+              "to": "1413a6207315f60e93a394aedff825c4bead740b",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "lggr_v_local_green_global_red_claim_ledger.md",
+              "from": "81b347b896f0d1cedd9bd7478c98ca77d279974f",
+              "to": "6ef727bd825d2495eb776bcb4a7343fd627c5139",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            },
+            {
+              "path": "manifest.json",
+              "from": "b58bb6cc723af49011e1fd2165689bceafb05961",
+              "to": "1c92a08c501737c2e74f6973b2ac3b2dc1688c8a",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    },
+    {
+      "title": "Blind Spots Under Nonlinear Aggregation and Adjoint Probing",
+      "items": [
+        {
+          "repo": "local_green_global_red_lggr",
+          "path": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/zenodo_metadata.json",
+          "blob": "cc5d29b5c9860d042de65ed7ee3ab69b900ab38b",
+          "sha256": "521298c9e66d4d6fcd20901159a1e9c04834af3595ccb3c9f96c1c4355785091",
+          "lines": 26,
+          "title": "Blind Spots Under Nonlinear Aggregation and Adjoint Probing",
+          "doi": null,
+          "title_line": 2
+        },
+        {
+          "repo": "omega_codex",
+          "path": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/zenodo_metadata.json",
+          "blob": "cc5d29b5c9860d042de65ed7ee3ab69b900ab38b",
+          "sha256": "521298c9e66d4d6fcd20901159a1e9c04834af3595ccb3c9f96c1c4355785091",
+          "lines": 26,
+          "title": "Blind Spots Under Nonlinear Aggregation and Adjoint Probing",
+          "doi": null,
+          "title_line": 2
+        }
+      ],
+      "unequal_pairs_same_doi_presence": [],
+      "package_pairs": [
+        {
+          "first": {
+            "repo": "local_green_global_red_lggr",
+            "root": "papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+            "tracked_files": 45
+          },
+          "second": {
+            "repo": "omega_codex",
+            "root": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+            "tracked_files": 45
+          },
+          "same_relative_path_bytes": 44,
+          "changed_relative_paths": [
+            {
+              "path": "lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
+              "from": "a5ff09f8f7f59e6e4126cee2ffc5b7d41223b7f6",
+              "to": "65593ea7748cd15cc9422d37f81a0793f128a5e4",
+              "from_mode": "100644",
+              "to_mode": "100644"
+            }
+          ],
+          "first_only": [],
+          "second_only": [],
+          "renamed_only_path_matches": []
+        }
+      ],
+      "proposed_owner": "local_green_global_red_lggr",
+      "owner_scope": "Proposed custody of the research source package. Distribution records and mirrors retain their own revisions."
+    }
+  ],
+  "placeholder": [
+    {
+      "repo": "proposal_fidelity_protocol_pfp",
+      "path": "papers/non_pfp/011_authority_firewall_and_verification_limits/zenodo_metadata.json",
+      "blob": "08dab34b7d6f87406efefc126bb81f3818381fee",
+      "sha256": "9ee103265809e1fde2557da04cf6d4d12fdc3ed77979c871995d4eda11848540",
+      "title": "The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility",
+      "doi": "10.5281/zenodo.pending"
+    },
+    {
+      "repo": "local_green_global_red_lggr",
+      "path": "papers/030_authority_firewall_and_verification_limits/zenodo_metadata.json",
+      "blob": "08dab34b7d6f87406efefc126bb81f3818381fee",
+      "sha256": "9ee103265809e1fde2557da04cf6d4d12fdc3ed77979c871995d4eda11848540",
+      "title": "The Authority Firewall and Verification Limits: Structural Verification, Detector Adequacy, and Capability Non-Constructibility",
+      "doi": "10.5281/zenodo.pending"
+    }
+  ],
+  "related_reference_counts": {
+    "isNewVersionOf": 29,
+    "isVersionOf": 23,
+    "isDerivedFrom": 19,
+    "cites": 66,
+    "isIdenticalTo": 2
+  }
+}

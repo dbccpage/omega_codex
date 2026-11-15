@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 587);
-    assert_eq!(summary["perfected_count"], 460);
+    assert_eq!(summary["total_nodes"], 599);
+    assert_eq!(summary["perfected_count"], 472);
     assert_eq!(summary["conditionally_perfected_count"], 8);
     assert_eq!(summary["non_perfected_count"], 119);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 494, "OWED": 83, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 10124);
-    assert_eq!(summary["lean_formalized_total_modules"], 375);
-    assert_eq!(summary["unique_rust_checks"], 303);
-    assert_eq!(summary["facet_counts"]["gated_nodes"], 189);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 506, "OWED": 83, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 10181);
+    assert_eq!(summary["lean_formalized_total_modules"], 379);
+    assert_eq!(summary["unique_rust_checks"], 307);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 190);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 45);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 784);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 248);
+    assert_eq!(summary["rust_files_present"], 789);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 249);
 }
 
 #[test]
@@ -81,7 +81,7 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 460);
+    assert_eq!(perfected.len(), 472);
     assert_eq!(cond_perfected.len(), 8);
     assert_eq!(non_perfected.len(), 119);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
@@ -94,7 +94,7 @@ fn node_set_parity_with_dag() {
 #[test]
 fn conditional_nodes_exact_enumeration() {
     let expected: BTreeSet<String> =
-        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191", "DER-9127", "DER-9128"].iter().map(|s| s.to_string()).collect();
+        ["DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191", "DER-9128", "DER-9132"].iter().map(|s| s.to_string()).collect();
     assert_eq!(id_set(&audit()["conditionally_perfected_nodes"]), expected);
 }
 
@@ -109,12 +109,13 @@ fn non_perfected_derived_baseline() {
         .map(|n| n["id"].as_str().unwrap())
         .collect();
     // DER-20 is the custody record and DER-340 has Lean-artifact checks.
-    // DER-363, DER-9130 and DER-9131 are Rust finite implementations without a new general Lean theorem. DER-800 through DER-812 have scoped Lean replay.
+    // DER-363 is a Rust-only finite fixture. DER-800 through DER-812 have scoped Lean replay.
+    // DER-9127 has scoped replay without a standard gated receipt. DER-9130 uses a finite Rust reproduction.
     assert_eq!(
         derived_non_perfected,
         ["DER-07","DER-08","DER-10","DER-11","DER-13","DER-14","DER-19","DER-20","DER-24","DER-340","DER-363",
             "DER-800","DER-801","DER-802","DER-803","DER-804","DER-805","DER-806",
-            "DER-807","DER-808","DER-809","DER-810","DER-811","DER-812","DER-9130","DER-9131"]
+            "DER-807","DER-808","DER-809","DER-810","DER-811","DER-812","DER-9127","DER-9130"]
     );
 }
 
