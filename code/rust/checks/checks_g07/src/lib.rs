@@ -49,3 +49,5 @@ pub mod lean_mutation;
 pub mod gated_execution;
 #[cfg(feature = "grp_e")]
 pub mod select_checks;
+
+pub mod lggr_collision;

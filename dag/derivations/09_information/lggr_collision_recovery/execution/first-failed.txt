@@ -1,0 +1,62 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling serde_json v1.0.154
+   Compiling codex_check_common v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\common)
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g07)
+    Finished `test` profile [unoptimized] target(s) in 28.07s
+     Running tests\test_lggr_collision_recovery.rs (code\rust\target\debug\deps\test_lggr_collision_recovery-08253e5ef493eb11.exe)
+
+running 2 tests
+PASS tables=9331 prefix_updates=44790 error_counts=15552 postprocessing_equalities=3645 typed_json_pairs=100 duplicate_ID_latch=preserved
+test runtime_source_parity ... ok
+'LggrCollisionRecovery.recover_collision' does not depend on any axioms
+'LggrCollisionRecovery.recover_postprocessing' does not depend on any axioms
+'LggrCollisionRecovery.recover_ceiling' does not depend on any axioms
+'LggrCollisionRecovery.recover_extension' does not depend on any axioms
+'LggrCollisionRecovery.recover_stream_postprocessing' does not depend on any axioms
+'LggrCollisionRecovery.recover_stream_ceiling' does not depend on any axioms
+'LggrCollisionRecovery.recover_single_error_bound' does not depend on any axioms
+
+
+thread 'exact_lean_recovery_and_oracle' (6408) panicked at checks\checks_g07\tests\test_lggr_collision_recovery.rs:54:38:
+oracle: dag/derivations/09_information/lggr_collision_recovery/Oracle.lean:14:18: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (LggrVII.IsCollision p q i j)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+dag/derivations/09_information/lggr_collision_recovery/Oracle.lean:15:24: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Decidable (WitnessedDifference.ComponentReports.Collision p q)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+dag/derivations/09_information/lggr_collision_recovery/Oracle.lean:19:0: error: Aborting evaluation since the expression depends on the 'sorry' axiom, which can lead to runtime instability and crashes.
+
+To attempt to evaluate anyway despite the risks, use the '#eval!' command.
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test exact_lean_recovery_and_oracle ... FAILED
+
+failures:
+
+failures:
+    exact_lean_recovery_and_oracle
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.68s
+
+error: test failed, to rerun pass `-p checks_g07 --test test_lggr_collision_recovery`

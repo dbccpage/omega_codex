@@ -20,7 +20,7 @@ grp_e = []
 codex_check_common = { path = "../common" }
 # the admission-replay oracle and the Lean mutation harness (temporary directories, captured runs)
 checks_g09 = { path = "../checks_g09" }
-serde_json = "1"
+serde_json = { version = "1", features = ["arbitrary_precision"] }
 sha2 = "0.10"
 num-bigint = "0.4"
 num-rational = "0.4"
@@ -257,3 +257,7 @@ required-features = ["grp_c"]
 name = "test_f2_minimum_polynomial"
 path = "tests/test_f2_minimum_polynomial.rs"
 required-features = ["grp_d"]
+
+[[test]]
+name = "test_lggr_collision_recovery"
+path = "tests/test_lggr_collision_recovery.rs"

@@ -1,0 +1,37 @@
+{
+  "source_repo": "dbccpage/local_green_global_red_lggr",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "files": [
+    {
+      "source": "lean4/LggrVII.lean",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d"
+    },
+    {
+      "source": "lean4/LggrVIII.lean",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
+    },
+    {
+      "source": "code/rust/src/canon.rs",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/rust/canon.rs",
+      "sha256": "88f6f25c9d9c800bb1844a08569d4f38bde43b7e294c81d1be8dc505fca9f2ed"
+    },
+    {
+      "source": "code/rust/src/descent.rs",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/rust/descent.rs",
+      "sha256": "a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06"
+    },
+    {
+      "source": "code/rust/src/streaming.rs",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs",
+      "sha256": "46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b"
+    }
+  ],
+  "scope": "Only the seven collision-family propositions and listed runtime behavior are recovered; preserving full source modules does not promote their other claims."
+}
