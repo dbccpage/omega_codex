@@ -2,6 +2,19 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "WitnessedDifference.EngineEvidence",
+      "standalone": true,
+      "namespace": "WitnessedDifference.EngineEvidence",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Omega"
+      ],
+      "receipt": "dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json"
+    },
+    {
       "module": "OccurrenceLadder",
       "namespace": "OmegaCodex.OccurrenceLadder.",
       "allowed_axioms": [
