@@ -114,12 +114,13 @@ workspace overhead must be bounded relative to that circuit.
 
 DER-183 checks that the Boolean embedding is self-inverse, injective, and
 reads f in the second slot when that slot starts at false.
-A finite permutation matrix is unitary under the supplied standard complex
-inner product. [DER-183 reversible embedding](../../../dag/derivations/07_computation/der_183_boole_from_difference.md) This embeds the classical reversible circuit in a supplied quantum
-model. It does not force that model: phases, linear superposition, tensor
-products and the probability rule are new premises. The graph connects this
-step to the conditional Hilbert and tensor results and to
-[the BQP branch tracked by OWE-60](../../../atlas/atlas_claim_ledger.md#owe-60).
+[DER-183 reversible embedding](../../../dag/derivations/07_computation/der_183_boole_from_difference.md)
+
+To represent the resulting permutation as a unitary map, supply a complex
+inner-product space with an orthonormal basis indexed by the classical states.
+Permuting that basis preserves the inner product. Phase, superposition, tensor
+composition and the probability rule require their stated structure. The uniform
+quantum-circuit continuation is tracked by [OWE-60](../../../atlas/atlas_claim_ledger.md#owe-60).
 
 ## 6. Quantum circuits and BQP
 
