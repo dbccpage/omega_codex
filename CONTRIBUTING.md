@@ -257,3 +257,22 @@ Also run the F2 receipt verifications, Rust workspace and Lean builds, DAG/Atlas
 checks and graph regressions above. The source remains outside the default Lake
 roots, so `lake build` alone does not check it. Historical receipts and the shared
 product-gate catalog remain unchanged. Real-host specialization is still open.
+
+## F2 fundamental theorem of calculus
+
+[The scoped FTC report](dag/derivations/09_information/f2_fundamental_calculus/README.md)
+states the finite telescope, mesh error bound, refinement theorem and both
+conditional FTC directions. Completion, cofinal schedules and uniform local
+control are explicit inputs; no real host is constructed. Run:
+
+```powershell
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_fundamental_calculus -- --include-ignored --test-threads=1
+```
+
+This command compiles the scoped dependency and proof, audits all 70 theorem
+types/axioms, executes 787 exact Lean/Rust comparison rows and rejects the
+specified source and table corruptions. The module is not a default Lake root
+or registered DER node. Also run the existing F2 registration/interval/calculus
+checks above, both registered F2 receipt verifications, the Rust workspace and
+Lean builds, Fisher test compilation and DAG/Atlas regressions. Normal tests
+preserve all receipts. Report the results and remaining gaps before proceeding.
