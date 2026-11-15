@@ -6439,7 +6439,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Witnessed-Difference Finite Horizon Relations, Stabilization Pigeonhole Bound, No-Escape Congruence, and Minimal Deterministic Quotient",
-      "statement": "In lean4/WitnessedDifference/FiniteDistinction.lean, establishes finite-horizon Moore-machine indistinguishability relations R_n and word-kernel agreement (related_refl, related_symm, related_trans, related_mono, related_stable, word_kernel_agreement, poly_word_kernel_agreement), the partition-cardinality pigeonhole bound N <= |S| - b_0 and sharp chain witness (strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0, sharp_m5_bound, sharp_chain_general_witness), the four-way no-escape equivalence between R_0 update congruence, R_1 = R_0, R_n = R_0 for all n, and absence of separating words (isUpdateCongruence_iff_r1_eq_r0, r1_eq_r0_iff_forall_rn_eq_r0, forall_rn_eq_r0_iff_no_separating_word, no_escape_equivalence), recursive shortest separating word construction for pairs in R_n \\ R_{n+1} (shortest_separating_word), endpoint-factored report preservation vs. unfactored report splitting (factored_report_preserves_polyRelated, factored_report_preserves_related, unfactored_report_splits_r0), and the minimal deterministic quotient S / R_infinity factorization (rInfinity_iff_word_kernel, rInfinity_coarsest_congruence, stabilized_polyRelated_iff_rInfinity, minimal_deterministic_quotient_factorization).",
+      "statement": "Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.",
       "research_map_refs": [
         "N14",
         "N15",
@@ -6728,7 +6728,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient",
-      "statement": "In lean4/WitnessedDifference/BehavioralQuotient.lean, establishes finite-word behavioral equivalence BehavioralEq as the greatest context-invariant relation inside readout equality (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation), bounded-depth behavioral refinement and stabilization (bounded_zero_iff_observation, bounded_succ_iff, behavioral_eq_implies_bounded, stabilized_bounded_relation_iff_behavioral), quotient transition and observation descent (quotient_run, quotient_word_observation, quotient_eq_iff_behavioral_eq, unequal_classes_have_distinguishing_word), and unique comparison factorization from any readout-respecting transition congruence onto the observable behavioral quotient (comparison_preserves_readout, comparison_intertwines_action, comparison_commutes, comparison_surjective, comparison_unique, quotient_is_observable).",
+      "statement": "For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.",
       "research_map_refs": [
         "N14",
         "N15",
@@ -6765,7 +6765,8 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/tests/presentation/observers.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -10094,7 +10095,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Retention Packet and Greatest Invariant Relation",
-      "statement": "The behavioral quotient admits a unique greatest invariant equivalence relation compatible with all admitted observations.",
+      "statement": "This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -10150,6 +10151,7 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+          "code/rust/tests/presentation/observers.rs",
           "code/rust/tests/spine/succession.rs"
         ],
         "doc_refs": [
@@ -10157,6 +10159,7 @@
           "dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md"
         ],
         "rust_modules": [
+          "code/rust/src/presentation/observers/behavioral.rs",
           "code/rust/src/spine/succession/finite_distinction.rs"
         ]
       }

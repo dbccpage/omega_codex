@@ -1,6 +1,7 @@
 //! Kernel test target for spine rung module `src/spine/succession/`: compiles each mirror file again
 //! inside this test crate so its unit tests run as the [[test]] target `spine_succession`, which
-//! DAG nodes can name in `artifacts.rust_checks`. Finite checks on bounded instances, not proofs;
+//! DAG nodes can name in `artifacts.rust_checks`. DER-34 uses `spine::succession::finite_distinction`.
+//! Finite checks on bounded instances, not proofs;
 //! each file's own header states its DAG ids, Lean statements and bounds.
 
 #![allow(dead_code, unused_imports)]
