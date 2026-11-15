@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 595 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 597 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 595 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 597 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 595 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 597 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 595 | 100.0% |
-| Unconditionally Perfected Nodes | 471 | 79.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 7 | 1.2% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 117 | 19.7% |
+| Total Derivation DAG Nodes Audited | 597 | 100.0% |
+| Unconditionally Perfected Nodes | 471 | 78.9% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 118 | 19.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2388 | N/A |
-| Total Missing Integration Test Prescriptions | 1961 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1931 | N/A |
-| Total Missing Mutation Test Prescriptions | 1996 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8276** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 134 | not missing |
+| Total Missing Unit Test Prescriptions | 2392 | N/A |
+| Total Missing Integration Test Prescriptions | 1965 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1935 | N/A |
+| Total Missing Mutation Test Prescriptions | 2000 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8292** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 146 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
@@ -7903,7 +7903,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (75 Nodes)
+### Layer: 6_OWED_BRIDGES (76 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -11290,6 +11290,45 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Sixteen targeted variants are checked for the derived node; they do not cover all possible statement changes.
 - [Adversary 2 - Mechanization] The targeted controls do not exhaust possible hypothesis changes.
+
+---
+
+#### `OWE-205` — LGGR-F4-REAL-GIBBS-WEIGHT: LGGR F4: real exponential realization of the Gibbs weight
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, pos...
+- Prose vs code gap: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization....
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.
+- *Prose vs Code*: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization.
+- *Boundaries & Assumptions*: Decidably ordered field, finite occurrence lists, nonnegative scores and positive normalizer. Candidate-independent positive expert coefficients are required for Gibbs cancellation.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['real_analysis_host_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.
+- [Adversary 2 - Mechanization] Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.
+- [Adversary 2 - Mechanization] A compatible real carrier and exponential laws are needed before the paper Gibbs specialization can be closed.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full F4 migration remains open while OWE-205 lacks a real exponential realization.
+- [Adversary 2 - Mechanization] Verify every source-compatible analytic dependency before declaring full F4 import or deleting LGGR content.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The twelve finite proof controls do not cover mutations of a future real exponential construction.
+- [Adversary 2 - Mechanization] Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope.
 
 ---
 
@@ -21948,7 +21987,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (76 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (77 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -25404,6 +25443,47 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-9128` — LGGR-F4-PRODUCT-OF-EXPERTS: LGGR F4: common support, hard veto and conditional Gibbs normalization
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 32 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_product_of_experts.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive su...
+- Prose vs code gap: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f4_real_gibbs_weight_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.
+- *Prose vs Code*: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization.
+- *Boundaries & Assumptions*: Decidably ordered field, finite occurrence lists, nonnegative scores and positive normalizer. Candidate-independent positive expert coefficients are required for Gibbs cancellation.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'f4_real_gibbs_weight_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.
+- [Adversary 2 - Mechanization] Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.
+- [Adversary 2 - Mechanization] A compatible real carrier and exponential laws are needed before the paper Gibbs specialization can be closed.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full F4 migration remains open while OWE-205 lacks a real exponential realization.
+- [Adversary 2 - Mechanization] Verify every source-compatible analytic dependency before declaring full F4 import or deleting LGGR content.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] The twelve finite proof controls do not cover mutations of a future real exponential construction.
+- [Adversary 2 - Mechanization] Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope.
+
+**Existing Tests: Execution Evidence**:
+- `code/rust/checks/checks_g09/tests/test_product_of_experts.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (9 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -27363,6 +27443,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9132` | `LGGR-F3-CONDITIONAL-SINGLE-CROSSING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `CONDITIONALLY_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-204` | `LGGR-F3-MEAN-VALUE-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-384` | `WDP-FINITE-CLOCK-COMPARISON` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9128` | `LGGR-F4-PRODUCT-OF-EXPERTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `CONDITIONALLY_PERFECTED` | 32 | NO | 2 | 2 | 2 | 2 | **8** |
+| `OWE-205` | `LGGR-F4-REAL-GIBBS-WEIGHT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
