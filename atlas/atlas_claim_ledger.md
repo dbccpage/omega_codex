@@ -72,6 +72,8 @@ The [Woland–PFP gate rename audit](../dag/derivations/architecture_review/2026
 
 The [renamed Rust body audit](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#renamed-rust-body-index) gives source dispositions for all 131 indexed groups and links the exact Rust entry checks for the changed argument order.
 
+The [PCIV, operads and EIS body comparison](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#changed-rust-bodies-in-pciv-operads-and-eis) records 65 changed-body comparisons and links the exact EIS request and PCIV repaired-terminal checks.
+
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
 <a id="der-52"></a>

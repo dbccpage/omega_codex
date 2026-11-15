@@ -21,7 +21,7 @@
       "artifacts": [
         {
           "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
-          "sha256": "5835fe612ffacc263e792e9e4c27fdb36e8d5df87e911d689f570f11d2458b71"
+          "sha256": "e90f062cacf3da01090d8a42b0d5c4976d92da9e9a19d0d73018e9bfc264f5c3"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/spine_nodes.json",
@@ -29,7 +29,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz",
-          "sha256": "50d46725535a5a2cc58db5c6ac7d516a3f1c13758e2978fdbf2ed75856485c8e",
+          "sha256": "95ae354a3425928bc36b9f3e836acd293a8712f9895ae6b9ed31803b03b3e956",
           "uncompressed_name": "dual_homes.json",
           "uncompressed_sha256": "31df7ff403f311e5bb2172ea0637596e5f81a12fc1b152ec44adb1919e3fa26c"
         },
@@ -88,7 +88,7 @@
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
-          "sha256": "033d1da56e3fe6c9e08fb72f22dd4c87bd6dfe30ee4279335a9cad2cccd075a4"
+          "sha256": "e885a2c38ed1adc99d29aa5e3efc383bc68469802337fb5e73fed9f4d649257b"
         },
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/declared_markdown_provenance/receipt.json",
@@ -133,12 +133,16 @@
         {
           "path": "dag/derivations/architecture_review/2026-11-13/evidence/renamed_rust_body_index/receipt.json",
           "sha256": "ba7de3e21c75960c4b5f060353fa8faf545667ddc2da5f33c93cd327cb1485d9"
+        },
+        {
+          "path": "dag/derivations/architecture_review/2026-11-13/evidence/pfp_native_body_drift/receipt.json",
+          "sha256": "5dc2db6abe4e846de4ac5fa84b4a2265727d186a92378f4a711ed2e7f4580c5c"
         }
       ],
       "coverage": {
         "spine_nodes": 33,
         "spine_edges": 47,
-        "inventory_records": 1608,
+        "inventory_records": 1613,
         "cross_repository_paper_metadata_title_groups": 20,
         "cross_language_candidate_blob_pairs": 3360,
         "source_classified_blob_pairs": 3360,

@@ -48,6 +48,8 @@ The [short report](report/architecture_foundations_review_2026-11-13.md) present
 
 [ran] The [renamed Rust body audit](#renamed-rust-body-index) covers all 131 groups in the retained multi-name index. A matrix helper keeps its body text but reorders four arguments of the same type. The old call order compiled and selected a different entry in a finite control.
 
+[ran] The [PCIV, operads and EIS source comparison](#changed-rust-bodies-in-pciv-operads-and-eis) covers 65 changed bodies in the retained index. Isolated Rust tests found two compatibility gaps involving undeclared EIS request fields and the evidence requirement for a repaired prompt family.
+
 ## T2. Mathematical spine
 
 [read] The [33-node dependency DAG](#appendix-b-mathematical-spine) connects prerequisites and research correspondences. The opaque inscription stays supplied, with the map to admitted pointed data open. Two arrows have direct Lean applications. One specializes the optimizer to the hidden chord. The other retains directed initiality while excluding a licence on two points. The remaining arrows identify the assumptions or bridges each step needs. [Incoming edge audit](#what-each-spine-arrow-asserts)
@@ -534,6 +536,18 @@ fn main() {
 [ran] Compiled the four exact declaration spans in a scratch Rust harness using local matrix lookup, cloning, zero and one. All four matched a directly constructed augmented grid for 784 comparisons across row and column sizes one through four. A second test passed the old argument order to the TFQ native function. The call compiled and returned 32 where both version-correct calls returned 2. The receipt retains the negative fixture, commands and hashes. [Finite replay](evidence/renamed_rust_body_index/receipt.json)
 
 [inferred] Preserve each host’s typed call boundary on export. For this helper, a versioned adapter or explicit argument structure can make the required parameter correspondence checkable. Shared fixture assertions retain the owner and scope of the test they serve. The source review covers this index. Differently written implementations, indirect caller equivalence, and discovery outside the index remain open. [Source and export decisions](evidence/renamed_rust_body_index/receipt.json)
+
+### Changed Rust bodies in PCIV, operads and EIS
+
+[ran] Re-read 57 pinned files across 34 matched file pairs and assigned source dispositions to all 65 changed-body comparisons in this scope. The receipt records digest domains, bindings, fixtures, numeric and shape admission, and dispatch differences at the exact declarations. Re-measured each body’s line changes. For clonal-selection stimulate, both direct Git counts give +27/−13 rather than the indexed +26/−12. The other 64 agree. [Pinned source spans and measurements](evidence/pfp_native_body_drift/receipt.json)
+
+[ran] In three synthetic EIS request mutations, Anomalon refused the undeclared audit_note field with BAD_PAYLOAD, while PFP decoded exactly the same typed request as its own clean control. Both admitted the clean fixture with authority effect None and rejected the missing required binding. This compares request decoding. [Anomalon request](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_epistemic_immune_system/src/admission.rs#L99) [PFP request](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_epistemic_immune_system/src/admission.rs#L96) [Finite controls](evidence/pfp_native_body_drift/receipt.json)
+
+[ran] The two PCIV families decoded the same legacy Repaired record and produced the same digest. Anomalon refused it with FAMILY_REPAIRED_UNEVIDENCED. PFP accepted the record. Adding one digest-shaped evidence link made Anomalon’s validator accept it and caused PFP’s decoder to refuse the changed shape. Both accepted the BudgetExhausted control. The validators receive a supplied checker verdict and evidence reference. [Anomalon terminal](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/prompt_family.rs#L498) [PFP terminal](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_prompt_civilization/src/prompt_family.rs#L433) [Finite controls](evidence/pfp_native_body_drift/receipt.json)
+
+[read] The pinned PFP dispatcher omits ten Anomalon match arms with 20 literal selector spellings. That absence is scoped to the compared execute function. The two graph checks admit the same ten colour names, one from the fixed list and one from PFP’s canon crate. Operad canonical IDs also carry different literal provenance domains in the compared methods. [Anomalon dispatcher](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine/crates_rs/omega_prompt_civilization/src/civilization.rs#L261) [PFP dispatcher](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_prompt_civilization/src/civilization.rs#L154) [PFP colour canon](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_canon/src/lib.rs#L171) [PFP domain](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/code/rust/core_operad_theory/src/kernel/capability.rs#L96) [Selector and domain inventory](evidence/pfp_native_body_drift/receipt.json)
+
+[inferred] Keep PFP’s protocol estate as the proposed home for PCIV, operad and EIS semantics. Export only explicitly versioned validators and bindings. Keep the deployed Anomalon and TFQ receipt domains source-bound. Before replacing a deployed copy, require negative controls for unknown fields, unchanged legacy record identity, and evidence-policy differences. [Source dispositions](evidence/pfp_native_body_drift/receipt.json)
 
 ### Next source comparison batch
 
@@ -7762,6 +7776,8 @@ fn main() {
 [inferred] The lexical and source indices bound this census. Independently phrased duplicates below those thresholds, historical or untracked assets, and source pairs with different carriers remain open. Examples of that distinction appear in the [three-window semantic comparison](#semantic-crosswalk-for-three-window-obstructions).
 
 ## Execution record
+
+- [ran] All 65 PCIV, operad and EIS comparisons were source-read and measured. The isolated Rust suite passed 14 tests including three new differential tests. [Changed-body source and replay receipt](evidence/pfp_native_body_drift/receipt.json)
 
 - [ran] Read pinned Rust sites for 110 remaining multi-name body groups and compiled four exact matrix-entry declaration spans in a standalone test harness. Both tests passed, including 784 direct entry comparisons and a same-type argument-order negative control. [Renamed Rust body index](evidence/renamed_rust_body_index/receipt.json)
 
