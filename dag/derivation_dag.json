@@ -38085,13 +38085,18 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
-          "code/rust/tests/spine/succession.rs"
+          "code/rust/tests/spine/succession.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
         ],
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_path_sum.md",
           "dag/derivations/08_succession/der_344_path_sum_composition.md",
-          "atlas/archive/claims/08_succession/path_sum.md"
+          "atlas/archive/claims/08_succession/path_sum.md",
+          "dag/derivations/09_information/lggr_proposal_recovery/README.md",
+          "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
+          "dag/derivations/09_information/lggr_proposal_recovery/ProposalRecovery.lean",
+          "dag/derivations/09_information/lggr_proposal_recovery/Oracle.lean"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/path_sum.rs"
@@ -38880,14 +38885,19 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
         ],
         "rust_modules": [
           "code/rust/src/spine/information/lggr_kernel_composition.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
-          "dag/derivations/09_information/der_9101/evidence/source_custody.json"
+          "dag/derivations/09_information/der_9101/evidence/source_custody.json",
+          "dag/derivations/09_information/lggr_proposal_recovery/README.md",
+          "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
+          "dag/derivations/09_information/lggr_proposal_recovery/ProposalRecovery.lean",
+          "dag/derivations/09_information/lggr_proposal_recovery/Oracle.lean"
         ]
       }
     },

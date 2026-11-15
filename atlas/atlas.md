@@ -2449,3 +2449,7 @@ P1 remains **EMPIRICAL_OPEN**. [The assessment](../dag/derivations/archive_revie
 ## LGGR detector-family recovery through DER-162
 
 [Exact source recovery](../dag/derivations/09_information/lggr_detector_recovery/README.md) connects H1, H2a, H2b and H2c to existing alignment and count results. The full source structural guard is retained; its LRGR witness is the numerical premise needed for the strict count gap. The existing P3 warning implementation is reused. Actual Lean proof execution and source/canonical/Rust finite comparison are required by the linked test. No new derivation node or detector-adequacy conclusion is introduced.
+
+## LGGR proposal composition recovered from existing sums
+
+[Exact P5 recovery](../dag/derivations/09_information/lggr_proposal_recovery/README.md) transports the original integer row/list statement through DER-344 and obtains the independent finite-corpus Boolean form by applying DER-9101 with proposal times action weights. G1, action, evaluator and proposal assumptions remain explicit. Actual Lean and independent Rust compare 5,670 ordered cases and reject seven broken-premise/conclusion controls. No new derivation node is added; real exponential realization remains open.

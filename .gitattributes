@@ -203,3 +203,6 @@ dag/derivations/09_information/lggr_carrier_recovery/execution/*.txt -text white
 
 # Preserve detector recovery execution logs.
 dag/derivations/09_information/lggr_detector_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve proposal recovery execution logs.
+dag/derivations/09_information/lggr_proposal_recovery/execution/*.txt -text whitespace=cr-at-eol,-blank-at-eof
