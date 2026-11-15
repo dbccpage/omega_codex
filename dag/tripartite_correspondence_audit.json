@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10185,
     "lean_formalized_total_modules": 380,
-    "unique_rust_checks": 309,
+    "unique_rust_checks": 310,
     "nodes_with_rust_checks_count": 496,
     "rust_verified": true,
-    "rust_files_present": 799,
+    "rust_files_present": 800,
     "rust_mechanized_nodes_count": 251
   },
   "perfected_nodes": [
@@ -37429,10 +37429,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
+            "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -37461,16 +37462,20 @@
             }
           ],
           "ungated_checks": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 4,
           "doc_files": [
-            "docs/research_map.md"
+            "docs/research_map.md",
+            "dag/derivations/09_information/lggr_semantic_recovery/README.md",
+            "dag/derivations/09_information/lggr_semantic_recovery/recovery.json",
+            "dag/derivations/09_information/lggr_semantic_recovery/BooleanRecovery.lean"
           ],
           "research_map_refs": [
             "N18",

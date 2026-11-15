@@ -14,6 +14,10 @@ The [Rust integration test](../../../../code/rust/checks/checks_g09/tests/test_l
 
 These are two uses of one existing canonical derivation, with a checked translation, not two new independent results. The harness is a verification artifact; the canonical proofs remain in lean4. This does not claim that all LGGR records or all of Volume I have been recovered.
 
+## Integrated verification
+
+The [integration receipt](integration.json) records a fresh recovery run after merging Omega main `a9de2f454a691e732b8ec0d4d5dc609fd56de8e4`, the required Rust workspace build and Fisher test compilation, 42 repository regression tests, DAG validation and Atlas validation. The earlier failed catalog/audit-count attempts are retained, with their repairs distinguished from the final passes. The full Lake build and product gates are not triggered by this slice; no canonical Lean module, product source or toolchain changes.
+
 ## Reduction procedure for the complete LGGR DAG
 
 For every source record, compare the mathematical statement, quantifiers, carriers, hypotheses, conclusion and axiom dependencies against current Omega. Classify it as exact reuse, a consequence of an existing result, a missing translation, missing substantive mathematics, unsupported/incorrect scope, or nonmathematical evidence.
