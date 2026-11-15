@@ -9828,3 +9828,23 @@ Given local clock observers with registered succession, retained rational readou
 - [Derivation](../dag/derivations/06_wdp/clock_comparison/README.md).
 - [Lean source](../lean4/WitnessedDifference/ClockComparison.lean) and [Lean receipt](../dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json).
 - [Rust checks](../code/rust/tests/port/wdp/clock_comparison.rs) and [Rust receipt](../dag/derivations/06_wdp/clock_comparison/rust_verification.json).
+
+<a id="der-9128"></a>
+
+## DER-9128 · LGGR F4: common support, hard veto and conditional Gibbs normalization
+
+**DERIVED** · `DERIVED_CONDITIONALLY` · Outside models and analysis
+
+For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.
+
+- [Derivation](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md), [Lean](../lean4/WitnessedDifference/ProductOfExperts.lean), [receipt](../dag/derivations/09_information/der_9128/evidence/lean.json).
+
+<a id="owe-205"></a>
+
+## OWE-205 · LGGR F4: real exponential realization of the Gibbs weight
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Outside models and analysis
+
+Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.
+
+- [Derivation](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md).

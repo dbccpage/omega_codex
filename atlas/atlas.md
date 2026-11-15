@@ -2280,6 +2280,8 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9132 · LGGR F3: strict reversal with an explicit mean-value premise](atlas_claim_ledger.md#der-9132) | DERIVED | Outside models and analysis | Yes |
 | [OWE-204 · LGGR F3: real-host and mean-value existence obligation](atlas_claim_ledger.md#owe-204) | OWED | Outside models and analysis | Yes |
 | [DER-384 · Finite clock synchronization and its cycle obstruction](atlas_claim_ledger.md#der-384) | DERIVED | Succession | Yes |
+| [DER-9128 · LGGR F4: common support, hard veto and conditional Gibbs normalization](atlas_claim_ledger.md#der-9128) | DERIVED | Outside models and analysis | Yes |
+| [OWE-205 · LGGR F4: real exponential realization of the Gibbs weight](atlas_claim_ledger.md#owe-205) | OWED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2406,3 +2408,7 @@ analysis compatibility remain open.
 ### 2026-11-14 — DER-9126 original helper port
 
 [The F2 helper supplement](../dag/derivations/09_information/f2_activation_helper.md) preserves the original two-case scalar binary64 fixture and strict tolerance behavior. The unconditional Rust/Lean software-model check covers 729 declared cases, with three exact rational values from the existing ActivationScore definitions. The DAG links the Rust implementation, checks, custody and execution evidence. The real-valued host gap remains open; no published source or prior receipt is changed, and no LGGR deletion is eligible.
+
+### 2026-11-14 — F4 product of experts
+
+[DER-9128](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md) adds finite common-support normalization, exact hard veto and Gibbs normalization conditional on an explicit weight law. Thirty-two Lean theorems and the source log-domain Rust port are linked with 21,297 exact comparisons, twelve rejected Lean variants and sixteen rejected table corruptions. [OWE-205](atlas_claim_ledger.md#owe-205) retains the missing real exponential realization. The published paper is unchanged; full F4 import and LGGR deletion eligibility remain false.

@@ -159,3 +159,10 @@ dag/derivations/09_information/f2_reconciliation/*_execution.txt -text whitespac
 # F2 helper fixture and raw execution evidence retain their exact bytes.
 dag/derivations/09_information/der_9126/helper_port/** -text
 dag/derivations/09_information/der_9126/helper_port/*_execution.txt -text -whitespace
+
+# F4 raw execution evidence retains exact bytes.
+dag/derivations/09_information/der_9128/evidence/*.txt -text -whitespace
+dag/derivations/09_information/der_9128/evidence/*.log -text -whitespace
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean -text
+dag/derivations/09_information/der_9128/evidence/comparison.tsv -text
+dag/derivations/09_information/der_9128/evidence/lean.json -text

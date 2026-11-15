@@ -1,0 +1,61 @@
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g09)
+    Finished `test` profile [unoptimized] target(s) in 2.29s
+     Running tests\test_product_of_experts.rs (code\rust\target\debug\deps\test_product_of_experts-9d7ea672de888c22.exe)
+
+running 4 tests
+test exact_rational_census_and_actual_lean ... F4 RUST CENSUS: 21297 matrices; 13900 positive-support cases
+
+thread 'exact_rational_census_and_actual_lean' (16644) panicked at checks\checks_g09\tests\test_product_of_experts.rs:172:5:
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:35:5: error: unknown namespace `WitnessedDifference.LocalCalculus`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:36:5: error: unknown namespace `WitnessedDifference.SingleCrossing`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:38:36: error(lean.unknownIdentifier): Unknown identifier `mid`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:38:46: error(lean.unknownIdentifier): Unknown identifier `mid`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:38:57: error(lean.unknownIdentifier): Unknown identifier `mid`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:49:18: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:49:25: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:49:37: error(lean.unknownIdentifier): Unknown identifier `endpointSpike`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:49:53: error(lean.unknownIdentifier): Unknown identifier `bowl`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:49:65: error(lean.unknownIdentifier): Unknown identifier `mid`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:50:32: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:50:47: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:50:56: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:51:28: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:51:47: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:51:56: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:52:29: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:52:49: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:52:59: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:59:19: error(lean.unknownIdentifier): Unknown identifier `half`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:61:26: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:61:33: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:61:40: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:61:52: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:61:70: error(lean.unknownIdentifier): Unknown identifier `endpointSpike`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:61:86: error(lean.unknownIdentifier): Unknown identifier `endpointSpike`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:62:35: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:62:42: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:62:52: error(lean.unknownIdentifier): Unknown identifier `peakSlope`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:63:33: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:63:42: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:64:33: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:64:42: error(lean.unknownIdentifier): Unknown identifier `peak`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:71:44: error(lean.unknownIdentifier): Unknown identifier `SourceInteger.alwaysPositiveDerivative`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:76:11: error(lean.unknownIdentifier): Unknown identifier `endpointSpike`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:76:31: error(lean.unknownIdentifier): Unknown identifier `endpointSpike`
+dag/derivations/09_information/der_9128/evidence/PoeOracle.lean:81:4: error: `main` has already been declared
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test false_lean_variants_rejected_after_successful_control ... F4 LEAN MUTATIONS: 12 false variants rejected
+ok
+test original_fixtures_and_underflow_protection ... ok
+test source_input_contracts_validate_after_hard_zero ... ok
+
+failures:
+
+failures:
+    exact_rational_census_and_actual_lean
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 1 filtered out; finished in 16.64s
+
+error: test failed, to rerun pass `-p checks_g09 --test test_product_of_experts`

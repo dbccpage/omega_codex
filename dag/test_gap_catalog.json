@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 595 Derivation DAG Nodes",
-  "generated_at": "2026-11-15T05:37:16.730834+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 597 Derivation DAG Nodes",
+  "generated_at": "2026-11-15T05:58:00.026696+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 595 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 597 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,18 +133,18 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 595,
+    "total_nodes_audited": 597,
     "perfected_nodes": 471,
-    "conditionally_perfected_nodes": 7,
-    "non_perfected_nodes": 117,
+    "conditionally_perfected_nodes": 8,
+    "non_perfected_nodes": 118,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2388,
-    "total_missing_integration_tests": 1961,
-    "total_missing_end_to_end_tests": 1931,
-    "total_missing_mutation_tests": 1996,
-    "total_missing_test_items": 8276,
-    "existing_tests_with_sufficient_execution_evidence": 134,
+    "total_missing_unit_tests": 2392,
+    "total_missing_integration_tests": 1965,
+    "total_missing_end_to_end_tests": 1935,
+    "total_missing_mutation_tests": 2000,
+    "total_missing_test_items": 8292,
+    "existing_tests_with_sufficient_execution_evidence": 135,
     "existing_tests_with_insufficient_execution_evidence": 146
   },
   "nodes": {
@@ -37595,6 +37595,119 @@
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
       "adversarial_review": "PENDING"
+    },
+    "DER-9128": {
+      "id": "DER-9128",
+      "code": "LGGR-F4-PRODUCT-OF-EXPERTS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "CONDITIONALLY_PERFECTED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "title": "LGGR F4: common support, hard veto and conditional Gibbs normalization",
+      "current_coverage": {
+        "lean_theorems_count": 32,
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.",
+        "prose_vs_code": "Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization.",
+        "boundaries_and_assumptions": "Decidably ordered field, finite occurrence lists, nonnegative scores and positive normalizer. Candidate-independent positive expert coefficients are required for Gibbs cancellation."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'f4_real_gibbs_weight_admission']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Same-author formal review, not an independent adversary: For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive su...",
+        "Prose vs code gap: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization....",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'f4_real_gibbs_weight_admission']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.",
+        "[Adversary 2 - Mechanization] Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.",
+        "[Adversary 2 - Mechanization] A compatible real carrier and exponential laws are needed before the paper Gibbs specialization can be closed."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Full F4 migration remains open while OWE-205 lacks a real exponential realization.",
+        "[Adversary 2 - Mechanization] Verify every source-compatible analytic dependency before declaring full F4 import or deleting LGGR content."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] The twelve finite proof controls do not cover mutations of a future real exponential construction.",
+        "[Adversary 2 - Mechanization] Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope."
+      ],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ]
+    },
+    "OWE-205": {
+      "id": "OWE-205",
+      "code": "LGGR-F4-REAL-GIBBS-WEIGHT",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "LGGR F4: real exponential realization of the Gibbs weight",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.",
+        "prose_vs_code": "Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization.",
+        "boundaries_and_assumptions": "Decidably ordered field, finite occurrence lists, nonnegative scores and positive normalizer. Candidate-independent positive expert coefficients are required for Gibbs cancellation."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['real_analysis_host_admission']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Same-author formal review, not an independent adversary: Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, pos...",
+        "Prose vs code gap: Finite support and normalization are established; the supplied Gibbs weight law is separated from the unconstructed real exponential realization....",
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['real_analysis_host_admission']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Real exponential fixtures remain unavailable until the source-compatible analytic host is constructed.",
+        "[Adversary 2 - Mechanization] Finite source fixtures pass; an all-input numerical error bound and real exponential fixtures remain outside this slice."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Instantiate exp(-J) and connect its addition and positivity laws to the checked GibbsWeight interface.",
+        "[Adversary 2 - Mechanization] A compatible real carrier and exponential laws are needed before the paper Gibbs specialization can be closed."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Full F4 migration remains open while OWE-205 lacks a real exponential realization.",
+        "[Adversary 2 - Mechanization] Verify every source-compatible analytic dependency before declaring full F4 import or deleting LGGR content."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] The twelve finite proof controls do not cover mutations of a future real exponential construction.",
+        "[Adversary 2 - Mechanization] Extend semantic controls to the future exponential interface; the existing exact-census and twelve proof variants have finite declared scope."
+      ],
+      "existing_tests_execution_evidence": []
     }
   }
 }

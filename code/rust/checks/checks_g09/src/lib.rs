@@ -22,3 +22,5 @@ pub mod textscan;
 pub mod activation_density;
 
 pub mod activation_foc;
+
+pub mod product_of_experts;

@@ -4151,6 +4151,19 @@
         "WitnessedDifference.ActivationScore"
       ],
       "receipt": "dag/derivations/09_information/der_9127/evidence/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ProductOfExperts",
+      "namespace": "WitnessedDifference.ProductOfExperts",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField",
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/09_information/der_9128/evidence/lean.json"
     }
   ]
 }

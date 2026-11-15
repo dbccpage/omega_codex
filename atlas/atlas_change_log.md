@@ -490,3 +490,7 @@ Registered [DER-384](atlas_claim_ledger.md#der-384) with the constructive ration
 Lean receipt and the exact Rust receipt. The graph criterion compares declared
 clock origins. The triangle with sum `13/12` leaves a cycle obstruction after
 any change of origins. The Atlas and ledger cover 593 DAG nodes.
+
+### 2026-11-14 — F4 product of experts
+
+[DER-9128](../dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md) adds finite common-support normalization, exact hard veto and Gibbs normalization conditional on an explicit weight law. Thirty-two Lean theorems and the source log-domain Rust port are linked with 21,297 exact comparisons, twelve rejected Lean variants and sixteen rejected table corruptions. OWE-205 retains the missing real exponential realization. The published paper is unchanged; full F4 import and LGGR deletion eligibility remain false.
