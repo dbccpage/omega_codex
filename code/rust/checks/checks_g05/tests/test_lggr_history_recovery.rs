@@ -157,6 +157,14 @@ fn fixture(name: &str) -> Value {
 fn source_runtime_fixtures_and_boundaries() {
     verify_inputs();
     comparison_table();
+    // Independent parameters must not be conflated by a wrapper around DER-208.
+    for (step, total) in [(3, 1), (1, 3)] {
+        let separate = target::summarize(&[0, 2], step, total).unwrap();
+        assert_eq!(separate.local, source::local_steps_ok(&[0, 2], step));
+        assert_eq!(separate.endpoint, source::endpoint_ok(&[0, 2], total));
+        assert_eq!(separate.prefix, source::every_prefix_ok(&[0, 2], total));
+        assert_ne!(separate.local, separate.endpoint);
+    }
     let bad = fixture("bad_history.json");
     let mut h = vec![bad["baseline"]["value"].as_i64().unwrap()];
     for w in bad["witnesses"].as_array().unwrap() {
