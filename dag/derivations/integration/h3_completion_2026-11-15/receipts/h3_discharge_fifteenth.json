@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeFifteenth.lean",
+  "source_sha256": "14eb2713f9aad4a0bf89527841a438141c4a41884517769e78555b8d466da655",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "two_acts_reach": [],
+    "plain_one_act": [],
+    "one_act_does_not": [],
+    "plain_at_least_one": [],
+    "admitted_at_least_two": [],
+    "plain_minimum": [],
+    "admitted_minimum": [],
+    "four_kinds_land_unadmitted": [],
+    "record_keeps_n": [],
+    "admission_swap": [],
+    "admission_swap_admitted": [],
+    "swap_keeps_admission": [],
+    "swap_leaves_admitted_on_concrete": [],
+    "Step15.swap": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,43 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedTwentysecond.lean",
+  "source_sha256": "20e0107026d851f5cdabdb78e14585e4b7149b2faef2b47fee75a2d36ab5d62e",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "glue_zero": [
+      "propext"
+    ],
+    "glue_one": [
+      "propext"
+    ],
+    "merge_loses": [],
+    "two_additions_return_iff": [],
+    "identify_takes": [
+      "propext"
+    ],
+    "plain_loops_one": [],
+    "carried_additions_merge": [],
+    "s_of_none": [
+      "propext"
+    ],
+    "length_ge_one": [
+      "propext"
+    ],
+    "readBack_none_phi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofR_same_iff": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

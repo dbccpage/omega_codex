@@ -6,6 +6,24 @@
 
 Registered the five cheap-phases Lean modules (attack plan M1 to M5) under `lean4/CheapPhases/`, one node each, with receipts (79 theorems, axioms within propext and Quot.sound), a Rust replay that extends the stabilizer-weight check to four registers, and two statement mutations per module. Recovered from the booked half steps, not imported: the single-qubit Clifford group (24 classes, 6 pointing rays), Sp(4, F2) (720), Gottesman-Knill weights (6 and 60 states in Lean; 1080 and 36720 in Rust), the T boundary (H T has infinite order, for every power), and the qutrit Wigner fixtures (12 gluing tables, negative mass 1/3 and 2/9 past them). Status: known results, verified; no novelty is claimed. The complexity reading past the boundary stays conditional and cited.
 
+
+## H3V7N5QF frozen
+
+On 16 November 2026 H3V7N5QF was frozen at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38` until Jeremy unfreezes it. The fifteen partial seeds stay owed on OWE-5000 through OWE-5022. See `dag/derivations/integration/h3_completion_2026-11-15/FROZEN.md`.
+
+## H3 account and seed modules
+
+[DER-9327](atlas_claim_ledger.md#der-9327) through [DER-9356](atlas_claim_ledger.md#der-9356) register the thirty H3Account and H3Seed Lean modules that the seed accounts cite, each with a receipt. None changes a seed row.
+
+## H3 discharge accounts
+
+[DER-9303](atlas_claim_ledger.md#der-9303) through [DER-9326](atlas_claim_ledger.md#der-9326) record a live Lean and Rust account for each previously partial blocking seed at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Ten blocking seed rows are `recovery=full`. Fifteen stay `partial` where the account still leaves a pin claim open: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, twentyfourth, and twentyfifth. The sixteenth finite search is on [DER-9318](atlas_claim_ledger.md#der-9318). The 27889-pair clause and the carrying criterion for every well-formed state stay [OWE-26](atlas_claim_ledger.md#owe-26). Equality with Phi_1 stays [OWE-37](atlas_claim_ledger.md#owe-37). The named eighth cost for every well-formed state stays [OWE-42](atlas_claim_ledger.md#owe-42). The seventeenth refutation stays [DER-503](atlas_claim_ledger.md#der-503). Condition 2 of the archive gate is not met. The source repository was not archived.
+
+## Finite H3 pin accounts
+
+[DER-9300](atlas_claim_ledger.md#der-9300), [DER-9301](atlas_claim_ledger.md#der-9301), and [DER-9302](atlas_claim_ledger.md#der-9302) record finite readings, minima, and the zero-loop rank for the named pin carriers at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. [OWE-5000](atlas_claim_ledger.md#owe-5000) through [OWE-5022](atlas_claim_ledger.md#owe-5022) record an open remainder where the seed row is partial, and add no further blocking claim where the seed row is full. The carrying criterion for every well-formed state stays [OWE-26](atlas_claim_ledger.md#owe-26). The seventeenth seed stays the refutation [DER-503](atlas_claim_ledger.md#der-503). File receipts for every pin path are in `dag/derivations/integration/h3_completion_2026-11-15/file_receipts.tsv`. The derivation receipt manifest `dag/derivations/FILE_RECEIPTS.tsv` also records these account files, their Lean receipts, and the recovery notes.
+
+
 ## Booked-phase modules registered as known results
 
 [DER-9800 to DER-9818](atlas_claim_ledger.md#der-9800) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md).
@@ -75,6 +93,10 @@ Added the five-theorem shared-boundary result, 502 fragment comparisons and 27 e
 ## Pairwise overlap for supplied repair charts
 
 [DER-9155](atlas_claim_ledger.md#der-9155) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
+
+## Seventeenth seed recovery records the OWE-41 refutation
+
+The seventeenth row of the H3 archive gate is `recovery=full`. The account is [DER-503](atlas_claim_ledger.md#der-503). The registered theorem is `WitnessedDifference.Owe41Counterexample.owe41_as_worded_false`. The false attainment statement is not a theorem. The discharge-account entry above records the later count: fifteen blocking rows are `recovery=full`, and ten stay `partial`.
 
 ## Conditional finite lift of attained repair weights
 

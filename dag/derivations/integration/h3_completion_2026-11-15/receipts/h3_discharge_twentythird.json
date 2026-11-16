@@ -1,0 +1,82 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+  "source_sha256": "8c79ca4c8fe11de761ce92682217e3c33c417eb5cd8e991f7a521ad8b9357f35",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "triple_edges": [],
+    "cancel_shift": [
+      "propext"
+    ],
+    "pair_abs_ge": [
+      "propext"
+    ],
+    "add_sub_assoc": [
+      "propext"
+    ],
+    "rearrange": [
+      "propext"
+    ],
+    "two_way": [
+      "propext"
+    ],
+    "edge_01": [
+      "propext"
+    ],
+    "edge_12": [
+      "propext"
+    ],
+    "loop_zero": [
+      "propext"
+    ],
+    "term_loop_0": [
+      "propext"
+    ],
+    "term_loop_1": [
+      "propext"
+    ],
+    "term_loop_2": [
+      "propext"
+    ],
+    "le_rest": [],
+    "shiftSum_ge_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_at_zero_is_least": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_on_example": [],
+    "shift_sum_differs_from_triple_total": [],
+    "cost_not_identified_with_owed_translation": [],
+    "record_at_least_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_least_record": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_criterion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_zero_zero": [],
+    "reach_zero_two": [],
+    "reach_two_three": [],
+    "not_reach_two_zero": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

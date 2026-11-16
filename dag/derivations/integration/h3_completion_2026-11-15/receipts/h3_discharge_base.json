@@ -1,0 +1,59 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeBase.lean",
+  "source_sha256": "4b2b8a861a62e0e877479e3ee941dd131771e38cfeb3477631e6dd9739ce80c8",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "answer_table_zero": [],
+    "answer_table_one": [],
+    "loop_cost_equals_rounds": [],
+    "explored_cost_equals_round": [],
+    "given_distinct": [],
+    "image_loop_iff": [],
+    "identification_obstructed_iff": [],
+    "costA_givenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "costB_givenB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostA_givenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lostB_givenB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "miss_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "appendAtom_length": [
+      "propext"
+    ],
+    "reach_anchor": [
+      "propext"
+    ],
+    "fewest_changes_lower_A": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes_lower_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_given_loops": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

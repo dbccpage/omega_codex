@@ -1,0 +1,123 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedSeventhEighth.lean",
+  "source_sha256": "034ff44762d6263f591cc4c336923e811272a128ced7fc527fc046d0930ffaed",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 31,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "size_apply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "termAdds_length": [
+      "propext"
+    ],
+    "assertAdds_length": [
+      "propext"
+    ],
+    "run_terms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_asserts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes7": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apply_n_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "n_pos_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach7_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixth_cost_fails7": [],
+    "costA_eq_r_part": [
+      "propext",
+      "Quot.sound"
+    ],
+    "criterion_survives": [
+      "propext",
+      "Quot.sound"
+    ],
+    "state_home": [
+      "propext"
+    ],
+    "costA_givenA": [],
+    "glue_merge": [
+      "propext"
+    ],
+    "glue_keep": [
+      "propext"
+    ],
+    "glue_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "costA_rename8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apply8_b_zero": [
+      "propext"
+    ],
+    "run8_b_zero": [
+      "propext"
+    ],
+    "reach8_iff_names": [
+      "propext"
+    ],
+    "merged_never_apart": [
+      "propext"
+    ],
+    "s_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes8_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyR_s": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runR_s": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach8_iff_r": [
+      "propext",
+      "Quot.sound"
+    ],
+    "StepOn.r_or_stutter": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
