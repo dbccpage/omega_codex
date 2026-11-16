@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Ordered return, shared staging and exact norm descent
+
+[DER-9153](atlas_claim_ledger.md#der-9153) · [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).
+
 ## Cycle overlap and rational repair mass
 
 [DER-9152](atlas_claim_ledger.md#der-9152) · [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md).

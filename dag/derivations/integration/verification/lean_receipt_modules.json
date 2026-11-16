@@ -4237,6 +4237,19 @@
         "WitnessedDifference.MultiplicityNormalization"
       ],
       "receipt": "dag/derivations/06_wdp/repair_mass_bridge/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ReturnPairingBridge",
+      "namespace": "WitnessedDifference.ReturnPairingBridge.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.PairedPartnerReturn",
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
+      "receipt": "dag/derivations/06_wdp/return_pairing_bridge/lean.json"
     }
   ]
 }
