@@ -1,0 +1,109 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RationalFormTransport.lean",
+  "source_sha256": "4b35bc58e19778c6d03fe17225918af87f45cacc600ceedec6eda646547efdfd",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mat_ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_add_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gap_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "form_positive_definite": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport_preserves_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport_det": [
+      "propext",
+      "Quot.sound"
+    ],
+    "det_sq_gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangular_realizes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realization_iff_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangular_intertwines": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orthogonal_shape_forces_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_rational_root_three_quarters": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_has_no_realization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_transport_cube": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport_recurrence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_fifths_square_case": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

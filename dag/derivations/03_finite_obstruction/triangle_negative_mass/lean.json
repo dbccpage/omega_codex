@@ -1,0 +1,54 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TriangleNegativeMass.lean",
+  "source_sha256": "46adae6b624de59063c988f587a57a0df6c0294057e7660ad479be270aec1f20",
+  "direct_imports": {
+    "lean4/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "class_counts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "class_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonical_full_reports": [
+      "propext",
+      "Quot.sound"
+    ],
+    "canonical_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_negative_mass_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bound_closed_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bound_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_quarters_triangle": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
