@@ -95,7 +95,7 @@
       "sha256_lf": "cfb691db67c03e695bb848cd5d94947bb614fac0782619c86e4ac5a96235e91d"
     },
     {
-      "path": "dag/derivations/09_information/f2_real_host_audit/CompatibilityProbe.lean",
+      "path": "lean4/WitnessedDifference/F2/CompatibilityProbe.lean",
       "sha256": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724",
       "sha256_lf": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724"
     },

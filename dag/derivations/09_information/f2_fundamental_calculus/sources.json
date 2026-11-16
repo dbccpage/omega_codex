@@ -4,7 +4,7 @@
   "lggr_i_source_revision": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "claim": "Uniform-control FTC conditional on supplied ordered-field, completion and cofinal finite schedules",
   "hash_mode": "SHA256 of raw bytes; committed input paths preserved by Git attributes",
-  "formal_import": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+  "formal_import": "WitnessedDifference.F2.IntervalDomain",
   "theorem_count": 70,
   "inputs": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
-      "sha256": "c015bd2af52a029b68f4a7c0ca79d6f398c84dcb94053bad170c388634ad34ca"
+      "sha256": "ee75347a4535aefaca096c19dc6bac5211bc7cef4fe77faf001bb58255e15333"
     },
     {
       "path": "code/rust/checks/common/src/lib.rs",
@@ -32,8 +32,8 @@
       "sha256": "6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95"
     },
     {
-      "path": "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
-      "sha256": "0e0b8c9b343c86844fa18895d06e410f2bec4d81dff8cc4991bfe3e7c83e771f"
+      "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
     },
     {
       "path": "dag/derivations/09_information/f2_fundamental_calculus/OracleSuffix.lean",
@@ -44,12 +44,12 @@
       "sha256": "e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6"
     },
     {
-      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
       "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
     },
     {
       "path": "dag/derivations/09_information/f2_interval_domain/sources.json",
-      "sha256": "2f09d31b4841920bfb0d83ce37425c4c6496200ddf18ba2ecef5d7e5534595c2"
+      "sha256": "dde757b0ebcb1a6226669ffb209d6f10328fe89e9603137ef6ef2112053691e4"
     },
     {
       "path": "lean-toolchain",

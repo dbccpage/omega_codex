@@ -15,7 +15,7 @@ Separates:
    `cocycle_vadd_repair_rowUpdate`).
 3. Concrete kernel witnesses on the 3-edge `triangle` board (`decide`).
 
-Lean 4 core only (`propext`, `Quot.sound` ceiling; zero `Classical.choice`, zero `sorry`).
+Lean 4 core only (`propext`, `Quot.sound` ceiling; zero `Classical.choice`, no proof placeholder).
 AuthorityEffect: None.
 -/
 

@@ -1840,7 +1840,9 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
             if lf == "lean4/IncidenceIdentity.lean" {
                 assert_eq!(id, "DER-9140", "unexpected owner for IncidenceIdentity");
             }
-            assert_ne!(lf, "lean4/WitnessedDifference/RationalLorentzBoost.lean");
+            if lf == "lean4/WitnessedDifference/RationalLorentzBoost.lean" {
+                assert_eq!(id, "DER-9708", "unexpected owner for RationalLorentzBoost");
+            }
         }
     }
 

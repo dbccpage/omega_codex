@@ -216,9 +216,10 @@ Report monotonicity, the LP bound and approximate decoding are outside both clos
 [The compatibility audit](dag/derivations/09_information/f2_real_host_audit/README.md)
 records the inspected hosts, exact adapter obligations, checks and remaining gaps.
 Run its two scoped fixtures explicitly with `lake env lean`:
-`dag/derivations/09_information/f2_real_host_audit/CompatibilityProbe.lean` and
+`lean4/WitnessedDifference/F2/CompatibilityProbe.lean` (now also a
+`WitnessedDifference` Lake root, imported by `F2.RealHostReductions`) and
 `dag/derivations/09_information/f2_real_host_audit/RejectedHosts.lean`.
-They are not default Lake roots or new registered DER nodes. Keep the F2 checks
+Neither is a new registered DER node. Keep the F2 checks
 above enabled. No compatible constructed real host was identified under the
 current policy; `complete_f2_import` remains false. Review this audit before
 choosing a host construction or changing the dependency/axiom policy.

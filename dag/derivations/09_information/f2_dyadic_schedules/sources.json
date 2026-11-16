@@ -5,7 +5,7 @@
   "claim": "Cofinal dyadic partition schedules under explicit Archimedean R, constructive MeshFamily Q, and quantitative dyadic error bounds without Cauchy completion",
   "hash_mode": "SHA256 of raw bytes",
   "formal_imports": [
-    "dag.derivations.09_information.f2_fundamental_calculus.FundamentalCalculus",
+    "WitnessedDifference.F2.FundamentalCalculus",
     "WitnessedDifference.DyadicPresentation"
   ],
   "theorem_count": 92,
@@ -24,15 +24,15 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
-      "sha256": "daad5e15e6931e1492be8f892062b822b5988066a96417cf69c4c24d4da1f6f1"
+      "sha256": "fddc33e42c7239089393952bb480bf08a163c6f615d9dad5749baf143203005d"
     },
     {
       "path": "code/rust/checks/common/src/lib.rs",
       "sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550"
     },
     {
-      "path": "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean",
-      "sha256": "9e721b91a732ad054191062ca45652f57411cb7168691ff54f991c506bbbd126"
+      "path": "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
+      "sha256": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388"
     },
     {
       "path": "dag/derivations/09_information/f2_dyadic_schedules/OracleSuffix.lean",
@@ -51,15 +51,15 @@
       "sha256": "80c00791c7fc5ccd5b7bc5e03dad156be817af307f8e10e6acd72e7bb5e7b50c"
     },
     {
-      "path": "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
-      "sha256": "0e0b8c9b343c86844fa18895d06e410f2bec4d81dff8cc4991bfe3e7c83e771f"
+      "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
     },
     {
       "path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
-      "sha256": "d31bf1b4565d06d2a0efc8f8d26918a4e5cc83e9aacaaa98d5192154c6388a3f"
+      "sha256": "4585c1239c9a1cb1875a8fce70e902aa8a92e2223eb33b6a82f387ac213d8ec9"
     },
     {
-      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
       "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
     },
     {

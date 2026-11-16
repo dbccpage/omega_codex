@@ -5,7 +5,7 @@ use std::{process::Command, sync::Once, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_dyadic_schedules";
 const H: Harness = Harness::new(
-    "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean",
+    "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
     "DyadicSchedulesMutant.lean",
 );
 const MUTANTS: &[Mutation] = &[
@@ -136,26 +136,12 @@ fn prepare_deps(scratch: &std::path::Path) {
         let mut build = command("lake", scratch);
         build.args([
             "build",
-            "WitnessedDifference.ActivationScore",
+            "WitnessedDifference.F2.FundamentalCalculus",
             "WitnessedDifference.DyadicPresentation",
         ]);
         let b = run_captured(build, Some(Duration::from_secs(600)));
         assert!(b.ok(), "{}", b.out);
     });
-    for rel in [
-        "dag/derivations/09_information/f2_interval_domain/IntervalDomain",
-        "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus",
-    ] {
-        let out = scratch.join(format!("{rel}.olean"));
-        std::fs::create_dir_all(out.parent().unwrap()).unwrap();
-        let mut cmd = command("lean", scratch);
-        cmd.arg("--root=.")
-            .arg("-o")
-            .arg(&out)
-            .arg(format!("{rel}.lean"));
-        let r = run_captured(cmd, Some(Duration::from_secs(120)));
-        assert!(r.ok(), "{}", r.out);
-    }
 }
 fn compile_with_deps(scratch: &std::path::Path, text: &str) -> Compiled {
     let dir = TempDir::new("f2-dyadic-proof");
@@ -194,9 +180,9 @@ fn source_custody_and_anchors() {
         "code/rust/checks/checks_g09/src/textscan.rs",
         "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
         "code/rust/checks/common/src/lib.rs",
-        "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
+        "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
         "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
-        "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
         "lean-toolchain",
     ]
     .into_iter()
@@ -215,7 +201,6 @@ fn source_custody_and_anchors() {
         expected.insert(format!("lean4/WitnessedDifference/{name}.lean"));
     }
     for name in [
-        "DyadicSchedules.lean",
         "OracleSuffix.lean",
         "axioms.txt",
         "theorem_types.txt",
@@ -223,6 +208,7 @@ fn source_custody_and_anchors() {
     ] {
         expected.insert(format!("{DIR}/{name}"));
     }
+    expected.insert("lean4/WitnessedDifference/F2/DyadicSchedules.lean".to_owned());
     let inputs = m["inputs"].as_array().unwrap();
     let actual: std::collections::BTreeSet<_> = inputs
         .iter()

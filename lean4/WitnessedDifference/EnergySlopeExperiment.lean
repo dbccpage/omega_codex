@@ -2,7 +2,7 @@ import PrimitiveDifference
 import ZeroEquivalence
 import WitnessedDifference.BehavioralQuotient
 import OmegaCodex.Presentation
-import dag.derivations.«09_information».f2_minimum_polynomial.MinimumPolynomial
+import WitnessedDifference.F2.MinimumPolynomial
 
 namespace OmegaCodexExperiment
 

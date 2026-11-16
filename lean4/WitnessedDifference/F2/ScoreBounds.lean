@@ -1,5 +1,5 @@
-import dag.derivations.«09_information».f2_dyadic_schedules.DyadicSchedules
-import dag.derivations.«09_information».f2_minimum_polynomial.MinimumPolynomial
+import WitnessedDifference.F2.DyadicSchedules
+import WitnessedDifference.F2.MinimumPolynomial
 
 /-!
 # Quantitative LinearControl algebra, F2 score bounds, and Horner polynomial controls

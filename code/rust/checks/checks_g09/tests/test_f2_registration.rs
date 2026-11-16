@@ -6,8 +6,8 @@ use serde_json::{json, Value};
 use std::collections::BTreeSet;
 
 const DIR: &str = "dag/derivations/09_information/f2_interval_registration";
-const SOURCE: &str = "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean";
-const MODULE: &str = "dag.derivations.09_information.f2_interval_domain.IntervalDomain";
+const SOURCE: &str = "lean4/WitnessedDifference/F2/IntervalDomain.lean";
+const MODULE: &str = "WitnessedDifference.F2.IntervalDomain";
 const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.ActivationScore"),
     timeout: true,
@@ -38,13 +38,10 @@ fn registration_custody_and_graph_binding() {
     let m = data(&format!("{DIR}/registration.json"));
     assert_eq!(m["registered_der_node"], "DER-9127");
     assert_eq!(m["module"], MODULE);
-    for flag in [
-        "complete_f2_import",
-        "lggr_deletion_eligible",
-        "default_lake_root",
-    ] {
+    for flag in ["complete_f2_import", "lggr_deletion_eligible"] {
         assert_eq!(m[flag], false, "{flag}");
     }
+    assert_eq!(m["default_lake_root"], true);
     assert_eq!(
         hash(m["historical_manifest"].as_str().unwrap()),
         m["historical_manifest_sha256"]

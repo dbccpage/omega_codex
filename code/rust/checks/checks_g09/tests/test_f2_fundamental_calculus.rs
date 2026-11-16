@@ -6,7 +6,7 @@ use std::{process::Command, sync::Once, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_fundamental_calculus";
 const H: Harness = Harness::new(
-    "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
+    "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
     "FundamentalCalculusMutant.lean",
 );
 const MUTANTS: &[Mutation] = &[
@@ -106,15 +106,9 @@ fn prepare() {
         let v = run_captured(version, Some(Duration::from_secs(30)));
         assert!(v.ok() && v.out.starts_with("Lean (version 4.33.0,"), "{}", v.out);
         let mut build = command("lake");
-        build.args(["build", "WitnessedDifference.ActivationScore"]);
+        build.args(["build", "WitnessedDifference.F2.IntervalDomain"]);
         let b = run_captured(build, Some(Duration::from_secs(600)));
         assert!(b.ok(), "{}", b.out);
-        let output = repo_root().join(".lake/build/lib/lean/dag/derivations/09_information/f2_interval_domain/IntervalDomain.olean");
-        std::fs::create_dir_all(output.parent().unwrap()).unwrap();
-        let mut interval = command("lean");
-        interval.arg("-o").arg(output).arg("dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean");
-        let i = run_captured(interval, Some(Duration::from_secs(120)));
-        assert!(i.ok(), "{}", i.out);
     });
 }
 fn compile(text: &str) -> Compiled {
@@ -137,7 +131,7 @@ fn source_custody_and_anchors() {
         "code/rust/checks/checks_g09/src/lean_mutation.rs",
         "code/rust/checks/common/src/lib.rs",
         "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
-        "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
         "dag/derivations/09_information/f2_interval_domain/sources.json",
     ].into_iter().map(str::to_owned).collect();
     for name in [
@@ -153,8 +147,8 @@ fn source_custody_and_anchors() {
     ] {
         expected.insert(format!("lean4/WitnessedDifference/{name}.lean"));
     }
+    expected.insert("lean4/WitnessedDifference/F2/FundamentalCalculus.lean".to_owned());
     for name in [
-        "FundamentalCalculus.lean",
         "OracleSuffix.lean",
         "axioms.txt",
         "theorem_types.txt",

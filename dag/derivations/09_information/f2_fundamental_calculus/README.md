@@ -1,3 +1,5 @@
+> Moved: `FundamentalCalculus.lean` now lives at [lean4/WitnessedDifference/F2/FundamentalCalculus.lean](../../../../lean4/WitnessedDifference/F2/FundamentalCalculus.lean) (module `WitnessedDifference.F2.FundamentalCalculus`, a `WitnessedDifference` Lake root).
+
 # F2: a conditional fundamental theorem of calculus
 
 This slice connects the existing interval derivative to accumulation of local
@@ -18,7 +20,7 @@ defect curves, their score `C(x)(1-D(x))`, and a necessary interior optimum
 condition. FTC is a new supporting reconstruction, not a claim that the archive
 already contained these proofs.
 
-The formal import is the unchanged [interval-domain module](../f2_interval_domain/IntervalDomain.lean)
+The formal import is the unchanged [interval-domain module](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean)
 (DER-9127), using DER-9125/9126 and the existing ordered-field interface.
 The finite path sums in
 [PathAction](../../../../lean4/WitnessedDifference/PathAction.lean) (DER-343)

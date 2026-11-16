@@ -1,4 +1,4 @@
-import dag.derivations.«09_information».f2_interval_domain.IntervalDomain
+import WitnessedDifference.F2.IntervalDomain
 
 /-!
 # Local minima and Horner derivatives

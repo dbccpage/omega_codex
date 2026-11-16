@@ -1,5 +1,5 @@
-import dag.derivations.«09_information».f2_score_bounds.ScoreBounds
-import dag.derivations.«09_information».f2_real_host_audit.CompatibilityProbe
+import WitnessedDifference.F2.ScoreBounds
+import WitnessedDifference.F2.CompatibilityProbe
 
 /-! F2 Milestones C & D: real-host omniscience reductions, constructive tight-order
 and an apartness-based calculus prototype with an ordered-field adapter.

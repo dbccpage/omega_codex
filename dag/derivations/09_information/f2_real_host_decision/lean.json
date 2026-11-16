@@ -1,0 +1,328 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/F2/RealHostReductions.lean",
+  "source_sha256": "991d22c78c3106aa36fbd490d885f94a69d561188d02f94c7bbdf8c0ea311253",
+  "direct_imports": {
+    "lean4/WitnessedDifference/F2/ScoreBounds.lean": "f0a4c3fbabafd02f3ed69e66e729ddca4b98e1366a7d24e476df185e762f060e",
+    "lean4/WitnessedDifference/F2/CompatibilityProbe.lean": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+    "lean4/WitnessedDifference/F2/CompatibilityProbe.lean": "a37593537750c7cbd552be6180dbd2a0fdea9387782d9a74918b5a32468dd724",
+    "lean4/WitnessedDifference/F2/DyadicSchedules.lean": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+    "lean4/WitnessedDifference/F2/FundamentalCalculus.lean": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+    "lean4/WitnessedDifference/F2/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+    "lean4/WitnessedDifference/F2/MinimumPolynomial.lean": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e",
+    "lean4/WitnessedDifference/F2/ScoreBounds.lean": "f0a4c3fbabafd02f3ed69e66e729ddca4b98e1366a7d24e476df185e762f060e",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 87,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "haltingDecider_implies_lpo": [],
+    "lpo_implies_llpo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "least_hit_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "searchUpTo_hit_of_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadicUnit_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadicUnit_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "order_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadicUnit_antitone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hitSeq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hitSeq_const_of_least_hit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hitSeq_le_of_prefix_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hitSeq_diff_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hitSeq_cauchy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqLimit_const_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decidableLE_complete_archimedean_implies_lpo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pOrder_not_lt_of_le": [],
+    "pOrder_ne_of_gt": [
+      "propext"
+    ],
+    "pOrder_natCast_nonneg": [
+      "propext"
+    ],
+    "pOrder_natCast_mono": [
+      "propext"
+    ],
+    "pOrder_natCast_strictMono": [
+      "propext"
+    ],
+    "pOrder_two_pos": [
+      "propext"
+    ],
+    "twoInv_add_twoInv": [
+      "propext"
+    ],
+    "twoInv_pos": [
+      "propext"
+    ],
+    "twoInvPow_pos": [
+      "propext"
+    ],
+    "order_mul_twoInvPow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoInvPow_antitone": [
+      "propext"
+    ],
+    "constructive_inv_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoInvPow_small": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orderHitSeq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orderHitSeq_const_of_least_hit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orderHitSeq_le_of_prefix_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orderHitSeq_cauchy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orderSeqLimit_unique": [
+      "propext"
+    ],
+    "orderSeqLimit_const_tail": [
+      "propext"
+    ],
+    "total_inv_complete_archimedean_implies_lpo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ring_lt_of_not_le": [],
+    "ring_not_lt_of_le": [],
+    "halfOp_pos": [
+      "propext"
+    ],
+    "halfPow_pos": [
+      "propext"
+    ],
+    "halfPow_antitone": [
+      "propext"
+    ],
+    "ring_natCast_add": [],
+    "order_mul_halfPow": [
+      "propext"
+    ],
+    "ring_natCast_pos_of_pos": [
+      "propext"
+    ],
+    "ring_natCast_mul_le_left": [
+      "propext"
+    ],
+    "halfPow_small": [
+      "propext",
+      "Quot.sound"
+    ],
+    "altHitSeq_const_of_least_hit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "altHitSeq_bounds_of_prefix_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "altHitSeq_cauchy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linear_order_complete_archimedean_implies_llpo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cNot_lt_of_le": [],
+    "cTwo_pos": [
+      "propext"
+    ],
+    "pinv_eq_of_mul_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pinv_neg_of_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cHalf_pos": [
+      "propext"
+    ],
+    "cHalf_two_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cHalf_add": [
+      "propext"
+    ],
+    "cHalf_lt": [
+      "propext"
+    ],
+    "pdiv_mul_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absClose_zero": [
+      "propext"
+    ],
+    "absClose_neg": [
+      "propext"
+    ],
+    "absClose_mono": [
+      "propext"
+    ],
+    "absClose_add": [
+      "propext"
+    ],
+    "absClose_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqBound_pos": [
+      "propext"
+    ],
+    "absClose_sqBound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cLimit_congr": [],
+    "cLimit_const": [
+      "propext"
+    ],
+    "cLimit_id": [
+      "propext"
+    ],
+    "cLimit_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cLimit_neg": [
+      "propext"
+    ],
+    "cLimit_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cLimit_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cDeriv_const": [
+      "propext"
+    ],
+    "cDeriv_id": [
+      "propext"
+    ],
+    "cDeriv_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cDeriv_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cDeriv_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cDeriv_continuous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cDeriv_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cActivation_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cLocal_max_deriv_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cInterior_local_max": [
+      "propext"
+    ],
+    "cActivation_interior_condition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apart_zero_iff_ne": [
+      "propext"
+    ],
+    "constructiveDeriv_iff_hasDerivAt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "constructiveUnitLocalMax_iff_unitLocalMax": [
+      "propext"
+    ],
+    "constructiveHostAdapter": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
