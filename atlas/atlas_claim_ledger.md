@@ -40633,3 +40633,93 @@ The contract nf.change.bqnf declares this proof obligation, whitespace collapsed
 The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_repair_soundness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.2. The index record is bqnf.obligation.boundary_repair_soundness. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7600"></a>
+
+## OWE-7600 · Open tower obligation on serialize after parse
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7601"></a>
+
+## OWE-7601 · Open tower obligation on one outer packet
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7602"></a>
+
+## OWE-7602 · Open tower obligation on self-delimiting siblings
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7603"></a>
+
+## OWE-7603 · Open tower obligation on maximal prefix recognition
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7604"></a>
+
+## OWE-7604 · Open wiring obligation on sequential associativity
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7605"></a>
+
+## OWE-7605 · Open wiring obligation on severity-join commutativity
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7606"></a>
+
+## OWE-7606 · Open wiring obligation on loss-chain accumulation
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7607"></a>
+
+## OWE-7607 · Open wiring obligation on fail-closed short-circuit
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7608"></a>
+
+## OWE-7608 · Open wiring obligation separating certification from authorization
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))

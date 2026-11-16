@@ -113892,6 +113892,258 @@
           "dag/derivations/10_snf_retirement/source_file_receipts.md"
         ]
       }
+    },
+    {
+      "id": "OWE-7600",
+      "code": "SNF-M6-TOWER-ROUNDTRIP",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on serialize after parse",
+      "statement": "The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7601",
+      "code": "SNF-M6-TOWER-ONE-PACKET",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on one outer packet",
+      "statement": "The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7602",
+      "code": "SNF-M6-TOWER-LAW5",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on self-delimiting siblings",
+      "statement": "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7603",
+      "code": "SNF-M6-TOWER-LAW6",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open tower obligation on maximal prefix recognition",
+      "statement": "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7604",
+      "code": "SNF-M6-WIRE-ASSOC",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on sequential associativity",
+      "statement": "The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7605",
+      "code": "SNF-M6-WIRE-JOIN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on severity-join commutativity",
+      "statement": "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7606",
+      "code": "SNF-M6-WIRE-LOSS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on loss-chain accumulation",
+      "statement": "The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7607",
+      "code": "SNF-M6-WIRE-SHORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation on fail-closed short-circuit",
+      "statement": "The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7608",
+      "code": "SNF-M6-WIRE-AUTH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open wiring obligation separating certification from authorization",
+      "statement": "The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m6_package_tooling.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -157238,6 +157490,60 @@
       "to": "OWE-7326",
       "kind": "requires_admission",
       "note": "OWE-7326 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7600",
+      "kind": "requires_admission",
+      "note": "OWE-7600 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7601",
+      "kind": "requires_admission",
+      "note": "OWE-7601 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7602",
+      "kind": "requires_admission",
+      "note": "OWE-7602 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7603",
+      "kind": "requires_admission",
+      "note": "OWE-7603 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7604",
+      "kind": "requires_admission",
+      "note": "OWE-7604 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7605",
+      "kind": "requires_admission",
+      "note": "OWE-7605 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7606",
+      "kind": "requires_admission",
+      "note": "OWE-7606 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7607",
+      "kind": "requires_admission",
+      "note": "OWE-7607 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7608",
+      "kind": "requires_admission",
+      "note": "OWE-7608 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
     }
   ],
   "admissions_catalog": {

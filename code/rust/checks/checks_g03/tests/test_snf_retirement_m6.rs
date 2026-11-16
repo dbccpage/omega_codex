@@ -1,7 +1,8 @@
 //! Milestone m6: normal-form package tooling around the contract triples.
-//! No module pins an open obligation that m1 through m5 left unrecorded, so
-//! this file has no per-id test. It fails when a tooling receipt is missing,
-//! when a new id restates an earlier obligation, or when a Python file was added.
+//! Three modules state open obligations that m1 through m5 do not record.
+//! One test function per owed id. The receipt test fails when a tooling
+//! receipt is missing, when a new id restates an earlier obligation, or
+//! when a Python file was added.
 
 use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
@@ -14,6 +15,72 @@ const RECEIPT: &str = "dag/derivations/10_snf_retirement/source_file_receipts.md
 const NOTE: &str = "dag/derivations/10_snf_retirement/m6_package_tooling.md";
 const INVENTORY: &str = "dag/derivations/10_snf_retirement/inventory/normal_forms.tsv";
 const BASE: &str = "b5b912bc70c2239dc96226c8404f0730475d2ff4";
+
+const BRANCH_SENTENCE: &str = "A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.";
+
+struct Spec {
+    id: &'static str,
+    code: &'static str,
+    title: &'static str,
+    statement: &'static str,
+}
+
+const SPECS: [Spec; 9] = [
+    Spec {
+        id: "OWE-7600",
+        code: "SNF-M6-TOWER-ROUNDTRIP",
+        title: "Open tower obligation on serialize after parse",
+        statement: "The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7601",
+        code: "SNF-M6-TOWER-ONE-PACKET",
+        title: "Open tower obligation on one outer packet",
+        statement: "The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7602",
+        code: "SNF-M6-TOWER-LAW5",
+        title: "Open tower obligation on self-delimiting siblings",
+        statement: "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7603",
+        code: "SNF-M6-TOWER-LAW6",
+        title: "Open tower obligation on maximal prefix recognition",
+        statement: "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7604",
+        code: "SNF-M6-WIRE-ASSOC",
+        title: "Open wiring obligation on sequential associativity",
+        statement: "The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7605",
+        code: "SNF-M6-WIRE-JOIN",
+        title: "Open wiring obligation on severity-join commutativity",
+        statement: "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7606",
+        code: "SNF-M6-WIRE-LOSS",
+        title: "Open wiring obligation on loss-chain accumulation",
+        statement: "The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7607",
+        code: "SNF-M6-WIRE-SHORT",
+        title: "Open wiring obligation on fail-closed short-circuit",
+        statement: "The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+    Spec {
+        id: "OWE-7608",
+        code: "SNF-M6-WIRE-AUTH",
+        title: "Open wiring obligation separating certification from authorization",
+        statement: "The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+    },
+];
 
 const PRIOR_OBL: [&str; 63] = [
     "1nf.set_semantics_and_domain_admissibility",
@@ -221,8 +288,20 @@ fn kind_of(path: &str) -> &'static str {
     }
 }
 
+fn pinned_ids(path: &str) -> Option<&'static str> {
+    match path {
+        "normal_forms/tower/grammar.py" => Some("OWE-7600, OWE-7601, OWE-7602, OWE-7603"),
+        "normal_forms/tower/parser.py" => Some("OWE-7600, OWE-7601"),
+        "normal_forms/ir_wiring.py" => Some("OWE-7604, OWE-7605, OWE-7606, OWE-7607, OWE-7608"),
+        _ => None,
+    }
+}
+
 fn expected_claim(path: &str) -> String {
     match path {
+        "normal_forms/tower/grammar.py" => "The tower grammar module states Obligation #2 and parsing laws 1, 5, and 6. Those open obligations are OWE-7600, OWE-7601, OWE-7602, and OWE-7603. They are not obligations already recorded in m1 through m5.".to_string(),
+        "normal_forms/tower/parser.py" => "The tower parser module states Parsing Law 1, exactly one outer packet, and that serialize after parse equals the input on every valid wire string. Those open obligations are OWE-7600 and OWE-7601. They are not obligations already recorded in m1 through m5.".to_string(),
+        "normal_forms/ir_wiring.py" => "The wiring module states sequential associativity, severity-join commutativity, Merkle loss-chain accumulation, fail-closed short-circuit, and that certification is not authorization. Those open obligations are OWE-7604, OWE-7605, OWE-7606, OWE-7607, and OWE-7608. They are not obligations already recorded in m1 through m5.".to_string(),
         "normal_forms/bqnf/bqnf_fsign_contract.yaml" => "The file is a schema copy of nf.physics.bqnf_fsign. That contract has no proof_obligations key, so this file does not pin an open obligation that m1 through m5 left unrecorded.".to_string(),
         "normal_forms/loss_ledgers.md" => "The file is a schema note for an append-only loss record. The evidence loss-ledger contract has an empty proof_obligations list, so this file does not pin an open obligation that m1 through m5 left unrecorded.".to_string(),
         "normal_forms/ir_kernel.py" => "The file is an adapter for the witness micro-kernel. Its checks sit on obligations already recorded in m1 through m5, so this file does not pin an open obligation that those milestones left unrecorded.".to_string(),
@@ -274,9 +353,16 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
         assert_eq!(&row.sha, sha, "{}", row.path);
         assert_eq!(&row.commit, commit, "{}", row.path);
         assert_eq!(row.date, "2026-11-16", "{}", row.path);
-        assert_eq!(row.node, "none", "{} was given an id", row.path);
+        let expect_node = pinned_ids(&row.path).unwrap_or("none");
+        assert_eq!(row.node, expect_node, "{}", row.path);
         assert_eq!(row.claim, expected_claim(&row.path), "{}", row.path);
-        assert!(row.claim.contains(kind_of(&row.path)), "{}", row.path);
+        if expect_node == "none" {
+            assert!(row.claim.contains(kind_of(&row.path)), "{}", row.path);
+        } else {
+            for id in expect_node.split(", ") {
+                assert!(row.claim.contains(id), "{} claim misses {id}", row.path);
+            }
+        }
         assert!(forbidden_term(&row.claim).is_none(), "{} claim hits {:?}", row.path, forbidden_term(&row.claim));
         assert!(restates(&row.claim).is_none(), "{} claim restates {}", row.path, restates(&row.claim).unwrap_or(""));
         assert!(!row.claim.contains('|'), "{}", row.path);
@@ -305,17 +391,16 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");
 
     let dag = parsed("dag/derivation_dag.json");
-    let new_ids: Vec<&str> = dag
+    let mut new_ids: Vec<&str> = dag
         .g("nodes")
         .items()
         .iter()
         .filter_map(|n| n.g("id").as_str())
         .filter(|id| in_m6_block(id))
         .collect();
-    assert!(
-        new_ids.is_empty(),
-        "m6 block must stay empty when no file pins an obligation m1 through m5 left unrecorded: {new_ids:?}"
-    );
+    new_ids.sort();
+    let expect_ids: Vec<&str> = SPECS.iter().map(|spec| spec.id).collect();
+    assert_eq!(new_ids, expect_ids, "m6 ids");
     for node in dag.g("nodes").items() {
         let id = node.g("id").as_str().unwrap_or("");
         if !in_m6_block(id) {
@@ -326,11 +411,20 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
         assert!(restates(title).is_none() && restates(statement).is_none(), "{id} restates an m1 through m5 obligation");
     }
     let spine = parsed("dag/codex_spine.json");
-    for (key, _) in spine.g("assignments").members() {
-        assert!(!in_m6_block(key), "spine assignment {key}");
+    for (key, value) in spine.g("assignments").members() {
+        if in_m6_block(key) {
+            assert_eq!(value.as_str(), Some("B-INTAKE"), "{key}");
+            assert!(SPECS.iter().any(|spec| spec.id == key), "unexpected spine id {key}");
+        }
+    }
+    for spec in SPECS {
+        assert_eq!(spine.g("assignments").g(spec.id).as_str(), Some("B-INTAKE"), "{}", spec.id);
     }
     let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
-    assert!(!ledger.contains("OWE-76"), "ledger must not gain an m6 claim row when no obligation is pinned");
+    for spec in SPECS {
+        let heading = format!("## {} · {}", spec.id, spec.title);
+        assert!(ledger.contains(&heading), "ledger heading {}", spec.id);
+    }
     let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
     let heading = "### Normal-form package tooling";
     let section = atlas.split(heading).nth(1).expect("atlas passage");
@@ -338,10 +432,15 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     assert!(section.contains("does not pin an open obligation"));
     assert!(section.contains("OWE-7600 through OWE-7649"));
     assert!(section.contains("dag/derivations/10_snf_retirement/m6_package_tooling.md"));
+    for spec in SPECS {
+        assert!(section.contains(spec.id), "atlas misses {}", spec.id);
+    }
     assert!(forbidden_term(section).is_none(), "atlas passage hits {:?}", forbidden_term(section));
     let note = Source::repo().read_text(NOTE).unwrap();
-    assert!(note.contains("adds no node"));
+    assert!(note.contains("adds nine nodes"));
+    assert!(!note.contains("adds no node"));
     assert!(note.contains(BASE));
+    assert!(note.contains(BRANCH_SENTENCE));
     assert!(note.contains("OWE-7600 through OWE-7649"));
     assert!(note.contains("schema, a diagram, a fixture, or an adapter"));
     assert!(note.contains("nf.physics.bqnf_fsign"));
@@ -356,3 +455,126 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     let header = Source::repo().read_text(RECEIPT).unwrap();
     assert!(header.contains("The package tooling is m6."));
 }
+
+fn source_needles(id: &str) -> &'static [(&'static str, &'static str)] {
+    match id {
+        "OWE-7600" => &[
+            ("normal_forms/tower/grammar.py", "Obligation #2"),
+            ("normal_forms/tower/grammar.py", "identity on the AST"),
+            ("normal_forms/tower/parser.py", "serialize_packet(parse_packet(s)) == s"),
+        ],
+        "OWE-7601" => &[
+            ("normal_forms/tower/grammar.py", "exactly one outer packet"),
+            ("normal_forms/tower/parser.py", "Exactly one complete outer packet"),
+        ],
+        "OWE-7602" => &[
+            ("normal_forms/tower/grammar.py", "siblings require no commas because every child is"),
+            ("normal_forms/tower/grammar.py", "self-delimiting"),
+        ],
+        "OWE-7603" => &[("normal_forms/tower/grammar.py", "maximal recognition of the reserved prefix")],
+        "OWE-7604" => &[(
+            "normal_forms/ir_wiring.py",
+            "eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C))",
+        )],
+        "OWE-7605" => &[("normal_forms/ir_wiring.py", "Commutativity of terminal severity join")],
+        "OWE-7606" => &[("normal_forms/ir_wiring.py", "Merkle loss-chain accumulation")],
+        "OWE-7607" => &[("normal_forms/ir_wiring.py", "Fail-closed short-circuiting")],
+        "OWE-7608" => &[
+            ("normal_forms/ir_wiring.py", "certified_implies_authorized: false"),
+            ("normal_forms/ir_wiring.py", "authorized=False"),
+        ],
+        other => panic!("no needles for {other}"),
+    }
+}
+
+fn paths_of(id: &str) -> &'static [&'static str] {
+    match id {
+        "OWE-7600" | "OWE-7601" => &["normal_forms/tower/grammar.py", "normal_forms/tower/parser.py"],
+        "OWE-7602" | "OWE-7603" => &["normal_forms/tower/grammar.py"],
+        "OWE-7604" | "OWE-7605" | "OWE-7606" | "OWE-7607" | "OWE-7608" => &["normal_forms/ir_wiring.py"],
+        other => panic!("no paths for {other}"),
+    }
+}
+
+fn check_spec(spec: &Spec) {
+    let dag = parsed("dag/derivation_dag.json");
+    let node = dag
+        .g("nodes")
+        .items()
+        .iter()
+        .find(|n| n.g("id").as_str() == Some(spec.id))
+        .unwrap_or_else(|| panic!("missing {}", spec.id));
+    assert_eq!(node.g("bucket").as_str(), Some("OWED"), "{}", spec.id);
+    assert_eq!(node.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{}", spec.id);
+    assert_eq!(node.g("code").as_str(), Some(spec.code), "{}", spec.id);
+    assert_eq!(node.g("layer").as_str(), Some("6_OWED_BRIDGES"), "{}", spec.id);
+    assert_eq!(node.g("title").as_str(), Some(spec.title), "{}", spec.id);
+    let statement = node.g("statement").as_str().unwrap();
+    assert_eq!(statement, spec.statement, "{}", spec.id);
+    assert!(statement.contains(BRANCH_SENTENCE), "{}", spec.id);
+    assert!(forbidden_term(spec.title).is_none(), "{} title", spec.id);
+    assert!(forbidden_term(statement).is_none(), "{} statement", spec.id);
+    let listed = node.g("artifacts").g("rust_checks").items();
+    assert_eq!(listed.len(), 1, "{}", spec.id);
+    assert_eq!(listed[0].as_str(), Some("code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs"));
+    assert!(node.g("artifacts").g("lean_file").as_str().is_none(), "{}", spec.id);
+    assert!(node.g("artifacts").g("lean_module").as_str().is_none(), "{}", spec.id);
+    let admitted = node.g("unpriced_inputs_or_admissions").items();
+    assert!(admitted.iter().any(|a| a.as_str() == Some("recovered_claim_intake_2026_11_16")));
+    assert!(node.g("research_map_refs").items().iter().any(|r| r.as_str() == Some("INTAKE-2026-11-16")));
+    let linked = dag.g("edges").items().iter().any(|e| {
+        e.g("from").as_str() == Some("OWE-3000")
+            && e.g("to").as_str() == Some(spec.id)
+            && e.g("kind").as_str() == Some("requires_admission")
+            && !e.g("note").as_str().unwrap_or("").trim().is_empty()
+            && forbidden_term(e.g("note").as_str().unwrap_or("")).is_none()
+    });
+    assert!(linked, "{} admission edge", spec.id);
+    let spine = parsed("dag/codex_spine.json");
+    assert_eq!(spine.g("assignments").g(spec.id).as_str(), Some("B-INTAKE"), "{}", spec.id);
+    let rows = receipt_rows();
+    for path in paths_of(spec.id) {
+        let row = rows.iter().find(|r| r.path == *path).unwrap_or_else(|| panic!("missing {path}"));
+        assert!(row.node.split(", ").any(|id| id == spec.id), "{path} node {}", row.node);
+        assert!(row.claim.contains(spec.id), "{path}");
+        let bytes = blob_at(&row.commit, path);
+        let src = String::from_utf8(bytes).unwrap_or_else(|_| panic!("{path} is not utf-8"));
+        for (needle_path, needle) in source_needles(spec.id) {
+            if *needle_path == *path {
+                assert!(src.contains(needle), "{path} missing {needle}");
+            }
+        }
+    }
+    let ledger = Source::repo().read_text("atlas/atlas_claim_ledger.md").unwrap();
+    let heading = format!("## {} · {}", spec.id, spec.title);
+    assert!(ledger.contains(&heading), "{}", spec.id);
+    let section = ledger.split(&heading).nth(1).unwrap();
+    let section = section.split("\n## ").next().unwrap();
+    assert!(section.contains(spec.statement), "ledger {}", spec.id);
+    assert!(forbidden_term(section).is_none(), "ledger {}", spec.id);
+    let atlas = Source::repo().read_text("atlas/atlas.md").unwrap();
+    assert!(atlas.contains(spec.id), "{}", spec.id);
+    let note = Source::repo().read_text(NOTE).unwrap();
+    assert!(note.contains(spec.id), "{}", spec.id);
+    assert!(note.contains(BRANCH_SENTENCE));
+    assert!(forbidden_term(&note).is_none(), "note");
+}
+
+#[test]
+fn test_owe_7600_tower_roundtrip() { check_spec(&SPECS[0]); }
+#[test]
+fn test_owe_7601_one_outer_packet() { check_spec(&SPECS[1]); }
+#[test]
+fn test_owe_7602_self_delimiting_siblings() { check_spec(&SPECS[2]); }
+#[test]
+fn test_owe_7603_maximal_prefix() { check_spec(&SPECS[3]); }
+#[test]
+fn test_owe_7604_sequential_associativity() { check_spec(&SPECS[4]); }
+#[test]
+fn test_owe_7605_severity_join() { check_spec(&SPECS[5]); }
+#[test]
+fn test_owe_7606_loss_chain() { check_spec(&SPECS[6]); }
+#[test]
+fn test_owe_7607_fail_closed() { check_spec(&SPECS[7]); }
+#[test]
+fn test_owe_7608_certification_not_authorization() { check_spec(&SPECS[8]); }
