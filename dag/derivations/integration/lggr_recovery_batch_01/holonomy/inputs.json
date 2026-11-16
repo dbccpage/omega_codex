@@ -1,0 +1,36 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": null,
+  "pr_commit": null,
+  "family": "holonomy",
+  "files": {
+    "lean": {
+      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+      "sha256": "934ddb559741aa2067951fa5500cddf5a221a0194b57b669d6c36fffe5402a61"
+    },
+    "rust": {
+      "path": "code/rust/src/lggr_recovery/batch01/holonomy.rs",
+      "sha256": "0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94"
+    },
+    "test": {
+      "path": "code/rust/checks/checks_g05/tests/test_lggr_batch01_holonomy.rs",
+      "sha256": "edb0173bd6c97918abbcb5b9869856f875f4044aef747c5ef9415c827177bc40"
+    },
+    "lean_receipt": {
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/lean_receipt.json",
+      "sha256": "02b2bdd5dd5d7662cba9e928b6fd1a7588936f06e8748834e7afc1ea8500789a"
+    }
+  },
+  "dag_registration": "dag/derivation_dag.json was not edited. Fixture rows without a catalog-safe owner stay an open registration obligation."
+}

@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
+  "source_sha256": "73070a18a3b1f369363439c24b7c61fa3652bef6761bf0ec3d2b70e481a160bd",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "absInt_eq_qabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_step_telescope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_step_telescope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_steps_do_not_imply_endpoint_bound": [],
+    "every_prefix_strictly_stronger_than_endpoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prefix_strictly_stronger_than_endpoint": [],
+    "unsigned_report_collision_archive": [],
+    "streaming_chain_telescoping": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prefix_violation_monotonicity": [],
+    "cross_branch_audit_splice_budget_breach": [],
+    "multi_stage_gluing_associativity_and_defect_bound": [
+      "propext"
+    ],
+    "coarsened_macro_stage_masks_internal_prefix_breach": [],
+    "deferred_obligation_and_scope_migration_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sliding_window_green_vs_horizon_drift_breach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "arrival_order_endpoint_invariance_vs_prefix_divergence": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

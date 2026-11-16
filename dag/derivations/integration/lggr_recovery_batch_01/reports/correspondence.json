@@ -1,0 +1,329 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": null,
+  "pr_commit": null,
+  "family": "reports",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
+  "rows": [
+    {
+      "source_id": "LGGR-PVII-C-01",
+      "source_statement": "Report collision $(x, y)$ with $p(x)=p(y)$ and $q(x)\\ne q(y)$ refutes any decoder $D \\circ p = q$.",
+      "omega_theorems": [
+        "collision_refutes_decoder"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Decoder collision. Rust checks live in the reports suite."
+    },
+    {
+      "source_id": "LGGR-PVII-C-02",
+      "source_statement": "Deterministic postprocessing $f : A \\to A'$ preserves report collisions.",
+      "omega_theorems": [
+        "postprocessing_preserves_collision"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Deterministic postprocessing preserves collisions."
+    },
+    {
+      "source_id": "LGGR-PVII-C-03",
+      "source_statement": "Any report-only evaluator $E : A \\to B$ disagrees with $q$ on at least one member of a colliding pair.",
+      "omega_theorems": [
+        "report_only_misses_one"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A report-only evaluator misses one member of a colliding pair."
+    },
+    {
+      "source_id": "LGGR-PVII-C-04",
+      "source_statement": "Boolean evaluator defect $\\Delta_E = E_g - E_1 E_2$ lies in $\\{-1, 0, 1\\}$ and equals $-1$ iff $(E_1, E_2, E_g) = (1, 1, 0)$.",
+      "omega_theorems": [
+        "product_defect_trichotomy",
+        "local_defect_neg_one_iff"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Boolean defect is in {-1,0,1} and equals -1 only for local green and global red."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-01",
+      "source_statement": "Monotonicity of report-fiber collisions under streaming trace extensions: `HasCollision p q T \u2192 (\u2200 z, z \u2208 T \u2192 z \u2208 T') \u2192 HasCollision p q T'`.",
+      "omega_theorems": [
+        "collision_monotonicity"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Extending a trace preserves a report collision."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-02",
+      "source_statement": "Deterministic postprocessing preserves streaming report collisions: `HasCollision p q T \u2192 HasCollision (f \u2218 p) q T`.",
+      "omega_theorems": [
+        "postprocessing_preserves_trace_collision"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Postprocessing preserves a streaming collision."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-03",
+      "source_statement": "Report-only streaming monitor verdict ceiling on colliding fibers: `HasCollision p q T \u2192 \u2203 x \u2208 T, E (p x) \u2260 q x`.",
+      "omega_theorems": [
+        "streaming_verdict_ceiling"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A report-only streaming monitor misses a point of a colliding trace."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-04",
+      "source_statement": "Streaming evaluator defect trichotomy $\\Delta_E = E_{g,k} - L_k \\in \\{-1, 0, 1\\}$, with $\\Delta_E = -1 \\iff (L_k = \\mathrm{true} \\wedge E_{g,k} = \\mathrm{false})$ (NGD: local green, global red).",
+      "omega_theorems": [
+        "local_defect_trichotomy",
+        "local_defect_neg_one_iff"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Streaming Boolean defect trichotomy."
+    },
+    {
+      "source_id": "LGGR-PII-M1",
+      "source_statement": "For Boolean global verdict `E_G` and local product `L`, `\u0394_E = E_G - L` lies in `{-1,0,1}`.",
+      "omega_theorems": [
+        "product_defect_trichotomy"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Boolean product defect lies in {-1,0,1}."
+    },
+    {
+      "source_id": "LGGR-PII-M2",
+      "source_statement": "`\u0394_E=-1` iff `E_G=false` and `L=true`.",
+      "omega_theorems": [
+        "local_defect_neg_one_iff"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Defect -1 is local green and global red."
+    },
+    {
+      "source_id": "LGGR-PII-M3",
+      "source_statement": "Weak recovery of `E_G`, together with `gAuth=true` and `gTime=true`, does not imply `E_G=E1\u2227E2`.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Weak recovery was not given a predicate or a counterexample theorem.",
+      "strength_note": "Weak recovery was not given a predicate or a counterexample theorem."
+    },
+    {
+      "source_id": "LGGR-PII-M4",
+      "source_statement": "Given weak recovery of `E_G`, product sufficiency is equivalent to evaluator factorization.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Product sufficiency versus factorization under weak recovery is not typed.",
+      "strength_note": "Product sufficiency versus factorization under weak recovery is not typed."
+    },
+    {
+      "source_id": "LGGR-PII-M5",
+      "source_statement": "Three legal defect values can have a sum outside `{-1,0,1}`.",
+      "omega_theorems": [
+        "three_defects_can_leave_the_trichotomy"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Three legal defects can sum outside {-1,0,1}."
+    },
+    {
+      "source_id": "LGGR-PII-M6",
+      "source_statement": "`\u0394_E=0` does not imply that both global and local-product verdicts pass.",
+      "omega_theorems": [
+        "zero_defect_not_both_pass"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Zero defect does not mean both verdicts pass."
+    },
+    {
+      "source_id": "LGGR-PII-M7",
+      "source_statement": "Setting the complete local product equal to the global evaluator forces zero defect. If one local validator copies `E_G`, passing peer validators are a sufficient specialization; a copied validator plus a failing peer need not collapse.",
+      "omega_theorems": [
+        "product_equal_global_forces_zero",
+        "copied_validator_failing_peer"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Matching the global evaluator forces zero defect. A copied validator with a failing peer need not collapse."
+    },
+    {
+      "source_id": "LGGR-PII-M8",
+      "source_statement": "If the global evaluator differs on two traces in one joint-carrier class, it cannot factor through the carrier quotient.",
+      "omega_theorems": [
+        "disagreement_blocks_factor"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Disagreement on one carrier class blocks a factorization."
+    },
+    {
+      "source_id": "LGGR-PII-M9",
+      "source_statement": "Under carrier-local evaluators, if two traces have the same joint carrier, their global verdicts differ, and one trace is locally green, then one of the two traces has `\u0394_E = -1`.",
+      "omega_theorems": [
+        "carrier_local_disagreement_forces_ngd"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Needs the local verdict constant on the carrier. Dropping that hypothesis is false."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C02",
+      "source_statement": "$\\Delta_E\\in\\{-1,0,1\\}$.",
+      "omega_theorems": [
+        "product_defect_trichotomy"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Same trichotomy as the Boolean product defect."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C03",
+      "source_statement": "$(1,1,0)$ is a local-green/global-red witness with defect $-1$.",
+      "omega_theorems": [
+        "one_one_zero_witness"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "The witness (1,1,0) has defect -1."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C04",
+      "source_statement": "On every finite sample, $\\sum e_g-\\sum e_1e_2=\\sum\\Delta_E$.",
+      "omega_theorems": [
+        "sample_global_minus_local"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Sample sums commute with the pointwise defect."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C05",
+      "source_statement": "Zero aggregate defect need not mean zero pointwise defects.",
+      "omega_theorems": [
+        "zero_aggregate_not_pointwise"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Zero aggregate defect does not force every pointwise defect to vanish."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C06",
+      "source_statement": "The five archived triples have totals $(G,L,D)=(1,3,-2)$.",
+      "omega_theorems": [
+        "phone_totals"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "The five archived triples total (1,3,-2)."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C07",
+      "source_statement": "If the composite integer weights are the flattened products of the boundary weight lists, the composite sum equals the sum over boundaries of left-sum times right-sum, and the residual is zero.",
+      "omega_theorems": [
+        "boundary_product_sum"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Flattened boundary products sum as left-sum times right-sum."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C08",
+      "source_statement": "If $E$ factors through $X/{\\sim}$, it is constant on each equivalence class.",
+      "omega_theorems": [
+        "factors_constant_on_fibres"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A factor through the carrier is constant on fibres, using a section of the image."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C09",
+      "source_statement": "Equivalent carrier elements with different verdicts obstruct evaluator descent.",
+      "omega_theorems": [
+        "disagreement_blocks_factor"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Different verdicts on one class obstruct descent."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C11",
+      "source_statement": "For $S_w(R)=wR$, changing $w$ can change the score of fixed $R$.",
+      "omega_theorems": [
+        "weight_changes_nonzero_score"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "R \u2260 0 and w1 \u2260 w2 imply w1*R \u2260 w2*R."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C12",
+      "source_statement": "A map that preserves $(e_1,e_2,e_g)$ preserves $\\Delta_E$.",
+      "omega_theorems": [
+        "preserved_triple_preserves_defect"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Preserving the triple preserves the defect."
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C14",
+      "source_statement": "Constant-output rejection is not a general detector-adequacy certificate.",
+      "omega_theorems": [
+        "constant_rejection_is_not_adequate"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Constant rejection is not a general adequacy certificate."
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C01",
+      "source_statement": "Equal observations remain equal after every deterministic observation-only postprocessor.",
+      "omega_theorems": [
+        "postprocessor_preserves_equal_observations"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Equal observations stay equal under an observation-only postprocessor."
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C02",
+      "source_statement": "A zero-preserving postprocessor accepts every state observationally equivalent to the zero state.",
+      "omega_theorems": [
+        "zero_preserving_accepts_zero_fibre"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A zero-preserving postprocessor accepts the zero fibre."
+    },
+    {
+      "source_id": "LGGR-P003-C14",
+      "source_statement": "Proposition 2.3 A property factors through observations exactly when constant on their fibers.",
+      "omega_theorems": [
+        "factors_constant_on_fibres"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A property factors through observations exactly when it is constant on the fibres, in the constructive direction proved here."
+    }
+  ]
+}

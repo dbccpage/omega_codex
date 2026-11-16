@@ -1,0 +1,21 @@
+{
+  "family": "cochains",
+  "pr_commit": null,
+  "pr_url": null,
+  "merged": false,
+  "merge_check": "No pull request exists. Merge was not inferred from a local build.",
+  "recovered_on_canonical_main": false,
+  "verified_at_pr_commit": false,
+  "closure_counts": {
+    "closed_at_type": 5,
+    "partial": 2,
+    "open": 2
+  },
+  "depends_on_other_open_pr": false,
+  "shared_integration_branch": "codex/lggr-batch01-adapters",
+  "shared_files": [
+    "lakefile.toml",
+    "dag/derivations/integration/verification/lean_receipt_modules.json",
+    "code/rust/src/lggr_recovery/batch01/mod.rs"
+  ]
+}

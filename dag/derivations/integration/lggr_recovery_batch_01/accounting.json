@@ -1,0 +1,119 @@
+{
+  "pins": {
+    "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+    "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "official_remaining_obligation_count": null,
+    "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+    "queue_size": 100,
+    "recovered_on_canonical_main": false,
+    "merged": false,
+    "pr_url": null,
+    "pr_commit": null
+  },
+  "by_closure": {
+    "closed_at_type": 48,
+    "open": 15,
+    "fixture_closed_at_type": 30,
+    "partial": 6,
+    "reused_lean_rust_gap": 1
+  },
+  "by_family": {
+    "reports": {
+      "closed_at_type": 29,
+      "open": 2
+    },
+    "histories": {
+      "closed_at_type": 8,
+      "fixture_closed_at_type": 6
+    },
+    "cochains": {
+      "closed_at_type": 5,
+      "partial": 2,
+      "open": 2
+    },
+    "contextual": {
+      "reused_lean_rust_gap": 1
+    },
+    "completion_finite": {
+      "open": 2,
+      "closed_at_type": 3,
+      "partial": 1
+    },
+    "rational_gram": {
+      "open": 4
+    },
+    "holonomy": {
+      "open": 5,
+      "partial": 3
+    },
+    "host_rule": {
+      "closed_at_type": 3
+    },
+    "finite_structures": {
+      "fixture_closed_at_type": 24
+    }
+  },
+  "queue_not_closed": [
+    "LGGR-PII-M3",
+    "LGGR-PII-M4",
+    "LGGR-PVII-C-13",
+    "LGGR-PVIII-C-09",
+    "LGGR-PVIII-C-11",
+    "LGGR-PVIII-C-12",
+    "LGGR-PVII-C-14",
+    "LGGR-PIV-M1",
+    "LGGR-PIV-M4",
+    "LGGR-PIV-M8",
+    "LGGR-PVI-LGGRVI-C04",
+    "LGGR-PVI-LGGRVI-C05",
+    "LGGR-PVI-LGGRVI-C06",
+    "LGGR-PVI-LGGRVI-C07",
+    "LGGR-P003-C2",
+    "LGGR-P003-C3",
+    "LGGR-P003-C4",
+    "LGGR-P003-C5",
+    "LGGR-P003-C6",
+    "LGGR-P003-C9",
+    "LGGR-P003-C11",
+    "LGGR-P003-C12"
+  ],
+  "closed_at_type_count": 48,
+  "fixture_closed_at_type_count": 30,
+  "not_closed_count": 22,
+  "next_queue": [
+    "LGGR-PII-M3",
+    "LGGR-PII-M4",
+    "LGGR-PVII-C-13",
+    "LGGR-PVIII-C-09",
+    "LGGR-PVIII-C-11",
+    "LGGR-PVIII-C-12",
+    "LGGR-PVII-C-14",
+    "LGGR-PIV-M1",
+    "LGGR-PIV-M4",
+    "LGGR-PIV-M8",
+    "LGGR-PVI-LGGRVI-C04",
+    "LGGR-PVI-LGGRVI-C05",
+    "LGGR-PVI-LGGRVI-C06",
+    "LGGR-PVI-LGGRVI-C07",
+    "LGGR-P003-C2",
+    "LGGR-P003-C3",
+    "LGGR-P003-C4",
+    "LGGR-P003-C5",
+    "LGGR-P003-C6",
+    "LGGR-P003-C9",
+    "LGGR-P003-C11",
+    "LGGR-P003-C12"
+  ],
+  "extra_open_outside_queue": [
+    "Graph acyclicity implying a peeling order. A supplied peeling order does not close it.",
+    "Full 2-adic completion.",
+    "Real SVD, real norm, and real exponential claims.",
+    "Empirical claims.",
+    "General Discrete Hodge, product of experts, Kraus, cup product, and Mayer-Vietoris theorems beyond the fixtures."
+  ]
+}

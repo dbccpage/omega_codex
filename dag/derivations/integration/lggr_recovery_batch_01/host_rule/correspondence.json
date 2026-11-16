@@ -1,0 +1,50 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": null,
+  "pr_commit": null,
+  "family": "host_rule",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
+  "rows": [
+    {
+      "source_id": "LGGR-C32",
+      "source_statement": "If the true hypothesis is in the declared space and every observation is faithful, the host rule (accept iff every surviving hypothesis passes) never accepts a failing system and never rejects a passing one.",
+      "omega_theorems": [
+        "host_sound_in_model"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "In-model faithful evidence: accept misses failing systems and reject misses passing ones."
+    },
+    {
+      "source_id": "LGGR-C33",
+      "source_statement": "If the true world lies outside the hypothesis space, evidence consistent with only passing hypotheses makes the host accept a failing system.",
+      "omega_theorems": [
+        "host_false_accept_out_of_model"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Out-of-model witness with predictions [[1],[0]], verdicts [true,false], observation (0,1)."
+    },
+    {
+      "source_id": "LGGR-C34",
+      "source_statement": "The number of surviving accept/reject hypothesis pairs is zero if and only if the host rule is resolved (all survivors agree).",
+      "omega_theorems": [
+        "verdict_pairs_zero_iff_resolved"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "For a nonempty survivor list, zero disagreeing pairs iff the host is resolved. The empty list is a model mismatch."
+    }
+  ]
+}

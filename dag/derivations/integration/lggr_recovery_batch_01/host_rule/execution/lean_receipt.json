@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
+  "source_sha256": "f01892244cb92775bef27b44dd832f46d2f622f11f5650705b5921938c7b1fd3",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "filter_false_of_nil": [],
+    "filter_nil_of_false": [],
+    "host_sound_in_model": [
+      "propext",
+      "Quot.sound"
+    ],
+    "host_false_accept_out_of_model": [],
+    "verdict_pairs_zero_iff_resolved": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

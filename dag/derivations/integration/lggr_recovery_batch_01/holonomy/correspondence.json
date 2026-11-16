@@ -1,0 +1,91 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": null,
+  "pr_commit": null,
+  "family": "holonomy",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
+  "rows": [
+    {
+      "source_id": "LGGR-P003-C2",
+      "source_statement": "Proposition 2.1 Observer blindness.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Observer blindness has no typed fixture in this batch.",
+      "strength_note": "Observer blindness has no typed fixture in this batch."
+    },
+    {
+      "source_id": "LGGR-P003-C3",
+      "source_statement": "Theorem 2.2 Plenitude inflation under an observation-preserving proper extension with no new profiles.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Plenitude inflation has no typed fixture in this batch.",
+      "strength_note": "Plenitude inflation has no typed fixture in this batch."
+    },
+    {
+      "source_id": "LGGR-P003-C4",
+      "source_statement": "Theorem 3.1 Rational graph coboundaries have zero holonomy on closed walks.",
+      "omega_theorems": [
+        "closed_walk_coboundary_zero"
+      ],
+      "discharge": "partial",
+      "unresolved": "Closed-walk cancellation is proved for Int. The source row is rational.",
+      "strength_note": "Closed-walk cancellation is proved for Int. The source row is rational."
+    },
+    {
+      "source_id": "LGGR-P003-C5",
+      "source_statement": "Theorem 3.2 Positive cycle tolerances admit a rational local-green field with nonzero holonomy on an edge-simple cycle of length at least three.",
+      "omega_theorems": [
+        "positive_tolerances_admit_nonzero_field"
+      ],
+      "discharge": "partial",
+      "unresolved": "A positive Int tolerance field is proved. The source row is rational.",
+      "strength_note": "A positive Int tolerance field is proved. The source row is rational."
+    },
+    {
+      "source_id": "LGGR-P003-C6",
+      "source_statement": "Corollary 3.3 Tolerance-sum bound, sharp on edge-simple cycles including zero tolerances.",
+      "omega_theorems": [
+        "tolerance_sum_bound",
+        "tolerance_bound_sharp"
+      ],
+      "discharge": "partial",
+      "unresolved": "The tolerance bound and its sharpness are proved for Int. The source row is rational.",
+      "strength_note": "The tolerance bound and its sharpness are proved for Int. The source row is rational."
+    },
+    {
+      "source_id": "LGGR-P003-C9",
+      "source_statement": "\u00a74.3 Adding a survivor to a uniquely selected complete family removes uniqueness.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Survivor uniqueness has no typed fixture in this batch.",
+      "strength_note": "Survivor uniqueness has no typed fixture in this batch."
+    },
+    {
+      "source_id": "LGGR-P003-C11",
+      "source_statement": "\u00a75.2 Hexagon holonomy 3/5 within local tolerances 1/5.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "The hexagon 3/5 example is not typed.",
+      "strength_note": "The hexagon 3/5 example is not typed."
+    },
+    {
+      "source_id": "LGGR-P003-C12",
+      "source_statement": "\u00a75.3 One hundred indistinguishable vacua.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "The hundred-vacua example is not typed.",
+      "strength_note": "The hundred-vacua example is not typed."
+    }
+  ]
+}
