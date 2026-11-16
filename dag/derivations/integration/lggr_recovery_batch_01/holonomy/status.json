@@ -17,5 +17,5 @@
     "dag/derivations/integration/verification/lean_receipt_modules.json",
     "code/rust/src/lggr_recovery/batch01/mod.rs"
   ],
-  "verification_note": "Receipts and the batch Rust tests were checked on the tree committed as pr_commit. A later commit records this URL and does not change the Lean or Rust proofs."
+  "verification_note": "The mathematical proof terms were checked at pr_commit. A later repair changes the module comment and regenerates this receipt. The regenerated receipt still allows only propext and Quot.sound. merged remains false."
 }

@@ -87,7 +87,7 @@ fn weight_increment_identity_and_zero_increment_mutation() {
     let new = f::l1_cost([w[0] + dw[0], w[1] + dw[1], w[2] + dw[2]], r);
     let expect = dw[0] * f::abs_i64(r[0]) + dw[1] * f::abs_i64(r[1]) + dw[2] * f::abs_i64(r[2]);
     assert_eq!(new - old, expect);
-    let _ = f::weighted_increment(w, dw, r);
+    assert_eq!(f::weighted_increment(w, dw, r), new - old);
     let mutated = [0i64, 0, 0];
     assert_eq!(f::l1_cost([w[0] + mutated[0], w[1] + mutated[1], w[2] + mutated[2]], r) - old, 0);
     assert_ne!(expect, 0);

@@ -47,9 +47,9 @@ pub fn dfa_run(mut q: u8, word: &[u8]) -> u8 {
     q
 }
 
-pub fn weighted_increment(w: [i64; 3], dw: [i64; 3], r: [i64; 3]) -> i64 {
+/// Change in L1 cost when weights move by `dw`. The change does not depend on the old weights.
+pub fn weighted_increment(_w: [i64; 3], dw: [i64; 3], r: [i64; 3]) -> i64 {
     dw[0] * abs_i64(r[0]) + dw[1] * abs_i64(r[1]) + dw[2] * abs_i64(r[2])
-        - (0) // the identity is new_cost - old_cost = this value; caller compares both sides
 }
 
 pub fn l1_cost(w: [i64; 3], r: [i64; 3]) -> i64 {

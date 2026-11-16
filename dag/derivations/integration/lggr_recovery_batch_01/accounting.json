@@ -14,7 +14,10 @@
     "merged": false,
     "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
     "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
-    "lggr_accounting_pr_url": "https://github.com/dbccpage/local_green_global_red_lggr/pull/163"
+    "lggr_accounting_pr_url": "https://github.com/dbccpage/local_green_global_red_lggr/pull/163",
+    "omega_branch_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+    "origin_main_at_review": "955450a50951143b2a7ddde10453ad8f75deb658",
+    "closure_meaning": "closed_at_type and fixture_closed_at_type mean a typed statement was proved on open pull request 239. They are not recoveries on canonical main and they do not satisfy remote import."
   },
   "by_closure": {
     "closed_at_type": 48,
@@ -59,33 +62,6 @@
       "fixture_closed_at_type": 24
     }
   },
-  "queue_not_closed": [
-    "LGGR-PII-M3",
-    "LGGR-PII-M4",
-    "LGGR-PVII-C-13",
-    "LGGR-PVIII-C-09",
-    "LGGR-PVIII-C-11",
-    "LGGR-PVIII-C-12",
-    "LGGR-PVII-C-14",
-    "LGGR-PIV-M1",
-    "LGGR-PIV-M4",
-    "LGGR-PIV-M8",
-    "LGGR-PVI-LGGRVI-C04",
-    "LGGR-PVI-LGGRVI-C05",
-    "LGGR-PVI-LGGRVI-C06",
-    "LGGR-PVI-LGGRVI-C07",
-    "LGGR-P003-C2",
-    "LGGR-P003-C3",
-    "LGGR-P003-C4",
-    "LGGR-P003-C5",
-    "LGGR-P003-C6",
-    "LGGR-P003-C9",
-    "LGGR-P003-C11",
-    "LGGR-P003-C12"
-  ],
-  "closed_at_type_count": 48,
-  "fixture_closed_at_type_count": 30,
-  "not_closed_count": 22,
   "next_queue": [
     "LGGR-PII-M3",
     "LGGR-PII-M4",
@@ -116,5 +92,1124 @@
     "Real SVD, real norm, and real exponential claims.",
     "Empirical claims.",
     "General Discrete Hodge, product of experts, Kraus, cup product, and Mayer-Vietoris theorems beyond the fixtures."
+  ],
+  "handoff": {
+    "audited_queue_records": 100,
+    "audited_corpus_records": null,
+    "official_remaining_obligation_count": null,
+    "deduplicated_obligations": null,
+    "already_recovered_on_canonical_main": 0,
+    "proved_at_type_on_open_pr": 48,
+    "fixture_proved_at_type_on_open_pr": 30,
+    "reused_existing_lean_without_new_rust": 1,
+    "partial": 6,
+    "open": 15,
+    "merged_recoveries": 0,
+    "verified_open_pr_is_not_remote_import": true,
+    "next_queue": [
+      "LGGR-PII-M3",
+      "LGGR-PII-M4",
+      "LGGR-PVII-C-13",
+      "LGGR-PVIII-C-09",
+      "LGGR-PVIII-C-11",
+      "LGGR-PVIII-C-12",
+      "LGGR-PVII-C-14",
+      "LGGR-PIV-M1",
+      "LGGR-PIV-M4",
+      "LGGR-PIV-M8",
+      "LGGR-PVI-LGGRVI-C04",
+      "LGGR-PVI-LGGRVI-C05",
+      "LGGR-PVI-LGGRVI-C06",
+      "LGGR-PVI-LGGRVI-C07",
+      "LGGR-P003-C2",
+      "LGGR-P003-C3",
+      "LGGR-P003-C4",
+      "LGGR-P003-C5",
+      "LGGR-P003-C6",
+      "LGGR-P003-C9",
+      "LGGR-P003-C11",
+      "LGGR-P003-C12"
+    ]
+  },
+  "obligations": [
+    {
+      "source_id": "LGGR-PVII-C-09",
+      "family": "cochains",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "triangle_repair_distance_one"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-10",
+      "family": "cochains",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "d1_d0_and_exactness"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-11",
+      "family": "cochains",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "retraction_pulls_back_repairs",
+        "collision_blocks_left_inverse"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-12",
+      "family": "cochains",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "observer_fiber_two_point_minimax"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-13",
+      "family": "cochains",
+      "closure": "partial",
+      "omega_theorems": [
+        "contextual_fraction_packing_mass_identity"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-09",
+      "family": "cochains",
+      "closure": "partial",
+      "omega_theorems": [
+        "open_chain_exactness"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-10",
+      "family": "cochains",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "cycle_closure_obstruction"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-11",
+      "family": "cochains",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-12",
+      "family": "cochains",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIV-M1",
+      "family": "completion_finite",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIV-M2",
+      "family": "completion_finite",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "finite_chain_thread"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIV-M3",
+      "family": "completion_finite",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "finite_stage_closed_form",
+        "finite_stage_solution"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIV-M4",
+      "family": "completion_finite",
+      "closure": "partial",
+      "omega_theorems": [
+        "xAt_step",
+        "finite_stage_solution"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIV-M5",
+      "family": "completion_finite",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "no_integral_global_lift"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIV-M8",
+      "family": "completion_finite",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-14",
+      "family": "contextual",
+      "closure": "reused_lean_rust_gap",
+      "omega_theorems": [
+        "pvii_c14"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-l1_dual_witness_subgradient_weight_sensitivity",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "l1_dual_witness_subgradient_weight_sensitivity"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-cycle_bottleneck_weight_pivot_threshold",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "cycle_bottleneck_weight_pivot_threshold"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-realizable_defect_soundness_kernel_intersection",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "realizable_defect_soundness_kernel_intersection"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-product_retraction_residual_vs_local_extension",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "product_retraction_residual_vs_local_extension"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-two_player_shapley_efficiency_and_symmetry",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "two_player_shapley_efficiency_and_symmetry"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-quorum_threshold_vs_product_defect_separation",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "quorum_threshold_vs_product_defect_separation"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-kraus_trace_preservation_and_blindspot_residual",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "kraus_trace_preservation_and_blindspot_residual"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-simplicial_cup_product_and_leibniz_cocycle_identity",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "simplicial_cup_product_and_leibniz_cocycle_identity"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-mayer_vietoris_local_exactness_gluing_obstruction",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "mayer_vietoris_local_exactness_gluing_obstruction"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-discrete_hodge_harmonic_orthogonality_and_decomposition",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "discrete_hodge_harmonic_orthogonality_and_decomposition"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-dfa_concatenation_state_mismatch_obstruction",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "dfa_concatenation_state_mismatch_obstruction"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-catalyst_residual_accumulation_and_cycle_ceiling",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "catalyst_residual_accumulation_and_cycle_ceiling"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-hodge_laplacian_energy_sum_of_squares_kernel",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "hodge_laplacian_energy_sum_of_squares_kernel"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-discrete_regge_hinge_deficit_and_gauss_bonnet",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "discrete_regge_hinge_deficit_and_gauss_bonnet"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-fibered_pullback_compatibility_and_mediator_uniqueness",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "fibered_pullback_compatibility_and_mediator_uniqueness"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-optional_stopping_expectation_conservation_vs_skew",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "optional_stopping_expectation_conservation_vs_skew"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-skew_repair_norm_attainment_divergence_and_obstruction",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "skew_repair_norm_attainment_divergence_and_obstruction"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-side_information_channel_capacity_and_fiber_error_floor",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "side_information_channel_capacity_and_fiber_error_floor"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-product_of_experts_disjoint_support_collapse_vs_mixture",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "product_of_experts_disjoint_support_collapse_vs_mixture"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-linearized_pipeline_jacobian_soundness_vs_stealth_blindspot",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "linearized_pipeline_jacobian_soundness_vs_stealth_blindspot"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-disjoint_colliding_pairs_additive_error_lower_bound",
+      "family": "finite_structures",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "disjoint_colliding_pairs_additive_error_lower_bound"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-05",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "two_step_telescope",
+        "three_step_telescope"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-06",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "local_steps_do_not_imply_endpoint_bound"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-07",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "every_prefix_strictly_stronger_than_endpoint",
+        "prefix_strictly_stronger_than_endpoint"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-08",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "unsigned_report_collision_archive"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-05",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "streaming_chain_telescoping"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-06",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "prefix_strictly_stronger_than_endpoint"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-07",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "prefix_violation_monotonicity"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-08",
+      "family": "histories",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "unsigned_report_collision_archive"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-cross_branch_audit_splice_budget_breach",
+      "family": "histories",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "cross_branch_audit_splice_budget_breach"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-multi_stage_gluing_associativity_and_defect_bound",
+      "family": "histories",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "multi_stage_gluing_associativity_and_defect_bound"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-coarsened_macro_stage_masks_internal_prefix_breach",
+      "family": "histories",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "coarsened_macro_stage_masks_internal_prefix_breach"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-deferred_obligation_and_scope_migration_separation",
+      "family": "histories",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "deferred_obligation_and_scope_migration_separation"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-sliding_window_green_vs_horizon_drift_breach",
+      "family": "histories",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "sliding_window_green_vs_horizon_drift_breach"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-arrival_order_endpoint_invariance_vs_prefix_divergence",
+      "family": "histories",
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "arrival_order_endpoint_invariance_vs_prefix_divergence"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C2",
+      "family": "holonomy",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C3",
+      "family": "holonomy",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C4",
+      "family": "holonomy",
+      "closure": "partial",
+      "omega_theorems": [
+        "closed_walk_coboundary_zero"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C5",
+      "family": "holonomy",
+      "closure": "partial",
+      "omega_theorems": [
+        "positive_tolerances_admit_nonzero_field"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C6",
+      "family": "holonomy",
+      "closure": "partial",
+      "omega_theorems": [
+        "tolerance_sum_bound",
+        "tolerance_bound_sharp"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C9",
+      "family": "holonomy",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C11",
+      "family": "holonomy",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C12",
+      "family": "holonomy",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-C32",
+      "family": "host_rule",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "host_sound_in_model"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-C33",
+      "family": "host_rule",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "host_false_accept_out_of_model"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-C34",
+      "family": "host_rule",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "verdict_pairs_zero_iff_resolved"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C04",
+      "family": "rational_gram",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C05",
+      "family": "rational_gram",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C06",
+      "family": "rational_gram",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C07",
+      "family": "rational_gram",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-01",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "collision_refutes_decoder"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-02",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "postprocessing_preserves_collision"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-03",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "report_only_misses_one"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVII-C-04",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "product_defect_trichotomy",
+        "local_defect_neg_one_iff"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-01",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "collision_monotonicity"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-02",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "postprocessing_preserves_trace_collision"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-03",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "streaming_verdict_ceiling"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVIII-C-04",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "local_defect_trichotomy",
+        "local_defect_neg_one_iff"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M1",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "product_defect_trichotomy"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M2",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "local_defect_neg_one_iff"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M3",
+      "family": "reports",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M4",
+      "family": "reports",
+      "closure": "open",
+      "omega_theorems": [],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M5",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "three_defects_can_leave_the_trichotomy"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M6",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "zero_defect_not_both_pass"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M7",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "product_equal_global_forces_zero",
+        "copied_validator_failing_peer"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M8",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "disagreement_blocks_factor"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PII-M9",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "carrier_local_disagreement_forces_ngd"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C02",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "product_defect_trichotomy"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C03",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "one_one_zero_witness"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C04",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "sample_global_minus_local"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C05",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "zero_aggregate_not_pointwise"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C06",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "phone_totals"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C07",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "boundary_product_sum"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C08",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "factors_constant_on_fibres"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C09",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "disagreement_blocks_factor"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C11",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "weight_changes_nonzero_score"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C12",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "preserved_triple_preserves_defect"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PIII-LGGR3-C14",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "constant_rejection_is_not_adequate"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C01",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "postprocessor_preserves_equal_observations"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C02",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "zero_preserving_accepts_zero_fibre"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-P003-C14",
+      "family": "reports",
+      "closure": "closed_at_type",
+      "omega_theorems": [
+        "factors_constant_on_fibres"
+      ],
+      "counts_as_remote_import": false,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    }
   ]
 }

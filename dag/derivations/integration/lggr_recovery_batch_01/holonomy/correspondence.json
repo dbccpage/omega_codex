@@ -49,8 +49,8 @@
         "positive_tolerances_admit_nonzero_field"
       ],
       "discharge": "partial",
-      "unresolved": "A positive Int tolerance field is proved. The source row is rational.",
-      "strength_note": "A positive Int tolerance field is proved. The source row is rational."
+      "unresolved": "Proved: a nonzero integer list inside strictly positive integer tolerances of length at least 3. Not proved: a rational local-green field, or nonzero holonomy on an edge-simple cycle.",
+      "strength_note": "Proved: a nonzero integer list inside strictly positive integer tolerances of length at least 3. Not proved: a rational local-green field, or nonzero holonomy on an edge-simple cycle."
     },
     {
       "source_id": "LGGR-P003-C6",
@@ -60,8 +60,8 @@
         "tolerance_bound_sharp"
       ],
       "discharge": "partial",
-      "unresolved": "The tolerance bound and its sharpness are proved for Int. The source row is rational.",
-      "strength_note": "The tolerance bound and its sharpness are proved for Int. The source row is rational."
+      "unresolved": "Proved on Int: the tolerance-sum inequality, and abs(sum t) = sum t when every entry is nonnegative. Not proved: sharpness on an edge-simple cycle, or the rational corollary.",
+      "strength_note": "Proved on Int: the tolerance-sum inequality, and abs(sum t) = sum t when every entry is nonnegative. Not proved: sharpness on an edge-simple cycle, or the rational corollary."
     },
     {
       "source_id": "LGGR-P003-C9",

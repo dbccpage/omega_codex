@@ -28,8 +28,9 @@
       "sha256": null
     },
     "lean_receipt": {
-      "path": "dag/derivations/integration/lggr_recovery_batch_01/rational_gram/execution/lean_receipt.json",
-      "sha256": null
+      "path": null,
+      "sha256": null,
+      "reason": "This family has no Lean module, so there is no receipt."
     }
   },
   "dag_registration": "dag/derivation_dag.json was not edited. Fixture rows without a catalog-safe owner stay an open registration obligation."

@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
-  "source_sha256": "934ddb559741aa2067951fa5500cddf5a221a0194b57b669d6c36fffe5402a61",
+  "source_sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

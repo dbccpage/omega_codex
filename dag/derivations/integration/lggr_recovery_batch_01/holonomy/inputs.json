@@ -17,7 +17,7 @@
   "files": {
     "lean": {
       "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
-      "sha256": "934ddb559741aa2067951fa5500cddf5a221a0194b57b669d6c36fffe5402a61"
+      "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
     },
     "rust": {
       "path": "code/rust/src/lggr_recovery/batch01/holonomy.rs",
@@ -25,11 +25,11 @@
     },
     "test": {
       "path": "code/rust/checks/checks_g05/tests/test_lggr_batch01_holonomy.rs",
-      "sha256": "edb0173bd6c97918abbcb5b9869856f875f4044aef747c5ef9415c827177bc40"
+      "sha256": "a5a4583d59be0cf1be441f53c5154b29b45575ec8e63b2ebb93dae3b48620573"
     },
     "lean_receipt": {
       "path": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/lean_receipt.json",
-      "sha256": "02b2bdd5dd5d7662cba9e928b6fd1a7588936f06e8748834e7afc1ea8500789a"
+      "sha256": "33773d86f1c192c1a419157e48680de8aa803d85f3bbe739a4b29dee1649ab29"
     }
   },
   "dag_registration": "dag/derivation_dag.json was not edited. Fixture rows without a catalog-safe owner stay an open registration obligation."

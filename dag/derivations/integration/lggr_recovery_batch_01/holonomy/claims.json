@@ -67,7 +67,7 @@
       "omega_theorems": [
         "positive_tolerances_admit_nonzero_field"
       ],
-      "note": "A positive Int tolerance field is proved. The source row is rational.",
+      "note": "Proved: a nonzero integer list inside strictly positive integer tolerances of length at least 3. Not proved: a rational local-green field, or nonzero holonomy on an edge-simple cycle.",
       "counts_as_closed": false,
       "recovered_on_canonical_main": false,
       "merged": false
@@ -83,7 +83,7 @@
         "tolerance_sum_bound",
         "tolerance_bound_sharp"
       ],
-      "note": "The tolerance bound and its sharpness are proved for Int. The source row is rational.",
+      "note": "Proved on Int: the tolerance-sum inequality, and abs(sum t) = sum t when every entry is nonnegative. Not proved: sharpness on an edge-simple cycle, or the rational corollary.",
       "counts_as_closed": false,
       "recovered_on_canonical_main": false,
       "merged": false

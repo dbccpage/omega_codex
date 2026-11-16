@@ -1,9 +1,7 @@
 /-!
-`LGGR-P003-C4`, `LGGR-P003-C5`, and `LGGR-P003-C6` on `Int`.
-
-The source rows are rational. These theorems prove the same cancellation,
-existence, and triangle bound after clearing one positive common denominator.
-They do not by themselves close a statement whose type is `Rat`.
+`LGGR-P003-C4`, `LGGR-P003-C5`, and `LGGR-P003-C6` are rational source rows.
+These theorems are integer statements only. No denominator is cleared and no
+`Rat` value is constructed, so the rational rows stay open.
 -/
 
 namespace WitnessedDifference.LggrRecovery.Batch01.Holonomy
