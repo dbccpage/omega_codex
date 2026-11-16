@@ -10237,3 +10237,13 @@ For supplied isotropic binary Bell reports of visibility p/d, with d positive an
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md) · [Lean](../lean4/WitnessedDifference/BellFragmentBoundary.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs) · [Rust check 2](../code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs).
 
 - Rust LP module: [cf_negative_mass](../code/rust/checks/checks_g03/src/cf_negative_mass.rs).
+
+<a id="der-9162"></a>
+
+## DER-9162 · Generator freedom and calibrated transport identifiability
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md) · [Lean](../lean4/WitnessedDifference/TransportIdentifiability.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/transport_identifiability/lean.json) · [Rust checks](../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).

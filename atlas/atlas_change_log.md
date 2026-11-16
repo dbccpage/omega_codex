@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Generator freedom and calibrated transport identifiability
+
+[DER-9162](atlas_claim_ledger.md#der-9162) · [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md).
+
+Added constructive integer transport, exact calibrated branches, all-integer observation non-identifiability and the resolving signed component. The source audit and its uncompiled Lean proposal remain source evidence. OWE-05 and IMG-03 remain open.
+
 ## Shared-boundary feasibility for isotropic Bell fragments
 
 [DER-9161](atlas_claim_ledger.md#der-9161) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md).

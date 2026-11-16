@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 629 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 500 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 630 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 501 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 500 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 501 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 629,
-    "perfected_count": 500,
+    "total_nodes": 630,
+    "perfected_count": 501,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 121,
     "bucket_counts": {
-      "DERIVED": 536,
+      "DERIVED": 537,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 532,
+      "lean_verified": 533,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 522,
+      "checks_present": 523,
       "checks_missing": 107,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 258,
-      "prose_documented": 629,
+      "prose_documented": 630,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 518
+      "nodes_with_ungated_checks": 519
     },
-    "lean_formalized_total_theorems": 10429,
-    "lean_formalized_total_modules": 408,
-    "unique_rust_checks": 346,
-    "nodes_with_rust_checks_count": 522,
+    "lean_formalized_total_theorems": 10467,
+    "lean_formalized_total_modules": 409,
+    "unique_rust_checks": 347,
+    "nodes_with_rust_checks_count": 523,
     "rust_verified": true,
-    "rust_files_present": 873,
+    "rust_files_present": 874,
     "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [
@@ -552,7 +552,8 @@
     "DER-9154",
     "DER-9159",
     "DER-9160",
-    "DER-9161"
+    "DER-9161",
+    "DER-9162"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -64549,6 +64550,115 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9162",
+      "code": "TRANSPORT-IDENTIFIABILITY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Generator freedom and calibrated transport identifiability",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TransportIdentifiability",
+          "source_file": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 38,
+          "theorems": [
+            "rotation_ext",
+            "multiply_assoc",
+            "multiply_comm",
+            "identity_multiply",
+            "multiply_identity",
+            "inverse_inverse",
+            "inverse_multiply",
+            "inverse_identity",
+            "multiply_inverse",
+            "inverse_left",
+            "multiply_right_cancel",
+            "power_zero",
+            "power_one",
+            "power_step",
+            "recurrence_unique",
+            "power_add",
+            "generator_freedom",
+            "generator_determines_transport",
+            "same_generator_same_transport",
+            "transport_reverse",
+            "relative_transport",
+            "relative_two_three",
+            "calibrated_branches",
+            "signed_component_resolves",
+            "both_components_determine_transport",
+            "power_inverse",
+            "all_first_readings_equal",
+            "second_readings_differ",
+            "no_first_history_decoder",
+            "fixed_records_different_overlap",
+            "diamond_obstruction",
+            "so2_classification",
+            "equality_comparison_iff_identity",
+            "calibrated_readouts",
+            "overlap_is_relative_first",
+            "proper_frame_preserves_generator",
+            "passive_reflection_preserves_readout",
+            "calibration_predicts_square_cube"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/transport_identifiability/README.md",
+            "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md"
           ],
           "research_map_refs": [
             "N08",

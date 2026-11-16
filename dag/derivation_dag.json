@@ -4510,6 +4510,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.TransportIdentifiability",
+      "source": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json",
+      "theorems_checked": 38,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -43311,6 +43321,76 @@
         ],
         "rust_correspondence": "The first Rust target compares both interval formulas with direct complementary three-bit assignment enumeration on 502 cases and verifies all pair cells of accepted constructed joints. The second uses the independent exact signed-joint LP over all sixteen assignments on 27 isotropic tables, verifying primal and dual certificates and comparing zero negative mass with interval overlap."
       }
+    },
+    {
+      "id": "DER-9162",
+      "code": "TRANSPORT-IDENTIFIABILITY",
+      "title": "Generator freedom and calibrated transport identifiability",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N08",
+        "RT-03"
+      ],
+      "statement": "For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+        "lean_module": "WitnessedDifference.TransportIdentifiability",
+        "receipt_json": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json",
+        "lean_theorems": [
+          "rotation_ext",
+          "multiply_assoc",
+          "multiply_comm",
+          "identity_multiply",
+          "multiply_identity",
+          "inverse_inverse",
+          "inverse_multiply",
+          "inverse_identity",
+          "multiply_inverse",
+          "inverse_left",
+          "multiply_right_cancel",
+          "power_zero",
+          "power_one",
+          "power_step",
+          "recurrence_unique",
+          "power_add",
+          "generator_freedom",
+          "generator_determines_transport",
+          "same_generator_same_transport",
+          "transport_reverse",
+          "relative_transport",
+          "relative_two_three",
+          "calibrated_branches",
+          "signed_component_resolves",
+          "both_components_determine_transport",
+          "power_inverse",
+          "all_first_readings_equal",
+          "second_readings_differ",
+          "no_first_history_decoder",
+          "fixed_records_different_overlap",
+          "diamond_obstruction",
+          "so2_classification",
+          "equality_comparison_iff_identity",
+          "calibrated_readouts",
+          "overlap_is_relative_first",
+          "proper_frame_preserves_generator",
+          "passive_reflection_preserves_readout",
+          "calibration_predicts_square_cube"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/transport_identifiability/README.md",
+          "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md"
+        ],
+        "rust_correspondence": "Exact rational matrix arithmetic checks the independent matrix form against all 52,870 bounded matrices, 972 relative/overlap cases and 2,704 ordered two-readout comparisons. Fourteen tests include assumption-weakening countermodels, calibration ambiguity, passive reflection and square/cube predictions. Finite cases do not replace the quantified Lean theorems."
+      }
     }
   ],
   "edges": [
@@ -55589,6 +55669,18 @@
       "to": "DER-9161",
       "kind": "derives",
       "note": "Identifies the common-boundary threshold with positive four-bit report feasibility."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-9162",
+      "kind": "derives",
+      "note": "Uses the checked constructive rational quotient and Gaussian-rational multiplication, conjugation and norm in FiniteHermitianization."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9162",
+      "kind": "requires_admission",
+      "note": "Requires the supplied Lean core host; the rational carrier, proper orthogonality, composition and calibrated readouts are explicit premises, not consequences of receipt."
     }
   ],
   "admissions_catalog": {
@@ -55689,7 +55781,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 536,
+      "count": 537,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -55702,9 +55794,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 536 derived results (checked by 10429 constructive Lean 4.33.0 theorems across 408 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 537 derived results (checked by 10467 constructive Lean 4.33.0 theorems across 409 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 629-node derivation DAG is explicitly typed as DERIVED (536), OWED (83), or IMAGINED (10), all 10429 theorems across 408 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 630-node derivation DAG is explicitly typed as DERIVED (537), OWED (83), or IMAGINED (10), all 10467 theorems across 409 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

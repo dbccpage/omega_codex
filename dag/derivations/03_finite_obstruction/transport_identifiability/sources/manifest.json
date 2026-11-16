@@ -1,0 +1,31 @@
+{
+  "source_kind": "User-supplied transport audit; no external repository revision",
+  "received_date": "2026-11-16",
+  "source_files": [
+    {
+      "path": "sources/primitive_transport_audit.md",
+      "sha256": "8ba9a658bd1bb227a1a5533278a0d4ba4fff10608b2b2eafa7b16795511438b2"
+    },
+    {
+      "path": "sources/reference_verification.json",
+      "sha256": "b2bb4ebaaaccb5d8eae0100501a3a9aeb2787ce18108a33a09b5852cbc85f5e5"
+    },
+    {
+      "path": "sources/TransportStatements.lean.txt",
+      "sha256": "36cee03e89f86f26daa813be49159b7e0847f29a9cdc911215e177abf353058b"
+    },
+    {
+      "path": "sources/transport_audit.rs.txt",
+      "sha256": "a3c16ea79063ff24ec6b611fac98453acc06fa4a5de4d93179bb7183cbc294f6"
+    },
+    {
+      "path": "sources/transport_summary.md",
+      "sha256": "81bf1fa2fa088b8d542d606ccc94892331362acc0675f0b4962a9d83324e3f63"
+    }
+  ],
+  "notes": [
+    "Original bytes preserved. The .rs.txt and .lean.txt files are historical source text, not build targets.",
+    "reference_verification.json is the supplied 1,005-assertion claim, not a native Rust or Lean receipt.",
+    "The new Lean module reconstructs the result over the existing constructive rational quotient. Rust adapts the supplied standalone matrix tests and adds independent bounded matrix/readout enumeration."
+  ]
+}
