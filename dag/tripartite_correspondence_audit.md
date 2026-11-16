@@ -1407,7 +1407,7 @@ The 121 non-perfected nodes include the following records.
 
 ### 5.2 Rust Mechanization Facet
 - **Rust Checks**: 338 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 516 nodes. The audit does not execute them; 512 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (851 Rust files total, covering 257 nodes), verified via `dag/derivations/integration/verification/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (848 Rust files total, covering 257 nodes), verified via `dag/derivations/integration/verification/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
 - **Coverage**: 507 of 530 DERIVED nodes list Rust checks (257 nodes also carry Rust kernel suites or `rust_modules`). 9 of 83 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 

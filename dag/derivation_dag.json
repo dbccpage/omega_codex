@@ -51263,6 +51263,12 @@
       "note": "imports ObserverResolution and uses the pigeonhole not_injective_fin_of_lt for the state count."
     },
     {
+      "from": "TFQ-0553",
+      "to": "DER-9151",
+      "kind": "derives",
+      "note": "Uses ObserverResolution.not_injective_fin_of_lt to turn the eight-label injection into the lower bound for Fin n."
+    },
+    {
       "from": "OWE-01",
       "to": "DER-211",
       "kind": "requires_admission",

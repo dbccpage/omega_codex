@@ -4537,7 +4537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 535.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 536.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -11593,7 +11593,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 26, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 27, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['parseval_l2_pairing_admission'].
 
 **Missing Unit Tests**:
@@ -22217,7 +22217,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_paired_partner_return.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
