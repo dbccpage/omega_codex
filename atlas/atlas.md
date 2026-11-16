@@ -1700,6 +1700,8 @@ The finite repair results cover rational weight blocks and the joint attainment 
 
 Two supplied free partners on the same carrier can generate a four-step return through composition. Eight positions suffice and are necessary for that task in the indexed comparison [DER-9151]. [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md).
 
+Two cycle charts with one shared root and one additional shared vertex attain their separate repair minima together exactly when the feasible overlap intervals meet. Unit-price shared-root cycles also realize the stated normalized rational profiles [DER-9152]. [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2338,6 +2340,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9149 · Scoped receipt and a two-ended occurrence](atlas_claim_ledger.md#der-9149) | DERIVED | Floor | Yes |
 | [DER-9150 · Receipt-certified partners and incidence links](atlas_claim_ledger.md#der-9150) | DERIVED | Floor | Yes |
 | [DER-9151 · Exact four-step return from two supplied partners](atlas_claim_ledger.md#der-9151) | DERIVED | Outside models and analysis | Yes |
+| [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

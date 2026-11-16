@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Cycle overlap and rational repair mass
+
+[DER-9152](atlas_claim_ledger.md#der-9152) · [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md).
+
 ## Exact four-step return from two supplied partners
 
 [DER-9151](atlas_claim_ledger.md#der-9151) · [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md).

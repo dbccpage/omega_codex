@@ -10167,3 +10167,13 @@ With a supplied endpoint function for both report values, a licensed receipt det
 For two supplied fixed-point-free involutions on one carrier, the composite is invertible, is the identity exactly when the partners agree, and squares to the identity exactly when they commute. An exact four-step orbit injects eight labels into the carrier. This gives a sharp bound among indexed finite carriers, attained on eight positions, and specializes the two-even-arrival criterion of DER-9147. Rust checks 11,261 ordered matching pairs through size eight, including 5,040 with exact four-step seeds.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md) · [Lean](../lean4/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](../dag/derivations/06_wdp/paired_partner_return/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
+
+<a id="der-9152"></a>
+
+## DER-9152 · Cycle overlap and rational repair mass
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md) · [Lean](../lean4/WitnessedDifference/RepairMassBridge.lean) · [Lean receipt](../dag/derivations/06_wdp/repair_mass_bridge/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs).

@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 623 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 494 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 624 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 495 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 494 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 495 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 623,
-    "perfected_count": 494,
+    "total_nodes": 624,
+    "perfected_count": 495,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 121,
     "bucket_counts": {
-      "DERIVED": 530,
+      "DERIVED": 531,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 526,
+      "lean_verified": 527,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 516,
+      "checks_present": 517,
       "checks_missing": 107,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 257,
-      "prose_documented": 623,
+      "prose_documented": 624,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 512
+      "nodes_with_ungated_checks": 513
     },
-    "lean_formalized_total_theorems": 10368,
-    "lean_formalized_total_modules": 402,
-    "unique_rust_checks": 338,
-    "nodes_with_rust_checks_count": 516,
+    "lean_formalized_total_theorems": 10390,
+    "lean_formalized_total_modules": 403,
+    "unique_rust_checks": 339,
+    "nodes_with_rust_checks_count": 517,
     "rust_verified": true,
-    "rust_files_present": 848,
+    "rust_files_present": 849,
     "rust_mechanized_nodes_count": 257
   },
   "perfected_nodes": [
@@ -546,7 +546,8 @@
     "DER-9148",
     "DER-9149",
     "DER-9150",
-    "DER-9151"
+    "DER-9151",
+    "DER-9152"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -64040,6 +64041,97 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/06_wdp/paired_partner_return/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9152",
+      "code": "CYCLE-OVERLAP-RATIONAL-REPAIR-MASS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cycle overlap and rational repair mass",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RepairMassBridge",
+          "source_file": "lean4/WitnessedDifference/RepairMassBridge.lean",
+          "receipt_file": "dag/derivations/06_wdp/repair_mass_bridge/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 22,
+          "theorems": [
+            "arc_boundary_lower",
+            "arc_boundary_attained",
+            "split_boundary_minimum",
+            "split_minimum_lower",
+            "split_minimum_interval",
+            "interval_witness_sound",
+            "interval_witness_exact",
+            "joint_attainment_iff_intersection",
+            "quotient_chart_gauge_preserves_circulation",
+            "chart_cost_transport",
+            "chart_charge_and_minimum_transport",
+            "aggregate_disjoint_total",
+            "aggregate_disjoint_normalization",
+            "common_denominator_total",
+            "common_denominator_normalization",
+            "count_sector_exact",
+            "shared_root_realizes_profile",
+            "split_circulation",
+            "split_sector_minimum",
+            "split_sector_cost",
+            "sector_joint_attainment_iff_intersection",
+            "reoptimized_pair_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/repair_mass_bridge/README.md"
           ],
           "research_map_refs": [
             "N29"
