@@ -40828,3 +40828,15 @@ With the defect flag off, the return route is Preserve: route_transition false 0
 - Verification receipt: [dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json](../dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json)
 - Rust checks: [code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs](../code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs)
 - Document references: [dag/derivations/10_snf_retirement/m9_bqnf_slice.md](../dag/derivations/10_snf_retirement/m9_bqnf_slice.md), [dag/derivations/10_snf_retirement/source_file_receipts.md](../dag/derivations/10_snf_retirement/source_file_receipts.md)
+<a id="der-10050"></a>
+
+## DER-10050 · Finite cochain checker refuses nonzero circulation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+On each shared fixture the finite checker returns either a potential that an independent edge check accepts, or a closed sequence of oriented edge indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel edges, two antiparallel edges, a one-edge loop, and a witness whose edge index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002. The source file code/rust/src/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. No new Lean module is added. Finite checks do not replace the Lean statements on DER-10000 through DER-10006. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Lean: no new module. The check cites [lean4/SnfRetirement/BqnfSlice.lean](../lean4/SnfRetirement/BqnfSlice.lean), already recorded on DER-10002.
+- Rust checks: [code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs](../code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs)
+- Document references: [dag/derivations/10_snf_retirement/m10_rust_python_checkers.md](../dag/derivations/10_snf_retirement/m10_rust_python_checkers.md), [dag/derivations/10_snf_retirement/source_file_receipts.md](../dag/derivations/10_snf_retirement/source_file_receipts.md)
