@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 628 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 629 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 628 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 629 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 628 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 629 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 628 | 100.0% |
-| Unconditionally Perfected Nodes | 499 | 79.5% |
+| Total Derivation DAG Nodes Audited | 629 | 100.0% |
+| Unconditionally Perfected Nodes | 500 | 79.5% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 121 | 19.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 121 | 19.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.1% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
@@ -4537,7 +4537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 540.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 541.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -22241,7 +22241,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (86 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (87 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -25860,6 +25860,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs']`
 
 **Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9157` — ATTAINED-CARRIER-COORDINATE-READOUT: Coordinate masses from jointly attained carrier costs
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs']`
+
+**Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
@@ -27897,6 +27907,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9154` | `CONDITIONAL-ATTAINED-WEIGHT-LIFT` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9155` | `PAIRWISE-INTERVAL-REPAIR-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9156` | `SHARED-CARRIER-JOINT-ATTAINMENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9157` | `ATTAINED-CARRIER-COORDINATE-READOUT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

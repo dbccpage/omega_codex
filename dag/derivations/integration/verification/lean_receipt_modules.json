@@ -4279,6 +4279,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.FourIntervalGluing"],
       "receipt": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+      "namespace": "WitnessedDifference.AttainedCarrierCoordinateLift.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.SharedCarrierGluing", "WitnessedDifference.ConditionalCoordinateLift"],
+      "receipt": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json"
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Coordinate masses from jointly attained carrier costs
+
+[DER-9157](atlas_claim_ledger.md#der-9157) · [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).
+
 ## Common repair on a carrier with two shared vertices
 
 [DER-9156](atlas_claim_ledger.md#der-9156) · [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).

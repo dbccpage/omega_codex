@@ -1710,6 +1710,8 @@ For three supplied split cycles sharing a root and overlap, pairwise attainment 
 
 Pairwise joint attainment in a supplied finite family of split cycles gives one potential attaining every minimum when only the root and overlap are shared. Identifying another vertex can prevent joint attainment [DER-9156]. [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).
 
+On a supplied carrier whose charts share only the root and overlap, the costs of one jointly attaining potential give normalized weights equal to the squared coordinate masses under supplied rational roots and unit pairs [DER-9157]. [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2353,6 +2355,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
 | [DER-9155 · Pairwise overlap for supplied repair charts](atlas_claim_ledger.md#der-9155) | DERIVED | Obstruction geometry | Yes |
 | [DER-9156 · Common repair on a carrier with two shared vertices](atlas_claim_ledger.md#der-9156) | DERIVED | Obstruction geometry | Yes |
+| [DER-9157 · Coordinate masses from jointly attained carrier costs](atlas_claim_ledger.md#der-9157) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
