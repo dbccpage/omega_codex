@@ -30,3 +30,7 @@ family of Theorem 7.
 - `booked_phase_registered/`: DER-9800 to DER-9818, the registration of those 18 modules as
   namespaced copies in `lean4/BookedPhase/` (known results, verified), plus checked
   equivalence wrappers (DER-9818), the fresh standalone axiom census and the review notes.
+- `cheap_phases/`: DER-9820 to DER-9824, which booked phases keep a presentation cheap to
+  simulate (attack plan M1 to M5, known results recovered from the booked half steps): the
+  Clifford group and its symplectic presentation, Gottesman–Knill weights, the eighth-turn
+  boundary, and qutrit Wigner fixtures. Lean modules in `lean4/CheapPhases/`.

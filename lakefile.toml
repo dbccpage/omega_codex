@@ -724,3 +724,16 @@ roots = [
   "BookedPhase.Unitarity",
   "BookedPhase.Checked"
 ]
+
+# Cheap phases (attack plan M1..M5): which booked phases keep a presentation cheap to simulate.
+# Known results recovered from the ledger; core only.
+[[lean_lib]]
+name = "CheapPhases"
+srcDir = "lean4"
+roots = [
+  "CheapPhases.CliffordFromBookedPhases",
+  "CheapPhases.SymplecticPresentation",
+  "CheapPhases.WeightsFromTable",
+  "CheapPhases.EighthTurnBoundary",
+  "CheapPhases.QutritWigner"
+]

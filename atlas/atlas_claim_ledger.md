@@ -10730,6 +10730,56 @@ In lean4/BookedPhase/Checked.lean (Namespaced copy of dag/derivations/10_quantum
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Checked.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/checked/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
 
+<a id="der-9820"></a>
+
+## DER-9820 · The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/CliffordFromBookedPhases.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/CliffordFromBookedPhases.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9821"></a>
+
+## DER-9821 · Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/SymplecticPresentation.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Each of the 24 classes of DER-9820 conjugates X and Z to signed Paulis; the induced F2 map is one of the 6 symplectic 2x2 matrices, each hit by exactly 4 classes, the classes of I, X, Y, Z act trivially, and the map with signs is faithful (24 = 4 x 6). For two registers the dense 4x4 matrices of V and P on each register and the controlled sign conjugate the Pauli generators to the stated F2 columns; exactly 720 of the 65536 F2 4x4 matrices reproduce the form on every basis pair i &lt; j, and the form is alternating and symmetric on the 16 vectors, so these 720 are exactly the symplectic matrices (the count cuts a branch at the first failing pair), and the five images generate all 720 (36 without the controlled sign). Known results (the Clifford group mod Paulis is Sp(2n, F2)); no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/SymplecticPresentation.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9822"></a>
+
+## DER-9822 · Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/WeightsFromTable.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/WeightsFromTable.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9823"></a>
+
+## DER-9823 · The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/EighthTurnBoundary.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Over Z[zeta8] (the Z8 carrier of DER-262) the eighth turn T = diag(1, zeta8) squares to the quarter turn P, T X T^H is not proportional to I, X, Y or Z (while P X P^H = Y), and with M = sqrt2 H T = [[1, z], [1, -z]] no power M^(n+1) has a zero lower-left entry, so no power of H T is scalar (ht_never_scalar), for every n. The proof writes the lower-left entry as t^n g_n with t = 1 - z and g_n odd under the ring map z -> 1, using 2z = t^2 r and the injectivity of multiplication by t; by contrast (sqrt2 H P)^3 is scalar. Known results (T is outside the Clifford group; H T has infinite order); no novelty is claimed. The complexity reading past the boundary is conditional and only cited. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/EighthTurnBoundary.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
+<a id="der-9824"></a>
+
+## DER-9824 · Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/CheapPhases/QutritWigner.lean (attack plan "which booked phases keep a presentation cheap to simulate"; core only, axioms within propext and Quot.sound). Over the Eisenstein integers (DER-347) the Fourier step and the phase step diag(1, 1, w) generate exactly 12 states from |0> up to Q(w) scalars. With the phase-point operators A(a, b)|j> = w^(b (j - a)) |2a - j>, every Wigner numerator is a real Eisenstein integer, and each of the 12 tables is nonnegative, sums to 1 and is uniform on 3 of the 9 points. The state (0, 1, -1) has W(0, 0) = -1/3; the sign step diag(1, 1, -1), which is not cheap (R X R^H is proportional to no X^a Z^b), sends |+> to a table with two entries -1/9; total negative masses 1/3 and 2/9. Fixtures of Gross's theorem for odd N, not the theorem; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md) · [Lean](../lean4/CheapPhases/QutritWigner.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_cheap_phases.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs).
+
 <a id="owe-3000"></a>
 
 ## OWE-3000 · Recovered claim intake of 2026-11-16

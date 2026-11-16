@@ -51,13 +51,13 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3079);
+    assert_eq!(summary["total_nodes"], 3084);
     assert_eq!(summary["perfected_count"], 544);
     assert_eq!(summary["conditionally_perfected_count"], 8);
     assert_eq!(summary["non_perfected_count"], 2527);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 585, "OWED": 2484, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 11848);
-    assert_eq!(summary["lean_formalized_total_modules"], 457);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 590, "OWED": 2484, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 11927);
+    assert_eq!(summary["lean_formalized_total_modules"], 462);
     assert_eq!(summary["unique_rust_checks"], 373);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 230);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 85);
