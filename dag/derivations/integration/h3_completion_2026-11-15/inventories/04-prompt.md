@@ -2,7 +2,7 @@
 
 Source pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Clone (read-only): `C:\Users\a343o\AppData\Local\Temp\H3V7N5QF-e38945d\prompt`.
-Archive root opened for comparison: `atlas/archive/finite_obstruction_calculus/genesis_ongoing/prompt/`.
+Archive root opened for comparison: `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/prompt/`.
 A seed is a specification of a change language, not a theorem. Lean modules below reconstruct later `.lean` developments of some seeds. They do not install the prompt file as the seed record.
 
 ## Counts
@@ -26,7 +26,7 @@ All 25 `seed_prompt.md` files are SHA-256 identical to the archive path. All 25 
 
 ## Table
 
-Archive prefix `P` = `atlas/archive/finite_obstruction_calculus/genesis_ongoing/prompt/`.
+Archive prefix `P` = `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/prompt/`.
 Lean prefix `L` = `lean4/WitnessedDifference/`.
 Education ledger opened for every seed’s one-line paraphrase: `education/6_genesis_foundations/genesis_ongoing.md` lines 72–99 (and line 122 for twenty-first).
 

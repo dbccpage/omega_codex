@@ -150,12 +150,12 @@
     "preserved_sources": [
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
       }
     ],
@@ -438,12 +438,12 @@
     "independent_review": false,
     "source_inputs": [
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "source_matches": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "source_matches": true
       }

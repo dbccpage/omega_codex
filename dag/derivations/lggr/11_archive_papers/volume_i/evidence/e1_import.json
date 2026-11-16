@@ -239,21 +239,21 @@
         "match": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
         "expected": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "mode": "raw",
         "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "match": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "expected": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "mode": "raw",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "match": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "expected": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "mode": "raw",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
@@ -267,7 +267,7 @@
         "match": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "path": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
         "expected": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
         "mode": "raw",
         "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",

@@ -16,8 +16,8 @@ source_paths:
 
 **AuthorityEffect:** None.  
 **Framework:** Witnessed Difference Programme (WDP) Finite Obstruction Calculus  
-**Monograph Source:** *The Witnessed Difference Programme: From Finite Distinction to Witnessed Measurement*, edition 2.4.1, [`witnessed_difference_programme.md`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md)  
-**Claim Authority:** [`witnessed_difference_programme_claim_ledger.md`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md) (154 live rows)
+**Monograph Source:** *The Witnessed Difference Programme: From Finite Distinction to Witnessed Measurement*, edition 2.4.1, [`witnessed_difference_programme.md`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md)  
+**Claim Authority:** [`witnessed_difference_programme_claim_ledger.md`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md) (154 live rows)
 
 ---
 

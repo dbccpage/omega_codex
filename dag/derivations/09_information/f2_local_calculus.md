@@ -8,7 +8,7 @@ paper specialization is still open.
 ## Source and reconstruction
 
 The source is LGGR I section 7.1 and `lean4/06_activation_density.lean`, archived
-under `atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/`,
+under `atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/`,
 at source revision `5a132051a6ca5f44eed0d3e72c964d524b04208f`.
 The [custody manifest](der_9126/evidence/source_custody.json) binds the archived
 leaf and the reused and new modules. Archive files and previous receipts are

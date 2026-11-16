@@ -43,7 +43,7 @@ The pattern has a name in this project: **local green, global red**. Every small
 | Three parallel edges with phases in sixths of a turn: the minimum repair cost and the "intensity" both factor through the relative holonomy | PROVED: `min_cost_factors_through_relHol6`, `intensity_factors_through_relHol6` | DER-195 |
 | DER-195 as the node states it: the minimum cost does not determine the intensity (data: triples (0,0,2) and (0,1,2), cost 2 both, intensities 3 and 4); at order 6 the cost is a function of the intensity; at order 24 it is not (pair (0,0,8), (0,3,9): intensity 3 both, costs 8 and 9). The lift-by-lift reading from DER-173 is refused as a Lean statement | PROVED: `intensity_does_not_factor_through_min_cost`, `min_cost_factors_through_intensity_order6`, `min_cost_does_not_factor_through_intensity_order24`, `fixed_lift_minima_differ` | `lean4/WitnessedDifference/RelativeHolonomyBridge.lean` |
 | That `x^8 - x^4 + 1` is the 24th cyclotomic polynomial; graphs other than three parallel edges; a map between the amplitude pairs and the integer claims | OWED (written in the DER-195 node as open) | DER-195 |
-| The six-volume "Local Green, Global Red" series (evaluator defects, 2-adic example) | NOT YET IN THE REPOSITORY as new proofs; archival copies with their own Lean | `atlas/archive/finite_obstruction_calculus/local_green_global_red/`; reconstruction listed in DER-162, DER-163 |
+| The six-volume "Local Green, Global Red" series (evaluator defects, 2-adic example) | NOT YET IN THE REPOSITORY as new proofs; archival copies with their own Lean | `atlas/archive/lggr/papers/`; reconstruction listed in DER-162, DER-163 |
 
 DER-195's task, class and cost: minimise the sum of absolute residuals of three parallel edges over repairs and lifts by whole turns; compared within every integer potential and every lift; cost is the unweighted sum of absolute residuals. The relative-holonomy bridge reads the loop leftover as the common datum, but the source says plainly it states nothing about a physical system.
 
@@ -89,5 +89,5 @@ The square with a supplied mask of editable edges is [DER-342](../../../atlas/at
 - [lean4/WitnessedDifference/DiscreteGaussBonnet.lean](../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
 - [docs/wdp_relative_holonomy_bridge.md](../../../dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md)
 - [docs/wdp_relative_phase_witness.md](../../../dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md)
-- [Archived Local Green, Global Red papers](../../../atlas/archive/finite_obstruction_calculus/local_green_global_red/README.md)
+- [Archived Local Green, Global Red papers](../../../atlas/archive/lggr/papers/local_green_global_red_variants/README.md)
 - [dag/derivation_dag.json](../../../dag/derivation_dag.json) (DER-15, DER-121, DER-155, DER-192, DER-195)

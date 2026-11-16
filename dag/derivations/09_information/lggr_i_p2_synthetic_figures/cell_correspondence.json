@@ -3,7 +3,7 @@
   "source_claim": "LGGR-PI-P2",
   "cells": [
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb00.sample",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "code_cell": 4,
       "outputs": [
         "nb00.left",
@@ -23,28 +23,28 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb00.headless_defect"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb01.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb01.phone_traces",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "code_cell": 8,
       "outputs": [
         "nb01.id1_diff",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "code_cell": 9,
       "outputs": [
         "nb01.rates",
@@ -72,21 +72,21 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb02.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
       "code_cell": 5,
       "outputs": [
         "nb02.traces_a",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb02.lpr_vals",
@@ -109,21 +109,21 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb03.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb03.seg1_b1",
@@ -138,7 +138,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "code_cell": 8,
       "outputs": [
         "nb03.z_direct_broken",
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "code_cell": 9,
       "outputs": [
         "nb03.pos",
@@ -155,21 +155,21 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb04.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "code_cell": 5,
       "outputs": [
         "nb04.vacuous_traces",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb04.flags_unassessed",
@@ -190,7 +190,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "code_cell": 7,
       "outputs": [
         "nb04.audit_cases",
@@ -200,21 +200,21 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb05.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "code_cell": 4,
       "outputs": [
         "nb05.r_eval",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "code_cell": 6,
       "outputs": [
         "nb05.candidates",
@@ -231,7 +231,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "notebook": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "code_cell": 8,
       "outputs": [
         "nb05.alpha",
@@ -248,14 +248,14 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 3,
       "outputs": [
         "nb06.valid",
@@ -263,7 +263,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 5,
       "outputs": [
         "nb06.report",
@@ -274,28 +274,28 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "code_cell": 7,
       "outputs": [
         "nb06.headless_g1"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 1,
       "outputs": [
         "source import and headless setup; archival execution receipt"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 2,
       "outputs": [
         "nb07.boolean_output"
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 5,
       "outputs": [
         "nb07.phone",
@@ -303,7 +303,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 7,
       "outputs": [
         "nb07.e1",
@@ -314,7 +314,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 9,
       "outputs": [
         "nb07.clean",
@@ -324,7 +324,7 @@
       ]
     },
     {
-      "notebook": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "notebook": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "code_cell": 11,
       "outputs": [
         "nb07.vacuous",

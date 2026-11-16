@@ -11,8 +11,8 @@
   "archive_comparison": {
     "status": "PACKAGE_CANDIDATE_FOUND",
     "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-    "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels",
-    "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+    "omega_directory": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels",
+    "manuscript": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
     "manuscript_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
     "manuscript_identical": true,
     "identical": 80,
@@ -21,37 +21,37 @@
     "nonidentical_files": [
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
-        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
         "status": "DIFFERENT"
       }
     ]

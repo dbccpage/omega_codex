@@ -18,8 +18,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "omega_directory": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels",
+        "manuscript": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "manuscript_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "manuscript_identical": true,
         "identical": 80,
@@ -28,37 +28,37 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
             "status": "DIFFERENT"
           }
         ]
@@ -157,8 +157,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+        "omega_directory": "atlas/archive/lggr/papers/lggr_ii_organizational_gluing",
+        "manuscript": "atlas/archive/lggr/papers/lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
         "manuscript_sha256": "6456511a833d665dd6b33fa775400f3cb321301f51cd0bb693b0ba4b7de9f476",
         "manuscript_identical": true,
         "identical": 49,
@@ -167,7 +167,7 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
             "status": "DIFFERENT"
           }
         ]
@@ -221,8 +221,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+        "omega_directory": "atlas/archive/lggr/papers/lggr_iii_epk_gtla_overlay",
+        "manuscript": "atlas/archive/lggr/papers/lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
         "manuscript_sha256": "b2efb882b72141d286b4b518a2ce37cda978ca3ccf99ddf78620cc9fbec0b008",
         "manuscript_identical": true,
         "identical": 53,
@@ -292,8 +292,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+        "omega_directory": "atlas/archive/lggr/papers/lggr_iv_finite_presentations_completion_relative",
+        "manuscript": "atlas/archive/lggr/papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
         "manuscript_sha256": "969c464fc11a0a25eaf3187acfbcf4e7b7ace9828eb0b8824bd9ca937c90c85d",
         "manuscript_identical": true,
         "identical": 38,
@@ -302,12 +302,12 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
             "status": "DIFFERENT"
           }
         ]
@@ -367,8 +367,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "omega_directory": "atlas/archive/lggr/papers/lggr_v_local_green_global_red",
+        "manuscript": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
         "manuscript_sha256": "0c3058f65686c2077b8cabda3c80cb7a0bd43bb205c9413f2096bbc6a6edac7d",
         "manuscript_identical": false,
         "identical": 51,
@@ -377,27 +377,27 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/manifest.json",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/manifest.json",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/manifest.json",
             "status": "DIFFERENT"
           }
         ]
@@ -449,8 +449,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+        "omega_directory": "atlas/archive/lggr/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+        "manuscript": "atlas/archive/lggr/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
         "manuscript_sha256": "70d940f17d301bfaf818a9a895bbe714f038f6211a78c72af48dea64a39a7563",
         "manuscript_identical": true,
         "identical": 44,
@@ -459,7 +459,7 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
-            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
+            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
             "status": "DIFFERENT"
           }
         ]
@@ -746,8 +746,8 @@
       "archive_comparison": {
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
-        "omega_directory": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional",
-        "manuscript": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/density_lift.md",
+        "omega_directory": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional",
+        "manuscript": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md",
         "manuscript_sha256": "39b240b2592290928123eb7f457c8e0ceacfb513a59042eba77418841a6bdb37",
         "manuscript_identical": true,
         "identical": 64,
@@ -756,77 +756,77 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/.gitattributes",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/.gitattributes",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/.gitattributes",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/code/deposit_paths.py",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/code/deposit_paths.py",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/code/deposit_paths.py",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/code/tests/__init__.py",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/code/tests/__init__.py",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/code/tests/__init__.py",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/density_lift.aux",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/density_lift.aux",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/density_lift.aux",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/LICENSE",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/LICENSE",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/LICENSE",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/LICENSE-TOOLS",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/LICENSE-TOOLS",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/LICENSE-TOOLS",
             "status": "MISSING"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json",
-            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json",
+            "target": "atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json",
             "status": "DIFFERENT"
           }
         ]

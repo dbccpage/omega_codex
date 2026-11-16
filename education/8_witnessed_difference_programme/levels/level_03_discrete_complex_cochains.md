@@ -294,7 +294,7 @@ $\Phi_1$ of the original class is still $2$. The projection replaces the datum.
 ## 4. Evidence bindings
 
 Paths are relative to the monograph package
-[`witnessed_difference_programme/`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/).
+[`witnessed_difference_programme/`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/).
 Modules are in `code/witnessed_difference/`; tests in `code/unit_tests/` (u),
 `code/integration_tests/` (i), and `code/injection_tests/` (j); Lean names are
 in the `WitnessedDifference` namespace.

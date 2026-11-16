@@ -729,7 +729,7 @@
           "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
           "lean-toolchain",
           "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean",
-          "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
           "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
           "dag/derivations/09_information/der_9125/evidence/source_custody.json",
           "dag/derivations/09_information/der_9125/evidence/lean.json",
