@@ -114,6 +114,14 @@ def build_tex(destination: Path) -> Path:
         if match:
             date = match.group(1)
 
+    # Put the abstract on the title page, before the long table of contents.
+    abstract = ""
+    if body.startswith("## Abstract\n"):
+        summary, separator, rest = body.removeprefix("## Abstract\n").partition("\n---\n")
+        if separator:
+            abstract = "abstract: |\n" + "".join(f"  {line}\n" for line in summary.strip().splitlines())
+            body = rest.lstrip()
+
     # Single-quoted YAML scalars, not double-quoted. A double-quoted YAML
     # scalar processes backslash escapes, so the subtitle's `\ell` became a
     # literal ESC byte (0x1B) and xelatex refused the file with "Text line
@@ -130,7 +138,8 @@ def build_tex(destination: Path) -> Path:
         "colorlinks: true\n"
         "toc: true\n"
         "toc-depth: 2\n"
-        "---\n\n"
+        + abstract
+        + "---\n\n"
     )
     with tempfile.TemporaryDirectory() as raw_tmp:
         tmp = Path(raw_tmp)

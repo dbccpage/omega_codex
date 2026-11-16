@@ -32,6 +32,19 @@ import verify_certificate
 
 PACKAGE_ROOT = Path(_CODE).parent
 
+
+@pytest.mark.parametrize(("field", "value"), [
+    ("defect", "[['12']]"), ("defect", "contains 2"),
+    ("raw_I", "nan"), ("raw_I", "wrong"), ("raw_I", "1"),
+    ("bound", "inf"), ("bound", "60"), ("bound", None),
+])
+def test_covering_edge_witness_is_reconstructed(receipt, field, value):
+    import copy
+    mutated = copy.deepcopy(receipt)
+    row = next(r for r in mutated["results"] if "B1" in r["claim_ids"])
+    row["witness"][field] = value
+    assert any(f"witness.{field}" in e for e in verify_certificate.verify_document(mutated, PACKAGE_ROOT))
+
 # The five claims whose dispositions were unpinned until 2026-09-03.
 REGRESSION_CLAIMS = ("D8a", "E4-second", "E4-commutator", "H8", "H9")
 
@@ -227,6 +240,25 @@ def test_written_theorem_groups_cannot_be_promoted_to_executable_proof(receipt, 
     mutated = _mutate(receipt, claim_id, kind="exact_finite", verdict="pass")
     errors = verify_certificate.verify_document(mutated, PACKAGE_ROOT)
     assert any(claim_id in error and "evidence_kind" in error for error in errors)
+
+
+def test_recent_claims_are_registered_in_both_ledgers_and_dependency_inventory():
+    """Removing new rows must not make a release silently appear complete."""
+    import re
+    import evidence
+
+    required = {
+        "V6924-SCALED-CLIFFORD-LGGR", "V6925-COSINE-TAYLOR-WINDOW",
+        "V6925-CUT-ENTROPY", "V6926-SIGNED-CYCLE-ONSET",
+        "V6926-EXACT-RING-CONTROLS",
+    }
+    yaml_text = (PACKAGE_ROOT / "projection_obstruction_claim_ledger.yaml").read_text(encoding="utf-8")
+    yaml_ids = set(re.findall(r"^  - claim_id: (\S+)", yaml_text, re.MULTILINE))
+    dependencies = json.loads((PACKAGE_ROOT / "docs/claim_dependencies.json").read_text(encoding="utf-8"))
+    assert required <= set(evidence.load_required_claim_ids())
+    assert required <= yaml_ids
+    assert required <= {row["id"] for row in dependencies["claims"]}
+    assert required <= set(verify_certificate.PROSE_SUPPLEMENT_CLAIMS)
 
 
 def test_alpha_group_ids_and_unknown_rows_are_not_silently_ignored(tmp_path, monkeypatch):

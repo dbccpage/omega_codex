@@ -39,8 +39,8 @@ def envelope(tmp_path):
 
 def test_independent_version_identities():
     release = identity(ROOT)
-    assert release["manuscript_version"] == release["release_version"] == "6.9.20"
-    assert release["code_version"] == "6.9.6"
+    assert release["manuscript_version"] == release["release_version"] == "6.9.26"
+    assert release["code_version"] == "6.9.7"
     assert release["code_version"] != release["release_version"]
 
 

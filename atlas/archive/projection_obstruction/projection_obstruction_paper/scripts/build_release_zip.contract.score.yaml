@@ -102,5 +102,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/scripts/build_release_zip.scoring.yaml": "14efac7ef04fb26565ddf6be7f8b48d6772dcce86e8d5f87c7ff88a785e71561"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "scripts/build_release_zip.py",
+    "source_sha256": "f00ad5d51c3587aff7737d054b9e05400c8bdd3ea54d0ab180d73abb22629e0c",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

@@ -91,7 +91,7 @@
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-\newcommand{\POReleaseVersion}{6.9.20}
+\newcommand{\POReleaseVersion}{6.9.26}
 % House preamble for the projection-obstruction paper line.
 %
 %  Typesetting is not evidence for any claim.
@@ -182,7 +182,7 @@
 \hypersetup{
   pdftitle={Projection Obstruction for Factorized States},
   pdfauthor={Jeremy H. Carroll},
-  pdfsubject={PO-000 release 6.9.20; Python 6.9.6},
+  pdfsubject={PO-000 release 6.9.26; Python 6.9.7},
   colorlinks=true,
   linkcolor={RoyalBlue},
   filecolor={Maroon},
@@ -199,32 +199,44 @@
 \makeatother
 \subtitle{Nonlinear Dynamics, Conditional \(\ell^1\) Diagnostics, and Exact Short-Time Defect Bounds}
 \author{Jeremy H. Carroll}
-\date{Release 6.9.20 -- 2026-10-23}
+\date{Release 6.9.26 -- 2026-11-15}
 
 \begin{document}
 \maketitle
+\begin{abstract}
+Factorized quantum dynamics can lose correlations that a local check cannot detect. For one- and two-site Hamiltonians and a product initial state, we bound the two-site trace-norm defect by \(D_e(t)\geq\nu_e t-24g^2t^2\). The initial correlation rate \(\nu_e\) is the trace norm of the normal component of the two-site velocity, and \(g\) bounds the interaction norm incident on a site. The resulting time window depends on local couplings. At the graph-state time on an Ising ring of at least five spins, every two-spin marginal agrees with the maximally mixed product. For the stated one- and three-spin observables, every product state incurs a worst-case expectation error of at least \(0.6823278\).
+
+Two entropy calculations make the order of detection explicit. At quartic cancellation in a two-qubit model, we certify a continuous 1\% relative-error interval for the quadratic approximation through \(\tau=2658/4096\). For commuting Ising cuts with fixed bond magnitudes, the purity series can first distinguish two sign assignments at the length of the shortest cut cycle whose sign product changes. Alternating square and hexagon cuts split at fourth and sixth order, with exact signed purity differences \(1/8\) and \(-1/32\) at \(\theta=\pi/8\). The paper also derives all-order local remainders, connected-cumulant onset bounds and observable error estimates for product trajectories.
+\end{abstract}
 
 {
 \hypersetup{linkcolor=}
 \setcounter{tocdepth}{2}
 \tableofcontents
 }
-\subsection{Abstract}\label{abstract}
-
-For finite one- and two-local quantum lattice dynamics starting from a product state, we establish the exact short-time two-site correlation-defect lower bound
-\(D_e(t)=\lVert\rho_e(t)-\rho_a(t)\otimes\rho_b(t)\rVert_1\geq\nu_e t-24g^2t^2\), where \(\nu_e\) is the initial normal product-retraction rate on edge \(e\) and \(g\) is the full incident interaction norm. All-order commutator bounds yield explicit Taylor coefficients, finite-horizon remainders, and a volume-uniform Lindbladian open-system extension. Lifting expectations to polynomials over cyclic operator subspaces gives a finite onset-or-invariance criterion; for \(k\)-body connected cumulants, this combines with a Steiner-tree onset bound \(\tau_G(S)\), an algebraic cancellation stratification, an incidence-qubit tree construction attaining \(\tau_T(S)\), and a boundary-checked local persistent-zero certificate.
-
-Geometrically, we compare the canonical marginal-product retraction against nearest-product trace-norm approximation, derive a dual tangent-space distance formula and a pure-state Pythagorean rate identity \(\nu_{\mathrm{global}}^2=\sum_e\nu_e^2\) (together with its cut-edge cluster extension and an intra-cluster entanglement counterexample), and construct explicit state families showing that global and edgewise trace-norm defects are not uniformly equivalent. Along time-dependent variational principle (TDVP) product trajectories, we prove an edge-decomposed Duhamel error bound weighted by Lieb--Robinson light-cone factors.
-
-At the observer and cochain level, we quantify the physical visibility gap between projection-limited local observers and global section defects. On an \(n\)-qubit Ising ring (\(n\ge 5\)) and on higher-degree graphs of girth at least \(4\) and minimum degree at least \(2\), we construct a three-body cycle-cochain adapter on the ring and degree-dependent stabilizer observers on regular graphs. At the exact graph-state time \(t_*=\pi/(4|J|)\), every two-body edge defect vanishes identically (\(D_e(t_*)=0\), Local Green), yet the ring cycle class is nonzero and the product-state minimax defects remain strictly positive (\(r_2\approx0.6823278038\) on the ring, and \(r_d^{\mathrm{Q}} > 0\) on \(d\)-regular graphs, Global Red). These results isolate the physical and geometric core of projection obstruction on quantum lattices, while companion investigations across this series examine higher presheaves, gauge classifications, adaptive numerical prototypes, and operational foundations (§1.2).
-
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
-
 \subsection{1. Introduction}\label{introduction}
 
-Projection-based approximations are central to many-body quantum physics and numerical simulation. Methods such as mean-field theory, Hartree--Fock, and product-state variational ansätze replace a correlated many-body state with a factorized product of local states, reducing an exponentially large state space to a tractable product family. Mathematically, this replacement is implemented by a nonlinear retraction \(\Pi\). For density matrices, its smooth product extension lives in the affine space of trace-one Hermitian operators; the positive subset has rank boundaries, where a linear tangent space and a feasible tangent cone must be distinguished (§§5.10.2 and 5.11.1). While the computational utility of such retractions is well established, a quantitative mathematical theory of the error they introduce requires answering three foundational questions: how the nonlinear geometry of \(\Pi\) shapes the projected vector field and its normal leakage; how local edge residuals aggregate into global diagnostics under explicit observer axioms; and how fast two-body and \(k\)-body correlation defects grow at short and intermediate times.
+Projection-based approximations are central to many-body quantum physics and numerical simulation. Site-product mean-field methods replace a correlated many-body state with a factorized product of local states, reducing an exponentially large state space to a tractable product family. Mathematically, this replacement is implemented by a nonlinear retraction \(\Pi\). For density matrices, its smooth product extension lives in the affine space of trace-one Hermitian operators; the positive subset has rank boundaries, where a linear tangent space and a feasible tangent cone must be distinguished (§§5.10.2 and 5.11.1). While the computational utility of such retractions is well established, a quantitative mathematical theory of the error they introduce requires answering three foundational questions: how the nonlinear geometry of \(\Pi\) shapes the projected vector field and its normal leakage; how local edge residuals aggregate into global diagnostics under explicit observer axioms; and how fast two-body and \(k\)-body correlation defects grow at short and intermediate times.
 
-In this work, we focus on the core quantum lattice dynamics and the physical gap between local and global observation:
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Question
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Where to start
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+How soon must a product approximation lose two-site correlations? & Theorem 5.1 and the exact two-qubit example in §6.1 \\
+When does a Taylor approximation stop resolving the effect? & The 1\% entropy window in §6.4 and the square and hexagon in §6.6.1 \\
+Can all pair checks pass while every product state fails a larger measurement? & Local Green / Global Red on the Ising ring in §7.8 \\
+\end{longtable}
+
+The main results concern local quantum lattice dynamics and the limits of the resulting observations.
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -237,7 +249,7 @@ In this work, we focus on the core quantum lattice dynamics and the physical gap
   \textbf{Physical Visibility Gaps and Graph-State Minimax Separation (§7):} Section 7 separates raw projection residuals, induced 1-cochains, and quotient cohomology classes \(\Phi([\omega])=\inf_\alpha\lVert\omega-d_0\alpha\rVert_1\). In §7.4, we formalize projection-limited local observer families and exhibit a three-patch carrier with full edge coverage where every local observer reports zero defect (``Local Green'') while the global compatibility defect norm is \(I(s)=6>0\) (``Global Red''). In §7.8, we construct an explicit three-site stabilizer cochain adapter on an \(n\)-qubit Ising ring (\(n\ge 5\)) and establish the Higher-Degree Graph-State Minimax Theorem (Theorem 7.12) on \(d\)-regular graphs (\(d \ge 2\), girth \(\ge 4\)): at the exact graph-state formation time \(t_*=\pi/(4|J|)\), every two-body edge defect \(D_e(t_*)\) vanishes identically because \(\rho_{uv}(t_*)=I_4/4\), yet the ring cycle quotient class \(\Phi(\omega(t_*))=1\) and the product-state minimax defect (\(r_2\approx0.6823278038\) on the ring, and \(r_d^{\mathrm{Q}} > 0\) on \(d\)-regular graphs) remain strictly positive.
 \end{enumerate}
 
-\textbf{Conventions.} Norms are denoted \(\lVert \cdot \rVert\) with appropriate subscripts (\(\lVert\cdot\rVert_1\) for trace norm on trace-class operators or \(\ell^1\) norm on cochains, \(\lVert\cdot\rVert_\infty\) for operator/supremum norm, and \(\lVert\cdot\rVert_2\) or \(\lVert\cdot\rVert_{\mathrm{HS}}\) for Euclidean/Hilbert--Schmidt norm); scalar absolute values are denoted \(|\cdot|\).
+\textbf{Conventions.} We use \(\hbar=1\) unless a scaled time explicitly restores it. Norms are denoted \(\lVert \cdot \rVert\) with appropriate subscripts (\(\lVert\cdot\rVert_1\) for trace norm on trace-class operators or \(\ell^1\) norm on cochains, \(\lVert\cdot\rVert_\infty\) for operator/supremum norm, and \(\lVert\cdot\rVert_2\) or \(\lVert\cdot\rVert_{\mathrm{HS}}\) for Euclidean/Hilbert--Schmidt norm); scalar absolute values are denoted \(|\cdot|\).
 
 \subsubsection{Notation}\label{notation}
 
@@ -295,39 +307,7 @@ This paper connects to six main lines of research:
 
 To keep the present paper focused on quantum lattice dynamics, local correlation bounds, and physical visibility gaps, specialized and background developments are coordinated with companion packages in the \texttt{projection\_obstruction} series and \texttt{coda\_atlas}:
 
-\begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
-\toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-Sibling Paper / Package
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Formal Title \& Version / Commit
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Source
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Key Anchors
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Results used \& Scope
-\end{minipage} \\
-\midrule\noalign{}
-\endhead
-\bottomrule\noalign{}
-\endlastfoot
-\textbf{PO-001} & \emph{From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects} (v2.0.0) & \texttt{projection\_obstruction/001\_from\_covering\_edge\_descent...} & Theorem 2.1, §3 & Saturated-chain presheaves, degree-2 composition curvature cochains \(K_{c,b,a}\), and operator cocycle coboundaries. \\
-\textbf{PO-006 (GS-003)} & \emph{Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds} (v0.4.0) & \texttt{projection\_obstruction/vector\_and\_quantum\_observer\_geometries} & §§2--4 & Non-scalar observer geometries, Schatten-norm operator bounds, dual witness certificates, and phase metrics. \\
-\textbf{PO-007 (GS-001)} & \emph{M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The \(\ell^1\) Maximal-Symmetry Endpoint} (v4.7.0) & \texttt{projection\_obstruction/m\_compatible\_gauge\_classification} & Theorem 2.2, §3 & \(M\)-compatible gauge classification for Banach presheaves; maximal linear symmetry selecting weighted \(\ell^1\). \\
-\textbf{PO-008 (GS-002)} & \emph{SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local \(\ell^2\) Selection and Outer \(\ell^1\) Aggregation} (v2.0.0) & \texttt{projection\_obstruction/so\_k\_invariant\_gauge\_classification} & Theorem 1.1, §§2--3 & \(SO(k)\)-invariant gauge rigidity on Euclidean stalks; local \(\ell^2\) selection with outer \(\ell^1\) aggregation. \\
-\textbf{PO-009 (GS-000)} & \emph{Coordinate-Wise Additivity and Local \(\ell^1\) Gauge Selection} (v6.1.1) & \texttt{projection\_obstruction/coordinate\_wise\_additivity} & Theorems 1--3, §2 & Coordinate-wise additivity and local \(\ell^1\) gauge selection on finite graph cochains. \\
-\textbf{PO-033} & \emph{Certified Adaptive Quantum Dynamics from Projection Residuals} (v1.0.1) & \texttt{projection\_obstruction/certified\_adaptive\_quantum\_dynamics} & §3, §4, Claims PO033-C1--C6 & Conditional analytic bounds and uncertified adaptive cluster prototype (\texttt{HEURISTIC\_UNCERTIFIED}); Lean scope is conditional finite-sum inequalities over an abstract carrier (\texttt{Nat}/\texttt{Int}). Validated continuous-time ODE integration and conservative quadrature remain open work. \\
-\textbf{PO-034} & \emph{Higher-Cell Product Retractions, Simplicial Cochains, and Finite Retraction Dynamics} (v0.1.0) & \texttt{projection\_obstruction/034\_higher\_cell\_cochain\_projection...} & §2, §3, Theorems 4.1--4.3 & Higher-cell product retractions, oblique projectors, simplicial cochain dynamics, and finite-dilation Taylor estimates. \\
-\textbf{PO-035} & \emph{Zero-Container Relational Spacetime, Emergent Lorentz Causality, and Witness Holonomy} (v0.1.0) & \texttt{projection\_obstruction/035\_zero\_container\_relational\_spacetime...} & §§2--7, Claims RC-01--RC-10 & Defect 4-current conservation (\(\partial_\mu J^\mu=0\)), discrete relational spacetime, and witness holonomy. \\
-\textbf{Finite QM} & \emph{Finite Quantum Mechanics: Operational Jordan--Lie Foundations, Canonical Traces, and Central Purification} (v0.55.0) & \texttt{papers/finite\_quantum\_mechanics} & §§13.5--13.8, Claim FQM-13.8 & Operational Jordan--Lie foundations, character cancellation on the sign cube, positive Bell cone extensions, and central-sector purification obstructions (former Appendix E). \\
-\emph{Archived Monograph Material} & \emph{Projection Obstruction for Factorized States} (pre-streamlining monograph) & Commits \texttt{90e6231546} / \texttt{d44f760555}; code: \texttt{code/retraction\_geometry.py} & Former §§3.4--3.14, Appendix D & Banach graph charts, shear retractions, parameter-chart transitions, bounded-left-inverse failure lemmas, and conditional extension reductions (omitted from the 69-page edition). \\
-\end{longtable}
+The full sibling directory, version anchors and omitted material appear in Appendix A. The mathematical arguments in the present paper state their own hypotheses; companion packages supply context and extensions.
 
 Every theorem in §§5--7 of the present paper is self-contained under its declared Hilbert-space and interaction-graph premises.
 
@@ -370,6 +350,32 @@ The progression from full many-body dynamics to local and cohomological diagnost
 \end{enumerate}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\newpage
+
+\subsection{Mechanism inventory}\label{mechanism-inventory}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Mechanism
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mathematical evidence
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Executable scope
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Product retraction and local defects & The derivative of the retraction and the volume-independent edge bound in §§2--5 & Selected Lean algebra and norm bounds, and Python finite examples \\
+Connected correlation onset & The Steiner-tree bound and persistence criteria in §§5.14--5.17 & Finite polynomial and connected-cumulant checks \\
+Taylor approximation and bond signs & The certified entropy interval and signed cut-cycle formulas in §§6.4 and 6.6 & Exact Python moments and contractions, and the Lean sign-product bookkeeping step \\
+Local Green / Global Red & The specified observation map and graph-state minimax in §7.8 & Exact finite calculations and simulator counts under their stated noise models \\
+\end{longtable}
 
 \subsection{2. Structural Framework}\label{structural-framework}
 
@@ -444,7 +450,7 @@ Consequently, on this chart, \(y\mapsto Db(y)\) is nonconstant if and only if \(
 
 \emph{Proof.} On Euclidean \(X=\mathbb R^2\), take the parabola \(M=\{(s,s^2):s\in\mathbb R\}\), vertical retraction \(\Pi(x,y)=(x,x^2)\), contraction generator \(A(x,y)=(-x,0)\), and global chart \(\phi(s,s^2)=s\). Then \(\bar B(s,s^2)=(-s)(1,2s)\), so \(b(s)=-s\) and \(Db(s)=-1\) (constant), even though \(D_X\bar B\) and the contracted projection-curvature term \(D^2\Pi_m[Am, h] = (0, -2s h_x)\) for \(m=(s,s^2)\) and \(h=(h_x, 2s h_x)\) are nonconstant along \(M\). (Note that while the uncontracted second Fréchet derivative \(D^2\Pi_{(x,y)}[h,k] = (0, 2h_x k_x)\) is constant on \(\mathbb R^2\), its contraction with the generator field \(Am=(-s,0)\) depends nontrivially on the base point \(m\).) \(\square\)
 
-\emph{Omitted chart hierarchy and archived results.} The detailed hierarchy of chart-derivative formulas for vertical, sheared, and fiber-nonlinear graph submanifolds over Banach splittings, along with bounded left-inverse failure criteria (former Lemmas 3.4--3.14 in the pre-streamlining monograph), is omitted from this 69-page edition. Readers seeking those full functional-analytic proofs are referred to the archived reviewed monograph revision \texttt{90e6231546} (and \texttt{d44f760555}), with exact symbolic verification fixtures preserved in \texttt{code/retraction\_geometry.py}. Sibling package \textbf{PO-034} develops higher-cell product retractions and simplicial dynamics, while \textbf{PO-001} and \textbf{PO-006} develop covering-edge descent complexes and non-scalar observer geometries respectively (see the authoritative sibling reference table in §1.2).
+\emph{Omitted chart hierarchy and archived results.} The detailed hierarchy of chart-derivative formulas for vertical, sheared, and fiber-nonlinear graph submanifolds over Banach splittings, along with bounded left-inverse failure criteria (former Lemmas 3.4--3.14 in the pre-streamlining monograph), is omitted from this streamlined edition (v6.9.18 onward). Readers seeking those full functional-analytic proofs are referred to the archived reviewed monograph revision \texttt{90e6231546} (and \texttt{d44f760555}), with exact symbolic verification fixtures preserved in \texttt{code/retraction\_geometry.py}. Sibling package \textbf{PO-034} develops higher-cell product retractions and simplicial dynamics, while \textbf{PO-001} and \textbf{PO-006} develop covering-edge descent complexes and non-scalar observer geometries respectively (see the sibling directory in Appendix A).
 
 \subsubsection{3.4 Residual Taxonomy and Retraction Geometry}\label{residual-taxonomy-and-retraction-geometry}
 
@@ -1441,7 +1447,7 @@ is supported strictly on edge \(e\) and satisfies the partial-trace annihilation
 \[
 \operatorname{Tr}_u n_e(s) = 0, \qquad \operatorname{Tr}_w n_e(s) = 0.
 \]
-(In particular, when \(\widetilde{\rho}(s)\) is full-rank, distinct edge summands \(n_e(s)\otimes\widetilde{\rho}_{V\setminus e}(s)\) are orthogonal with respect to the \(\widetilde{\rho}(s)^{-1}\)-weighted inner product \(\langle A,B\rangle_{\widetilde{\rho}(s)^{-1}}=\operatorname{Tr}(A\widetilde{\rho}(s)^{-1}B)\), and for pure product states they are Hilbert--Schmidt orthogonal as in Proposition 5.11.)
+(In particular, when \(\widetilde{\rho}(s)\) is full-rank, distinct edge summands \(n_e(s)\otimes\widetilde{\rho}_{V\setminus e}(s)\) are orthogonal with respect to the \(\widetilde{\rho}(s)^{-1}\)-weighted inner product \(\langle A,B\rangle_{\widetilde{\rho}(s)^{-1}}=\operatorname{Tr}(A\widetilde{\rho}(s)^{-1}B)\), and for pure product states they are Hilbert--Schmidt orthogonal as in Theorem 5.11.)
 2. \emph{Edgewise Weighted Duhamel Bound:} Suppose the Heisenberg evolution \(\tau_\tau(O) = e^{i\tau H}Oe^{-i\tau H}\) of a local observable \(O\) supported on \(X \subset V\) has a certified nonnegative residual bound \(b_{O,e}(\tau)\) satisfying
 \[
 \bigl\lVert \tau_\tau(O) - \mathbb{E}_{V\setminus e}\bigl(\tau_\tau(O)\bigr)\otimes I_e\bigr\rVert_\infty \le b_{O,e}(\tau),
@@ -1533,7 +1539,7 @@ Now let \(e = \{u,w\} \in E_{\mathrm{cut}}(\mathcal{C})\) be a cut edge with \(u
 \]
 Embedding into the full Hilbert space \(\mathcal{H}_V\), the excitation vector \(\chi_e = \widetilde{\chi}_e \otimes \lvert u_{V\setminus\{u,w\}}\rangle\) has both endpoints \(u,w\) in their orthogonal complements \(\lvert u_u\rangle^\perp \otimes \lvert u_w\rangle^\perp\) and every other site \(v \notin \{u,w\}\) in its unexcited state \(\lvert u_v\rangle\), with \(2\lVert\chi_e\rVert = 2\lVert\widetilde{\chi}_e\rVert = \nu_e(m)\).
 For any two distinct cut edges \(e \ne e'\) in \(E_{\mathrm{cut}}(\mathcal{C})\)---including two cut edges that cross between the \emph{same} pair of clusters \((V_k, V_l)\)---the two-element endpoint sets \(e=\{u,w\}\) and \(e'=\{u',w'\}\) are distinct, so there is at least one site \(v \in e\triangle e'\) at which one excitation vector lies in \(\lvert u_v\rangle^\perp\) while the other lies in \(\mathbb{C}\lvert u_v\rangle\). Hence \(\langle \chi_e, \chi_{e'}\rangle = 0\) for all \(e \ne e' \in E_{\mathrm{cut}}(\mathcal{C})\).
-By the rank-2 pure-state normal decomposition of Proposition 5.11, \(Q_{m,\mathcal{C}}(-i[H,m]) = -i(\lvert\chi_{\mathrm{global}}\rangle\langle u_V\rvert - \lvert u_V\rangle\langle\chi_{\mathrm{global}}\rvert)\) where \(\chi_{\mathrm{global}} = \sum_{e\in E_{\mathrm{cut}}(\mathcal{C})} \chi_e\), so \(\nu_{\mathrm{global},\mathcal{C}}^2(m) = 4\lVert\chi_{\mathrm{global}}\rVert^2 = 4\sum_{e\in E_{\mathrm{cut}}(\mathcal{C})}\lVert\chi_e\rVert^2 = \sum_{e\in E_{\mathrm{cut}}(\mathcal{C})}\nu_e^2(m)\). \(\square\)
+By the rank-2 pure-state normal decomposition of Theorem 5.11, \(Q_{m,\mathcal{C}}(-i[H,m]) = -i(\lvert\chi_{\mathrm{global}}\rangle\langle u_V\rvert - \lvert u_V\rangle\langle\chi_{\mathrm{global}}\rvert)\) where \(\chi_{\mathrm{global}} = \sum_{e\in E_{\mathrm{cut}}(\mathcal{C})} \chi_e\), so \(\nu_{\mathrm{global},\mathcal{C}}^2(m) = 4\lVert\chi_{\mathrm{global}}\rVert^2 = 4\sum_{e\in E_{\mathrm{cut}}(\mathcal{C})}\lVert\chi_e\rVert^2 = \sum_{e\in E_{\mathrm{cut}}(\mathcal{C})}\nu_e^2(m)\). \(\square\)
 
 \textbf{Remark 5.10.B.1 (Counterexample for intra-cluster entangled states).} The hypothesis that \(m\) is site-factorized (\(m\in\mathcal{M}\)) cannot be weakened to arbitrary pure cluster-product states \(m = \bigotimes_{k=1}^K \lvert u_{V_k}\rangle\langle u_{V_k}\rvert \in \mathcal{M}_{\mathcal{C}}\) when two or more cut edges connect the same pair of clusters. Indeed, take four qubits partitioned into two clusters \(V_1=\{1,2\}\) and \(V_2=\{3,4\}\) in the intra-cluster Bell state \(\lvert u_{V_1}\rangle = \lvert\Phi^+\rangle_{12} = \frac{\lvert 00\rangle+\lvert 11\rangle}{\sqrt{2}}\) and \(\lvert u_{V_2}\rangle = \lvert\Phi^+\rangle_{34} = \frac{\lvert 00\rangle+\lvert 11\rangle}{\sqrt{2}}\), with two cut edges \(e_1=\{1,3\}\) (\(h_{e_1}=Z_1\otimes Z_3\)) and \(e_2=\{2,4\}\) (\(h_{e_2}=Z_2\otimes Z_4\)). Because \(Z_1\lvert\Phi^+\rangle_{12} = Z_2\lvert\Phi^+\rangle_{12} = \lvert\Phi^-\rangle_{12} \in \lvert u_{V_1}\rangle^\perp\) and \(Z_3\lvert\Phi^+\rangle_{34} = Z_4\lvert\Phi^+\rangle_{34} = \lvert\Phi^-\rangle_{34} \in \lvert u_{V_2}\rangle^\perp\), the two distinct cut edges produce the \textbf{exact same} cluster excitation vector:
 \[
@@ -1695,7 +1701,7 @@ However, every product tangent has the form \(v = v_A \otimes |0\rangle\langle 0
 The actual distance to the product tangent cone is \(\operatorname{dist}_1(L, T_{\mathcal M}^{\mathrm{feas}}(m)) = 2\).
 This distance is certified with zero duality gap by the dual witness \(W = L\), which satisfies \(\lVert W\rVert_\infty = 1\), \(\operatorname{Tr}(W v) = 0\) for all \(v \in T_{\mathcal M}\), and \(\operatorname{Tr}(W L) = \operatorname{Tr}(L^2) = 2\).
 The finite instance above has an exact written primal/dual certificate.
-While numerical algorithms (such as the optimization routines in \texttt{code/feasible\_tangent\_cone.py}) compute candidate product-cone projections, exact lower and upper bounds are certified through independent primal and dual feasibility verifiers.
+While numerical algorithms (such as the optimization routines in \texttt{code/feasible\_tangent\_cone.py}) compute candidate product-cone projections, certifying their output would require independent primal and dual feasibility checks with matching objectives.
 
 \textbf{Cluster product manifolds and refinement monotonicity.} Let \(V = \bigsqcup_{k=1}^K V_k\) be a partition \(\mathcal C\) of the lattice vertices into disjoint clusters, and define the cluster product manifold:
 \[
@@ -1861,8 +1867,7 @@ All entries of this density and its marginals are rational. \(\square\)
 
 This settles the unrestricted equivalence question between \(D_{\mathrm{global}}\) and \(C\) negatively.
 The cycle time is outside the certified small-time window of Theorem 5.1;
-it does not refute every additional near-zero upper bound, nor the matching
-and total-correlation density result of {[}5{]}. An intensive edge
+it does not refute every additional near-zero upper bound, nor bounds under additional independence or reconstruction assumptions. An intensive edge
 average and a bounded global distinguishability are different quantities.
 
 \subsubsection{5.14 Support components and connected cumulants}\label{support-components-and-connected-cumulants}
@@ -1994,7 +1999,7 @@ components factorize at every time, establishing the infinite-\(\tau\) case.
 
 At \(k=2\), \(a_2=2\) and the remainder is exactly the coefficient in Theorem 5.5.
 For the three-site chain
-\(H=X_1X_2+Y_2X_3\) and \(|000\rangle\), the pair and triple first jets vanish,
+\(H=X_1X_2+Y_2X_3\) and \(|000\rangle\), the endpoint-pair and triple first jets vanish,
 whereas
 \[
 \kappa_{13}''(0)=2i|01\rangle\langle10|-2i|10\rangle\langle01|,
@@ -2274,7 +2279,7 @@ unrestricted linear measurements needed is
 \]
 with both kernels taken on \(\mathcal C_m\). The annihilator recurrence of
 Theorem 5.16 identifies the common kernel of all future readouts with \(N\);
-Proposition 4.7's rank-nullity argument gives the measurement count.
+To see the count directly, let \(U=\ker Q\). Any extra report must have kernel on \(U\) contained in \(U\cap N\), so its rank is at least \(\dim U-\dim(U\cap N)\). A basis of the dual of \(U/(U\cap N)\) attains this rank; extend its coordinate functionals linearly to \(\mathcal C_m\).
 
 For a restricted admitted subset \(Z\subseteq\mathcal C_m\), the exact
 criterion instead is
@@ -2540,7 +2545,7 @@ If \(e+j>\varepsilon\), the bound licenses no interval, including duration zero.
 \]
 Here the final value is the post-correction value if \(t\) is a jump time. Taking norms yields \(\|\Delta(t)\|_1\le\|\Delta(0)\|_1+\int_0^t\|R(s)\|_1\,ds+\sum_\ell\|J_\ell\|_1\). Thus the scalar budget above follows from \(\|\Delta(0)\|_1\le e\), a validated bound \(\int_0^h\|R(s)\|_1\,ds\le rh+j_{\rm integration}\), and \(\sum_\ell\|J_\ell\|_1\le j_{\rm jump}\) with \(j=j_{\rm integration}+j_{\rm jump}\). These are assumptions on the actual numerical path, not on a sampled ideal tangent field. An initial-time correction is included in \(e\) or as an explicitly counted jump. \(\square\)
 
-These distinctions also apply to channel diagnostics. A computed tiny negative Choi eigenvalue can be an eigensolver artifact, whereas a genuinely negative binary-rational Choi direction must still be refused. Likewise, an approximate Hamiltonian propagator may be useful as a numerical diagnostic while failing exact unitary admission. An accepted diagnostic, a state enclosure and a bound on the actual trajectory defect remain separate inputs. The extension uses the established a posteriori perspective of \href{https://arxiv.org/abs/2108.00022v2}{Zoufal, Sutter and Woerner}; the present jump and scalar-budget consequences are derived above.
+These distinctions also apply to channel diagnostics. A computed tiny negative Choi eigenvalue can be an eigensolver artifact, whereas a genuinely negative binary-rational Choi direction must still be refused. Likewise, an approximate Hamiltonian propagator may be useful as a numerical diagnostic while failing exact unitary admission. An accepted diagnostic, a state enclosure and a bound on the actual trajectory defect remain separate inputs. The extension uses the established a posteriori perspective of Zoufal, Sutter and Woerner {[}11{]}; the present jump and scalar-budget consequences are derived above.
 
 \subsection{6. Worked Examples}\label{worked-examples}
 
@@ -2693,6 +2698,224 @@ factorial-normalization arithmetic, including the constants 24, 64 and
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
+\subsubsection{6.4 A certified linear-entropy window at quartic cancellation}\label{a-certified-linear-entropy-window-at-quartic-cancellation}
+
+This example concerns the linear entropy \(S_L=1-\operatorname{Tr}(\rho_A^2)\) of a one-qubit reduction. It uses a different observable from the matrix residual \(F_e\) of §5.8. Take \(J>0\), scaled time \(\tau=Jt/\hbar\), and
+\[
+H/J=Z\otimes Z+h(X\otimes I+I\otimes X),\qquad
+\psi(0)=(\cos(\pi/12)|0\rangle+\sin(\pi/12)|1\rangle)^{\otimes 2}.
+\]
+Write \(q=1+4h^2\). In the symmetric Bell basis ordered as \((\phi_+,\psi_+,\phi_-)\), the first two coordinates evolve under the block \(\begin{pmatrix}1&2h\\2h&-1\end{pmatrix}\) and the third coordinate has eigenvalue 1. The initial coordinates are \((1,1/2,\sqrt{3}/2)/\sqrt{2}\). The block squares to \(qI\). Applying its exact exponential and using \(S_L=2|ad-bc|^2\) for computational-basis amplitudes \((a,b,c,d)\) gives
+\[
+\begin{aligned}
+R(\tau)&=\tfrac32\sin^2\tau-(\tfrac32+4h)\sin^2(\sqrt q\,\tau)/q,\\
+I(\tau)&=\tfrac34\sin(2\tau)-\frac{5}{4\sqrt q}\sin(2\sqrt q\,\tau),\\
+S_L(\tau)&=(R(\tau)^2+I(\tau)^2)/8.
+\end{aligned}
+\]
+Set \(h=(1+\delta)/\sqrt2\). Its Taylor coefficients are \(c_2=1/8\) and \(c_4=\delta(2+\delta)/6\). At cancellation \(\delta=0\), the fourth-order term is zero and the sixth-order coefficient is \(c_6=7/10-1/\sqrt2\). The quadratic--quartic term-balance time diverges like \(\sqrt{3/(8|\delta|)}\). The quartic--sixth-order term-balance time tends to zero like \(\sqrt{|\delta|/(3|7/10-1/\sqrt2|)}\).
+
+To bound the quadratic approximation, express the purity as the expectation of subsystem swap on two copies, driven by \(K=(H/J)\otimes I+I\otimes(H/J)\). Since \(\|K\|\le 2\sqrt q\), the swap has operator norm one and its order-\(j\) commutator gives a real-time derivative bound \((4\sqrt q)^j\) for \(j\ge 1\). The real Hamiltonian and initial vector make the entropy even in time by complex conjugation. If \(P_M\) is the entropy Taylor polynomial and \(M\) is even, Taylor's theorem through order \(M+1\) yields
+\[
+|S_L(\tau)-P_M(\tau)|\le (4\sqrt q\,|\tau|)^{M+2}/(M+2)!.
+\]
+At \(\delta=0\), the coefficients through \(M=16\) are evaluated over \(\mathbb Q(\sqrt2)\) with a rational enclosure for \(\sqrt2\). Bounding \(|P_{16}-\tau^2/8|\) term by term and adding the remainder gives
+\[
+|S_L(\tau)-\tau^2/8|\le 0.01\,\tau^2/8\qquad(0\le \tau\le 2559/4096).
+\]
+After dividing by \(\tau^2/8\) for positive \(\tau\), the upper bound used to verify the endpoint is nondecreasing. The interval bound therefore holds throughout the stated range.
+
+The Rust sweep compared dense Hermitian spectral evolution with the closed form at 196,608 points spanning 24 detunings. The largest absolute entropy difference was below \(2.48\times10^{-14}\). At exact cancellation and at \(\delta=\pm2^{-40}\), the first sample exceeding 1\% relative to \(\tau^2/8\) was \(2659/4096\), with preceding sample \(2658/4096\). Independent 65-digit matrix exponentials on Brev verified the endpoints of the respective threshold brackets in all 24 cases. At \(\delta=\pm2^{-40}\), the quadratic--quartic balance was about \(642{,}119\) in scaled time. The sample endpoints provide crossing brackets. The rational enclosure supplies the continuous interval bound. These are finite computations of the ideal dynamics. \href{docs/republication_evidence/critical_window.json}{Rational check} · \href{code/rust/entropy_taylor.rs}{Rust source} · \href{docs/republication_evidence/entropy_sweep.csv}{Rust sweep} · \href{docs/republication_evidence/brev_crossings.json}{Brev receipt}
+
+\textbf{A sharper window from the cosine expansion.} At \(\delta=0\) the eighth-order coefficient is \(c_8=-911/840+23\sqrt{2}/30\). The formula for \(R\) above is a sum of a constant and two cosines, with frequencies \(2\) and \(2\sqrt{3}\). Its three coefficients are \(1/2-\sqrt{2}/3\), \(-3/4\), and \(1/4+\sqrt{2}/3\). The sum of their absolute values is \(3/2\). The sum of the absolute sine coefficients of \(I\) is at most \(3/2\). Multiplying out \((R^2+I^2)/8\) with the product-to-sum identities therefore writes \(S_L\) as a finite cosine sum with total absolute coefficient weight at most \(9/16\) and maximum frequency \(4\sqrt{3}\). This yields a scalar derivative bound \(\frac9{16}(4\sqrt{3})^j\) for \(j\ge1\).
+
+Let \(T=2659/4096\), \(P_{20}=\sum_{j=1}^{10}c_{2j}\tau^{2j}\), and \(\Lambda=(9/16)48^{11}\). The cosine bound gives
+\[
+|S_L-P_{20}|\le\Lambda \tau^{22}/22!,
+\qquad
+|S_L'-P_{20}'|\le\Lambda \tau^{21}/21!
+\qquad (0\le\tau\le T).
+\]
+For \(f(\tau)=S_L(\tau)/\tau^2-1/8\), the cancellation \(c_4=0\) gives \(f(0)=0\) by continuous extension. On \(0<\tau\le T\), the two remainder bounds give
+\[
+\frac{f'(\tau)}{\tau^3}
+\le 4c_6+\sum_{\substack{8\le k\le20\\k\ {\rm even}}}(k-2)\max(0,c_k) T^{k-6}
++ \Lambda T^{16}\bigl(1/21!+2/22!\bigr)<-0.0265.
+\]
+The last inequality uses rational enclosures of the coefficients in \(\mathbb Q(\sqrt{2})\). With the same enclosures the signed relative error \(8f\) is in \([-0.009995,-0.009990]\) at \(2658/4096\) and in \([-0.010010,-0.010005]\) at \(2659/4096\). Monotonicity therefore certifies the continuous \(1\%\) window through \(\tau=2658/4096\approx0.64893\) and establishes that the error exceeds \(1\%\) at the next grid point. \href{docs/republication_evidence/entropy_taylor_extensions.json}{Exact cosine certificate}
+
+\textbf{Higher terms of the edge trace norm.} To connect this example to Theorem 5.1, the defect matrix of a pure two-qubit state with Schmidt probabilities \(p,1-p\) has eigenvalues \(p(1-p)\pm\sqrt{p(1-p)}\) and two copies of \(-p(1-p)\). Thus \(D_e=\sqrt{2S_L}+S_L\). The right expansion has linear coefficient \(1/2\) in \(\tau\), quadratic coefficient \(1/8\), and cubic coefficient \(2c_4=\delta(2+\delta)/3\). The cubic coefficient changes sign across cancellation. At \(\delta=0\), the cubic and quartic coefficients vanish and the first correction is \((7/5-\sqrt{2})\tau^5\). A separate numerical calculation used the full residual matrix and its four eigenvalues. Interpolating \(D_e(\tau)/\tau\) at successively smaller positive steps recovered the coefficients for zero drive, cancellation and \(\delta=\pm1/16\), with fifth-order coefficient approximately \(-0.014213562373095\) at cancellation. \href{docs/republication_evidence/trace_norm_terms.json}{Trace-norm samples and estimates}
+
+The same rational enclosure gives \(S_L\ge\tau^2/8-B\tau^6\) on \(0\le\tau\le T=1/8\) at cancellation, with \(B=0.007112\). To check the bound, divide the degree-16 entropy error enclosure by \(\tau^6\) for \(\tau>0\) and evaluate its nondecreasing majorant at \(T\). Rationalizing the square root in \(D_e=\sqrt{2S_L}+S_L\) and using \(\sqrt{1-x}\ge1-x\) for \(x=8B\tau^4\) gives the coefficient bound \(4B/(2-8BT^4)+BT<0.01512\). Hence the ideal model at cancellation satisfies
+\[
+D_e(\tau)\ge\frac{\tau}{2}+\frac{\tau^2}{8}-0.01512\,\tau^5
+\qquad (0\le\tau\le1/8).
+\]
+This finite-time bound uses the pure two-qubit model of this section. Theorem 5.5 supplies the all-order matrix-jet bound for the general setting. \href{docs/republication_evidence/trace_norm_window.json}{Exact rational check}
+
+\subsubsection{6.5 Cubic matrix bounds on four- and eight-qubit Ising systems}\label{cubic-matrix-bounds-on-four--and-eight-qubit-ising-systems}
+
+Use the path \(P_n\) or ring \(C_n\) with \(n=4,8\), and \(P_2\) as a control. Let \(H/J=\sum_{ab\in E}Z_aZ_b+\frac12\sum_a X_a\), with \(J>0\) and \(\tau=Jt/\hbar\). Both bounds use the full incident norm of the same scaled Hamiltonian. Thus \(g=5/2\) on the larger graphs and \(g=3/2\) on \(P_2\). Here derivatives of \(F_e\) are with respect to \(\tau\), and \(\nu_e\) is the initial rate in that time variable. The bounds are
+\[
+L_1(\tau)=\nu_e\tau-24g^2\tau^2,\qquad
+L_3(\tau)=\left\|\tau F'_e(0)+\frac{\tau^2}{2}F''_e(0)+\frac{\tau^3}{6}F'''_e(0)\right\|_1-160g^4\tau^4.
+\]
+The jet calculation expands \(e^{-i\tau H/J}\) through degree three by successive applications of \(2H/J\) to an integer vector proportional to the initial state. Partial traces and the product of the moving marginals give rational jet coefficients, with an overall factor of \(i^j\) at degree \(j\). The independent reference diagonalizes the full Hamiltonian, evolves the state vector, and takes the trace norm of the two-site residual by Hermitian eigendecomposition on a finite grid.
+
+For \(\lvert+\rangle^{\otimes n}\), the witness \(W=(Y\otimes Z+Z\otimes Y)/2\) has operator norm one. The exact contraction with the cubic jet is \(2\tau+b_e\tau^3\). Here \(b_e=-8/3\) for the isolated edge, \(-14/3\) for the path end edges, and \(-20/3\) for the sampled bulk and ring edges. The initial rate \(\nu_e=2\) is the same in all cases. The witness certifies \(L_3(\tau)\ge 2\tau+b_e\tau^3-160g^4\tau^4\). After division by \(\tau>0\), this last polynomial decreases, so a rational check at an endpoint gives a continuous interval. The right two columns below give endpoints through which \(L_3\) stays positive and stays above \(\nu_e\tau/2\), respectively.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\(\lvert+\rangle^{\otimes n}\) case
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(b_e\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(L_1>0\) until
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Certified \(L_3>0\) through
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Certified \(L_3>\nu_e\tau/2\) through
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Isolated edge \(P_2\) & \(-8/3\) & \(1/27\) & 0.134071 & 0.106190 \\
+End edge, \(P_4\) and \(P_8\) & \(-14/3\) & \(1/75\) & 0.068151 & 0.054040 \\
+Sampled bulk and ring edges, \(n=4,8\) & \(-20/3\) & \(1/75\) & 0.068045 & 0.053935 \\
+\end{longtable}
+
+On every sampled four- and eight-qubit edge in the table, the certified positive interval is at least \(5.10\) times the original interval. The certified interval above half the initial rate is at least \(8.09\) times the original interval ending at \(1/150\). At \(\tau=0.05\), \(L_1=-0.275\) and the numerical values on the eight-qubit ring are \(L_3\approx0.065230\) and \(D_e\approx0.104223\). The exact witness alone certifies \(D_e>0.0601\) there. Numerical crossings of the full \(L_3\) on the larger systems occur near \(0.06965\) to \(0.06976\). The table uses the rational enclosures.
+
+The end and bulk edges of \(P_8\) have the same \(\nu_e\) and are compared at the same \(g\). Their cubic witness contractions differ by \(2\tau^3\). The four-qubit path already distinguishes the two local environments. The eight-qubit calculations reproduce the same contractions on edges of matching local geometry. With the alternate initial state \(\lvert0\rangle^{\otimes8}\) on \(C_8\), both lower-order residual coefficients vanish, while a unit-norm witness on the \(\lvert00\rangle,\lvert11\rangle\) block gives \(2\tau^3/3\). Thus \(L_3(\tau)\ge (2/3)\tau^3-6250\tau^4>0\) for \(0<\tau<1/9375\). In that case \(L_1(\tau)\le0\) for every \(\tau\).
+
+The Brev sweep comprises 3,848 edge/time samples. Its receipt includes the exact rational jets, the continuous interval checks, and the comparisons with ideal finite-system evolution. \href{docs/republication_evidence/ising_cubic_brev.json}{Brev receipt} · \href{docs/republication_evidence/ising_cubic_grid.csv}{Sampled bounds and reference defects}
+
+\subsubsection{6.6 Four-cycles in the short-time entropy of an Ising cut}\label{four-cycles-in-the-short-time-entropy-of-an-ising-cut}
+
+Start a finite simple graph of qubits in \(|+\rangle^{\otimes N}\) and evolve under the uniform commuting Hamiltonian \(H=J\sum_{uv} Z_u Z_v\). For a cut \(A|B\) set \(\theta=Jt/\hbar\). Interactions wholly on either side factor into separate unitaries on \(A\) and \(B\), which preserve the cut purity. The remaining amplitude for sign strings \((x,y)\in\{-1,1\}^A\times\{-1,1\}^B\) is \(2^{-N/2}\exp(-i\theta\sum_{uv\in\partial A}x_u y_v)\). Taking the partial trace gives
+\[
+\rho_A(x,x')=2^{-|A|}\,\mathbb E_y\exp\!\left(-i\theta\sum_{uv\in\partial A}(x_u-x'_u)y_v\right)
+\]
+in the frame with the unitaries within each side removed. Squaring the entries in modulus and summing over \(x,x'\) gives
+\[
+W=\sum_{uv\in\partial A}(x_u-x'_u)(y_v-y'_v),\qquad
+S_L(\theta)=1-\operatorname{Tr}\rho_A^2=\mathbb E[1-\cos(\theta W)],
+\]
+where the four strings are independent and uniformly distributed. Swapping \(y\) and \(y'\) sends \(W\) to \(-W\). The linear entropy is thus
+\[
+S_L(\theta)=\frac{\mathbb E W^2}{2!}\theta^2
+-\frac{\mathbb E W^4}{4!}\theta^4
++\frac{\mathbb E W^6}{6!}\theta^6+\cdots .
+\]
+At any even truncation order \(2k\), the remainder is bounded by \(|\theta|^{2k+2}\mathbb E|W|^{2k+2}/(2k+2)!\). The reduced-state calculation is the weighted graph-state construction {[}27{]}. The quadratic term is an instance of the purity onset in {[}15{]} and {[}16{]}.
+
+\textbf{Quartic cut coefficient.} Write \(M=|\partial A|\). Let \(P\) count unordered pairs of distinct cut edges with a common endpoint, and \(C_4\) count four-cycles in the bipartite graph of cut edges. Then
+\[
+S_L(\theta)=2M\theta^2
+-\left(\frac83 M+4\binom{M}{2}+4P+16C_4\right)\theta^4+O(\theta^6).
+\]
+Each sign difference has vanishing odd moments, second moment \(2\), and fourth moment \(8\). Only repeated edges survive in \(\mathbb E W^2\), giving \(4M\). The nonzero terms in \(\mathbb E W^4\) have one edge used four times, two edges used twice each, or four distinct edges forming a four-cycle. After division by \(4!\) these contribute \(8/3\) for one edge, \(4\) for a disjoint pair of edges, \(8\) for a pair with a common endpoint, and \(16\) for a four-cycle. This gives the coefficient. At fixed cut degrees, \(M\) and \(P\) are fixed and each additional four-cycle changes the coefficient by \(-16\).
+
+For the second Rényi entropy with a natural logarithm, the \(\tfrac12 S_L^2\) term in \(-\log(1-S_L)\) cancels the contribution proportional to \(M^2\). This gives
+\[
+S_2(\theta)=2M\theta^2-\left(\tfrac23 M+4P+16C_4\right)\theta^4+O(\theta^6).
+\]
+Related work obtains motif terms in an expansion in the Katz propagation parameter for the Entanglement Distance of Katz-weighted Ising models {[}28{]}. The coefficient above concerns evolution time and bipartition entropy under uniform cut couplings.
+
+For a matched comparison, take two connected graphs of twelve spins, six on each side. Left spin \(a\) connects to right spins \(a+j\) for the listed offsets \(j\), with indices modulo six. Both graphs are 3-regular, giving \(M=18\) and \(P=36\).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Right-side offsets
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Cut edges
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Four-cycles
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Linear entropy through sixth order
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(0,1,2\) & 18 & 6 & \(36\theta^2-900\theta^4+\frac{93728}{5}\theta^6\) \\
+\(0,1,3\) & 18 & 3 & \(36\theta^2-852\theta^4+\frac{86368}{5}\theta^6\) \\
+\end{longtable}
+
+The sixth-order terms follow by counting the integer phase differences. The receipt records both histograms, using multiplicities \(1,2,1\) for each spin difference \(-2,0,2\). Applying the order-20 moment bound to the difference of the entropies gives
+\[
+S_{L,(0,1,3)}(\theta)-S_{L,(0,1,2)}(\theta)\ge 24\theta^4
+\qquad (0\le\theta\le1/8).
+\]
+For this check, divide the difference by \(\theta^4\), keep the positive leading term \(48\), bound each negative higher-order term at \(\theta=1/8\), and subtract the two remainder bounds at that endpoint after division by \(\theta^4\). At \(\theta=1/8\) the difference is between \(0.0072923\) and \(0.0072936\). \href{docs/republication_evidence/entropy_taylor_extensions.json}{Exact cut-entropy certificate}
+
+The two graphs give the same quadratic record of cut entanglement and different fourth-order records. The analogous question for prediction or retrodiction is whether two states with the same retained data can give different values of the requested observable at another time.
+
+\paragraph{6.6.1 Shortest cycle that changes sign}\label{shortest-cycle-that-changes-sign}
+
+Replace the uniform coupling of §6.6 by \(H=J\sum_{uv}w_{uv}Z_uZ_v\) with real dimensionless weights. Edges within either side still factor into local unitaries, so the derivation of §6.6 gives \(P_A(\theta)=\mathbb E\cos\bigl(\theta\sum_{uv\in\partial A}w_{uv}(x_u-x'_u)(y_v-y'_v)\bigr)\), and only cut-edge weights enter. Give each cut edge a weight \(w_e=a_e s_e\) with \(a_e>0\) and \(s_e\in\{-1,1\}\). Compare sign assignments \(s\) and \(s'\) on the same finite simple cut graph with the same magnitudes. For a simple cycle \(C\), write \(\sigma_s(C)=\prod_{e\in C}s_e\). Flipping the signs of all bonds at one vertex preserves the cycle products {[}29{]}. In the spin system, conjugation by \(X\) at that vertex implements the flip, preserves the initial \(|+\rangle\), and acts within one side of the cut.
+
+\textbf{Theorem (onset of bond-sign dependence).} Let \(\ell\) be the minimum length of a simple cycle \(C\) in the graph of cut edges with \(\sigma_s(C)\ne\sigma_{s'}(C)\). If there is no such cycle, the two purity functions agree for all times. Otherwise their Taylor coefficients agree through degree \(\ell-1\), and
+\[
+P_s(\theta)-P_{s'}(\theta)
+=(-1)^{\ell/2}2^\ell\theta^\ell
+\sum_{|C|=\ell}\bigl(\sigma_s(C)-\sigma_{s'}(C)\bigr)
+\prod_{e\in C}a_e+O(\theta^{\ell+2}).
+\]
+The sum runs over unoriented simple cycles, each counted once. If the displayed sum vanishes, the difference is \(O(\theta^{\ell+2})\). For \(S_L(s')-S_L(s)\) the formula is identical. For \(S_2(s')-S_2(s)\) the same Taylor coefficient applies because \(P_s(0)=P_{s'}(0)=1\).
+
+\emph{Proof.} Write \(d_v\) for the independent symmetric differences of the two spin strings, with values \(-2,0,2\) of probabilities \(1/4,1/2,1/4\). The purity is \(\mathbb E\cos(\theta\sum_{e=uv}a_es_ed_ud_v)\). Assign multiplicity \(m_e\) to each edge in a moment of order \(m=\sum_e m_e\). The expectation vanishes if any vertex has odd total multiplicity, by symmetry of \(d_v\). In a surviving term, the edges with odd \(m_e\) form an even-degree subgraph. A nonempty even-degree subgraph decomposes into edge-disjoint simple cycles by removing a cycle and repeating on the remaining edges. The signing contributes the product of the sign products of those cycles.
+
+For \(m<\ell\) every cycle in this decomposition has length at most \(m\) and has the same sign product under both assignments. The same argument holds for every \(m\) when there is no changed cycle, and finite sums of cosines have convergent Taylor series for all \(\theta\). (Equivalently, equal cycle products make the signings switching-equivalent, and the switching is a product of one-side \(X\) conjugations, so the reduced spectra coincide.) At \(m=\ell\), a term that changes must contain an entire changed cycle of length \(\ell\) in its odd-multiplicity edges. It uses each cycle edge once and has no other edges. There are \(\ell!\) orderings. Every cycle vertex contributes \(\mathbb E d_v^2=2\), and the Taylor coefficient of the cosine cancels \(\ell!\) and supplies the sign \((-1)^{\ell/2}\). The cut graph is bipartite, so \(\ell\) is even; the cosine expansion contains only even Taylor orders. The even-subgraph bookkeeping is related to classical Ising current expansions {[}31{]}, while the observable and coefficient here come from the two-copy purity moment. \(\square\)
+
+\textbf{Corollary (generic attainment of the first allowed order).} Fix the cut graph and two signings with a changed cycle of shortest length \(\ell\), and vary all bond magnitudes independently over the positive orthant. The coefficient displayed above is a nonzero multiaffine polynomial in the magnitudes. Distinct unoriented simple cycles have distinct edge sets, hence distinct square-free monomials; every changed cycle contributes a nonzero coefficient. Its zero set is therefore a proper real algebraic set, of empty interior and Lebesgue measure zero. Off this set, the first differing Taylor order is exactly \(\ell\). This does not assert noncancellation when the magnitudes are constrained to be equal or tied by a symmetry.
+
+For an isolated even ring \(C_\ell\) with alternating sides and unit magnitudes, let \(P_+\) be the all-positive purity and \(P_-\) the purity with one negative bond. The full difference is
+\[
+P_+(\theta)-P_-(\theta)=(-1)^{\ell/2}2^{1-\ell}\sin^\ell(4\theta).
+\]
+To see this, condition on the vertices with \(d_v\ne0\). On the active subgraph, write \(d_v=2\varepsilon_v\) with independent Rademacher signs. Expanding \(\prod_{e=uv}[\cos(4\theta)+i s_e\varepsilon_u\varepsilon_v\sin(4\theta)]\) and averaging keeps only even-degree selections of sine factors. Only the empty selection survives on a proper induced subgraph of the ring. When all vertices are active, the full cycle also survives. This event has probability \(2^{-\ell}\) and the full-cycle contribution is \(i^\ell\sigma\sin^\ell(4\theta)\), which changes sign with the loop sign \(\sigma\), so the difference is twice it.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Alternating cut
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+First term of \(P_+-P_-\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P_+(\pi/8)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P_-(\pi/8)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P_+-P_-\) at \(\pi/8\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Four-spin square & \(32\theta^4\) & \(1/2\) & \(3/8\) & \(1/8\) \\
+Six-spin hexagon & \(-128\theta^6\) & \(17/64\) & \(19/64\) & \(-1/32\) \\
+\end{longtable}
+
+The finite checks enumerate integer phase differences for the Taylor coefficients and independently contract the reduced density matrix in Gaussian integers at \(\pi/8\). Negating both bonds incident on a site reproduces the positive cycle in each check. The companion draft includes the previous two-copy Aer square data and its synthetic noise model {[}30{]}. \href{code/signed_cut_purity.py}{Python source} · \href{docs/republication_evidence/signed_cut_receipt.json}{Exact receipt} · \href{docs/physical_review_a/manuscript.md}{Companion draft}
+
 \subsection{7. Observer Visibility and the Local Green / Global Red Gap}\label{observer-visibility-and-the-local-green-global-red-gap}
 
 This section separates three distinct mathematical objects: a direction-valued projection residual, a declared 1-cochain obtained by applying linear observation maps to that residual, and a coboundary obtained only when an explicit 0-cochain potential is supplied. The finite quantum lower bounds in §5 concern the raw trace norm of the first object, whereas the characterization in §4 governs global aggregation once a local gauge family has been specified.
@@ -2736,7 +2959,7 @@ Identifying a physical residual with a coboundary requires level 3. The companio
 
 \subsubsection{7.3 Relation to higher-cell and representation extensions}\label{relation-to-higher-cell-and-representation-extensions}
 
-Within the finite obstruction framework {[}8{]}, a nonvanishing local residual or quotient class diagnoses an incompatibility of the chosen reduced representation; passing to a richer representation space or higher-order cell complex is an explicit modeling step with its own compatibility conditions. The companion work {[}7{]} studies the analogous projection-residual diagnostics in compressed evaluation pipelines.
+Within the finite obstruction framework {[}8{]}, a nonvanishing local residual or quotient class diagnoses an incompatibility of the chosen reduced representation; passing to a richer representation space or higher-order cell complex is an explicit modeling step with its own compatibility conditions. The companion work {[}7{]} concerns coordinate additivity of the chosen finite-graph diagnostic.
 
 \paragraph{7.3.3 Covering-Edge Diagrams and Poset Coboundaries}\label{covering-edge-diagrams-and-poset-coboundaries}
 
@@ -2760,7 +2983,7 @@ While §7.2 distinguishes an induced cochain from a quotient class and a cobound
 
 Here ``local'' specifies which coordinates an observer can inspect. Bell
 local causality instead constrains conditional response probabilities,
-and local tomography (Finite QM {[}20, §13.8{]}) constrains determination of composite
+and local tomography (Finite QM {[}19, §13.8{]}) constrains determination of composite
 states by product effects. Section 7.10 separates these conditions.
 
 \paragraph{7.4.1 Definition (local observer carrier family)}\label{definition-local-observer-carrier-family}
@@ -2940,7 +3163,7 @@ I(s)\ \le\ f\Bigl(\max_{\alpha\in A}J^\alpha(s)\Bigr)
 \qquad\text{for all sections } s\in C^0.
 \]
 
-\emph{Proof.} By linearity of \(\Delta\) (§2.2) and positive homogeneity of the norms, \(I(s_\lambda)=\lambda I(s_1)=6\lambda\) and \(J^\alpha(s_\lambda)=\lambda J^\alpha(s_1)=0\). Any such function \(f\) would have to satisfy \(f(0)\ge 6\lambda\) for all \(\lambda>0\), which contradicts that \(f(0)\) is a fixed non-negative real scalar. \(\square\)
+\emph{Proof.} By linearity of \(\Delta\) (§7.3.3) and positive homogeneity of the norms, \(I(s_\lambda)=\lambda I(s_1)=6\lambda\) and \(J^\alpha(s_\lambda)=\lambda J^\alpha(s_1)=0\). Any such function \(f\) would have to satisfy \(f(0)\ge 6\lambda\) for all \(\lambda>0\), which contradicts that \(f(0)\) is a fixed non-negative real scalar. \(\square\)
 
 \paragraph{7.4.7 Corollary (sufficient condition for local-to-global soundness)}\label{corollary-sufficient-condition-for-local-to-global-soundness}
 
@@ -2986,9 +3209,9 @@ If the family is All-Green at \(s\), Proposition 7.4.4 gives \(\Delta(s)_{(x,u_i
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Represented defect norm versus quotient obstruction.} Every quantity \(I(s)\) in §7.4 is the \(\ell^1\) compatibility defect norm of a declared section \(s\in C^0\) (§2.2). Because \(\Delta(s)=d_0 s\) is a coboundary by definition (level 3 of §7.2), its quotient semi-norm vanishes identically: \(\Phi([\Delta(s)])=0\). Thus the three-patch example of Proposition 7.4.5 exhibits a section with \(I(s)>0\) and \(\Phi([\Delta(s)])=0\). Section 7.4.10 below complements this by exhibiting an explicit non-exact 1-cochain \(\omega\in C^1\) on the two-edge carrier with strictly positive quotient norm \(\Phi([\omega])=2>0\).
+  \textbf{Represented defect norm versus quotient obstruction.} Every quantity \(I(s)\) in §7.4 is the \(\ell^1\) compatibility defect norm of a declared section \(s\in C^0\) (§7.3.3). Because \(\Delta(s)=d_0 s\) is a coboundary by definition (level 3 of §7.2), its quotient semi-norm vanishes identically: \(\Phi([\Delta(s)])=0\). Thus the three-patch example of Proposition 7.4.5 exhibits a section with \(I(s)>0\) and \(\Phi([\Delta(s)])=0\). Section 7.4.10 below complements this by exhibiting an explicit non-exact 1-cochain \(\omega\in C^1\) on the two-edge carrier with strictly positive quotient norm \(\Phi([\omega])=2>0\).
 \item
-  \textbf{Notation for sheaf Laplacians.} Whenever a Hilbert-space completion is introduced on a finite carrier, we write \(L_0 := d_0^{*} d_0\) for the 0-cochain Hodge Laplacian so as not to collide with the covering-edge coboundary operator \(\Delta\) of §2.2.
+  \textbf{Notation for sheaf Laplacians.} Whenever a Hilbert-space completion is introduced on a finite carrier, we write \(L_0 := d_0^{*} d_0\) for the 0-cochain Hodge Laplacian so as not to collide with the covering-edge coboundary operator \(\Delta\) of §7.3.3.
 \end{enumerate}
 
 \paragraph{7.4.9 Lean 4 formalization of the visibility-gap propositions}\label{lean-4-formalization-of-the-visibility-gap-propositions}
@@ -3543,6 +3766,125 @@ On the 1D cycle (\(d=2\)), properly coloring \(G^2\) requires at most \(\chi(C_n
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
+\paragraph{7.8.1 Timing offsets around the graph-state point}\label{timing-offsets-around-the-graph-state-point}
+
+Consider the finite triangle-free graphs in Theorem 7.12, with \(J>0\) and all initial spins in \(|+\rangle\). Put \(\theta=Jt\) in units \(\hbar=1\), \(c=\cos(2\theta)\), and \(s=\sin(2\theta)\). For an edge \(uv\), the external neighbor sets of its two endpoints are disjoint. Tracing out each external spin averages the two possible incident \(Z\) phases and multiplies the affected endpoint's transverse component by \(c\). Terms wholly outside \(uv\) cancel in this trace. Thus \(\rho_{uv}\) is the \(uv\) Ising conjugation of the product of two \(X\)-polarized states with polarizations \(c^{d_u-1}\) and \(c^{d_v-1}\). Its moving marginals have polarizations \(c^{d_u}\) and \(c^{d_v}\). Subtracting their product gives
+\[
+F_{uv}=\tfrac14\bigl(A\,Y_uZ_v+B\, Z_u Y_v+AB\,X_uX_v\bigr),\qquad
+A=s c^{d_u-1},\quad B=s c^{d_v-1}.
+\]
+The first two Paulis commute and multiply to the third. Their four joint eigenvalue pairs give the exact trace norm
+\[
+D_{uv}=\max\left\{|A|,|B|,\frac{|A|+|B|+|AB|}{2}\right\}.
+\]
+In particular, for a \(d\)-regular graph and timing offset \(\varepsilon=\theta-\pi/4\), put \(x=|\cos(2\varepsilon)|\,|\sin(2\varepsilon)|^{d-1}\). Then \(D_{uv}=x+x^2/2\). The edge defect returns at order \(d-1\) about the preparation point.
+
+The signed stabilizer \(U(\pi/4)X_v U(\pi/4)^\dagger\) has expectation \(\cos(2\varepsilon)^{d_v}\), since conjugating the state back by \(U(\pi/4)\) leaves an Ising evolution of duration \(\varepsilon\). Its one-site transverse factor agrees with \(O_v\) of Theorem 7.12 up to sign. For a regular graph let \(r=d_{\mathcal O_G}(\rho(t),\tau)\) for any site-product state \(\tau\). The target one-site \(Z\) expectations are zero and the target \(O_v\) expectations have modulus at most \(|\sin(2\varepsilon)|^d\). Product factorization of the star observable therefore gives
+\[
+r+(r+|\sin(2\varepsilon)|^d)r^d\ge |\cos(2\varepsilon)|^d.
+\]
+This is a lower bound for the product-observer error at the offset; it does not identify the exact minimax value there.
+
+For example, the local formulas on \(K_{8,8}\) at \(\varepsilon=0.02\) give \(D_{uv}\approx1.6340\times10^{-10}\) and signed star expectation about \(0.99362\). Throughout \(|\varepsilon|\le0.02\), the edge defect is below \(1.639\times10^{-10}\), the signed star expectation is at least \(0.9936\), and the product-observer error exceeds \(0.8\). These bounds follow from \(|\sin(2\varepsilon)|\le0.04\) and \(\cos(2\varepsilon)\ge1-0.04^2/2\), with \(r=0.8\) failing the displayed product inequality.
+
+Independent \href{code/rust/graph_state_timing.rs}{Rust state-vector summation} followed by partial trace and Hermitian eigendecomposition checked 560 edge cases and 308 star expectations across six triangle-free graphs of up to 12 qubits, including the irregular \(K_{2,3}\). The largest absolute differences from the formulas were \(3.34\times10^{-16}\) and \(5.57\times10^{-14}\), respectively. A triangle control at preparation time had edge defect 1, demonstrating the relevance of the disjoint external-neighbor assumption. The larger-degree rows are evaluations of the proved local formulas. \href{docs/republication_evidence/graph_state_timing.csv}{Timing data and method} · \href{docs/republication_evidence/graph_state_timing_receipt.json}{Run receipt}
+
+\paragraph{7.8.2 Finite-shot graph-state controls and size scaling}\label{finite-shot-graph-state-controls-and-size-scaling}
+
+We prepared the eight-qubit \(K_{4,4}\) circuit from \(\lvert+\rangle^{\otimes8}\) with one \(R_{ZZ}(2\theta)\) rotation per edge. These rotations commute. Aer state-vector controls at \(\varepsilon=-0.02,0,0.02\) matched the edge defect and the signed star formulas of §7.8.1 within \(10^{-12}\). The sampled edge joins sites \(0\) and \(4\). The signed star \(S=X_0 Z_4 Z_5 Z_6 Z_7\) uses the same center. At either nonzero offset, the ideal edge defect is approximately \(6.390\times10^{-5}\) and the ideal star expectation is approximately \(0.996804\).
+
+The finite-shot sweep used nine two-site Pauli measurement settings and one joint star setting at each of three timing offsets and six noise settings. We used 65,536 shots per circuit. The model applies one-qubit depolarization of strength \(p_1\) after each initial Hadamard, two-qubit depolarization of strength \(p_2\) after each \(R_{ZZ}\), and independent symmetric readout flips with probability \(q\). Basis changes for measurement are ideal. The symmetric readout flips are equivalent, for these Pauli statistics, to local depolarizing channels just before ideal measurement. The resulting bounds concern this effective simulated state.
+
+Write \(C_{ij}=\langle\sigma_i\otimes\sigma_j\rangle-\langle\sigma_i\otimes I\rangle\langle I\otimes\sigma_j\rangle\) for the nine connected Pauli means. The two-site residual has no one-site Pauli components. Its trace norm is bounded by twice its Hilbert--Schmidt norm, which equals \((\sum_{ij}|C_{ij}|^2)^{1/2}\) after multiplication by two. For the star, let \(A_j\) be its five single-site factors, and let \(r\) be the largest expectation discrepancy over those factors and their product for a candidate site-product state. Product factorization and the triangle inequality give
+\[
+ r+\prod_{j=1}^{5}(r+|\langle A_j\rangle|)\ \ge\ |\langle S\rangle|.
+\]
+Hoeffding bounds and a union bound over all 378 estimated means give simultaneous 95\% confidence intervals. The interval calculation propagates the mean intervals through the connected means and the star inequality, giving an upper bound on the sampled edge defect and a lower bound on \(r\) for every site-product state. We call the gap resolved when the upper bound on the edge defect lies below the lower bound on \(r\).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\((p_1,p_2,q)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Largest edge upper bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Smallest product-error lower bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Offsets resolving the gap
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\((0,0,0)\) & 0.06559 & 0.73477 & 3/3 \\
+\((0.001,0.002,0.005)\) & 0.07127 & 0.70257 & 3/3 \\
+\((0.005,0.01,0.02)\) & 0.06546 & 0.58637 & 3/3 \\
+\((0.015,0.03,0.05)\) & 0.06655 & 0.32440 & 3/3 \\
+\((0.04,0.08,0.10)\) & 0.06557 & 0.06571 & 3/3 \\
+\((0.10,0.20,0.15)\) & 0.06708 & 0 & 0/3 \\
+\end{longtable}
+
+Each row summarizes the three sampled offsets. The gap is resolved in 15 of 18 simulated conditions, with a narrow margin at \((0.04,0.08,0.10)\). These intervals resolve the gap at finite shot count. The much smaller ideal pair defect at nonzero offset is below the resolution of these intervals. \href{docs/republication_evidence/aer_graph_gap_counts.json}{Raw counts} · \href{docs/republication_evidence/aer_graph_gap_intervals.json}{Confidence bounds} · \href{docs/republication_evidence/aer_graph_gap_brev.json}{Brev run and ideal controls}
+
+For a size control, let each part of a bipartite graph have \(m\ge4\) sites indexed modulo \(m\). Join left site \(a\) to right sites \(a,a+1,a+2,a+3\). The graph is connected and 4-regular. At \(\theta=\pi/4\), each rotation equals a controlled-\(Z\) and one \(S\) gate on each endpoint up to a global phase. The four \(S\) gates per site cancel. Aer stabilizer controls on \(8,128,1000,4096,\) and \(10{,}000\) qubits returned zero for all 15 nonidentity Pauli expectations of one sampled edge and one for the signed five-site star. The largest control used 20,000 entangling gates.
+
+For this entire ideal graph family the §7.8.1 formulas depend only on local degree and timing offset. Throughout \(|\varepsilon|\le0.02\), every edge satisfies \(D_{uv}<6.401\times10^{-5}\), the signed star expectation is at least \(0.9968\), and the product-observer discrepancy exceeds \(0.75\). The same inequalities follow for every \(m\) using \(|\sin(2\varepsilon)|\le0.04\) and \(\cos(2\varepsilon)\ge1-0.04^2/2\). Graph size can therefore grow without weakening this obstruction to a site-product description. The star has support on five sites at every size. The large circuits check the exact Clifford point, and the finite-shot noise sweep covers eight qubits. \href{docs/republication_evidence/aer_graph_gap_brev.json}{Size controls}
+
+\paragraph{7.8.3 Noisy Clifford scaling and the order of observation}\label{noisy-clifford-scaling-and-the-order-of-observation}
+
+Use the connected degree-four family of §7.8.2 with \(N=2m\) vertices at \(\theta=\pi/4\). Keep the same six noise triplets and run the edge and star experiment at \(N=1{,}000\), \(10{,}000\), and \(1{,}000{,}000\). The row schedule visits left vertices in index order and applies their four gates in increasing shift order. Each condition has 65,536 shots per setting with a distinct seed. The resulting 180 count tables have the same 378-mean, simultaneous 95\% Hoeffding budget as §7.8.2.
+
+\textbf{Exact measurement reduction.} At the Clifford point, the local \(S\) factors in each \(R_{ZZ}\) commute with the controlled-\(Z\) gates and pass through the depolarizing channels by unitary covariance. The four \(S\) factors at each vertex cancel. In backward propagation of any measured parity, a controlled-\(Z\) can add \(Z\) factors to neighbors of the measured transverse sites, and the set of \(X/Y\) sites stays fixed. The measured sites and those neighbors therefore contain every Pauli support encountered in that parity. Across all measured subsets the reduced circuit uses at most eight sites. A gate with one endpoint outside this set acts trivially on the Pauli under conjugation. Its noise still acts on the retained endpoint as the one-qubit marginal of the two-qubit depolarizing channel. Keeping those channels in the original order preserves every measured parity and hence the joint outcome distribution. Aer evaluated the reduced circuits. Independent backwards Pauli propagation agreed with 60 full eight-qubit noisy \(R_{ZZ}\) probability tables within \(10^{-12}\) and with the reduced Aer tables at all three larger sizes within the same tolerance.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\((p_1,p_2,q)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Largest edge upper bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Smallest product-error lower bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Sizes resolving the gap
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\((0,0,0)\) & 0.06621 & 0.73569 & 3/3 \\
+\((0.001,0.002,0.005)\) & 0.06162 & 0.70328 & 3/3 \\
+\((0.005,0.01,0.02)\) & 0.06376 & 0.59059 & 3/3 \\
+\((0.015,0.03,0.05)\) & 0.06448 & 0.32579 & 3/3 \\
+\((0.04,0.08,0.10)\) & 0.06576 & 0.06757 & 3/3 \\
+\((0.10,0.20,0.15)\) & 0.06360 & 0 & 0/3 \\
+\end{longtable}
+
+The table uses the same resolution criterion as §7.8.2. The measured edge and star belong to the center at left site \(0\). Their exact outcome laws under this row schedule are independent of \(m\) at the three sizes. The separate samples verify the finite-shot separation at five settings and leave the strongest setting unresolved at this shot budget. \href{docs/republication_evidence/large_clifford_counts.json}{Raw Aer counts} · \href{docs/republication_evidence/large_clifford_intervals.json}{Confidence bounds} · \href{docs/republication_evidence/large_clifford_brev.json}{Brev run receipt}
+
+\textbf{Observation order in this family.} For \(m>12\), every reduced density matrix on at most three sites equals the corresponding marginal of the maximally mixed site-product state, even under the specified noise. To see the clean statement, a product of graph-state generators indexed by a nonempty set \(A\) has support \(A\cup\operatorname{Odd}(A)\), where \(\operatorname{Odd}(A)\) is the set having an odd number of neighbors in \(A\) {[}20{]}. Only \(|A|\le3\) could give support at most three. A single generator has weight five. If \(A\) of size two or three is on one side, its neighbor intervals, each of length four, leave a point outside their union. Cut there and the first interval starts at a site covered once. The odd-neighbor set is nonempty and has even size. If \(A\) meets both sides, the side containing a single selected vertex contributes four opposite-side neighbors, of which at most two are in \(A\). In either case the support has at least four sites. Two adjacent left generators attain weight four, with their three shared neighbors cancelling. Clifford conjugation maps Pauli operators to Pauli operators, and each depolarizing channel and the effective local readout channel multiply Pauli expectations by scalars. Thus zero expectations remain zero, and the weight-four expectation stays nonzero for the tested parameters. Order four separates the state from the only site-product state with those same one-site marginals. This is a statement about the information retained by the marginal projection.
+
+\textbf{Gate schedule and statistical resolution.} In a backward traversal starting from the signed star \(S_v\), the four gates at \(v\) remove their neighboring \(Z\) factors in reverse order. Apart from those four gates, an edge incident to a neighbor \(u\) contributes damping only if it occurs after \(vu\) in forward time. If \(k_v\) is the number of contributing two-qubit channels, the effective star mean is
+\[
+s_v=(1-p_1)(1-p_2)^{k_v}(1-2q)^5.
+\]
+The row schedule gives \(k_0=16\) and \(4\le k_v\le16\) overall. Alternatively, apply all gates of each shift together as a matching, in shift order. Each vertex has one edge of each color and the sum of later incident gates is \(3+2+1+0\). Thus \(k_v=10\) at every vertex for this four-matching schedule. At the strongest noise, the star mean at site \(0\) increases from about \(0.00426\) to \(0.01624\) with the same gates and per-gate noise. The row-order census checked exposure at all one million vertices. The matching histogram follows from the edge colors.
+
+With the matching schedule all stars have the same mean \(s\). The exact minimax discrepancy on all \(X_v\), \(Z_v\) and \(S_v\) is the solution \(r\) of
+\[
+r+\max_{\substack{0\le x,z\le r\\x^2+z^2\le1}}xz^4=s.
+\]
+Indeed if \(r<s\), multiplying the inequalities \(|x_v|\prod_{u\sim v}|z_u|\ge s-r\) over all vertices gives \((s-r)^{N}\le\prod_v |x_v||z_v|^4\). The local Bloch disk bounds each factor by the maximand. A uniform product state attaining that maximum attains the resulting lower bound. This extends the clean minimax in Theorem 7.12 to equal attenuated stars. It gives about \(0.01624\) at the strongest tested noise.
+
+In a separate precision study we drew independent multinomial counts from the checked joint outcome probabilities at the strongest noise on the million-site graph. With \(2^{25}\) shots per setting, the simultaneous 95\% edge upper and product-error lower bounds were \((0.002456,0.003652)\) for the row schedule and \((0.002293,0.015700)\) for the matching schedule, with outward rounding. In the shot-budget study, all 4,096 simulated trials at \(2^{22}\) shots per setting resolved the gap with the matching schedule, while zero of 4,096 resolved it with the row schedule. These are design results for the stated stochastic model. They use exact local measurement distributions, and the large graph size enters through the circuit and its noise schedule. \href{docs/republication_evidence/large_clifford_precision_counts.json}{Precision counts} · \href{docs/republication_evidence/large_clifford_precision_intervals.json}{Precision intervals} · \href{docs/republication_evidence/large_clifford_resolution.json}{Shot-budget study}
+
 \subsubsection{7.9 Selected finite calculations and their scope}\label{selected-finite-calculations-and-their-scope}
 
 The following calculations complement §§5--7, separating written finite identities from numerical demonstrations.
@@ -3670,12 +4012,36 @@ To maintain focus on quantum lattice dynamics, local correlation bounds, and obs
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Decoupled Banach Chart Formulations:} The full hierarchy of Banach-manifold chart-derivative formulas, vertical shear retractions, parameter-chart transitions, and bounded left-inverse failure criteria (formerly Lemmas 3.4--3.14 and Examples 3.4--3.14) is omitted from this 69-page edition. These results are preserved in archived monograph revisions \texttt{90e6231546} / \texttt{d44f760555} and verified by symbolics in \texttt{code/retraction\_geometry.py}.
+  \textbf{Decoupled Banach Chart Formulations:} The full hierarchy of Banach-manifold chart-derivative formulas, vertical shear retractions, parameter-chart transitions, and bounded left-inverse failure criteria (formerly Lemmas 3.4--3.14 and Examples 3.4--3.14) is omitted from this streamlined edition (v6.9.18 onward). These results are preserved in archived monograph revisions \texttt{90e6231546} / \texttt{d44f760555}, with selected exact symbolic fixtures in \texttt{code/retraction\_geometry.py}.
 \item
-  \textbf{Operational Quantum Foundations:} The operational Jordan--Lie reconstruction, positive cone characterizations, canonical trace witnesses, and central-sector purification obstructions (formerly Appendix E) are imported from companion package \texttt{Finite\ QM} (\texttt{papers/finite\_quantum\_mechanics}, §13.8) and formalized in \texttt{lean4/Po000JordanLie.lean} and \texttt{lean4/Po000JordanTrace.lean}.
+  \textbf{Operational Quantum Foundations:} The operational Jordan--Lie reconstruction, positive cone characterizations, canonical trace witnesses, and central-sector purification obstructions (formerly Appendix E) are imported from companion package \texttt{Finite\ QM} (\texttt{papers/finite\_quantum\_mechanics}, §13.8) with selected algebraic components formalized in \texttt{lean4/Po000JordanLie.lean} and \texttt{lean4/Po000JordanTrace.lean}. The operational reconstruction is not fully mechanized.
 \item
-  \textbf{Coordinated Sibling Packages:} Sibling packages in the \texttt{projection\_obstruction} series and \texttt{coda\_atlas} are listed in the Authoritative Sibling Reference Table in §1.2.
+  \textbf{Coordinated Sibling Packages:} Sibling packages in the \texttt{projection\_obstruction} series and \texttt{coda\_atlas} are listed in Appendix A.1 with their version anchors and scopes.
 \end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{A.1 Sibling directory and archived material}\label{a.1-sibling-directory-and-archived-material}
+
+\textbf{PO-001}: \emph{From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects} (v2.0.0). Saturated-chain presheaves, degree-2 composition curvature cochains \(K_{c,b,a}\), and operator cocycle coboundaries. Source: \texttt{projection\_obstruction/001\_from\_covering\_edge\_descent...}; anchors: Theorem 2.1, §3.
+
+\textbf{PO-006 (GS-003)}: \emph{Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds} (v0.4.0). Non-scalar observer geometries, Schatten-norm operator bounds, dual witness certificates, and phase metrics. Source: \texttt{projection\_obstruction/vector\_and\_quantum\_observer\_geometries}; anchors: §§2--4.
+
+\textbf{PO-007 (GS-001)}: \emph{M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The \(\ell^1\) Maximal-Symmetry Endpoint} (v4.7.0). \(M\)-compatible gauge classification for Banach presheaves; maximal linear symmetry selecting weighted \(\ell^1\). Source: \texttt{projection\_obstruction/m\_compatible\_gauge\_classification}; anchors: Theorem 2.2, §3.
+
+\textbf{PO-008 (GS-002)}: \emph{SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local \(\ell^2\) Selection and Outer \(\ell^1\) Aggregation} (v2.0.0). \(SO(k)\)-invariant gauge rigidity on Euclidean stalks; local \(\ell^2\) selection with outer \(\ell^1\) aggregation. Source: \texttt{projection\_obstruction/so\_k\_invariant\_gauge\_classification}; anchors: Theorem 1.1, §§2--3.
+
+\textbf{PO-009 (GS-000)}: \emph{Coordinate-Wise Additivity and Local \(\ell^1\) Gauge Selection} (v6.1.1). Coordinate-wise additivity and local \(\ell^1\) gauge selection on finite graph cochains. Source: \texttt{projection\_obstruction/coordinate\_wise\_additivity}; anchors: Theorems 1--3, §2.
+
+\textbf{PO-033}: \emph{Certified Adaptive Quantum Dynamics from Projection Residuals} (v1.0.1). Conditional analytic bounds and uncertified adaptive cluster prototype (\texttt{HEURISTIC\_UNCERTIFIED}); Lean scope is conditional finite-sum inequalities over an abstract carrier (\texttt{Nat}/\texttt{Int}). Validated continuous-time ODE integration and conservative quadrature remain open work. Source: \texttt{projection\_obstruction/certified\_adaptive\_quantum\_dynamics}; anchors: §3, §4, Claims PO033-C1--C6.
+
+\textbf{PO-034}: \emph{Higher-Cell Product Retractions, Simplicial Cochains, and Finite Retraction Dynamics} (v0.1.0). Higher-cell product retractions, oblique projectors, simplicial cochain dynamics, and finite-dilation Taylor estimates. Source: \texttt{projection\_obstruction/034\_higher\_cell\_cochain\_projection...}; anchors: §2, §3, Theorems 4.1--4.3.
+
+\textbf{PO-035}: \emph{Zero-Container Relational Spacetime, Emergent Lorentz Causality, and Witness Holonomy} (v0.1.0). Defect 4-current conservation (\(\partial_\mu J^\mu=0\)), discrete relational spacetime, and witness holonomy. Source: \texttt{projection\_obstruction/035\_zero\_container\_relational\_spacetime...}; anchors: §§2--7, Claims RC-01--RC-10.
+
+\textbf{Finite QM}: \emph{Finite Quantum Mechanics: Operational Jordan--Lie Foundations, Canonical Traces, and Central Purification} (v0.55.0). Operational Jordan--Lie foundations, character cancellation on the sign cube, positive Bell cone extensions, and central-sector purification obstructions (former Appendix E). Source: \texttt{papers/finite\_quantum\_mechanics}; anchors: §§13.5--13.8, Claim FQM-13.8.
+
+\emph{Archived Monograph Material}: \emph{Projection Obstruction for Factorized States} (pre-streamlining monograph). Banach graph charts, shear retractions, parameter-chart transitions, bounded-left-inverse failure lemmas, and conditional extension reductions (omitted from the streamlined edition, v6.9.18 onward). Source: Commits \texttt{90e6231546} / \texttt{d44f760555}; code: \texttt{code/retraction\_geometry.py}; anchors: Former §§3.4--3.14, Appendix D.
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
@@ -3729,7 +4095,7 @@ There is no causal-cone radius, Lieb--Robinson error, regular-stratum hypothesis
 
 \subsection{Appendix C: Extension Map}\label{appendix-c-extension-map}
 
-The research series coordinates specialized geometric, cohomological, and foundational analyses across distinct packages. Sibling packages, titles, anchors, and scopes are specified authoritatively in §1.2:
+The research series coordinates specialized geometric, cohomological, and foundational analyses across distinct packages. Sibling packages, titles, anchors, and scopes are listed in Appendix A.1:
 
 \begin{itemize}
 \tightlist
@@ -3752,7 +4118,7 @@ The research series coordinates specialized geometric, cohomological, and founda
 \item
   \textbf{Finite QM} (\emph{Finite Quantum Mechanics}, §§13.5--13.8): Operational Jordan--Lie foundations, character cancellation on the sign cube, positive Bell cone extensions, and central-sector purification obstructions.
 \item
-  \textbf{Archived Monograph Material} (Commits \texttt{90e6231546} / \texttt{d44f760555}; symbolics in \texttt{code/retraction\_geometry.py}): Banach graph charts, shear retractions, parameter-chart transitions, bounded-left-inverse failure lemmas, and conditional extension reductions (omitted from the 69-page edition).
+  \textbf{Archived Monograph Material} (Commits \texttt{90e6231546} / \texttt{d44f760555}; symbolics in \texttt{code/retraction\_geometry.py}): Banach graph charts, shear retractions, parameter-chart transitions, bounded-left-inverse failure lemmas, and conditional extension reductions (omitted from the streamlined edition, v6.9.18 onward).
 \end{itemize}
 
 These companion extensions close distinct gaps exposed by the correction audit. Earlier series labels are historical only. None silently upgrades another paper's imports, mechanization status, or authority.
@@ -3761,9 +4127,9 @@ These companion extensions close distinct gaps exposed by the correction audit. 
 
 \subsection{Data and Code Availability}\label{data-and-code-availability}
 
-The v6.9.16 revision connects existing results in §7.10 and operational quantum foundations without adding a primitive-to-quantum reconstruction. The external repository sources in {[}26{]} implement native history quotients, joint refinement and exact Bell extensions in the Rust category, WDP and quantum owners. The external Lean modules \texttt{GenesisContinuation.lean} and \texttt{GenesisJointOperations.lean} prove abstract future/operation laws and integer-weight CHSH bounds; they do not verify the Rust algorithms or the quantum realization. These external sources are pinned navigation references, not additional bundled or newly mechanized proofs of this manuscript. Finite QM {[}19, §13.8{]} states the separate scope of \texttt{CarrierTests.lean} and its Rust/Python carrier-test interfaces.
+Section 7.10 (added in v6.9.16) connects existing results and operational quantum foundations without adding a primitive-to-quantum reconstruction. The external repository sources in {[}26{]} implement native history quotients, joint refinement and exact Bell extensions in the Rust category, WDP and quantum owners. The external Lean modules \texttt{GenesisContinuation.lean} and \texttt{GenesisJointOperations.lean} prove abstract future/operation laws and integer-weight CHSH bounds; they do not verify the Rust algorithms or the quantum realization. These external sources are pinned navigation references, not additional bundled or newly mechanized proofs of this manuscript. Finite QM {[}19, §13.8{]} states the separate scope of \texttt{CarrierTests.lean} and its Rust/Python carrier-test interfaces.
 
-The companion software and formalization archive (\texttt{PO-000}, release \texttt{6.9.18}, Python code \texttt{6.9.6}) accompanies this manuscript and is covered by the deterministic checksum manifest \texttt{SHA256SUMS} at the package root. Authority status: none; the software, finite replay receipts, and mechanized modules are mathematical and numerical verification artifacts only and confer no operational authority.
+The companion software and formalization archive (\texttt{PO-000}, release \texttt{6.9.26}, Python code \texttt{6.9.7}) accompanies this manuscript and is covered by the deterministic checksum manifests \texttt{MANIFEST.sha256} and \texttt{SHA256SUMS} at the package root. The \href{docs/republication_evidence/README.md}{republication evidence index} maps §§6.4--6.6.1 and 7.8.1--7.8.3 to the computations, receipts and their scopes. Authority status: none. The software, finite replay receipts, and mechanized modules are mathematical and numerical verification artifacts.
 
 The package consists of the following components:
 
@@ -3772,12 +4138,16 @@ The package consists of the following components:
 \item
   \textbf{Manuscript and Claim Ledgers:} \texttt{projection\_obstruction.md}, together with the structured claim ledgers \texttt{projection\_obstruction\_claim\_ledger.md}, \texttt{projection\_obstruction\_claim\_ledger.yaml}, \texttt{docs/claim\_dependencies.json}, and \texttt{projection\_obstruction\_change\_log.md}.
 \item
-  \textbf{Lean 4 Formalization Suite (19 files in \texttt{lean4/}):}
+  \textbf{Lean 4 Formalization Suite (25 \texttt{.lean} files in \texttt{lean4/}):}
 
   \begin{itemize}
   \tightlist
   \item
-    \emph{Scoped Lake build modules (Lean 4.34.0 / Mathlib v4.34.0):} \texttt{lean4/Po000JordanLie.lean} and \texttt{lean4/Po000JordanLieImage.lean} (formalizing the complexified associative \(C^*\)-algebra construction and positive cone of the operational Jordan--Lie algebra), and \texttt{lean4/Po000JordanTrace.lean} (formalizing the canonical trace witness, idempotent polynomial projections, and positive definiteness of the central trace).
+    \emph{Signed cut-cycle sign products (Lean 4.35.0, \texttt{Std} only; v6.9.26):} \texttt{lean4/SignedCutCycle.lean} proves \texttt{SignedCutCycle.signProduct\_append}, \texttt{sameProductOfAgreeingCycles} and \texttt{agreementBelowShortestChangedCycle}. These state that integer-valued sign products agree on the concatenation of a supplied list of edge-index lists whenever they agree on each listed list. The graph, simple-cycle predicate, cycle decomposition, reduction \(s_e^{m_e}=s_e^{m_e\bmod 2}\) for \(s_e=\pm1\), and analytic coefficient of §6.6.1 are written proofs. Axiom reports (\texttt{propext} only) are recorded in \texttt{lean4/signed\_cut\_cycle\_census.json}.
+  \item
+    \emph{Supplemental real/normed bounds (Lean 4.35.0, pinned Mathlib):} \texttt{lean4/ProjectionBounds.lean}, \texttt{lean4/ProjectionCensus.lean}, and \texttt{lean4/projection\_lakefile.lean}, with the 20-theorem census described under ``Supplemental formalization'' below.
+  \item
+    \emph{Scoped Lake build modules (Lean 4.34.0 / Mathlib v4.34.0):} \texttt{lean4/Po000JordanLie.lean} and \texttt{lean4/Po000JordanLieImage.lean} (formalizing the complexified associative \(C^*\)-algebra construction and positive cone of the operational Jordan--Lie algebra), \texttt{lean4/Po000JordanTrace.lean} (formalizing the canonical trace witness, idempotent polynomial projections, and positive definiteness of the central trace), \texttt{lean4/Census.lean}, and \texttt{lean4/lakefile.lean}.
   \item
     \emph{Arithmetic jet constants:} \texttt{lean4/po000\_short\_time\_jets.lean} (checking support-factor and factorial-normalization arithmetic, including the constants \(24\), \(64\), and \(160\) in §§5.8 and 6.3).
   \item
@@ -3794,7 +4164,11 @@ The package consists of the following components:
     \emph{Short-Time Jets, Metric Optimality, Connected Cumulants, and Polynomial Onset (§§5.8, 5.11--5.17, 6.3, 7.5--7.7):} \texttt{code/short\_time\_jets.py}, \texttt{code/feasible\_tangent\_cone.py}, \texttt{code/derivation\_replays.py}, \texttt{code/polynomial\_onset.py}, \texttt{code/local\_persistent\_zero.py}, and their corresponding pytest suites in \texttt{code/tests/}.
   \item
     \emph{Physical Cycle Adapter, Higher-Degree Graph-State Minimax, and Finite Witnesses (§§7.8--7.9):} \texttt{code/physical\_obstruction.py}, \texttt{code/verify\_finite\_certificates.py}, \texttt{code/verify\_certificate.py}, \texttt{code/replay.py}, and test suites \texttt{code/tests/test\_physical\_obstruction.py}, \texttt{code/tests/test\_sharp\_onset.py}, and \texttt{code/tests/test\_po000\_e2e\_extension.py} (checking selected finite instances related to Theorems 4.3.A, 5.10.B and 7.12, along with the explicitly non-certifying numerical demonstrations described above; no twenty-witness unconstrained certificate is claimed).
+  \item
+    \emph{Signed cut-cycle purity (§6.6.1):} \texttt{code/signed\_cut\_purity.py} (exact integer phase histograms and Gaussian-integer purity contractions), \texttt{code/tests/test\_signed\_cut\_purity.py}, \texttt{docs/republication\_evidence/signed\_cut\_receipt.json}, and the \emph{Physical Review A} companion draft \texttt{docs/physical\_review\_a/manuscript.md} (\texttt{code/republication/bond\_sign\_swap.py} and the historical two-copy Aer square receipt).
   \end{itemize}
+\item
+  \textbf{Rust Numerical Pilots and Republication Drivers (\texttt{code/rust/} and \texttt{code/republication/}):} \texttt{code/rust/entropy\_taylor.rs} and \texttt{code/rust/graph\_state\_timing.rs} (built against Anomalon's \texttt{linear\_algebra} checked Hermitian eigensolver as documented in \texttt{code/rust/README.md}), together with the §§6.4--6.6 and 7.8.1--7.8.3 scripts under \texttt{code/republication/}, \texttt{code/republication/verify\_evidence.py}, and the prepared 117-circuit QPU runner \texttt{code/republication/qpu\_experiment.py} paired with \texttt{docs/republication\_evidence/qpu\_protocol.md} and \texttt{docs/republication\_evidence/qpu\_plan.json} (design pilot not executed on hardware).
 \end{itemize}
 
 To execute the verification suite from the package root:
@@ -3806,6 +4180,10 @@ To execute the verification suite from the package root:
 \ExtensionTok{python} \AttributeTok{{-}m}\NormalTok{ pytest }\AttributeTok{{-}q}\NormalTok{ code/tests/test\_short\_time\_jets.py code/tests/test\_polynomial\_onset.py}
 \ExtensionTok{python} \AttributeTok{{-}m}\NormalTok{ pytest }\AttributeTok{{-}q}\NormalTok{ code/tests/test\_physical\_obstruction.py code/tests/test\_sharp\_onset.py}
 \ExtensionTok{python} \AttributeTok{{-}m}\NormalTok{ pytest }\AttributeTok{{-}q}\NormalTok{ code/tests/test\_honeycomb\_tdvp\_duhamel\_integration.py code/tests/test\_po000\_e2e\_extension.py}
+\ExtensionTok{python} \AttributeTok{{-}m}\NormalTok{ pytest }\AttributeTok{{-}q}\NormalTok{ code/tests/test\_signed\_cut\_purity.py}
+\ExtensionTok{python} \AttributeTok{{-}I} \AttributeTok{{-}B}\NormalTok{ code/signed\_cut\_purity.py }\AttributeTok{{-}{-}check}
+\ExtensionTok{python} \AttributeTok{{-}I} \AttributeTok{{-}B}\NormalTok{ code/republication/verify\_evidence.py}
+\ExtensionTok{lean}\NormalTok{ lean4/SignedCutCycle.lean}
 \ExtensionTok{python}\NormalTok{ code/replay.py }\AttributeTok{{-}{-}output}\NormalTok{ build/verification/current\_run.json}
 \ExtensionTok{python}\NormalTok{ code/verify\_certificate.py build/verification/current\_run.json}
 \ExtensionTok{python}\NormalTok{ scripts/regen\_sha256sums.py }\AttributeTok{{-}{-}check}
@@ -3822,21 +4200,22 @@ Version provenance: concept DOI \texttt{10.5281/zenodo.18896776}; preceding vers
 
 No external funding. No conflicts of interest.
 
+\textbf{Use of AI tools.} OpenAI ChatGPT and Codex assisted with mathematical exploration, proof drafting and checking, Python programs and tests, numerical experiment design, manuscript revision and release verification. The reported numerical evidence is generated by the named programs; model responses are not experimental observations or proof certificates. This package does not claim that a fully integrated autonomous engine conducted the research. The human author retains responsibility for the submitted claims and their interpretation.
+
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \subsection{References}\label{references}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
-\tightlist
 \item
-  E. H. Lieb and D. W. Robinson, ``The Finite Group Velocity of Quantum Spin Systems,'' \emph{Commun. Math. Phys.} \textbf{28} (1972), 251--257.
+  E. H. Lieb and D. W. Robinson, ``The Finite Group Velocity of Quantum Spin Systems,'' \emph{Commun. Math. Phys.} \textbf{28} (1972), 251--257. \href{https://doi.org/10.1007/BF01645779}{DOI}.
 \item
-  S. Mac Lane, \emph{Categories for the Working Mathematician}, Springer, 1971.
+  S. Mac Lane, \emph{Categories for the Working Mathematician}, 1st ed., Springer, 1971. \href{https://doi.org/10.1007/978-1-4612-9839-7}{DOI}.
 \item
-  B. Nachtergaele and R. Sims, ``Lieb--Robinson Bounds and the Exponential Clustering Theorem,'' \emph{Commun. Math. Phys.} \textbf{265} (2006), 119--130.
+  B. Nachtergaele and R. Sims, ``Lieb--Robinson Bounds and the Exponential Clustering Theorem,'' \emph{Commun. Math. Phys.} \textbf{265} (2006), 119--130. \href{https://doi.org/10.1007/s00220-006-1556-1}{DOI}.
 \item
-  S. Bravyi, M. B. Hastings, and F. Verstraete, ``Lieb--Robinson Bounds and the Generation of Correlations and Topological Quantum Order,'' \emph{Phys. Rev.~Lett.} \textbf{97} (2006), 050401.
+  S. Bravyi, M. B. Hastings, and F. Verstraete, ``Lieb--Robinson Bounds and the Generation of Correlations and Topological Quantum Order,'' \emph{Phys. Rev.~Lett.} \textbf{97} (2006), 050401. \href{https://doi.org/10.1103/PhysRevLett.97.050401}{DOI}.
 \item
   J. H. Carroll, ``M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The \(\ell^1\) Maximal-Symmetry Endpoint,'' Zenodo, 2026. \url{https://zenodo.org/records/20564214}
 \item
@@ -3846,11 +4225,11 @@ No external funding. No conflicts of interest.
 \item
   J. H. Carroll, ``General Theory of Finite Obstruction Calculus,'' companion note, 2026 (contextual background only; the covering-edge passivity inequality used here is proved in Proposition 7.4.3).
 \item
-  B. Nachtergaele, Y. Ogata, and R. Sims, ``Propagation of Correlations in Quantum Lattice Systems,'' \emph{J. Stat. Phys.} \textbf{124} (2006), 1--13.
+  B. Nachtergaele, Y. Ogata, and R. Sims, ``Propagation of Correlations in Quantum Lattice Systems,'' \emph{J. Stat. Phys.} \textbf{124} (2006), 1--13. \href{https://doi.org/10.1007/s10955-006-9143-6}{DOI}.
 \item
-  R. Martinazzo and I. Burghardt, ``A local-in-time, minimum-error approach to non-Markovian quantum dynamics,'' \emph{Phys. Rev.~Lett.} \textbf{124} (2020), 150601. \href{https://doi.org/10.1103/PhysRevLett.124.150601}{doi:10.1103/PhysRevLett.124.150601}.
+  R. Martinazzo and I. Burghardt, ``Local-in-Time Error in Variational Quantum Dynamics,'' \emph{Phys. Rev.~Lett.} \textbf{124} (2020), 150601. \href{https://doi.org/10.1103/PhysRevLett.124.150601}{doi:10.1103/PhysRevLett.124.150601}.
 \item
-  C. Zoufal, D. Sutter, and S. Woerner, ``Error bounds for variational quantum time evolution,'' \emph{Phys. Rev.~Applied} \textbf{19} (2023), 034057. \href{https://doi.org/10.1103/PhysRevApplied.19.034057}{doi:10.1103/PhysRevApplied.19.034057}.
+  C. Zoufal, D. Sutter, and S. Woerner, ``Error bounds for variational quantum time evolution,'' \emph{Phys. Rev.~Applied} \textbf{20} (2023), 044059. \href{https://doi.org/10.1103/PhysRevApplied.20.044059}{doi:10.1103/PhysRevApplied.20.044059}.
 \item
   J. H. Carroll, ``Witnessed Difference Programme,'' companion note, 2026 (historical series context only).
 \item
@@ -3872,15 +4251,25 @@ No external funding. No conflicts of interest.
 \item
   S. L. Brunton, B. W. Brunton, J. L. Proctor, and J. N. Kutz, ``Koopman Invariant Subspaces and Finite Linear Representations of Nonlinear Dynamical Systems for Control,'' \emph{PLOS ONE} \textbf{11}(2) (2016), e0150171. \href{https://doi.org/10.1371/journal.pone.0150171}{doi:10.1371/journal.pone.0150171}.
 \item
-  T. Carleman, ``Application de la théorie des équations intégrales linéaires aux systèmes d'équations différentielles non linéaires,'' \emph{Acta Math.} \textbf{59} (1932), 63--87.
+  T. Carleman, ``Application de la théorie des équations intégrales linéaires aux systèmes d'équations différentielles non linéaires,'' \emph{Acta Math.} \textbf{59} (1932), 63--87. \href{https://doi.org/10.1007/BF02546499}{DOI}.
 \item
   A. Sedoglavic, ``A probabilistic algorithm to test local algebraic observability in polynomial time,'' \emph{J. Symb. Comput.} \textbf{33} (2002), 735--755. \href{https://doi.org/10.1006/jsco.2002.0532}{doi:10.1006/jsco.2002.0532}.
 \item
   A. F. Villaverde, A. Barreiro, and A. Papachristodoulou, ``Structural Identifiability of Dynamic Systems Biology Models,'' \emph{PLOS Comput. Biol.} \textbf{12}(10) (2016), e1005153. \href{https://doi.org/10.1371/journal.pcbi.1005153}{doi:10.1371/journal.pcbi.1005153}.
 \item
-  M. C. Tran, C.-F. Chen, A. Ehrenberg, A. Y. Guo, A. Deshpande, Y. Hong, Z.-X. Gong, A. V. Gorshkov, and A. Lucas, ``Hierarchy of Linear Light Cones with Long-Range Interactions,'' \emph{Phys. Rev.~X} \textbf{11} (2021), 011016. \href{https://doi.org/10.1103/PhysRevX.11.011016}{doi:10.1103/PhysRevX.11.011016}.
+  M. C. Tran, C.-F. Chen, A. Ehrenberg, A. Y. Guo, A. Deshpande, Y. Hong, Z.-X. Gong, A. V. Gorshkov, and A. Lucas, ``Hierarchy of Linear Light Cones with Long-Range Interactions,'' \emph{Phys. Rev.~X} \textbf{10} (2020), 031009. \href{https://doi.org/10.1103/PhysRevX.10.031009}{Article} and \href{https://doi.org/10.1103/PhysRevX.13.029901}{erratum}.
 \item
   \emph{Native joint operations and a Genesis-to-Bell experiment}, private working repository, revision \texttt{4bdf074a1b18cdeb710d991336e35f8f62979542}, 2026. External source descriptions; their proof and execution scopes are stated separately.
+\item
+  L. Hartmann, J. Calsamiglia, W. Dür, and H. J. Briegel, ``Weighted graph states and applications to spin chains, lattices and gases,'' \emph{J. Phys. B} \textbf{40} (2007), S1--S44. \href{https://doi.org/10.1088/0953-4075/40/9/S01}{doi:10.1088/0953-4075/40/9/S01}.
+\item
+  L. De Simone, L. Capra, and R. Franzosi, ``Entanglement Dynamics in Katz-Weighted Graph States,'' preprint, 2026. \href{https://arxiv.org/abs/2609.20390}{arXiv:2609.20390}.
+\item
+  F. Harary, ``On the notion of balance of a signed graph,'' \emph{Michigan Math. J.} \textbf{2} (1953), 143--146. \href{https://doi.org/10.1307/mmj/1028989917}{doi:10.1307/mmj/1028989917}.
+\item
+  D. Bluvstein et al., ``A quantum processor based on coherent transport of entangled atom arrays,'' \emph{Nature} \textbf{604} (2022), 451--456. \href{https://doi.org/10.1038/s41586-022-04592-6}{doi:10.1038/s41586-022-04592-6}.
+\item
+  H. Duminil-Copin, ``Random currents expansion of the Ising model,'' review, 2016; revised 2017. \href{https://arxiv.org/abs/1607.06933}{arXiv:1607.06933}.
 \end{enumerate}
 
 \subsection{Supplemental formalization: uncertainty and correction (23 October 2026)}\label{supplemental-formalization-uncertainty-and-correction-23-october-2026}

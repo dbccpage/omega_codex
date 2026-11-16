@@ -102,5 +102,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/code/claim_coverage.scoring.yaml": "0baf2e15e9535891f626af5ea8be830e1abe951be1e12f02b4a59921231135c1"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "code/claim_coverage.py",
+    "source_sha256": "7f198edea1b877c6f4ad0628594494bcdf34ee48e67145d954b9915a8a8fce77",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

@@ -1,5 +1,6 @@
 # PR 186 adversarial audit of the synthesized PO-000 proof packet
 
+**Scope:** Historical audit of a separate v6.3 proof packet.
 **Audit date:** 2026-09-01
 **Candidate commit:** `c6ce47da3a656728f8008165445f594767c2ae87`
 **Canonical manuscript:** `projection_obstruction.md`, v6.3

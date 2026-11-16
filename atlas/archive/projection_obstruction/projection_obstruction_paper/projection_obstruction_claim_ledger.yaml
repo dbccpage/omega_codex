@@ -1,7 +1,7 @@
 paper_identity:
   paper_id: "PO-000"
   title: "Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional ℓ¹ Diagnostics, and Exact Short-Time Defect Bounds"
-  canonical_version: "v6.9.20"
+  canonical_version: "v6.9.26"
   paper_file: "projection_obstruction.md"
   authority_effect: "None"
   lean_sources_directory: "lean4/"
@@ -536,7 +536,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.4"
     description: "The E-component of a vertical retraction ignores normal increments. Example 3.4 shows the noncancellation term can be nonzero. Proposition 3.C is the case P_E A vanishes on F."
     hypotheses:
@@ -574,7 +574,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.5"
     description: "A constant shear moves the chart coordinate. Example 3.5 makes Db nonconstant on data whose vertical retraction has constant Db. L=0 recovers Lemma 3.4."
     hypotheses:
@@ -614,7 +614,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.6"
     description: "A C2 base-dependent shear moves the chart coordinate. Example 3.6 uses Lambda(s)=s^2 and obtains b(s)=-s+2s^4, with Db(0)=-1 and Db(1)=7. Constant Lambda recovers Lemma 3.5. No Python witness is claimed."
     hypotheses:
@@ -655,7 +655,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.7"
     description: "A C2 fiber displacement fixing the zero section has the same chart field as its fiber 1-jet shear. Example 3.7 uses psi(s,v)=s^2 v+v^2 and obtains b(s)=-s+2s^4, with Db(0)=-1 and Db(1)=7, while g(0,1)=1 differs from the linear shear. A linear displacement recovers Lemma 3.6. No Python witness is claimed."
     hypotheses:
@@ -697,7 +697,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.8"
     description: "A single C2 parameter retraction computes the chart field without a fixed splitting. The moving term is (DR(u)h)(A sigma(u)). A vertical graph retraction has constant R=P_E and returns Lemma 3.4. Example 3.8 uses sigma(s)=(s^3-s,s^2) on (-1,1) and rho(x,y)=x/(y-1). Every line is parallel to some tangent, and b(s)=-s/(s+1), with Db(0)=-1 and Db(1/2)=-4/9. No Python witness is claimed."
     hypotheses:
@@ -741,7 +741,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.9"
     description: "Two C2 parameter charts of one retraction are related by b_1(tau(u))=D tau(u) b_0(u). The new term is (D^2 tau(u) h)(b_0(u)). One chart from a nonempty open subset of R has noncompact image, so it is not the unit circle. Example 3.9 uses the radial retraction and the two stereographic charts of the unit circle, with A(x,y)=(-x,0). Both chart fields are u(1-u^2)/(1+u^2), with Db(0)=1 and Db(1)=-1. The transition is tau(u)=1/u. At u=2 both sides of the differentiated transition equal 1/100. No Python witness is claimed."
     hypotheses:
@@ -783,7 +783,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.10"
     description: "One bounded left inverse at one point produces a C2 parameter retraction on a neighborhood, by the contraction-mapping inverse of Phi(u,k)=sigma(u)+k. The center derivative equals the chosen left inverse. The retraction is vertical for the fixed complement ker R_0, so Lemma 3.4 applies in the linear chart of im D sigma(u_0). Example 3.10 uses the open right unit semicircle, R_0(h,k)=k/2, and A(x,y)=(0,-y). The solved field is b(u)=-u(1+u^2)/(1-u^2), with Db(0)=-1 and Db(1/2)=-31/9. The graph coordinate y has b_E(y)=-y. At u=1/2 both sides of the Lemma 3.9 transition equal -24/25. No Python witness is claimed."
     hypotheses:
@@ -828,7 +828,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.11"
     description: "Differentiating rho(sigma(u))=u produces a bounded left inverse. Example 3.11 takes sigma(u)=(u^3,0). Then sigma'(0)=0, so no left inverse exists. The difference quotient of the real cube root is |h|^{-2/3}, equal to 4 at h=plus or minus 1/8. The image retraction Pi(x,y)=(x,0) is C-infinity. With A(x,y)=(-x,0), the Lemma 3.4 field is b(e)=-e and Db=-1. The continuous cube root satisfies the parameter identity and is not differentiable at 0. The example is not an immersion. No Python witness is claimed."
     hypotheses:
@@ -868,7 +868,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.12"
     description: "A C1 retraction straightens by alpha=beta+P o r, with D alpha(0)=I, using the contraction argument of Lemma 3.10. Closed range gives a lower bound. The local image then fills the complemented tangent, and the bounded inverse theorem supplies the left inverse. Example 3.12 takes the open right semicircle. There P(h,k)=(0,k), alpha(a,b)=(a+1-sqrt(1-b^2), b), f(u)=(0, 2u/(1+u^2)), the remainder ratio 2u^2/(1+u^2) equals 1/13 at u=1/5, and R_0(h,k)=k/2. The tangent is complemented. No Python witness is claimed."
     hypotheses:
@@ -911,7 +911,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.13"
     description: "The straightening of Lemma 3.12 does not use the closed-range lower bound. It produces a C1 chart f onto an open set of im D Pi(m), with Df(u_0)=D sigma(u_0). A linear modulus ||h|| <= K ||f(u_0+h)|| gives ||D sigma(u_0) h|| >= (1/(2K)) ||h||, so the range is closed and Lemma 3.12 supplies the left inverse. Example 3.13 takes the open right semicircle. There g(u)=2u/(1+u^2), g'(1/5)=300/169, K=169/300, the remainder ratio is at most 1/13, and the resulting lower bound is 287/169 against the true constant 2=338/169. At u=1/5 the ratio |u|/|g(u)| equals 13/25. The tangent is closed. No Python witness is claimed."
     hypotheses:
@@ -956,7 +956,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; code/retraction_geometry.py"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; code/retraction_geometry.py"
       heading: "Lemma 3.14"
     description: "The modulus ||h|| <= K ||f(u_0+h)|| is equivalent to a lower bound on Df(u_0), by the triangle inequality and the last step of Lemma 3.13. Example 3.14 takes F(x)_n = x_n/n + x_n^3 on c_0 and sigma(x)=(F(x), 0) in c_0 plus R, with Pi(x,t)=(x,0). The straightening is the identity. ||L_0 e_n||=1/n. The truncations of y_n=1/n satisfy ||y-y^{(N)}||_infinity=1/(N+1), and the constant sequence 1 is not in c_0. For h=e_n/n the ratio is n^2/(n+1). At n=5 the ratio is 25/6, with ||h||=1/5 and ||f(h)||=6/125. The two-point bound is ||F(a)-F(b)|| >= ||a-b||^3/4. No Python witness is claimed."
     hypotheses:
@@ -2435,7 +2435,7 @@ claims:
       blocker_if_invalid: false
     authority_effect: "None"
     paper_pointer:
-      section: "Omitted from 69-page edition; archived revision 90e6231546; mentioned in §5.16"
+      section: "Omitted from the streamlined edition (v6.9.18 onward); archived revision 90e6231546; mentioned in §5.16"
       heading: "Proposition 4.7"
     description: "Finite-dimensional real normed spaces; linear observation map Q; subspaces R, B. Omitted from 69-page edition; rank-nullity measurement count cited in §5.16."
     hypotheses: []
@@ -3045,6 +3045,182 @@ claims:
     open_obligations: []
     limitations:
       - "Exact finite attainment fixture; no general Lean theorem."
+  - claim_id: V6924-SCALED-CLIFFORD-LGGR
+    slug: clifford_observation_order_and_scheduling
+    record_kind: mathematical_claim
+    claim_kind: written_theorem_group
+    title: Noisy Clifford observation order and product minimax
+    statement: Three-site marginals are maximally mixed on the specified bipartite family and a four-site observable distinguishes it. A matching schedule gives an exact product minimax from its common star mean.
+    claim_status: PROVED_UNDER_STATED_HYPOTHESES
+    proof_status: PROSE_PROOF
+    mechanization_status: NO_NEW_GENERAL_LEAN_PROOF
+    applicability: UNDER_STATED_HYPOTHESES
+    release_criticality:
+      level: SUPPLEMENT
+      blocker_if_invalid: true
+    authority_effect: None
+    paper_pointer:
+      section: §7.8.3
+      heading: 7.8.3 Noisy Clifford scaling and the order of observation
+    hypotheses:
+    - Clifford preparation on the connected bipartite degree-four family with more than twelve vertices on each side.
+    - Stated depolarizing channels and independent symmetric readout. The scalar minimax uses equal attenuated star means.
+    depends_on: []
+    evidence:
+    - kind: prose_proof
+      relation: proves
+      scope: conditional_claim
+      pointer: §7.8.3
+    - kind: python
+      relation: tests
+      scope: finite_examples
+      python_file_type: code
+      file_location: code/republication/verify_large_clifford.py
+    open_obligations: []
+    limitations:
+    - Finite-shot intervals concern the declared stochastic model and observed supports. The exact reduction preserves these outcome probabilities.
+  - claim_id: V6925-COSINE-TAYLOR-WINDOW
+    slug: cosine_entropy_remainder_window
+    record_kind: mathematical_claim
+    claim_kind: written_theorem_group
+    title: Continuous one-percent linear-entropy window at quartic cancellation
+    statement: The quadratic approximation has relative error at most one percent through scaled time 2658/4096; the error exceeds one percent at 2659/4096.
+    claim_status: PROVED_UNDER_STATED_HYPOTHESES
+    proof_status: PROSE_PROOF
+    mechanization_status: NO_NEW_GENERAL_LEAN_PROOF
+    applicability: UNDER_STATED_HYPOTHESES
+    release_criticality:
+      level: SUPPORTING
+      blocker_if_invalid: true
+    authority_effect: None
+    paper_pointer:
+      section: §6.4
+      heading: 6.4 A certified linear-entropy window at quartic cancellation
+    hypotheses:
+    - H/J = ZZ + (XI+IX)/sqrt(2), with J positive and tau = Jt/hbar.
+    - Initial state is the tensor square of cos(pi/12)|0> + sin(pi/12)|1>, not the X-positive state.
+    - Ideal unitary dynamics and linear entropy 1-Tr(rho_A squared).
+    depends_on: []
+    evidence:
+    - kind: prose_proof
+      relation: proves
+      scope: conditional_claim
+      pointer: §6.4
+    - kind: python
+      relation: tests
+      scope: exact_rational_remainder_certificate
+      python_file_type: code
+      file_location: code/republication/entropy_taylor_extensions.py
+    open_obligations: []
+    limitations:
+    - This certificate concerns the specified ideal model; it is not hardware evidence or a general Lean theorem.
+  - claim_id: V6925-CUT-ENTROPY
+    slug: quartic_cut_entropy_four_cycles
+    record_kind: mathematical_claim
+    claim_kind: written_theorem_group
+    title: Four-cycles in the short-time entropy of an Ising cut
+    statement: Cut entropy is a cosine moment of independent sign differences. Each four-cycle changes the quartic term by minus sixteen at fixed cut degrees.
+    claim_status: PROVED_UNDER_STATED_HYPOTHESES
+    proof_status: PROSE_PROOF
+    mechanization_status: NO_NEW_GENERAL_LEAN_PROOF
+    applicability: UNDER_STATED_HYPOTHESES
+    release_criticality:
+      level: SUPPLEMENT
+      blocker_if_invalid: true
+    authority_effect: None
+    paper_pointer:
+      section: §6.6
+      heading: 6.6 Four-cycles in the short-time entropy of an Ising cut
+    hypotheses:
+    - Finite simple graph with uniform commuting ZZ couplings and an initial product of X-positive states.
+    depends_on: []
+    evidence:
+    - kind: prose_proof
+      relation: proves
+      scope: conditional_claim
+      pointer: §6.6
+    - kind: python
+      relation: tests
+      scope: finite_examples
+      python_file_type: code
+      file_location: code/republication/entropy_taylor_extensions.py
+    open_obligations: []
+    limitations:
+    - Exact finite-time separation bound covers the two stated 12-spin graphs.
+  - claim_id: V6926-SIGNED-CYCLE-ONSET
+    slug: shortest_changed_cut_cycle
+    record_kind: mathematical_claim
+    claim_kind: written_theorem_group
+    title: Onset of bond-sign dependence in cut purity
+    statement: The purity Taylor coefficients of two sign assignments with equal magnitudes agree below the length of the shortest simple cut-graph cycle whose sign product changes. At that degree the difference is (-1)^(l/2) 2^l times the weighted sum of changed-cycle sign differences, which can cancel. Agreement of all cycle sign products gives identical purity at all times.
+    claim_status: PROVED_UNDER_STATED_HYPOTHESES
+    proof_status: PROSE_PROOF_AND_SCOPED_LEAN
+    mechanization_status: SCOPED_LEAN_PROOF
+    applicability: UNDER_STATED_HYPOTHESES
+    release_criticality:
+      level: CORE
+      blocker_if_invalid: true
+    authority_effect: None
+    paper_pointer:
+      section: §6.6.1
+      heading: 6.6.1 Shortest cycle that changes sign
+    hypotheses:
+    - Fixed positive edge magnitudes and two sign assignments on the same finite simple cut graph.
+    - Commuting ZZ interactions and initial product of X-positive spins.
+    depends_on:
+    - claim_id: V6925-CUT-ENTROPY
+      relation: uses_moment_formula
+    evidence:
+    - kind: prose_proof
+      relation: proves
+      scope: conditional_claim
+      pointer: §6.6.1
+    - kind: lean_proof
+      relation: mechanizes_component
+      scope: integer sign products over a supplied list of edge-index lists; graph, cycle predicate, +-1 signs and analytic coefficient not formalized
+      file_location: lean4/SignedCutCycle.lean
+      declaration: SignedCutCycle.agreementBelowShortestChangedCycle
+    - kind: python
+      relation: tests
+      scope: finite_examples
+      python_file_type: code
+      file_location: code/tests/test_signed_cut_purity.py
+    open_obligations: []
+    limitations:
+    - Leading cycle terms can cancel. The general graph decomposition, moment expansion and analytic coefficient are proved in prose.
+  - claim_id: V6926-EXACT-RING-CONTROLS
+    slug: square_hexagon_signed_purity
+    record_kind: mathematical_claim
+    claim_kind: written_theorem_group
+    title: Exact signed purity gaps on alternating rings
+    statement: For a single even ring of unit magnitudes the signed purity gap is the signed power of sine in §6.6.1. At pi over eight the square and hexagon gaps are respectively 1/8 and -1/32.
+    claim_status: PROVED_UNDER_STATED_HYPOTHESES
+    proof_status: PROSE_PROOF
+    mechanization_status: NO_NEW_GENERAL_LEAN_PROOF
+    applicability: UNDER_STATED_HYPOTHESES
+    release_criticality:
+      level: SUPPORTING
+      blocker_if_invalid: true
+    authority_effect: None
+    paper_pointer:
+      section: §6.6.1
+      heading: 6.6.1 Shortest cycle that changes sign
+    hypotheses:
+    - Isolated even ring with alternating cut, all positive bonds or exactly one negative bond, and unit magnitudes.
+    depends_on: []
+    evidence:
+    - kind: prose_proof
+      relation: proves
+      scope: conditional_claim
+      pointer: §6.6.1
+    - kind: python
+      relation: tests
+      scope: finite_examples
+      python_file_type: code
+      file_location: code/signed_cut_purity.py
+    open_obligations: []
+    limitations:
+    - The finite receipt covers a four-spin square and a six-spin hexagon. Historical Aer estimates apply to the square under the stated noise model.
   - claim_id: NUM1
     slug: residual_uncertainty_and_correction_window
     record_kind: mathematical_claim
