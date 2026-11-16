@@ -51,13 +51,13 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3060);
-    assert_eq!(summary["perfected_count"], 525);
+    assert_eq!(summary["total_nodes"], 3140);
+    assert_eq!(summary["perfected_count"], 557);
     assert_eq!(summary["conditionally_perfected_count"], 8);
-    assert_eq!(summary["non_perfected_count"], 2527);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 566, "OWED": 2484, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 11443);
-    assert_eq!(summary["lean_formalized_total_modules"], 438);
+    assert_eq!(summary["non_perfected_count"], 2575);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 623, "OWED": 2507, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 12588);
+    assert_eq!(summary["lean_formalized_total_modules"], 495);
     assert_eq!(summary["unique_rust_checks"], 371);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 211);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 66);
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 525);
+    assert_eq!(perfected.len(), 557);
     assert_eq!(cond_perfected.len(), 8);
-    assert_eq!(non_perfected.len(), 2527);
+    assert_eq!(non_perfected.len(), 2575);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -113,13 +113,18 @@ fn non_perfected_derived_baseline() {
     // DER-9130 and DER-9131 use finite Rust reproductions.
     // DER-9704, DER-9706, DER-9719 and DER-9720 have Lean receipts and no Rust check.
     // DER-9702's gated suite needs --include-ignored, which the receipt recorder does not pass.
+    // DER-9327 through DER-9356, except the five with Rust checks, are H3 Lean modules with receipts and no Rust check.
     assert_eq!(
         derived_non_perfected,
         ["DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
             "DER-340", "DER-363", "DER-800", "DER-801", "DER-802", "DER-803", "DER-804", "DER-805",
             "DER-806", "DER-807", "DER-808", "DER-809", "DER-810", "DER-811", "DER-812",
             "DER-9130", "DER-9131", "DER-9141", "DER-9142", "DER-9143", "DER-9702", "DER-9704",
-            "DER-9706", "DER-9719", "DER-9720"]
+            "DER-9706", "DER-9719", "DER-9720",
+            "DER-9327", "DER-9328", "DER-9329", "DER-9330", "DER-9331", "DER-9332", "DER-9333", "DER-9334",
+            "DER-9335", "DER-9336", "DER-9337", "DER-9338", "DER-9339", "DER-9340", "DER-9341", "DER-9342",
+            "DER-9343", "DER-9344", "DER-9345", "DER-9347", "DER-9348", "DER-9350", "DER-9351", "DER-9352",
+            "DER-9356"]
     );
 }
 
