@@ -5609,6 +5609,26 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "SnfRetirement.BqnfSlice",
+      "source": "lean4/SnfRetirement/BqnfSlice.lean",
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "SnfRetirement.ExternalBqnf",
+      "source": "lean4/SnfRetirement/ExternalBqnf.lean",
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+      "theorems_checked": 1,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -114144,6 +114164,224 @@
           "dag/derivations/10_snf_retirement/source_file_receipts.md"
         ]
       }
+    },
+    {
+      "id": "DER-10000",
+      "code": "SNF-M9-RESIDUAL-ZERO",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Zero repair residual of an exact coboundary",
+      "statement": "On an oriented edge, the repair residual of a coboundary against its own potential is zero. The residual of a cochain against a potential is the cochain value minus (the potential at the target minus the potential at the source), and that residual is zero when the cochain is the coboundary of the same potential. This is residual_zero_of_exact in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. exact_repair_vanishes in the external source is this same residual cancellation and is not given a second node. Repair composition, repair identity, and d1 preservation stay on OWE-4546. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "residual_zero_of_exact"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10001",
+      "code": "SNF-M9-CIRCULATION-COBOUNDARY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Circulation of a 3-cycle coboundary is zero",
+      "statement": "On the oriented 3-cycle with vertices a, b, and c, the circulation of any integer coboundary is zero: (the potential at b minus the potential at a) plus (the potential at c minus the potential at b) plus (the potential at a minus the potential at c) is zero. This is circulation_of_coboundary in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. circulation_coboundary_zero in the external source is this same 3-cycle cancellation. Circulation invariance under repairs and the nonzero-circulation repair obstruction stay on OWE-3387. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "circulation_of_coboundary"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10002",
+      "code": "SNF-M9-NONZERO-CIRCULATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Nonzero circulation admits no potential",
+      "statement": "If the circulation of an integer edge cochain on that 3-cycle is nonzero, no vertex potential makes the repair residual zero on every edge. This is nonzero_circulation_rules_out_potential in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The repair-invariance form of the obstruction stays on OWE-3387 and is not restated. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "nonzero_circulation_rules_out_potential"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10003",
+      "code": "SNF-M9-DECLARED-FACE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Declared-face boundary composition is zero",
+      "statement": "Where a face is three oriented edges whose endpoints match head to tail, d1 composed with d0 is zero. This is d1_d0_of_declared_face in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The triangle form d1_d0_cancellation and the repair composition, identity, and d1 preservation laws stay on OWE-4546. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "d1_d0_of_declared_face"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10004",
+      "code": "SNF-M9-GROUP-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Grouped integer sum agrees after append",
+      "statement": "Appending rows adds their grouped integer sums, and appending one row whose label is the queried group adds that amount to the group sum. These are groupSum_append and insert_agrees_with_recomputed_group_sum in lean4/SnfRetirement/BqnfSlice.lean. The two statements do not use d1 or d0. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The (SUM, COUNT) fibre separation and the empty-delete refusal stay on OWE-3388. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "groupSum_append",
+          "insert_agrees_with_recomputed_group_sum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10005",
+      "code": "SNF-M9-FACE-NOT-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Declared-face nilpotence does not determine the group sum",
+      "statement": "The same declared face and potential give d1 composed with d0 equal to zero, while the grouped sums of the one-row lists (North, 0) and (North, 1) differ. Face nilpotence does not determine the grouped sum. This is d1_d0_does_not_determine_group_sum in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/BqnfSlice.lean",
+        "lean_module": "SnfRetirement.BqnfSlice",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json",
+        "lean_theorems": [
+          "d1_d0_does_not_determine_group_sum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10006",
+      "code": "SNF-M9-ZERO-DEFECT-ROUTE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "No-defect return route is Preserve",
+      "statement": "With the defect flag off, the return route is Preserve: route_transition false 0 false = Preserve. This is zero_defect_preserves in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect with zero circulation that the zero potential does not cancel stays on OWE-4547. The extension route and the retained remainder stay on OWE-4548. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/SnfRetirement/ExternalBqnf.lean",
+        "lean_module": "SnfRetirement.ExternalBqnf",
+        "receipt_json": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json",
+        "lean_theorems": [
+          "zero_defect_preserves"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -157544,6 +157782,48 @@
       "to": "OWE-7608",
       "kind": "requires_admission",
       "note": "OWE-7608 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10000",
+      "kind": "requires_admission",
+      "note": "DER-10000 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10001",
+      "kind": "requires_admission",
+      "note": "DER-10001 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10002",
+      "kind": "requires_admission",
+      "note": "DER-10002 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10003",
+      "kind": "requires_admission",
+      "note": "DER-10003 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10004",
+      "kind": "requires_admission",
+      "note": "DER-10004 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10005",
+      "kind": "requires_admission",
+      "note": "DER-10005 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10006",
+      "kind": "requires_admission",
+      "note": "DER-10006 takes the Lean-core host admission from OWE-01. This admission edge does not place the node on rungs R1 through R7."
     }
   ],
   "admissions_catalog": {

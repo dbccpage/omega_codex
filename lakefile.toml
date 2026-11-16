@@ -800,3 +800,9 @@ roots = [
   "CheapPhases.EighthTurnBoundary",
   "CheapPhases.QutritWigner"
 ]
+
+# SNF retirement m9: boundary-quotient slice. Core only, no Mathlib.
+[[lean_lib]]
+name = "SnfRetirement"
+srcDir = "lean4"
+roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf"]

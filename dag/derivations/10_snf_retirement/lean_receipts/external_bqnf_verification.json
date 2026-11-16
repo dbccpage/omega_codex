@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "source": "lean4/SnfRetirement/ExternalBqnf.lean",
+  "source_sha256": "d3fc4f279649e9bb5fa5fc2f4bcaa3653dd67423433dab3e389427132b28b36c",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "zero_defect_preserves": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

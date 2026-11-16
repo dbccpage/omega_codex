@@ -5182,6 +5182,20 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/cw_migration/research_dossiers_verification.json"
+    },
+    {
+      "module": "SnfRetirement.BqnfSlice",
+      "namespace": "SnfRetirement.BqnfSlice.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json"
+    },
+    {
+      "module": "SnfRetirement.ExternalBqnf",
+      "namespace": "SnfRetirement.ExternalBqnf.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json"
     }
   ]
 }

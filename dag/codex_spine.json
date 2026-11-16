@@ -3267,6 +3267,13 @@
     "OWE-7605": "B-INTAKE",
     "OWE-7606": "B-INTAKE",
     "OWE-7607": "B-INTAKE",
-    "OWE-7608": "B-INTAKE"
+    "OWE-7608": "B-INTAKE",
+    "DER-10000": "B-GEO",
+    "DER-10001": "B-GEO",
+    "DER-10002": "B-GEO",
+    "DER-10003": "B-GEO",
+    "DER-10004": "B-GEO",
+    "DER-10005": "B-GEO",
+    "DER-10006": "B-GEO"
   }
 }
