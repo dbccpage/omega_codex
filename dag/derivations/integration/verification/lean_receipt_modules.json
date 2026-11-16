@@ -4250,6 +4250,21 @@
         "WitnessedDifference.ShadowPhaseBlindDescent"
       ],
       "receipt": "dag/derivations/06_wdp/return_pairing_bridge/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ConditionalCoordinateLift",
+      "namespace": "WitnessedDifference.ConditionalCoordinateLift.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost",
+        "WitnessedDifference.GaussianWeightWidth",
+        "WitnessedDifference.SignedCycleWeightBlocks",
+        "WitnessedDifference.ReturnPairingBridge"
+      ],
+      "receipt": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json"
     }
   ]
 }

@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Conditional finite lift of attained repair weights
+
+[DER-9154](atlas_claim_ledger.md#der-9154) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
+
 ## Ordered return, shared staging and exact norm descent
 
 [DER-9153](atlas_claim_ledger.md#der-9153) · [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).

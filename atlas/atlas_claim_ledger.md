@@ -10187,3 +10187,13 @@ For two supplied weighted integer cycle charts sharing the root and one other ve
 On a supplied weighted cycle family, scaled charges determine exactly the nonzero-charge stages, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md) · [Lean](../lean4/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](../dag/derivations/06_wdp/return_pairing_bridge/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).
+
+<a id="der-9154"></a>
+
+## DER-9154 · Conditional finite lift of attained repair weights
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For a supplied scalar field, normalized roots, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the coordinate lift agrees sector by sector with the rational refinement when the roots exist in the supplied carrier. A closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/conditional_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs).
