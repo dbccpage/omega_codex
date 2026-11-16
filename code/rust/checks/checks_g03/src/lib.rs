@@ -13,3 +13,9 @@ pub mod cf_negative_mass;
 pub mod ftc_defect;
 pub mod owe12;
 pub mod migrate_rust_checks;
+
+/// Lower-case hex SHA-256 of raw bytes. Integration tests use this so they do not
+/// take a direct dependency on the hash crate.
+pub fn sha256_hex(bytes: &[u8]) -> String {
+    codex_check_common::sha256_hex(bytes)
+}

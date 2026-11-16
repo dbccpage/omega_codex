@@ -40013,3 +40013,113 @@ Verification logs, release JSON, wheel logs, supplied-packet scripts, and dossie
 The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-7000"></a>
+
+## OWE-7000 · Open 1NF obligation on set semantics and domain admissibility
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.1nf declares obligation 1nf.set_semantics_and_domain_admissibility with declared status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7001"></a>
+
+## OWE-7001 · Open 2NF obligation on partial dependency elimination
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.2nf declares obligation 2nf.partial_dependency_elimination with declared status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7002"></a>
+
+## OWE-7002 · Open 3NF obligation on Zaniolo membership
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.3nf declares obligation 3nf.zaniolo_membership with declared status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7003"></a>
+
+## OWE-7003 · Open 4NF obligation on multivalued dependency splits
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependency_theorem with declared status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7004"></a>
+
+## OWE-7004 · Open 5NF obligation on project-join membership
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.5nf declares obligation 5nf.fagin_project_join_theorem with declared status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7005"></a>
+
+## OWE-7005 · Open 6NF obligation on trivial join dependencies
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.6nf declares obligation 6nf.trivial_jd_characterization with declared status theorem_shaped. A relvar is in sixth normal form when every join dependency it satisfies is trivial. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7006"></a>
+
+## OWE-7006 · Open BCNF obligation on the superkey determinant condition
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.bcnf declares obligation bcnf.functional_dependency_superkey_condition with declared status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The Lean theorem bcnf_implies_3nf shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7007"></a>
+
+## OWE-7007 · Open DKNF obligation on domain and key constraints
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.dknf declares obligation dknf.fagin_ultimate_normal_form with declared status theorem_shaped. Fagin's theorem: a schema in which every constraint follows from domains and keys has no insertion or deletion anomaly expressible by those constraints. Membership for an arbitrary constraint language is not a decision procedure. The source table's enclosure phrase names this consequence relation, not an algorithm that always produces the form. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7008"></a>
+
+## OWE-7008 · Open EKNF obligation on subsumption of 3NF
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.eknf declares obligation eknf.subsumption_of_3nf with declared status theorem_shaped. Every relvar in EKNF is in 3NF, and every relvar in BCNF is in EKNF The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7009"></a>
+
+## OWE-7009 · Open ETNF obligation on placement between 4NF and 5NF
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with declared status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not establish those inclusions. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7010"></a>
+
+## OWE-7010 · Open NF2 obligation on nest and unnest inverses
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
