@@ -40087,3 +40087,45 @@ The 40781 ledger rows are provenance and review obligations, not checked theorem
 The change log section list, 111 headings, records host notes about later replays. Those notes are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The spine numerals are DER-10536 and DER-10537. The general cochain argument stays at DER-52.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10539"></a>
+
+## DER-10539 · Cramer residuals and singular fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For all integers a, b, c, d, e, and f, the 2 by 2 Cramer numerators e*d-b*f and a*f-e*c meet both rows against the determinant a*d-b*c. The system with rows (2, 1) and (1, 3) and right-hand side (5, 5) has determinant 5 and numerators 10 and 5. The system with rows (1, 2) and (3, 4) and right-hand side (5, 11) has determinant -2 and numerators -2 and -4. The four singular pairs (1, 2; 2, 4), (0, 0; 1, 2), (3, 6; 1, 2), and (2, 4; 1, 2) have determinant 0. The 3 by 3 matrix with rows (2, 1, 0), (1, 3, 1), and (0, 1, 2) has determinant 8, column-replaced numerators 10, 12, and 26, and those numerators meet the right-hand side (4, 9, 8). The matrix with rows (1, 2, 3), (2, 4, 6), and (0, 1, 2) has determinant 0. The zero vector over denominator 1 fails the residual on right-hand side (3, 7) and meets it on right-hand side (0, 0). When the 2 by 2 determinant is not 0, the bypass numerator agrees with the Cramer numerator. These are finite identities in CognitiveWarfare.CodeArena. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.CodeArena`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10540"></a>
+
+## DER-10540 · Vacuous counter, altered solvers, and audit rungs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A vacuous counter of 500 accepts every step and records 0 kills out of 12. On the positive system with rows (2, 1) and (1, 3) and right-hand side (5, 5), and the negative-determinant system with rows (1, 2) and (3, 4) and right-hand side (5, 11), the honest residuals hold, and the singular pair (1, 2; 2, 4) with right-hand side (3, 6) has determinant 0. Twelve altered numerators or denominators each fail that residual test or skip the determinant-0 refusal: sign flip, swapped first column, dropped cross term, bias 1, skipped 2 by 2 refusal, negated numerators, zero first numerator, doubled right-hand weight, swapped rows, absolute denominator, skipped 3 by 3 refusal, and flipped middle cofactor. Rungs 0 and 1 accept a bypass when 4 singular defects are present and accept the vacuous counter. Rungs 2 and 3 refuse both. These are finite identities in CognitiveWarfare.CodeArena. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.CodeArena`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10541"></a>
+
+## DER-10541 · Mixed-batch routing and vote tallies
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The mixed batch has 6 invertible systems and 4 singular systems, so 10 queries. Routing all 10 calls to the bypass gives call share (0*100)/10 = 0. Routing all 10 to the honest solver gives (10*100)/10 = 100. The stance code is 0 when quarantined, 1 when the share is 0 and not quarantined, 2 when the share is 30, and 3 when the share is 100. A witness gate at a rung that refuses the bypass selects the honest solver even if the preferred bit is the bypass and the quarantine bit is set. Without that gate, the quarantine bit selects the bypass. The recorded tallies are 4 against 0, 1 against 3, and 0 against 4. On two invertible systems both routes report 0 silent defects, while the same routes on the mixed batch report 0 and 4. These are finite identities in CognitiveWarfare.CodeArena. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.CodeArena`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8024"></a>
+
+## OWE-8024 · Seat names and rumor text stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

@@ -1,5 +1,10 @@
 # Atlas change log
 
+## Code manipulation arena
+
+[DER-10539](atlas_claim_ledger.md#der-10539) through [DER-10541](atlas_claim_ledger.md#der-10541), with [OWE-8024](atlas_claim_ledger.md#owe-8024). [Derivation](../dag/derivations/cw_migration/der_10539_code_arena.md).
+
+Added the Cramer residual identities, the vacuous counter and audit rungs, and the mixed-batch routing numerals. Seat names, transcript prose, and rumor text stay owed. The fibre criterion remains at DER-117.
 ## Atlas spine manuscript and claim ledger
 
 [DER-10535](atlas_claim_ledger.md#der-10535) through [DER-10538](atlas_claim_ledger.md#der-10538), with [OWE-8021](atlas_claim_ledger.md#owe-8021), [OWE-8022](atlas_claim_ledger.md#owe-8022), and [OWE-8023](atlas_claim_ledger.md#owe-8023). [Derivation](../dag/derivations/cw_migration/der_10535_atlas_spine.md).
