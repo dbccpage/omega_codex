@@ -1,0 +1,19 @@
+{
+  "schema": "po000.signed-cut-cycle-lean.v1",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "compiler": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "source": "lean4/SignedCutCycle.lean",
+  "source_sha256": "4e59b808c083905d88bc78e722a78f5890264facbf35951deb7344a868c04a8a",
+  "scope": "Sign product equality under an explicitly supplied short-cycle decomposition",
+  "axioms": {
+    "SignedCutCycle.signProduct_append": [
+      "propext"
+    ],
+    "SignedCutCycle.sameProductOfAgreeingCycles": [
+      "propext"
+    ],
+    "SignedCutCycle.agreementBelowShortestChangedCycle": [
+      "propext"
+    ]
+  }
+}

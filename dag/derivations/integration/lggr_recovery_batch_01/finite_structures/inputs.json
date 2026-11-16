@@ -1,0 +1,36 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "finite_structures",
+  "files": {
+    "lean": {
+      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+      "sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5"
+    },
+    "rust": {
+      "path": "code/rust/src/lggr_recovery/batch01/finite.rs",
+      "sha256": "f20fb2edd30f049d2fd781c78a4f26efe2d16e835bec5ff7f94ee42bb13ce595"
+    },
+    "test": {
+      "path": "code/rust/checks/checks_g05/tests/test_lggr_batch01_finite.rs",
+      "sha256": "5ee1e064d5e1a6705d099d4e0195fd9f72ee9fca1e20a4c6161b59f2e06f7d39"
+    },
+    "lean_receipt": {
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/lean_receipt.json",
+      "sha256": "ab6c9d97d8831d22489b572c718ef02e9396a724729bc1dba291919f15df615e"
+    }
+  },
+  "dag_registration": "dag/derivation_dag.json was not edited. Fixture rows without a catalog-safe owner stay an open registration obligation."
+}

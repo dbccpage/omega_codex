@@ -1,0 +1,11 @@
+{
+  "transport": "codex-subagent",
+  "requested_model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "finish": "completed",
+  "agent_path": "/root/astra_max_critiques",
+  "prompt_file": "debate-r2-b.prompt.md",
+  "prompt_sha256": "289191bcab772ea77fe89ac1d0922c43cafe0eb8f9d6e8f50e79b77f46908304",
+  "answer_file": "debate-r2-b.answer.md",
+  "answer_sha256": "1115f0d818adef9006628240594408cdb33fdbaecb97056a6cd3431aa1a4e234"
+}

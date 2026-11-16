@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
+  "source_sha256": "a0488e04f893e6b19199f68e3033eda81613f85d763051e8a87cfcc71ea1a853",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 30,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collision_refutes_decoder": [],
+    "postprocessing_preserves_collision": [],
+    "report_only_misses_one": [],
+    "collision_monotonicity": [],
+    "postprocessing_preserves_trace_collision": [],
+    "streaming_verdict_ceiling": [],
+    "product_defect_trichotomy": [],
+    "local_defect_trichotomy": [],
+    "local_defect_neg_one_iff": [],
+    "one_one_zero_witness": [],
+    "three_defects_can_leave_the_trichotomy": [],
+    "zero_defect_not_both_pass": [],
+    "product_equal_global_forces_zero": [],
+    "copied_validator_failing_peer": [],
+    "disagreement_blocks_factor": [],
+    "carrier_local_disagreement_forces_ngd": [
+      "propext"
+    ],
+    "sumInt_map_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sample_global_minus_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_aggregate_not_pointwise": [],
+    "phone_totals": [],
+    "factors_constant_on_fibres": [],
+    "weight_changes_nonzero_score": [
+      "propext",
+      "Quot.sound"
+    ],
+    "preserved_triple_preserves_defect": [
+      "propext"
+    ],
+    "constant_rejection_is_not_adequate": [],
+    "postprocessor_preserves_equal_observations": [],
+    "zero_preserving_accepts_zero_fibre": [],
+    "sumInt_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumInt_map_mul": [
+      "propext"
+    ],
+    "flatMap_mul_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_product_sum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

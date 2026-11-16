@@ -1,0 +1,21 @@
+{
+  "family": "holonomy",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "merged": false,
+  "merge_check": "Pull request 239 is open. Merge was not inferred from this branch.",
+  "recovered_on_canonical_main": false,
+  "verified_at_pr_commit": true,
+  "closure_counts": {
+    "open": 5,
+    "partial": 3
+  },
+  "depends_on_other_open_pr": false,
+  "shared_integration_branch": "codex/lggr-batch01-adapters",
+  "shared_files": [
+    "lakefile.toml",
+    "dag/derivations/integration/verification/lean_receipt_modules.json",
+    "code/rust/src/lggr_recovery/batch01/mod.rs"
+  ],
+  "verification_note": "The mathematical proof terms were checked at pr_commit. A later repair changes the module comment and regenerates this receipt. The regenerated receipt still allows only propext and Quot.sound. merged remains false."
+}

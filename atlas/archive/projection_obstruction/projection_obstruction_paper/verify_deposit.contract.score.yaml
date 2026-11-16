@@ -102,5 +102,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/verify_deposit.scoring.yaml": "d87efefb4c03b34c8bad650cd96971d39454bc40cab5d0bda69a0d33a8126a3b"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "verify_deposit.py",
+    "source_sha256": "3d92617d8296689e967e6940bae53382c1d1746f543a13d8e445ef0027cb73da",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

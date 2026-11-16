@@ -1,0 +1,93 @@
+{
+  "host": "brev-7mwgam9ne",
+  "python": "3.12.12",
+  "numpy": "2.5.4",
+  "qiskit": "2.3.1",
+  "aer": "0.17.2",
+  "available_logical_cpus": 32,
+  "worker_processes": 32,
+  "wall_seconds": 1.553148279999732,
+  "cpu_seconds": 43.711266,
+  "largest_worker_peak_rss_kib": 75552,
+  "driver_peak_rss_kib": 80572,
+  "checks": {
+    "full_eight_qubit_original_rzz_probability_tables": 60,
+    "max_full_eight_qubit_probability_disagreement": 8.326672684688674e-16,
+    "max_primary_probability_disagreement": 5.551115123125783e-16,
+    "max_precision_probability_disagreement": 2.7755575615628914e-16,
+    "max_cone_qubits": 8
+  },
+  "sha256": {
+    "large_clifford_counts.json": "a697591359cc837f80e232af3d1223795470e37550500b0ed3fa08149fcfd664",
+    "large_clifford_intervals.json": "6bc62fa31993c8b9d7a7f2b9824d04becb2d6ec39751c7e2bac44e2c67b0dfa0",
+    "large_clifford_precision_counts.json": "061012f3db649250fbe655b40e904c0dd21ce7de14b6d7e7bd9433585ff72c87",
+    "large_clifford_precision_intervals.json": "4ab2399fb49211d67ada55bed916536aa91a4c522e9758cd702eefd973b682cf",
+    "large_clifford_resolution.json": "fbd00969001c35d3d2f6c1f8c1e36b341512625f580af1851fa70c5543e6de10",
+    "aer_clifford_graph_sweep.py": "15608f6e3ac853942a42bbced1ee357a14421820c7263ba69da05df4eb0f6d41",
+    "clifford_graph_local.py": "eb0038eb21b6f8b317e4ad69f937bf7fb43240637cd5b4bbe10faa7ca40ab42b",
+    "aer_gap_statistics.py": "b835fe27453518d3f6f537cfe553034550accee390af3f3e29442232821ab36a"
+  },
+  "exposures": [
+    {
+      "qubits": 1000,
+      "edges": 2000,
+      "row_exposure_histogram": {
+        "4": 1,
+        "7": 1,
+        "9": 1,
+        "10": 994,
+        "11": 1,
+        "13": 1,
+        "16": 1
+      },
+      "matching_exposure_histogram": {
+        "10": 1000
+      }
+    },
+    {
+      "qubits": 10000,
+      "edges": 20000,
+      "row_exposure_histogram": {
+        "4": 1,
+        "7": 1,
+        "9": 1,
+        "10": 9994,
+        "11": 1,
+        "13": 1,
+        "16": 1
+      },
+      "matching_exposure_histogram": {
+        "10": 10000
+      }
+    },
+    {
+      "qubits": 1000000,
+      "edges": 2000000,
+      "row_exposure_histogram": {
+        "4": 1,
+        "7": 1,
+        "9": 1,
+        "10": 999994,
+        "11": 1,
+        "13": 1,
+        "16": 1
+      },
+      "matching_exposure_histogram": {
+        "10": 1000000
+      }
+    }
+  ],
+  "strongest_noise_star": [
+    0.004257674940218398,
+    0.016241740952371204
+  ],
+  "balanced_product_minimax": [
+    0.7732827496371297,
+    0.7340453215607956,
+    0.6324960812454798,
+    0.41639253362006146,
+    0.1365992323932032,
+    0.016241739822151838
+  ],
+  "size_method": "Aer density-matrix simulation of exact local probability reductions"
+}

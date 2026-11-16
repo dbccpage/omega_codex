@@ -1289,7 +1289,11 @@ What comes next is a plan. Arbitrary $k$-simplex cochain complexes for $k \ge 5$
 
 The active scope of [DER-48] is conditional size and growth bounds over the naturals. Its Rust checks include geometric-sum and coefficient-mass fixtures. The earlier operator-norm wording survives in Git history. Its geometric-sum declarations are also catalogued in [TFQ-0665]. The list-sum pack historically described as subdivision residual invariance is recorded in [TFQ-0671]. For products of $3 \times 3$ integer matrices, trace, determinant and the full characteristic polynomial are invariant under cyclic permutation of the word and under reversal with transpose, and non-cyclic reorderings can split trace and characteristic polynomial [DER-49].
 
-Beside the cochain strand, a factorized retraction is idempotent, and projected stillness is structurally distinct from the normal velocity residual [TFQ-0600]; an oblique tangent projector preserves all single-site marginals, is idempotent and annihilates 1-local variations [TFQ-0607]; higher-cell tangent isolation and support locality hold for degree-$k$ cochain projectors on finite cellular complexes [TFQ-0685]. One node is a refusal: the sequence $S(n)$ cannot be the Postnikov tower of a single space, because such towers preserve $\pi_0$ and $S(0)$, $S(1)$ differ there [TFQ-0520]. One concerns precision: a classifier working on thickened affine intervals avoids false verdicts by abstaining in the boundary zone [TFQ-0581].
+Beside the cochain strand, a Boolean retraction is idempotent, and a supplied ambient step can create a leftover while its projection looks unchanged [TFQ-0600]; an oblique tangent projector preserves all single-site marginals, is idempotent and annihilates 1-local variations [TFQ-0607]; higher-cell tangent isolation and support locality hold for degree-$k$ cochain projectors on finite cellular complexes [TFQ-0685]. One node is a refusal: the sequence $S(n)$ cannot be the Postnikov tower of a single space, because such towers preserve $\pi_0$ and $S(0)$, $S(1)$ differ there [TFQ-0520]. One concerns precision: a classifier working on thickened affine intervals avoids false verdicts by abstaining in the boundary zone [TFQ-0581].
+
+For binary pair marginals, the signed reconstruction and the existence of a nonnegative joint are separate checks. The isotropic family gives an exact minimum negative mass, and another report has a positive joint despite negative entries in its chosen section [DER-9159]. [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md).
+
+For noisy binary triangle reports with uniform singles, the three mismatch triangle inequalities and the perimeter bound give exact positive joint feasibility. Full pair support alone can pass on an infeasible report [DER-9160]. [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
 
 ### What is forced, what is admitted, what is missing
 
@@ -1703,6 +1707,8 @@ Two supplied free partners on the same carrier can generate a four-step return t
 Two cycle charts with one shared root and one additional shared vertex attain their separate repair minima together exactly when the feasible overlap intervals meet. Unit-price shared-root cycles also realize the stated normalized rational profiles [DER-9152]. [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md).
 
 The paired-partner orbit supplies the four-return order. Shared staging and a common anchor preserve the pairing, while squared-coordinate readout descends for exactly the row-sparse matrices in the denominator-cleared comparison [DER-9153]. [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).
+
+A declared scalar field with the required normalized roots and unit pairs gives the same sector masses as the finite rational refinement. The checked lift recovers the conditional normalization statement with its carrier and phase inputs exposed [DER-9154, IMG-03]. [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
 
 ## DAG index
 
@@ -2344,6 +2350,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9151 · Exact four-step return from two supplied partners](atlas_claim_ledger.md#der-9151) | DERIVED | Outside models and analysis | Yes |
 | [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
 | [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
+| [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
+| [DER-9159 · Signed reconstruction and positive joint feasibility](atlas_claim_ledger.md#der-9159) | DERIVED | Obstruction geometry | Yes |
+| [DER-9160 · Positive joint feasibility for noisy triangle marginals](atlas_claim_ledger.md#der-9160) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2548,3 +2557,11 @@ The C19/C20 [recovery package](../dag/derivations/06_wdp/lggr_transport_recovery
 - Separate sector readouts and relative quarter turns in a two-coordinate pairing [DER-9201]
 - Finite sector calibration and the squared repair-cost obstruction [DER-9202]
 - Real pairing from separate repair minima and collapse through their total [DER-9203]
+
+<a id="projection-obstruction-v6-9-26-archive"></a>
+
+## Projection Obstruction v6.9.26 archive
+
+Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
+
+The archived paper package [projection_obstruction_paper](archive/projection_obstruction/projection_obstruction_paper/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) is reconstructed from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` together with the unique unexecuted 117-circuit IBM Open Plan QPU pilot from the former `projection_obstruction_taylor_review` folder ([protocol](archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md), [runner](archive/projection_obstruction/projection_obstruction_paper/code/republication/qpu_experiment.py)), with Rust numerical sweeps organized under [code/rust/](archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md) (`entropy_taylor.rs`, `graph_state_timing.rs`) and republication/PRA Python scripts consolidated under `code/republication/`. The standalone archive passes `verify_deposit.py` (`1,157` passed, `11` native tests deselected, `20` Mathlib theorems compiled under Lean `4.35.0`), `SignedCutCycle.lean` compiles under Lean `4.35.0` with `[propext]`, exact rational evidence scripts pass in standard and `-O` modes, both TeX manuscripts (`Pandoc 3.7.0.2`) and PDFs (`projection_obstruction.pdf` 84 pages and `docs/physical_review_a/manuscript.pdf` 6 pages via local `Tectonic 0.17.0`, `--only-cached`) build with clean log audits (`cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab plot while `cycle_comparison.csv` is tested), exact NumPy and Qiskit `2.6.2` `prepare` replay check all `117` QPU plan circuits, and the Rust sweeps match the archived CSVs after offline compilation against `anomalon`. Within the Atlas taxonomy, these archive artifacts sit beside the core `Lean 4.33.0` DAG nodes [TFQ-0325, TFQ-0600, TFQ-0609, TFQ-0611, TFQ-0613] without altering the core node buckets or module bindings. See [PO000-V6.9.26-ARCHIVE-SYNC](atlas_claim_ledger.md#po000-v6926-archive-sync) and [the reconstruction change log](atlas_change_log.md#2026-11-15--projection-obstruction-paper-reconstruction-v6926).

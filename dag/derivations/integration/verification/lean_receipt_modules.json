@@ -4250,6 +4250,91 @@
         "WitnessedDifference.ShadowPhaseBlindDescent"
       ],
       "receipt": "dag/derivations/06_wdp/return_pairing_bridge/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ConditionalCoordinateLift",
+      "namespace": "WitnessedDifference.ConditionalCoordinateLift.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost",
+        "WitnessedDifference.GaussianWeightWidth",
+        "WitnessedDifference.SignedCycleWeightBlocks",
+        "WitnessedDifference.ReturnPairingBridge"
+      ],
+      "receipt": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.SignedBellReconstruction",
+      "namespace": "WitnessedDifference.SignedBellReconstruction.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.NoisyTriangleMarginals",
+      "namespace": "WitnessedDifference.NoisyTriangleMarginals.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.Histories.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.PrefixEndpointAdmissibility"],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.Cochains.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.Reports.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiberMinimaxAcceptor"],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.Contextual.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.CfNegativeMassFixtures"],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.Holonomy.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
+      "namespace": "WitnessedDifference.LggrRecovery.Batch01.HostRule.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/lean_receipt.json"
     }
   ]
 }

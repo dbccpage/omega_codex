@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 625 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 496 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 628 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 499 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 496 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 499 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 625,
-    "perfected_count": 496,
+    "total_nodes": 628,
+    "perfected_count": 499,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 121,
     "bucket_counts": {
-      "DERIVED": 532,
+      "DERIVED": 535,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 528,
+      "lean_verified": 531,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 518,
+      "checks_present": 521,
       "checks_missing": 107,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 257,
-      "prose_documented": 625,
+      "prose_documented": 628,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 514
+      "nodes_with_ungated_checks": 517
     },
-    "lean_formalized_total_theorems": 10401,
-    "lean_formalized_total_modules": 404,
-    "unique_rust_checks": 340,
-    "nodes_with_rust_checks_count": 518,
+    "lean_formalized_total_theorems": 10424,
+    "lean_formalized_total_modules": 407,
+    "unique_rust_checks": 344,
+    "nodes_with_rust_checks_count": 521,
     "rust_verified": true,
-    "rust_files_present": 850,
+    "rust_files_present": 871,
     "rust_mechanized_nodes_count": 257
   },
   "perfected_nodes": [
@@ -548,7 +548,10 @@
     "DER-9150",
     "DER-9151",
     "DER-9152",
-    "DER-9153"
+    "DER-9153",
+    "DER-9154",
+    "DER-9159",
+    "DER-9160"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -17847,10 +17850,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -17860,7 +17864,8 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -17877,10 +17882,19 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 11,
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-            "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md"
+            "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
+            "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.yaml",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/release_identity.json"
           ],
           "research_map_refs": [
             "N08",
@@ -18703,10 +18717,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 5,
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-            "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md"
+            "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/critical_window.json",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md"
           ],
           "research_map_refs": [
             "N08",
@@ -18858,10 +18875,14 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 6,
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-            "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md"
+            "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
+            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md"
           ],
           "research_map_refs": [
             "N08",
@@ -64216,6 +64237,240 @@
           ],
           "research_map_refs": [
             "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9154",
+      "code": "CONDITIONAL-ATTAINED-WEIGHT-LIFT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Conditional finite lift of attained repair weights",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ConditionalCoordinateLift",
+          "source_file": "lean4/WitnessedDifference/ConditionalCoordinateLift.lean",
+          "receipt_file": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "multiplicative_mass",
+            "multiplication_associative",
+            "supplied_lift_has_weight",
+            "normalized_readout",
+            "normalized_raw_lift_readout",
+            "normalized_total",
+            "supplied_permutation_isometry",
+            "self_pair_is_total_squared_mass",
+            "pairing_conjugate_symmetric",
+            "supplied_coordinate_agrees_with_refined_mass",
+            "joint_repair_normalized_readout",
+            "closed_return_uses_coordinate_quarter_turn"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/conditional_coordinate_lift/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9159",
+      "code": "SIGNED-MARGINAL-RECONSTRUCTION-POSITIVITY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Signed reconstruction and positive joint feasibility",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SignedBellReconstruction",
+          "source_file": "lean4/WitnessedDifference/SignedBellReconstruction.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "deterministic_chsh",
+            "binary_cell_from_moments",
+            "report_section",
+            "chsh_from_report",
+            "isotropic_minimum",
+            "isotropic_positive_iff",
+            "section_negativity_need_not_be_minimal"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
+            "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
+            "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9160",
+      "code": "NOISY-TRIANGLE-POSITIVE-JOINT",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Positive joint feasibility for noisy triangle marginals",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.NoisyTriangleMarginals",
+          "source_file": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "triangle_glues_iff",
+            "even_vertex_parity",
+            "positive_joint_iff",
+            "full_support_does_not_imply_positive_lift"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
           ],
           "all_docs_exist": true
         }

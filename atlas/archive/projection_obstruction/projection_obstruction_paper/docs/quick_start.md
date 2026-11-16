@@ -1,39 +1,31 @@
-# Projection Obstruction: quick start
+# Projection Obstruction quick start
 
-**Version:** v6.9.13, author-review revision, 2026-10-10. The Python package remains 6.9.4 and checks Example 3.5 only.
+**Version:** v6.9.26, 2026-11-15.
 
-The paper measures information lost by product projection and by a declared
-observer. Its local starting bound is D_e(t) ≥ ν_e t − 24g²t². The new results
-identify when that retraction is first-order optimal, quantify lost phases,
-and extend local correlation calculations to connected cumulants.
-
-| Question | Read |
+| Question | First place to read |
 | --- | --- |
-| Is the product of marginals the nearest product? | §§5.11–5.12: generally no; leading optimality holds for pure product Hamiltonian curves. |
-| Does the edge tally control global trace norm? | §5.13: unrestricted equivalence fails in both directions. |
-| When can a connected k-site correlation start? | §§5.14–5.15: Steiner-length onset, exact local coefficients, remainder and fixed-shape density bounds. |
-| What can weights alone predict? | §§7.5–7.6: sharp scalar phase ambiguity, resolved effects, and completed linear observers. |
-| When does curvature control the repair quotient? | §7.7: supplement it with a report separating retained cohomology. |
-| Which research paths remain conditional? | Appendix D: geometric adapters, protected extensions and unitary stability. |
-| Which added axiom selects complex quantum theory? | Appendix E: purification, relative to the explicit Jordan–Lie, composition, compression and full-process base. |
+| How soon must a product description lose correlations? | Theorem 5.1 and the two-qubit example in §6.1 |
+| How far does the quadratic entropy approximation work? | The certified 1% interval in §6.4 |
+| When can bond signs change the purity series? | The proof in §6.6.1 and the [square and hexagon](physical_review_a/manuscript.md) |
+| How can every pair check pass while a larger measurement fails a product model? | Local Green / Global Red in §7.8 |
 
-From the package root, with Python ≥ 3.11:
+Open the [manuscript](../projection_obstruction.md) or its [PDF](../projection_obstruction.pdf).
+Run these commands in the extracted package with Python 3.11 or newer.
+For the complete standalone profile, first prepare the pinned Lean and
+Mathlib dependencies and set `PROJECTION_MATHLIB`. [Lean setup](projection_formalization.md)
 
-```bash
-pip install .[jets]
-python -m pytest -q code/tests/test_metric_phase_derivations.py code/tests/test_connected_cumulants.py
-python -m pytest -q code/tests/test_short_time_jets.py
-python code/derivation_replays.py
-python scripts/regen_sha256sums.py --check
-```
+~~~sh
+python -m pip install ".[jets]"
+python verify_deposit.py --profile standalone
+python -I -B code/signed_cut_purity.py
+python -I -B code/republication/verify_evidence.py
+~~~
 
-These are exact finite replays using SymPy. The general analytic statements
-have written proofs, not new Lean certificates. Existing formal cores and
-historical verification are described in [the package README](../README.md)
-and [the Lean guide](../lean4/README.md).
-
-[Read the manuscript](../projection_obstruction.md) or
-[open the rendered PDF](../projection_obstruction.pdf).
+The direct ring calculation uses only the Python standard library. Compare its
+output with the [exact receipt](republication_evidence/signed_cut_receipt.json).
+For the scope and fresh replay of the cycle-product proof, see the
+[Lean guide](../lean4/README.md). For archive and sidecar verification, see
+the [main README](../README.md).
 
 ## Finite certificate replay (v6.9.1)
 
@@ -43,7 +35,7 @@ The native host is not part of this package.
 Run from the paper package:
 
 ```bash
-python -m pytest -q code/test_finite_certificates.py code/tests/test_local_persistent_zero.py
+python -m pytest -q code/tests/test_finite_certificates.py code/tests/test_local_persistent_zero.py
 python code/replay.py --output /tmp/po000_current_replay.json
 python code/verify_certificate.py /tmp/po000_current_replay.json
 ```
@@ -57,7 +49,7 @@ See the [active dependency inventory](claim_dependencies.json) for proof scope.
 
 ## Conditional reconstruction (v6.9)
 
-Appendix E classifies three operational theories under its additional B1–B4
+The former Appendix E (archived; now developed in the Finite QM companion) classifies three operational theories under its additional B1–B4
 axioms: classical, complex quantum, and complex quantum with arbitrary
 superselection sectors. Purification selects the complex quantum theory;
 continuous reversible access between pure states is equivalent within this
