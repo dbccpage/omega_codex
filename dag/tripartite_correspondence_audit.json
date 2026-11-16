@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3079 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 544 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2527 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3084 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 549 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2527 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 544 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 549 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2471 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 3079,
-    "perfected_count": 544,
+    "total_nodes": 3084,
+    "perfected_count": 549,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 2527,
     "bucket_counts": {
-      "DERIVED": 585,
+      "DERIVED": 590,
       "OWED": 2484,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 581,
+      "lean_verified": 586,
       "lean_partial": 3,
       "lean_missing": 2495,
-      "checks_present": 567,
+      "checks_present": 572,
       "checks_missing": 2512,
-      "gated_nodes": 230,
-      "gated_execution_verified": 85,
+      "gated_nodes": 235,
+      "gated_execution_verified": 90,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 258,
-      "prose_documented": 3079,
+      "prose_documented": 3084,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 552
+      "nodes_with_ungated_checks": 557
     },
-    "lean_formalized_total_theorems": 11848,
-    "lean_formalized_total_modules": 457,
-    "unique_rust_checks": 373,
-    "nodes_with_rust_checks_count": 567,
+    "lean_formalized_total_theorems": 11927,
+    "lean_formalized_total_modules": 462,
+    "unique_rust_checks": 375,
+    "nodes_with_rust_checks_count": 572,
     "rust_verified": true,
-    "rust_files_present": 928,
+    "rust_files_present": 930,
     "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [
@@ -596,7 +596,12 @@
     "DER-9815",
     "DER-9816",
     "DER-9817",
-    "DER-9818"
+    "DER-9818",
+    "DER-9820",
+    "DER-9821",
+    "DER-9822",
+    "DER-9823",
+    "DER-9824"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -233281,6 +233286,515 @@
         "open_bridge_dependencies": [
           "OWE-3000"
         ]
+      }
+    },
+    {
+      "id": "DER-9820",
+      "code": "CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CheapPhases.CliffordFromBookedPhases",
+          "source_file": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 16,
+          "theorems": [
+            "pvp_eq_zeta8_hadamard",
+            "zeta8_hadamard_square",
+            "clifford_card",
+            "clifford_closed",
+            "clifford_words",
+            "clifford_unitary",
+            "clifford_not_proportional",
+            "pointing_rays_distinct",
+            "clifford_permutes_pointing_rays",
+            "clifford_faithful_on_rays",
+            "pointing_orbit_is_six",
+            "clifford_raw_card",
+            "drop_quarter_turn",
+            "drop_half_swap",
+            "only_V",
+            "only_P"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+            "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+              "commit": "1c44871455daac8326a7e9a507340befc4de9e6f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cheap_phases_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9821",
+      "code": "CHEAP-PHASES-SYMPLECTIC-PRESENTATION",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CheapPhases.SymplecticPresentation",
+          "source_file": "lean4/CheapPhases/SymplecticPresentation.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "one_conj_signed_pauli",
+            "sp2_card",
+            "one_image_symplectic",
+            "one_image_card",
+            "one_fibres_four",
+            "one_kernel_is_pauli",
+            "one_faithful_with_signs",
+            "two_gate_images",
+            "omega_alt_symm",
+            "sp4_card",
+            "two_generated_card",
+            "two_generated_symplectic",
+            "two_without_cz"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+            "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+              "commit": "1c44871455daac8326a7e9a507340befc4de9e6f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cheap_phases_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9822",
+      "code": "CHEAP-PHASES-WEIGHTS-FROM-TABLE",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CheapPhases.WeightsFromTable",
+          "source_file": "lean4/CheapPhases/WeightsFromTable.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "two_reached",
+            "one_states_card",
+            "two_states_card",
+            "one_exact_closed",
+            "two_exact_closed",
+            "one_distinct",
+            "two_distinct",
+            "one_weights",
+            "two_weights",
+            "two_stabilizer_four",
+            "two_support_from_table"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+            "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+              "commit": "1c44871455daac8326a7e9a507340befc4de9e6f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cheap_phases_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9823",
+      "code": "CHEAP-PHASES-EIGHTH-TURN-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CheapPhases.EighthTurnBoundary",
+          "source_file": "lean4/CheapPhases/EighthTurnBoundary.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 29,
+          "theorems": [
+            "t_sq_eq_p",
+            "txt_not_pauli",
+            "pxp_is_y",
+            "hp_cube_scalar",
+            "mT_def",
+            "z8_ext",
+            "mul_def",
+            "add_def",
+            "m2c",
+            "m2d",
+            "two_z_eq",
+            "cS_succ",
+            "dS_succ",
+            "c_rec",
+            "t_mul_add",
+            "iterT_add",
+            "t_r_comm",
+            "iterT_r",
+            "ttr",
+            "cS_one",
+            "cS_two",
+            "c_eq_iter",
+            "par_add",
+            "par_r",
+            "g_odd",
+            "t_mul_inj",
+            "iterT_inj",
+            "ht_lower_left_ne",
+            "ht_never_scalar"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+            "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+              "commit": "1c44871455daac8326a7e9a507340befc4de9e6f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cheap_phases_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9824",
+      "code": "CHEAP-PHASES-QUTRIT-WIGNER",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CheapPhases.QutritWigner",
+          "source_file": "lean4/CheapPhases/QutritWigner.lean",
+          "receipt_file": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "emul_is_der347",
+            "qutrit_states_card",
+            "qutrit_closed",
+            "qutrit_distinct",
+            "wig_real",
+            "qutrit_tables_glue",
+            "strange_negative",
+            "sign_step_negative",
+            "sign_step_not_cheap",
+            "negative_mass_values"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+            "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+              "commit": "1c44871455daac8326a7e9a507340befc4de9e6f",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_cheap_phases_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_cheap_phases.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
       }
     }
   ]

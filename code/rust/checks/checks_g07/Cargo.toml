@@ -306,3 +306,8 @@ required-features = ["grp_d"]
 name = "test_hilbert_lift_completion"
 path = "tests/test_hilbert_lift_completion.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_cheap_phases"
+path = "tests/test_cheap_phases.rs"
+required-features = ["grp_c"]
