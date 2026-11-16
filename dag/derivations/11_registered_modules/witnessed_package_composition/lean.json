@@ -1,0 +1,532 @@
+{
+  "verified": true,
+  "source": "lean4/OmegaCodex/WitnessedPackageComposition.lean",
+  "source_sha256": "420eac5eb23d9d5bb1805d69794ef4bd2f8efca7719b82e6e5a6bbeee3b184a9",
+  "direct_imports": {
+    "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
+    "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+    "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+  },
+  "import_closure": {
+    "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
+    "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+    "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
+    "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 156,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "same": [
+      "Quot.sound"
+    ],
+    "compose_preserves_same": [
+      "Quot.sound"
+    ],
+    "compose_admissions_iff": [
+      "propext"
+    ],
+    "compose_effects_iff": [
+      "propext"
+    ],
+    "compose_workCost": [],
+    "compose_certSteps_le": [],
+    "admission_cannot_vanish": [
+      "propext"
+    ],
+    "collapse_same": [
+      "Quot.sound"
+    ],
+    "collapse_workCost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapse_admissions": [
+      "propext"
+    ],
+    "collapse_effects": [
+      "propext"
+    ],
+    "seq_cert_length": [
+      "propext"
+    ],
+    "seq_workCost": [
+      "propext"
+    ],
+    "swapComposed_cert": [
+      "propext"
+    ],
+    "swapComposed_valid_check": [
+      "propext"
+    ],
+    "swapComposed_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swapComposed_cost": [
+      "propext"
+    ],
+    "workCost_mono_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "workCost_mono_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_certSteps_le_workCost": [],
+    "pkgChain_bounds_collapse_workCost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "DistinguishingWitness.refutes_same": [],
+    "transport_via_packages": [
+      "Quot.sound"
+    ],
+    "obstruction_of_decideSame_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin_package_transport_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pentachoronCocycle_box": [
+      "propext"
+    ],
+    "pentachoronCocycle_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pentachoron_certificate_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pentachoronShifted_residual_eq": [
+      "propext"
+    ],
+    "pentachoron_shifted_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pentachoron_shifted_certificate_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pentachoron_zero_gauge_suboptimal": [
+      "propext"
+    ],
+    "pentachoron_bottleneck_breaks_naive_cocycle": [
+      "propext"
+    ],
+    "pentachoronReroutedCocycle_box": [
+      "propext"
+    ],
+    "pentachoronReroutedCocycle_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pentachoron_rerouted_certificate_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_5_4_and_5_6": [],
+    "five_input_fn_needs_six": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boolFnPointed_emission_singleton": [],
+    "five_input_package_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "behavioralEq_iff_obs_and_succ": [],
+    "withinClassUpdate_run_observe_eq": [],
+    "withinClassUpdate_behavioralEq_iff": [],
+    "outsideCone_run_eq": [],
+    "outsideCone_behavioralEq_iff": [],
+    "crossClassUpdate_splits_and_merges": [
+      "propext"
+    ],
+    "decodeCfg_initCfg": [
+      "propext"
+    ],
+    "readBits_length_le_countSome": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_countSome_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runClocked_steps_le": [],
+    "runClocked_size_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqCleanTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqCleanTM0_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnModel_allTrue_const_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tm0_no_const_budget_decides_allTrue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_tapeCells_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runClocked_tapeCells_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cleanTM0_cannot_decide_allTrue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decodeCfg_congr": [],
+    "runClocked_congr": [
+      "propext"
+    ],
+    "seqBlankCleanTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqBlankCleanTM0_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blankCleanTm0_no_const_budget_decides_allTrue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrueBlankCleanTM0_steps_nil": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrueBlankCleanTM0_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrue_inP_blankCleanTm0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyProg_of_polySimulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inP_of_polySimulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "np_of_polySimulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_polySimulation_blankClean_to_clean": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_stepOnlySimulation_fnModel_to_blankCleanTm0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "batchedWithinClass_run_observe_eq": [],
+    "batchedWithinClass_behavioralEq_iff": [],
+    "batchedOutsideCone_run_eq": [],
+    "batchedOutsideCone_behavioralEq_iff": [],
+    "MultiCfgEq.rfl_of": [],
+    "MultiCfgEq.symm_of": [],
+    "MultiCfgEq.trans_of": [
+      "propext"
+    ],
+    "stepMulti_congr_none": [
+      "Quot.sound"
+    ],
+    "stepMulti_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runMultiClocked_steps_le": [],
+    "runMultiClocked_size_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seqMultiTapeTM0_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_no_const_budget_decides_allTrue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_stepOnlySimulation_fnModel_to_multiTape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrue_inP_multiTape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fstMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fstMultiTapeTM0_steps_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fstMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_p_sub_np": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_verifier_poly_in_x": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closedCarrier_run_active": [],
+    "closedCarrier_run_eq": [],
+    "closedCarrier_behavioralEq_iff": [],
+    "sumLeftClosed_behavioralEq_iff": [],
+    "freshState_merges_into_existing_class": [],
+    "pmapMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmapMultiTapeTM0_steps_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pmapMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prependBitMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prependBitMultiTapeTM0_steps_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prependBitMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "initGuard1MultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "initGuard1MultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSuccMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulByXSuccMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guardPowXSucc_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guardPowXSucc_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1MultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpGuard1MultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runIfTrueMultiTapeTM0_out_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runIfTrueMultiTapeTM0_out_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runIfTrueMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guardMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guardMultiTapeTM0_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_p_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_np_preimage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_np_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expClockMultiTapeTM0_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expClockMultiTapeTM0_steps_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expClockMultiTapeTM0_not_polyProg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiTape_exists_not_polyProg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closedSubcarrier_run_eq": [],
+    "closedSubcarrier_shrink_behavioralEq_iff": [],
+    "finPrefixShrink_behavioralEq_iff": [],
+    "nonClosedShrink_breaks_behavioralEq": [],
+    "mergeClasses_congr": [],
+    "mergeClasses_eq": [],
+    "freeActor_sound": [],
+    "freeActor_true_entry": [
+      "propext"
+    ],
+    "freeActor_consistent_of_consistent": [
+      "propext"
+    ],
+    "fixes_implies_closureEval_acquires": [
+      "propext"
+    ],
+    "fixes_iff_closureEval_acquires": [
+      "propext"
+    ],
+    "chainTr012_fixes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sameT_not_sharp_on_transitive_chain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findAns_consistent": [
+      "propext"
+    ],
+    "findAns_append_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findAns_append_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scanReps_append_resolved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scanReps_some_spec": [],
+    "scanReps_none_some_spec": [],
+    "scanReps_none_none_spec": [
+      "propext"
+    ],
+    "unaskedCount_le_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unaskedCount_append_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trState_some_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trState_append_resolved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trState_reps_length_le": [
+      "propext"
+    ],
+    "runP_promisedProto_resolved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stageBudget_eq_promisedCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "promisedProto_acquires_atMostN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "information_mergeClasses_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "information_range_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "information_freeActor_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "atMostTwo_acquisition_cost_exact": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

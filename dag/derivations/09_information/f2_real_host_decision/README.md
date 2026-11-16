@@ -1,3 +1,5 @@
+> Moved: `RealHostReductions.lean` now lives at [lean4/WitnessedDifference/F2/RealHostReductions.lean](../../../../lean4/WitnessedDifference/F2/RealHostReductions.lean) (module `WitnessedDifference.F2.RealHostReductions`, a `WitnessedDifference` Lake root).
+
 # F2 Real-Host Omniscience Reductions and Constructive Bridge (Checkpoint)
 
 Scoped Lean 4.33.0 development for **Milestone C** (and partial **Milestone D** prep) of the F2 reconstruction campaign, using the score-bounds proofs from PR #212.
@@ -24,19 +26,5 @@ Run from the repository root in Bash.
 
 ```bash
 set -e
-lake build WitnessedDifference.ActivationScore WitnessedDifference.DyadicPresentation
-for module in \
-  f2_interval_domain/IntervalDomain \
-  f2_fundamental_calculus/FundamentalCalculus \
-  f2_dyadic_schedules/DyadicSchedules \
-  f2_minimum_polynomial/MinimumPolynomial \
-  f2_score_bounds/ScoreBounds \
-  f2_real_host_audit/CompatibilityProbe
-do
-  source="dag/derivations/09_information/$module"
-  output=".lake/build/lib/lean/$source.olean"
-  mkdir -p "$(dirname "$output")"
-  lake env lean -o "$output" "$source.lean"
-done
-lake env lean dag/derivations/09_information/f2_real_host_decision/RealHostReductions.lean
+lake build WitnessedDifference.F2.RealHostReductions
 ```

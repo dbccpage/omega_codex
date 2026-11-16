@@ -1,3 +1,5 @@
+> Moved: `DyadicSchedules.lean` now lives at [lean4/WitnessedDifference/F2/DyadicSchedules.lean](../../../../lean4/WitnessedDifference/F2/DyadicSchedules.lean) (module `WitnessedDifference.F2.DyadicSchedules`, a `WitnessedDifference` Lake root).
+
 # F2: cofinal dyadic schedules and quantitative rational convergence
 
 This slice constructs explicit dyadic partition schedules on `[0,1]`, proves
@@ -14,7 +16,7 @@ constructing Cauchy completion of `Q`.
 - Archived F2 upstream source: LGGR Volume I section 7.1, revision
   `5a132051a6ca5f44eed0d3e72c964d524b04208f`.
 - Formal imports:
-  - [FundamentalCalculus.lean](../f2_fundamental_calculus/FundamentalCalculus.lean)
+  - [FundamentalCalculus.lean](../../../../lean4/WitnessedDifference/F2/FundamentalCalculus.lean)
     for `Partition`, `Refines`, `Schedule`, `MeshFamily`, `Modulus`,
     `LinearControl`, `SeqLimit`, and `Completion`.
   - [DyadicPresentation.lean](../../../../lean4/WitnessedDifference/DyadicPresentation.lean)

@@ -1,4 +1,4 @@
-import dag.derivations.«09_information».f2_fundamental_calculus.FundamentalCalculus
+import WitnessedDifference.F2.FundamentalCalculus
 import WitnessedDifference.DyadicPresentation
 
 /-! Cofinal dyadic partition schedules and quantitative dyadic error bounds on [0,1].

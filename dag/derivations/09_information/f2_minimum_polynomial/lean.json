@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
-  "source_sha256": "0d7877091506699b8bce07411c0e50db92d821394a10620fb77b3bd86fd74110",
+  "source": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+  "source_sha256": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e",
   "direct_imports": {
-    "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
+    "lean4/WitnessedDifference/F2/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
   },
   "import_closure": {
-    "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+    "lean4/WitnessedDifference/F2/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
     "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
     "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
     "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",

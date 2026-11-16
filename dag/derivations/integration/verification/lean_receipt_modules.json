@@ -4335,6 +4335,97 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.HilbertLiftCompletion",
+      "namespace": "WitnessedDifference.HilbertLiftCompletion.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ConstructiveRationalHost"],
+      "receipt": "dag/derivations/10_quantum_intake/hilbert_lift_completion/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.BornNormalizationLaws",
+      "namespace": "WitnessedDifference.BornNormalizationLaws.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ConditionalCoordinateLift", "WitnessedDifference.ShadowPhaseBlindDescent"],
+      "receipt": "dag/derivations/10_quantum_intake/born_normalization_laws/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.F2.FundamentalCalculus",
+      "namespace": "WitnessedDifference.F2.FundamentalCalculus.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.F2.IntervalDomain"],
+      "receipt": "dag/derivations/09_information/f2_fundamental_calculus/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.F2.DyadicSchedules",
+      "namespace": "WitnessedDifference.F2.DyadicSchedules.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.F2.FundamentalCalculus", "WitnessedDifference.DyadicPresentation"],
+      "receipt": "dag/derivations/09_information/f2_dyadic_schedules/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.F2.ScoreBounds",
+      "namespace": "WitnessedDifference.F2.ScoreBounds.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.F2.DyadicSchedules", "WitnessedDifference.F2.MinimumPolynomial"],
+      "receipt": "dag/derivations/09_information/f2_score_bounds/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.F2.CompatibilityProbe",
+      "namespace": "WitnessedDifference.F2.CompatibilityProbe.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ActivationScore"],
+      "receipt": "dag/derivations/09_information/f2_real_host_audit/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.F2.RealHostReductions",
+      "namespace": "WitnessedDifference.F2.RealHostReductions.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.F2.ScoreBounds", "WitnessedDifference.F2.CompatibilityProbe"],
+      "receipt": "dag/derivations/09_information/f2_real_host_decision/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.IncrementalF2Repair",
+      "namespace": "WitnessedDifference.IncrementalF2Repair.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.F2WitnessTrichotomy"],
+      "receipt": "dag/derivations/11_registered_modules/incremental_f2_repair/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.RationalLorentzBoost",
+      "namespace": "WitnessedDifference.RationalLorentzBoost.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/11_registered_modules/rational_lorentz_boost/lean.json"
+    },
+    {
+      "module": "NumberTheory.FermatPrimes",
+      "namespace": "NumberTheory.FermatPrimes.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/11_registered_modules/fermat_primes/lean.json"
+    },
+    {
+      "module": "OmegaCodex.WitnessedPackageComposition",
+      "namespace": "OmegaCodex.WitnessedPackageComposition.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["OmegaCodex.Presentation", "Computation.ReachCertificate", "ProjectionObstruction.DualWitness.GeneralCertificate", "Computation.CircuitCounting", "WitnessedDifference.BehavioralQuotient", "Computation.TuringRewriting", "Computation.PolyTimeClasses", "WitnessedDifference.ProbeAcquisition"],
+      "receipt": "dag/derivations/11_registered_modules/witnessed_package_composition/lean.json"
+    },
+    {
+      "module": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
+      "namespace": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/11_registered_modules/involution_primitive_trial/lean.json"
+    },
+    {
+      "module": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
+      "namespace": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/11_registered_modules/post_merge_review_checks/lean.json"
     }
   ]
 }

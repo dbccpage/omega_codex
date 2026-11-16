@@ -1,23 +1,23 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
-  "source_sha256": "d266965740d555655ed012e332d4fdf606f4a8437f816fba9425fe9512375c42",
+  "source_sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd",
   "direct_imports": {
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
     "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
-    "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean": "0d7877091506699b8bce07411c0e50db92d821394a10620fb77b3bd86fd74110"
+    "lean4/WitnessedDifference/F2/MinimumPolynomial.lean": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e"
   },
   "import_closure": {
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
     "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
-    "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean": "0d7877091506699b8bce07411c0e50db92d821394a10620fb77b3bd86fd74110",
+    "lean4/WitnessedDifference/F2/MinimumPolynomial.lean": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e",
     "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
     "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
-    "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+    "lean4/WitnessedDifference/F2/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
     "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
     "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
     "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",

@@ -1,0 +1,200 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/IncrementalF2Repair.lean",
+  "source_sha256": "f3ae9549932f8a297da3d95373da0046386dcafeac618aa1d78a7163868a37a1",
+  "direct_imports": {
+    "lean4/WitnessedDifference/F2WitnessTrichotomy.lean": "31804958d4f02035ef4ff57fb1d7864a444748e607c23c4bc32edc55e4a63006"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/F2WitnessTrichotomy.lean": "31804958d4f02035ef4ff57fb1d7864a444748e607c23c4bc32edc55e4a63006",
+    "lean4/WitnessedDifference/FiniteWindowObstruction.lean": "0f64cbcb0ef2b7a73a9952340d1997916dd6bcc0fcc4f3aaa0b5fa6b169cdf20"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 47,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "syndrome_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flat_after_repair_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaugeExact_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extractor_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separator_of_nonzero_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_iff_pairings_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dualBasis_step_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runSteps_maintains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyT_rowUpdate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toggleEntry_breaks_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cocycle_survives_rowUpdate_of_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cocycle_vadd_repair_rowUpdate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matMulRow_rowUpdate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rowAdd_preserves_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_mulRow_is_cocycle": [],
+    "tri_static_cocycle_ok": [
+      "propext"
+    ],
+    "tri_toggle_breaks_static_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_cocycle1_ok": [
+      "propext"
+    ],
+    "diamond_cocycle2_ok": [
+      "propext"
+    ],
+    "diamond_toggle_vadd_repaired": [
+      "propext",
+      "Quot.sound"
+    ],
+    "colAdd_self_cancel": [
+      "Quot.sound"
+    ],
+    "vecAddBit_self_cancel": [
+      "Quot.sound"
+    ],
+    "rowAdd_self_cancel": [
+      "Quot.sound"
+    ],
+    "coupled_colAdd_rowAdd_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_preserves_chainLaw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_chainLaw_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_cocycle_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_flat_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_chainLaw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncoupled_diamond_breaks_chainLaw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_diamond_preserves_chainLaw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vaddVec_zeroVec_left": [
+      "Quot.sound"
+    ],
+    "matVec_zeroVec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_zeroMat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_vaddVec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matVec_matMul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isZeroVec_eq_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_mul_shear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coupled_matVec_shear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shear_preserves_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaugeShift_preserves_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkedCochainDelta_preserves_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepCoupledEdit_preserves_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runCoupledTrace_preserves_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamondInitState_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_shears_noncommuting": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

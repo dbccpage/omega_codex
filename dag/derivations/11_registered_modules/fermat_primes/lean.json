@@ -1,0 +1,239 @@
+{
+  "verified": true,
+  "source": "lean4/NumberTheory/FermatPrimes.lean",
+  "source_sha256": "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 59,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fermatNum_pos": [],
+    "fermatProd_add_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermatProd_add_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermatNum_ge_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermatNum_mod_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_two_dvd_fermatNum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermatNum_dvd_fermatProd": [
+      "propext"
+    ],
+    "fermat_coprime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dvd_mul_left_of_dvd": [
+      "propext"
+    ],
+    "dvd_mul_right_of_dvd": [
+      "propext"
+    ],
+    "isPrime_ge_two": [],
+    "isPrime_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "euclid_prime_dvd_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binom_eq_zero_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binom_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binom_mul_fact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_not_dvd_fact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_dvd_binom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natSum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natSum_mul_left": [
+      "propext"
+    ],
+    "natSum_dvd": [
+      "propext"
+    ],
+    "natSum_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_one_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_prime_succ_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_prime_mod_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod_add_cancel_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_little_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_pow_two_mul_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_mod_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_odd_of_sq_mod_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "order_pow_two_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_prime_ge_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod_pred_of_dvd_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_pred_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_mod_congr": [
+      "propext"
+    ],
+    "fermat_factor_euler": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_factor_lucas": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_factor_lucas_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "noDivFuel_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isPrime_of_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_0_prime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_1_prime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_2_prime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_3_prime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_4_prime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_coprime_3_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_641": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dvd_641_fermat5": [
+      "propext"
+    ],
+    "lucas_641_mod_128": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstDiv_dvd": [
+      "propext"
+    ],
+    "firstDiv_ge_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstDiv_no_lt_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_prime_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermatNum_half_exp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pepin_sufficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermatNum_mod_12": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pepin_necessary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pepin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pepin_fermat_1": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
