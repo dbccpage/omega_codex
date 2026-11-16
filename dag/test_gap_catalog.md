@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3060 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3079 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3060 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3079 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3060 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3079 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3060 | 100.0% |
-| Unconditionally Perfected Nodes | 525 | 17.2% |
+| Total Derivation DAG Nodes Audited | 3079 | 100.0% |
+| Unconditionally Perfected Nodes | 525 | 17.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2527 | 82.6% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2546 | 82.7% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
@@ -25,7 +25,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 170 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 155 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 174 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -4617,7 +4617,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 573.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 592.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -53012,7 +53012,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (21 Nodes)
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (40 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -53992,6 +53992,196 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-9800` — BOOKED-PHASE-KERNEL: Booked-phase branch kernel: booking a prefix of a Boolean phase presentation into 2^k AQ branches
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9801` — BOOKED-PHASE-AQ-EVALUATOR: Exact evaluator for affine-quadratic phase sums with a polynomial step bound
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 59 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9802` — BOOKED-PHASE-CLIFFORD-AMPLITUDE: Clifford circuits compile to affine-quadratic path sums (amplitude-level Gottesman-Knill)
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9803` — BOOKED-PHASE-BOOKING-COMPARISON: Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9804` — BOOKED-PHASE-AFFINE-BOOKING: Booking affine forms instead of coordinates
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9805` — BOOKED-PHASE-CCZ-COMPILER: Clifford+CCZ circuits compile with one booked form per CCZ gate
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9806` — BOOKED-PHASE-SUPPORT-AWARE-REDUCTION: Support-aware reduction of booked cubic terms
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9807` — BOOKED-PHASE-AFFINE-VS-COORDINATE: Affine booking can be smaller than coordinate booking
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9808` — BOOKED-PHASE-BOOKING-LOWER-BOUND: Third-difference lower bound for affine booking
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9809` — BOOKED-PHASE-TWO-CCZ-MINIMUM: Two disjoint CCZ phases need two affine bookings
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9810` — BOOKED-PHASE-BOOKING-INVARIANCE: Bookability is invariant under invertible affine changes of variables
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9811` — BOOKED-PHASE-AQ-EQUIVALENCE: Pointwise equivalence test for affine-quadratic presentations
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9812` — BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE: Output-state equivalence of Clifford circuits from the zero state
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9813` — BOOKED-PHASE-CHOI-INNER-PRODUCT: The Choi inner product of two Clifford circuits as one AQ evaluation
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9814` — BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE: Clifford map equivalence up to a nonzero scalar
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9815` — BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE: Normalised Clifford map equivalence up to a global phase
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9816` — BOOKED-PHASE-CCZ-MAP-EQUIVALENCE: Clifford+CCZ map equivalence up to a phase
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9817` — BOOKED-PHASE-SCALED-UNITARITY: Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9818` — BOOKED-PHASE-CHECKED-EQUIVALENCE: Checked equivalence procedures that refuse malformed circuits
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -54655,6 +54845,25 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9719` | `WIR-INVOLUTION-PRIMITIVE-TRIAL` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9720` | `WIR-INVOLUTION-POST-MERGE-REVIEW` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9800` | `BOOKED-PHASE-KERNEL` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9801` | `BOOKED-PHASE-AQ-EVALUATOR` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9802` | `BOOKED-PHASE-CLIFFORD-AMPLITUDE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 33 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9803` | `BOOKED-PHASE-BOOKING-COMPARISON` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9804` | `BOOKED-PHASE-AFFINE-BOOKING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9805` | `BOOKED-PHASE-CCZ-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9806` | `BOOKED-PHASE-SUPPORT-AWARE-REDUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9807` | `BOOKED-PHASE-AFFINE-VS-COORDINATE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9808` | `BOOKED-PHASE-BOOKING-LOWER-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9809` | `BOOKED-PHASE-TWO-CCZ-MINIMUM` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9810` | `BOOKED-PHASE-BOOKING-INVARIANCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9811` | `BOOKED-PHASE-AQ-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9812` | `BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9813` | `BOOKED-PHASE-CHOI-INNER-PRODUCT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9814` | `BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9815` | `BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9816` | `BOOKED-PHASE-CCZ-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9817` | `BOOKED-PHASE-SCALED-UNITARITY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9818` | `BOOKED-PHASE-CHECKED-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3000` | `INTAKE-HUB-2026-11-16` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3001` | `INTAKE-3001` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3002` | `INTAKE-3002` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |

@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Booked-phase modules registered as known results
+
+[DER-9800 to DER-9818](atlas_claim_ledger.md#der-9800) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md).
+
+Registered the 18 booked-phase Lean modules kept in `dag/derivations/10_quantum_intake/booked_phase/` as namespaced copies under `lean4/BookedPhase/`, one node each, with fresh receipts (385 theorems, axioms within propext and Quot.sound), a Rust replay and one statement mutation per module. Status: known results, verified; the referees found no new mathematics (booking size is linear rank or strength, the lower bounds are slice-rank criteria, the equivalence tests are the stabilizer/Choi test). DER-9818 is new: checked wrappers that return a typed invalid verdict for malformed circuits, added after the external review of PR #257. The kept folder is pinned by a retention test, and its scripts are executable again.
+
 ## Rational form transport and the coordinate square criterion
 
 [DER-9164](atlas_claim_ledger.md#der-9164) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).
