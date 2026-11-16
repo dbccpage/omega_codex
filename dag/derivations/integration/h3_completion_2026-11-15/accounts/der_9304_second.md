@@ -96,4 +96,4 @@ The concrete converse, the pair-search call, the one-state size gap, and the one
 
 ## Close
 
-The seed row is recovery=full. On the one concrete step, terms plus assertions minus the size of what is given equals 1 and the class count does not fall.
+The seed row is recovery=partial. On the one concrete step, terms plus assertions minus the size of what is given equals 1 and the class count does not fall.

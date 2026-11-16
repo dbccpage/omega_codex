@@ -1,1 +1,830 @@
 path	derivation	byte_home	lean_inventory_status
+code/eighth/__init__.py	eighth	archive-match	
+code/eighth/__main__.py	eighth	archive-match	
+code/eighth/changes.py	eighth	archive-match	
+code/eighth/cost.py	eighth	archive-match	
+code/eighth/evidence.py	eighth	archive-match	
+code/eighth/explore.py	eighth	archive-match	
+code/eighth/follows.py	eighth	archive-match	
+code/eighth/invariants.py	eighth	archive-match	
+code/eighth/leanreport.py	eighth	archive-match	
+code/eighth/orbits.py	eighth	archive-match	
+code/eighth/reach.py	eighth	archive-match	
+code/eighth/state.py	eighth	archive-match	
+code/fifth/__init__.py	fifth	archive-match	
+code/fifth/__main__.py	fifth	archive-match	
+code/fifth/changes.py	fifth	archive-match	
+code/fifth/cost.py	fifth	archive-match	
+code/fifth/evidence.py	fifth	archive-match	
+code/fifth/explore.py	fifth	archive-match	
+code/fifth/follows.py	fifth	archive-match	
+code/fifth/invariants.py	fifth	archive-match	
+code/fifth/leanreport.py	fifth	archive-match	
+code/fifth/orbits.py	fifth	archive-match	
+code/fifth/reach.py	fifth	archive-match	
+code/fifth/state.py	fifth	archive-match	
+code/fourth/__init__.py	fourth	archive-match	
+code/fourth/__main__.py	fourth	archive-match	
+code/fourth/changes.py	fourth	archive-match	
+code/fourth/cost.py	fourth	archive-match	
+code/fourth/evidence.py	fourth	archive-match	
+code/fourth/explore.py	fourth	archive-match	
+code/fourth/follows.py	fourth	archive-match	
+code/fourth/invariants.py	fourth	archive-match	
+code/fourth/leanreport.py	fourth	archive-match	
+code/fourth/orbits.py	fourth	archive-match	
+code/fourth/reach.py	fourth	archive-match	
+code/fourth/state.py	fourth	archive-match	
+code/generate_eighth.py	eighth	archive-match	
+code/generate_fifth.py	fifth	archive-match	
+code/generate_fourth.py	fourth	archive-match	
+code/generate_second.py	second	archive-match	
+code/generate_sixteenth.py	sixteenth	archive-match	
+code/generate_sixth.py	sixth	archive-match	
+code/generate_third.py	third	archive-match	
+code/generate.py	base	archive-match	
+code/lean_report_eighth.py	eighth	archive-match	
+code/lean_report_fifth.py	fifth	archive-match	
+code/lean_report_fourth.py	fourth	archive-match	
+code/lean_report_second.py	second	archive-match	
+code/lean_report_sixteenth.py	sixteenth	archive-match	
+code/lean_report_sixth.py	sixth	archive-match	
+code/lean_report_third.py	third	archive-match	
+code/lean_report_twentyfifth.py	twentyfifth	archive-match	
+code/lean_report_twentythird.py	twentythird	archive-match	
+code/lean_report.py	base	archive-match	
+code/run_twentyfifth.py	twentyfifth	archive-match	
+code/run_twentythird.py	twentythird	archive-match	
+code/second/__init__.py	second	archive-match	
+code/second/__main__.py	second	archive-match	
+code/second/changes.py	second	archive-match	
+code/second/cost.py	second	archive-match	
+code/second/evidence.py	second	archive-match	
+code/second/explore.py	second	archive-match	
+code/second/follows.py	second	archive-match	
+code/second/invariants.py	second	archive-match	
+code/second/leanreport.py	second	archive-match	
+code/second/orbits.py	second	archive-match	
+code/second/reach.py	second	archive-match	
+code/sixteenth/__init__.py	sixteenth	archive-match	
+code/sixteenth/__main__.py	sixteenth	archive-match	
+code/sixteenth/changes.py	sixteenth	archive-match	
+code/sixteenth/cost.py	sixteenth	archive-match	
+code/sixteenth/evidence.py	sixteenth	archive-match	
+code/sixteenth/explore.py	sixteenth	archive-match	
+code/sixteenth/follows.py	sixteenth	archive-match	
+code/sixteenth/invariants.py	sixteenth	archive-match	
+code/sixteenth/leanreport.py	sixteenth	archive-match	
+code/sixteenth/leftover.py	sixteenth	archive-match	
+code/sixteenth/orbits.py	sixteenth	archive-match	
+code/sixteenth/reach.py	sixteenth	archive-match	
+code/sixteenth/state.py	sixteenth	archive-match	
+code/sixth/__init__.py	sixth	archive-match	
+code/sixth/__main__.py	sixth	archive-match	
+code/sixth/changes.py	sixth	archive-match	
+code/sixth/cost.py	sixth	archive-match	
+code/sixth/evidence.py	sixth	archive-match	
+code/sixth/explore.py	sixth	archive-match	
+code/sixth/follows.py	sixth	archive-match	
+code/sixth/invariants.py	sixth	archive-match	
+code/sixth/leanreport.py	sixth	archive-match	
+code/sixth/orbits.py	sixth	archive-match	
+code/sixth/reach.py	sixth	archive-match	
+code/sixth/state.py	sixth	archive-match	
+code/third/__init__.py	third	archive-match	
+code/third/__main__.py	third	archive-match	
+code/third/changes.py	third	archive-match	
+code/third/cost.py	third	archive-match	
+code/third/evidence.py	third	archive-match	
+code/third/explore.py	third	archive-match	
+code/third/follows.py	third	archive-match	
+code/third/invariants.py	third	archive-match	
+code/third/leanreport.py	third	archive-match	
+code/third/orbits.py	third	archive-match	
+code/third/reach.py	third	archive-match	
+code/twentyfifth/__init__.py	twentyfifth	archive-match	
+code/twentyfifth/__main__.py	twentyfifth	archive-match	
+code/twentyfifth/cost.py	twentyfifth	archive-match	
+code/twentyfifth/embed.py	twentyfifth	archive-match	
+code/twentyfifth/evidence.py	twentyfifth	archive-match	
+code/twentyfifth/explore.py	twentyfifth	archive-match	
+code/twentyfifth/follows.py	twentyfifth	archive-match	
+code/twentyfifth/leanreport.py	twentyfifth	pin-delta	
+code/twentyfifth/orbits.py	twentyfifth	archive-match	
+code/twentyfifth/reach.py	twentyfifth	archive-match	
+code/twentyfifth/readings.py	twentyfifth	archive-match	
+code/twentyfifth/state.py	twentyfifth	archive-match	
+code/twentyfifth/told.py	twentyfifth	archive-match	
+code/twentythird/__init__.py	twentythird	archive-match	
+code/twentythird/__main__.py	twentythird	archive-match	
+code/twentythird/cost.py	twentythird	archive-match	
+code/twentythird/embed.py	twentythird	archive-match	
+code/twentythird/evidence.py	twentythird	archive-match	
+code/twentythird/explore.py	twentythird	archive-match	
+code/twentythird/follows.py	twentythird	archive-match	
+code/twentythird/leanreport.py	twentythird	pin-delta	
+code/twentythird/orbits.py	twentythird	archive-match	
+code/twentythird/reach.py	twentythird	archive-match	
+code/twentythird/readings.py	twentythird	archive-match	
+code/twentythird/state.py	twentythird	archive-match	
+code/xry/__init__.py	base	archive-match	
+code/xry/__main__.py	base	archive-match	
+code/xry/changes.py	base	archive-match	
+code/xry/cost.py	base	archive-match	
+code/xry/evidence.py	base	archive-match	
+code/xry/explore.py	base	archive-match	
+code/xry/follows.py	base	archive-match	
+code/xry/gate.py	base	archive-match	
+code/xry/leanreport.py	base	archive-match	
+code/xry/orbits.py	base	archive-match	
+code/xry/state.py	base	archive-match	
+evidence/added_anchored_with_bra.csv	base	archive-match	
+evidence/added_anchored_without_bra.csv	base	archive-match	
+evidence/added_free_with_bra.csv	base	archive-match	
+evidence/added_free_without_bra.csv	base	archive-match	
+evidence/attempts_bound3_anchored_with_bra.jsonl	base	archive-match	
+evidence/attempts_bound3_anchored_without_bra.jsonl	base	archive-match	
+evidence/attempts_bound3_free_with_bra.jsonl	base	archive-match	
+evidence/attempts_bound3_free_without_bra.jsonl	base	archive-match	
+evidence/counts.csv	base	archive-match	
+evidence/eighth/added_bound2_rounds8_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound2_rounds8_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound2_rounds8_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound2_rounds8_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound3_rounds5_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound3_rounds5_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound3_rounds6_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound3_rounds6_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound3_rounds6_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound3_rounds6_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound4_rounds5_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/added_bound4_rounds5_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/attempts_bound2_rounds3_anchored_with_bra.jsonl	eighth	archive-match	
+evidence/eighth/attempts_bound2_rounds3_anchored_without_bra.jsonl	eighth	archive-match	
+evidence/eighth/attempts_bound2_rounds3_free_with_bra.jsonl	eighth	archive-match	
+evidence/eighth/attempts_bound2_rounds3_free_without_bra.jsonl	eighth	archive-match	
+evidence/eighth/counts.csv	eighth	archive-match	
+evidence/eighth/follows_bound2_rounds8_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound2_rounds8_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound2_rounds8_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound2_rounds8_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound3_rounds5_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound3_rounds5_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound3_rounds6_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound3_rounds6_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound3_rounds6_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound3_rounds6_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound4_rounds5_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/follows_bound4_rounds5_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound2_rounds8_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound2_rounds8_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound2_rounds8_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound2_rounds8_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound3_rounds5_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound3_rounds5_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound3_rounds6_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound3_rounds6_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound3_rounds6_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound3_rounds6_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound4_rounds5_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/frontier_bound4_rounds5_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/given.json	eighth	archive-match	
+evidence/eighth/lean_axioms.txt	eighth	archive-match	
+evidence/eighth/MANIFEST.sha256	eighth	archive-match	
+evidence/eighth/reach_bound2_rounds4_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/reach_bound2_rounds4_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/reach_bound2_rounds4_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/reach_bound2_rounds4_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound2_rounds8_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound2_rounds8_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound2_rounds8_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound2_rounds8_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound3_rounds5_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound3_rounds5_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound3_rounds6_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound3_rounds6_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound3_rounds6_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound3_rounds6_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound4_rounds5_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/results_bound4_rounds5_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound2_rounds8_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound2_rounds8_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound2_rounds8_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound2_rounds8_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound3_rounds5_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound3_rounds5_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound3_rounds6_anchored_with_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound3_rounds6_anchored_without_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound3_rounds6_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound3_rounds6_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound4_rounds5_free_with_bra.csv	eighth	archive-match	
+evidence/eighth/rounds_bound4_rounds5_free_without_bra.csv	eighth	archive-match	
+evidence/eighth/summary.json	eighth	archive-match	
+evidence/fifth/added_bound2_rounds100_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound2_rounds100_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound2_rounds100_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound2_rounds100_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound3_rounds12_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound3_rounds12_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound3_rounds12_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound3_rounds12_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound4_rounds8_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound4_rounds8_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound5_rounds8_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/added_bound5_rounds8_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/attempts_bound2_rounds4_anchored_with_bra.jsonl	fifth	archive-match	
+evidence/fifth/attempts_bound2_rounds4_anchored_without_bra.jsonl	fifth	archive-match	
+evidence/fifth/attempts_bound2_rounds4_free_with_bra.jsonl	fifth	archive-match	
+evidence/fifth/attempts_bound2_rounds4_free_without_bra.jsonl	fifth	archive-match	
+evidence/fifth/counts.csv	fifth	archive-match	
+evidence/fifth/follows_bound2_rounds100_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound2_rounds100_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound2_rounds100_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound2_rounds100_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound3_rounds12_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound3_rounds12_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound3_rounds12_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound3_rounds12_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound4_rounds8_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound4_rounds8_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound5_rounds8_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/follows_bound5_rounds8_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound2_rounds100_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound2_rounds100_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound2_rounds100_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound2_rounds100_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound3_rounds12_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound3_rounds12_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound3_rounds12_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound3_rounds12_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound4_rounds8_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound4_rounds8_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound5_rounds8_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/frontier_bound5_rounds8_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/given.json	fifth	archive-match	
+evidence/fifth/lean_axioms.txt	fifth	archive-match	
+evidence/fifth/MANIFEST.sha256	fifth	archive-match	
+evidence/fifth/reach_bound3_rounds6_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/reach_bound3_rounds6_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/reach_bound3_rounds6_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/reach_bound3_rounds6_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound2_rounds100_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound2_rounds100_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound2_rounds100_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound2_rounds100_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound3_rounds12_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound3_rounds12_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound3_rounds12_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound3_rounds12_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound4_rounds8_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound4_rounds8_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound5_rounds8_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/results_bound5_rounds8_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound2_rounds100_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound2_rounds100_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound2_rounds100_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound2_rounds100_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound3_rounds12_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound3_rounds12_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound3_rounds12_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound3_rounds12_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound4_rounds8_anchored_with_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound4_rounds8_anchored_without_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound5_rounds8_free_with_bra.csv	fifth	archive-match	
+evidence/fifth/rounds_bound5_rounds8_free_without_bra.csv	fifth	archive-match	
+evidence/fifth/summary.json	fifth	archive-match	
+evidence/follows_anchored_with_bra.csv	base	archive-match	
+evidence/follows_anchored_without_bra.csv	base	archive-match	
+evidence/follows_free_with_bra.csv	base	archive-match	
+evidence/follows_free_without_bra.csv	base	archive-match	
+evidence/fourth/added_bound2_rounds100_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound2_rounds100_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound2_rounds100_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound2_rounds100_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound3_rounds12_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound3_rounds12_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound3_rounds12_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound3_rounds12_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound4_rounds8_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound4_rounds8_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound5_rounds8_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/added_bound5_rounds8_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/attempts_bound2_rounds6_anchored_with_bra.jsonl	fourth	archive-match	
+evidence/fourth/attempts_bound2_rounds6_anchored_without_bra.jsonl	fourth	archive-match	
+evidence/fourth/attempts_bound2_rounds6_free_with_bra.jsonl	fourth	archive-match	
+evidence/fourth/attempts_bound2_rounds6_free_without_bra.jsonl	fourth	archive-match	
+evidence/fourth/counts.csv	fourth	archive-match	
+evidence/fourth/follows_bound2_rounds100_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound2_rounds100_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound2_rounds100_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound2_rounds100_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound3_rounds12_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound3_rounds12_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound3_rounds12_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound3_rounds12_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound4_rounds8_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound4_rounds8_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound5_rounds8_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/follows_bound5_rounds8_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound2_rounds100_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound2_rounds100_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound2_rounds100_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound2_rounds100_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound3_rounds12_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound3_rounds12_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound3_rounds12_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound3_rounds12_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound4_rounds8_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound4_rounds8_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound5_rounds8_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/frontier_bound5_rounds8_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/given.json	fourth	archive-match	
+evidence/fourth/lean_axioms.txt	fourth	archive-match	
+evidence/fourth/MANIFEST.sha256	fourth	archive-match	
+evidence/fourth/reach_bound3_rounds6_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/reach_bound3_rounds6_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/reach_bound3_rounds6_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/reach_bound3_rounds6_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound2_rounds100_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound2_rounds100_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound2_rounds100_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound2_rounds100_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound3_rounds12_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound3_rounds12_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound3_rounds12_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound3_rounds12_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound4_rounds8_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound4_rounds8_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound5_rounds8_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/results_bound5_rounds8_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound2_rounds100_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound2_rounds100_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound2_rounds100_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound2_rounds100_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound3_rounds12_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound3_rounds12_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound3_rounds12_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound3_rounds12_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound4_rounds8_anchored_with_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound4_rounds8_anchored_without_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound5_rounds8_free_with_bra.csv	fourth	archive-match	
+evidence/fourth/rounds_bound5_rounds8_free_without_bra.csv	fourth	archive-match	
+evidence/fourth/summary.json	fourth	archive-match	
+evidence/frontier_anchored_with_bra.csv	base	archive-match	
+evidence/frontier_anchored_without_bra.csv	base	archive-match	
+evidence/frontier_free_with_bra.csv	base	archive-match	
+evidence/frontier_free_without_bra.csv	base	archive-match	
+evidence/given.json	base	archive-match	
+evidence/lean_axioms.txt	base	archive-match	
+evidence/MANIFEST.sha256	base	archive-match	
+evidence/results_anchored_with_bra.csv	base	archive-match	
+evidence/results_anchored_without_bra.csv	base	archive-match	
+evidence/results_free_with_bra.csv	base	archive-match	
+evidence/results_free_without_bra.csv	base	archive-match	
+evidence/rounds_anchored_with_bra.csv	base	archive-match	
+evidence/rounds_anchored_without_bra.csv	base	archive-match	
+evidence/rounds_free_with_bra.csv	base	archive-match	
+evidence/rounds_free_without_bra.csv	base	archive-match	
+evidence/second/added_anchored_with_bra.csv	second	archive-match	
+evidence/second/added_anchored_without_bra.csv	second	archive-match	
+evidence/second/added_free_with_bra.csv	second	archive-match	
+evidence/second/added_free_without_bra.csv	second	archive-match	
+evidence/second/attempts_bound3_anchored_with_bra.jsonl	second	archive-match	
+evidence/second/attempts_bound3_anchored_without_bra.jsonl	second	archive-match	
+evidence/second/attempts_bound3_free_with_bra.jsonl	second	archive-match	
+evidence/second/attempts_bound3_free_without_bra.jsonl	second	archive-match	
+evidence/second/counts.csv	second	archive-match	
+evidence/second/follows_anchored_with_bra.csv	second	archive-match	
+evidence/second/follows_anchored_without_bra.csv	second	archive-match	
+evidence/second/follows_free_with_bra.csv	second	archive-match	
+evidence/second/follows_free_without_bra.csv	second	archive-match	
+evidence/second/frontier_anchored_with_bra.csv	second	archive-match	
+evidence/second/frontier_anchored_without_bra.csv	second	archive-match	
+evidence/second/frontier_free_with_bra.csv	second	archive-match	
+evidence/second/frontier_free_without_bra.csv	second	archive-match	
+evidence/second/given.json	second	archive-match	
+evidence/second/lean_axioms.txt	second	archive-match	
+evidence/second/MANIFEST.sha256	second	archive-match	
+evidence/second/reach_bound3_anchored_with_bra.csv	second	archive-match	
+evidence/second/reach_bound3_anchored_without_bra.csv	second	archive-match	
+evidence/second/reach_bound3_free_with_bra.csv	second	archive-match	
+evidence/second/reach_bound3_free_without_bra.csv	second	archive-match	
+evidence/second/results_anchored_with_bra.csv	second	archive-match	
+evidence/second/results_anchored_without_bra.csv	second	archive-match	
+evidence/second/results_free_with_bra.csv	second	archive-match	
+evidence/second/results_free_without_bra.csv	second	archive-match	
+evidence/second/rounds_anchored_with_bra.csv	second	archive-match	
+evidence/second/rounds_anchored_without_bra.csv	second	archive-match	
+evidence/second/rounds_free_with_bra.csv	second	archive-match	
+evidence/second/rounds_free_without_bra.csv	second	archive-match	
+evidence/second/summary.json	second	archive-match	
+evidence/sixteenth/alternatives.json	sixteenth	archive-match	
+evidence/sixteenth/attempts_bound2_rounds3.jsonl	sixteenth	archive-match	
+evidence/sixteenth/counts.csv	sixteenth	archive-match	
+evidence/sixteenth/follows_bound2_rounds10.csv	sixteenth	archive-match	
+evidence/sixteenth/follows_bound3_rounds8.csv	sixteenth	archive-match	
+evidence/sixteenth/follows_bound4_rounds7.csv	sixteenth	archive-match	
+evidence/sixteenth/frontier_bound2_rounds10.csv	sixteenth	archive-match	
+evidence/sixteenth/frontier_bound3_rounds8.csv	sixteenth	archive-match	
+evidence/sixteenth/frontier_bound4_rounds7.csv	sixteenth	archive-match	
+evidence/sixteenth/given.json	sixteenth	archive-match	
+evidence/sixteenth/lean_axioms.txt	sixteenth	archive-match	
+evidence/sixteenth/MANIFEST.sha256	sixteenth	archive-match	
+evidence/sixteenth/reach_bound3_rounds5.csv	sixteenth	archive-match	
+evidence/sixteenth/results_bound2_rounds10.csv	sixteenth	archive-match	
+evidence/sixteenth/results_bound3_rounds8.csv	sixteenth	archive-match	
+evidence/sixteenth/results_bound4_rounds7.csv	sixteenth	archive-match	
+evidence/sixteenth/rounds_bound2_rounds10.csv	sixteenth	archive-match	
+evidence/sixteenth/rounds_bound3_rounds8.csv	sixteenth	archive-match	
+evidence/sixteenth/rounds_bound4_rounds7.csv	sixteenth	archive-match	
+evidence/sixteenth/summary.json	sixteenth	archive-match	
+evidence/sixth/added_bound2_rounds20_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound2_rounds20_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound2_rounds20_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound2_rounds20_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound3_rounds9_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound3_rounds9_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound3_rounds9_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound3_rounds9_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound4_rounds8_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound4_rounds8_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound5_rounds8_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/added_bound5_rounds8_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/attempts_bound2_rounds3_anchored_with_bra.jsonl	sixth	archive-match	
+evidence/sixth/attempts_bound2_rounds3_anchored_without_bra.jsonl	sixth	archive-match	
+evidence/sixth/attempts_bound2_rounds3_free_with_bra.jsonl	sixth	archive-match	
+evidence/sixth/attempts_bound2_rounds3_free_without_bra.jsonl	sixth	archive-match	
+evidence/sixth/counts.csv	sixth	archive-match	
+evidence/sixth/follows_bound2_rounds20_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound2_rounds20_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound2_rounds20_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound2_rounds20_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound3_rounds9_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound3_rounds9_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound3_rounds9_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound3_rounds9_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound4_rounds8_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound4_rounds8_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound5_rounds8_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/follows_bound5_rounds8_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound2_rounds20_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound2_rounds20_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound2_rounds20_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound2_rounds20_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound3_rounds9_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound3_rounds9_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound3_rounds9_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound3_rounds9_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound4_rounds8_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound4_rounds8_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound5_rounds8_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/frontier_bound5_rounds8_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/given.json	sixth	archive-match	
+evidence/sixth/lean_axioms.txt	sixth	archive-match	
+evidence/sixth/MANIFEST.sha256	sixth	archive-match	
+evidence/sixth/reach_bound3_rounds4_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/reach_bound3_rounds4_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/reach_bound3_rounds4_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/reach_bound3_rounds4_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound2_rounds20_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound2_rounds20_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound2_rounds20_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound2_rounds20_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound3_rounds9_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound3_rounds9_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound3_rounds9_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound3_rounds9_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound4_rounds8_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound4_rounds8_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound5_rounds8_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/results_bound5_rounds8_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound2_rounds20_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound2_rounds20_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound2_rounds20_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound2_rounds20_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound3_rounds9_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound3_rounds9_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound3_rounds9_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound3_rounds9_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound4_rounds8_anchored_with_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound4_rounds8_anchored_without_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound5_rounds8_free_with_bra.csv	sixth	archive-match	
+evidence/sixth/rounds_bound5_rounds8_free_without_bra.csv	sixth	archive-match	
+evidence/sixth/summary.json	sixth	archive-match	
+evidence/summary.json	base	archive-match	
+evidence/third/added_anchored_with_bra.csv	third	archive-match	
+evidence/third/added_anchored_without_bra.csv	third	archive-match	
+evidence/third/added_free_with_bra.csv	third	archive-match	
+evidence/third/added_free_without_bra.csv	third	archive-match	
+evidence/third/attempts_bound3_anchored_with_bra.jsonl	third	archive-match	
+evidence/third/attempts_bound3_anchored_without_bra.jsonl	third	archive-match	
+evidence/third/attempts_bound3_free_with_bra.jsonl	third	archive-match	
+evidence/third/attempts_bound3_free_without_bra.jsonl	third	archive-match	
+evidence/third/counts.csv	third	archive-match	
+evidence/third/follows_anchored_with_bra.csv	third	archive-match	
+evidence/third/follows_anchored_without_bra.csv	third	archive-match	
+evidence/third/follows_free_with_bra.csv	third	archive-match	
+evidence/third/follows_free_without_bra.csv	third	archive-match	
+evidence/third/frontier_anchored_with_bra.csv	third	archive-match	
+evidence/third/frontier_anchored_without_bra.csv	third	archive-match	
+evidence/third/frontier_free_with_bra.csv	third	archive-match	
+evidence/third/frontier_free_without_bra.csv	third	archive-match	
+evidence/third/given.json	third	archive-match	
+evidence/third/lean_axioms.txt	third	archive-match	
+evidence/third/MANIFEST.sha256	third	archive-match	
+evidence/third/reach_bound3_anchored_with_bra.csv	third	archive-match	
+evidence/third/reach_bound3_anchored_without_bra.csv	third	archive-match	
+evidence/third/reach_bound3_free_with_bra.csv	third	archive-match	
+evidence/third/reach_bound3_free_without_bra.csv	third	archive-match	
+evidence/third/results_anchored_with_bra.csv	third	archive-match	
+evidence/third/results_anchored_without_bra.csv	third	archive-match	
+evidence/third/results_free_with_bra.csv	third	archive-match	
+evidence/third/results_free_without_bra.csv	third	archive-match	
+evidence/third/rounds_anchored_with_bra.csv	third	archive-match	
+evidence/third/rounds_anchored_without_bra.csv	third	archive-match	
+evidence/third/rounds_free_with_bra.csv	third	archive-match	
+evidence/third/rounds_free_without_bra.csv	third	archive-match	
+evidence/third/summary.json	third	archive-match	
+evidence/twentyfifth/added_bound2_rounds24.csv	twentyfifth	archive-match	
+evidence/twentyfifth/added_bound3_rounds10.csv	twentyfifth	archive-match	
+evidence/twentyfifth/added_bound5_rounds8.csv	twentyfifth	archive-match	
+evidence/twentyfifth/attempts_bound3_rounds5.jsonl	twentyfifth	archive-match	
+evidence/twentyfifth/counts.csv	twentyfifth	archive-match	
+evidence/twentyfifth/decide.csv	twentyfifth	archive-match	
+evidence/twentyfifth/follows_bound2_rounds24.csv	twentyfifth	archive-match	
+evidence/twentyfifth/follows_bound3_rounds10.csv	twentyfifth	archive-match	
+evidence/twentyfifth/follows_bound5_rounds8.csv	twentyfifth	archive-match	
+evidence/twentyfifth/frontier_bound2_rounds24.csv	twentyfifth	archive-match	
+evidence/twentyfifth/frontier_bound3_rounds10.csv	twentyfifth	archive-match	
+evidence/twentyfifth/frontier_bound5_rounds8.csv	twentyfifth	archive-match	
+evidence/twentyfifth/given.json	twentyfifth	archive-match	
+evidence/twentyfifth/lean_axioms.txt	twentyfifth	archive-match	
+evidence/twentyfifth/MANIFEST.sha256	twentyfifth	archive-match	
+evidence/twentyfifth/reach_bound3_rounds5.csv	twentyfifth	archive-match	
+evidence/twentyfifth/readings.json	twentyfifth	archive-match	
+evidence/twentyfifth/records_bound2_rounds24.csv	twentyfifth	archive-match	
+evidence/twentyfifth/records_bound3_rounds10.csv	twentyfifth	archive-match	
+evidence/twentyfifth/records_bound5_rounds8.csv	twentyfifth	archive-match	
+evidence/twentyfifth/results_bound2_rounds24.csv	twentyfifth	archive-match	
+evidence/twentyfifth/results_bound3_rounds10.csv	twentyfifth	archive-match	
+evidence/twentyfifth/results_bound5_rounds8.csv	twentyfifth	archive-match	
+evidence/twentyfifth/rounds_bound2_rounds24.csv	twentyfifth	archive-match	
+evidence/twentyfifth/rounds_bound3_rounds10.csv	twentyfifth	archive-match	
+evidence/twentyfifth/rounds_bound5_rounds8.csv	twentyfifth	archive-match	
+evidence/twentyfifth/summary.json	twentyfifth	archive-match	
+evidence/twentyfifth/unseen.csv	twentyfifth	archive-match	
+evidence/twentythird/added_bound2_rounds24.csv	twentythird	archive-match	
+evidence/twentythird/added_bound3_rounds10.csv	twentythird	archive-match	
+evidence/twentythird/added_bound5_rounds8.csv	twentythird	archive-match	
+evidence/twentythird/attempts_bound2_rounds3.jsonl	twentythird	archive-match	
+evidence/twentythird/counts.csv	twentythird	archive-match	
+evidence/twentythird/follows_bound2_rounds24.csv	twentythird	archive-match	
+evidence/twentythird/follows_bound3_rounds10.csv	twentythird	archive-match	
+evidence/twentythird/follows_bound5_rounds8.csv	twentythird	archive-match	
+evidence/twentythird/frontier_bound2_rounds24.csv	twentythird	archive-match	
+evidence/twentythird/frontier_bound3_rounds10.csv	twentythird	archive-match	
+evidence/twentythird/frontier_bound5_rounds8.csv	twentythird	archive-match	
+evidence/twentythird/given.json	twentythird	archive-match	
+evidence/twentythird/lean_axioms.txt	twentythird	archive-match	
+evidence/twentythird/MANIFEST.sha256	twentythird	archive-match	
+evidence/twentythird/reach_bound3_rounds4.csv	twentythird	archive-match	
+evidence/twentythird/readings.json	twentythird	archive-match	
+evidence/twentythird/results_bound2_rounds24.csv	twentythird	archive-match	
+evidence/twentythird/results_bound3_rounds10.csv	twentythird	archive-match	
+evidence/twentythird/results_bound5_rounds8.csv	twentythird	archive-match	
+evidence/twentythird/rounds_bound2_rounds24.csv	twentythird	archive-match	
+evidence/twentythird/rounds_bound3_rounds10.csv	twentythird	archive-match	
+evidence/twentythird/rounds_bound5_rounds8.csv	twentythird	archive-match	
+evidence/twentythird/summary.json	twentythird	archive-match	
+lean4_core/Twentyfifth.lean	twentyfifth	archive-match	reference-only
+lean4_core/Twentyfifth/Axioms.lean	twentyfifth	archive-match	reference-only
+lean4_core/Twentyfifth/Balance.lean	twentyfifth	archive-match	partial
+lean4_core/Twentyfifth/Blind.lean	twentyfifth	archive-match	partial
+lean4_core/Twentyfifth/Cost.lean	twentyfifth	archive-match	partial
+lean4_core/Twentyfifth/Fill.lean	twentyfifth	archive-match	partial
+lean4_core/Twentyfifth/Map.lean	twentyfifth	archive-match	absent
+lean4_core/Twentyfifth/Reach.lean	twentyfifth	archive-match	partial
+lean4_core/Twentyfifth/Record.lean	twentyfifth	archive-match	absent
+lean4_core/Twentyfifth/Rename.lean	twentyfifth	archive-match	absent
+lean4_core/Twentythird.lean	twentythird	archive-match	reference-only
+lean4_core/Twentythird/Axioms.lean	twentythird	archive-match	reference-only
+lean4_core/Twentythird/Cost.lean	twentythird	archive-match	partial
+lean4_core/Twentythird/Fewest.lean	twentythird	archive-match	partial
+lean4_core/Twentythird/Map.lean	twentythird	archive-match	absent
+lean4_core/Twentythird/Nothing.lean	twentythird	archive-match	partial
+lean4_core/Twentythird/Raise.lean	twentythird	archive-match	partial
+lean4_core/Twentythird/Reach.lean	twentythird	archive-match	partial
+lean4_core/Twentythird/Rename.lean	twentythird	archive-match	partial
+lean4_core/Twentythird/Same.lean	twentythird	archive-match	partial
+lean4/Eighth.lean	eighth	archive-match	reference-only
+lean4/Eighth/Axioms.lean	eighth	archive-match	do-not-import
+lean4/Eighth/Compare.lean	eighth	archive-match	absent
+lean4/Eighth/Cost.lean	eighth	archive-match	partial
+lean4/Eighth/Reach.lean	eighth	archive-match	partial
+lean4/Eighth/Rename.lean	eighth	archive-match	absent
+lean4/Eighth/State.lean	eighth	archive-match	absent
+lean4/Eighth/Step.lean	eighth	archive-match	absent
+lean4/Fifth.lean	fifth	archive-match	reference-only
+lean4/Fifth/Answers.lean	fifth	archive-match	absent
+lean4/Fifth/Axioms.lean	fifth	archive-match	do-not-import
+lean4/Fifth/Compare.lean	fifth	archive-match	absent
+lean4/Fifth/Cost.lean	fifth	archive-match	absent
+lean4/Fifth/Reach.lean	fifth	archive-match	absent
+lean4/Fifth/Rename.lean	fifth	archive-match	absent
+lean4/Fifth/State.lean	fifth	archive-match	absent
+lean4/Fifth/Step.lean	fifth	archive-match	absent
+lean4/Fourth.lean	fourth	archive-match	reference-only
+lean4/Fourth/Answers.lean	fourth	archive-match	absent
+lean4/Fourth/Axioms.lean	fourth	archive-match	do-not-import
+lean4/Fourth/Compare.lean	fourth	archive-match	partial
+lean4/Fourth/Contain.lean	fourth	archive-match	partial
+lean4/Fourth/Cost.lean	fourth	archive-match	partial
+lean4/Fourth/Rename.lean	fourth	archive-match	absent
+lean4/Fourth/State.lean	fourth	archive-match	absent
+lean4/Fourth/Step.lean	fourth	archive-match	absent
+lean4/H3V7N5QF.lean	base	archive-match	reference-only
+lean4/H3V7N5QF/Answers.lean	base	archive-match	partial
+lean4/H3V7N5QF/Axioms.lean	base	archive-match	do-not-import
+lean4/H3V7N5QF/Basic.lean	base	archive-match	partial
+lean4/H3V7N5QF/Cost.lean	base	archive-match	partial
+lean4/H3V7N5QF/Finite.lean	base	archive-match	partial
+lean4/H3V7N5QF/Paths.lean	base	archive-match	partial
+lean4/Second.lean	second	archive-match	reference-only
+lean4/Second/Answers.lean	second	archive-match	partial
+lean4/Second/Axioms.lean	second	archive-match	do-not-import
+lean4/Second/Carry.lean	second	archive-match	partial
+lean4/Second/Cost.lean	second	archive-match	absent
+lean4/Second/Rename.lean	second	pin-delta	absent
+lean4/Second/Step.lean	second	archive-match	partial
+lean4/Sixteenth.lean	sixteenth	archive-match	reference-only
+lean4/Sixteenth/Axioms.lean	sixteenth	archive-match	do-not-import
+lean4/Sixteenth/Compare.lean	sixteenth	archive-match	partial
+lean4/Sixteenth/Cost.lean	sixteenth	archive-match	partial
+lean4/Sixteenth/Reach.lean	sixteenth	archive-match	partial
+lean4/Sixteenth/State.lean	sixteenth	archive-match	partial
+lean4/Sixteenth/Step.lean	sixteenth	archive-match	partial
+lean4/Sixth.lean	sixth	archive-match	reference-only
+lean4/Sixth/Axioms.lean	sixth	archive-match	do-not-import
+lean4/Sixth/Compare.lean	sixth	archive-match	absent
+lean4/Sixth/Cost.lean	sixth	archive-match	absent
+lean4/Sixth/Reach.lean	sixth	archive-match	absent
+lean4/Sixth/Rename.lean	sixth	archive-match	absent
+lean4/Sixth/State.lean	sixth	archive-match	absent
+lean4/Sixth/Step.lean	sixth	archive-match	absent
+lean4/Third.lean	third	archive-match	reference-only
+lean4/Third/Answers.lean	third	archive-match	absent
+lean4/Third/Axioms.lean	third	archive-match	do-not-import
+lean4/Third/Contain.lean	third	archive-match	absent
+lean4/Third/Cost.lean	third	archive-match	partial
+lean4/Third/Rename.lean	third	archive-match	partial
+lean4/Third/Step.lean	third	archive-match	absent
+paper/change_log.md	base	pin-delta	
+paper/claim_ledger.md	base	archive-match	
+paper/eighth/change_log.md	eighth	pin-delta	
+paper/eighth/claim_ledger.md	eighth	archive-match	
+paper/eighth/paper.md	eighth	archive-match	
+paper/fifth/change_log.md	fifth	pin-delta	
+paper/fifth/claim_ledger.md	fifth	archive-match	
+paper/fifth/paper.md	fifth	archive-match	
+paper/fourth/change_log.md	fourth	pin-delta	
+paper/fourth/claim_ledger.md	fourth	archive-match	
+paper/fourth/paper.md	fourth	archive-match	
+paper/paper.md	base	archive-match	
+paper/second/change_log.md	second	pin-delta	
+paper/second/claim_ledger.md	second	archive-match	
+paper/second/paper.md	second	archive-match	
+paper/sixteenth/change_log.md	sixteenth	pin-delta	
+paper/sixteenth/claim_ledger.md	sixteenth	archive-match	
+paper/sixteenth/paper.md	sixteenth	archive-match	
+paper/sixth/change_log.md	sixth	pin-delta	
+paper/sixth/claim_ledger.md	sixth	archive-match	
+paper/sixth/paper.md	sixth	archive-match	
+paper/third/change_log.md	third	pin-delta	
+paper/third/claim_ledger.md	third	archive-match	
+paper/third/paper.md	third	archive-match	
+paper/twentyfifth/change_log.md	twentyfifth	pin-delta	
+paper/twentyfifth/claim_ledger.md	twentyfifth	archive-match	
+paper/twentyfifth/paper.md	twentyfifth	archive-match	
+paper/twentythird/change_log.md	twentythird	pin-delta	
+paper/twentythird/claim_ledger.md	twentythird	archive-match	
+paper/twentythird/paper.md	twentythird	archive-match	
+prompt/eighth/prompt.md	eighth	pin-delta	
+prompt/eighth/seed_prompt.md	eighth	archive-match	
+prompt/fifth/prompt.md	fifth	pin-delta	
+prompt/fifth/seed_prompt.md	fifth	archive-match	
+prompt/fourth/prompt.md	fourth	pin-delta	
+prompt/fourth/seed_prompt.md	fourth	archive-match	
+prompt/prompt.md	base	pin-delta	
+prompt/second/prompt.md	second	pin-delta	
+prompt/second/seed_prompt.md	second	archive-match	
+prompt/seed_prompt.md	base	archive-match	
+prompt/sixteenth/prompt.md	sixteenth	pin-delta	
+prompt/sixteenth/seed_prompt.md	sixteenth	archive-match	
+prompt/sixth/prompt.md	sixth	pin-delta	
+prompt/sixth/seed_prompt.md	sixth	archive-match	
+prompt/third/prompt.md	third	pin-delta	
+prompt/third/seed_prompt.md	third	archive-match	
+prompt/twentyfifth/prompt.md	twentyfifth	pin-delta	
+prompt/twentyfifth/seed_prompt.md	twentyfifth	archive-match	
+prompt/twentythird/prompt.md	twentythird	pin-delta	
+prompt/twentythird/seed_prompt.md	twentythird	archive-match	
+research/eighth/reading_the_seed.md	eighth	archive-match	
+research/fifth/reading_the_seed.md	fifth	archive-match	
+research/fourth/reading_the_seed.md	fourth	archive-match	
+research/identification_only.py	base	archive-match	
+research/notes.md	base	archive-match	
+research/reading_the_seed.md	base	archive-match	
+research/second/reading_the_seed.md	second	archive-match	
+research/sixteenth/reading_the_seed.md	sixteenth	archive-match	
+research/sixth/reading_the_seed.md	sixth	archive-match	
+research/third/reading_the_seed.md	third	archive-match	
+research/twentyfifth/check_earlier.py	twentyfifth	archive-match	
+research/twentyfifth/make_axioms_file.py	twentyfifth	archive-match	
+research/twentyfifth/reading_the_seed.md	twentyfifth	archive-match	
+research/twentyfifth/scratch_rank.py	twentyfifth	archive-match	
+research/twentyfifth/time_explore.py	twentyfifth	archive-match	
+research/twentyfifth/time_run.py	twentyfifth	archive-match	
+research/twentyfifth/try_audit.py	twentyfifth	archive-match	
+research/twentyfifth/try_bite.py	twentyfifth	archive-match	
+research/twentyfifth/try_counts.py	twentyfifth	archive-match	
+research/twentyfifth/try_readings.py	twentyfifth	archive-match	
+research/twentyfifth/watch_file.py	twentyfifth	archive-match	
+research/twentythird/check_earlier.py	twentythird	archive-match	
+research/twentythird/make_axioms_file.py	twentythird	archive-match	
+research/twentythird/reading_the_seed.md	twentythird	archive-match	
+research/twentythird/scratch_check.py	twentythird	archive-match	
+research/twentythird/try_audit.py	twentythird	archive-match	
+research/twentythird/try_counts.py	twentythird	archive-match	
+tests/test_eighth_changes.py	eighth	archive-match	
+tests/test_eighth_cost_reach.py	eighth	archive-match	
+tests/test_eighth_evidence.py	eighth	archive-match	
+tests/test_eighth_explore.py	eighth	archive-match	
+tests/test_eighth_follows_invariants.py	eighth	archive-match	
+tests/test_eighth_launchers.py	eighth	archive-match	
+tests/test_eighth_leanreport.py	eighth	archive-match	
+tests/test_eighth_orbits.py	eighth	archive-match	
+tests/test_eighth_state.py	eighth	archive-match	
+tests/test_fifth_changes.py	fifth	archive-match	
+tests/test_fifth_cost_reach.py	fifth	archive-match	
+tests/test_fifth_evidence.py	fifth	archive-match	
+tests/test_fifth_explore.py	fifth	archive-match	
+tests/test_fifth_follows_invariants.py	fifth	archive-match	
+tests/test_fifth_launchers.py	fifth	archive-match	
+tests/test_fifth_leanreport.py	fifth	archive-match	
+tests/test_fifth_orbits.py	fifth	archive-match	
+tests/test_fifth_state.py	fifth	archive-match	
+tests/test_fourth_changes.py	fourth	archive-match	
+tests/test_fourth_cost_reach.py	fourth	archive-match	
+tests/test_fourth_evidence.py	fourth	archive-match	
+tests/test_fourth_explore.py	fourth	archive-match	
+tests/test_fourth_follows_invariants.py	fourth	archive-match	
+tests/test_fourth_launchers.py	fourth	archive-match	
+tests/test_fourth_leanreport.py	fourth	archive-match	
+tests/test_fourth_orbits.py	fourth	archive-match	
+tests/test_fourth_state.py	fourth	archive-match	
+tests/test_second_changes.py	second	archive-match	
+tests/test_second_cost.py	second	archive-match	
+tests/test_second_evidence.py	second	archive-match	
+tests/test_second_explore.py	second	archive-match	
+tests/test_second_follows.py	second	archive-match	
+tests/test_second_invariants.py	second	archive-match	
+tests/test_second_launchers.py	second	archive-match	
+tests/test_second_leanreport.py	second	archive-match	
+tests/test_second_orbits.py	second	archive-match	
+tests/test_second_reach.py	second	archive-match	
+tests/test_sixteenth_changes.py	sixteenth	archive-match	
+tests/test_sixteenth_cost_reach.py	sixteenth	archive-match	
+tests/test_sixteenth_evidence.py	sixteenth	archive-match	
+tests/test_sixteenth_explore.py	sixteenth	archive-match	
+tests/test_sixteenth_follows_invariants.py	sixteenth	archive-match	
+tests/test_sixteenth_launchers.py	sixteenth	archive-match	
+tests/test_sixteenth_leanreport.py	sixteenth	archive-match	
+tests/test_sixteenth_orbits.py	sixteenth	archive-match	
+tests/test_sixteenth_state.py	sixteenth	archive-match	
+tests/test_sixth_changes.py	sixth	archive-match	
+tests/test_sixth_cost_reach.py	sixth	archive-match	
+tests/test_sixth_evidence.py	sixth	archive-match	
+tests/test_sixth_explore.py	sixth	archive-match	
+tests/test_sixth_follows_invariants.py	sixth	archive-match	
+tests/test_sixth_launchers.py	sixth	archive-match	
+tests/test_sixth_leanreport.py	sixth	archive-match	
+tests/test_sixth_orbits.py	sixth	archive-match	
+tests/test_sixth_state.py	sixth	archive-match	
+tests/test_third_changes.py	third	archive-match	
+tests/test_third_evidence.py	third	archive-match	
+tests/test_third_explore.py	third	archive-match	
+tests/test_third_invariants.py	third	archive-match	
+tests/test_third_launchers.py	third	archive-match	
+tests/test_third_leanreport.py	third	archive-match	
+tests/test_third_reach.py	third	archive-match	
+tests/test_third_reused.py	third	archive-match	
+tests/test_twentyfifth_evidence.py	twentyfifth	archive-match	
+tests/test_twentyfifth_explore_orbits.py	twentyfifth	archive-match	
+tests/test_twentyfifth_launchers.py	twentyfifth	pin-delta	
+tests/test_twentyfifth_state_cost.py	twentyfifth	archive-match	
+tests/test_twentyfifth_told_embed_reach.py	twentyfifth	archive-match	
+tests/test_twentythird_embed_reach_readings.py	twentythird	archive-match	
+tests/test_twentythird_evidence.py	twentythird	archive-match	
+tests/test_twentythird_explore_orbits.py	twentythird	archive-match	
+tests/test_twentythird_launchers.py	twentythird	pin-delta	
+tests/test_twentythird_state_cost.py	twentythird	archive-match	

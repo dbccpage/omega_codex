@@ -45,4 +45,4 @@ The Rust file recomputes the shipped `h3_accounts` shape (`eighth_cost`, `eighth
 
 ## Close
 
-The seed row is recovery=full. costA8 on this carrier is the r-part cost plus the s-atom count. The two-name statement for every well-formed state stays OWE-42.
+The seed row is recovery=partial. costA8 on this carrier is the r-part cost plus the s-atom count. The two-name statement for every well-formed state stays OWE-42.

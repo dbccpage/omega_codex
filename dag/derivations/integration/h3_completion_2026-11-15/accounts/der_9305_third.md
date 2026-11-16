@@ -75,4 +75,4 @@ Still open: the declarations listed under Answers, Contain, and Step that are no
 
 ## Close
 
-The seed row is recovery=full. One name swap preserves length, and one added term raises the term-plus-assert count by 1.
+The seed row is recovery=partial. One name swap preserves length, and one added term raises the term-plus-assert count by 1.

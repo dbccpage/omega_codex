@@ -104,4 +104,4 @@ No declared axiom. `cleared_minimum` and `not_in_one` depend on `propext` and `Q
 
 ## Close
 
-The seed row is recovery=full. On one bra-given identification the two readings assign different costs, and they agree when the second multiplicity is absent. Row D19 is not assigned to another seed.
+The seed row is recovery=partial. On one bra-given identification the two readings assign different costs, and they agree when the second multiplicity is absent. Row D19 is not assigned to another seed.

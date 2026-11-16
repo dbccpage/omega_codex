@@ -10577,7 +10577,7 @@ On the twenty-fifth pin carrier, a rename sends one table entry to the renamed e
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the base seed are not restated one by one. The blocking sentences are on DER-9303. This node adds no further blocking claim.
+Historical helper declarations of the base seed are not restated one by one. Basic.lean and Cost.lean stay open on DER-9303. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10587,7 +10587,7 @@ Historical helper declarations of the base seed are not restated one by one. The
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the second seed are not restated one by one. The blocking sentences are on DER-9304. This node adds no further blocking claim.
+Historical helper declarations of the second seed are not restated one by one. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10597,7 +10597,7 @@ Historical helper declarations of the second seed are not restated one by one. T
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the third seed are not restated one by one. The blocking sentences are on DER-9305. This node adds no further blocking claim.
+Historical helper declarations of the third seed are not restated one by one. Answers, Contain, and Step stay open beyond the witnessed headlines on DER-9305. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10607,7 +10607,7 @@ Historical helper declarations of the third seed are not restated one by one. Th
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the fourth seed are not restated one by one. The blocking sentences are on DER-9306. This node adds no further blocking claim.
+Historical helper declarations of the fourth seed are not restated one by one. D17, D18 on a general counted state, and the Answers, State, and Step declarations stay open on DER-9306. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10617,7 +10617,7 @@ Historical helper declarations of the fourth seed are not restated one by one. T
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the fifth seed are not restated one by one. The blocking sentences are on DER-9307. This node adds no further blocking claim.
+Historical helper declarations of the fifth seed are not restated one by one. D3, D5, D6, D9, D10, and D14 stay open on DER-9307. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10627,7 +10627,7 @@ Historical helper declarations of the fifth seed are not restated one by one. Th
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the sixth seed are not restated one by one. The blocking sentences are on DER-9308. This node adds no further blocking claim.
+Historical helper declarations of the sixth seed are not restated one by one. D2 through D7, D9, and D10 stay open on DER-9308. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10647,7 +10647,7 @@ Historical helper declarations of the seventh seed are not restated one by one. 
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the eighth seed are not restated one by one. The blocking sentences are on DER-9310. The two-name statement for every well-formed state stays OWE-42. This node adds no further blocking claim.
+Historical helper declarations of the eighth seed are not restated one by one. The named cost and reach stay open on DER-9310. The two-name statement for every well-formed state stays OWE-42. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10777,7 +10777,7 @@ Historical helper declarations of the twentysecond seed are not restated one by 
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the twentythird seed are not restated one by one. The blocking sentences are on DER-9324. Equality with Phi_1 stays OWE-37. This node adds no further blocking claim.
+Historical helper declarations of the twentythird seed are not restated one by one. Map.lean has no declaration-level home on DER-9324. Equality with Phi_1 stays OWE-37. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10797,6 +10797,6 @@ Historical helper declarations of the twentyfourth seed are not restated one by 
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the twentyfifth seed are not restated one by one. The blocking sentences are on DER-9326. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37. This node adds no further blocking claim.
+Historical helper declarations of the twentyfifth seed are not restated one by one. Equality with Phi_1 stays OWE-37, and the account keeps full_recovery_honest no. The zero-loop rank stays DER-9302. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)

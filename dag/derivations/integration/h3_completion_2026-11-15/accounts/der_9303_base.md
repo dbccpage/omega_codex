@@ -76,4 +76,4 @@ The orbit census, the one-state cost equality, and the three-orbit answer table 
 
 ## Close
 
-The seed row is recovery=full. On the append-only comparison class, fewest_changes_lower_A and fewest_changes_lower_B bound the anchor costs. Historical remove and identify steps are not restated one by one.
+The seed row is recovery=partial. On the append-only comparison class, fewest_changes_lower_A and fewest_changes_lower_B bound the anchor costs. Historical remove and identify steps are not restated one by one.

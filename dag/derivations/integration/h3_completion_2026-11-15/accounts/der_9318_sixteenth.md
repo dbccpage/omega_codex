@@ -18,4 +18,4 @@ Lower bound. Task: send a one-term record to its r count, s count, and recorded 
 
 ## Close
 
-The seed row is recovery=full. The finite search is the shipped census called by the Rust check of this node. The carrying criterion for every well-formed state stays OWE-26.
+The seed row is recovery=partial. The finite search is the shipped census called by the Rust check of this node. The carrying criterion for every well-formed state stays OWE-26.

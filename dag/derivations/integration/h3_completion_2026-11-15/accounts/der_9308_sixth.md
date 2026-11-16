@@ -51,4 +51,4 @@ The gap clause "The rest of Sixth has no live home" stays open. Paper rows with 
 
 ## Close
 
-The seed row is recovery=full. On one identification the two readings assign loop multiplicities 2 and 1, and they agree when the second multiplicity is absent. A formula for every unchosen identification is not stated.
+The seed row is recovery=partial. On one identification the two readings assign loop multiplicities 2 and 1, and they agree when the second multiplicity is absent. A formula for every unchosen identification is not stated.

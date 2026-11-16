@@ -68,4 +68,4 @@ Still open: D17's binomial sequence counts; D18 on a general counted state; `Ren
 
 ## Close
 
-The seed row is recovery=full. Lattice paths equal the binomial count, and the summed powers through round 100 follow the closed recurrence.
+The seed row is recovery=partial. Lattice paths equal the binomial count, and the summed powers through round 100 follow the closed recurrence.

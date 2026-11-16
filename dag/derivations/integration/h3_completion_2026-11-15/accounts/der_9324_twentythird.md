@@ -46,4 +46,4 @@ OWE-37 stays open. Phi_1 is the owed carrier translation between the least shift
 
 ## Close
 
-The seed row is recovery=full. On this example the cost is n plus the least shift sum, and a term count reaches another exactly when the other count is positive or both are zero. Equality with Phi_1 stays OWE-37.
+The seed row is recovery=partial. On this example the cost is n plus the least shift sum, and a term count reaches another exactly when the other count is positive or both are zero. Equality with Phi_1 stays OWE-37.
