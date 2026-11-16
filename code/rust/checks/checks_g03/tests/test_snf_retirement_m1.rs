@@ -132,7 +132,7 @@ fn receipt_rows() -> Vec<Row> {
     let text = Source::repo().read_text(RECEIPT).unwrap();
     let mut rows = Vec::new();
     for line in text.lines() {
-        if !line.starts_with("| normal_forms/") {
+        if !line.starts_with("| normal_forms/nf.classical.") {
             continue;
         }
         let cols: Vec<&str> = line.trim().trim_matches('|').split('|').map(str::trim).collect();

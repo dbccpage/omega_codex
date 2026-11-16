@@ -2640,3 +2640,7 @@ The archived paper package [projection_obstruction_paper](archive/001_projection
 ### Classical relational contracts
 
 The classical contract family records eleven open obligations on the intake band [OWE-7000, OWE-7001, OWE-7002, OWE-7003, OWE-7004, OWE-7005, OWE-7006, OWE-7007, OWE-7008, OWE-7009, OWE-7010]. Each obligation is a contract declaration and stays open. The reading note is [the classical contract note](../dag/derivations/10_snf_retirement/m1_classical_contracts.md).
+
+### Epistemic observation contracts
+
+The epistemic contract family records one open obligation on the intake band [OWE-7050]. The other epistemic contracts do not pin an open obligation. Each recorded obligation is a contract declaration and stays open. The reading note is [the epistemic contract note](../dag/derivations/10_snf_retirement/m2_epistemic_contracts.md).

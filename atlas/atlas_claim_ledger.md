@@ -40123,3 +40123,13 @@ The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with
 The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7050"></a>
+
+## OWE-7050 · Open NAR-NF obligation on boxed law two
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
