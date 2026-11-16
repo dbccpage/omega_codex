@@ -19,9 +19,10 @@ lower-left entries obey `c_{k+2} = t c_{k+1} + 2z c_k` with `t = 1 - z` (`c_rec`
 `2z = t^2 r` with `r = -2 - z + z^3` (`two_z_eq`), `c_{k+1} = t^k g_k` where
 `g_{k+2} = g_{k+1} + r g_k`, `g_0 = g_1 = 1` (`c_eq_iter`). The parity of the coordinate sum
 is a ring map to F2 and `r` is even, so every `g_k` is odd (`g_odd`); multiplication by `t` is
-injective (`t_mul_inj`); hence `c_{k+1} ≠ 0`. The same argument reads as: the power of `√2`
-in the denominator of `(H T)^k` grows with `k`, one step per `T` (the `t`-adic valuation of
-`c_{k+1}` is exactly `k`).
+injective (`t_mul_inj`); hence `c_{k+1} ≠ 0`. Read as valuations (prose, not a theorem
+here): `c_{k+1} = t^k g_k` with `g_k` odd, and odd elements are not divisible by `t`, so the
+`t`-adic valuation of `c_{k+1}` is exactly `k`. Since `√2` has `t`-adic valuation 2, this is not
+one `√2` per `T`; no formula for the least `√2` denominator of `(H T)^k` is claimed.
 
 Admissions: `S0_lean_core_host`; DER-262's `Z8` carrier and its multiplication; matrices at
 scale `√2` cleared (entries of `√2 H T` lie in `Z[ζ8]`); the embedding of `Z[ζ8]` in the

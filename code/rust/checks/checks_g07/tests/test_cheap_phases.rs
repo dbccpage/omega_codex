@@ -229,6 +229,10 @@ fn m3_negative_control_non_affine_support() {
     assert!(!weights_are_dyadic_on_affine_support(&[(1, 0), (1, 0), (1, 0), (0, 0)]));
     // (2, 1+i, 0, 0)-like unequal weights.
     assert!(!weights_are_dyadic_on_affine_support(&[(2, 0), (1, 1), (0, 0), (0, 0)]));
+    // Support {0, 1, 2, 4}: uniform weights and a power-of-two size, but 0 ^ 1 ^ 2 = 3 is
+    // missing, so only the affine clause rejects it.
+    let v = [(1, 0), (1, 0), (1, 0), (0, 0), (1, 0), (0, 0), (0, 0), (0, 0)];
+    assert!(!weights_are_dyadic_on_affine_support(&v));
 }
 
 /// `Z[ζ8]` as four integers on `1, z, z^2, z^3`, `z^4 = -1`.

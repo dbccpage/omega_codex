@@ -122,9 +122,15 @@ fn mutation_anchors_occur_exactly_once() {
 
 #[test]
 fn originals_compile() {
+    // One compile per source module, not one per mutation row.
+    let mut done: Vec<&str> = Vec::new();
     for i in 0..TABLE.len() {
-        harness(i).assert_original_compiles();
+        if !done.contains(&TABLE[i].0) {
+            done.push(TABLE[i].0);
+            harness(i).assert_original_compiles();
+        }
     }
+    assert_eq!(done.len(), 5);
 }
 
 #[test]
