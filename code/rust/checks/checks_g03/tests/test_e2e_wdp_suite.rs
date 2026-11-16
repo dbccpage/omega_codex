@@ -977,7 +977,7 @@ fn tier1_f10_admission_edges_exact_count() {
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 2039);
+    assert_eq!(dag().g("edges").items().len(), 2040);
 }
 
 // F11: Lean sources and receipts
@@ -1534,7 +1534,7 @@ fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(dag_order().len(), 626);
     assert_eq!(bucket_counts(), (533, 83, 10));
     assert_eq!(admission_edges(), 767);
-    assert_eq!(dag().g("edges").items().len(), 2039);
+    assert_eq!(dag().g("edges").items().len(), 2040);
     assert_eq!(summary("perfected_count"), Some(497));
     assert_eq!(summary("conditionally_perfected_count"), Some(8));
     assert_eq!(summary("non_perfected_count"), Some(121));

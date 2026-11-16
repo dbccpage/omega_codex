@@ -42948,7 +42948,7 @@
       "research_map_refs": [
         "N29"
       ],
-      "statement": "For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.",
+      "statement": "For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -43000,7 +43000,7 @@
       "research_map_refs": [
         "N29"
       ],
-      "statement": "On a supplied weighted cycle family, scaled charges determine exactly the nonzero-charge stages, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.",
+      "statement": "On a supplied weighted cycle family, scaled charges determine the stage values exactly on sectors with nonzero base charge, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -43041,7 +43041,7 @@
       "research_map_refs": [
         "N29"
       ],
-      "statement": "For a supplied scalar field, normalized roots, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the coordinate lift agrees sector by sector with the rational refinement when the roots exist in the supplied carrier. A closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.",
+      "statement": "For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -51426,6 +51426,12 @@
       "to": "DER-210",
       "kind": "derives",
       "note": "imports ObserverResolution and uses the pigeonhole not_injective_fin_of_lt for the state count."
+    },
+    {
+      "from": "TFQ-0553",
+      "to": "DER-9151",
+      "kind": "derives",
+      "note": "Uses ObserverResolution.not_injective_fin_of_lt to turn the eight-label injection into the lower bound for Fin n."
     },
     {
       "from": "OWE-01",
