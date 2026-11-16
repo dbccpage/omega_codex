@@ -3,10 +3,10 @@
   "source": "lean4/WitnessedDifference/H3SeedFifth.lean",
   "source_sha256": "be82950d91499846d7eb35f206ee68c1594dab24bceab29f96aa2c7c1a7d4a63",
   "direct_imports": {
-    "lean4/WitnessedDifference/H3SeedSixth.lean": "22758e46fc865fb05a375bff674ceb87c814ecd3793601aca29a17d976b5a01f"
+    "lean4/WitnessedDifference/H3SeedSixth.lean": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
   },
   "import_closure": {
-    "lean4/WitnessedDifference/H3SeedSixth.lean": "22758e46fc865fb05a375bff674ceb87c814ecd3793601aca29a17d976b5a01f"
+    "lean4/WitnessedDifference/H3SeedSixth.lean": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
