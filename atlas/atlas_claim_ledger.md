@@ -38724,3 +38724,79 @@ Paper 003 extraction receipts, axiom census files, build logs, and package scrip
 Source modules that use a choice principle or an external analysis library are not ported. The finite Bool and Nat shadows checked here do not restate the CHSH repair floor at DER-200, the contextual-fraction certificates at DER-201, or the fibre minimum at DER-153.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10521"></a>
+
+## DER-10521 · A shared integer sum does not fix a sign split
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The pairs (80, 20) and (120, -20) both sum to 100, and only the first pair is nonnegative in both coordinates. No Bool function of the sum alone returns true on exactly the nonnegative pairs. This is an Int identity in CognitiveWarfare.Papers004to008. It is an arithmetic split, and the fixed-bit side bound stays at DER-209.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Receipt: [papers004to008_verification.json](../dag/derivations/cw_migration/papers004to008_verification.json)
+- Note: [der_10521_papers004to008.md](../dag/derivations/cw_migration/der_10521_papers004to008.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10522"></a>
+
+## DER-10522 · Two block-OR keys split elementary rule futures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Block-OR sends the masks 000100 and 001000 to the key (0, 1, 0), and rule 30 futures on those masks differ. The masks 000101 and 001010 share one key, and rule 110 futures on those masks differ. For rule 90, the left cell after two steps equals rule 90 on the three left cells. The flipped left cell equals rule 165 on the three flipped left cells. The searched table of other rules stays a host log. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10523"></a>
+
+## DER-10523 · Eight edge-bit graphs and a one-block joint readout
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Eight graphs are the three Bool edge bits. Edge count takes each value 0, 1, 2, and 3. Connectedness, defined as count at least 2, takes two values. Count refines connectedness, and connectedness leaves two different counts in one class. The labelled edge 01 takes two values. Equal counts can split that edge, and equal values of that edge can split the count. Parity of the count takes two values. Count refines parity, and parity leaves two different counts in one class. Two graphs have equal count if and only if one is among the six bit permutations of the other. A readout constant on equal counts and on equal edge 01 is constant on all eight graphs. On distinct graphs the size of the pairwise difference is 1, 2, or 3, and each value occurs. That size leaves the signed count change free, and it fixes the parity of that change. These are Bool counts in CognitiveWarfare.Papers004to008. The kernel join on Fin 3 stays at DER-158.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10524"></a>
+
+## DER-10524 · Carrier readings, acceptance transport, and a raw inscription
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+No function agrees with both the constant-false carrier and the constant-true carrier on Unit. A selector supplies a reading. The accepting carrier and the rejecting carrier share an interpretation, and no transport from the accepting carrier to the rejecting carrier preserves acceptance. A commuting record of that transport has the same obstruction. Image-level acceptance and image-level operation hold from a Bool carrier that accepts only true into an empty acceptor, and transport from that carrier still has no witness. A raw record with only the carrier field filled is not sent to contact by a terminalizer that asks for the other three fields as well. These are finite records in CognitiveWarfare.Papers004to008. The kernel join stays at DER-158.
+
+- Lean: `CognitiveWarfare.Papers004to008`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8012"></a>
+
+## OWE-8012 · Campaign, dating, and institutional prose stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Campaign notes, dating-message drafts, institutional proposals, and warfare catalogues in papers 004 and 005 are social, pedagogical, or normative claims rather than finite-carrier statements. They stay owed because those claims are not finite Bool or Int identities. The integer sum split is DER-10521. The fixed-bit side bound stays at DER-209.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8013"></a>
+
+## OWE-8013 · Host logs and the remaining search tables stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Axiom dumps, verification JSON, native pins, and the full coarse-rule search are host observations. An empty search row is not a checked absence. The checked collisions are DER-10522. The fibre criterion stays at DER-117. The Fin 3 kernel join stays at DER-158. The observation-factor enumeration is not a theorem of CognitiveWarfare.Papers004to008.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8014"></a>
+
+## OWE-8014 · The choice-bearing transport direction stays unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The source direction from kernel inclusion to an interpretation map uses a choice principle and is not ported. ObserverBridge remains at DER-158. The choice-free carrier fixtures are DER-10524.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

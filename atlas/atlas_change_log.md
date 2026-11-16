@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Papers 004-008 institutional, warfare, observer, and first-contact drafts
+
+[DER-10521](atlas_claim_ledger.md#der-10521) through [DER-10524](atlas_claim_ledger.md#der-10524), with [OWE-8012](atlas_claim_ledger.md#owe-8012), [OWE-8013](atlas_claim_ledger.md#owe-8013), and [OWE-8014](atlas_claim_ledger.md#owe-8014). [Derivation](../dag/derivations/cw_migration/der_10521_papers004to008.md).
+
+Added the integer sum split, two coarse-rule collisions, the eight-graph counts, and the carrier fixtures. Campaign prose, host logs, and the choice-bearing transport direction stay owed. The kernel join remains at DER-158.
+
 ## Paper 003 Bell extensions and research history
 
 [DER-10517](atlas_claim_ledger.md#der-10517) through [DER-10520](atlas_claim_ledger.md#der-10520), with [OWE-8009](atlas_claim_ledger.md#owe-8009), [OWE-8010](atlas_claim_ledger.md#owe-8010), and [OWE-8011](atlas_claim_ledger.md#owe-8011). [Derivation](../dag/derivations/cw_migration/der_10517_paper003_bell.md).
