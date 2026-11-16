@@ -4723,6 +4723,139 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.NoisyTriangleMarginals"],
       "receipt": "dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json"
+    },
+    {
+      "module": "BookedPhase.Kernel",
+      "namespace": "BookedPhase.Kernel.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/kernel/lean.json"
+    },
+    {
+      "module": "BookedPhase.AQEval",
+      "namespace": "BookedPhase.AQEval.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Kernel"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/aq_eval/lean.json"
+    },
+    {
+      "module": "BookedPhase.Clifford",
+      "namespace": "BookedPhase.Clifford.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.AQEval"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/clifford/lean.json"
+    },
+    {
+      "module": "BookedPhase.Compare",
+      "namespace": "BookedPhase.Compare.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.AQEval"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/compare/lean.json"
+    },
+    {
+      "module": "BookedPhase.AffineBook",
+      "namespace": "BookedPhase.AffineBook.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Clifford"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/affine_book/lean.json"
+    },
+    {
+      "module": "BookedPhase.CCZCompiler",
+      "namespace": "BookedPhase.CCZCompiler.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.AffineBook"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/ccz_compiler/lean.json"
+    },
+    {
+      "module": "BookedPhase.SupportAware",
+      "namespace": "BookedPhase.SupportAware.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.CCZCompiler"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/support_aware/lean.json"
+    },
+    {
+      "module": "BookedPhase.Round6",
+      "namespace": "BookedPhase.Round6.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.SupportAware"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/round6/lean.json"
+    },
+    {
+      "module": "BookedPhase.LowerBound",
+      "namespace": "BookedPhase.LowerBound.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Round6"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/lower_bound/lean.json"
+    },
+    {
+      "module": "BookedPhase.MinTwoCCZ",
+      "namespace": "BookedPhase.MinTwoCCZ.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.LowerBound"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/min_two_ccz/lean.json"
+    },
+    {
+      "module": "BookedPhase.Invariance",
+      "namespace": "BookedPhase.Invariance.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.MinTwoCCZ"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/invariance/lean.json"
+    },
+    {
+      "module": "BookedPhase.Equiv",
+      "namespace": "BookedPhase.Equiv.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Invariance"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/equiv/lean.json"
+    },
+    {
+      "module": "BookedPhase.CircEquiv",
+      "namespace": "BookedPhase.CircEquiv.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Equiv"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/circ_equiv/lean.json"
+    },
+    {
+      "module": "BookedPhase.Choi",
+      "namespace": "BookedPhase.Choi.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.CircEquiv"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi/lean.json"
+    },
+    {
+      "module": "BookedPhase.ProjEquiv",
+      "namespace": "BookedPhase.ProjEquiv.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Choi"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/proj_equiv/lean.json"
+    },
+    {
+      "module": "BookedPhase.Normalised",
+      "namespace": "BookedPhase.Normalised.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.ProjEquiv"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/normalised/lean.json"
+    },
+    {
+      "module": "BookedPhase.ChoiCCZ",
+      "namespace": "BookedPhase.ChoiCCZ.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Normalised"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi_ccz/lean.json"
+    },
+    {
+      "module": "BookedPhase.Unitarity",
+      "namespace": "BookedPhase.Unitarity.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.ChoiCCZ"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/unitarity/lean.json"
+    },
+    {
+      "module": "BookedPhase.Checked",
+      "namespace": "BookedPhase.Checked.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["BookedPhase.Unitarity"],
+      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/checked/lean.json"
     }
   ]
 }

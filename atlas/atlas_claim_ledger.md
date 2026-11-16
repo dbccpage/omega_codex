@@ -11041,6 +11041,196 @@ In lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean (post-merge rev
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/11_registered_modules/post_merge_review_checks/README.md) · [Lean](../lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean) · [Lean receipt](../dag/derivations/11_registered_modules/post_merge_review_checks/lean.json).
 
+<a id="der-9800"></a>
+
+## DER-9800 · Booked-phase branch kernel: booking a prefix of a Boolean phase presentation into 2^k AQ branches
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Kernel.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/BookedPhase.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound.) The exact signed phase sum amp of a Boolean phase presentation (affine support rows over F2, a Z4 multilinear phase, valued in Z[i]) splits over a booked prefix of k coordinates into 2^k restricted sums, infeasible branches kept as exact zeros (branch_decomposition). A single-pass syntactic certificate bookedAQ makes every branch affine-quadratic (bookedAQ_sound), so any evaluator exact on AQ presentations returns amp from exactly 2^k calls on presentations no larger than the input (kernel, kernel_wf), with CCZ, controlled-S, zero-support and cancellation fixtures. This is the standard branch-on-the-non-Clifford-variables decomposition of a sum over paths. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Kernel.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/kernel/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9801"></a>
+
+## DER-9801 · Exact evaluator for affine-quadratic phase sums with a polynomial step bound
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/AQEval.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/AQEval.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Kernel (DER-9800).) An elimination evaluator eval for affine-quadratic Z4 phase sums over affine support rows equals the exact amplitude aqAmp (eval_correct), runs within (n + 1) * (size + n + 1) elimination steps (steps_le), and with the conversion from presentations gives an evaluator exact on every AQ presentation, so the booked kernel holds unconditionally for it (booked_exact). Exact quadratic Gauss-sum evaluation over F2 is classical. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/AQEval.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/aq_eval/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9802"></a>
+
+## DER-9802 · Clifford circuits compile to affine-quadratic path sums (amplitude-level Gottesman-Knill)
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Clifford.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Clifford.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) Circuits of H, S and CX gates compile to path sums whose value is the brute-force run from the zero state (run_eq_psVal), and the evaluator returns every output amplitude exactly with no booked variable (clifford_amplitude). This is the amplitude form of the Gottesman-Knill theorem. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Clifford.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/clifford/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9803"></a>
+
+## DER-9803 · Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Compare.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Compare.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) On Clifford+CCZ phase presentations, coordinate booking of a prefix certifies AQ exactly when the prefix meets every cubic term (ccz_class_iff), a hitting set of the cubic monomials; fixtures show the stabilizer-type 2^k count is not tight, booking size and width are incomparable, and booking does not see support constraints. The hitting-set view of branching on non-Clifford variables is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Compare.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/compare/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9804"></a>
+
+## DER-9804 · Booking affine forms instead of coordinates
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/AffineBook.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/AffineBook.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Clifford (DER-9802).) Booking a list of affine forms over F2 (rows) in place of coordinates evaluates cubic-over-quadratic presentations exactly (bookedEvalCQ_correct), with hidden and shared CCZ fixtures. Booking by linear forms corresponds to the known linear-rank or strength measure. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/AffineBook.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/affine_book/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9805"></a>
+
+## DER-9805 · Clifford+CCZ circuits compile with one booked form per CCZ gate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/CCZCompiler.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/CCZCompiler.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AffineBook (DER-9804).) Clifford+CCZ circuits compile to path sums with cubic terms whose booked evaluation equals the brute-force run from the zero state (ccz_amplitude), and the booking has exactly one form per CCZ gate (ccz_book_count), so the cost is at most 2^#CCZ evaluator calls. Simulation cost exponential in the number of non-Clifford gates is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/CCZCompiler.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/ccz_compiler/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9806"></a>
+
+## DER-9806 · Support-aware reduction of booked cubic terms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/SupportAware.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/SupportAware.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CCZCompiler (DER-9805).) Rewriting booked cubic factors modulo the support rows with supplied hints preserves the amplitude (reduce_correct), and the controlled-equality fixture drops a booking that coordinate booking needs. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/SupportAware.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/support_aware/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9807"></a>
+
+## DER-9807 · Affine booking can be smaller than coordinate booking
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Round6.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Round6.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.SupportAware (DER-9806).) For the elementary symmetric cubic e3 on four variables, one affine booking suffices while coordinate booking needs two (e3_affine_k1, e3_coordinate_k2), with amp e3 = 8. The gap between linear-form and coordinate measures is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Round6.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/round6/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9808"></a>
+
+## DER-9808 · Third-difference lower bound for affine booking
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/LowerBound.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/LowerBound.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Round6 (DER-9807).) If a Z4 phase agrees with a booked cubic presentation, its third finite difference along directions fixed by the booking is divisible by 4 (lower_bound), and agreement with one AQ phase on the eight coset points suffices (local_aq_bound). These are slice-rank style criteria and are known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/LowerBound.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/lower_bound/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9809"></a>
+
+## DER-9809 · Two disjoint CCZ phases need two affine bookings
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/MinTwoCCZ.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/MinTwoCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.LowerBound (DER-9808).) The phase of two disjoint CCZ terms on six variables has a presentation with two booked forms and none with one or fewer (twoCCZ_min), by a finite witness table. Task: represent the phase mod 4 as a booked cubic presentation; comparison class: all booked cubic presentations; cost: the number of booked forms. It is not a minimum CCZ count over all circuits for the same operator. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/MinTwoCCZ.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/min_two_ccz/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9810"></a>
+
+## DER-9810 · Bookability is invariant under invertible affine changes of variables
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Invariance.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Invariance.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.MinTwoCCZ (DER-9809).) For an invertible affine substitution M with inverse M prime, a phase is bookable with k forms exactly when its pullback is (booking_invariant). Invariance of rank measures under change of basis is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Invariance.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/invariance/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9811"></a>
+
+## DER-9811 · Pointwise equivalence test for affine-quadratic presentations
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Equiv.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Equiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Invariance (DER-9810).) An equivalence test built from one evaluated inner product decides whether two AQ presentations agree at every point (equivAQ_correct), with CZ and support fixtures. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Equiv.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/equiv/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9812"></a>
+
+## DER-9812 · Output-state equivalence of Clifford circuits from the zero state
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/CircEquiv.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/CircEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Equiv (DER-9811).) For Clifford circuits, equivCirc decides whether the two runs from the zero state agree at every output (equivCirc_correct), through an inner-product and distance identity over Z[i]. Stabilizer state comparison is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/CircEquiv.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/circ_equiv/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9813"></a>
+
+## DER-9813 · The Choi inner product of two Clifford circuits as one AQ evaluation
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Choi.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Choi.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CircEquiv (DER-9812).) The Choi-style inner product of two Clifford circuits, summed over all basis inputs, is one AQ evaluation (choiInner_correct). This is the stabilizer/Choi test, which is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Choi.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/choi/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9814"></a>
+
+## DER-9814 · Clifford map equivalence up to a nonzero scalar
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/ProjEquiv.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/ProjEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Choi (DER-9813).) The equality case of Cauchy-Schwarz over Z[i] (cs_equality) gives a decision procedure projEquiv for whether two Clifford circuits agree as maps up to a nonzero scalar (projEquiv_correct). Equivalence up to phase via the Choi state is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/ProjEquiv.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/proj_equiv/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9815"></a>
+
+## DER-9815 · Normalised Clifford map equivalence up to a global phase
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Normalised.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Normalised.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ProjEquiv (DER-9814).) Adding the norm condition on the two scalars to projEquiv decides exact Gaussian-integer proportionality with matching normalisation (projEquivU_correct), read as equality of the normalised maps up to a global phase under the usual complex-scalar interpretation, with HH = I, (SH)^3 = I up to phase and S different from I (hh_id_U, sh3_id_U, s_vs_id_U). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Normalised.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/normalised/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9816"></a>
+
+## DER-9816 · Clifford+CCZ map equivalence up to a phase
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/ChoiCCZ.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/ChoiCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Normalised (DER-9815).) The Choi construction extends to Clifford+CCZ circuits as one booked cubic evaluation (choiSumCCZ, choiEvalCCZ), giving decision procedures for map equivalence up to a scalar and, normalised, up to a global phase under the complex-scalar interpretation (projEquivCCZ_correct, projEquivCCZU_correct). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/ChoiCCZ.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/choi_ccz/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9817"></a>
+
+## DER-9817 · Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Physics and quantum comparisons
+
+In lean4/BookedPhase/Unitarity.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Unitarity.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ChoiCCZ (DER-9816).) Each unnormalised Hadamard doubles the squared norm, so a run scales it by 2^#H (run_norm) and the Choi matrix has norm 2^q * 2^#H (choi_norm); with this, one evaluation decides proportionality with matching normalisation (equivOne_correct). The procedures assume well-formed circuits; DER-9818 adds the checked wrappers. Unitarity of the gate set is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Unitarity.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/unitarity/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
+<a id="der-9818"></a>
+
+## DER-9818 · Checked equivalence procedures that refuse malformed circuits
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
+
+In lean4/BookedPhase/Checked.lean (Namespaced copy of dag/derivations/10_quantum_intake/booked_phase/lean/Checked.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Unitarity (DER-9817).) Wrappers checkedProjEquivU, checkedProjEquivCCZU and checkedEquivOne validate both circuits (gates in range, CX and CCZ on distinct wires) before deciding, and return a typed verdict: invalid exactly when a circuit is malformed, equivalent exactly when both are well formed and the specification of the underlying procedure holds, inequivalent exactly when both are well formed and it fails (checkedProjEquivU_invalid, checkedProjEquivU_equivalent, checkedProjEquivU_inequivalent and the CCZ and one-evaluation counterparts), with the malformed CCZ 0 0 0 fixture refused (malformed_ccz_invalid). New in this registration, after the external review of PR #257; it is an input check, not new mathematics. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md) · [Lean](../lean4/BookedPhase/Checked.lean) · [Lean receipt](../dag/derivations/10_quantum_intake/booked_phase_registered/checked/lean.json) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_booked_phase.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs).
+
 <a id="owe-3000"></a>
 
 ## OWE-3000 · Recovered claim intake of 2026-11-16

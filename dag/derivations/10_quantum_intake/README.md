@@ -20,3 +20,13 @@ What QM_020 still leaves open (each an intake node): Theorem 2b for real p,
 Theorem 6.1 as one statement, Theorem 6.2 (Gleason, d >= 3), the Theorem 4
 certificate names, the 2^n sign-list form of Theorem 5, and the QLevelLGGRBridge
 family of Theorem 7.
+
+- `booked_phase/`: the booked-phase artifact (AQ evaluator, Clifford and Clifford+CCZ
+  compilers, certified lower bounds, map equivalence up to a phase, scaled unitarity), a
+  standalone Lean 4.33 core-only project copied from the laptop folder
+  `booked_phase_round0` at HEAD 87784a4 on 2026-11-16. It is not in the root lakefile and is
+  kept unchanged; a retention test pins it. Read `booked_phase/llm.txt` before changing or
+  removing anything there.
+- `booked_phase_registered/`: DER-9800 to DER-9818, the registration of those 18 modules as
+  namespaced copies in `lean4/BookedPhase/` (known results, verified), plus checked
+  equivalence wrappers (DER-9818), the fresh standalone axiom census and the review notes.

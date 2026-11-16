@@ -9,6 +9,12 @@
 [DER-9300](atlas_claim_ledger.md#der-9300), [DER-9301](atlas_claim_ledger.md#der-9301), and [DER-9302](atlas_claim_ledger.md#der-9302) record finite readings, minima, and the zero-loop rank for the named pin carriers at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. [OWE-5000](atlas_claim_ledger.md#owe-5000) through [OWE-5022](atlas_claim_ledger.md#owe-5022) record an open remainder where the seed row is partial, and add no further blocking claim where the seed row is full. The carrying criterion for every well-formed state stays [OWE-26](atlas_claim_ledger.md#owe-26). The seventeenth seed stays the refutation [DER-503](atlas_claim_ledger.md#der-503). File receipts for every pin path are in `dag/derivations/integration/h3_completion_2026-11-15/file_receipts.tsv`. The derivation receipt manifest `dag/derivations/FILE_RECEIPTS.tsv` also records these account files, their Lean receipts, and the recovery notes.
 
 
+## Booked-phase modules registered as known results
+
+[DER-9800 to DER-9818](atlas_claim_ledger.md#der-9800) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md).
+
+Registered the 18 booked-phase Lean modules kept in `dag/derivations/10_quantum_intake/booked_phase/` as namespaced copies under `lean4/BookedPhase/`, one node each, with fresh receipts (385 theorems, axioms within propext and Quot.sound), a Rust replay and one statement mutation per module. Status: known results, verified; the referees found no new mathematics (booking size is linear rank or strength, the lower bounds are slice-rank criteria, the equivalence tests are the stabilizer/Choi test). DER-9818 is new: checked wrappers that return a typed invalid verdict for malformed circuits, added after the external review of PR #257. The kept folder is pinned by a retention test, and its scripts are executable again.
+
 ## Rational form transport and the coordinate square criterion
 
 [DER-9164](atlas_claim_ledger.md#der-9164) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).

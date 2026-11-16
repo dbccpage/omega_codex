@@ -51,20 +51,20 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3110);
+    assert_eq!(summary["total_nodes"], 3129);
     assert_eq!(summary["perfected_count"], 539);
     assert_eq!(summary["conditionally_perfected_count"], 8);
-    assert_eq!(summary["non_perfected_count"], 2563);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 593, "OWED": 2507, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 12023);
-    assert_eq!(summary["lean_formalized_total_modules"], 465);
-    assert_eq!(summary["unique_rust_checks"], 398);
-    assert_eq!(summary["facet_counts"]["gated_nodes"], 211);
+    assert_eq!(summary["non_perfected_count"], 2582);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 612, "OWED": 2507, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 12428);
+    assert_eq!(summary["lean_formalized_total_modules"], 484);
+    assert_eq!(summary["unique_rust_checks"], 400);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 230);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 53);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 998);
+    assert_eq!(summary["rust_files_present"], 1001);
     assert_eq!(summary["rust_mechanized_nodes_count"], 258);
 }
 
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 539);
     assert_eq!(cond_perfected.len(), 8);
-    assert_eq!(non_perfected.len(), 2563);
+    assert_eq!(non_perfected.len(), 2582);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -116,6 +116,9 @@ fn non_perfected_derived_baseline() {
     // records them as non-perfected.
     // DER-9704, DER-9706, DER-9719 and DER-9720 have Lean receipts and no Rust check.
     // DER-9702's gated suite needs --include-ignored, which the receipt recorder does not pass.
+    // DER-9800 through DER-9818 share one booked-phase mutation receipt. Its bound
+    // JSON hashes do not match the CRLF bytes in this checkout, so the audit records
+    // GATED_RECEIPT_STALE. The git blobs of those files match origin/main.
     assert_eq!(
         derived_non_perfected,
         ["DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
@@ -124,7 +127,9 @@ fn non_perfected_derived_baseline() {
             "DER-9130", "DER-9131", "DER-9141", "DER-9142", "DER-9143", "DER-9700", "DER-9701",
             "DER-9702", "DER-9704", "DER-9706", "DER-9707", "DER-9709", "DER-9710", "DER-9711",
             "DER-9712", "DER-9713", "DER-9714", "DER-9715", "DER-9716", "DER-9717", "DER-9718",
-            "DER-9719", "DER-9720"]
+            "DER-9719", "DER-9720", "DER-9800", "DER-9801", "DER-9802", "DER-9803", "DER-9804",
+            "DER-9805", "DER-9806", "DER-9807", "DER-9808", "DER-9809", "DER-9810", "DER-9811",
+            "DER-9812", "DER-9813", "DER-9814", "DER-9815", "DER-9816", "DER-9817", "DER-9818"]
     );
 }
 
