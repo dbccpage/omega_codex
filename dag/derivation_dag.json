@@ -42928,7 +42928,7 @@
       "research_map_refs": [
         "N29"
       ],
-      "statement": "For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.",
+      "statement": "For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -51323,6 +51323,12 @@
       "to": "DER-210",
       "kind": "derives",
       "note": "imports ObserverResolution and uses the pigeonhole not_injective_fin_of_lt for the state count."
+    },
+    {
+      "from": "TFQ-0553",
+      "to": "DER-9151",
+      "kind": "derives",
+      "note": "Uses ObserverResolution.not_injective_fin_of_lt to turn the eight-label injection into the lower bound for Fin n."
     },
     {
       "from": "OWE-01",
