@@ -2,7 +2,7 @@
 
 Pin `dbccpage/H3V7N5QF` at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Core Lean only. No Mathlib. These modules are Lake roots. They are not DAG nodes.
-No `derivations.tsv` row is `recovery=full`.
+Seventeenth is `recovery=full` by the DER-503 refutation. No other `derivations.tsv` row is `recovery=full`.
 
 The ninth Rust census is `relation_orbit_counts` and `relation_burnside_counts` in `checks_g10::h3_accounts`.
 For `n = 2` and two relations, that walk matches `two_term_count` through total 10, including totals 7 and 8 past the shipped bound.

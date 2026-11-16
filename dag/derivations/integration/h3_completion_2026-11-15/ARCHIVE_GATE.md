@@ -19,11 +19,11 @@ GitHub can be archived when both of these are true.
 
 `archive-match` means the historical archive has the same text after newline normalization. `pin-delta` means the pin bytes are the files under `atlas/archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/`, named in that directory's `SHA256SUMS.txt`. The historical archive was not edited. Five archive paths are absent from the pin and are not part of this gate: `run_contract.md`, `tests/test_live_round_axiom_policy.py`, and three files under `meta/next_ten/02-relation-cross-guard/derivation/` (`cost.py`, `evidence/cost_checks.json`, `evidence/formal_status.json`).
 
-The 1477 files of the seeds that are not yet full derivations are [open_seed_files.tsv](open_seed_files.tsv).
+The 1447 files of the seeds that are not yet full derivations are [open_seed_files.tsv](open_seed_files.tsv). Seventeenth's 30 pin paths stay in [pin_files.tsv](pin_files.tsv) and are absent from that open list.
 
 ## Derivations that still block archiving
 
-A seed is `full` when an Omega derivation accounts for the pin's derived claims and its computed checks, and names the source paths. None of these 25 are full. `partial` means a live node covers some of the pin and leaves a named gap. `absent` means no live module and no Rust check of that seed.
+A seed is `full` when an Omega derivation accounts for the pin's derived claims and its computed checks, and names the source paths. Seventeenth is full: the claim still required was attainment for every target, and DER-503 records that this wording is false. The other 24 are not full. `partial` means a live node covers some of the pin and leaves a named gap. `absent` means no live module and no Rust check of that seed.
 
 | derivation | files | recovery | omega nodes | what full recovery still requires |
 |---|---:|---|---|---|
@@ -43,7 +43,7 @@ A seed is `full` when an Omega derivation accounts for the pin's derived claims 
 | fourteenth | 47 | absent | | The whole seed. |
 | fifteenth | 47 | absent | | The whole seed. `AdmissionCount` is the sixteenth aggregate. |
 | sixteenth | 57 | partial | DER-144, DER-145, OWE-26, OWE-35 | Carrying-criterion search of 27,889 pairs (OWE-26) and the totals map (OWE-35). |
-| seventeenth | 30 | partial | DER-95, DER-165, OWE-41, DER-503 | Attainment for every target (OWE-41). DER-503 refutes that owed statement as worded. |
+| seventeenth | 30 | full | DER-95, DER-165, DER-503 | Recorded by DER-503. The false attainment statement is not a theorem. `H3SeedSeventeenth.seventeenth_attainment_refuted` names `owe41_as_worded_false`. |
 | eighteenth | 21 | partial | DER-95 | Letter supply, and named-round cost as a theorem. |
 | nineteenth | 21 | absent | | The whole seed. |
 | twentieth | 20 | partial | DER-95 | The order-invariance census. |
@@ -53,7 +53,7 @@ A seed is `full` when an Omega derivation accounts for the pin's derived claims 
 | twentyfourth | 67 | partial | DER-148 | `Map.lean`, `Record.lean`, `Rename.lean`, `Swap.lean`, and reading C-I3. |
 | twentyfifth | 74 | partial | DER-98, DER-148 | `Map.lean`, `Record.lean`, `Rename.lean`, and the rank `C(n-1, 2)`. |
 
-The file list for each row is the paths in `pin_files.tsv` with that `derivation` value. The same paths are collected in `open_seed_files.tsv`.
+The file list for each row is the paths in `pin_files.tsv` with that `derivation` value. `open_seed_files.tsv` collects those paths for the rows that are not `recovery=full`.
 
 ## Lean files with no live home
 

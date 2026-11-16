@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Seventeenth seed recovery records the OWE-41 refutation
+
+The seventeenth row of the H3 archive gate is `recovery=full`. The account is [DER-503](atlas_claim_ledger.md#der-503). `H3SeedSeventeenth.seventeenth_attainment_refuted` names `owe41_as_worded_false`. The false attainment statement is not a theorem. The other 24 blocking seeds stay partial or absent.
+
 ## Conditional finite lift of attained repair weights
 
 [DER-9154](atlas_claim_ledger.md#der-9154) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).

@@ -103,7 +103,6 @@ code/lean_report_fourth.py	fourth	archive-match
 code/lean_report_nineteenth.py	nineteenth	archive-match	
 code/lean_report_ninth.py	ninth	archive-match	
 code/lean_report_second.py	second	archive-match	
-code/lean_report_seventeenth.py	seventeenth	archive-match	
 code/lean_report_seventh.py	seventh	archive-match	
 code/lean_report_sixteenth.py	sixteenth	archive-match	
 code/lean_report_sixth.py	sixth	archive-match	
@@ -138,7 +137,6 @@ code/ninth/reach.py	ninth	archive-match
 code/ninth/state.py	ninth	archive-match	
 code/run_eighteenth.py	eighteenth	archive-match	
 code/run_nineteenth.py	nineteenth	archive-match	
-code/run_seventeenth.py	seventeenth	archive-match	
 code/run_twentieth.py	twentieth	archive-match	
 code/run_twentyfifth.py	twentyfifth	archive-match	
 code/run_twentyfirst.py	twentyfirst	archive-match	
@@ -156,12 +154,6 @@ code/second/invariants.py	second	archive-match
 code/second/leanreport.py	second	archive-match	
 code/second/orbits.py	second	archive-match	
 code/second/reach.py	second	archive-match	
-code/seventeenth/__init__.py	seventeenth	archive-match	
-code/seventeenth/__main__.py	seventeenth	archive-match	
-code/seventeenth/evidence.py	seventeenth	archive-match	
-code/seventeenth/explore.py	seventeenth	archive-match	
-code/seventeenth/leanreport.py	seventeenth	archive-match	
-code/seventeenth/loop.py	seventeenth	archive-match	
 code/seventh/__init__.py	seventh	archive-match	
 code/seventh/__main__.py	seventh	archive-match	
 code/seventh/changes.py	seventh	archive-match	
@@ -667,11 +659,6 @@ evidence/second/rounds_anchored_without_bra.csv	second	archive-match
 evidence/second/rounds_free_with_bra.csv	second	archive-match	
 evidence/second/rounds_free_without_bra.csv	second	archive-match	
 evidence/second/summary.json	second	archive-match	
-evidence/seventeenth/attempts_bound2_rounds3.jsonl	seventeenth	archive-match	
-evidence/seventeenth/lean_axioms.txt	seventeenth	archive-match	
-evidence/seventeenth/MANIFEST.sha256	seventeenth	archive-match	
-evidence/seventeenth/results_bound3_rounds6.csv	seventeenth	archive-match	
-evidence/seventeenth/summary.json	seventeenth	archive-match	
 evidence/seventh/added_bound2_rounds40.csv	seventh	archive-match	
 evidence/seventh/added_bound3_rounds14.csv	seventh	archive-match	
 evidence/seventh/added_bound5_rounds11.csv	seventh	archive-match	
@@ -1080,14 +1067,6 @@ lean4/Second/Carry.lean	second	archive-match	partial
 lean4/Second/Cost.lean	second	archive-match	absent
 lean4/Second/Rename.lean	second	pin-delta	absent
 lean4/Second/Step.lean	second	archive-match	partial
-lean4/Seventeenth.lean	seventeenth	archive-match	reference-only
-lean4/Seventeenth/Answers.lean	seventeenth	archive-match	carried
-lean4/Seventeenth/Axioms.lean	seventeenth	archive-match	do-not-import
-lean4/Seventeenth/Embed.lean	seventeenth	archive-match	partial
-lean4/Seventeenth/Perform.lean	seventeenth	archive-match	partial
-lean4/Seventeenth/Rename.lean	seventeenth	archive-match	carried
-lean4/Seventeenth/State.lean	seventeenth	archive-match	partial
-lean4/Seventeenth/Step.lean	seventeenth	archive-match	partial
 lean4/Seventh.lean	seventh	archive-match	reference-only
 lean4/Seventh/Axioms.lean	seventh	archive-match	do-not-import
 lean4/Seventh/Compare.lean	seventh	archive-match	absent
@@ -1175,9 +1154,6 @@ paper/paper.md	base	archive-match
 paper/second/change_log.md	second	pin-delta	
 paper/second/claim_ledger.md	second	archive-match	
 paper/second/paper.md	second	archive-match	
-paper/seventeenth/change_log.md	seventeenth	pin-delta	
-paper/seventeenth/claim_ledger.md	seventeenth	archive-match	
-paper/seventeenth/paper.md	seventeenth	archive-match	
 paper/seventh/change_log.md	seventh	pin-delta	
 paper/seventh/claim_ledger.md	seventh	archive-match	
 paper/seventh/paper.md	seventh	archive-match	
@@ -1239,8 +1215,6 @@ prompt/prompt.md	base	pin-delta
 prompt/second/prompt.md	second	pin-delta	
 prompt/second/seed_prompt.md	second	archive-match	
 prompt/seed_prompt.md	base	archive-match	
-prompt/seventeenth/prompt.md	seventeenth	pin-delta	
-prompt/seventeenth/seed_prompt.md	seventeenth	archive-match	
 prompt/seventh/prompt.md	seventh	pin-delta	
 prompt/seventh/seed_prompt.md	seventh	archive-match	
 prompt/sixteenth/prompt.md	sixteenth	pin-delta	
@@ -1278,7 +1252,6 @@ research/ninth/reading_the_seed.md	ninth	pin-delta
 research/notes.md	base	archive-match	
 research/reading_the_seed.md	base	archive-match	
 research/second/reading_the_seed.md	second	archive-match	
-research/seventeenth/reading_the_seed.md	seventeenth	archive-match	
 research/seventh/reading_the_seed.md	seventh	archive-match	
 research/sixteenth/reading_the_seed.md	sixteenth	archive-match	
 research/sixth/reading_the_seed.md	sixth	archive-match	
@@ -1394,9 +1367,6 @@ tests/test_second_launchers.py	second	archive-match
 tests/test_second_leanreport.py	second	archive-match	
 tests/test_second_orbits.py	second	archive-match	
 tests/test_second_reach.py	second	archive-match	
-tests/test_seventeenth_core.py	seventeenth	archive-match	
-tests/test_seventeenth_evidence.py	seventeenth	archive-match	
-tests/test_seventeenth_leanreport.py	seventeenth	archive-match	
 tests/test_seventh_changes.py	seventh	archive-match	
 tests/test_seventh_cost_reach.py	seventh	archive-match	
 tests/test_seventh_evidence.py	seventh	archive-match	

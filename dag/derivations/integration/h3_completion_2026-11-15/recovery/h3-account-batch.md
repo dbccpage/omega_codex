@@ -2,7 +2,7 @@
 
 Pin `dbccpage/H3V7N5QF` at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Core Lean only. No Mathlib. These modules are Lake roots. They are not DAG nodes.
-No `derivations.tsv` row is `recovery=full`.
+Seventeenth is `recovery=full` by the DER-503 refutation. No other `derivations.tsv` row is `recovery=full`.
 
 `lake build` of the eleven `WitnessedDifference.H3Account*` modules completed.
 `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g10 --test h3_accounts` passed 10 tests.

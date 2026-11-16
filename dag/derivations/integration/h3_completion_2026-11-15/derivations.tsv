@@ -15,7 +15,7 @@ thirteenth	seed	47	45	2	absent		yes	No live module. C-C2 is unstated.
 fourteenth	seed	47	45	2	absent		yes	No live module. Compare.lean is cited by the ledger only.
 fifteenth	seed	47	45	2	absent		yes	No live module. AdmissionCount is the sixteenth aggregate, not this admission bit.
 sixteenth	seed	57	55	2	partial	DER-144; DER-145; OWE-26; OWE-35	yes	Potential minimum and reach facts. The carrying-criterion search of 27889 pairs is OWE-26.
-seventeenth	seed	30	28	2	partial	DER-95; DER-165; OWE-41; DER-503	yes	M1/M2, refuse and perform, and the lower bounds. Answers.lean and Rename.lean are the only fully carried Lean files in the pin. Attainment for every target is OWE-41. DER-503 refutes that owed statement as worded.
+seventeenth	seed	30	28	2	full	DER-95; DER-165; DER-503	yes	Attainment for every listed target is the false statement OWE-41. DER-503 records the refutation owe41_as_worded_false. H3SeedSeventeenth.seventeenth_attainment_refuted names that refutation. The false attainment statement is not a theorem. Answers.lean and Rename.lean stay the carried pin files.
 eighteenth	seed	21	19	2	partial	DER-95	yes	Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems.
 nineteenth	seed	21	19	2	absent		yes	No live module for the one-pair rewrite.
 twentieth	seed	20	18	2	partial	DER-95	yes	addedCount and additions_diverge. The order-invariance census is not carried.

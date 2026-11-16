@@ -19,4 +19,4 @@ Rust, all passing on this slice:
 - `h3_seed_tenth` walks the five tagged changes.
 - `h3_seed_sixteenth` runs `carrying_census(3, 5, 2)` and checks the computed pair count `167 * 167 = 27889`.
 
-Sources are the pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`, named in each module. These rows are not `recovery=full` until the DAG, the claim ledger, and the change log name them. The other seed drafts are not part of this slice.
+Sources are the pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`, named in each module. Seventeenth is `recovery=full`: the DAG node DER-503, the claim ledger, and the change log name the refutation. Fifth, sixth, and tenth in this note stay partial. The other seed drafts are not part of this slice.
