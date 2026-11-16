@@ -4198,6 +4198,75 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/boundary_receipt_verification.json"
     },
     {
+      "module": "WitnessedDifference.ReceiptAdmission",
+      "namespace": "WitnessedDifference.ReceiptAdmission.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.BoundaryReceipt", "WitnessedDifference.FirstThings"],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ReceiptPartnerIncidence",
+      "namespace": "WitnessedDifference.ReceiptPartnerIncidence.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ReceiptAdmission", "IncidenceIdentity"],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.PairedPartnerReturn",
+      "namespace": "WitnessedDifference.PairedPartnerReturn.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ReturnOrbit",
+        "WitnessedDifference.ObserverResolution"
+      ],
+      "receipt": "dag/derivations/06_wdp/paired_partner_return/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.RepairMassBridge",
+      "namespace": "WitnessedDifference.RepairMassBridge.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.CycleRepairOverlap",
+        "WitnessedDifference.SignedCycleWeightBlocks",
+        "WitnessedDifference.MultiplicityNormalization"
+      ],
+      "receipt": "dag/derivations/06_wdp/repair_mass_bridge/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ReturnPairingBridge",
+      "namespace": "WitnessedDifference.ReturnPairingBridge.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.PairedPartnerReturn",
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
+      "receipt": "dag/derivations/06_wdp/return_pairing_bridge/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ConditionalCoordinateLift",
+      "namespace": "WitnessedDifference.ConditionalCoordinateLift.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost",
+        "WitnessedDifference.GaussianWeightWidth",
+        "WitnessedDifference.SignedCycleWeightBlocks",
+        "WitnessedDifference.ReturnPairingBridge"
+      ],
+      "receipt": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json"
+    },
+    {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
       "namespace": "WitnessedDifference.LggrRecovery.Batch01.Histories.",
       "allowed_axioms": ["propext", "Quot.sound"],

@@ -10137,3 +10137,63 @@ Cancellation with a supplied undo removes adjacent inverse pairs. If the step is
 For a supplied framed byte list, receipt emits the existing literal supply event exactly at bytes 3C 3E and emits no event for other frames. Prefixing that event to any presented replay preserves its result, including refusal. Rust compares the 65,793 short frames and five longer controls with Lean and checks unchanged replay outcomes for the 365 bounded and 13 named DER-33 cases. Framing and arrival are supplied. OWE-05 remains open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md) · [Lean](../lean4/WitnessedDifference/BoundaryReceipt.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/boundary_receipt_verification.json) · [Rust](../code/rust/checks/checks_g07/tests/test_boundary_receipt.rs).
+
+<a id="der-9149"></a>
+
+## DER-9149 · Scoped receipt and a two-ended occurrence
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+For a supplied frame, carrier, and Boolean report, exact receipt and matching supplied scopes with exactly one occupant in each report fiber yield a unique unordered occurrence. Complementing the report preserves licensing. Rust compares 744 indexed cases with Lean and a direct fiber count, including exactly four licenses. Framing, arrival, the report and its trusted binding to the presentation are inputs. OWE-05 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md) · [Lean](../lean4/WitnessedDifference/ReceiptAdmission.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_receipt_admission.rs).
+
+<a id="der-9150"></a>
+
+## DER-9150 · Receipt-certified partners and incidence links
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+With a supplied endpoint function for both report values, a licensed receipt determines one partner on its supplied carrier. Complementing the report and endpoint labels preserves the partner and the unordered occurrence. For a supplied family of sites and declared links, locally distinct completion on tagged endpoints is equivalent to no local collapse on transported poles. Rust and Lean compare 48 endpoint checks and 64 gluing cases. The source of the sites and their links remains supplied, and OWE-05 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md) · [Lean](../lean4/WitnessedDifference/ReceiptPartnerIncidence.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_receipt_partner_incidence.rs).
+
+<a id="der-9151"></a>
+
+## DER-9151 · Exact four-step return from two supplied partners
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For two supplied fixed-point-free involutions on one carrier, the composite is invertible, is the identity exactly when the partners agree, and squares to the identity exactly when they commute. An exact four-step orbit injects eight labels into the carrier. This gives a sharp bound among indexed finite carriers, attained on eight positions, and specializes the two-even-arrival criterion of DER-9147. Rust checks 11,261 ordered matching pairs through size eight, including 5,040 with exact four-step seeds.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md) · [Lean](../lean4/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](../dag/derivations/06_wdp/paired_partner_return/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
+
+<a id="der-9152"></a>
+
+## DER-9152 · Cycle overlap and rational repair mass
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md) · [Lean](../lean4/WitnessedDifference/RepairMassBridge.lean) · [Lean receipt](../dag/derivations/06_wdp/repair_mass_bridge/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs).
+
+<a id="der-9153"></a>
+
+## DER-9153 · Ordered return, shared staging and exact norm descent
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+On a supplied weighted cycle family, scaled charges determine the stage values exactly on sectors with nonzero base charge, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md) · [Lean](../lean4/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](../dag/derivations/06_wdp/return_pairing_bridge/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).
+
+<a id="der-9154"></a>
+
+## DER-9154 · Conditional finite lift of attained repair weights
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/conditional_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs).

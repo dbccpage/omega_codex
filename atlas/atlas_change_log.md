@@ -1,12 +1,36 @@
 # Atlas change log
 
-## LGGR recovery batch 01
+## Conditional finite lift of attained repair weights
 
-Eight modules under `lean4/WitnessedDifference/LggrRecovery/Batch01/` are checked on `leanprover/lean4:v4.33.0`. Theorem axioms in the family receipts are `propext` and `Quot.sound`. Fixture theorems discharge the fixture types only. `dag/derivation_dag.json` is unchanged, so those fixtures are not new DAG nodes. Nothing in this batch is merged to canonical main. The family records are under `dag/derivations/integration/lggr_recovery_batch_01/`.
+[DER-9154](atlas_claim_ledger.md#der-9154) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
+
+## Ordered return, shared staging and exact norm descent
+
+[DER-9153](atlas_claim_ledger.md#der-9153) · [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).
+
+## Cycle overlap and rational repair mass
+
+[DER-9152](atlas_claim_ledger.md#der-9152) · [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md).
+
+## Exact four-step return from two supplied partners
+
+[DER-9151](atlas_claim_ledger.md#der-9151) · [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md).
+
+## Receipt-certified partners and incidence links
+
+[DER-9150](atlas_claim_ledger.md#der-9150) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md).
+
+## Scoped receipt and a two-ended occurrence
+
+[DER-9149](atlas_claim_ledger.md#der-9149) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md).
 
 ## Boundary receipt
 
 [DER-9148](atlas_claim_ledger.md#der-9148) records exact framed receipt and replay preservation on the existing admission route. [OWE-05](atlas_claim_ledger.md#owe-05) remains open.
+
+## LGGR recovery batch 01
+
+Eight modules under `lean4/WitnessedDifference/LggrRecovery/Batch01/` are checked on `leanprover/lean4:v4.33.0`. Theorem axioms in the family receipts are `propext` and `Quot.sound`. Fixture theorems discharge the fixture types only. `dag/derivation_dag.json` is unchanged, so those fixtures are not new DAG nodes. The family records are under `dag/derivations/integration/lggr_recovery_batch_01/`.
 
 ## Derivation evidence relocation
 

@@ -131,6 +131,10 @@ R1 starts with U0, a supplied host carrier with a free partner map and one propo
 
 On a supplied byte frame, the exact spelling of the mark admits a receipt event into the presentation record. DER-33 makes that event inert on replay state. Lean checks preservation for every suffix, and Rust compares the complete short-frame census with Lean and replays the existing finite fixtures. The reason to associate a received mark with the two-ended floor remains owed [DER-9148, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md).
 
+A report with one occupant in each of its two fibers licenses the received mark as one unordered occurrence when its supplied scope matches the frame's. The host supplies the carrier and trustworthy binding [DER-9149, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md).
+
+A supplied section turns a licensed report into a partner, and changing both labels leaves that partner invariant. Declared links between sites admit a locally distinct filling precisely when their generated equality leaves both poles distinct [DER-9150]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md).
+
 Pair labels modulo exchange give one occurrence. With a supplied end and the stated equality decisions, the label quotient and full-support symmetric relation give presentations of U0. Equivariant map classes are unique modulo target swap with source equality decisions. The raw maps retain the swap obstruction [DER-800, DER-801].
 
 Two cautions apply to the whole chapter. First, the central results here are formal distinctions: statements proved in a supplied formal setting about relations, points and maps. None is an operational specification, and none is a performed witnessing. The central nodes say so in their own statements [DER-102, DER-331, DER-333, DER-335], and two of them add that a token is a term of a supplied sort and that nothing states that anything occurred [DER-331, DER-333]. Second, the word "beginning" names the first position in an order of dependence and not a moment [DER-333]. Nothing in this chapter is a claim about the physical world.
@@ -1694,6 +1698,14 @@ For a supplied finite list in the constructed rational field Q, summation commut
 
 The finite repair results cover rational weight blocks and the joint attainment of cycle minima [DER-9136, DER-9137, DER-9138, DER-9139]. The supplied weights and repairs also support Gaussian-rational width, sector readouts, and a pairing that the aggregate repair cost can erase [DER-9200, DER-9201, DER-9202, DER-9203]. The paired-cycle and return derivations check polarization, the four-position identity, and the additional premises for an exact four-step orbit [DER-9144, DER-9145, DER-9146, DER-9147].
 
+Two supplied free partners on the same carrier can generate a four-step return through composition. Eight positions suffice and are necessary for that task in the indexed comparison [DER-9151]. [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md).
+
+Two cycle charts with one shared root and one additional shared vertex attain their separate repair minima together exactly when the feasible overlap intervals meet. Unit-price shared-root cycles also realize the stated normalized rational profiles [DER-9152]. [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md).
+
+The paired-partner orbit supplies the four-return order. Shared staging and a common anchor preserve the pairing, while squared-coordinate readout descends for exactly the row-sparse matrices in the denominator-cleared comparison [DER-9153]. [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).
+
+A declared scalar field with the required normalized roots and unit pairs gives the same sector masses as the finite rational refinement. The checked lift recovers the conditional normalization statement with its carrier and phase inputs exposed [DER-9154, IMG-03]. [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2329,6 +2341,12 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9146 · Binary return lifts and the distinct half-turn criterion](atlas_claim_ledger.md#der-9146) | DERIVED | Outside models and analysis | Yes |
 | [DER-9147 · Exact four-step orbit from a surviving half turn and two even arrivals](atlas_claim_ledger.md#der-9147) | DERIVED | Outside models and analysis | Yes |
 | [DER-9148 · Exact boundary receipt and replay preservation](atlas_claim_ledger.md#der-9148) | DERIVED | Floor | Yes |
+| [DER-9149 · Scoped receipt and a two-ended occurrence](atlas_claim_ledger.md#der-9149) | DERIVED | Floor | Yes |
+| [DER-9150 · Receipt-certified partners and incidence links](atlas_claim_ledger.md#der-9150) | DERIVED | Floor | Yes |
+| [DER-9151 · Exact four-step return from two supplied partners](atlas_claim_ledger.md#der-9151) | DERIVED | Outside models and analysis | Yes |
+| [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
+| [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
+| [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

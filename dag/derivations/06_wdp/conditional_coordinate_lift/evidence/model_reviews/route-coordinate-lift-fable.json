@@ -1,0 +1,33 @@
+{
+  "finish": "end_turn",
+  "output_token_limit": 128000,
+  "provider": "anthropic",
+  "reasoning_effort": "high",
+  "request_sha256": "c10e2f0fcdb12e8194b0c8e5cb743b3232ff6a61bda0595932cbe37be5cb74c3",
+  "requested_model": "claude-fable-5-2",
+  "response_id": "msg_011Ch5dXBEmDomK7nrhMWQxD",
+  "response_model": "claude-fable-5-2",
+  "scenario_sha256": "82614cf7f9ea21978a2c3589792b4a8a31b96305dc9d0d0b252686dd62da9d52",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 692,
+    "output_tokens": 30388,
+    "output_tokens_details": {
+      "thinking_tokens": 23567
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "scenario_file": "route-coordinate-lift-fable.prompt.md",
+  "answer_file": "route-coordinate-lift-fable.answer.md",
+  "answer_sha256": "c0e9aedd4abf339a4804c2dc73f3414ecf23aa9f41f60273718055a6024e1ca0",
+  "reservation_nanodollars": 13120000000,
+  "usage_charge_upper_bound_nanodollars": 1221056000
+}

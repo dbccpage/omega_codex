@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 620 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 491 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 626 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 497 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 491 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 256 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 497 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 620,
-    "perfected_count": 491,
+    "total_nodes": 626,
+    "perfected_count": 497,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 121,
     "bucket_counts": {
-      "DERIVED": 527,
+      "DERIVED": 533,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 523,
+      "lean_verified": 529,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 513,
+      "checks_present": 519,
       "checks_missing": 107,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 256,
-      "prose_documented": 620,
+      "rust_mechanized": 257,
+      "prose_documented": 626,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 509
+      "nodes_with_ungated_checks": 515
     },
-    "lean_formalized_total_theorems": 10342,
-    "lean_formalized_total_modules": 399,
-    "unique_rust_checks": 335,
-    "nodes_with_rust_checks_count": 513,
+    "lean_formalized_total_theorems": 10413,
+    "lean_formalized_total_modules": 405,
+    "unique_rust_checks": 341,
+    "nodes_with_rust_checks_count": 519,
     "rust_verified": true,
-    "rust_files_present": 839,
-    "rust_mechanized_nodes_count": 256
+    "rust_files_present": 851,
+    "rust_mechanized_nodes_count": 257
   },
   "perfected_nodes": [
     "DER-52",
@@ -543,7 +543,13 @@
     "DER-9145",
     "DER-9146",
     "DER-9147",
-    "DER-9148"
+    "DER-9148",
+    "DER-9149",
+    "DER-9150",
+    "DER-9151",
+    "DER-9152",
+    "DER-9153",
+    "DER-9154"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -5291,14 +5297,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
-              "commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_transport_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_transport_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -6644,14 +6650,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
-              "commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/v2/test_lggr_cochain_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -31335,14 +31341,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
-              "commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/v2/test_lggr_cochain_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -31476,14 +31482,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs",
-              "commit": "cee2c54096f3e5ac504a56e74f848a683efee53d",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_rational_duality.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_rational_duality.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -36525,14 +36531,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
-              "commit": "4a6e993b9452216f97eb088a742f55e8a661769b",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_collision_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/v2/test_lggr_collision_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -41385,7 +41391,7 @@
           "exit_code": 0,
           "sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
           "local_imports": {
-            "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
+            "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/build_dag.rs": "f9c898e7dddb4a876ce416f8f8586b834ce61de71f9264585e5816cf93434c6f",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
@@ -41396,7 +41402,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "2737c25dc0b79b809b71431bc94cb2f6e3f4f7a85a69fea32cda752678461aeb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6b0f07c4ebde6c7ecedd4f0239666bf8b6f4a79507c99ddef10e01dde109bd36",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41513,7 +41519,7 @@
           "exit_code": 0,
           "sha256": "793913420da4d7dcc96affb40d5acd26170654bb190f3b73b937c8c0cff59b5e",
           "local_imports": {
-            "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
+            "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/build_dag.rs": "f9c898e7dddb4a876ce416f8f8586b834ce61de71f9264585e5816cf93434c6f",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
@@ -41524,7 +41530,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "2737c25dc0b79b809b71431bc94cb2f6e3f4f7a85a69fea32cda752678461aeb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6b0f07c4ebde6c7ecedd4f0239666bf8b6f4a79507c99ddef10e01dde109bd36",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41537,7 +41543,7 @@
           "exit_code": 0,
           "sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
           "local_imports": {
-            "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
+            "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/build_dag.rs": "f9c898e7dddb4a876ce416f8f8586b834ce61de71f9264585e5816cf93434c6f",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
@@ -41548,7 +41554,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "2737c25dc0b79b809b71431bc94cb2f6e3f4f7a85a69fea32cda752678461aeb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6b0f07c4ebde6c7ecedd4f0239666bf8b6f4a79507c99ddef10e01dde109bd36",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -41697,7 +41703,7 @@
           "exit_code": 0,
           "sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
           "local_imports": {
-            "code/rust/checks/checks_g03/Cargo.toml": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8",
+            "code/rust/checks/checks_g03/Cargo.toml": "645a0806eee1e56befd77e05226b50a5e56d7f2061a699c3441dfd8fcc8640f4",
             "code/rust/checks/checks_g03/src/build_dag.rs": "f9c898e7dddb4a876ce416f8f8586b834ce61de71f9264585e5816cf93434c6f",
             "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
             "code/rust/checks/checks_g03/src/evidence_class.rs": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e",
@@ -41708,7 +41714,7 @@
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/checks/checks_g03/src/validate.rs": "2737c25dc0b79b809b71431bc94cb2f6e3f4f7a85a69fea32cda752678461aeb",
+            "code/rust/checks/checks_g03/src/validate.rs": "6b0f07c4ebde6c7ecedd4f0239666bf8b6f4a79507c99ddef10e01dde109bd36",
             "code/rust/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/checks/common/src/lib.rs": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
             "code/rust/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -46862,14 +46868,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
-              "commit": "982d18032a3ac21759ccb52613a3644810f9b94e",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_history_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_history_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -46877,14 +46883,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
-              "commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_transport_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_transport_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -47753,14 +47759,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
-              "commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/v2/test_lggr_cochain_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -48442,14 +48448,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
-              "commit": "e417e7110c164f52c5c7be1540920a291b7f9b94",
+              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_minimax_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_minimax_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 2
@@ -54681,14 +54687,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
-              "commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5",
+              "commit": "4df751876477906ad5463434d08a648db1d91424",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_proposal_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_proposal_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 1
@@ -56377,14 +56383,14 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
-              "commit": "d06b8f300cb4f5ecb3d77452599630a880ee8ab5",
+              "commit": "4df751876477906ad5463434d08a648db1d91424",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_proposal_recovery.json",
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_lggr_proposal_recovery.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 1
@@ -63801,6 +63807,497 @@
           "research_map_refs": [
             "N00",
             "N03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9149",
+      "code": "SCOPED-RECEIPT-OCCURRENCE",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Scoped receipt and a two-ended occurrence",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ReceiptAdmission",
+          "source_file": "lean4/WitnessedDifference/ReceiptAdmission.lean",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "licensed_iff_received_scope_and_unique_fibers",
+            "licensed_has_unique_occurrence",
+            "flip_preserves_license",
+            "check_indexed_iff_licensed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_receipt_admission.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_receipt_admission.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g07/src/check_admission_replay.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md"
+          ],
+          "research_map_refs": [
+            "N00",
+            "N03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9150",
+      "code": "RECEIPT-PARTNER-INCIDENCE",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Receipt-certified partners and incidence links",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ReceiptPartnerIncidence",
+          "source_file": "lean4/WitnessedDifference/ReceiptPartnerIncidence.lean",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "report_injective",
+            "endpoint_report",
+            "partner_report",
+            "partner_involutive",
+            "partner_free",
+            "partner_unique",
+            "complement_partner",
+            "complement_occurrence",
+            "pole_of_endpoint",
+            "endpoint_of_pole",
+            "endpoints_locally_distinct",
+            "endpoint_completion_iff_no_local_collapse"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_receipt_partner_incidence.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_receipt_partner_incidence.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md"
+          ],
+          "research_map_refs": [
+            "N00",
+            "N03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9151",
+      "code": "PAIRED-PARTNER-EXACT-FOUR",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Exact four-step return from two supplied partners",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PairedPartnerReturn",
+          "source_file": "lean4/WitnessedDifference/PairedPartnerReturn.lean",
+          "receipt_file": "dag/derivations/06_wdp/paired_partner_return/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "combined_injective",
+            "combined_identity_iff",
+            "combined_inverse",
+            "combined_square_identity_iff",
+            "exact_four_embeds_eight",
+            "minimum_eight",
+            "two_even_arrivals_embed_eight",
+            "exact_four_intertwines_cyclic_product",
+            "double_arrival_can_survive_without_fourth_closure",
+            "dropping_freeness_allows_four_positions"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_paired_partner_return.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_paired_partner_return.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/paired_partner_return/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9152",
+      "code": "CYCLE-OVERLAP-RATIONAL-REPAIR-MASS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cycle overlap and rational repair mass",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RepairMassBridge",
+          "source_file": "lean4/WitnessedDifference/RepairMassBridge.lean",
+          "receipt_file": "dag/derivations/06_wdp/repair_mass_bridge/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 22,
+          "theorems": [
+            "arc_boundary_lower",
+            "arc_boundary_attained",
+            "split_boundary_minimum",
+            "split_minimum_lower",
+            "split_minimum_interval",
+            "interval_witness_sound",
+            "interval_witness_exact",
+            "joint_attainment_iff_intersection",
+            "quotient_chart_gauge_preserves_circulation",
+            "chart_cost_transport",
+            "chart_charge_and_minimum_transport",
+            "aggregate_disjoint_total",
+            "aggregate_disjoint_normalization",
+            "common_denominator_total",
+            "common_denominator_normalization",
+            "count_sector_exact",
+            "shared_root_realizes_profile",
+            "split_circulation",
+            "split_sector_minimum",
+            "split_sector_cost",
+            "sector_joint_attainment_iff_intersection",
+            "reoptimized_pair_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/repair_mass_bridge/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9153",
+      "code": "ORDERED-RETURN-RATIONAL-DESCENT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Ordered return, shared staging and exact norm descent",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ReturnPairingBridge",
+          "source_file": "lean4/WitnessedDifference/ReturnPairingBridge.lean",
+          "receipt_file": "dag/derivations/06_wdp/return_pairing_bridge/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "stagedCharge_is_scaled_claim_charge",
+            "stagedCharge_eq_iff_active_agreement",
+            "stagedCharge_zero_iff_active_zero",
+            "shared_staging_polarizations",
+            "returnRow_advances_by_turn",
+            "attained_partner_order_carries_repair_pairing",
+            "common_anchor_shift_preserves_pairing",
+            "shifting_both_return_seeds_preserves_pairing",
+            "independent_anchor_shift_can_change_pairing",
+            "finite_entries_admit_common_denominator",
+            "rational_norm_descent_iff_row_sparse"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/return_pairing_bridge/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9154",
+      "code": "CONDITIONAL-ATTAINED-WEIGHT-LIFT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Conditional finite lift of attained repair weights",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ConditionalCoordinateLift",
+          "source_file": "lean4/WitnessedDifference/ConditionalCoordinateLift.lean",
+          "receipt_file": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "multiplicative_mass",
+            "multiplication_associative",
+            "supplied_lift_has_weight",
+            "normalized_readout",
+            "normalized_raw_lift_readout",
+            "normalized_total",
+            "supplied_permutation_isometry",
+            "self_pair_is_total_squared_mass",
+            "pairing_conjugate_symmetric",
+            "supplied_coordinate_agrees_with_refined_mass",
+            "joint_repair_normalized_readout",
+            "closed_return_uses_coordinate_quarter_turn"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/conditional_coordinate_lift/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
           ],
           "all_docs_exist": true
         }

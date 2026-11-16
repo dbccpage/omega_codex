@@ -1,0 +1,33 @@
+{
+  "finish": "completed",
+  "output_token_limit": 128000,
+  "provider": "openai",
+  "reasoning_effort": "high",
+  "request_sha256": "2be7b0b79f7a96f6fa7fefed970b1c85b08d9c53de42ce5a3894e10c3eb776d1",
+  "requested_model": "gpt-6.1-sol",
+  "response_id": "resp_0b51d49ea8159af1016afa484f2a7087d1948ac405ae4b57d7",
+  "response_model": "gpt-6.1-sol",
+  "scenario_sha256": "ed60d3d66407c1bd44d775b052c58d848afa690b8b325e19abfdbc8cf42ab746",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "input_tokens": 189,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 9721,
+    "output_tokens_details": {
+      "reasoning_tokens": 6935
+    },
+    "total_tokens": 9910
+  },
+  "scenario_file": "route-wave2-sol-adversary.prompt.md",
+  "answer_file": "route-wave2-sol-adversary.answer.md",
+  "answer_sha256": "94d3957800f683ba1e49ee73de37118e1106e1d029a9d58655d2b95bb5f64057",
+  "reservation_nanodollars": 1280474000,
+  "usage_charge_upper_bound_nanodollars": 97588000
+}

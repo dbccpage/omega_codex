@@ -59,6 +59,21 @@ pub fn receive_boundary_frame(frame: &[u8]) -> Option<BoundaryReceipt> {
     }
 }
 
+/// Check a report over a supplied complete indexed carrier. Scope equality
+/// checks the supplied identifiers; the caller supplies their binding.
+pub fn licenses_indexed_occurrence(
+    frame: &[u8],
+    receipt_scope: u64,
+    offered: Option<(u64, &[bool])>,
+) -> bool {
+    let Some((report_scope, report)) = offered else {
+        return false;
+    };
+    receive_boundary_frame(frame).is_some()
+        && receipt_scope == report_scope
+        && matches!(report, [false, true] | [true, false])
+}
+
 const WALK_SOURCE: &str = r#"import AdmissionReplay
 import Lean
 

@@ -143,6 +143,9 @@ dag/derivations/09_information/der_9127/evidence/** -text
 dag/derivations/09_information/der_9127/evidence/*execution.txt -whitespace
 
 dag/derivations/integration/omega_products_2026-11-13/s4/review/f3_single_crossing/** -text
+dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv -text
+dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg -text
+dag/derivations/integration/omega_products_2026-11-13/s4/firmware/review/firmware-identity.json -text
 
 # Preserve source-bound F3 numerical fixtures and raw execution logs.
 dag/derivations/09_information/der_9127/numerical_port/** -text
@@ -240,6 +243,8 @@ dag/derivations/08_succession/lggr_history_recovery/execution/*.txt -text -white
 dag/derivations/01_pregenesis/owe_05/*prompt.md -text
 dag/derivations/01_pregenesis/owe_05/*scenario.md -text
 dag/derivations/01_pregenesis/owe_05/evidence/*.md -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+dag/derivations/01_pregenesis/owe_05/evidence/der_9150/*.md -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+dag/derivations/06_wdp/*/evidence/model_reviews/*.md -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
 
 # The DER-364/365 execution receipt binds these exact LF bytes.
 dag/derivations/09_information/der_364/evidence/lean_adapter.json text eol=lf
