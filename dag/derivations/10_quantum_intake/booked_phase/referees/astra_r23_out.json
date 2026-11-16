@@ -1,0 +1,22 @@
+{
+ "model": "gpt-6-astra",
+ "served_model": "gpt-6-astra",
+ "seconds": 61.0,
+ "usage": {
+  "input_tokens": 11813,
+  "input_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 11810,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 11810
+   }
+  },
+  "output_tokens": 2256,
+  "output_tokens_details": {
+   "reasoning_tokens": 1552
+  },
+  "total_tokens": 14069
+ },
+ "text": "### Proved versus imported\n\n**Conditional on successful kernel checking**, the displayed proofs establish the stated Gaussian-integer predicates. I see no local mathematical defect. They do **not** themselves establish a complex-number interpretation or unitarity.\n\n**Imported/unverified here:** compiler correctness, booked evaluation, Gaussian arithmetic and Cauchy\u2013Schwarz equality. I have not compiled the files or audited dependencies. Run `#print axioms` on the exported theorems and fixtures; \u201cCore Lean\u201d alone does not certify the axiom budget.\n\n### Semantics and scope\n\n- **Unit modulus is faithfully encoded, for nonzero maps.** Writing \\(M_i=\\mathrm{run}(C_i)\\),\n  \\[\n  z=(b/a)\\frac{(\\sqrt2)^{h_2}}{(\\sqrt2)^{h_1}}\n  \\]\n  gives \\(U_1=zU_2\\), and \\(|z|^2=1\\) is exactly the displayed integer equation. Conversely, given phase equivalence, choose a nonzero corresponding entry and take \\(a=M_2[x,y]\\), \\(b=M_1[x,y]\\). These are nonzero Gaussian integers, satisfy the matrix proportionality, and recover the norm equation. This is an **external mathematical argument**, not a theorem shown here. Use a ratio or signed exponent, never truncated natural subtraction.\n\n- **Cubic signs are correct:** an even cubic contribution \\(c\\) satisfies \\(3c\\equiv c\\pmod4\\). Thus concatenating the two cubic lists implements conjugation correctly. Each circuit contributes once; identical-looking terms from independent paths are not accidental double-counting.\n\n- **Nonzero matters for general maps:** zero\u2013zero is ordinarily phase-equivalent but deliberately rejected here. For well-formed circuits over these unitary gates it should be redundant, but that requires a further theorem.\n\n### Cost\n\n`bigCQ_book` proves a **list-length identity**, not runtime. With exhaustive binary booking it gives \\(2^{k_1+k_2}\\) branch assignments, possibly duplicated or inconsistent\u2014not necessarily that many nonzero branches.\n\nThe three distinct overlaps have branch factors\n\\[\n2^{2k_1}+2^{k_1+k_2}+2^{2k_2},\n\\]\nbefore presentation construction, per-branch AQ evaluation and integer arithmetic. Calling only the middle factor the decision procedure\u2019s cost would be misleading.\n\n### Independent check\n\nNo executable random comparison was performed. The listed fixtures agree analytically with standard matrices. A useful differential test compares independently constructed normalised matrices via \\(|\\operatorname{Tr}(U_1^\\dagger U_2)|^2=4^q\\), including deliberately equivalent pairs: random pairs alone mostly test rejection.\n\n### Known, speculative, next step\n\nChoi/Hilbert\u2013Schmidt reduction, Cauchy\u2013Schwarz saturation, quadratic-sum evaluation and branching cubic phases are established techniques. The certified integration may be novel; algorithmic novelty is not demonstrated.\n\n**Single most valuable next step:** prove scaled unitarity\n\\[\nM_C^\\dagger M_C=2^{h(C)}I.\n\\]\nIt yields \\(N_C=2^{q+h(C)}\\), removes the nonzero and normalisation checks for valid circuits, and replaces both expensive self-overlaps by closed forms\u2014leaving only the cross-overlap."
+}
