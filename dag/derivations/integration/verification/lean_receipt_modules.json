@@ -4210,6 +4210,19 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.ReceiptAdmission", "IncidenceIdentity"],
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.PairedPartnerReturn",
+      "namespace": "WitnessedDifference.PairedPartnerReturn.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ReturnOrbit",
+        "WitnessedDifference.ObserverResolution"
+      ],
+      "receipt": "dag/derivations/06_wdp/paired_partner_return/lean.json"
     }
   ]
 }

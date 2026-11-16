@@ -10157,3 +10157,13 @@ For a supplied frame, carrier, and Boolean report, exact receipt and matching su
 With a supplied endpoint function for both report values, a licensed receipt determines one partner on its supplied carrier. Complementing the report and endpoint labels preserves the partner and the unordered occurrence. For a supplied family of sites and declared links, locally distinct completion on tagged endpoints is equivalent to no local collapse on transported poles. Rust and Lean compare 48 endpoint checks and 64 gluing cases. The source of the sites and their links remains supplied, and OWE-05 remains open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md) · [Lean](../lean4/WitnessedDifference/ReceiptPartnerIncidence.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_receipt_partner_incidence.rs).
+
+<a id="der-9151"></a>
+
+## DER-9151 · Exact four-step return from two supplied partners
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
+
+For two supplied fixed-point-free involutions on one carrier, the composite is invertible, is the identity exactly when the partners agree, and squares to the identity exactly when they commute. An exact four-step orbit injects eight labels into the carrier. This gives a sharp bound among indexed finite carriers, attained on eight positions, and specializes the two-even-arrival criterion of DER-9147. Rust checks 11,261 ordered matching pairs through size eight, including 5,040 with exact four-step seeds.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md) · [Lean](../lean4/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](../dag/derivations/06_wdp/paired_partner_return/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
