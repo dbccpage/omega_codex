@@ -7,6 +7,7 @@
 //!   by `tests/test_oq05_regime4_class_count.rs`.
 //! * [`pyjson`]: insertion-ordered JSON printing in Python's `json.dumps` layout.
 
+pub mod h3_accounts;
 pub mod mirror_models;
 pub mod mutations;
 pub mod oq05_regime4;
