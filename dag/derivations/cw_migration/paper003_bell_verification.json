@@ -1,0 +1,43 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Paper003Bell.lean",
+  "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "bxor_false_left": [],
+    "bxor_false_right": [],
+    "quad_xor_clears": [],
+    "ghz_pattern_refused": [],
+    "ghz_hits_le_three": [],
+    "all_plus_hits_three": [],
+    "five_even": [],
+    "five_le_four": [],
+    "five_attains": [],
+    "five_all_disagree_empty": [],
+    "four_all_disagree": [],
+    "six_all_disagree": [],
+    "seven_even": [],
+    "seven_le_six": [],
+    "seven_attains": [],
+    "smoothed_k2": [],
+    "smoothed_k3": [],
+    "smoothed_k4": [],
+    "smoothed_k5": [],
+    "smoothed_k6": [],
+    "smoothed_k7": [],
+    "ratios_increase_on_six": [],
+    "report_collapses": [],
+    "image_is_zero": [],
+    "report_after_embed": [],
+    "collapsed_pair_has_no_section": [],
+    "section_would_identify": []
+  }
+}

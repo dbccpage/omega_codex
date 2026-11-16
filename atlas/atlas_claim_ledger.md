@@ -38648,3 +38648,79 @@ Paper 002 citation files, deposit tooling, render receipts, census scripts, and 
 The source image decoder selects a fiber element by a choice principle and is not ported. The fixed-bit side bound and the 216-case count remain at DER-209, which already carries the monograph and the source core. Those lines are not theorems of CognitiveWarfare.Paper002Institutions.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10517"></a>
+
+## DER-10517 · Predetermined GHZ products cancel in pairs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On six Bool signs, the xor of the four triple products is false, because each sign occurs twice. If the first three products are false, the fourth product is false. The pattern of three false products and one true product therefore matches at most 3 of the 4 products. The all-plus assignment matches exactly 3. This is a Bool count in CognitiveWarfare.Paper003Bell. It does not state an operator eigenvalue. The Mermin table optima stay at DER-164.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Receipt: [paper003_bell_verification.json](../dag/derivations/cw_migration/paper003_bell_verification.json)
+- Note: [der_10517_paper003_bell.md](../dag/derivations/cw_migration/der_10517_paper003_bell.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10518"></a>
+
+## DER-10518 · Disagreement parity on cycles of length 4 through 7
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For Bool labels, the number of disagreeing edges on a 5-cycle is even and at most 4, and the labels false, true, false, true, false attain 4. Five disagreements at once are empty. A 4-cycle and a 6-cycle attain a disagreement on every edge. A 7-cycle is even and at most 6, and one labeling attains 6. The 3-window form remains at DER-52. These are finite Bool counts in CognitiveWarfare.Paper003Bell, not a real ratio.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10519"></a>
+
+## DER-10519 · Cleared arithmetic of the smoothed ratio on six sizes
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For each size k from 2 through 7, (3k-4)(k+1)+3 equals 3k squared minus k minus 1. The values are 9, 23, 43, 69, 101, and 139. At k=2 the numerator is 3 times the denominator 3. Cross-multiplication shows the ratio increases from each checked size to the next. This is Nat arithmetic in CognitiveWarfare.Paper003Bell. The Gram matrix, the Clifford embedding, and the all-size operator comparison stay unformalized. The rational chain certificates stay at DER-201.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10520"></a>
+
+## DER-10520 · A constant report has a right inverse on its image and no section
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The report that sends every Nat to 0 collapses 0 and 1. Embedding the image point and reporting again returns that point. No function can send the report of 0 to 0 and the report of 1 to 1, and a section of the report would do that. This is a Nat identity in CognitiveWarfare.Paper003Bell. The scalar fibre minimum stays at DER-153.
+
+- Lean: `CognitiveWarfare.Paper003Bell`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8009"></a>
+
+## OWE-8009 · Operator bounds and continuum shadows stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Real envelopes, complex operator ceilings, Gram and Clifford embeddings, continuum shadows, and the all-size smoothed comparison in the paper 003 archive are not finite theorems of CognitiveWarfare.Paper003Bell. They stay owed because they use analysis or an operator calculus rather than a finite Bool or Nat carrier. The checked fixtures are DER-10517, DER-10518, DER-10519, and DER-10520. CHSH repair stays at DER-200. Contextual fraction, the five-setting table, and the three-setting chain stay at DER-201. The Mermin table optima stay at DER-164. The fibre minimum stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8010"></a>
+
+## OWE-8010 · Paper 003 host logs are observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 003 extraction receipts, axiom census files, build logs, and package scripts are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper003Bell.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8011"></a>
+
+## OWE-8011 · Choice-bearing source proofs stay unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Source modules that use a choice principle or an external analysis library are not ported. The finite Bool and Nat shadows checked here do not restate the CHSH repair floor at DER-200, the contextual-fraction certificates at DER-201, or the fibre minimum at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

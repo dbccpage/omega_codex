@@ -33,6 +33,10 @@ The contextual-prediction archive is recorded on a side branch. Checked statemen
 
 The institutions archive is recorded on a side branch. Checked statements are DER-10513 through DER-10516 in `CognitiveWarfare.Paper002Institutions`, with host admission from OWE-01. The fixed-bit side bound stays at DER-209. OWE-8006 keeps variance and institutional hypotheses unformalized. OWE-8007 keeps deposit logs and package prose as host observations. OWE-8008 keeps the choice-bearing image decoder unported. The note is [der_10513_paper002_institutions.md](../dag/derivations/cw_migration/der_10513_paper002_institutions.md).
 
+## Paper 003 Bell extensions and research history
+
+The Bell archive is recorded on a side branch. Checked statements are DER-10517 through DER-10520 in `CognitiveWarfare.Paper003Bell`, with host admission from OWE-01. CHSH repair stays at DER-200. Contextual fraction, the five-setting table, and the three-setting chain stay at DER-201. The Mermin table optima stay at DER-164. The fibre minimum stays at DER-153. The 3-window obstruction stays at DER-52. OWE-8009 keeps operator bounds and continuum shadows unformalized. OWE-8010 keeps extraction logs and package scripts as host observations. OWE-8011 keeps choice-bearing source proofs unported. The note is [der_10517_paper003_bell.md](../dag/derivations/cw_migration/der_10517_paper003_bell.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

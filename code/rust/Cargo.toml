@@ -108,3 +108,6 @@ path = "tests/cw_paper001.rs"
 name = "cw_paper002"
 path = "tests/cw_paper002.rs"
 
+[[test]]
+name = "cw_paper003"
+path = "tests/cw_paper003.rs"
