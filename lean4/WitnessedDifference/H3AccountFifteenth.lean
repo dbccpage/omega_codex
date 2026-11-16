@@ -68,7 +68,9 @@ theorem record_is_not_a_kind (s : Tagged) :
       step s .addAssertion ≠ ⟨s.n, .admitted⟩ ∧
       step s .remove ≠ ⟨s.n, .admitted⟩ ∧
       step s .identify ≠ ⟨s.n, .admitted⟩ := by
-  simp [step, reaching]
+  refine ⟨fun h => ?_, fun h => ?_, fun h => ?_, fun h => ?_⟩ <;>
+  · have h' : Admission.notAdmitted = Admission.admitted := congrArg Tagged.admission h
+    exact Admission.noConfusion h'
 
 /-- The record names no relation: one admission field covers the result. -/
 theorem admission_names_no_relation (q : Bool) :

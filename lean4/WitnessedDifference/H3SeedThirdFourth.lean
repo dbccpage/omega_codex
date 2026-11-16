@@ -1926,8 +1926,9 @@ theorem noBra_ge (r i : Nat) (_hi : i ≤ r) (hlt : ¬ r / 2 ≤ i) : r / 2 ≤ 
   omega
 
 theorem swapped_pair (r i : Nat) (hi : i ≤ r) (hlt : ¬ r / 2 ≤ i) :
-    1 + (r - 1 - i) = r - i ∧ r - (r - 1 - i) = 1 + i := by
-  omega
+    1 + (r - 1 - i) = r - i ∧ r - (r - 1 - i) = 1 + i :=
+  have h : i < r / 2 := Nat.gt_of_not_le hlt
+  ⟨by omega, by omega⟩
 
 theorem noBraCanon_spec (r : Nat) : ∀ i, i ≤ r →
     r / 2 ≤ noBraCanon r i ∧ noBraCanon r i ≤ r ∧

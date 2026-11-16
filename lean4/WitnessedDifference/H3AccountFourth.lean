@@ -57,7 +57,11 @@ theorem closed_form_sum (r : Nat) : freeCount r + freeBra r = r + 2 := by
 theorem bra_once_positive (r i : Nat) (_hi : i ≤ r) :
     1 ≤ (canon (1 + i) ((r - i) + 1)).1 ∧ 1 ≤ (canon (1 + i) ((r - i) + 1)).2 := by
   unfold canon
-  split <;> omega
+  by_cases h : 1 + i ≤ (r - i) + 1
+  · rw [if_pos h]
+    exact ⟨Nat.le_add_right 1 i, Nat.le_add_left 1 (r - i)⟩
+  · rw [if_neg h]
+    exact ⟨Nat.le_add_left 1 (r - i), Nat.le_add_right 1 i⟩
 
 theorem free_touches_zero (r : Nat) : (canon (1 + r) 0).1 = 0 := by
   have hle : ¬ 1 + r ≤ 0 := by omega
