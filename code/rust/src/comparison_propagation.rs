@@ -1,5 +1,5 @@
 //! Exact finite closed-carrier comparison propagation. No physical or unseen-
-//! preparation claim follows from a receipt. See docs/comparison_propagation.md.
+//! preparation claim follows from a receipt. See dag/derivations/07_computation/comparison_propagation.md.
 use crate::po::core_types::RationalMatrix;
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;

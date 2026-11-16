@@ -22,9 +22,12 @@ that an unobserved physical comparison family satisfies these premises.
   nullspace and matrix multiplication after inspecting those implementations.
   Arithmetic uses the existing `num_bigint::BigInt` and
   `num_rational::BigRational` dependencies. No new dependencies or Python.
-- Lean uses core `Rat` and `Std`, with no Mathlib. The user explicitly authorized
-  installed **Lean 4.35.0** instead of the repository's **4.33.0** pin. The pin
-  remains unchanged; compatibility with 4.33.0 has not been checked.
+- Lean is core only on the repository's **4.33.0** pin, with no Mathlib and no
+  `Std`. Scalars are the constructive rational quotient `Q` of
+  `FiniteHermitianization.lean`. The first version used core `Rat` and `grind`;
+  core `Rat` lemmas (`Rat.add_assoc`, `Rat.mul_comm`, ...) already depend on
+  `Classical.choice`, so every theorem did. The module was ported to `Q` with
+  hand proofs (`rat_ring` and explicit rewrites) on 2026-11-16.
 
 ## Proof review
 
@@ -196,11 +199,12 @@ requires explicit kernel membership and spanning; it does not assume an
 unverified certificate is complete. Linear independence is unnecessary for
 that theorem, though the Rust certificate validator additionally checks it.
 
-All 18 printed principal axiom audits report exactly
-`[propext, Classical.choice, Quot.sound]`. There are no custom axioms,
-`sorry`, admitted declarations, native-decide trust shortcuts, or unfilled
-proof holes. The use of `Classical.choice` is reported; this slice is not
-labelled constructive. The Rust algorithms themselves are not extracted from
+All 19 printed principal axiom audits (the 18 above plus
+`groq_arithmetic_correction`) report exactly `[propext, Quot.sound]`. There is
+no `Classical.choice`, no custom axiom, `sorry`, admitted declaration, or
+native-decide trust shortcut. Helper lemmas added by the port (`row`,
+`pair_cons`, `row_cons`, `row_map`, `sumOn_cons`, `sumOn_congr`,
+`push_difference`) are definitional unfoldings or list bookkeeping. The Rust algorithms themselves are not extracted from
 or formally verified by these Lean theorems.
 
 ## Executed validation
@@ -211,12 +215,11 @@ Run from the repository root:
 cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test comparison_propagation -j 1
 cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_po rational_matrix_gaussian_elimination -j 1
 cargo build --offline --manifest-path code/rust/Cargo.toml --workspace -j 1
-lake +leanprover/lean4:v4.35.0 build WitnessedDifference.ComparisonPropagation
-$env:LEAN_NUM_THREADS='2'
-lake +leanprover/lean4:v4.35.0 --fail-fast --no-cache build
+lake build WitnessedDifference.ComparisonPropagation
+lake build
 ```
 
-Observed on 2026-11-16:
+Observed on 2026-11-16 for the first (core `Rat`, Lean 4.35.0) version:
 
 - Focused Rust test suite: **11 passed; 0 failed; 0 ignored**. This includes
   A–F, recurrence values/relations, repeated labels, zero/empty carriers,
@@ -253,14 +256,24 @@ Source SHA-256 values for this run:
 | `code/rust/tests/comparison_propagation.rs` | `1cae24a7e234e6404aee6370d22ce517060b93c3d6f0f934fb0da2ff842e0e39` |
 | `lean4/WitnessedDifference/ComparisonPropagation.lean` | `04c0c247f25ef95da4f4c19e613d08a1833c60ed493570894cbebc5b6275a085` |
 
+### Constructive port verification
+
+After the port to `Q`, merged with main `d46f4ada`, on Lean 4.33.0:
+
+- `lake env lean lean4/WitnessedDifference/ComparisonPropagation.lean`: no
+  errors or warnings; all 19 axiom audits `[propext, Quot.sound]`.
+- Full `lake build`: **Build completed successfully (481 jobs)**. The earlier
+  `TseitinParity.lean` failure does not occur on this base.
+- New Lean source SHA-256: `a6a2477fed876525f90c00bf3fbb09d09c1dc90c0e198d8273ded5e03f3938ab`. The Rust sources are unchanged by the port.
+
 ### PR branch verification
 
 For publication, this six-file slice was applied to main commit
 `00bf1c089ed52576bce8cdb9d73acad1b8951fc0` in an existing clean review checkout.
 The Rust and Lean source hashes above are unchanged. On that exact branch,
 the focused Rust suite passed again (**11 passed, 0 failed**) and
-`lake +leanprover/lean4:v4.35.0 build WitnessedDifference.ComparisonPropagation`
-passed again (**2 jobs**, the same 18 axiom reports). The existing Cargo cache
+the Lean 4.35.0 scoped build of the first version passed again (**2 jobs**,
+the same 18 axiom reports). The existing Cargo cache
 was reused through `CARGO_TARGET_DIR`.
 
 The earlier full-workspace Rust success and full-Lake failure describe the
