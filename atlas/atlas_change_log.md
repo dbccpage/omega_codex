@@ -1,5 +1,10 @@
 # Atlas change log
 
+## Research dossiers, curriculum, and archive indexes
+
+[DER-10531](atlas_claim_ledger.md#der-10531) through [DER-10534](atlas_claim_ledger.md#der-10534), with [OWE-8018](atlas_claim_ledger.md#owe-8018), [OWE-8019](atlas_claim_ledger.md#owe-8019), and [OWE-8020](atlas_claim_ledger.md#owe-8020). [Derivation](../dag/derivations/cw_migration/der_10531_research_dossiers.md).
+
+Added the reserve split, the diagnostic codes, the tap-card fixed point, and the archive-index numerals. Curriculum prose, host logs, and measured rates stay owed. The fibre criterion remains at DER-117.
 ## Papers 009-014 warrant, inquiry, correction, and evaluation drafts
 
 [DER-10525](atlas_claim_ledger.md#der-10525) through [DER-10530](atlas_claim_ledger.md#der-10530), with [OWE-8015](atlas_claim_ledger.md#owe-8015), [OWE-8016](atlas_claim_ledger.md#owe-8016), and [OWE-8017](atlas_claim_ledger.md#owe-8017). [Derivation](../dag/derivations/cw_migration/der_10525_papers009to014.md).

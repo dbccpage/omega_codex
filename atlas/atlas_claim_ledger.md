@@ -38898,3 +38898,77 @@ Axiom dumps, edition receipts, experiment JSON, and review-provenance JSON for p
 The source all-step linear bound on the proxy loop, the exhaustive carrier search, and the blind-source run are not ported. The four-step proxy fixture is DER-10527. The finite fibre checks are DER-10525. The query budget stays at DER-152.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10531"></a>
+
+## DER-10531 · A reserve total does not decide nonnegativity
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwise nonnegative and the second is not, because -20 is negative. Keeping the second coordinate 20 retains only the first pair, and keeping -20 retains only the second. Any Bool function of the sum alone agrees on the two pairs. Five named lenses receive five distinct codes, and 5 is not 1. A constant observation on two Bool states agrees while the state bit differs. These are finite checks in CognitiveWarfare.ResearchDossiers. The fibre criterion stays at DER-117.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10532"></a>
+
+## DER-10532 · Diagnostic codes, bytes, and outcome channels stay separate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Seven diagnostic codes, from a wrong snapshot through checker failure, are the numbers 0 through 6. Changed bytes are not checker failure. A contradictory record is not an unsupported record. A packet can match its own bytes while its claim bit stays false, and two packets can differ in bytes while sharing that false bit. An inconsistent board state is not the supported state. An execution-failure state is not the refuted state. Marking an obligation waived leaves a missing record unsupported. A precaution bit can be true while a misconduct bit stays false. A triple of a true self-report, completion 0, and error count 1 keeps 0 distinct from 1. These are finite checks in CognitiveWarfare.ResearchDossiers. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10533"></a>
+
+## DER-10533 · A tap card reaches a stop fixed point
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A card is a list of tap and stop instructions. Running a stop returns the card with its first tap removed and costs 1. Running a tap adds one to the cost of the rest. The program of n taps followed by one stop returns that deleted card and costs n + 1. On its own card, two taps then stop costs 3 and returns one tap then stop; one tap then stop costs 2 and returns stop; stop costs 1 and returns stop. The output card of these three programs agrees on every input card, and each extra tap adds one to the cost. The number of cards of length at most 8 on this two-letter alphabet, counted by summing powers of two from 0 through 8, is 511. These are finite identities in CognitiveWarfare.ResearchDossiers. The query budget stays at DER-152. Measured rates and office narratives stay at OWE-8020.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10534"></a>
+
+## DER-10534 · Archive index numerals satisfy the stated arithmetic
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The numerals written in the archive index satisfy 22 + 14 + 9 = 45, 10 is at most 27 and distinct from 27, and 16 * 5 = 80 with 16 distinct from both 80 and 0. The numerals 8 and 17 differ. 8 + 13 = 21. The wiki numerals 41 and 0 differ. The Bell index numerals satisfy 55 at most 656, 60 at most 656, and 55 distinct from 60. The embedded-release numerals satisfy 73 + 2 = 75 and 101 + 153 = 254. The gateway numeral 24 differs from the 15-node numeral. Six curriculum pages differ from 0. The numerical-repair numerals satisfy 204 + 170 = 374, 712 differs from 57, 6 differs from 16, 16 differs from 50, 11 differs from 7, and 95 differs from 0. These are arithmetic identities of the stated numerals in CognitiveWarfare.ResearchDossiers. They are not a replay of the host logs. The host logs stay at OWE-8019. Relational checks stay at DER-154. Bell checks stay at DER-200. Institution checks stay at DER-209.
+
+- Lean: `CognitiveWarfare.ResearchDossiers`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8018"></a>
+
+## OWE-8018 · Curriculum prose stays unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Curriculum chapters on lenses, presentation control, case narratives, attention, and the retired-wiki reading notes are teaching prose. Withdrawn bandwidth numbers, biological readings, and intent narratives are not finite Bool or Int identities. They stay owed. The reserve split and the lens fixture are DER-10531. The diagnostic split is DER-10532. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8019"></a>
+
+## OWE-8019 · Dossier host logs stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Verification logs, release JSON, wheel logs, supplied-packet scripts, and dossier execution notes are host observations. A host log is not a checked absence of further cases. The stated numerals are DER-10534. Contextual checks stay at DER-10509. Institution checks stay at DER-209 and DER-10513. Relational checks stay at DER-154. The fibre criterion stays at DER-117.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8020"></a>
+
+## OWE-8020 · Narratives and measured rates stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
