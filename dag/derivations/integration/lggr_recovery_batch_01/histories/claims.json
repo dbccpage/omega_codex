@@ -11,8 +11,8 @@
   "queue_size": 100,
   "recovered_on_canonical_main": false,
   "merged": false,
-  "pr_url": null,
-  "pr_commit": null,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
   "family": "histories",
   "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
   "claims": [

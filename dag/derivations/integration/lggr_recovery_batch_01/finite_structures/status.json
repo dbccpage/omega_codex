@@ -1,11 +1,11 @@
 {
   "family": "finite_structures",
-  "pr_commit": null,
-  "pr_url": null,
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
   "merged": false,
-  "merge_check": "No pull request exists. Merge was not inferred from a local build.",
+  "merge_check": "Pull request 239 is open. Merge was not inferred from this branch.",
   "recovered_on_canonical_main": false,
-  "verified_at_pr_commit": false,
+  "verified_at_pr_commit": true,
   "closure_counts": {
     "fixture_closed_at_type": 24
   },
@@ -15,5 +15,6 @@
     "lakefile.toml",
     "dag/derivations/integration/verification/lean_receipt_modules.json",
     "code/rust/src/lggr_recovery/batch01/mod.rs"
-  ]
+  ],
+  "verification_note": "Receipts and the batch Rust tests were checked on the tree committed as pr_commit. A later commit records this URL and does not change the Lean or Rust proofs."
 }
