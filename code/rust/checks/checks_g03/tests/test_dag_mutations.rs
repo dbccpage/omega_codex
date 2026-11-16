@@ -337,7 +337,7 @@ fn all_admission_edges_come_from_owed_providers() {
     };
     let admission_edges: Vec<&J> =
         data.g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("requires_admission")).collect();
-    assert_eq!(admission_edges.len(), 3200);
+    assert_eq!(admission_edges.len(), 3219);
     for e in admission_edges {
         assert_eq!(bucket(e.g("from").as_str().unwrap()), "OWED");
         assert!(["DERIVED", "OWED"].contains(&bucket(e.g("to").as_str().unwrap()).as_str()));
