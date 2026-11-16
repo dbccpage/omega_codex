@@ -1,0 +1,152 @@
+{
+  "schema": "lggr.test_retirement.v1",
+  "authority_effect": "None",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "hash_scope": "Working-tree Python files immediately before retirement, including prior cleanup edits; not asserted to match source_commit.",
+  "policy": "Retain finite derivation checks in Rust, retire application/API/network suites. Reuse listed below is selective, not one-for-one equivalence.",
+  "files": [
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "9187b7997111668f6821a7c4ed7f1a23b2d077d32c061b28eebdea2e661a2b6a",
+      "test_methods": 26,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_closed_loop_validation.py",
+      "sha256": "37255c8ab0dd814298a5884c2d5a7de7e4a4ab2af61111192f2906bd3cff6496",
+      "test_methods": 15,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_concurrent_code_engineering_swarm.py",
+      "sha256": "a508abfde31abc5f903d3232aa980ffecab8024301a419cd59cdd52ad81f8c6a",
+      "test_methods": 147,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_concurrent_five_agent_swarm.py",
+      "sha256": "a6fffb6e72c4d3b94a3e5a1a45f598c4aa513ab52af5812e1c4e65ac3853c221",
+      "test_methods": 8,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_descent.py",
+      "sha256": "d0787985a3ab194a9dc7efd5239b24260133a856324ddf6323878a2d93c84145",
+      "test_methods": 19,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/derivations.rs",
+        "code/rust/tests/retained_boundaries.rs"
+      ]
+    },
+    {
+      "path": "tests/test_e2e_suite.py",
+      "sha256": "c73ce9bdcb5e2ca6e6afa9e7cb9738044bc92fa60d2b15b27b3904ac52d5bd32",
+      "test_methods": 193,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_lggr_rsi_swarm.py",
+      "sha256": "2516d5a7fcfff21c1cc6eed0c90b899313f46a69a92dd0d2a7e2324b79402d3a",
+      "test_methods": 22,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_linear.py",
+      "sha256": "2dea888e223eda6e603cded70cdccb9b24cb3b1108a93eebe95dcb2eb86a9fe9",
+      "test_methods": 18,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/derivations.rs",
+        "code/rust/tests/boundary.rs",
+        "code/rust/tests/retained_boundaries.rs"
+      ]
+    },
+    {
+      "path": "tests/test_live_benchmarks.py",
+      "sha256": "4f8b8c664f1337fdb8df5d80f7fdae16d1ca2a37e3eb30a99ffbb70a14cb651b",
+      "test_methods": 99,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_live_five_agent_swarm.py",
+      "sha256": "5a5cf22b9c480d959fad502a4e06f2bb4298a07e69fca20d106709f364d34150",
+      "test_methods": 14,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_martingale_receipts.py",
+      "sha256": "5c8dd2faa7c1b480ab5ae69fb5a5781f58be85038d1b9d1e025506753aec3c47",
+      "test_methods": 8,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/stopped_tree.rs"
+      ]
+    },
+    {
+      "path": "tests/test_review_regressions.py",
+      "sha256": "1f243bb78f4bd8a4ed555bebcf9fd63c55894ec56e8583df070da668a2da4a6a",
+      "test_methods": 8,
+      "disposition": "application_suite_retired",
+      "rust_checks": []
+    },
+    {
+      "path": "tests/test_rounding_witness_tree_jacobian.py",
+      "sha256": "5be9ae6240a826b41d0b63f07b7aefa6383399e45641c3ec44e7db2b704d12bd",
+      "test_methods": 7,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/rounding_witness.rs"
+      ]
+    },
+    {
+      "path": "tests/test_streaming.py",
+      "sha256": "0366d1385760ac0abdd0ca46f98925b289fb4830f872374090db60838a30a6a0",
+      "test_methods": 19,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/derivations.rs",
+        "code/rust/tests/retained_boundaries.rs"
+      ]
+    },
+    {
+      "path": "tests/test_stress_multicycle_and_merges.py",
+      "sha256": "962e4719b352ac9e3efb108911c8c9d464b76c3646f8ab8b084d4764ce9f0687",
+      "test_methods": 140,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/retained_boundaries.rs"
+      ]
+    },
+    {
+      "path": "tests/test_transport.py",
+      "sha256": "ba271bd84b0bbe203b296f0e352ba26d409e5aa6b5d1d9948b80d721c9e352c1",
+      "test_methods": 8,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/derivations.rs",
+        "code/rust/tests/boundary.rs",
+        "code/rust/tests/retained_boundaries.rs"
+      ]
+    },
+    {
+      "path": "tests/test_witnesses.py",
+      "sha256": "2189037a5976d012b51795edcb716fb90d441682c962265b994dd6f456e5f8bb",
+      "test_methods": 30,
+      "disposition": "selected_mathematics_retained_remainder_retired",
+      "rust_checks": [
+        "code/rust/tests/derivations.rs",
+        "code/rust/tests/boundary.rs",
+        "code/rust/tests/finite_cases.rs"
+      ]
+    }
+  ]
+}

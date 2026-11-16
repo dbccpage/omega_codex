@@ -1,0 +1,260 @@
+{
+  "schema": "lggr.omega_f1_remote_assessment/1",
+  "date": "2026-11-14",
+  "state": "REMOTE_ASSESSMENT_VERIFIED_EMPIRICAL_OPEN",
+  "evidence": "dag/derivations/11_archive_papers/volume_i/evidence/f1_assessment.json",
+  "pr": "https://github.com/dbccpage/omega_codex/pull/157",
+  "omega_commit": "de9466c88113b91791d88842e933df2114133112",
+  "omega_base_commit": "7de5f532d5e5d01d7912cb77226b654bba49ed80",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "depends_on_pr": "https://github.com/dbccpage/omega_codex/pull/156",
+  "checkpoint": "LGGR-I-F1-2026-11-14",
+  "source_claim_derived": false,
+  "experiment_run": false,
+  "complete_remote_import": false,
+  "deletion_eligible": false,
+  "scope": "F1 prospective held-out prediction hypothesis remains empirical and open. Exact source protocol and missing evidence are preserved in an Omega Atlas/DAG review checkpoint; no derived node, predictive improvement, Lean proof or Rust experiment result is claimed.",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "publication_sources": [
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
+    }
+  ],
+  "source_fetch_verification": {
+    "copies_checked": 4,
+    "all_match": true,
+    "omega_main": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+    "lggr_pin": "5a132051a6ca5f44eed0d3e72c964d524b04208f"
+  },
+  "remote": {
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "de9466c88113b91791d88842e933df2114133112",
+    "base": "7de5f532d5e5d01d7912cb77226b654bba49ed80",
+    "changed_file_count": 7,
+    "changed_files": [
+      {
+        "path": "atlas/atlas.md",
+        "status": "modified",
+        "blob": "c51cb41dd55edbb62c739780584f9f3d715e27de",
+        "tree_blob": "c51cb41dd55edbb62c739780584f9f3d715e27de",
+        "local_blob": "c51cb41dd55edbb62c739780584f9f3d715e27de",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_change_log.md",
+        "status": "modified",
+        "blob": "bbe5ec781d5343038e9a8efb00c5766084a52b7f",
+        "tree_blob": "bbe5ec781d5343038e9a8efb00c5766084a52b7f",
+        "local_blob": "bbe5ec781d5343038e9a8efb00c5766084a52b7f",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "status": "modified",
+        "blob": "b6bbd7fd102ed6307ad47723c480d0c76f9da931",
+        "tree_blob": "b6bbd7fd102ed6307ad47723c480d0c76f9da931",
+        "local_blob": "b6bbd7fd102ed6307ad47723c480d0c76f9da931",
+        "matches": true
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "status": "modified",
+        "blob": "1a80d8d115ea980fe27893648d53fe73eddd69ae",
+        "tree_blob": "1a80d8d115ea980fe27893648d53fe73eddd69ae",
+        "local_blob": "1a80d8d115ea980fe27893648d53fe73eddd69ae",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/assessment.json",
+        "status": "added",
+        "blob": "ea60dc921844d2c2f6948f464f3d49ba4c8582b8",
+        "tree_blob": "ea60dc921844d2c2f6948f464f3d49ba4c8582b8",
+        "local_blob": "ea60dc921844d2c2f6948f464f3d49ba4c8582b8",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/assessment.md",
+        "status": "added",
+        "blob": "12b118784b673917fcf5a500c733459324309f95",
+        "tree_blob": "12b118784b673917fcf5a500c733459324309f95",
+        "local_blob": "12b118784b673917fcf5a500c733459324309f95",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/validation.json",
+        "status": "added",
+        "blob": "b1d2c8dd4309ba2a836b4dc100427ad203b7aa4c",
+        "tree_blob": "b1d2c8dd4309ba2a836b4dc100427ad203b7aa4c",
+        "local_blob": "b1d2c8dd4309ba2a836b4dc100427ad203b7aa4c",
+        "matches": true
+      }
+    ],
+    "raw_evidence_checks": [
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/assessment.md",
+        "sha256_raw": "c87938caaaad010053dc6c982ea9f5b59bd2259d5fe26ac8ed4431f98c0eb514",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/assessment.json",
+        "sha256_raw": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/validation.json",
+        "sha256_raw": "70ff336e358fd925e7f2cd11ffaa16e906579f8722fce163fd04445a2b604969",
+        "matches": true
+      }
+    ],
+    "tree_truncated": false,
+    "checkpoint_artifact_hashes_match": true,
+    "hosted_workflow_runs": []
+  },
+  "assessment": {
+    "classification": "EMPIRICAL_OPEN",
+    "source_requirement_count": 8,
+    "source_protocol_sha256_lf": "291aa40ce684f64ffd12ff458f7f65a3522078ccee681f5366e6cac28ee95671",
+    "related_finite_nodes": [
+      "DER-162",
+      "DER-152",
+      "DER-153",
+      "DER-219",
+      "DER-364"
+    ],
+    "missing_experiment_evidence": [
+      {
+        "id": "F1-P1",
+        "source_requirement": "declare the local and global evaluators before data collection;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Frozen evaluator definitions, versions and pre-collection registration."
+      },
+      {
+        "id": "F1-P2",
+        "source_requirement": "show that local evaluators are neither constant nor tautological;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Evidence on the declared benchmark domain that each local evaluator is nonconstant and non-tautological."
+      },
+      {
+        "id": "F1-P3",
+        "source_requirement": "identify a genuine intermediate cut;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "A task-level intermediate cut and a justified mapping from execution stages to local/global evaluation."
+      },
+      {
+        "id": "F1-P4",
+        "source_requirement": "freeze all predictor features before the terminal evaluator runs;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Immutable feature values, their provenance and availability times preceding the terminal evaluator."
+      },
+      {
+        "id": "F1-P5",
+        "source_requirement": "separate training tasks from held-out tasks;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Frozen task/lineage-disjoint training and held-out membership, with leakage audit."
+      },
+      {
+        "id": "F1-P6",
+        "source_requirement": "report NGD, PGD, ZDR, EGD, and ordinary global-failure rates;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Complete trace-level outcomes and denominators for NGD, PGD, ZDR, EGD and ordinary global failure."
+      },
+      {
+        "id": "F1-P7",
+        "source_requirement": "compare against a local-pass-only baseline; and",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "A fixed local-pass-only baseline and matched evaluation of the historical-defect feature model."
+      },
+      {
+        "id": "F1-P8",
+        "source_requirement": "retain failed and refused traces rather than conditioning them away.",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "A trace inventory retaining failed and refused attempts, with a declared outcome/missingness policy."
+      }
+    ],
+    "missing_rust_checks": [
+      "Reject features available at or after terminal evaluation and target-derived same-trace fields.",
+      "Reject train/test task or lineage overlap and verify frozen preprocessing/model selection.",
+      "Recompute all five defect/failure rates from the complete attempt inventory with declared missing/refused policies.",
+      "Replay matched baseline and candidate predictions on the same held-out tasks, preserving provenance and reporting uncertainty and evaluator sensitivity."
+    ]
+  },
+  "validation": {
+    "schema": "omega_codex.lggr_f1_assessment_validation/1",
+    "status": "ASSESSMENT_VALIDATED_CLAIM_EMPIRICAL_OPEN",
+    "source_matches": 4,
+    "pinned_source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+    "remote_main": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+    "graph_nodes_unchanged": true,
+    "lean_or_rust_code_changed": false,
+    "experiment_run": false,
+    "source_claim_derived": false,
+    "deletion_eligible": false,
+    "review": "Implementation-author source assessment; no independent review asserted.",
+    "required_gates": "No required build/execution gate is reached by documentation/DAG review-checkpoint paths. DAG and Atlas validators and graph regression checks are run directly.",
+    "checks": [
+      {
+        "command": "code/rust/target/debug/validate_derivation_dag.exe",
+        "exit_code": 0,
+        "summary": {
+          "valid": true,
+          "schema_version": "1.0.0",
+          "total_nodes": 559,
+          "bucket_counts": {
+            "DERIVED": 469,
+            "OWED": 80,
+            "IMAGINED": 10
+          },
+          "total_edges": 1790,
+          "requires_admission_edges": 683,
+          "lean_modules_verified": 352,
+          "total_lean_theorems": 9847,
+          "rust_checks_executed": 0,
+          "rust_checks_with_skipped_tests": {},
+          "rust_checks_executed_without_skips": 0
+        }
+      },
+      {
+        "command": "tools/atlas_receipts/target/debug/atlas_receipts.exe --root . --check",
+        "exit_code": 0,
+        "nodes": 559
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 -p checks_g09 --test test_derivation_dag --test test_dag_scope_counts",
+        "exit_code": 0,
+        "tests_passed": 27
+      }
+    ],
+    "review_findings": [
+      "Source hypothesis and all eight protocol requirements retained exactly after LF normalization.",
+      "Additional scoring/uncertainty/sensitivity requirements are labelled as reviewer requirements, not source text.",
+      "No derived node, theorem statement, existing checkpoint or evidence receipt changed.",
+      "Related finite theorems do not establish or refute the prospective may-improve hypothesis.",
+      "No experiment data, predictor, evaluator split or result fabricated; source deletion remains disabled."
+    ],
+    "execution_log_sha256": {
+      ".lake/f1-dag-validation.log": "9ed968bf774752a043bf98dfe33f1e06fdd8117f48c0308b1742f7b3927520f5",
+      ".lake/f1-atlas-validation.log": "b8e9c4dd7458ab52975f7dc761cdd88061300d939aa2b0c8a87e1697a4631f1c",
+      ".lake/f1-graph-regressions.log": "347305259ae751c92db8d39dc2e27c8a773d7dc129c811060516d9b7c74e1387"
+    }
+  },
+  "lggr_deleted_files": [],
+  "post_assessment_preservation": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test archive_review --test volume_i_review",
+    "exit_code": 0,
+    "tests_passed": 7,
+    "log": ".lake/f1-lggr-preservation.log",
+    "log_sha256_raw": "c3e6f132e6fbcd6539c260ccf977b12185de438ce037f4c545d78f03503d6fc9",
+    "archived_file_changes": [],
+    "deleted_files": []
+  }
+}

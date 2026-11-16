@@ -1,0 +1,466 @@
+{
+  "schema": "lggr.omega_d3_remote_import/1",
+  "date": "2026-11-14",
+  "state": "REMOTE_BRANCH_VERIFIED_PENDING_MERGE",
+  "evidence": "dag/derivations/11_archive_papers/volume_i/evidence/d3_import.json",
+  "pr": "https://github.com/dbccpage/omega_codex/pull/137",
+  "omega_commit": "2d41937347b4deb12ae3d190caeaf161799f15ac",
+  "omega_base_commit": "e3cb274cdcfdecd145870714b6ba3b6b8328e2cd",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "depends_on_pr": "https://github.com/dbccpage/omega_codex/pull/134",
+  "dag_nodes": [
+    "DER-9103"
+  ],
+  "deletion_eligible": false,
+  "scope": "D3 four-term finite correction on independent G1 corpora without G2/G3, with signed and nonnegative Rust domains. Analytic real-exponential realization, empirical corpus adequacy and complete publication migration remain incomplete.",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "remote": {
+    "pr_state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "hosted_workflow_runs": 0,
+    "changed_files_verified": 44,
+    "all_remote_blob_ids_match_reviewed_git_tree": true,
+    "deleted_files": [],
+    "files": [
+      {
+        "path": "CONTRIBUTING.md",
+        "sha": "01f2ab2c0e577fb1f0c29f475dc65d4f887679fa",
+        "status": "modified"
+      },
+      {
+        "path": "atlas/atlas.md",
+        "sha": "6189b6bf8bc5a2e863a42f2aac8b59ce04969b91",
+        "status": "modified"
+      },
+      {
+        "path": "atlas/atlas_change_log.md",
+        "sha": "ba8dc116cad0d0bc3ad48faf0a68ad0c977e9fc9",
+        "status": "modified"
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "sha": "f3031f2cfe383d3e632bac68910a53c98baafcae",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/atpu_c5/tests/lean.rs",
+        "sha": "2a20afb95a17d69f84a2cde6e1deed884a49e2ef",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/autop_s2/tests/s3_support/mod.rs",
+        "sha": "321e7851d0316460d96fbcb8491c1925e3726999",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/checks/checks_g05/tests/test_derivation_dag.rs",
+        "sha": "0b882ea3f73efa77f877d99a2887347f96c5118f",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs",
+        "sha": "8656921e71fd0e582ef9a2db4b7a95eb2df6913c",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+        "sha": "b1f85482357517dde6d788ab2394cd57fb462374",
+        "status": "added"
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+        "sha": "bd273ad0e93c6ffff3793fcb7903f8f8c672d406",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/src/spine/information.rs",
+        "sha": "575d80d2e45dae4d1d7627fabc5e7128fe588f8d",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/src/spine/information/lggr_full_residual.rs",
+        "sha": "e204028428ea0b1335693968f5259c2e6e1cb125",
+        "status": "added"
+      },
+      {
+        "path": "code/rust/tests/spine/information.rs",
+        "sha": "1b9b41f3d7ffcdd790bcacfe22a5889f010a364f",
+        "status": "modified"
+      },
+      {
+        "path": "dag/README.md",
+        "sha": "3e896fa5bc7c7594af9b91d59c5ce891e191fc33",
+        "status": "modified"
+      },
+      {
+        "path": "dag/codex_spine.json",
+        "sha": "3597e561c7ab276c32759617345dcf089910bd13",
+        "status": "modified"
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "sha": "957323165d9ed60e24cdde257c6313896efbf6dc",
+        "status": "modified"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/D3Oracle.lean",
+        "sha": "f057f19a0807d3aa457dd6153b599ab7c053bb3a",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/D3SignedOracle.lean",
+        "sha": "028f5dd4af2515ecb5e105c25f3c9108aa7607db",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/author_review.md",
+        "sha": "f99e9fd2fa1ad5bd3fca21e57e52a19ef3eb796b",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/comparison.tsv",
+        "sha": "425dca198a5cd5181f5cd500fe846d1295f0d176",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/lean.json",
+        "sha": "69195ffda5764a26dcf21e294caefe4b410ac92e",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/numerical_execution.json",
+        "sha": "19bfdcad279dde506b9501dcb36e9db6ea1cc59b",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/numerical_execution.txt",
+        "sha": "a30e1877bfd990c823da624cc6b1905eda6ff610",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/pre_signed_execution.json",
+        "sha": "0050e73bf2f8fb6f1a79bd2862d40e7ba25240a7",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/pre_signed_numerical_execution.json",
+        "sha": "2e2216d53e5bc2625358a19a04ab53848b356de2",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/pre_signed_numerical_execution.txt",
+        "sha": "6cdd0ff4d468afa41c8918bf1b25b94f72b8c62f",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/pre_signed_source_custody.json",
+        "sha": "442ed155e53615bbe19e979c73dd91a943c2f50c",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/signed_comparison.tsv",
+        "sha": "09d4f7b7acb82c7578cc68601b0716a35b444fa8",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/source_custody.json",
+        "sha": "010597ae4ed2c0774ecac873e8674aafe748dc89",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/theorem_types.txt",
+        "sha": "000fa1eaa4f2b3f22e4e969155bf21cd6c3d8aa8",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103/evidence/validation.json",
+        "sha": "44a081ff3a31e24379e13ec8e047b457abb119a0",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md",
+        "sha": "25b12c90b52dfb5f2954990c709bbef009cc25dd",
+        "status": "added"
+      },
+      {
+        "path": "dag/test_gap_catalog.json",
+        "sha": "21aad8baaed513b0c732b95ce8c511d34835cb79",
+        "status": "modified"
+      },
+      {
+        "path": "dag/test_gap_catalog.md",
+        "sha": "9ad90ff16a737acac0d434e1a19669e23374b380",
+        "status": "modified"
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.json",
+        "sha": "56b0fc02eb219324799358f06531393c1e1d2437",
+        "status": "modified"
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.md",
+        "sha": "b07feeea9b7cd91917066ceef4fff77453e3a2bb",
+        "status": "modified"
+      },
+      {
+        "path": "dag/wdp_adversarial_critiques.json",
+        "sha": "36c2ac25dc0d44ee38461b0c96e05d890b3df09b",
+        "status": "modified"
+      },
+      {
+        "path": "docs/gated_execution_receipts/test_lggr_full_residual.json",
+        "sha": "6c0e947aab1424c147b3e3f544946f53cdcea777",
+        "status": "added"
+      },
+      {
+        "path": "docs/lean_receipt_modules.json",
+        "sha": "3a8e1b2068bed20698df291dd8a57f7a70615445",
+        "status": "modified"
+      },
+      {
+        "path": "lakefile.toml",
+        "sha": "178fcd90fceff5bcaea326d1c65b108ada542448",
+        "status": "modified"
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "sha": "69390b0c8d79b15f69efd19c0ea4d4421af01432",
+        "status": "added"
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/d3_integration/README.md",
+        "sha": "72b2c895cb96978fe9d7151a8f5bd6abcf962d4c",
+        "status": "added"
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/d3_integration/circuit_lean_receipt.json",
+        "sha": "7514ee035ab3b21f57bac8643ad8d5b3bc8924f3",
+        "status": "added"
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/d3_integration/s3_regression_lean_receipt.json",
+        "sha": "439204aeef1b10a5dc57735f97eaa85acfe19263",
+        "status": "added"
+      }
+    ],
+    "preserved_source_raw_hashes": [
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+        "sha256": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
+        "expected": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
+        "match": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+        "sha256": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
+        "expected": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
+        "match": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+        "expected": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+        "match": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+        "expected": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+        "match": true
+      }
+    ]
+  },
+  "execution_receipt": {
+    "path": "docs/gated_execution_receipts/test_lggr_full_residual.json",
+    "commit": "958bff67130575ec8068f39e863506e0936bc322",
+    "commit_is_ancestor_of_pr_head": true,
+    "all_bound_hashes_match": true
+  },
+  "validation": {
+    "schema": "omega_codex.lggr_d3_validation/1",
+    "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+    "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+    "omega_parent_pr_commit": "e3cb274cdcfdecd145870714b6ba3b6b8328e2cd",
+    "status": "LOCAL_VALIDATED_PR_UNMERGED",
+    "scope": "D3 exact four-term finite identity for arbitrary supplied weights and Boolean evaluators. Rust has an explicit signed rational checker and a separate nonnegative paper-model wrapper. G1 remains explicit; G2/G3 are not assumed. Generic carrier theorem supplies an additive inverse. No analytic real-exponential realization or empirical corpus adequacy is asserted.",
+    "results": {
+      "lean_census": {
+        "theorems": 16,
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "classical_choice": false
+      },
+      "numerical_comparison": {
+        "tests_passed": 8,
+        "integer_cases": 32768,
+        "rational_cases": 32768,
+        "signed_rational_cases": 1000,
+        "actual_lean_execution": true
+      },
+      "mutations": {
+        "tests_passed": 4,
+        "false_variants_rejected": 7,
+        "original_compiles": true,
+        "receipt": "docs/gated_execution_receipts/test_lggr_full_residual.json",
+        "commit": "958bff67130575ec8068f39e863506e0936bc322"
+      },
+      "lake_build": {
+        "exit_code": 0,
+        "jobs": 408
+      },
+      "dag_validation": {
+        "valid": true,
+        "nodes": 540,
+        "edges": 1694,
+        "modules": 333,
+        "theorems": 9542
+      },
+      "atlas_validation": {
+        "exit_code": 0,
+        "nodes": 540,
+        "check_mode_passed": true
+      },
+      "required_gates": [
+        {
+          "exit_code": 0,
+          "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+          "name": "rust_workspace_build"
+        },
+        {
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+          "name": "fisher_compile"
+        },
+        {
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+          "name": "autop_s1"
+        },
+        {
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+          "name": "autop_s2"
+        },
+        {
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+          "name": "autop_s3"
+        },
+        {
+          "exit_code": 0,
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+          "name": "atpu_s4"
+        }
+      ],
+      "s3_final": {
+        "tests_passed": 3,
+        "recording_disabled": true
+      },
+      "s4_final": {
+        "tests_passed": 16,
+        "recording_disabled": true,
+        "physical_measurements": 0
+      },
+      "graph_regressions": {
+        "dag_tests": 22,
+        "scope_count_tests": 5,
+        "failures": 0
+      },
+      "lggr_preservation": {
+        "archive_review_tests": 5,
+        "volume_i_review_tests": 2,
+        "all_archive_bytes_and_paths_unchanged": true
+      },
+      "rust_workspace_build": {
+        "exit_code": 0,
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "after_signed_weight_extension": true
+      },
+      "required_gates_note": "The workspace build was rerun after adding signed rational inputs. All remaining required gates passed on unchanged relevant sources and unchanged Lake configuration; S3/S4 normal runs had recording disabled.",
+      "graph_and_catalog_regressions": {
+        "dag_tests": 22,
+        "scope_count_tests": 5,
+        "tripartite_tests": 6,
+        "gap_catalog_tests": 13,
+        "failures": 0
+      },
+      "generated_audits": {
+        "tripartite_exit_code": 0,
+        "gap_catalog_exit_code": 0,
+        "classification": "PERFECTED",
+        "classification_scope": "Artifact/receipt classification only; no analytic, empirical or migration closure."
+      }
+    },
+    "lggr_deletion_eligible": false,
+    "remote_import_verified": false,
+    "pr_merged": false,
+    "review": {
+      "author": "Implementation author; no independent second review asserted.",
+      "record": "dag/derivations/09_information/der_9103/evidence/author_review.md",
+      "signed_weight_gap_repaired": true
+    },
+    "not_run": [
+      "Full Rust workspace test suite",
+      "Hosted Actions (repository uses local-gate)",
+      "Physical hardware",
+      "Analytic real-exponential realization"
+    ],
+    "local_gate_launcher": "Required commands were run directly; the local-gate launcher was unavailable.",
+    "remote_import_semantics": "remote_import_verified means remote-main integration. Verified publication of an unmerged branch is recorded separately in LGGR.",
+    "prior_execution": {
+      "commit": "ee11730888498669fc6b632f9cb3e28815d34cb9",
+      "receipt": "dag/derivations/09_information/der_9103/evidence/pre_signed_execution.json",
+      "custody": "dag/derivations/09_information/der_9103/evidence/pre_signed_source_custody.json",
+      "numerical": "dag/derivations/09_information/der_9103/evidence/pre_signed_numerical_execution.json",
+      "note": "Preserved earlier nonnegative-only execution; final scope adds signed inputs."
+    },
+    "executed_commands": [
+      {
+        "name": "lake",
+        "command": "lake build",
+        "exit_code": 0
+      },
+      {
+        "name": "numerical",
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information d3_ -- --include-ignored",
+        "exit_code": 0
+      },
+      {
+        "name": "mutations",
+        "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --bin gated_execution -- record code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
+        "exit_code": 0
+      },
+      {
+        "name": "lean_receipt",
+        "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.LggrIFullResidual --verify-receipt",
+        "exit_code": 0
+      },
+      {
+        "name": "dag",
+        "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+        "exit_code": 0
+      },
+      {
+        "name": "tripartite",
+        "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g04 --bin generate_tripartite_correspondence_audit",
+        "exit_code": 0
+      },
+      {
+        "name": "gap_catalog",
+        "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin generate_test_gap_catalog",
+        "exit_code": 0
+      },
+      {
+        "name": "atlas",
+        "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+        "exit_code": 0
+      }
+    ]
+  },
+  "lggr_deleted_files": [],
+  "complete_publication_migration": false
+}

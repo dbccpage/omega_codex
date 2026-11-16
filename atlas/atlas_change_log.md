@@ -1,5 +1,9 @@
 # Atlas change log
 
+## LGGR imported whole as a sub-DAG
+
+[`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b2eb1162bf31aea69c67b1e92f2112bf8f` · [Atlas section](atlas.md#lggr-local-green-global-red-imported-sub-dag) · [index](lggr/README.md). The main DAG is unchanged. Core-claim registration is the next slice.
+
 ## Positive joint feasibility for noisy triangle marginals
 
 [DER-9160](atlas_claim_ledger.md#der-9160) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).

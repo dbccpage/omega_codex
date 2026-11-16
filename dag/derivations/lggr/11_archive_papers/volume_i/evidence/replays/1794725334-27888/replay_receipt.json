@@ -1,0 +1,1395 @@
+{
+  "audit_inputs": {
+    "code/rust/src/bin/volume_i_audit.rs": "a1d9e9b5ad2eae6c80f89be11baf86b2b0d36b0b103da151cb059080f2444c2e",
+    "code/rust/src/volume_i.rs": "12961581e304fc358f7b3156ff35b0c58b684c086e31da5dc89c962aa68f14cc",
+    "dag/derivations/archive_review/volume_i/OmegaCensus.lean": "1ff25d549a1a3b7a3e9682f95884606a23247ff39250191fa36cd28e518d2a75",
+    "dag/derivations/archive_review/volume_i/OmegaOracle.lean": "4945f30968528c4912288876e0279a6749ad60318ed73ea574914c36f4bbb7ef",
+    "dag/derivations/archive_review/volume_i/ReuseExamples.lean": "ba8f327bd47f10927fc2e63befd4edf431232106de8a07f7cc58393438541498",
+    "dag/derivations/archive_review/volume_i/SourceCensus.lean": "5169a37594632434ccc6ee89fd6466b23125211f517a2a2939cf44e6b75b7773"
+  },
+  "audit_inputs_hash_mode": "UTF-8 with CRLF normalized to LF; published/source Git blobs use raw bytes",
+  "completed_unix_seconds": 1794725334,
+  "declarations": {
+    "omega": {
+      "OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const": {
+        "axioms": [],
+        "type": "@OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const : ∀ {Hist V S : Type} (H : List Hist) (report : Hist → V)\n  (state : Hist → S),\n  (∃ decode, ∀ (h : Hist), h ∈ H → decode (report h) = state h) →\n    ∀ (h1 : Hist), h1 ∈ H → ∀ (h2 : Hist), h2 ∈ H → report h1 = report h2 → state h1 = state h2"
+      },
+      "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact": {
+        "axioms": [],
+        "type": "@OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact : ∀ {Hist V S : Type} [inst : DecidableEq V]\n  (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S),\n  (∀ (h1 : Hist), h1 ∈ H → ∀ (h2 : Hist), h2 ∈ H → report h1 = report h2 → state h1 = state h2) →\n    ∀ (h : Hist), h ∈ H → OmegaCodex.RetentionAndRefusal.decodeFin H report state defaultS (report h) = state h"
+      },
+      "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin": {
+        "axioms": [],
+        "type": "@OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin : ∀ {Hist V S : Type} [DecidableEq V] (H : List Hist)\n  (report : Hist → V) (state : Hist → S) (defaultS : S),\n  (∃ decode, ∀ (h : Hist), h ∈ H → decode (report h) = state h) ↔\n    ∀ (h1 : Hist), h1 ∈ H → ∀ (h2 : Hist), h2 ∈ H → report h1 = report h2 → state h1 = state h2"
+      },
+      "OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent": {
+        "axioms": [],
+        "type": "OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent : (∀ (x : Bool),\n    x ∈ [false] → ∀ (y : Bool), y ∈ [false] → Setoid.r x y → x = y) ∧\n  ¬OmegaCodex.ZeroEquivalence.UnaryCongruent\n      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero) fun x => x"
+      },
+      "OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all": {
+        "axioms": [],
+        "type": "@OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all : ∀ {α γ : Type} (S : Setoid α) (φ : α → γ),\n  OmegaCodex.ZeroEquivalence.UnaryCongruent S φ ↔\n    ∀ (D : List α) (x : α), x ∈ D → ∀ (y : α), y ∈ D → Setoid.r x y → φ x = φ y"
+      },
+      "OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default": {
+        "axioms": [],
+        "type": "@OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default : ∀ {Hist V S : Type} [inst : DecidableEq V]\n  (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S) (v : V),\n  (∀ (h : Hist), h ∈ H → report h ≠ v) → OmegaCodex.RetentionAndRefusal.decodeFin H report state defaultS v = defaultS"
+      },
+      "OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image": {
+        "axioms": [],
+        "type": "@OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image : ∀ {Hist V S : Type}\n  [inst : DecidableEq V] (H1 H2 : List Hist) (report : Hist → V) (state : Hist → S) (d1 d2 : S),\n  (∀ (h : Hist), h ∈ H1 ↔ h ∈ H2) →\n    (∀ (h1 : Hist), h1 ∈ H1 → ∀ (h2 : Hist), h2 ∈ H1 → report h1 = report h2 → state h1 = state h2) →\n      ∀ {h0 : Hist},\n        h0 ∈ H1 →\n          OmegaCodex.RetentionAndRefusal.decodeFin H1 report state d1 (report h0) =\n            OmegaCodex.RetentionAndRefusal.decodeFin H2 report state d2 (report h0)"
+      },
+      "OmegaCodex.ZeroEquivalence.binaryFactor_mk": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.binaryFactor_mk : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β)\n  (h : OmegaCodex.ZeroEquivalence.BinaryCongruent S d) (x y : α),\n  OmegaCodex.ZeroEquivalence.binaryFactor S d h (Quotient.mk S x) (Quotient.mk S y) = d x y"
+      },
+      "OmegaCodex.ZeroEquivalence.binaryFactor_unique": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.binaryFactor_unique : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β)\n  (h : OmegaCodex.ZeroEquivalence.BinaryCongruent S d) (F : Quotient S → Quotient S → β),\n  (∀ (x y : α), F (Quotient.mk S x) (Quotient.mk S y) = d x y) → F = OmegaCodex.ZeroEquivalence.binaryFactor S d h"
+      },
+      "OmegaCodex.ZeroEquivalence.binary_descends_iff": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.binary_descends_iff : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β),\n  OmegaCodex.ZeroEquivalence.BinaryDescends S d ↔ OmegaCodex.ZeroEquivalence.BinaryCongruent S d"
+      },
+      "OmegaCodex.ZeroEquivalence.binary_exact_descends": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.binary_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends\n  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.binary) OmegaCodex.ZeroEquivalence.binary.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β)\n  {x x' y y' : α}, Setoid.r x x' → Setoid.r y y' → d x y ≠ d x' y' → ¬OmegaCodex.ZeroEquivalence.BinaryDescends S d"
+      },
+      "OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2 : ∀ (x y : Bool),\n  OmegaCodex.ZeroEquivalence.Nonzero OmegaCodex.ZeroEquivalence.binary x y ↔ OmegaCodex.PrimitiveDifference.S2 x y"
+      },
+      "OmegaCodex.ZeroEquivalence.binary_two_classes": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.binary_two_classes : OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary\n      false ≠\n    OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary true ∧\n  ∀ (q : OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.binary),\n    q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary false ∨\n      q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary true"
+      },
+      "OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq : ∀ (x y : Bool),\n  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.binary x y ↔ x = y"
+      },
+      "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α),\n  OmegaCodex.ZeroEquivalence.classOf K x = OmegaCodex.ZeroEquivalence.classOf K y ↔\n    OmegaCodex.ZeroEquivalence.ZeroRel K x y"
+      },
+      "OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends\n  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero)\n  OmegaCodex.ZeroEquivalence.constantAllZero.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.constantAllZero_one_class": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.constantAllZero_one_class : Nonempty\n    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.constantAllZero) ∧\n  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.constantAllZero)"
+      },
+      "OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β),\n  OmegaCodex.ZeroEquivalence.BinaryDescends (OmegaCodex.ZeroEquivalence.zeroSetoid K) K.δ ↔\n    OmegaCodex.ZeroEquivalence.DeltaCongruent K"
+      },
+      "OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status : OmegaCodex.ZeroEquivalence.ZeroStatusDescends\n    OmegaCodex.ZeroEquivalence.emptyKernel\n    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.emptyKernel) ∧\n  OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.singletonKernel\n    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.singletonKernel)"
+      },
+      "OmegaCodex.ZeroEquivalence.empty_exact_descends": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.empty_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends\n  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.emptyKernel)\n  OmegaCodex.ZeroEquivalence.emptyKernel.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.empty_quotient": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.empty_quotient : Subsingleton\n    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.emptyKernel) ∧\n  ¬Nonempty (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.emptyKernel)"
+      },
+      "OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (S : Setoid α),\n  OmegaCodex.ZeroEquivalence.BinaryDescends S K.δ → OmegaCodex.ZeroEquivalence.ZeroStatusDescends K S"
+      },
+      "OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β), (∃ x y, OmegaCodex.ZeroEquivalence.Nonzero K x y) ↔ ∃ q r, q ≠ r"
+      },
+      "OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed : (OmegaCodex.ZeroEquivalence.UnaryDescends\n    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero) fun x => false) ∧\n  ¬OmegaCodex.ZeroEquivalence.UnaryDescends\n      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero) fun x => (false, x)"
+      },
+      "OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α),\n  OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.ZeroEquivalence.fromSetoid (OmegaCodex.ZeroEquivalence.zeroSetoid K)) x\n      y ↔\n    OmegaCodex.ZeroEquivalence.ZeroRel K x y"
+      },
+      "OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends : OmegaCodex.ZeroEquivalence.ZeroStatusDescends\n    OmegaCodex.ZeroEquivalence.constantAllZero\n    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero) ∧\n  OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.nonconstantAllZero\n      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero) ∧\n    OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.binary\n        (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.binary) ∧\n      OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.rich\n        (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.rich)"
+      },
+      "OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends : ∀ {α : Type u_1} (S : Setoid α),\n  OmegaCodex.ZeroEquivalence.BinaryDescends S (OmegaCodex.ZeroEquivalence.fromSetoid S).δ"
+      },
+      "OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel : ∀ {α : Type u_1} (S : Setoid α) (x y : α),\n  OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.ZeroEquivalence.fromSetoid S) x y ↔ Setoid.r x y"
+      },
+      "OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl : OmegaCodex.PrimitiveDifference.Irrefl\n  OmegaCodex.ZeroEquivalence.isolatedEdge"
+      },
+      "OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement : ¬∃ S,\n    ∀ (x y : OmegaCodex.ZeroEquivalence.Three), OmegaCodex.ZeroEquivalence.isolatedEdge x y ↔ ¬Setoid.r x y"
+      },
+      "OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement : ∀ {β : Type u_1}\n  (K : OmegaCodex.ZeroEquivalence.Kernel OmegaCodex.ZeroEquivalence.Three β),\n  ¬∀ (x y : OmegaCodex.ZeroEquivalence.Three),\n      OmegaCodex.ZeroEquivalence.isolatedEdge x y ↔ OmegaCodex.ZeroEquivalence.Nonzero K x y"
+      },
+      "OmegaCodex.ZeroEquivalence.isolatedEdge_symm": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.isolatedEdge_symm : ∀ (x y : OmegaCodex.ZeroEquivalence.Three),\n  OmegaCodex.ZeroEquivalence.isolatedEdge x y → OmegaCodex.ZeroEquivalence.isolatedEdge y x"
+      },
+      "OmegaCodex.ZeroEquivalence.isolatedEdge_witness": {
+        "axioms": [],
+        "type": "OmegaCodex.ZeroEquivalence.isolatedEdge_witness : OmegaCodex.ZeroEquivalence.isolatedEdge\n  OmegaCodex.ZeroEquivalence.Three.zero OmegaCodex.ZeroEquivalence.Three.one"
+      },
+      "OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction : ∀ {α : Type u_1} {γ : Type u_2} {η : Type u_3}\n  (S : Setoid α) (φ : α → γ) (ψ : α → η),\n  OmegaCodex.ZeroEquivalence.UnaryCongruent S φ →\n    ∀ {x y : α},\n      Setoid.r x y →\n        ψ x ≠ ψ y →\n          OmegaCodex.ZeroEquivalence.UnaryDescends S φ ∧ ¬OmegaCodex.ZeroEquivalence.UnaryDescends S fun x => (φ x, ψ x)"
+      },
+      "OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness": {
+        "axioms": [],
+        "type": "OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness : OmegaCodex.ZeroEquivalence.ZeroRel\n    OmegaCodex.ZeroEquivalence.nonconstantAllZero false true ∧\n  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.nonconstantAllZero false false ∧\n    OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ false false ≠\n      OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ true false"
+      },
+      "OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends : ¬OmegaCodex.ZeroEquivalence.BinaryDescends\n    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero)\n    OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class : Nonempty\n    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.nonconstantAllZero) ∧\n  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.nonconstantAllZero)"
+      },
+      "OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (c : α → γ) {x y : α},\n  OmegaCodex.ZeroEquivalence.Nonzero K x y →\n    c x = c y →\n      ¬OmegaCodex.PrimitiveDifference.Irrefl\n          (OmegaCodex.PrimitiveDifference.Push (OmegaCodex.ZeroEquivalence.Nonzero K) c)"
+      },
+      "OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α),\n  OmegaCodex.ZeroEquivalence.Nonzero K x y ↔\n    OmegaCodex.ZeroEquivalence.classOf K x ≠ OmegaCodex.ZeroEquivalence.classOf K y"
+      },
+      "OmegaCodex.ZeroEquivalence.nonzero_implies_ne": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.nonzero_implies_ne : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) {x y : α}, OmegaCodex.ZeroEquivalence.Nonzero K x y → x ≠ y"
+      },
+      "OmegaCodex.ZeroEquivalence.nonzero_irrefl": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.nonzero_irrefl : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β),\n  OmegaCodex.PrimitiveDifference.Irrefl (OmegaCodex.ZeroEquivalence.Nonzero K)"
+      },
+      "OmegaCodex.ZeroEquivalence.nonzero_symm": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.nonzero_symm : ∀ {α : Type u_1} {β : Type u_2} (K : OmegaCodex.ZeroEquivalence.Kernel α β)\n  {x y : α}, OmegaCodex.ZeroEquivalence.Nonzero K x y → OmegaCodex.ZeroEquivalence.Nonzero K y x"
+      },
+      "OmegaCodex.ZeroEquivalence.pair_descends_iff": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.pair_descends_iff : ∀ {α : Type u_1} {γ : Type u_2} {η : Type u_3} (S : Setoid α)\n  (φ : α → γ) (ψ : α → η),\n  (OmegaCodex.ZeroEquivalence.UnaryDescends S fun x => (φ x, ψ x)) ↔\n    OmegaCodex.ZeroEquivalence.UnaryDescends S φ ∧ OmegaCodex.ZeroEquivalence.UnaryDescends S ψ"
+      },
+      "OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality : ∃ x y,\n  x ≠ y ∧\n    OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.nonconstantAllZero x =\n      OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.nonconstantAllZero y"
+      },
+      "OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β),\n  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient K) ↔ ∀ (x y : α), OmegaCodex.ZeroEquivalence.ZeroRel K x y"
+      },
+      "OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ),\n  (∀ (x : α), f (g x) = x) →\n    (OmegaCodex.ZeroEquivalence.BinaryDescends\n        (OmegaCodex.ZeroEquivalence.zeroSetoid (OmegaCodex.ZeroEquivalence.relabel K f))\n        (OmegaCodex.ZeroEquivalence.relabel K f).δ ↔\n      OmegaCodex.ZeroEquivalence.BinaryDescends (OmegaCodex.ZeroEquivalence.zeroSetoid K) K.δ)"
+      },
+      "OmegaCodex.ZeroEquivalence.relabel_nonzero": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.relabel_nonzero : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (x y : γ),\n  OmegaCodex.ZeroEquivalence.Nonzero (OmegaCodex.ZeroEquivalence.relabel K f) x y ↔\n    OmegaCodex.ZeroEquivalence.Nonzero K (f x) (f y)"
+      },
+      "OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ) (hfg : ∀ (x : α), f (g x) = x),\n  (∀ (x : γ), g (f x) = x) →\n    ∀ (q : OmegaCodex.ZeroEquivalence.ResidualQuotient (OmegaCodex.ZeroEquivalence.relabel K f)),\n      OmegaCodex.ZeroEquivalence.relabelQuotientInverse K f g hfg\n          (OmegaCodex.ZeroEquivalence.relabelQuotientMap K f q) =\n        q"
+      },
+      "OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ) (hfg : ∀ (x : α), f (g x) = x)\n  (q : OmegaCodex.ZeroEquivalence.ResidualQuotient K),\n  OmegaCodex.ZeroEquivalence.relabelQuotientMap K f (OmegaCodex.ZeroEquivalence.relabelQuotientInverse K f g hfg q) = q"
+      },
+      "OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3} {η : Type u_4}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ),\n  (∀ (x : α), f (g x) = x) →\n    ∀ (φ : α → η),\n      (OmegaCodex.ZeroEquivalence.UnaryDescends\n          (OmegaCodex.ZeroEquivalence.zeroSetoid (OmegaCodex.ZeroEquivalence.relabel K f)) fun x => φ (f x)) ↔\n        OmegaCodex.ZeroEquivalence.UnaryDescends (OmegaCodex.ZeroEquivalence.zeroSetoid K) φ"
+      },
+      "OmegaCodex.ZeroEquivalence.relabel_zeroRel": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.relabel_zeroRel : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (x y : γ),\n  OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.ZeroEquivalence.relabel K f) x y ↔\n    OmegaCodex.ZeroEquivalence.ZeroRel K (f x) (f y)"
+      },
+      "OmegaCodex.ZeroEquivalence.rich_failure_witness": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.rich_failure_witness : OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.rich\n    OmegaCodex.ZeroEquivalence.Three.zero OmegaCodex.ZeroEquivalence.Three.one ∧\n  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.zero\n      OmegaCodex.ZeroEquivalence.Three.zero ∧\n    OmegaCodex.ZeroEquivalence.rich.δ OmegaCodex.ZeroEquivalence.Three.zero OmegaCodex.ZeroEquivalence.Three.zero ≠\n      OmegaCodex.ZeroEquivalence.rich.δ OmegaCodex.ZeroEquivalence.Three.one OmegaCodex.ZeroEquivalence.Three.zero"
+      },
+      "OmegaCodex.ZeroEquivalence.rich_not_exact_descends": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.rich_not_exact_descends : ¬OmegaCodex.ZeroEquivalence.BinaryDescends\n    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.rich) OmegaCodex.ZeroEquivalence.rich.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.rich_two_classes": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.rich_two_classes : OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich\n      OmegaCodex.ZeroEquivalence.Three.zero ≠\n    OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.two ∧\n  ∀ (q : OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.rich),\n    q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.zero ∨\n      q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.two"
+      },
+      "OmegaCodex.ZeroEquivalence.rich_zeroRel_classes": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.rich_zeroRel_classes : ∀ (x y : OmegaCodex.ZeroEquivalence.Three),\n  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.rich x y ↔\n    x ≠ OmegaCodex.ZeroEquivalence.Three.two ∧ y ≠ OmegaCodex.ZeroEquivalence.Three.two ∨\n      x = OmegaCodex.ZeroEquivalence.Three.two ∧ y = OmegaCodex.ZeroEquivalence.Three.two"
+      },
+      "OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent : (∀ (x y : Bool),\n    OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.constantAllZero x y ↔\n      OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.nonconstantAllZero x y) ∧\n  OmegaCodex.ZeroEquivalence.BinaryDescends\n      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero)\n      OmegaCodex.ZeroEquivalence.constantAllZero.δ ∧\n    ¬OmegaCodex.ZeroEquivalence.BinaryDescends\n        (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero)\n        OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.same_zeroRel_different_values": {
+        "axioms": [],
+        "type": "OmegaCodex.ZeroEquivalence.same_zeroRel_different_values : (∀ (x y : Bool),\n    OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.constantAllZero x y ↔\n      OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.nonconstantAllZero x y) ∧\n  ∃ x y, OmegaCodex.ZeroEquivalence.constantAllZero.δ x y ≠ OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ x y"
+      },
+      "OmegaCodex.ZeroEquivalence.singleton_exact_descends": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.singleton_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends\n  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.singletonKernel)\n  OmegaCodex.ZeroEquivalence.singletonKernel.δ"
+      },
+      "OmegaCodex.ZeroEquivalence.singleton_quotient": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "OmegaCodex.ZeroEquivalence.singleton_quotient : Nonempty\n    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.singletonKernel) ∧\n  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.singletonKernel)"
+      },
+      "OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (q : OmegaCodex.ZeroEquivalence.ResidualQuotient K),\n  OmegaCodex.ZeroEquivalence.NoSuccessor OmegaCodex.ZeroEquivalence.halted q ∧\n    OmegaCodex.ZeroEquivalence.identityStep q q ∧\n      ¬OmegaCodex.ZeroEquivalence.NoSuccessor OmegaCodex.ZeroEquivalence.identityStep q"
+      },
+      "OmegaCodex.ZeroEquivalence.unaryFactor_mk": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.unaryFactor_mk : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ)\n  (h : OmegaCodex.ZeroEquivalence.UnaryCongruent S φ) (x : α),\n  OmegaCodex.ZeroEquivalence.unaryFactor S φ h (Quotient.mk S x) = φ x"
+      },
+      "OmegaCodex.ZeroEquivalence.unaryFactor_unique": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.unaryFactor_unique : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ)\n  (h : OmegaCodex.ZeroEquivalence.UnaryCongruent S φ) (F : Quotient S → γ),\n  (∀ (x : α), F (Quotient.mk S x) = φ x) → F = OmegaCodex.ZeroEquivalence.unaryFactor S φ h"
+      },
+      "OmegaCodex.ZeroEquivalence.unary_descends_iff": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.unary_descends_iff : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ),\n  OmegaCodex.ZeroEquivalence.UnaryDescends S φ ↔ OmegaCodex.ZeroEquivalence.UnaryCongruent S φ"
+      },
+      "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ)\n  {x y : α}, Setoid.r x y → φ x ≠ φ y → ¬OmegaCodex.ZeroEquivalence.UnaryDescends S φ"
+      },
+      "OmegaCodex.ZeroEquivalence.zeroRel_equivalence": {
+        "axioms": [],
+        "type": "@OmegaCodex.ZeroEquivalence.zeroRel_equivalence : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β), Equivalence (OmegaCodex.ZeroEquivalence.ZeroRel K)"
+      },
+      "OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (S : Setoid α),\n  OmegaCodex.ZeroEquivalence.ZeroStatusDescends K S ↔ OmegaCodex.ZeroEquivalence.RefinesZero K S"
+      },
+      "OmegaCodex.ZeroEquivalence.zero_status_descends_own": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.zero_status_descends_own : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β),\n  OmegaCodex.ZeroEquivalence.ZeroStatusDescends K (OmegaCodex.ZeroEquivalence.zeroSetoid K)"
+      },
+      "OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification : ∀ {α : Type u_1} {β : Type u_2}\n  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (S : Setoid α) {x y : α},\n  Setoid.r x y → OmegaCodex.ZeroEquivalence.Nonzero K x y → ¬OmegaCodex.ZeroEquivalence.ZeroStatusDescends K S"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  (∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n      t ∈ l → WitnessedDifference.EvaluatorGluingDefect.loc t = t.eg) →\n    (∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n        t ∈ l → WitnessedDifference.EvaluatorGluingDefect.delta t = 0) ∧\n      WitnessedDifference.EvaluatorGluingDefect.sumDelta l = 0"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel : WitnessedDifference.EvaluatorGluingDefect.sumDelta\n      WitnessedDifference.EvaluatorGluingDefect.cancelSample =\n    0 ∧\n  (∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n      t ∈ WitnessedDifference.EvaluatorGluingDefect.cancelSample →\n        WitnessedDifference.EvaluatorGluingDefect.delta t ≠ 0) ∧\n    WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.cancelSample = 2"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff : ∀\n  (p : WitnessedDifference.EvaluatorGluingDefect.EvalTriple → Bool)\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  0 < WitnessedDifference.EvaluatorGluingDefect.cnt p l ↔ ∃ t, t ∈ l ∧ p t = true"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer : ∀ (v : Bool),\n  WitnessedDifference.EvaluatorGluingDefect.delta { e1 := v, e2 := true, eg := v } = 0"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer : WitnessedDifference.EvaluatorGluingDefect.delta\n    { e1 := true, e2 := false, eg := true } =\n  1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel : WitnessedDifference.EvaluatorGluingDefect.sampleA.length =\n    WitnessedDifference.EvaluatorGluingDefect.sampleB.length ∧\n  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc\n        WitnessedDifference.EvaluatorGluingDefect.sampleA =\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc\n        WitnessedDifference.EvaluatorGluingDefect.sampleB ∧\n    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass\n        WitnessedDifference.EvaluatorGluingDefect.sampleA ≠\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass\n        WitnessedDifference.EvaluatorGluingDefect.sampleB"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel : WitnessedDifference.EvaluatorGluingDefect.sampleC.length =\n    WitnessedDifference.EvaluatorGluingDefect.sampleD.length ∧\n  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc\n        WitnessedDifference.EvaluatorGluingDefect.sampleC =\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc\n        WitnessedDifference.EvaluatorGluingDefect.sampleD ∧\n    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass\n          WitnessedDifference.EvaluatorGluingDefect.sampleC =\n        WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass\n          WitnessedDifference.EvaluatorGluingDefect.sampleD ∧\n      WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.EvaluatorGluingDefect.sampleC =\n          WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.EvaluatorGluingDefect.sampleD ∧\n        WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.sampleC ≠\n            WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.sampleD ∧\n          WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd\n                WitnessedDifference.EvaluatorGluingDefect.sampleC ≠\n              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd\n                WitnessedDifference.EvaluatorGluingDefect.sampleD ∧\n            WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd\n                  WitnessedDifference.EvaluatorGluingDefect.sampleC ≠\n                WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd\n                  WitnessedDifference.EvaluatorGluingDefect.sampleD ∧\n              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr\n                  WitnessedDifference.EvaluatorGluingDefect.sampleC ≠\n                WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr\n                  WitnessedDifference.EvaluatorGluingDefect.sampleD"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr l +\n        WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l =\n    l.length"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class : ∀\n  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple},\n  WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y →\n    WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.delta t =\n    ↑(WitnessedDifference.EvaluatorGluingDefect.b2n t.eg) -\n      ↑(WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.loc t))"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.delta t =\n    ↑(WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.pgd t)) -\n      ↑(WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t))"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ↔ WitnessedDifference.EvaluatorGluingDefect.zdr t = true"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_green_red": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.delta_green_red : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2} {P₁ : Type u_3}\n  {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)\n  {c : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},\n  WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →\n    Eg c = false → WitnessedDifference.EvaluatorGluingDefect.deltaC π₁ π₂ e₁ e₂ Eg c = -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global : ∃ x y,\n  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y ∧ x.eg ≠ y.eg"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local : ∃ x y,\n  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y ∧\n    WitnessedDifference.EvaluatorGluingDefect.loc x ≠ WitnessedDifference.EvaluatorGluingDefect.loc y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local : ∀\n  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple},\n  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y →\n    x.eg = y.eg → WitnessedDifference.EvaluatorGluingDefect.loc x = WitnessedDifference.EvaluatorGluingDefect.loc y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global : ∀\n  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple},\n  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y →\n    WitnessedDifference.EvaluatorGluingDefect.loc x = WitnessedDifference.EvaluatorGluingDefect.loc y → x.eg = y.eg"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.delta t = -1 ∨\n    WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ∨ WitnessedDifference.EvaluatorGluingDefect.delta t = 1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ↔ WitnessedDifference.EvaluatorGluingDefect.loc t = t.eg"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed : ∃ d,\n  WitnessedDifference.EvaluatorGluingDefect.deltaC WitnessedDifference.EvaluatorGluingDefect.pt\n      WitnessedDifference.EvaluatorGluingDefect.pt WitnessedDifference.EvaluatorGluingDefect.allPass\n      WitnessedDifference.EvaluatorGluingDefect.allPass (fun x => x.g1) d =\n    -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  ↑(WitnessedDifference.EvaluatorGluingDefect.egd l) + WitnessedDifference.EvaluatorGluingDefect.sumDelta l =\n    2 * ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.egd l =\n    l.length - WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr l"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.egd l =\n    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  ↑(WitnessedDifference.EvaluatorGluingDefect.egd l) - WitnessedDifference.EvaluatorGluingDefect.sumDelta l =\n    2 * ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.egd l = 0 ↔\n    ∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n      t ∈ l → WitnessedDifference.EvaluatorGluingDefect.zdr t = true"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.ngd t = true ∧\n      WitnessedDifference.EvaluatorGluingDefect.zdr t = false ∧\n        WitnessedDifference.EvaluatorGluingDefect.pgd t = false ∧\n          WitnessedDifference.EvaluatorGluingDefect.delta t = -1 ∨\n    WitnessedDifference.EvaluatorGluingDefect.ngd t = false ∧\n        WitnessedDifference.EvaluatorGluingDefect.zdr t = true ∧\n          WitnessedDifference.EvaluatorGluingDefect.pgd t = false ∧\n            WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ∨\n      WitnessedDifference.EvaluatorGluingDefect.ngd t = false ∧\n        WitnessedDifference.EvaluatorGluingDefect.zdr t = false ∧\n          WitnessedDifference.EvaluatorGluingDefect.pgd t = true ∧ WitnessedDifference.EvaluatorGluingDefect.delta t = 1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.gfail t) =\n    WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) +\n      WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.lrgr t)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gfail l =\n    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.lrgr l"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes : WitnessedDifference.EvaluatorGluingDefect.diagClass\n      WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠\n    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ∧\n  WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠\n      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ∧\n    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠\n        WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tPgd ∧\n      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ≠\n          WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ∧\n        WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ≠\n            WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tPgd ∧\n          WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ≠\n            WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tPgd"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass l) -\n      ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc l) =\n    WitnessedDifference.EvaluatorGluingDefect.sumDelta l"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}\n  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)\n  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},\n  WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =\n      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →\n    WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →\n      Eg c ≠ Eg c' →\n        ∃ d,\n          (d = c ∨ d = c') ∧\n            WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ d =\n                WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c ∧\n              WitnessedDifference.EvaluatorGluingDefect.deltaC π₁ π₂ e₁ e₂ Eg d = -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}\n  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)\n  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},\n  WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =\n      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →\n    WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →\n      Eg c ≠ Eg c' →\n        WitnessedDifference.EvaluatorGluingDefect.b2i (Eg c) + WitnessedDifference.EvaluatorGluingDefect.b2i (Eg c') <\n          WitnessedDifference.EvaluatorGluingDefect.localC π₁ π₂ e₁ e₂ c +\n            WitnessedDifference.EvaluatorGluingDefect.localC π₁ π₂ e₁ e₂ c'"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.key4_exact": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.key4_exact : ∀ (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.key4 x = WitnessedDifference.EvaluatorGluingDefect.key4 y ↔\n    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq : ∀\n  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.kindOf x = WitnessedDifference.EvaluatorGluingDefect.kindOf y ↔\n    WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.zdr t) +\n        WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) +\n      WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.pgd t) =\n    1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta : WitnessedDifference.EvaluatorGluingDefect.delta\n    { e1 := true, e2 := true, eg := false } =\n  -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}\n  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},\n  WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =\n      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →\n    WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →\n      WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c'"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class : have c := { g1 := true, g2 := true };\nhave c' := { g1 := false, g2 := false };\nhave Eg := fun x => x.g1;\nWitnessedDifference.EvaluatorGluingDefect.LocallyGreen (fun b => b) (fun b => b) (fun b => b) (fun b => b) c ∧\n  Eg c ≠ Eg c' ∧\n    WitnessedDifference.EvaluatorGluingDefect.jointCarrier (fun b => b) (fun b => b) c ≠\n        WitnessedDifference.EvaluatorGluingDefect.jointCarrier (fun b => b) (fun b => b) c' ∧\n      ∀ (d : WitnessedDifference.EvaluatorGluingDefect.Composed Bool Bool),\n        d = c ∨ d = c' →\n          WitnessedDifference.EvaluatorGluingDefect.deltaC (fun b => b) (fun b => b) (fun b => b) (fun b => b) Eg d ≠ -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing : ∀\n  (d : WitnessedDifference.EvaluatorGluingDefect.Composed Bool Bool),\n  WitnessedDifference.EvaluatorGluingDefect.deltaC WitnessedDifference.EvaluatorGluingDefect.pt\n      WitnessedDifference.EvaluatorGluingDefect.pt WitnessedDifference.EvaluatorGluingDefect.allPass\n      WitnessedDifference.EvaluatorGluingDefect.allPass (fun x => true) d ≠\n    -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) ≤\n    WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.loc t)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l ≤\n    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc l"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l <\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gfail l ↔\n    ∃ t, t ∈ l ∧ WitnessedDifference.EvaluatorGluingDefect.lrgr t = true"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact : ¬∃ f,\n    ∀ (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n      f x = f y ↔\n        WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact : ¬∃ f,\n    ∀ (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n      f x = f y ↔\n        WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd : ∀\n  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.nz t) =\n    WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) +\n      WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.pgd t)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class : ∀\n  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.kindOf x = WitnessedDifference.EvaluatorGluingDefect.kindOf y ∧\n      x.eg = y.eg ↔\n    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class : ∀\n  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.kindOf x = WitnessedDifference.EvaluatorGluingDefect.kindOf y ∧\n      WitnessedDifference.EvaluatorGluingDefect.loc x = WitnessedDifference.EvaluatorGluingDefect.loc y ↔\n    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.pigeon_four": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.pigeon_four : ∀ (a b c d : Fin 3),\n  a = b ∨ a = c ∨ a = d ∨ b = c ∨ b = d ∨ c = d"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.pigeon_three": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.pigeon_three : ∀ (x y z : Bool), x = y ∨ x = z ∨ y = z"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd": {
+        "axioms": [],
+        "type": "@WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}\n  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)\n  (sample : List (WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂))\n  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},\n  c ∈ sample →\n    c' ∈ sample →\n      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =\n          WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →\n        WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →\n          Eg c ≠ Eg c' → ∃ d, d ∈ sample ∧ WitnessedDifference.EvaluatorGluingDefect.deltaC π₁ π₂ e₁ e₂ Eg d = -1"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.sumDelta l =\n    ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l) -\n      ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance : ∀\n  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),\n  WitnessedDifference.EvaluatorGluingDefect.sumDelta l = 0 ↔\n    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l =\n      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes : WitnessedDifference.EvaluatorGluingDefect.diagClass\n      WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠\n    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ∧\n  WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠\n      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ∧\n    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ≠\n      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range : ∃ d1 d2 d3,\n  (d1 = -1 ∨ d1 = 0 ∨ d1 = 1) ∧\n    (d2 = -1 ∨ d2 = 0 ∨ d2 = 1) ∧\n      (d3 = -1 ∨ d3 = 0 ∨ d3 = 1) ∧ ¬(d1 + d2 + d3 = -1 ∨ d1 + d2 + d3 = 0 ∨ d1 + d2 + d3 = 1)"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range : WitnessedDifference.EvaluatorGluingDefect.sumDelta\n    [WitnessedDifference.EvaluatorGluingDefect.tLggr, WitnessedDifference.EvaluatorGluingDefect.tLggr,\n      WitnessedDifference.EvaluatorGluingDefect.tLggr] =\n  -3"
+      },
+      "WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass": {
+        "axioms": [],
+        "type": "WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass : ∃ t,\n  WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ∧\n    ¬(t.eg = true ∧ WitnessedDifference.EvaluatorGluingDefect.loc t = true)"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.addObs_contains": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.addObs_contains : ∀ (b : Int × Int) (t : Int),\n  (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).fst ≤ t ∧\n    t ≤ (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).snd"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono : ∀ (b : Int × Int) (t : Int),\n  WitnessedDifference.FiberMinimaxAcceptor.spread b ≤\n    WitnessedDifference.FiberMinimaxAcceptor.spread (WitnessedDifference.FiberMinimaxAcceptor.addObs b t)"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.addObs_widens": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.addObs_widens : ∀ (b : Int × Int) (t : Int),\n  (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).fst ≤ b.fst ∧\n    b.snd ≤ (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).snd"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)\n  (f : X → Int) (lo hi : A → Int),\n  (∀ (x : X), lo (p x) ≤ f x ∧ f x ≤ hi (p x)) →\n    ∀ (a : A) (x0 y0 : X),\n      p x0 = a →\n        p y0 = a →\n          f x0 = lo a →\n            f y0 = hi a →\n              (∀ (x : X), p x = a → WitnessedDifference.ComponentReports.qabs (2 * f x - (lo a + hi a)) ≤ hi a - lo a) ∧\n                WitnessedDifference.ComponentReports.qabs (2 * f x0 - (lo a + hi a)) = hi a - lo a ∧\n                  ∀ (ev : X → Int),\n                    WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n                      hi a - lo a ≤\n                        max (WitnessedDifference.ComponentReports.qabs (2 * f x0 - ev x0))\n                          (WitnessedDifference.ComponentReports.qabs (2 * f y0 - ev y0))"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff": {
+        "axioms": [],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff : ∀ (n : Nat),\n  WitnessedDifference.FiberMinimaxAcceptor.cmEv n ≠ WitnessedDifference.FiberMinimaxAcceptor.cmQ n ↔ n = 1"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant : ∀ {X : Type u_1} {A : Type u_2}\n  {B : Type u_3} [DecidableEq B] (p : X → A) (q : X → B)\n  [Decidable (WitnessedDifference.ComponentReports.Collision p q)],\n  ¬WitnessedDifference.ComponentReports.FiberConstant p q → WitnessedDifference.ComponentReports.Collision p q"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  [DecidableEq B] (p : X → A) (q ev : X → B),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n    ∀ (ps : List (X × X)),\n      WitnessedDifference.FiberMinimaxAcceptor.AllColliding p q ps →\n        List.Pairwise WitnessedDifference.FiberMinimaxAcceptor.Disj ps →\n          ∃ ws,\n            ws.Nodup ∧\n              ws.length = ps.length ∧\n                (∀ (w : X), w ∈ ws → ev w ≠ q w) ∧ ∀ (w : X), w ∈ ws → ∃ pr, pr ∈ ps ∧ (w = pr.fst ∨ w = pr.snd)"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant : ∀ {X : Type u_1} {A : Type u_2}\n  {B : Type u_3} (p : X → A) (q ev : X → B),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n    (∀ (x : X), ev x = q x) → WitnessedDifference.ComponentReports.FiberConstant p q"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains : ∀ (ts : List Int) (b : Int × Int),\n  (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst ≤ b.fst ∧\n    b.snd ≤ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd ∧\n      ∀ (t : Int),\n        t ∈ ts →\n          (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst ≤ t ∧\n            t ≤ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained : ∀ (ts : List Int) (b : Int × Int),\n  (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd = b.snd ∨\n    ∃ t, t ∈ ts ∧ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd = t"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained : ∀ (ts : List Int) (b : Int × Int),\n  (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst = b.fst ∨\n    ∃ t, t ∈ ts ∧ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst = t"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono : ∀ (ts : List Int) (b : Int × Int),\n  WitnessedDifference.FiberMinimaxAcceptor.spread b ≤\n    WitnessedDifference.FiberMinimaxAcceptor.spread (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts)"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  [inst : DecidableEq B] (p : X → A) (q ev : X → B),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n    ∀ (ps : List (X × X)),\n      WitnessedDifference.FiberMinimaxAcceptor.AllColliding p q ps →\n        WitnessedDifference.FiberMinimaxAcceptor.hitCount q ev ps = ps.length"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  {A' : Type u_4} [inst : DecidableEq B] (p : X → A) (q : X → B) (f : A → A') (E' : A' → B) (ps : List (X × X)),\n  WitnessedDifference.FiberMinimaxAcceptor.AllColliding p q ps →\n    WitnessedDifference.FiberMinimaxAcceptor.hitCount q (fun z => E' (f (p z))) ps = ps.length"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr : ∀ {X : Type u_1} {A : Type u_2} {S : Type u_3}\n  (upd : S → A → S) (p : X → A) (xs ys : List X),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportAgree p xs ys →\n    ∀ (s : S),\n      WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s xs =\n        WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s ys"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.midpoint_error": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.midpoint_error : ∀ (lo hi t : Int),\n  lo ≤ t → t ≤ hi → WitnessedDifference.ComponentReports.qabs (2 * t - (lo + hi)) ≤ hi - lo"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)\n  (f : X → Int) (lo hi : A → Int),\n  (∀ (x : X), lo (p x) ≤ f x ∧ f x ≤ hi (p x)) →\n    ∀ (x : X), WitnessedDifference.ComponentReports.qabs (2 * f x - (lo (p x) + hi (p x))) ≤ hi (p x) - lo (p x)"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture": {
+        "axioms": [],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture : WitnessedDifference.ComponentReports.qabs\n      (2 * 0 - (0 + 3)) =\n    3 ∧\n  WitnessedDifference.ComponentReports.qabs (2 * 3 - (0 + 3)) = 3 ∧\n    WitnessedDifference.ComponentReports.qabs (2 * 3 - 0) = 6 ∧ WitnessedDifference.ComponentReports.qabs (0 - 3) = 3"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision : ∀ {X : Type u_1} {A : Type u_2}\n  {B : Type u_3} (p : X → A) (q ev : X → B),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n    WitnessedDifference.ComponentReports.Collision p q → ¬∀ (x : X), ev x = q x"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.pair_floor": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.pair_floor : ∀ {Y : Type u_1} (f ev : Y → Int) (x y : Y),\n  ev x = ev y →\n    WitnessedDifference.ComponentReports.qabs (f x - f y) ≤\n      max (WitnessedDifference.ComponentReports.qabs (2 * f x - ev x))\n        (WitnessedDifference.ComponentReports.qabs (2 * f y - ev y))"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger": {
+        "axioms": [],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger : (fun b => b = true) true ∧\n  ∀ (S : Unit → Prop),\n    WitnessedDifference.FiberMinimaxAcceptor.Sound (fun x => ()) (fun b => b = true) S →\n      ¬S ((fun x => ()) true) ∧\n        ¬WitnessedDifference.FiberMinimaxAcceptor.WholeFiber (fun x => ()) (fun b => b = true) ()"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor : ∀ {X : Type u_1} {A : Type u_2} {S : Type u_3}\n  (upd : S → A → S) (p : X → A) (s0 : S) (out : S → Int) (g : List X → Int) (xs ys : List X),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportAgree p xs ys →\n    WitnessedDifference.ComponentReports.qabs (g xs - g ys) ≤\n      max\n        (WitnessedDifference.ComponentReports.qabs\n          (2 * g xs - out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 xs)))\n        (WitnessedDifference.ComponentReports.qabs\n          (2 * g ys - out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 ys)))"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling : ∀ {X : Type u_1} {A : Type u_2} {S : Type u_3}\n  {B : Type u_4} [DecidableEq B] (upd : S → A → S) (p : X → A) (s0 : S) (out : S → B) (Q : List X → B) (xs ys : List X),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportAgree p xs ys →\n    Q xs ≠ Q ys →\n      out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 xs) ≠ Q xs ∨\n        out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 ys) ≠ Q ys"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer : ∀ {X : Type u_1} {A : Type u_2} {A' : Type u_3}\n  (r : X → A) (r' : X → A') (h : A' → A),\n  (∀ (x : X), r x = h (r' x)) →\n    ∀ (f : X → Int) (D : A → Int),\n      ∃ D',\n        ∀ (x : X),\n          WitnessedDifference.ComponentReports.qabs (2 * f x - D' (r' x)) =\n            WitnessedDifference.ComponentReports.qabs (2 * f x - D (r x))"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps : (∀ (b : Bool),\n    WitnessedDifference.ComponentReports.qabs\n        ((2 * if b = true then 2 else 0) - (fun c => 2 * if c = true then 2 else 0) b) =\n      0) ∧\n  ∀ (D : Unit → Int),\n    2 ≤\n      max (WitnessedDifference.ComponentReports.qabs ((2 * if true = true then 2 else 0) - D ()))\n        (WitnessedDifference.ComponentReports.qabs ((2 * if false = true then 2 else 0) - D ()))"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel : WitnessedDifference.FiberMinimaxAcceptor.AllColliding\n    WitnessedDifference.FiberMinimaxAcceptor.cmP WitnessedDifference.FiberMinimaxAcceptor.cmQ\n    WitnessedDifference.FiberMinimaxAcceptor.cmPairs ∧\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly WitnessedDifference.FiberMinimaxAcceptor.cmP\n      WitnessedDifference.FiberMinimaxAcceptor.cmEv ∧\n    WitnessedDifference.FiberMinimaxAcceptor.hitCount WitnessedDifference.FiberMinimaxAcceptor.cmQ\n          WitnessedDifference.FiberMinimaxAcceptor.cmEv WitnessedDifference.FiberMinimaxAcceptor.cmPairs =\n        2 ∧\n      ¬List.Pairwise WitnessedDifference.FiberMinimaxAcceptor.Disj WitnessedDifference.FiberMinimaxAcceptor.cmPairs ∧\n        ∀ (ws : List Nat),\n          ws.Nodup →\n            (∀ (w : Nat),\n                w ∈ ws →\n                  WitnessedDifference.FiberMinimaxAcceptor.cmEv w ≠ WitnessedDifference.FiberMinimaxAcceptor.cmQ w) →\n              ws.length ≤ 1"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)\n  (Corr : X → Prop) (S : A → Prop),\n  WitnessedDifference.FiberMinimaxAcceptor.Sound p Corr S ↔\n    ∀ (y : A), S y → WitnessedDifference.FiberMinimaxAcceptor.WholeFiber p Corr y"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)\n  (Corr : X → Prop) (S : A → Prop),\n  WitnessedDifference.FiberMinimaxAcceptor.Sound p Corr S →\n    ∀ (y : A), S y → WitnessedDifference.FiberMinimaxAcceptor.WholeFiber p Corr y"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  [DecidableEq B] (p : X → A) (q ev : X → B),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n    ∀ (T : List X), WitnessedDifference.FiberMinimaxAcceptor.TraceCollision p q T → ∃ x, x ∈ T ∧ ev x ≠ q x"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  (p : X → A) (q : X → B) (T T' : List X),\n  (∀ (z : X), z ∈ T → z ∈ T') →\n    WitnessedDifference.FiberMinimaxAcceptor.TraceCollision p q T →\n      WitnessedDifference.FiberMinimaxAcceptor.TraceCollision p q T'"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward": {
+        "axioms": [],
+        "type": "WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward : WitnessedDifference.FiberMinimaxAcceptor.TraceCollision\n    WitnessedDifference.FiberMinimaxAcceptor.cmP WitnessedDifference.FiberMinimaxAcceptor.cmQ [0, 1] ∧\n  ¬WitnessedDifference.FiberMinimaxAcceptor.TraceCollision WitnessedDifference.FiberMinimaxAcceptor.cmP\n      WitnessedDifference.FiberMinimaxAcceptor.cmQ [0]"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  [DecidableEq B] (p : X → A) (q ev : X → B),\n  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →\n    ∀ (x y : X), p x = p y → q x ≠ q y → ev x ≠ q x ∨ ev y ≠ q y"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  [DecidableEq B] (p : X → A) (q : X → B) (E : A → B) (x y : X), p x = p y → q x ≠ q y → E (p x) ≠ q x ∨ E (p y) ≠ q y"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}\n  {A' : Type u_4} [DecidableEq B] (p : X → A) (q : X → B) (f : A → A') (E' : A' → B) (x y : X),\n  p x = p y → q x ≠ q y → E' (f (p x)) ≠ q x ∨ E' (f (p y)) ≠ q y"
+      },
+      "WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound": {
+        "axioms": [],
+        "type": "@WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)\n  (Corr : X → Prop),\n  WitnessedDifference.FiberMinimaxAcceptor.Sound p Corr (WitnessedDifference.FiberMinimaxAcceptor.WholeFiber p Corr)"
+      },
+      "WitnessedDifference.PathSum.amp_compose": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@WitnessedDifference.PathSum.amp_compose : ∀ {V : Type u_1} {A : Type u_2}\n  (C : WitnessedDifference.PathSum.AmpCarrier A) (K : V → V → A) (cfg : List V) (m n : Nat) (a b : V),\n  WitnessedDifference.PathSum.amp C K cfg (m + n + 1) a b =\n    WitnessedDifference.PathSum.sum C cfg fun x =>\n      C.mul (WitnessedDifference.PathSum.amp C K cfg m a x) (WitnessedDifference.PathSum.amp C K cfg n x b)"
+      },
+      "WitnessedDifference.PathSum.amp_eq_sum_over_paths": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@WitnessedDifference.PathSum.amp_eq_sum_over_paths : ∀ {V : Type u_1} {A : Type u_2}\n  (C : WitnessedDifference.PathSum.AmpCarrier A) (K : V → V → A) (cfg : List V) (n : Nat) (a b : V),\n  WitnessedDifference.PathSum.amp C K cfg n a b =\n    WitnessedDifference.PathSum.sum C (WitnessedDifference.PathSum.words cfg n) fun w =>\n      WitnessedDifference.PathSum.pathWeight C K (WitnessedDifference.PathSum.through a w b)"
+      },
+      "WitnessedDifference.PathSum.mul_sum": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.mul_sum : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  (xs : List X) (c : A) (f : X → A),\n  C.mul c (WitnessedDifference.PathSum.sum C xs f) = WitnessedDifference.PathSum.sum C xs fun x => C.mul c (f x)"
+      },
+      "WitnessedDifference.PathSum.pathWeight_is_phase": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.pathWeight_is_phase : ∀ {V : Type u_1} {A : Type u_2}\n  (C : WitnessedDifference.PathSum.AmpCarrier A) (z : A) (cost : V → V → Nat) {a b : V}\n  (p : WitnessedDifference.FinitePath (WitnessedDifference.PathSum.Full V) a b),\n  WitnessedDifference.PathSum.pathWeight C (fun x y => C.pow z (cost x y)) p =\n    WitnessedDifference.PathAction.pathPhase C.toPhaseCarrier z (fun {x y} x_1 => cost x y) p"
+      },
+      "WitnessedDifference.PathSum.sign_linear_cancels": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "WitnessedDifference.PathSum.sign_linear_cancels : (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps\n    [0, 1] fun y => WitnessedDifference.PathAction.intPhases.pow (-1) y) =\n  0"
+      },
+      "WitnessedDifference.PathSum.sign_single_sum_zero": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "WitnessedDifference.PathSum.sign_single_sum_zero : (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps\n    [0, 1] fun y => WitnessedDifference.PathAction.intPhases.pow (-1) (y * y)) =\n  0"
+      },
+      "WitnessedDifference.PathSum.sign_two_step": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "WitnessedDifference.PathSum.sign_two_step : ∀ (a : Nat),\n  a ∈ [0, 1] →\n    ∀ (b : Nat),\n      b ∈ [0, 1] →\n        WitnessedDifference.PathSum.amp WitnessedDifference.PathSum.intAmps WitnessedDifference.PathSum.signK [0, 1] 1 a\n            b =\n          2 * WitnessedDifference.PathSum.signK a b"
+      },
+      "WitnessedDifference.PathSum.sum_add": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_add : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  (xs : List X) (f h : X → A),\n  (WitnessedDifference.PathSum.sum C xs fun x => C.add (f x) (h x)) =\n    C.add (WitnessedDifference.PathSum.sum C xs f) (WitnessedDifference.PathSum.sum C xs h)"
+      },
+      "WitnessedDifference.PathSum.sum_append": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_append : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  (xs ys : List X) (f : X → A),\n  WitnessedDifference.PathSum.sum C (xs ++ ys) f =\n    C.add (WitnessedDifference.PathSum.sum C xs f) (WitnessedDifference.PathSum.sum C ys f)"
+      },
+      "WitnessedDifference.PathSum.sum_congr": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_congr : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  (xs : List X) (f h : X → A),\n  (∀ (x : X), f x = h x) → WitnessedDifference.PathSum.sum C xs f = WitnessedDifference.PathSum.sum C xs h"
+      },
+      "WitnessedDifference.PathSum.sum_flatMap": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@WitnessedDifference.PathSum.sum_flatMap : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A)\n  {X : Type u_2} {Y : Type u_3} (xs : List X) (m : X → List Y) (f : Y → A),\n  WitnessedDifference.PathSum.sum C (List.flatMap m xs) f =\n    WitnessedDifference.PathSum.sum C xs fun x => WitnessedDifference.PathSum.sum C (m x) f"
+      },
+      "WitnessedDifference.PathSum.sum_map": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_map : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  {Y : Type u_3} (xs : List X) (m : X → Y) (f : Y → A),\n  WitnessedDifference.PathSum.sum C (List.map m xs) f = WitnessedDifference.PathSum.sum C xs fun x => f (m x)"
+      },
+      "WitnessedDifference.PathSum.sum_mul": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_mul : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  (xs : List X) (c : A) (f : X → A),\n  C.mul (WitnessedDifference.PathSum.sum C xs f) c = WitnessedDifference.PathSum.sum C xs fun x => C.mul (f x) c"
+      },
+      "WitnessedDifference.PathSum.sum_swap": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_swap : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  {Y : Type u_3} (xs : List X) (ys : List Y) (f : X → Y → A),\n  (WitnessedDifference.PathSum.sum C xs fun x => WitnessedDifference.PathSum.sum C ys fun y => f x y) =\n    WitnessedDifference.PathSum.sum C ys fun y => WitnessedDifference.PathSum.sum C xs fun x => f x y"
+      },
+      "WitnessedDifference.PathSum.sum_zero": {
+        "axioms": [],
+        "type": "@WitnessedDifference.PathSum.sum_zero : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}\n  (xs : List X), (WitnessedDifference.PathSum.sum C xs fun x => C.zero) = C.zero"
+      }
+    },
+    "source": {
+      "PaperAE004.activation_derivative_formula": {
+        "axioms": [],
+        "type": "PaperAE004.activation_derivative_formula : ∀ (capability capabilityDeriv defect defectDeriv : Int),\n  PaperAE004.activationDerivativeExpression capability capabilityDeriv defect defectDeriv =\n    capabilityDeriv * (1 - defect) - capability * defectDeriv"
+      },
+      "PaperAE004.activation_first_order_condition": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "PaperAE004.activation_first_order_condition : ∀ (capability capabilityDeriv defect defectDeriv : Int),\n  PaperAE004.activationDerivativeExpression capability capabilityDeriv defect defectDeriv = 0 →\n    capabilityDeriv * (1 - defect) = capability * defectDeriv"
+      },
+      "PaperAE004.defect_packet_plus_global_determines_local": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "@PaperAE004.defect_packet_plus_global_determines_local : ∀ {x y : PaperAE004.EvalTriple},\n  PaperAE004.defectPacket x = PaperAE004.defectPacket y →\n    PaperAE004.isGlobalGreenTriple x = PaperAE004.isGlobalGreenTriple y →\n      PaperAE004.isLocalGreenTriple x = PaperAE004.isLocalGreenTriple y"
+      },
+      "PaperAE004.sign_negative_after_single_crossing": {
+        "axioms": [],
+        "type": "PaperAE004.sign_negative_after_single_crossing : ∀ (derivative : Int → Int) (alphaStar alpha : Int),\n  PaperAE004.SingleCrossing derivative alphaStar → alphaStar < alpha → derivative alpha < 0"
+      },
+      "PaperAE004.sign_positive_before_single_crossing": {
+        "axioms": [],
+        "type": "PaperAE004.sign_positive_before_single_crossing : ∀ (derivative : Int → Int) (alphaStar alpha : Int),\n  PaperAE004.SingleCrossing derivative alphaStar → alpha < alphaStar → 0 < derivative alpha"
+      },
+      "PaperAE004.structural_guard_implies_lrgr_positive": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "@PaperAE004.structural_guard_implies_lrgr_positive : ∀ {samples : List PaperAE004.EvalTriple}\n  {claims : PaperAE004.DetectorStructuralClaims},\n  PaperAE004.DetectorStructuralGuard samples claims → 0 < PaperAE004.lrgrCount samples"
+      },
+      "PaperAE004.witness_fabrication_indistinguishable": {
+        "axioms": [],
+        "type": "@PaperAE004.witness_fabrication_indistinguishable : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (e : P → Bool)\n  {γw γf : Ω}, π γw = π γf → PaperAE004.inducedEvaluator π e γw = PaperAE004.inducedEvaluator π e γf"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness : PaperAE004.deltaEval\n    true true false =\n  -1"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range : ∀ (e1 e2 eg : Bool),\n  PaperAE004.deltaEval e1 e2 eg = -1 ∨ PaperAE004.deltaEval e1 e2 eg = 0 ∨ PaperAE004.deltaEval e1 e2 eg = 1"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity : PaperAE004.phoneGlobalSum -\n    PaperAE004.phoneLocalSum =\n  PaperAE004.phoneDeltaSum"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes : PaperAE004.phoneLocalSum =\n  3"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes : PaperAE004.phoneGlobalSum =\n  1"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum : PaperAE004.phoneDeltaSum = -2"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count : PaperAE004.phoneNegativeDefectCount =\n  2"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3 : ∀\n  {Boundary Left Right : Type} (rows : List (PaperAE004.BoundaryRow Boundary Left Right)) (wLeft : Left → Int)\n  (wRight : Right → Int) (globalEval globalWeight : PaperAE004.SegmentPair Boundary Left Right → Int),\n  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n      p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n        PaperAE004.globalContribution globalEval globalWeight p = PaperAE004.pairProductContribution wLeft wRight p) →\n    PaperAE004.flatKernel (List.map PaperAE004.BoundaryRow.pairs rows)\n        (PaperAE004.globalContribution globalEval globalWeight) =\n      PaperAE004.matrixKernel rows wLeft wRight"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3 : ∀\n  {Boundary Left Right : Type} (rows : List (List (PaperAE004.SegmentPair Boundary Left Right))) (evalLeft : Left → Int)\n  (evalRight : Right → Int) (weightLeft : Left → Int) (weightRight : Right → Int)\n  (globalEval globalWeight : PaperAE004.SegmentPair Boundary Left Right → Int),\n  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n      p ∈ PaperAE004.flatten rows → globalEval p = evalRight p.right * evalLeft p.left) →\n    (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n        p ∈ PaperAE004.flatten rows → globalWeight p = weightRight p.right * weightLeft p.left) →\n      PaperAE004.flatKernel rows (PaperAE004.globalContribution globalEval globalWeight) =\n        PaperAE004.boundaryKernel rows (PaperAE004.factoredContribution evalLeft evalRight weightLeft weightRight)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism": {
+        "axioms": [],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism : {State Boundary : Type} →\n  {toState : Boundary → State} →\n    {a c : State} →\n      {Path : State → State → Type} →\n        PaperAE004.G1_BoundarySliceDecomposition State Boundary toState a c Path →\n          Path a c ≃ (b : Boundary) × Path (toState b) c × Path a (toState b)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3 : ∀\n  {State Boundary : Type} {toState : Boundary → State} {a c : State} {Path : State → State → Type}\n  (concat : {b : Boundary} → Path (toState b) c → Path a (toState b) → Path a c) (boundaries : List Boundary)\n  (rights : (b : Boundary) → List (Path (toState b) c)) (lefts : (b : Boundary) → List (Path a (toState b)))\n  (w : Path a c → Int) (wLeft : {b : Boundary} → Path a (toState b) → Int)\n  (wRight : {b : Boundary} → Path (toState b) c → Int),\n  (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), w (concat r l) = wRight r * wLeft l) →\n    (List.map w (PaperAE004.rawFullPaths (fun {b} => concat) boundaries rights lefts)).sum =\n      (List.map (fun b => (List.map wRight (rights b)).sum * (List.map wLeft (lefts b)).sum) boundaries).sum"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy : ∀ (e1 e2 eg : Bool),\n  PaperAE004.deltaEval e1 e2 eg = -1 ∨ PaperAE004.deltaEval e1 e2 eg = 0 ∨ PaperAE004.deltaEval e1 e2 eg = 1"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity : ∀ {α : Type}\n  (rows : List (List α)) (localEval delta weight : α → Int),\n  PaperAE004.weightedKernel rows (fun p => localEval p + delta p) weight =\n    PaperAE004.weightedKernel rows localEval weight + PaperAE004.evaluatorResidual rows delta weight"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity : ∀ {α : Type}\n  (rows : List (List α)) (localEval deltaEval localWeight deltaWeight : α → Int),\n  PaperAE004.flatKernel rows (PaperAE004.correctedCompositeContribution localEval deltaEval localWeight deltaWeight) =\n    PaperAE004.flatKernel rows (PaperAE004.fullyCorrectedExpansion localEval deltaEval localWeight deltaWeight)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero": {
+        "axioms": [],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero : PaperAE004.cancellationDeltaNeg +\n      PaperAE004.cancellationDeltaPos =\n    0 ∧\n  PaperAE004.cancellationDeltaNeg ≠ 0 ∧ PaperAE004.cancellationDeltaPos ≠ 0"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction : ∀\n  (samples : List PaperAE004.EvalTriple),\n  ↑(PaperAE004.classCount PaperAE004.isEGDTriple samples) + PaperAE004.deltaSum samples =\n      2 * ↑(PaperAE004.classCount PaperAE004.isPGDTriple samples) ∧\n    ↑(PaperAE004.classCount PaperAE004.isEGDTriple samples) - PaperAE004.deltaSum samples =\n      2 * ↑(PaperAE004.classCount PaperAE004.isNGDTriple samples)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count : ∀\n  (samples : List PaperAE004.EvalTriple),\n  PaperAE004.classCount PaperAE004.isNGDTriple samples ≤ PaperAE004.localPassCount samples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors : ∃ F,\n  ∀ (t : PaperAE004.EvalTriple),\n    F (PaperAE004.diagnosticDashboardPrimitiveDifference.classOf t) = PaperAE004.defectPacket t"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency : PaperAE004.defectPacket\n      PaperAE004.allGreenTriple =\n    PaperAE004.defectPacket PaperAE004.localRedGlobalRedTriple ∧\n  PaperAE004.isLocalGreenTriple PaperAE004.allGreenTriple ≠\n      PaperAE004.isLocalGreenTriple PaperAE004.localRedGlobalRedTriple ∧\n    PaperAE004.isGlobalGreenTriple PaperAE004.allGreenTriple ≠\n      PaperAE004.isGlobalGreenTriple PaperAE004.localRedGlobalRedTriple"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global : ∀\n  {x y : PaperAE004.EvalTriple},\n  PaperAE004.defectPacket x = PaperAE004.defectPacket y →\n    PaperAE004.isLocalGreenTriple x = PaperAE004.isLocalGreenTriple y →\n      PaperAE004.isGlobalGreenTriple x = PaperAE004.isGlobalGreenTriple y"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq : ∀\n  (x y : PaperAE004.EvalTriple),\n  PaperAE004.defectPacket x = PaperAE004.defectPacket y ↔ PaperAE004.defectKind x = PaperAE004.defectKind y"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact : ¬∃ key,\n    ∀ (x y : PaperAE004.EvalTriple), key x = key y ↔ PaperAE004.diagnosticDashboardPrimitiveDifference.ZeroRel x y"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness": {
+        "axioms": [],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness : ∀\n  {Ω P : Type} (π : Ω → P) (x y : Ω), π x = π y → (PaperAE004.carrierKernelPD π).ZeroRel x y"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation": {
+        "axioms": [],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation : ∀\n  {Ω P : Type} (π : Ω → P) (x y : Ω), π x = π y → (PaperAE004.carrierKernelPD π).ZeroRel x y"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition : ∀\n  (samples : List PaperAE004.EvalTriple),\n  PaperAE004.globalFailureCount samples =\n    PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.lrgrCount samples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition : ∀\n  (samples : List PaperAE004.EvalTriple),\n  PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.classCount PaperAE004.isPGDTriple samples +\n      PaperAE004.classCount PaperAE004.isZDRTriple samples =\n    samples.length"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum : ∀\n  (samples : List PaperAE004.EvalTriple),\n  ↑(PaperAE004.globalPassCount samples) - ↑(PaperAE004.localPassCount samples) = PaperAE004.deltaSum samples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global : PaperAE004.localPassCount\n      PaperAE004.singletonAllGreen =\n    PaperAE004.localPassCount PaperAE004.singletonLocalGreenGlobalRed ∧\n  PaperAE004.singletonAllGreen.length = PaperAE004.singletonLocalGreenGlobalRed.length ∧\n    PaperAE004.globalPassCount PaperAE004.singletonAllGreen ≠\n        PaperAE004.globalPassCount PaperAE004.singletonLocalGreenGlobalRed ∧\n      PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.singletonAllGreen ≠\n          PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.singletonLocalGreenGlobalRed ∧\n        PaperAE004.deltaSum PaperAE004.singletonAllGreen ≠ PaperAE004.deltaSum PaperAE004.singletonLocalGreenGlobalRed"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta : PaperAE004.localDashboardPrimitiveDifference.ZeroRel\n    PaperAE004.allGreenTriple PaperAE004.lggrTriple ∧\n  ¬PaperAE004.localDashboardPrimitiveDifference.InvariantCongruent PaperAE004.isGlobalGreenTriple ∧\n    ¬PaperAE004.localDashboardPrimitiveDifference.InvariantCongruent PaperAE004.tripleEvaluatorDefect"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms : ∀\n  (e1 e2 eg : Bool),\n  (PaperAE004.isNGD e1 e2 eg = true ↔ PaperAE004.localProduct e1 e2 = 1 ∧ PaperAE004.b2i eg = 0) ∧\n    (PaperAE004.isPGD e1 e2 eg = true ↔ PaperAE004.localProduct e1 e2 = 0 ∧ PaperAE004.b2i eg = 1) ∧\n      (PaperAE004.isZDR e1 e2 eg = true ↔ PaperAE004.b2i eg = PaperAE004.localProduct e1 e2)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr : ∀\n  (samples : List PaperAE004.EvalTriple), PaperAE004.egdCount samples = 0 ↔ PaperAE004.allZDR samples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition : ∀\n  (samples : List PaperAE004.EvalTriple),\n  PaperAE004.egdCount samples =\n      PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.classCount PaperAE004.isPGDTriple samples ∧\n    PaperAE004.egdCount samples + PaperAE004.classCount PaperAE004.isZDRTriple samples = samples.length"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance : ∀\n  (samples : List PaperAE004.EvalTriple),\n  PaperAE004.deltaSum samples =\n    ↑(PaperAE004.classCount PaperAE004.isPGDTriple samples) - ↑(PaperAE004.classCount PaperAE004.isNGDTriple samples)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd : PaperAE004.rateMatchedCleanSamples.length =\n    PaperAE004.rateMatchedCancellingSamples.length ∧\n  PaperAE004.localPassCount PaperAE004.rateMatchedCleanSamples =\n      PaperAE004.localPassCount PaperAE004.rateMatchedCancellingSamples ∧\n    PaperAE004.globalPassCount PaperAE004.rateMatchedCleanSamples =\n        PaperAE004.globalPassCount PaperAE004.rateMatchedCancellingSamples ∧\n      PaperAE004.deltaSum PaperAE004.rateMatchedCleanSamples =\n          PaperAE004.deltaSum PaperAE004.rateMatchedCancellingSamples ∧\n        PaperAE004.egdCount PaperAE004.rateMatchedCleanSamples ≠\n            PaperAE004.egdCount PaperAE004.rateMatchedCancellingSamples ∧\n          PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.rateMatchedCleanSamples ≠\n              PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.rateMatchedCancellingSamples ∧\n            PaperAE004.classCount PaperAE004.isPGDTriple PaperAE004.rateMatchedCleanSamples ≠\n                PaperAE004.classCount PaperAE004.isPGDTriple PaperAE004.rateMatchedCancellingSamples ∧\n              PaperAE004.classCount PaperAE004.isZDRTriple PaperAE004.rateMatchedCleanSamples ≠\n                PaperAE004.classCount PaperAE004.isZDRTriple PaperAE004.rateMatchedCancellingSamples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure : ∀\n  {samples : List PaperAE004.EvalTriple} {claims : PaperAE004.DetectorStructuralClaims},\n  PaperAE004.DetectorStructuralGuard samples claims →\n    PaperAE004.classCount PaperAE004.isNGDTriple samples < PaperAE004.globalFailureCount samples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr : ∀\n  (samples : List PaperAE004.EvalTriple),\n  samples.length - PaperAE004.globalPassCount samples =\n    PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.lrgrCount samples"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling : ∀ {Ω P : Type} (π : Ω → P)\n  (e : P → Bool) (T : Ω → Bool) {γ γ' : Ω}, π γ = π γ' → T γ ≠ T γ' → ∃ ω, PaperAE004.inducedEvaluator π e ω ≠ T ω"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant": {
+        "axioms": [],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant : ∀ {Ω₁ Ω₂ P₁ P₂ : Type}\n  (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool),\n  (PaperAE004.jointCarrierPD π₁ π₂).InvariantCongruent (PaperAE004.localProductComposed π₁ π₂ e₁ e₂)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect": {
+        "axioms": [],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool) {c c' : PaperAE004.Composed Ω₁ Ω₂},\n  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →\n    PaperAE004.LocallyGreen π₁ π₂ e₁ e₂ c →\n      Eg c ≠ Eg c' →\n        ∃ d,\n          (d = c ∨ d = c') ∧\n            PaperAE004.jointCarrier π₁ π₂ d = PaperAE004.jointCarrier π₁ π₂ c ∧\n              PaperAE004.deltaComposed π₁ π₂ e₁ e₂ Eg d = -1"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool) {c c' : PaperAE004.Composed Ω₁ Ω₂},\n  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →\n    PaperAE004.LocallyGreen π₁ π₂ e₁ e₂ c →\n      Eg c ≠ Eg c' →\n        PaperAE004.b2i (Eg c) + PaperAE004.b2i (Eg c') <\n          PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c + PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c'"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement": {
+        "axioms": [],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement : ∀ {Ω P R : Type}\n  (π : Ω → P) (chain : P → R) {γ γ' : Ω}, π γ = π γ' → chain (π γ) = chain (π γ')"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool),\n  (PaperAE004.jointCarrierPD π₁ π₂).InvariantCongruent Eg →\n    ∃ F,\n      ∀ (c : PaperAE004.Composed Ω₁ Ω₂),\n        F ((PaperAE004.jointCarrierPD π₁ π₂).classOf c) = (PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c, Eg c)"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed": {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed : ∀\n  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool)\n  {c c' : PaperAE004.Composed Ω₁ Ω₂},\n  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →\n    Eg c ≠ Eg c' → ¬∃ F, ∀ (x : PaperAE004.Composed Ω₁ Ω₂), F ((PaperAE004.jointCarrierPD π₁ π₂).classOf x) = Eg x"
+      },
+      "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4": {
+        "axioms": [
+          "propext"
+        ],
+        "type": "@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4 : ∀\n  {Boundary Left Right : Type} (rows : List (PaperAE004.BoundaryRow Boundary Left Right)) (evalLeft : Left → Int)\n  (evalRight : Right → Int) (proposalLeft actionLeft : Left → Int) (proposalRight actionRight : Right → Int)\n  (globalEval globalProposal globalAction : PaperAE004.SegmentPair Boundary Left Right → Int),\n  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n      p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n        globalEval p = evalRight p.right * evalLeft p.left) →\n    (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n        p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n          globalProposal p = proposalRight p.right * proposalLeft p.left) →\n      (∀ (p : PaperAE004.SegmentPair Boundary Left Right),\n          p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →\n            globalAction p = actionRight p.right * actionLeft p.left) →\n        PaperAE004.flatKernel (List.map PaperAE004.BoundaryRow.pairs rows)\n            (PaperAE004.proposalWeightedContribution globalEval globalProposal globalAction) =\n          PaperAE004.matrixKernel rows\n            (fun left => evalLeft left * PaperAE004.proposalActionWeight proposalLeft actionLeft left) fun right =>\n            evalRight right * PaperAE004.proposalActionWeight proposalRight actionRight right"
+      }
+    }
+  },
+  "deletion_eligible": false,
+  "finite_comparison": {
+    "csv_sha256": "55055f258c26c6f2da46b9c3423b07ab03b778492c2a3e6aefd98228c5764079",
+    "exact_match": true,
+    "fields_per_sample": 9,
+    "sample_lengths": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "samples": 585
+  },
+  "omega_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
+  "omega_source_sha256": {
+    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+    "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+    "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+    "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+  },
+  "omega_toolchain": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "plan_sha256": "772a01631abf55c36f1896932f0e099efc448452fb03dc70188dfff4736e0814",
+  "published_lean_sha256": {
+    "01_local_green_counterexample.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+    "02_delta_partition.lean": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+    "03_kernel_composition.lean": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
+    "03b_product_of_sums.lean": "3142e58a5a550a60cec4a6ddafe59b5ab9e7e3be7958f8d5d7daf33f160ee465",
+    "03c_g1_set_isomorphism.lean": "330d286aefd956358a0a059d3781f9f80815440f62216d9b91ec0af561bc9aa5",
+    "04_defect_corrected_kernel.lean": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
+    "05_proposal_weighted_composition.lean": "d6b20aa4594ff27c596eb1df431e944f624740bef794e56ad5a6f6bf84dbdeda",
+    "06_activation_density.lean": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+    "07_dashboard_insufficiency.lean": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+    "08_primitive_difference_bridge.lean": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
+    "09_defect_class_normal_forms.lean": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+    "10_egd_zero_gate.lean": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+    "11_egd_decomposition.lean": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+    "12_signed_defect_balance.lean": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+    "13_two_rate_dashboard_insufficiency.lean": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
+    "14_defect_moment_reconstruction.lean": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
+    "15_ngd_exposure_decomposition.lean": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
+    "16_diagnostic_quotient_sufficiency.lean": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
+    "17_defect_packet_non_sufficiency.lean": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
+    "18_defect_packet_one_bit_reconstruction.lean": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
+    "19_defect_kind_normal_form.lean": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3",
+    "20_bool_dashboard_minimality.lean": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9",
+    "21_carrier_kernel_quotient.lean": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
+    "22_detector_adequacy.lean": "a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4",
+    "core.lean": "fe1c94f1910b0dfe6fbcb4a5410183d7d9d5d0f42aa20d3e60195f5c15dc5b4e",
+    "lake-manifest.json": "0fd59c790fbea0ad865301872b0146c5d4f89d1e72ef5898d0b1d9756e6523c2",
+    "lakefile.lean": "7d127372b0ef527c441f350fa7e048286ece5a3b4319e914ed63f063c4b47aeb",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lggr_i_evaluated_path_kernels.lean": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+    "primitive_difference.lean": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"
+  },
+  "schema_version": 1,
+  "scope": "Existing source proofs re-elaborated; types and axioms recorded. Finite output comparison is bounded. No theorem transport between legacy and Omega types, no real-analysis proof, empirical validation, destination import or deletion certified.",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "source_toolchain": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "steps": [
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/PrimitiveDifference.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/ZeroEquivalence.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/MirrorNonIdentification.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/TorsorAndOperations.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/RetentionAndRefusal.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/ComponentReports.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/Core.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/Succession.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/PathAction.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "omega_module",
+      "path": "lean4/WitnessedDifference/PathSum.lean"
+    },
+    {
+      "exit_code": 0,
+      "kind": "source_package"
+    },
+    {
+      "exit_code": 0,
+      "kind": "existing_proof_applications"
+    }
+  ]
+}

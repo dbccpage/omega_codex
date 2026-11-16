@@ -1,0 +1,9 @@
+{
+  "schema": "lggr.replay_input_history/1",
+  "receipt": "dag/derivations/11_archive_papers/volume_i/evidence/replay_receipt.json",
+  "original_path": "code/rust/src/bin/volume_i_audit.rs",
+  "preserved_source": "dag/derivations/11_archive_papers/volume_i/evidence/initial_volume_i_audit.rs.txt",
+  "sha256": "3d451347821efadc69c6e233582fa4710f1f027c0b7c0106416986695c2d7a70",
+  "normalized_lf_sha256": "3d451347821efadc69c6e233582fa4710f1f027c0b7c0106416986695c2d7a70",
+  "reason": "Preserve the exact initial replay runner before repairing repeat-run output custody."
+}

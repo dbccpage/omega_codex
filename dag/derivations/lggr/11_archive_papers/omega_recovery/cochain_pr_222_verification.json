@@ -1,0 +1,673 @@
+{
+  "schema": "lggr.cochain_pr_verification/1",
+  "observed_at": "2026-11-15T15:14:06.022Z",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "pr": {
+    "url": "https://github.com/dbccpage/omega_codex/pull/222",
+    "number": 222,
+    "head": "88828f50266d65e5e29ac440a78025ab89707861",
+    "base": "9a620f238297f02bc03b96c72775a26ddec8db12",
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean"
+  },
+  "status": "PR_OPEN_REMOTE_FILES_VERIFIED_NOT_MERGED",
+  "claims": [
+    "LGGR-C15",
+    "LGGR-C16",
+    "LGGR-C17",
+    "LGGR-C18"
+  ],
+  "canonical_nodes": [
+    "DER-51",
+    "DER-114",
+    "DER-214"
+  ],
+  "new_derivation_nodes": 0,
+  "new_dependency_edges": 4,
+  "native": {
+    "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+    "executed_commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
+    "result": "PASS",
+    "tests": 2,
+    "skipped": 0,
+    "audited_results": 13,
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rows": 1719,
+    "proof_mutants": 6,
+    "table_corruptions": 2
+  },
+  "integration": {
+    "regressions": 51,
+    "rust_workspace": "PASS",
+    "fisher_compilation": "PASS",
+    "atlas": "PASS",
+    "dag": "PASS"
+  },
+  "custody": {
+    "source_files": 10,
+    "bound_inputs": 51,
+    "remote_changed_files": 86,
+    "remote_mismatches": 0
+  },
+  "remaining": [
+    "General graph acyclicity to existence of a leaf-peeling order remains OPEN.",
+    "Rational cycle uniqueness, real-valued extensions and general graph minima are not included.",
+    "No full runtime API, publication custody or retirement conclusion."
+  ],
+  "lggr_deletion_enabled": false,
+  "remote_files": [
+    {
+      "filename": ".gitattributes",
+      "sha": "9f35469909445bdfd945ca0066d32cd07f74730b",
+      "status": "modified",
+      "local_git_blob": "9f35469909445bdfd945ca0066d32cd07f74730b",
+      "match": true
+    },
+    {
+      "filename": "atlas/atlas_claim_ledger.md",
+      "sha": "823b346aeef305b2eeb859246dfcc2a7c2b70170",
+      "status": "modified",
+      "local_git_blob": "823b346aeef305b2eeb859246dfcc2a7c2b70170",
+      "match": true
+    },
+    {
+      "filename": "code/rust/checks/checks_g05/tests/test_derivation_dag.rs",
+      "sha": "738269be9e158678911d8693bfdeaa9fc63ac631",
+      "status": "modified",
+      "local_git_blob": "738269be9e158678911d8693bfdeaa9fc63ac631",
+      "match": true
+    },
+    {
+      "filename": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+      "sha": "f43f0296f9a3095ecba17e518394ce11f457c6be",
+      "status": "added",
+      "local_git_blob": "f43f0296f9a3095ecba17e518394ce11f457c6be",
+      "match": true
+    },
+    {
+      "filename": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+      "sha": "175d23978805f64d3e29634bad8b4ffb83743cb1",
+      "status": "modified",
+      "local_git_blob": "175d23978805f64d3e29634bad8b4ffb83743cb1",
+      "match": true
+    },
+    {
+      "filename": "dag/derivation_dag.json",
+      "sha": "ac00774dc6f7290697e27effb65d0bfc55b12437",
+      "status": "modified",
+      "local_git_blob": "ac00774dc6f7290697e27effb65d0bfc55b12437",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/der_51_wdp_obstruction_cohomology_and_weak_strong_duality.md",
+      "sha": "e1d5e9b8bdccc7fc8c6f93a5af029ef43da82234",
+      "status": "modified",
+      "local_git_blob": "e1d5e9b8bdccc7fc8c6f93a5af029ef43da82234",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean",
+      "sha": "f40f8dde6e917d9ab457326da277b6479559a4a1",
+      "status": "added",
+      "local_git_blob": "f40f8dde6e917d9ab457326da277b6479559a4a1",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/Oracle.lean",
+      "sha": "59c1925ed04303d77192c09f615168ec40a8abad",
+      "status": "added",
+      "local_git_blob": "59c1925ed04303d77192c09f615168ec40a8abad",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
+      "sha": "e75d7ae70390a9b0b59911da65ba99e852674b90",
+      "status": "added",
+      "local_git_blob": "e75d7ae70390a9b0b59911da65ba99e852674b90",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean",
+      "sha": "1167896df5596fc439769d51cd9150ac36f98100",
+      "status": "added",
+      "local_git_blob": "1167896df5596fc439769d51cd9150ac36f98100",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalForest.lean",
+      "sha": "6bcf521741c6fc2e927a666d462759f8d5262b29",
+      "status": "added",
+      "local_git_blob": "6bcf521741c6fc2e927a666d462759f8d5262b29",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/Statements.lean",
+      "sha": "6002d65c64c3b260d0e92dab0e6559738552e98d",
+      "status": "added",
+      "local_git_blob": "6002d65c64c3b260d0e92dab0e6559738552e98d",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/atlas_validation.txt",
+      "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+      "status": "added",
+      "local_git_blob": "4feac84088ab324fce62e8562cde39a0597457bd",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/audit_generation.txt",
+      "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "status": "added",
+      "local_git_blob": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/catalog_generation.txt",
+      "sha": "9f30b9cba7b9d9534712fb4a0840cceb16cc1e34",
+      "status": "added",
+      "local_git_blob": "9f30b9cba7b9d9534712fb4a0840cceb16cc1e34",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/cochain_fixed.txt",
+      "sha": "1414b5f0d4aa411c8083d24223e3c2761df2e32c",
+      "status": "added",
+      "local_git_blob": "1414b5f0d4aa411c8083d24223e3c2761df2e32c",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/dag_validation.txt",
+      "sha": "17f5037279e1876c12164aa5943630628851158f",
+      "status": "added",
+      "local_git_blob": "17f5037279e1876c12164aa5943630628851158f",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/dag_validation_first.txt",
+      "sha": "7dfc17f711454e89f848476a587ab8f9e0958284",
+      "status": "added",
+      "local_git_blob": "7dfc17f711454e89f848476a587ab8f9e0958284",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/dag_validation_second.txt",
+      "sha": "793139ed96794851c18cb46ebedcc19ba655a5bb",
+      "status": "added",
+      "local_git_blob": "793139ed96794851c18cb46ebedcc19ba655a5bb",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/draft_CochainRecovery.txt",
+      "sha": "ca176cea676af09733819e8afb9d8f2978f899df",
+      "status": "added",
+      "local_git_blob": "ca176cea676af09733819e8afb9d8f2978f899df",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/draft_RationalCycle.txt",
+      "sha": "e7f69355d868c80062dc30f49a9e3d6b686d1b1e",
+      "status": "added",
+      "local_git_blob": "e7f69355d868c80062dc30f49a9e3d6b686d1b1e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/draft_RationalForest.txt",
+      "sha": "417d5741cea16dc83873e7e533c99db7f94d6b22",
+      "status": "added",
+      "local_git_blob": "417d5741cea16dc83873e7e533c99db7f94d6b22",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_CochainRecovery.txt",
+      "sha": "8caea74e349a969fc0a61b43fd1ae94cac660d9d",
+      "status": "added",
+      "local_git_blob": "8caea74e349a969fc0a61b43fd1ae94cac660d9d",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_LggrVII.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added",
+      "local_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_LggrVIII.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added",
+      "local_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_MinimaxRecovery.txt",
+      "sha": "c06e5f203547dcb9a6ad30267c7f5a26d2eddb90",
+      "status": "added",
+      "local_git_blob": "c06e5f203547dcb9a6ad30267c7f5a26d2eddb90",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_RationalCycle.txt",
+      "sha": "b61156f310048db6de162327a19a9c86d7166f58",
+      "status": "added",
+      "local_git_blob": "b61156f310048db6de162327a19a9c86d7166f58",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_RationalDuality.txt",
+      "sha": "ecb45ddb683968b5af8d5e4a47e678b58a20ed44",
+      "status": "added",
+      "local_git_blob": "ecb45ddb683968b5af8d5e4a47e678b58a20ed44",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_RationalForest.txt",
+      "sha": "a0066cb9dd3ba7e1d460333cbc0565b75ed5c44f",
+      "status": "added",
+      "local_git_blob": "a0066cb9dd3ba7e1d460333cbc0565b75ed5c44f",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_allow_negative_weight.txt",
+      "sha": "26bb05e2304f83fbd3e2913682b0d04dea7eb58d",
+      "status": "added",
+      "local_git_blob": "26bb05e2304f83fbd3e2913682b0d04dea7eb58d",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_corrupt_cycle.txt",
+      "sha": "f12f599bf25d46248aa9f2f55d1c827a21ceac33",
+      "status": "added",
+      "local_git_blob": "f12f599bf25d46248aa9f2f55d1c827a21ceac33",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_corrupt_forest.txt",
+      "sha": "6ee84f20b9211a9a3b5e562860539196eb8bcac7",
+      "status": "added",
+      "local_git_blob": "6ee84f20b9211a9a3b5e562860539196eb8bcac7",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_drop_forest_structure.txt",
+      "sha": "35a6d7be485a4d64ae8c298d90471979a8770ad8",
+      "status": "added",
+      "local_git_blob": "35a6d7be485a4d64ae8c298d90471979a8770ad8",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_drop_minimum_weight.txt",
+      "sha": "0bc053cb280cec70cc05e7104f7b9c757806290a",
+      "status": "added",
+      "local_git_blob": "0bc053cb280cec70cc05e7104f7b9c757806290a",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_ignore_orientation.txt",
+      "sha": "c9d33ec5be5cb0f46a58114837391bf3354a2ebf",
+      "status": "added",
+      "local_git_blob": "c9d33ec5be5cb0f46a58114837391bf3354a2ebf",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_oracle.txt",
+      "sha": "c85b63a180fd6ea8e48c70fecaac5cbb972fe659",
+      "status": "added",
+      "local_git_blob": "c85b63a180fd6ea8e48c70fecaac5cbb972fe659",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_reverse_bound.txt",
+      "sha": "a30e01d02c1a49f9dd4ea9b87b3ca02759e9420e",
+      "status": "added",
+      "local_git_blob": "a30e01d02c1a49f9dd4ea9b87b3ca02759e9420e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_statements.txt",
+      "sha": "a93155c2da374df1cd6eb121a4259d17c0ab7201",
+      "status": "added",
+      "local_git_blob": "a93155c2da374df1cd6eb121a4259d17c0ab7201",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/final_zero_hole_is_nonexact.txt",
+      "sha": "dbfb9963fec82a82a8b5a93a81d3acc255c22c31",
+      "status": "added",
+      "local_git_blob": "dbfb9963fec82a82a8b5a93a81d3acc255c22c31",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/fisher_compile.txt",
+      "sha": "0a65ed05dd564a7d91e53311a5fcbd5c9b14a825",
+      "status": "added",
+      "local_git_blob": "0a65ed05dd564a7d91e53311a5fcbd5c9b14a825",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/native_final.txt",
+      "sha": "e1e5731f3f30ca2019c9b52d7992ccfd3098d00e",
+      "status": "added",
+      "local_git_blob": "e1e5731f3f30ca2019c9b52d7992ccfd3098d00e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/native_first.txt",
+      "sha": "73a8b4f927008b1b80fd36797fd0f3dfa74f2c7d",
+      "status": "added",
+      "local_git_blob": "73a8b4f927008b1b80fd36797fd0f3dfa74f2c7d",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/native_review_rerun.txt",
+      "sha": "e1e5731f3f30ca2019c9b52d7992ccfd3098d00e",
+      "status": "added",
+      "local_git_blob": "e1e5731f3f30ca2019c9b52d7992ccfd3098d00e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/native_second.txt",
+      "sha": "db043c9c599beb8b56aa9c0723cf004e44c5cc0e",
+      "status": "added",
+      "local_git_blob": "db043c9c599beb8b56aa9c0723cf004e44c5cc0e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/native_third.txt",
+      "sha": "c09dd037b47cf1db9160305063d546c851bc042f",
+      "status": "added",
+      "local_git_blob": "c09dd037b47cf1db9160305063d546c851bc042f",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/rational_cycle_first.txt",
+      "sha": "cabe2a6811a5ee0b7d7cba19327a19bfc9041660",
+      "status": "added",
+      "local_git_blob": "cabe2a6811a5ee0b7d7cba19327a19bfc9041660",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/regressions.txt",
+      "sha": "3d4d07be40cda0378a4360a2cc3df92f37eaa44b",
+      "status": "added",
+      "local_git_blob": "3d4d07be40cda0378a4360a2cc3df92f37eaa44b",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_CochainRecovery.txt",
+      "sha": "8caea74e349a969fc0a61b43fd1ae94cac660d9d",
+      "status": "added",
+      "local_git_blob": "8caea74e349a969fc0a61b43fd1ae94cac660d9d",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_LggrVII.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added",
+      "local_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_LggrVIII.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added",
+      "local_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_MinimaxRecovery.txt",
+      "sha": "c06e5f203547dcb9a6ad30267c7f5a26d2eddb90",
+      "status": "added",
+      "local_git_blob": "c06e5f203547dcb9a6ad30267c7f5a26d2eddb90",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_RationalCycle.txt",
+      "sha": "b61156f310048db6de162327a19a9c86d7166f58",
+      "status": "added",
+      "local_git_blob": "b61156f310048db6de162327a19a9c86d7166f58",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_RationalDuality.txt",
+      "sha": "ecb45ddb683968b5af8d5e4a47e678b58a20ed44",
+      "status": "added",
+      "local_git_blob": "ecb45ddb683968b5af8d5e4a47e678b58a20ed44",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_RationalForest.txt",
+      "sha": "a0066cb9dd3ba7e1d460333cbc0565b75ed5c44f",
+      "status": "added",
+      "local_git_blob": "a0066cb9dd3ba7e1d460333cbc0565b75ed5c44f",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_allow_negative_weight.txt",
+      "sha": "20ebc75f85240d2adc39a908c95b95bcaad192fe",
+      "status": "added",
+      "local_git_blob": "20ebc75f85240d2adc39a908c95b95bcaad192fe",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_audit_generation.txt",
+      "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "status": "added",
+      "local_git_blob": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_catalog_generation.txt",
+      "sha": "9f30b9cba7b9d9534712fb4a0840cceb16cc1e34",
+      "status": "added",
+      "local_git_blob": "9f30b9cba7b9d9534712fb4a0840cceb16cc1e34",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_corrupt_cycle.txt",
+      "sha": "f12f599bf25d46248aa9f2f55d1c827a21ceac33",
+      "status": "added",
+      "local_git_blob": "f12f599bf25d46248aa9f2f55d1c827a21ceac33",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_corrupt_forest.txt",
+      "sha": "6ee84f20b9211a9a3b5e562860539196eb8bcac7",
+      "status": "added",
+      "local_git_blob": "6ee84f20b9211a9a3b5e562860539196eb8bcac7",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_drop_forest_structure.txt",
+      "sha": "4affa4bcfb0975ee1a072206e6ee116e5a5bc949",
+      "status": "added",
+      "local_git_blob": "4affa4bcfb0975ee1a072206e6ee116e5a5bc949",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_drop_minimum_weight.txt",
+      "sha": "8e137696d2a0e269ef72aee18475eff480cdb7d8",
+      "status": "added",
+      "local_git_blob": "8e137696d2a0e269ef72aee18475eff480cdb7d8",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_ignore_orientation.txt",
+      "sha": "3d5d1a25693d807000ec04937d09dda397d834cd",
+      "status": "added",
+      "local_git_blob": "3d5d1a25693d807000ec04937d09dda397d834cd",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_oracle.txt",
+      "sha": "c85b63a180fd6ea8e48c70fecaac5cbb972fe659",
+      "status": "added",
+      "local_git_blob": "c85b63a180fd6ea8e48c70fecaac5cbb972fe659",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_regressions.txt",
+      "sha": "3d0ce52f7a879a04ee0f3f35ec0c246c6c0e3baa",
+      "status": "added",
+      "local_git_blob": "3d0ce52f7a879a04ee0f3f35ec0c246c6c0e3baa",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_reverse_bound.txt",
+      "sha": "0756511251adc9cee5d87ac41ea7dab6666e573e",
+      "status": "added",
+      "local_git_blob": "0756511251adc9cee5d87ac41ea7dab6666e573e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_statements.txt",
+      "sha": "a93155c2da374df1cd6eb121a4259d17c0ab7201",
+      "status": "added",
+      "local_git_blob": "a93155c2da374df1cd6eb121a4259d17c0ab7201",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_workspace_build.txt",
+      "sha": "e9e523e5ebcbd8846b6a81389e56d1cee9d927d3",
+      "status": "added",
+      "local_git_blob": "e9e523e5ebcbd8846b6a81389e56d1cee9d927d3",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/review_zero_hole_is_nonexact.txt",
+      "sha": "b908f053ab359e16d36431a2be016ba30a1acef3",
+      "status": "added",
+      "local_git_blob": "b908f053ab359e16d36431a2be016ba30a1acef3",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/source_custody_check.json",
+      "sha": "dc8b56442798b98b4420d1d923e60144f4bb45b4",
+      "status": "added",
+      "local_git_blob": "dc8b56442798b98b4420d1d923e60144f4bb45b4",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/summary.json",
+      "sha": "e957bd559f6a38c7724ad053c9a1b6d3c6250f6b",
+      "status": "added",
+      "local_git_blob": "e957bd559f6a38c7724ad053c9a1b6d3c6250f6b",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/workspace_build.txt",
+      "sha": "1632124cabb82b75aa52753ddd43935496e963dd",
+      "status": "added",
+      "local_git_blob": "1632124cabb82b75aa52753ddd43935496e963dd",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json",
+      "sha": "f6e8f7b41a765131b5012f71a7121eb2f923baa7",
+      "status": "added",
+      "local_git_blob": "f6e8f7b41a765131b5012f71a7121eb2f923baa7",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
+      "sha": "8c9e839e5358edd2e6267ba3d101d7f9fdc0616e",
+      "status": "added",
+      "local_git_blob": "8c9e839e5358edd2e6267ba3d101d7f9fdc0616e",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/budget_exact_cochain.json",
+      "sha": "6cf2b5ef69f90ff5075a546bd37d7c17a74dbead",
+      "status": "added",
+      "local_git_blob": "6cf2b5ef69f90ff5075a546bd37d7c17a74dbead",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_filled.json",
+      "sha": "882e764af69be625542133cdab267c622561a6a5",
+      "status": "added",
+      "local_git_blob": "882e764af69be625542133cdab267c622561a6a5",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_l1.json",
+      "sha": "96055b80c543b9bc28f9db23d5e9cdc973f75ec4",
+      "status": "added",
+      "local_git_blob": "96055b80c543b9bc28f9db23d5e9cdc973f75ec4",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_unfilled.json",
+      "sha": "3762a29cc7793556f7d4b57f776381ea1798a3a8",
+      "status": "added",
+      "local_git_blob": "3762a29cc7793556f7d4b57f776381ea1798a3a8",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
+      "sha": "fad26d1882dd5b00497d4d4adc4302aa08c3baf7",
+      "status": "added",
+      "local_git_blob": "fad26d1882dd5b00497d4d4adc4302aa08c3baf7",
+      "match": true
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/source_custody.json",
+      "sha": "04afff5a0b6f401123967d9a597cf977695e78db",
+      "status": "added",
+      "local_git_blob": "04afff5a0b6f401123967d9a597cf977695e78db",
+      "match": true
+    },
+    {
+      "filename": "dag/test_gap_catalog.json",
+      "sha": "64a16cd5037d3c1a6cd980452570b8977309e6d4",
+      "status": "modified",
+      "local_git_blob": "64a16cd5037d3c1a6cd980452570b8977309e6d4",
+      "match": true
+    },
+    {
+      "filename": "dag/test_gap_catalog.md",
+      "sha": "2e5a5b3948bda273f74310d5f665e779f5a5fbd5",
+      "status": "modified",
+      "local_git_blob": "2e5a5b3948bda273f74310d5f665e779f5a5fbd5",
+      "match": true
+    },
+    {
+      "filename": "dag/tripartite_correspondence_audit.json",
+      "sha": "efce3794ece28a0760af55578832dcd3c5994fdf",
+      "status": "modified",
+      "local_git_blob": "efce3794ece28a0760af55578832dcd3c5994fdf",
+      "match": true
+    },
+    {
+      "filename": "dag/tripartite_correspondence_audit.md",
+      "sha": "e0eb71518aa76fec6832d6319cd6c19e33bd0945",
+      "status": "modified",
+      "local_git_blob": "e0eb71518aa76fec6832d6319cd6c19e33bd0945",
+      "match": true
+    },
+    {
+      "filename": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+      "sha": "4dbe14550d07b279818a2700ae4033041d649134",
+      "status": "added",
+      "local_git_blob": "4dbe14550d07b279818a2700ae4033041d649134",
+      "match": true
+    },
+    {
+      "filename": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json",
+      "sha": "eb3da8e810d222e8bfd1488b4904c7d7ae00b2c9",
+      "status": "added",
+      "local_git_blob": "eb3da8e810d222e8bfd1488b4904c7d7ae00b2c9",
+      "match": true
+    }
+  ],
+  "previous_remote_verification": {
+    "head": "9e0da50db2c6a265b37de5909b055ab473ebabe1",
+    "files": 63,
+    "observed_at": "2026-11-15T15:04:23.994Z"
+  },
+  "review_repair": "Removed a terminal oracle blank line, rebound inputs, repeated native execution and 51 regressions, preserved both receipt versions, and verified the new remote head."
+}

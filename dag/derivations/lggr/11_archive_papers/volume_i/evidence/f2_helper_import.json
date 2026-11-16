@@ -1,0 +1,975 @@
+{
+  "schema": "omega_codex.lggr_i_f2_helper_import/1",
+  "source_claim": "LGGR-PI-F2",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "observed_at": "2026-11-14T23:53:30.447Z",
+  "status": "REMOTE_HELPER_PR_VERIFIED_FULL_F2_IMPORT_INCOMPLETE",
+  "pr": {
+    "url": "https://github.com/dbccpage/omega_codex/pull/172",
+    "number": 172,
+    "head": "fd1c8a16e25f5642789ad7ce98c1a61c59585964",
+    "base": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+    "state": "open",
+    "merged": false,
+    "draft": false,
+    "mergeable": true,
+    "mergeable_state": "clean"
+  },
+  "verified_remote_main": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+  "artifact_paths_relative_to": "https://github.com/dbccpage/omega_codex/tree/fd1c8a16e25f5642789ad7ce98c1a61c59585964",
+  "scope": "Scalar IEEE binary64 port of the original activation_density_foc helper, default tolerance, strict comparison and original fixture. Existing LocalCalculus and ActivationScore proofs are reused unchanged. This numerical predicate does not establish differentiability or exact stationarity.",
+  "canonical_nodes": [
+    "DER-9125",
+    "DER-9126"
+  ],
+  "remote_blob_verification": {
+    "tree_truncated": false,
+    "changed_files": 40,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "pr_sha": "244b646300a4e89d198f68ccd48b461462524378",
+        "tree_sha": "244b646300a4e89d198f68ccd48b461462524378",
+        "local_sha": "244b646300a4e89d198f68ccd48b461462524378",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas.md",
+        "pr_sha": "34d658905ec4c68608567c4c0fa6d9267da7646f",
+        "tree_sha": "34d658905ec4c68608567c4c0fa6d9267da7646f",
+        "local_sha": "34d658905ec4c68608567c4c0fa6d9267da7646f",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_change_log.md",
+        "pr_sha": "a0ab1a26c7bd5b561228d66deeca303df4e0722f",
+        "tree_sha": "a0ab1a26c7bd5b561228d66deeca303df4e0722f",
+        "local_sha": "a0ab1a26c7bd5b561228d66deeca303df4e0722f",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "pr_sha": "e046be865cf891ccc0032bd0ca65fe205375fcae",
+        "tree_sha": "e046be865cf891ccc0032bd0ca65fe205375fcae",
+        "local_sha": "e046be865cf891ccc0032bd0ca65fe205375fcae",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+        "pr_sha": "1d09a7cdccf71f06f2e289ca94db71b618124504",
+        "tree_sha": "1d09a7cdccf71f06f2e289ca94db71b618124504",
+        "local_sha": "1d09a7cdccf71f06f2e289ca94db71b618124504",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+        "pr_sha": "85efada8523689f55007964c7eb3de360899778a",
+        "tree_sha": "85efada8523689f55007964c7eb3de360899778a",
+        "local_sha": "85efada8523689f55007964c7eb3de360899778a",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/src/lib.rs",
+        "pr_sha": "7a40aa966e1d7ffad78431c4ce85e2d5910a0ef6",
+        "tree_sha": "7a40aa966e1d7ffad78431c4ce85e2d5910a0ef6",
+        "local_sha": "7a40aa966e1d7ffad78431c4ce85e2d5910a0ef6",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_activation_foc.rs",
+        "pr_sha": "c502eaba5bb1d9d681bff5f5e7e3d7f8ed2a0907",
+        "tree_sha": "c502eaba5bb1d9d681bff5f5e7e3d7f8ed2a0907",
+        "local_sha": "c502eaba5bb1d9d681bff5f5e7e3d7f8ed2a0907",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+        "pr_sha": "bc68e9e7c08d65a1b72792404e30a3210681768e",
+        "tree_sha": "bc68e9e7c08d65a1b72792404e30a3210681768e",
+        "local_sha": "bc68e9e7c08d65a1b72792404e30a3210681768e",
+        "matches": true
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "pr_sha": "45a084baeca4e6baf04807269d416908320b7f37",
+        "tree_sha": "45a084baeca4e6baf04807269d416908320b7f37",
+        "local_sha": "45a084baeca4e6baf04807269d416908320b7f37",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/HelperOracle.lean",
+        "pr_sha": "5f41548ceff6ae4ba82983089445d9c49da1211d",
+        "tree_sha": "5f41548ceff6ae4ba82983089445d9c49da1211d",
+        "local_sha": "5f41548ceff6ae4ba82983089445d9c49da1211d",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/activation_receipt_execution.txt",
+        "pr_sha": "4edecf73590f59680fa5a11320cdb6aa08d2e1e1",
+        "tree_sha": "4edecf73590f59680fa5a11320cdb6aa08d2e1e1",
+        "local_sha": "4edecf73590f59680fa5a11320cdb6aa08d2e1e1",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/atlas_execution.txt",
+        "pr_sha": "d309f91464dea117e10a5a634d1ab53caeb604bd",
+        "tree_sha": "d309f91464dea117e10a5a634d1ab53caeb604bd",
+        "local_sha": "d309f91464dea117e10a5a634d1ab53caeb604bd",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/audit_execution.txt",
+        "pr_sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "tree_sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "local_sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/author_review.md",
+        "pr_sha": "76b0269c59f1928c4bc7c22a95a5050c05daec67",
+        "tree_sha": "76b0269c59f1928c4bc7c22a95a5050c05daec67",
+        "local_sha": "76b0269c59f1928c4bc7c22a95a5050c05daec67",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/calculus_receipt_execution.txt",
+        "pr_sha": "1ac3d7dfd661a1205b4b0b4cda455a156b59d667",
+        "tree_sha": "1ac3d7dfd661a1205b4b0b4cda455a156b59d667",
+        "local_sha": "1ac3d7dfd661a1205b4b0b4cda455a156b59d667",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/case_specification.json",
+        "pr_sha": "fa1a3b45587acb7468bcc1629b3ba216e343cafe",
+        "tree_sha": "fa1a3b45587acb7468bcc1629b3ba216e343cafe",
+        "local_sha": "fa1a3b45587acb7468bcc1629b3ba216e343cafe",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/catalog_execution.txt",
+        "pr_sha": "b22e1c5eb903493c95c39f42328d5e99a9ed3fe4",
+        "tree_sha": "b22e1c5eb903493c95c39f42328d5e99a9ed3fe4",
+        "local_sha": "b22e1c5eb903493c95c39f42328d5e99a9ed3fe4",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/catalog_wording_failure_execution.txt",
+        "pr_sha": "be5f2fa416f74116c9b988a719ce6b3de0c5f7cc",
+        "tree_sha": "be5f2fa416f74116c9b988a719ce6b3de0c5f7cc",
+        "local_sha": "be5f2fa416f74116c9b988a719ce6b3de0c5f7cc",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/comparison.tsv",
+        "pr_sha": "9e9f40f3b982ac3fe95158604df84ba50affe46d",
+        "tree_sha": "9e9f40f3b982ac3fe95158604df84ba50affe46d",
+        "local_sha": "9e9f40f3b982ac3fe95158604df84ba50affe46d",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/dag_execution.txt",
+        "pr_sha": "3469bf54d765410fa2579e715e290d23dd8f2d72",
+        "tree_sha": "3469bf54d765410fa2579e715e290d23dd8f2d72",
+        "local_sha": "3469bf54d765410fa2579e715e290d23dd8f2d72",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/existing_f2_execution.txt",
+        "pr_sha": "2eef1ec4fed3cbd6a5a9ed93f0b9a9055caf727d",
+        "tree_sha": "2eef1ec4fed3cbd6a5a9ed93f0b9a9055caf727d",
+        "local_sha": "2eef1ec4fed3cbd6a5a9ed93f0b9a9055caf727d",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/fisher_compile_execution.txt",
+        "pr_sha": "3609a00d3a6163a38939bdc4f963def85a90fb13",
+        "tree_sha": "3609a00d3a6163a38939bdc4f963def85a90fb13",
+        "local_sha": "3609a00d3a6163a38939bdc4f963def85a90fb13",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/graph_regressions_execution.txt",
+        "pr_sha": "9d8ac4cd01e19179824e91f2c6577e6b8bc43e91",
+        "tree_sha": "9d8ac4cd01e19179824e91f2c6577e6b8bc43e91",
+        "local_sha": "9d8ac4cd01e19179824e91f2c6577e6b8bc43e91",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/initial_compile_failure_execution.txt",
+        "pr_sha": "e92fba33c634fd0a405d412c46ef0a3859419f67",
+        "tree_sha": "e92fba33c634fd0a405d412c46ef0a3859419f67",
+        "local_sha": "e92fba33c634fd0a405d412c46ef0a3859419f67",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/initial_oracle_execution.txt",
+        "pr_sha": "a573a973b01d928cf31ec9c1d9605e15b07c2b1a",
+        "tree_sha": "a573a973b01d928cf31ec9c1d9605e15b07c2b1a",
+        "local_sha": "a573a973b01d928cf31ec9c1d9605e15b07c2b1a",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/initial_validation.json",
+        "pr_sha": "226f9255d38e383a214f94ac505534bc1a62ccfe",
+        "tree_sha": "226f9255d38e383a214f94ac505534bc1a62ccfe",
+        "local_sha": "226f9255d38e383a214f94ac505534bc1a62ccfe",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/rust_workspace_execution.txt",
+        "pr_sha": "b5ab33390156cf5122da439f1c8b1210cd8a2519",
+        "tree_sha": "b5ab33390156cf5122da439f1c8b1210cd8a2519",
+        "local_sha": "b5ab33390156cf5122da439f1c8b1210cd8a2519",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/scoped_execution.txt",
+        "pr_sha": "bbe4b661e4db126bc1b6ab81a67b6b6a19c6fce1",
+        "tree_sha": "bbe4b661e4db126bc1b6ab81a67b6b6a19c6fce1",
+        "local_sha": "bbe4b661e4db126bc1b6ab81a67b6b6a19c6fce1",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+        "pr_sha": "d5725b4b851308fc77d8f51dac09d44ca34253cf",
+        "tree_sha": "d5725b4b851308fc77d8f51dac09d44ca34253cf",
+        "local_sha": "d5725b4b851308fc77d8f51dac09d44ca34253cf",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/spine_execution.txt",
+        "pr_sha": "2c286aa413ae598d40bedc9a5bf4ce6ee0c6c6a1",
+        "tree_sha": "2c286aa413ae598d40bedc9a5bf4ce6ee0c6c6a1",
+        "local_sha": "2c286aa413ae598d40bedc9a5bf4ce6ee0c6c6a1",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/tool_versions_execution.txt",
+        "pr_sha": "48b967f49cba4af93cc628e75289a50e000daa7a",
+        "tree_sha": "48b967f49cba4af93cc628e75289a50e000daa7a",
+        "local_sha": "48b967f49cba4af93cc628e75289a50e000daa7a",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/validation.json",
+        "pr_sha": "b85141d39cdb2ea0986f680f10be659d626c64bb",
+        "tree_sha": "b85141d39cdb2ea0986f680f10be659d626c64bb",
+        "local_sha": "b85141d39cdb2ea0986f680f10be659d626c64bb",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/f2_activation_helper.md",
+        "pr_sha": "f57ba167507d93bbdbd4b6c0db7517ef0db404ac",
+        "tree_sha": "f57ba167507d93bbdbd4b6c0db7517ef0db404ac",
+        "local_sha": "f57ba167507d93bbdbd4b6c0db7517ef0db404ac",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/f2_local_calculus.md",
+        "pr_sha": "9ed87768abf9dee8141d26136e025d0437273c52",
+        "tree_sha": "9ed87768abf9dee8141d26136e025d0437273c52",
+        "local_sha": "9ed87768abf9dee8141d26136e025d0437273c52",
+        "matches": true
+      },
+      {
+        "path": "dag/test_gap_catalog.json",
+        "pr_sha": "b45eb339bdc5a1a327bfb96e2388cbf69c75fe51",
+        "tree_sha": "b45eb339bdc5a1a327bfb96e2388cbf69c75fe51",
+        "local_sha": "b45eb339bdc5a1a327bfb96e2388cbf69c75fe51",
+        "matches": true
+      },
+      {
+        "path": "dag/test_gap_catalog.md",
+        "pr_sha": "6c924a3e667f3508fefb9b0cfbff39072c35f0fe",
+        "tree_sha": "6c924a3e667f3508fefb9b0cfbff39072c35f0fe",
+        "local_sha": "6c924a3e667f3508fefb9b0cfbff39072c35f0fe",
+        "matches": true
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.json",
+        "pr_sha": "1fb46b5a2f7425889e2582d6aa737f899f77ccd9",
+        "tree_sha": "1fb46b5a2f7425889e2582d6aa737f899f77ccd9",
+        "local_sha": "1fb46b5a2f7425889e2582d6aa737f899f77ccd9",
+        "matches": true
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.md",
+        "pr_sha": "c49c296daa555b204bdc7672f1c7e927694348a3",
+        "tree_sha": "c49c296daa555b204bdc7672f1c7e927694348a3",
+        "local_sha": "c49c296daa555b204bdc7672f1c7e927694348a3",
+        "matches": true
+      },
+      {
+        "path": "dag/wdp_adversarial_critiques.json",
+        "pr_sha": "ac814aa901af4bfcd71d9ad8112c742fcd65208a",
+        "tree_sha": "ac814aa901af4bfcd71d9ad8112c742fcd65208a",
+        "local_sha": "ac814aa901af4bfcd71d9ad8112c742fcd65208a",
+        "matches": true
+      }
+    ]
+  },
+  "remote_raw_verification": [
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+      "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
+      "bytes": 1291
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_foc.rs",
+      "sha256": "4d696298eb8503c337315952e6aa1cc349f166e754f834dc3db5dbf94b422f00",
+      "bytes": 9301
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/HelperOracle.lean",
+      "sha256": "587eecd0ce34d98e744b7bcce7518572fceba85fd0fbdf248d4f1214840e42d3",
+      "bytes": 4108
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/case_specification.json",
+      "sha256": "a160291ccb3e8c5ba1f0003b73978e486f369dde63324da3783dc92a9bc6f8fd",
+      "bytes": 3793
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+      "sha256": "2bd7acde6ecaf6e7a5d6617a44758269c8ef437b3e948f83f4de0c1fe6f5f6f7",
+      "bytes": 5642
+    },
+    {
+      "path": "dag/derivations/09_information/der_9126/helper_port/validation.json",
+      "sha256": "9cad7340510a7334cedae53d1dfd92e279f22851cf6ebefaacc29cbe81ffde57",
+      "bytes": 19084
+    }
+  ],
+  "published_source_comparison": [
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "source_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+      "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "source_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+      "omega_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+      "matches": true
+    },
+    {
+      "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "source_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "omega_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "matches": true
+    }
+  ],
+  "source_custody": {
+    "path": "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+    "sha256": "2bd7acde6ecaf6e7a5d6617a44758269c8ef437b3e948f83f4de0c1fe6f5f6f7",
+    "inputs": [
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+        "committed_match": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+        "committed_match": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+        "committed_match": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+        "committed_match": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+        "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
+        "committed_match": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_activation_foc.rs",
+        "sha256": "4d696298eb8503c337315952e6aa1cc349f166e754f834dc3db5dbf94b422f00",
+        "committed_match": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/src/lib.rs",
+        "sha256": "9f25c77a42d700239482d2dadc31a2436549cb9c834aadf51edf6d9ad779ed11",
+        "committed_match": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/Cargo.toml",
+        "sha256": "a9f7e2988f6e7777682272b69f9bd0b1a6348e9557fc97e5d8b09ff9b46d5cd3",
+        "committed_match": true
+      },
+      {
+        "path": "code/rust/Cargo.lock",
+        "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+        "committed_match": true
+      },
+      {
+        "path": "lean-toolchain",
+        "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+        "committed_match": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/case_specification.json",
+        "sha256": "a160291ccb3e8c5ba1f0003b73978e486f369dde63324da3783dc92a9bc6f8fd",
+        "committed_match": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/HelperOracle.lean",
+        "sha256": "587eecd0ce34d98e744b7bcce7518572fceba85fd0fbdf248d4f1214840e42d3",
+        "committed_match": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/helper_port/comparison.tsv",
+        "sha256": "9d668fdf42fda0e06f1ee09d332602e89923189f5898eb850d896cff22de0904",
+        "committed_match": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/ActivationScore.lean",
+        "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+        "committed_match": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+        "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+        "committed_match": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+        "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+        "committed_match": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+        "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+        "committed_match": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+        "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+        "committed_match": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "sha256": "ba449aec3f6913a5465c942a9310b74a5bf80b5ff96140fdc9f157ed8318a81c",
+        "committed_match": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9126/evidence/lean.json",
+        "sha256": "6b579b99bd4a52c06e9af7128076784897da1865347acdbb743d42af172a5d6f",
+        "committed_match": true
+      }
+    ]
+  },
+  "local_validation": {
+    "path": "dag/derivations/09_information/der_9126/helper_port/validation.json",
+    "sha256": "9cad7340510a7334cedae53d1dfd92e279f22851cf6ebefaacc29cbe81ffde57",
+    "snapshot": {
+      "schema": "omega_codex.f2_helper_validation/1",
+      "status": "LOCAL_VERIFIED",
+      "omega_base_commit": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
+      "source_binding_commit": "850ae0da226080d7037f86bbc6099a736b43a7aa",
+      "execution_context": "The working-tree inputs were executed, then committed. All 20 custody-bound inputs were verified byte-exact against the source binding commit; the final evidence commit does not change them.",
+      "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+      "published_source_comparison": [
+        {
+          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+          "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+          "matches": true
+        },
+        {
+          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "source_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+          "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+          "matches": true
+        },
+        {
+          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "source_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+          "omega_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+          "matches": true
+        },
+        {
+          "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "source_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+          "omega_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+          "matches": true
+        }
+      ],
+      "source_inputs": [
+        {
+          "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+          "committed_match": true
+        },
+        {
+          "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+          "committed_match": true
+        },
+        {
+          "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+          "committed_match": true
+        },
+        {
+          "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+          "committed_match": true
+        },
+        {
+          "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+          "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
+          "committed_match": true
+        },
+        {
+          "path": "code/rust/checks/checks_g09/tests/test_activation_foc.rs",
+          "sha256": "4d696298eb8503c337315952e6aa1cc349f166e754f834dc3db5dbf94b422f00",
+          "committed_match": true
+        },
+        {
+          "path": "code/rust/checks/checks_g09/src/lib.rs",
+          "sha256": "9f25c77a42d700239482d2dadc31a2436549cb9c834aadf51edf6d9ad779ed11",
+          "committed_match": true
+        },
+        {
+          "path": "code/rust/checks/checks_g09/Cargo.toml",
+          "sha256": "a9f7e2988f6e7777682272b69f9bd0b1a6348e9557fc97e5d8b09ff9b46d5cd3",
+          "committed_match": true
+        },
+        {
+          "path": "code/rust/Cargo.lock",
+          "sha256": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
+          "committed_match": true
+        },
+        {
+          "path": "lean-toolchain",
+          "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+          "committed_match": true
+        },
+        {
+          "path": "dag/derivations/09_information/der_9126/helper_port/case_specification.json",
+          "sha256": "a160291ccb3e8c5ba1f0003b73978e486f369dde63324da3783dc92a9bc6f8fd",
+          "committed_match": true
+        },
+        {
+          "path": "dag/derivations/09_information/der_9126/helper_port/HelperOracle.lean",
+          "sha256": "587eecd0ce34d98e744b7bcce7518572fceba85fd0fbdf248d4f1214840e42d3",
+          "committed_match": true
+        },
+        {
+          "path": "dag/derivations/09_information/der_9126/helper_port/comparison.tsv",
+          "sha256": "9d668fdf42fda0e06f1ee09d332602e89923189f5898eb850d896cff22de0904",
+          "committed_match": true
+        },
+        {
+          "path": "lean4/WitnessedDifference/ActivationScore.lean",
+          "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+          "committed_match": true
+        },
+        {
+          "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+          "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+          "committed_match": true
+        },
+        {
+          "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+          "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+          "committed_match": true
+        },
+        {
+          "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+          "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+          "committed_match": true
+        },
+        {
+          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+          "committed_match": true
+        },
+        {
+          "path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+          "sha256": "ba449aec3f6913a5465c942a9310b74a5bf80b5ff96140fdc9f157ed8318a81c",
+          "committed_match": true
+        },
+        {
+          "path": "dag/derivations/09_information/der_9126/evidence/lean.json",
+          "sha256": "6b579b99bd4a52c06e9af7128076784897da1865347acdbb743d42af172a5d6f",
+          "committed_match": true
+        }
+      ],
+      "source_custody": "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+      "source_custody_sha256": "2bd7acde6ecaf6e7a5d6617a44758269c8ef437b3e948f83f4de0c1fe6f5f6f7",
+      "helper_test": {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_activation_foc -- --test-threads=1",
+        "exit_code": 0,
+        "passed": 5,
+        "ignored": 0,
+        "unconditional_lean_software_model": true,
+        "comparison_rows": 729,
+        "exact_rational_source_values": 3,
+        "rejected_corrupted_tables": 15,
+        "behavioral_alternatives_with_counterexamples": 8,
+        "fixture": "dag/derivations/09_information/der_9126/helper_port/comparison.tsv",
+        "fixture_sha256": "9d668fdf42fda0e06f1ee09d332602e89923189f5898eb850d896cff22de0904",
+        "fixture_is_published_paper_table": false,
+        "log": {
+          "path": "dag/derivations/09_information/der_9126/helper_port/scoped_execution.txt",
+          "sha256": "5c9cc5117a2d409bcf0ede1d0fb8a25b6bc876bbb939e124bfd4faf814b1fbf2",
+          "bytes": 722
+        }
+      },
+      "existing_f2": {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_f2_calculus -- --test-threads=1",
+        "environment": {
+          "OMEGA_TEST_LEAN_MUTATIONS": "1"
+        },
+        "exit_code": 0,
+        "passed": 5,
+        "ignored": 0,
+        "rejected_statement_definition_mutants": 10,
+        "rational_comparison_rows": 48,
+        "rejected_corrupted_tables": 16,
+        "source_inputs": [
+          {
+            "path": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
+            "sha256": "4755da22240f6469af422a8ee4afa61dfbe0f22ce82505ecaebe357175a3ea77",
+            "matches": true
+          },
+          {
+            "path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+            "sha256": "ba449aec3f6913a5465c942a9310b74a5bf80b5ff96140fdc9f157ed8318a81c",
+            "matches": true
+          },
+          {
+            "path": "dag/derivations/09_information/der_9126/evidence/lean.json",
+            "sha256": "6b579b99bd4a52c06e9af7128076784897da1865347acdbb743d42af172a5d6f",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/ActivationScore.lean",
+            "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+            "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+            "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+            "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+            "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+            "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+            "matches": true
+          },
+          {
+            "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+            "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+            "matches": true
+          }
+        ],
+        "log": {
+          "path": "dag/derivations/09_information/der_9126/helper_port/existing_f2_execution.txt",
+          "sha256": "752ccbcd34f915a77542fc588ff840fbbec1387b84b84a4882bea3ee724b5771",
+          "bytes": 608
+        }
+      },
+      "receipts": {
+        "freshly_verified_modules": [
+          {
+            "module": "WitnessedDifference.LocalCalculus",
+            "theorems": 44,
+            "exit_code": 0,
+            "log": {
+              "path": "dag/derivations/09_information/der_9126/helper_port/calculus_receipt_execution.txt",
+              "sha256": "7c9d26d9278b81e85ab79a2f506584640004e4771a5c6b2a7e6c984b57dee587",
+              "bytes": 3421
+            }
+          },
+          {
+            "module": "WitnessedDifference.ActivationScore",
+            "theorems": 15,
+            "exit_code": 0,
+            "log": {
+              "path": "dag/derivations/09_information/der_9126/helper_port/activation_receipt_execution.txt",
+              "sha256": "4473a04f610a3f99f33753595dade4135521f87c642136bd9715b5058bb6c93c",
+              "bytes": 2878
+            }
+          }
+        ],
+        "registered_theorems_added": 0,
+        "existing_proof_sources_and_receipts_unchanged": true
+      },
+      "required_gates": [
+        {
+          "name": "rust_workspace",
+          "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/rust_workspace_execution.txt",
+            "sha256": "305016a3a9a4aa058853a924f65793fda77a02f6ec7f795f4e9d6d9414a3febf",
+            "bytes": 1637
+          },
+          "exit_code": 0
+        },
+        {
+          "name": "fisher_compile",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/fisher_compile_execution.txt",
+            "sha256": "df59d5f01098f56e299eb3c015d4e29a00344a3e687e0bb697213df1eebb75d0",
+            "bytes": 863
+          },
+          "exit_code": 0
+        }
+      ],
+      "untriggered_gates": {
+        "gates": [
+          "lean_build",
+          "autop_s1",
+          "autop_s2",
+          "autop_s3",
+          "atpu_s4",
+          "atpu_s4_firmware"
+        ],
+        "reason": "No registered Lean source, Lake configuration, toolchain, workspace manifest, product source or watched product evidence path changed relative to ca22edd1. The new oracle is compiled by its scoped test. The existing mathematical kernel is unchanged."
+      },
+      "graph_regressions": {
+        "exit_code": 0,
+        "passed": 246,
+        "targets": 10,
+        "results": [
+          "test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s",
+          "test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.40s",
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.10s",
+          "test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 30.77s",
+          "test result: ok. 126 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s",
+          "test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.59s",
+          "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.88s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s",
+          "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s",
+          "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s"
+        ],
+        "log": {
+          "path": "dag/derivations/09_information/der_9126/helper_port/graph_regressions_execution.txt",
+          "sha256": "e2d66956e0c24180e76d780c480ce585bf46116cb7def2f8adada0fc20a8d3ae",
+          "bytes": 16775
+        }
+      },
+      "repository_checks": {
+        "dag": {
+          "exit_code": 0,
+          "nodes": 580,
+          "edges": 1856,
+          "admission_edges": 714,
+          "modules": 372,
+          "theorems": 10048,
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/dag_execution.txt",
+            "sha256": "1b4b65b89a9448fe040e0c894e25740fd8cc46dd150b3d75c7f09fd2f7b387e1",
+            "bytes": 403
+          }
+        },
+        "atlas": {
+          "exit_code": 0,
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/atlas_execution.txt",
+            "sha256": "7091c7fd249e78fd6cc06433e889d7ad558019378d6de0114153e1494956b732",
+            "bytes": 76
+          }
+        },
+        "spine": {
+          "exit_code": 0,
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/spine_execution.txt",
+            "sha256": "349b31ef6d72890729d1ed8fdd9cb2b1a6d2aa0d37da68ea07c72e33c4081312",
+            "bytes": 32
+          }
+        },
+        "tripartite_audit": {
+          "exit_code": 0,
+          "summary": {
+            "total_nodes": 580,
+            "perfected_count": 459,
+            "conditionally_perfected_count": 6,
+            "non_perfected_count": 115,
+            "bucket_counts": {
+              "DERIVED": 489,
+              "OWED": 81,
+              "IMAGINED": 10
+            },
+            "facet_counts": {
+              "lean_verified": 487,
+              "lean_partial": 3,
+              "lean_missing": 90,
+              "checks_present": 477,
+              "checks_missing": 103,
+              "gated_nodes": 186,
+              "gated_execution_verified": 42,
+              "gated_recorded_under_python": 144,
+              "rust_mechanized": 244,
+              "prose_documented": 580,
+              "prose_missing": 0,
+              "nodes_with_ungated_checks": 476
+            },
+            "lean_formalized_total_theorems": 10048,
+            "lean_formalized_total_modules": 372,
+            "unique_rust_checks": 298,
+            "nodes_with_rust_checks_count": 477,
+            "rust_verified": true,
+            "rust_files_present": 770,
+            "rust_mechanized_nodes_count": 244
+          },
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/audit_execution.txt",
+            "sha256": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+            "bytes": 313
+          }
+        },
+        "test_gap_catalog": {
+          "exit_code": 0,
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/catalog_execution.txt",
+            "sha256": "ba6e4c238a39984cc60689051796b1994dfa3e04f09067e8f131adada974e605",
+            "bytes": 581
+          }
+        },
+        "whitespace": {
+          "exit_code": 0
+        }
+      },
+      "repaired_attempts": [
+        {
+          "name": "Initial Rust fixture compilation",
+          "exit_code": 101,
+          "repair": "Explicit f64 type on the original computed defect-derivative value resolves an ambiguous floating-point literal type.",
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/initial_compile_failure_execution.txt",
+            "sha256": "10ffb78d1c6d4a0946980fba1cb001f6fed0b900ac882c4eb66b569323267cdd",
+            "bytes": 655
+          }
+        },
+        {
+          "name": "Catalog claim-hygiene wording",
+          "exit_code": 1,
+          "repair": "Replaced a forbidden word inside a negative scope statement with the precise statement that coverage is limited to the declared corpus. No assertion or mathematical claim was weakened.",
+          "log": {
+            "path": "dag/derivations/09_information/der_9126/helper_port/catalog_wording_failure_execution.txt",
+            "sha256": "2f3aeadf4ebe6693ae838f5bc73b01a46a5fe0274154d2b4ef40d3c85077a567",
+            "bytes": 211
+          }
+        }
+      ],
+      "initial_oracle_recording": {
+        "exit_code": 0,
+        "passed": 1,
+        "filtered_out": 4,
+        "prior_fixture_did_not_exist": true,
+        "log": {
+          "path": "dag/derivations/09_information/der_9126/helper_port/initial_oracle_execution.txt",
+          "sha256": "cb24032e143d7500e0577c5a1ac55e4b47db31989cca2144621e824afa945075",
+          "bytes": 473
+        }
+      },
+      "review": {
+        "kind": "same_author",
+        "independent_review": false,
+        "path": "dag/derivations/09_information/der_9126/helper_port/author_review.md"
+      },
+      "full_rust_workspace_tests_run": false,
+      "full_lake_build_run": false,
+      "python_executed": false,
+      "published_archive_changed": false,
+      "deleted_paths": [],
+      "complete_f2_import": false,
+      "lggr_deletion_eligible": false,
+      "remaining": [
+        "Literal real-valued host specialization and derivative compatibility."
+      ],
+      "helper_gap_closed_for": "Original two-case fixture and scalar binary64 helper contract on the declared execution corpus; not all Python objects or a mathematical optimum certificate.",
+      "tool_versions": {
+        "rustc": "1.99.0",
+        "raw": [
+          "warn: could not canonicalize path C:\\Users\\a343o",
+          "rustc 1.99.0 (b940084d7 2026-09-28)",
+          "cargo 1.99.0 (5f94df478 2026-08-27)",
+          "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+        ],
+        "log": {
+          "path": "dag/derivations/09_information/der_9126/helper_port/tool_versions_execution.txt",
+          "sha256": "2222b0c0827af4df5edfb00cfc2f5e540133a88180b864771de8b9671896a3c8",
+          "bytes": 227
+        }
+      }
+    }
+  },
+  "helper_gap_closed_on_verified_pr_branch": true,
+  "helper_gap_closed_on_main": false,
+  "source_claim_derived": false,
+  "complete_remote_import": false,
+  "lggr_deletion_eligible": false,
+  "deletion_performed": false,
+  "review": {
+    "kind": "same_author",
+    "independent_review": false,
+    "hosted_workflow_runs": 0
+  },
+  "related_real_host_audit": {
+    "pr": "https://github.com/dbccpage/omega_codex/pull/171",
+    "head": "d787b55dd37557d5537956dbb223f9d5e0c90521",
+    "readme": "dag/derivations/09_information/f2_real_host_audit/README.md",
+    "scope": "Separate unmerged audit identifies no compatible constructed real host in its bounded search; its conditional adapter does not construct one. Read as context, not independently replayed by this helper import."
+  },
+  "remaining": [
+    "Merge/reconcile the helper PR under a future user instruction before calling the helper imported to main.",
+    "Literal real-valued host, compatible derivative and maximum interface remain unresolved.",
+    "Complete publication migration is not established; all LGGR deletion remains disabled."
+  ],
+  "lggr_preservation": {
+    "pending": false,
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test archive_review --test volume_i_review",
+    "exit_code": 0,
+    "passed": 7,
+    "log": {
+      "path": "dag/derivations/11_archive_papers/volume_i/evidence/f2_helper_preservation_execution.txt",
+      "sha256": "928c7d6d7c146d2ab85e22e3b82779151f9671ec0e4255bc7ad8f100c20e358b",
+      "bytes": 1028
+    },
+    "published_archive_changed": false,
+    "deleted_paths": [],
+    "historical_replay_and_baseline_fields_unchanged": true
+  }
+}

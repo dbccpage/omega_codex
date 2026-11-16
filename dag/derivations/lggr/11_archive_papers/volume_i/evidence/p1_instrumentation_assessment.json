@@ -1,0 +1,567 @@
+{
+  "schema": "lggr.omega_p1_instrumentation_assessment/1",
+  "source_claim": "LGGR-PI-P1",
+  "source_claim_status": "Empirical program",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "verified_at": "2026-11-15T02:27:01.476Z",
+  "status": "REMOTE_ASSESSMENT_VERIFIED_EMPIRICAL_OPEN",
+  "pr": {
+    "url": "https://github.com/dbccpage/omega_codex/pull/179",
+    "number": 179,
+    "head": "e46b5b3b372a6ece4ced05965ebcce66faf7a102",
+    "base": "2dcf7e52789aeec1763e6f56385305e2596f7e04",
+    "base_branch": "codex/lggr-f5-expert-tradeoff",
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean"
+  },
+  "parent_pr": {
+    "number": 178,
+    "head": "2dcf7e52789aeec1763e6f56385305e2596f7e04",
+    "merged": false
+  },
+  "verified_remote_main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "artifact_paths_relative_to": "https://github.com/dbccpage/omega_codex/tree/e46b5b3b372a6ece4ced05965ebcce66faf7a102",
+  "remote_commit_tree": {
+    "commit": "e46b5b3b372a6ece4ced05965ebcce66faf7a102",
+    "tree": "2d21158ef71ef405376d7f48446754ede4bea5d5",
+    "equals_tested_local_tree": true
+  },
+  "remote_blob_verification": [
+    {
+      "path": ".gitattributes",
+      "git_blob_sha1": "ff82230d0ad3b5205c2a360b8435e634a668081b",
+      "sha256": "b440ae37be1f81590296f6b85c74d893b98ddf601713dcacdd5f9e029893d320",
+      "bytes": 8002
+    },
+    {
+      "path": "atlas/atlas.md",
+      "git_blob_sha1": "a7a2ec8acae55819e1a04749b2419657078cec08",
+      "sha256": "e2541d93e542ad1acdaea5948678134890a2a412eb6d836cec3c718b032c1af0",
+      "bytes": 457334
+    },
+    {
+      "path": "atlas/atlas_change_log.md",
+      "git_blob_sha1": "9d1f00fd67b8a8085146d2fd1517ecf4b8ae0898",
+      "sha256": "30c4253cf61c154e1d7a6ff5d3f194c08fe8cd405c45bd6322afce5e17043f92",
+      "bytes": 96380
+    },
+    {
+      "path": "atlas/atlas_claim_ledger.md",
+      "git_blob_sha1": "5a07e2e40b7d6220acd3d59be200a1060a1f2588",
+      "sha256": "5d7ce0caa489c6ad8989070ec73684160e19852424a0ecabd8805c8a6b3e08b5",
+      "bytes": 1874374
+    },
+    {
+      "path": "dag/derivation_dag.json",
+      "git_blob_sha1": "622a1fdc7658ab2181914f3a424558e05d0f0411",
+      "sha256": "0b1fd13f638998d0810343fa407f5496da8143afacb743b54ec7fc5795e8e082",
+      "bytes": 2646828
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.json",
+      "git_blob_sha1": "2198e955c66f035c5c0cf637d921dec12c7f34d9",
+      "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2",
+      "bytes": 16864
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.md",
+      "git_blob_sha1": "8e60377fb4129d320af97ee60f126a533e1769b2",
+      "sha256": "48502a82c2277bd6fbf6d7a05774a8b6ae1585645f3b77157def1dc1a1806b0e",
+      "bytes": 3657
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/atlas_initial_anchor.txt",
+      "git_blob_sha1": "2e456a81df0b4967c74673a0060a1f05cd807f3c",
+      "sha256": "2e071678c4a67568ac02977851da9f34fca925622430cecbbef6ac4743568d0e",
+      "bytes": 359
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/execution_atlas.txt",
+      "git_blob_sha1": "94c1233a731d898db0fcd55bea4f3db571fde922",
+      "sha256": "0388e6027d198ea2f80b9bb6b697c71011dd8eed0629960a04bd1be5d600be70",
+      "bytes": 235
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/execution_dag.txt",
+      "git_blob_sha1": "d4dd5c3b3cdf56353a399a45995b601a9c3097c9",
+      "sha256": "b5e03296c1ce6bc2096e0d5eb17b92aa77e78c24d69a872a9755788c856068c2",
+      "bytes": 950
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/execution_regressions.txt",
+      "git_blob_sha1": "48ca1ec5c0334d7de63c8dc5beca5318aa9c8667",
+      "sha256": "e37128430d2ef07125e5ce769756d794e2fb3b5f7b753133b0c7da056fa04536",
+      "bytes": 1942
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/validation.json",
+      "git_blob_sha1": "5bf65edb0b362d47bfe2b55c761fa1ae3a0b2448",
+      "sha256": "bdb70e3fe86d107c4103be080a1e1e7be2b363541c3ddd86202124a6e0345639",
+      "bytes": 4589
+    }
+  ],
+  "remote_raw_text_verification": [
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.md",
+      "sha256": "48502a82c2277bd6fbf6d7a05774a8b6ae1585645f3b77157def1dc1a1806b0e",
+      "bytes": 3657
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.json",
+      "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2",
+      "bytes": 16864
+    },
+    {
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/validation.json",
+      "sha256": "bdb70e3fe86d107c4103be080a1e1e7be2b363541c3ddd86202124a6e0345639",
+      "bytes": 4589
+    }
+  ],
+  "assessment": {
+    "schema": "omega_codex.lggr_p1_source_assessment/1",
+    "date": "2026-11-14",
+    "claim_id": "LGGR-PI-P1",
+    "source_id": "P1",
+    "classification": "EMPIRICAL_OPEN",
+    "source_claim_status": "Empirical program",
+    "claim": "Multi-step agent benchmarks can be instrumented with a declared local/global evaluator split.",
+    "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+    "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+    "omega_remote_main_commit": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+    "omega_parent_pr_commit": "2dcf7e52789aeec1763e6f56385305e2596f7e04",
+    "source_record": {
+      "kind": "CLAIM_LEDGER_ROW",
+      "source_id": "P1",
+      "path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "start_line": 83,
+      "end_line": 83,
+      "sha256": "da7b31622cf90f174731db72400caa0c233996b2464c504a1ee1654902e08272",
+      "text": "| P1 | Empirical program | Multi-step agent benchmarks can be instrumented with a declared local/global evaluator split. | Section 9. The cited benchmarks do not supply that split automatically. The P prefix avoids collision with structural hypotheses G1–G4. |",
+      "fields": {
+        "ID": "P1",
+        "Status": "Empirical program",
+        "Statement": "Multi-step agent benchmarks can be instrumented with a declared local/global evaluator split.",
+        "Evidence and limit": "Section 9. The cited benchmarks do not supply that split automatically. The P prefix avoids collision with structural hypotheses G1–G4."
+      },
+      "url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md#L83-L83"
+    },
+    "preserved_sources": [
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
+      }
+    ],
+    "source_protocol_text_lf": "## 9. Falsification protocol\n\nThe main empirical hypothesis is prospective:\n\n> Features available before terminal execution may predict held-out global\n> failure better when they include historical defect structure than when they\n> include local pass rates alone.\n\nA valid test must:\n\n1. declare the local and global evaluators before data collection;\n2. show that local evaluators are neither constant nor tautological;\n3. identify a genuine intermediate cut;\n4. freeze all predictor features before the terminal evaluator runs;\n5. separate training tasks from held-out tasks;\n6. report NGD, PGD, ZDR, EGD, and ordinary global-failure rates;\n7. compare against a local-pass-only baseline; and\n8. retain failed and refused traces rather than conditioning them away.\n\nSame-trace NGD cannot serve as an advance predictor on a locally green trace,\nbecause there \\(\\mathrm{NGD}=1-E_g\\). That equality is accounting after the\noutcome, not prediction before it.\n\nSWE-bench, tau-bench, OSWorld, WebArena, and AgentBench are possible sources\nof multi-step tasks [1–5]. They do not natively instantiate the evaluator\nsplit used here; an experiment must define and justify it.",
+    "source_protocol_sha256_lf": "291aa40ce684f64ffd12ff458f7f65a3522078ccee681f5366e6cac28ee95671",
+    "existing_assessment": {
+      "claim": "LGGR-PI-F1",
+      "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/assessment.json",
+      "sha256": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1",
+      "scope": "Reuse the existing eight protocol requirements and evidence ceiling, not an experiment or proof of benchmark adequacy."
+    },
+    "current_remote_search": {
+      "main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+      "remote_tree": "4047a306a37bb083b529cae65a0b037d9ed6de2c",
+      "local_tree_equals_remote": true,
+      "dag_node_count": 580,
+      "tracked_file_count": 11279,
+      "statement_pattern": "pre.terminal|held.out|historical defect|local.global evaluator split|instrument.*benchmark",
+      "matching_dag_node_ids": [],
+      "named_data_path_pattern": "(csv|tsv|jsonl|parquet) under paths matching lggr|epk|predict|benchmark",
+      "matching_named_data_paths": [],
+      "limit": "Declared DAG-statement and named-data-path search plus inspection of F1/source protocol; not an exhaustive semantic review of all repository artifacts."
+    },
+    "related_results": [
+      {
+        "id": "DER-162",
+        "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
+        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "receipt": "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json",
+        "theorems": [
+          "delta_trichotomy",
+          "exactly_one_defect_class",
+          "lggr_triple_delta",
+          "delta_eq_global_minus_local",
+          "delta_eq_pgd_minus_ngd",
+          "kinds_partition_triple",
+          "nz_eq_ngd_add_pgd",
+          "ngd_le_loc_triple",
+          "fail_eq_ngd_add_lrgr_triple",
+          "delta_eq_zero_iff_zdr",
+          "global_minus_local_eq_sumDelta",
+          "sumDelta_eq_pgd_minus_ngd",
+          "sumDelta_zero_iff_balance",
+          "defect_kinds_partition_length",
+          "egd_eq_ngd_add_pgd",
+          "egd_eq_length_sub_zdr",
+          "egd_zero_iff_all_zdr",
+          "egd_add_sumDelta",
+          "egd_sub_sumDelta",
+          "cancellation_countermodel",
+          "ngd_le_local_passes",
+          "failures_eq_ngd_add_lrgr",
+          "cnt_pos_iff",
+          "ngd_lt_failures_iff_lrgr",
+          "dashboard_local_count_countermodel",
+          "dashboard_rates_countermodel",
+          "delta_determined_by_diag_class",
+          "kind_eq_iff_delta_eq",
+          "packet_with_local_iff_diag_class",
+          "packet_with_global_iff_diag_class",
+          "delta_not_determine_local",
+          "delta_not_determine_global",
+          "delta_plus_local_determines_global",
+          "delta_plus_global_determines_local",
+          "three_distinct_diag_classes",
+          "pigeon_three",
+          "no_bool_key_exact",
+          "pigeon_four",
+          "four_distinct_diag_classes",
+          "no_three_valued_key_exact",
+          "key4_exact",
+          "three_legal_defects_leave_range",
+          "three_ngd_sum_leaves_range",
+          "zero_defect_not_all_pass",
+          "delta_zero_iff_aligned",
+          "aligned_forces_zero_defects",
+          "copied_validator_collapses_with_passing_peer",
+          "copied_validator_failing_peer",
+          "locally_green_class_transport",
+          "delta_green_red",
+          "green_mixed_forces_negative_defect",
+          "green_mixed_strict_pass_gap",
+          "sample_green_mixed_forces_ngd",
+          "mixed_needs_class",
+          "mixed_needs_mixing",
+          "demo_green_mixed"
+        ],
+        "correspondence": "REUSABLE_FINITE_ACCOUNTING_NOT_BENCHMARK_INSTRUMENTATION",
+        "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "does_not_discharge": "Theorem begins with supplied verdicts and traces; it does not implement or justify the selected benchmark evaluator split or provide held-out observations."
+      },
+      {
+        "id": "DER-364",
+        "title": "LGGR I B2: exact five-trace fixture with reused source proofs and rational rates",
+        "source": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "receipt": "dag/derivations/09_information/der_364/evidence/lean_adapter.json",
+        "theorems": [
+          "fixture_length",
+          "local_count_source",
+          "global_count_source",
+          "delta_sum_source",
+          "ngd_count_source",
+          "B2_phone_identity",
+          "B2b_phone_local_passes",
+          "B2c_phone_global_passes",
+          "B2d_phone_delta_sum",
+          "B2e_phone_ngd_count",
+          "B2_local_pass_rate",
+          "B2_global_pass_rate",
+          "B2_mean_defect",
+          "B2_negative_defect_rate",
+          "B2_exact_rates"
+        ],
+        "correspondence": "REUSABLE_FINITE_ACCOUNTING_NOT_BENCHMARK_INSTRUMENTATION",
+        "source_sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+        "does_not_discharge": "Theorem begins with supplied verdicts and traces; it does not implement or justify the selected benchmark evaluator split or provide held-out observations."
+      },
+      {
+        "id": "DER-9105",
+        "title": "LGGR I E1: exact sample rates and kernel-error normalization",
+        "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "receipt": "dag/derivations/09_information/der_9105/evidence/lean.json",
+        "theorems": [
+          "qAbs_zero_iff",
+          "q_cast_sub",
+          "source_ngd",
+          "source_pgd",
+          "source_zdr",
+          "source_class_count",
+          "E1_ngd_pgd_zdr_partition",
+          "empty_sample_refused",
+          "nonempty_sample_accepted",
+          "E1_rate_definitions",
+          "conditional_ngd_none_iff",
+          "conditional_ngd_formula",
+          "absolute_defect_rate_from_omega",
+          "sub_div",
+          "normalized_count_balance",
+          "pass_rate_gap_formula",
+          "rke_zero_iff",
+          "nrke_zero_denominator",
+          "nrke_formula",
+          "nrke_defined_iff",
+          "default_epsilon_positive",
+          "mismatched_modes_refused",
+          "checked_kernel_formula",
+          "rate_gap_is_not_kernel_error",
+          "zero_kernels_default_normalization",
+          "zero_direct_positive_composed",
+          "zero_epsilon_zero_direct_refused"
+        ],
+        "correspondence": "REUSABLE_FINITE_ACCOUNTING_NOT_BENCHMARK_INSTRUMENTATION",
+        "source_sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+        "does_not_discharge": "Theorem begins with supplied verdicts and traces; it does not implement or justify the selected benchmark evaluator split or provide held-out observations."
+      },
+      {
+        "id": "DER-9106",
+        "title": "LGGR I E2: pass-count gap equals the signed defect sum",
+        "source": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "receipt": "dag/derivations/09_information/der_9106/evidence/lean.json",
+        "theorems": [
+          "source_local",
+          "source_global",
+          "source_delta",
+          "source_local_count",
+          "source_global_count",
+          "source_delta_sum",
+          "E2_count_gap_eq_delta_sum",
+          "empty_sample_counts",
+          "negative_count_gap_retained"
+        ],
+        "correspondence": "REUSABLE_FINITE_ACCOUNTING_NOT_BENCHMARK_INSTRUMENTATION",
+        "source_sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+        "does_not_discharge": "Theorem begins with supplied verdicts and traces; it does not implement or justify the selected benchmark evaluator split or provide held-out observations."
+      },
+      {
+        "id": "DER-9122",
+        "title": "LGGR I E18: global-failure partition and exact source count transport",
+        "source": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "receipt": "dag/derivations/09_information/der_9122/evidence/lean.json",
+        "theorems": [
+          "sample_count_eq_global_pass_add_global_failure",
+          "global_failure_indicator_eq_ngd_add_lrgr",
+          "global_failure_count_eq_ngd_add_lrgr",
+          "E18_global_failure_decomposition",
+          "source_lrgr",
+          "source_failure",
+          "source_lrgr_count",
+          "source_failure_count",
+          "source_partition_from_omega",
+          "failure_iff_ngd_or_lrgr",
+          "failure_classes_disjoint",
+          "source_strict_gap",
+          "source_guarded_strict_gap",
+          "empty_counts"
+        ],
+        "correspondence": "REUSABLE_FINITE_ACCOUNTING_NOT_BENCHMARK_INSTRUMENTATION",
+        "source_sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+        "does_not_discharge": "Theorem begins with supplied verdicts and traces; it does not implement or justify the selected benchmark evaluator split or provide held-out observations."
+      }
+    ],
+    "protocol_requirements": [
+      {
+        "id": "P1-PROTOCOL-1",
+        "source_requirement": "declare the local and global evaluators before data collection;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Frozen evaluator definitions, versions and pre-collection registration.",
+        "missing_rust_check": "Reject mismatched evaluator IDs/versions and records collected before protocol registration."
+      },
+      {
+        "id": "P1-PROTOCOL-2",
+        "source_requirement": "show that local evaluators are neither constant nor tautological;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Evidence on the declared benchmark domain that each local evaluator is nonconstant and non-tautological.",
+        "missing_rust_check": "Exercise declared local evaluators on positive and negative controls; retain nonconstant/non-tautological justification as domain evidence."
+      },
+      {
+        "id": "P1-PROTOCOL-3",
+        "source_requirement": "identify a genuine intermediate cut;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "A task-level intermediate cut and a justified mapping from execution stages to local/global evaluation.",
+        "missing_rust_check": "Validate task/stage IDs, lawful path concatenation and a genuine intermediate cut in retained traces."
+      },
+      {
+        "id": "P1-PROTOCOL-4",
+        "source_requirement": "freeze all predictor features before the terminal evaluator runs;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Immutable feature values, their provenance and availability times preceding the terminal evaluator.",
+        "missing_rust_check": "Reject feature availability timestamps at/after terminal evaluation and same-trace terminal-target leakage; bind historical feature lineage."
+      },
+      {
+        "id": "P1-PROTOCOL-5",
+        "source_requirement": "separate training tasks from held-out tasks;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Frozen task/lineage-disjoint training and held-out membership, with leakage audit.",
+        "missing_rust_check": "Reject overlap and task-family/lineage leakage between frozen training and held-out partitions."
+      },
+      {
+        "id": "P1-PROTOCOL-6",
+        "source_requirement": "report NGD, PGD, ZDR, EGD, and ordinary global-failure rates;",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "Complete trace-level outcomes and denominators for NGD, PGD, ZDR, EGD and ordinary global failure.",
+        "missing_rust_check": "Reuse exact E1/E2/E18 counters; independently recompute every denominator, NGD/PGD/ZDR/EGD/global failure and reconcile missing outcomes."
+      },
+      {
+        "id": "P1-PROTOCOL-7",
+        "source_requirement": "compare against a local-pass-only baseline; and",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "A fixed local-pass-only baseline and matched evaluation of the historical-defect feature model.",
+        "missing_rust_check": "Require paired predictions on the same held-out tasks, fixed local-pass baseline, declared scoring and uncertainty procedure."
+      },
+      {
+        "id": "P1-PROTOCOL-8",
+        "source_requirement": "retain failed and refused traces rather than conditioning them away.",
+        "status": "NO_EXPERIMENT_EVIDENCE_SUPPLIED",
+        "missing_artifact": "A trace inventory retaining failed and refused attempts, with a declared outcome/missingness policy.",
+        "missing_rust_check": "Account for every planned attempt and retain failures/refusals/retries with explicit missingness rules."
+      }
+    ],
+    "lean_reuse": "No named P1 Lean theorem exists. Existing E1/E2/E18 and DER-162/B2 arithmetic can be reused after the benchmark-specific trace/evaluator adapter is supplied.",
+    "missing_derivations": [],
+    "missing_operational_evidence": [
+      "Benchmark-specific local/global evaluator definitions and a justified intermediate cut.",
+      "A reproducible adapter, frozen protocol and complete raw trace inventory.",
+      "Prospective held-out baseline/candidate results with feature timing and retained adverse outcomes."
+    ],
+    "new_rust_implementation": false,
+    "new_lean_theorem": false,
+    "experiment_performed": false,
+    "source_claim_derived": false,
+    "complete_remote_import": false,
+    "lggr_deletion_eligible": false,
+    "authority_effect": "None"
+  },
+  "validation": {
+    "schema": "omega_codex.lggr_p1_assessment_validation/1",
+    "status": "DOCUMENTATION_AND_CURRENT_REMOTE_MATCH_VERIFIED_EMPIRICAL_OPEN",
+    "reviewed_at": "2026-11-15T02:25:34.157Z",
+    "review_kind": "same_author",
+    "independent_review": false,
+    "source_inputs": [
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+        "source_matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+        "source_matches": true
+      }
+    ],
+    "source_protocol_sha256_lf": "291aa40ce684f64ffd12ff458f7f65a3522078ccee681f5366e6cac28ee95671",
+    "source_protocol_matches": true,
+    "related_proofs": [
+      {
+        "id": "DER-162",
+        "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "equals_remote_main": true
+      },
+      {
+        "id": "DER-364",
+        "source": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+        "equals_remote_main": true
+      },
+      {
+        "id": "DER-9105",
+        "source": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+        "equals_remote_main": true
+      },
+      {
+        "id": "DER-9106",
+        "source": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+        "equals_remote_main": true
+      },
+      {
+        "id": "DER-9122",
+        "source": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+        "equals_remote_main": true
+      }
+    ],
+    "remote_main_commit": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+    "remote_tree": "4047a306a37bb083b529cae65a0b037d9ed6de2c",
+    "local_tree_matches_remote": true,
+    "protocol_requirements": 8,
+    "checkpoint_artifacts": [
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.md",
+        "sha256": "48502a82c2277bd6fbf6d7a05774a8b6ae1585645f3b77157def1dc1a1806b0e"
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.json",
+        "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2"
+      }
+    ],
+    "checks": [
+      {
+        "command": "cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag",
+        "exit_code": 0
+      },
+      {
+        "command": "cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check",
+        "exit_code": 0
+      },
+      {
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_derivation_dag -- --test-threads=1",
+        "exit_code": 0,
+        "passed": 22,
+        "failed": 0,
+        "ignored": 0
+      }
+    ],
+    "logs": {
+      "dag": {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/execution_dag.txt",
+        "sha256": "b5e03296c1ce6bc2096e0d5eb17b92aa77e78c24d69a872a9755788c856068c2"
+      },
+      "atlas": {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/execution_atlas.txt",
+        "sha256": "0388e6027d198ea2f80b9bb6b697c71011dd8eed0629960a04bd1be5d600be70"
+      },
+      "regressions": {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/execution_regressions.txt",
+        "sha256": "e37128430d2ef07125e5ce769756d794e2fb3b5f7b753133b0c7da056fa04536"
+      }
+    },
+    "failed_attempts": [
+      {
+        "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/atlas_initial_anchor.txt",
+        "reason": "An explicit ledger anchor was interpreted as an extra DAG node; used the normal Markdown heading anchor for this non-node assessment and reran successfully."
+      }
+    ],
+    "new_lean_theorems": 0,
+    "new_rust_implementation": false,
+    "new_experiment": false,
+    "source_claim_derived": false,
+    "complete_remote_import": false,
+    "lggr_deletion_eligible": false,
+    "required_build_gates_triggered": [],
+    "required_gate_basis": "Only Atlas prose, DAG review checkpoint, assessment/evidence and log attributes changed; no Lean/Rust/workspace-manifest path changed.",
+    "full_workspace_test_suite_run": false
+  },
+  "reviews": [],
+  "inline_comments": [],
+  "source_claim_derived": false,
+  "assessment_import_verified": true,
+  "complete_remote_import": false,
+  "deletion_eligible": false,
+  "remaining": [
+    "Benchmark-specific local/global evaluator definitions and a justified intermediate cut.",
+    "A reproducible adapter, frozen protocol and complete raw trace inventory.",
+    "Prospective held-out baseline/candidate results with feature timing and retained adverse outcomes."
+  ],
+  "lggr_preservation": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test archive_review --test volume_i_review",
+    "passed": 7,
+    "failed": 0,
+    "ignored": 0,
+    "log": "dag/derivations/11_archive_papers/volume_i/evidence/p1_preservation_execution.txt",
+    "sha256": "4fe933e8b399e9995056786c0a732727152df1e3275206a45f6ad968b5d8ab07",
+    "all_archived_bytes_and_paths_preserved": true,
+    "deletion_gate_closed": true
+  }
+}

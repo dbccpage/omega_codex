@@ -1,0 +1,432 @@
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness : PaperAE004.deltaEval
+    true true false =
+  -1
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range : ∀ (e1 e2 eg : Bool),
+  PaperAE004.deltaEval e1 e2 eg = -1 ∨ PaperAE004.deltaEval e1 e2 eg = 0 ∨ PaperAE004.deltaEval e1 e2 eg = 1
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity : PaperAE004.phoneGlobalSum -
+    PaperAE004.phoneLocalSum =
+  PaperAE004.phoneDeltaSum
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes : PaperAE004.phoneLocalSum =
+  3
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes : PaperAE004.phoneGlobalSum =
+  1
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum : PaperAE004.phoneDeltaSum = -2
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count : PaperAE004.phoneNegativeDefectCount =
+  2
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3 : ∀
+  {Boundary Left Right : Type} (rows : List (PaperAE004.BoundaryRow Boundary Left Right)) (wLeft : Left → Int)
+  (wRight : Right → Int) (globalEval globalWeight : PaperAE004.SegmentPair Boundary Left Right → Int),
+  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),
+      p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →
+        PaperAE004.globalContribution globalEval globalWeight p = PaperAE004.pairProductContribution wLeft wRight p) →
+    PaperAE004.flatKernel (List.map PaperAE004.BoundaryRow.pairs rows)
+        (PaperAE004.globalContribution globalEval globalWeight) =
+      PaperAE004.matrixKernel rows wLeft wRight
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3' depends on axioms: [propext]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3 : ∀
+  {Boundary Left Right : Type} (rows : List (List (PaperAE004.SegmentPair Boundary Left Right))) (evalLeft : Left → Int)
+  (evalRight : Right → Int) (weightLeft : Left → Int) (weightRight : Right → Int)
+  (globalEval globalWeight : PaperAE004.SegmentPair Boundary Left Right → Int),
+  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),
+      p ∈ PaperAE004.flatten rows → globalEval p = evalRight p.right * evalLeft p.left) →
+    (∀ (p : PaperAE004.SegmentPair Boundary Left Right),
+        p ∈ PaperAE004.flatten rows → globalWeight p = weightRight p.right * weightLeft p.left) →
+      PaperAE004.flatKernel rows (PaperAE004.globalContribution globalEval globalWeight) =
+        PaperAE004.boundaryKernel rows (PaperAE004.factoredContribution evalLeft evalRight weightLeft weightRight)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3' depends on axioms: [propext]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism : {State Boundary : Type} →
+  {toState : Boundary → State} →
+    {a c : State} →
+      {Path : State → State → Type} →
+        PaperAE004.G1_BoundarySliceDecomposition State Boundary toState a c Path →
+          Path a c ≃ (b : Boundary) × Path (toState b) c × Path a (toState b)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3 : ∀
+  {State Boundary : Type} {toState : Boundary → State} {a c : State} {Path : State → State → Type}
+  (concat : {b : Boundary} → Path (toState b) c → Path a (toState b) → Path a c) (boundaries : List Boundary)
+  (rights : (b : Boundary) → List (Path (toState b) c)) (lefts : (b : Boundary) → List (Path a (toState b)))
+  (w : Path a c → Int) (wLeft : {b : Boundary} → Path a (toState b) → Int)
+  (wRight : {b : Boundary} → Path (toState b) c → Int),
+  (∀ (b : Boundary) (r : Path (toState b) c) (l : Path a (toState b)), w (concat r l) = wRight r * wLeft l) →
+    (List.map w (PaperAE004.rawFullPaths (fun {b} => concat) boundaries rights lefts)).sum =
+      (List.map (fun b => (List.map wRight (rights b)).sum * (List.map wLeft (lefts b)).sum) boundaries).sum
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3' depends on axioms: [propext,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy : ∀ (e1 e2 eg : Bool),
+  PaperAE004.deltaEval e1 e2 eg = -1 ∨ PaperAE004.deltaEval e1 e2 eg = 0 ∨ PaperAE004.deltaEval e1 e2 eg = 1
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity : ∀ {α : Type}
+  (rows : List (List α)) (localEval delta weight : α → Int),
+  PaperAE004.weightedKernel rows (fun p => localEval p + delta p) weight =
+    PaperAE004.weightedKernel rows localEval weight + PaperAE004.evaluatorResidual rows delta weight
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity' depends on axioms: [propext]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity : ∀ {α : Type}
+  (rows : List (List α)) (localEval deltaEval localWeight deltaWeight : α → Int),
+  PaperAE004.flatKernel rows (PaperAE004.correctedCompositeContribution localEval deltaEval localWeight deltaWeight) =
+    PaperAE004.flatKernel rows (PaperAE004.fullyCorrectedExpansion localEval deltaEval localWeight deltaWeight)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity' depends on axioms: [propext]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero : PaperAE004.cancellationDeltaNeg +
+      PaperAE004.cancellationDeltaPos =
+    0 ∧
+  PaperAE004.cancellationDeltaNeg ≠ 0 ∧ PaperAE004.cancellationDeltaPos ≠ 0
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition : ∀
+  (samples : List PaperAE004.EvalTriple),
+  PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.classCount PaperAE004.isPGDTriple samples +
+      PaperAE004.classCount PaperAE004.isZDRTriple samples =
+    samples.length
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum : ∀
+  (samples : List PaperAE004.EvalTriple),
+  ↑(PaperAE004.globalPassCount samples) - ↑(PaperAE004.localPassCount samples) = PaperAE004.deltaSum samples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global : PaperAE004.localPassCount
+      PaperAE004.singletonAllGreen =
+    PaperAE004.localPassCount PaperAE004.singletonLocalGreenGlobalRed ∧
+  PaperAE004.singletonAllGreen.length = PaperAE004.singletonLocalGreenGlobalRed.length ∧
+    PaperAE004.globalPassCount PaperAE004.singletonAllGreen ≠
+        PaperAE004.globalPassCount PaperAE004.singletonLocalGreenGlobalRed ∧
+      PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.singletonAllGreen ≠
+          PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.singletonLocalGreenGlobalRed ∧
+        PaperAE004.deltaSum PaperAE004.singletonAllGreen ≠ PaperAE004.deltaSum PaperAE004.singletonLocalGreenGlobalRed
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta : PaperAE004.localDashboardPrimitiveDifference.ZeroRel
+    PaperAE004.allGreenTriple PaperAE004.lggrTriple ∧
+  ¬PaperAE004.localDashboardPrimitiveDifference.InvariantCongruent PaperAE004.isGlobalGreenTriple ∧
+    ¬PaperAE004.localDashboardPrimitiveDifference.InvariantCongruent PaperAE004.tripleEvaluatorDefect
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms : ∀
+  (e1 e2 eg : Bool),
+  (PaperAE004.isNGD e1 e2 eg = true ↔ PaperAE004.localProduct e1 e2 = 1 ∧ PaperAE004.b2i eg = 0) ∧
+    (PaperAE004.isPGD e1 e2 eg = true ↔ PaperAE004.localProduct e1 e2 = 0 ∧ PaperAE004.b2i eg = 1) ∧
+      (PaperAE004.isZDR e1 e2 eg = true ↔ PaperAE004.b2i eg = PaperAE004.localProduct e1 e2)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr : ∀
+  (samples : List PaperAE004.EvalTriple), PaperAE004.egdCount samples = 0 ↔ PaperAE004.allZDR samples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition : ∀
+  (samples : List PaperAE004.EvalTriple),
+  PaperAE004.egdCount samples =
+      PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.classCount PaperAE004.isPGDTriple samples ∧
+    PaperAE004.egdCount samples + PaperAE004.classCount PaperAE004.isZDRTriple samples = samples.length
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance : ∀
+  (samples : List PaperAE004.EvalTriple),
+  PaperAE004.deltaSum samples =
+    ↑(PaperAE004.classCount PaperAE004.isPGDTriple samples) - ↑(PaperAE004.classCount PaperAE004.isNGDTriple samples)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd : PaperAE004.rateMatchedCleanSamples.length =
+    PaperAE004.rateMatchedCancellingSamples.length ∧
+  PaperAE004.localPassCount PaperAE004.rateMatchedCleanSamples =
+      PaperAE004.localPassCount PaperAE004.rateMatchedCancellingSamples ∧
+    PaperAE004.globalPassCount PaperAE004.rateMatchedCleanSamples =
+        PaperAE004.globalPassCount PaperAE004.rateMatchedCancellingSamples ∧
+      PaperAE004.deltaSum PaperAE004.rateMatchedCleanSamples =
+          PaperAE004.deltaSum PaperAE004.rateMatchedCancellingSamples ∧
+        PaperAE004.egdCount PaperAE004.rateMatchedCleanSamples ≠
+            PaperAE004.egdCount PaperAE004.rateMatchedCancellingSamples ∧
+          PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.rateMatchedCleanSamples ≠
+              PaperAE004.classCount PaperAE004.isNGDTriple PaperAE004.rateMatchedCancellingSamples ∧
+            PaperAE004.classCount PaperAE004.isPGDTriple PaperAE004.rateMatchedCleanSamples ≠
+                PaperAE004.classCount PaperAE004.isPGDTriple PaperAE004.rateMatchedCancellingSamples ∧
+              PaperAE004.classCount PaperAE004.isZDRTriple PaperAE004.rateMatchedCleanSamples ≠
+                PaperAE004.classCount PaperAE004.isZDRTriple PaperAE004.rateMatchedCancellingSamples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction : ∀
+  (samples : List PaperAE004.EvalTriple),
+  ↑(PaperAE004.classCount PaperAE004.isEGDTriple samples) + PaperAE004.deltaSum samples =
+      2 * ↑(PaperAE004.classCount PaperAE004.isPGDTriple samples) ∧
+    ↑(PaperAE004.classCount PaperAE004.isEGDTriple samples) - PaperAE004.deltaSum samples =
+      2 * ↑(PaperAE004.classCount PaperAE004.isNGDTriple samples)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count : ∀
+  (samples : List PaperAE004.EvalTriple),
+  PaperAE004.classCount PaperAE004.isNGDTriple samples ≤ PaperAE004.localPassCount samples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors : ∃ F,
+  ∀ (t : PaperAE004.EvalTriple),
+    F (PaperAE004.diagnosticDashboardPrimitiveDifference.classOf t) = PaperAE004.defectPacket t
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency : PaperAE004.defectPacket
+      PaperAE004.allGreenTriple =
+    PaperAE004.defectPacket PaperAE004.localRedGlobalRedTriple ∧
+  PaperAE004.isLocalGreenTriple PaperAE004.allGreenTriple ≠
+      PaperAE004.isLocalGreenTriple PaperAE004.localRedGlobalRedTriple ∧
+    PaperAE004.isGlobalGreenTriple PaperAE004.allGreenTriple ≠
+      PaperAE004.isGlobalGreenTriple PaperAE004.localRedGlobalRedTriple
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global : ∀
+  {x y : PaperAE004.EvalTriple},
+  PaperAE004.defectPacket x = PaperAE004.defectPacket y →
+    PaperAE004.isLocalGreenTriple x = PaperAE004.isLocalGreenTriple y →
+      PaperAE004.isGlobalGreenTriple x = PaperAE004.isGlobalGreenTriple y
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq : ∀
+  (x y : PaperAE004.EvalTriple),
+  PaperAE004.defectPacket x = PaperAE004.defectPacket y ↔ PaperAE004.defectKind x = PaperAE004.defectKind y
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact : ¬∃ key,
+    ∀ (x y : PaperAE004.EvalTriple), key x = key y ↔ PaperAE004.diagnosticDashboardPrimitiveDifference.ZeroRel x y
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation : ∀
+  {Ω P : Type} (π : Ω → P) (x y : Ω), π x = π y → (PaperAE004.carrierKernelPD π).ZeroRel x y
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness : ∀
+  {Ω P : Type} (π : Ω → P) (x y : Ω), π x = π y → (PaperAE004.carrierKernelPD π).ZeroRel x y
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition : ∀
+  (samples : List PaperAE004.EvalTriple),
+  PaperAE004.globalFailureCount samples =
+    PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.lrgrCount samples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4 : ∀
+  {Boundary Left Right : Type} (rows : List (PaperAE004.BoundaryRow Boundary Left Right)) (evalLeft : Left → Int)
+  (evalRight : Right → Int) (proposalLeft actionLeft : Left → Int) (proposalRight actionRight : Right → Int)
+  (globalEval globalProposal globalAction : PaperAE004.SegmentPair Boundary Left Right → Int),
+  (∀ (p : PaperAE004.SegmentPair Boundary Left Right),
+      p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →
+        globalEval p = evalRight p.right * evalLeft p.left) →
+    (∀ (p : PaperAE004.SegmentPair Boundary Left Right),
+        p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →
+          globalProposal p = proposalRight p.right * proposalLeft p.left) →
+      (∀ (p : PaperAE004.SegmentPair Boundary Left Right),
+          p ∈ PaperAE004.flatten (List.map PaperAE004.BoundaryRow.pairs rows) →
+            globalAction p = actionRight p.right * actionLeft p.left) →
+        PaperAE004.flatKernel (List.map PaperAE004.BoundaryRow.pairs rows)
+            (PaperAE004.proposalWeightedContribution globalEval globalProposal globalAction) =
+          PaperAE004.matrixKernel rows
+            (fun left => evalLeft left * PaperAE004.proposalActionWeight proposalLeft actionLeft left) fun right =>
+            evalRight right * PaperAE004.proposalActionWeight proposalRight actionRight right
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4' depends on axioms: [propext]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure : ∀
+  {samples : List PaperAE004.EvalTriple} {claims : PaperAE004.DetectorStructuralClaims},
+  PaperAE004.DetectorStructuralGuard samples claims →
+    PaperAE004.classCount PaperAE004.isNGDTriple samples < PaperAE004.globalFailureCount samples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr
+n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr : ∀
+  (samples : List PaperAE004.EvalTriple),
+  samples.length - PaperAE004.globalPassCount samples =
+    PaperAE004.classCount PaperAE004.isNGDTriple samples + PaperAE004.lrgrCount samples
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling : ∀ {Ω P : Type} (π : Ω → P)
+  (e : P → Bool) (T : Ω → Bool) {γ γ' : Ω}, π γ = π γ' → T γ ≠ T γ' → ∃ ω, PaperAE004.inducedEvaluator π e ω ≠ T ω
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant : ∀ {Ω₁ Ω₂ P₁ P₂ : Type}
+  (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool),
+  (PaperAE004.jointCarrierPD π₁ π₂).InvariantCongruent (PaperAE004.localProductComposed π₁ π₂ e₁ e₂)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect : ∀
+  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool) {c c' : PaperAE004.Composed Ω₁ Ω₂},
+  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →
+    PaperAE004.LocallyGreen π₁ π₂ e₁ e₂ c →
+      Eg c ≠ Eg c' →
+        ∃ d,
+          (d = c ∨ d = c') ∧
+            PaperAE004.jointCarrier π₁ π₂ d = PaperAE004.jointCarrier π₁ π₂ c ∧
+              PaperAE004.deltaComposed π₁ π₂ e₁ e₂ Eg d = -1
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap : ∀
+  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool) {c c' : PaperAE004.Composed Ω₁ Ω₂},
+  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →
+    PaperAE004.LocallyGreen π₁ π₂ e₁ e₂ c →
+      Eg c ≠ Eg c' →
+        PaperAE004.b2i (Eg c) + PaperAE004.b2i (Eg c') <
+          PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c + PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c'
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap' depends on axioms: [propext,
+ Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement : ∀ {Ω P R : Type}
+  (π : Ω → P) (chain : P → R) {γ γ' : Ω}, π γ = π γ' → chain (π γ) = chain (π γ')
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement' does not depend on any axioms
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant : ∀
+  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool),
+  (PaperAE004.jointCarrierPD π₁ π₂).InvariantCongruent Eg →
+    ∃ F,
+      ∀ (c : PaperAE004.Composed Ω₁ Ω₂),
+        F ((PaperAE004.jointCarrierPD π₁ π₂).classOf c) = (PaperAE004.localProductComposed π₁ π₂ e₁ e₂ c, Eg c)
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant' depends on axioms: [Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant
+V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed
+@n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed : ∀
+  {Ω₁ Ω₂ P₁ P₂ : Type} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (Eg : PaperAE004.Composed Ω₁ Ω₂ → Bool)
+  {c c' : PaperAE004.Composed Ω₁ Ω₂},
+  PaperAE004.jointCarrier π₁ π₂ c = PaperAE004.jointCarrier π₁ π₂ c' →
+    Eg c ≠ Eg c' → ¬∃ F, ∀ (x : PaperAE004.Composed Ω₁ Ω₂), F ((PaperAE004.jointCarrierPD π₁ π₂).classOf x) = Eg x
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed' depends on axioms: [Quot.sound]
+V1_END n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed
+V1_BEGIN PaperAE004.activation_derivative_formula
+PaperAE004.activation_derivative_formula : ∀ (capability capabilityDeriv defect defectDeriv : Int),
+  PaperAE004.activationDerivativeExpression capability capabilityDeriv defect defectDeriv =
+    capabilityDeriv * (1 - defect) - capability * defectDeriv
+'PaperAE004.activation_derivative_formula' does not depend on any axioms
+V1_END PaperAE004.activation_derivative_formula
+V1_BEGIN PaperAE004.activation_first_order_condition
+PaperAE004.activation_first_order_condition : ∀ (capability capabilityDeriv defect defectDeriv : Int),
+  PaperAE004.activationDerivativeExpression capability capabilityDeriv defect defectDeriv = 0 →
+    capabilityDeriv * (1 - defect) = capability * defectDeriv
+'PaperAE004.activation_first_order_condition' depends on axioms: [propext]
+V1_END PaperAE004.activation_first_order_condition
+V1_BEGIN PaperAE004.sign_positive_before_single_crossing
+PaperAE004.sign_positive_before_single_crossing : ∀ (derivative : Int → Int) (alphaStar alpha : Int),
+  PaperAE004.SingleCrossing derivative alphaStar → alpha < alphaStar → 0 < derivative alpha
+'PaperAE004.sign_positive_before_single_crossing' does not depend on any axioms
+V1_END PaperAE004.sign_positive_before_single_crossing
+V1_BEGIN PaperAE004.sign_negative_after_single_crossing
+PaperAE004.sign_negative_after_single_crossing : ∀ (derivative : Int → Int) (alphaStar alpha : Int),
+  PaperAE004.SingleCrossing derivative alphaStar → alphaStar < alpha → derivative alpha < 0
+'PaperAE004.sign_negative_after_single_crossing' does not depend on any axioms
+V1_END PaperAE004.sign_negative_after_single_crossing
+V1_BEGIN PaperAE004.witness_fabrication_indistinguishable
+@PaperAE004.witness_fabrication_indistinguishable : ∀ {Ω : Type u_1} {P : Type u_2} (π : Ω → P) (e : P → Bool)
+  {γw γf : Ω}, π γw = π γf → PaperAE004.inducedEvaluator π e γw = PaperAE004.inducedEvaluator π e γf
+'PaperAE004.witness_fabrication_indistinguishable' does not depend on any axioms
+V1_END PaperAE004.witness_fabrication_indistinguishable
+V1_BEGIN PaperAE004.defect_packet_plus_global_determines_local
+@PaperAE004.defect_packet_plus_global_determines_local : ∀ {x y : PaperAE004.EvalTriple},
+  PaperAE004.defectPacket x = PaperAE004.defectPacket y →
+    PaperAE004.isGlobalGreenTriple x = PaperAE004.isGlobalGreenTriple y →
+      PaperAE004.isLocalGreenTriple x = PaperAE004.isLocalGreenTriple y
+'PaperAE004.defect_packet_plus_global_determines_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+V1_END PaperAE004.defect_packet_plus_global_determines_local
+V1_BEGIN PaperAE004.structural_guard_implies_lrgr_positive
+@PaperAE004.structural_guard_implies_lrgr_positive : ∀ {samples : List PaperAE004.EvalTriple}
+  {claims : PaperAE004.DetectorStructuralClaims},
+  PaperAE004.DetectorStructuralGuard samples claims → 0 < PaperAE004.lrgrCount samples
+'PaperAE004.structural_guard_implies_lrgr_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+V1_END PaperAE004.structural_guard_implies_lrgr_positive

@@ -1,0 +1,16 @@
+{
+  "observed_at": "2026-11-15T12:44:05.026Z",
+  "pr": 216,
+  "url": "https://github.com/dbccpage/omega_codex/pull/216",
+  "status": "PR_OPEN_REMOTE_HEAD_VERIFIED_NOT_MERGED",
+  "head": "e3379500eff22ff6acd0f83106de61090166c0a9",
+  "base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+  "tree": "6b7148bddec318aa50ed58984b7e4123a259b385",
+  "changed_remote_blobs_verified": 59,
+  "bound_inputs_verified": 26,
+  "execution_hashes_verified": 17,
+  "source_custody_files": 4,
+  "mergeable": true,
+  "pr_202": "OPEN_KEEP_OPEN",
+  "lggr_deletion_allowed": false
+}
