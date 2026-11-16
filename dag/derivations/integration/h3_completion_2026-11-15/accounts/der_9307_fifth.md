@@ -9,7 +9,7 @@ Lean: `lean4/WitnessedDifference/H3DischargeFifth.lean`, namespace `WitnessedDif
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_fifth.rs`.
 Test: `code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs`.
 
-The module does not import `WitnessedDifference.H3SeedSixth`. D19 is not decided here, and the unchosen multiplicity reading is not set equal to the sixth seed.
+This discharge does not import a sixth-seed module. D19 is not decided here, and the unchosen multiplicity reading is not set equal to the sixth seed.
 
 `cost` is `size + 2 * lost`. `size` counts terms and assertion copies. `lost` is `2` when `a = b`, else `1` when `(a, b)` is absent, else `0`. Term count alone does not give `cost cleared = cost given + 2`.
 
@@ -19,7 +19,7 @@ The module does not import `WitnessedDifference.H3SeedSixth`. D19 is not decided
   status: witnessed
   theorem: cleared_minimum
   also: reach_cleared, not_in_one, cost_gap, cost_given, cost_cleared
-  note: the same two-change minimum is already live as `WitnessedDifference.H3SeedFifth.cleared_minimum`. This file restates it on its own carrier.
+  note: the registered witness is `WitnessedDifference.H3DischargeFifth.cleared_minimum`. `lean4/WitnessedDifference/H3SeedFifth.lean` is not a DAG node and not a Lake root.
 - text: the rest of Fifth has no live home
   status: still-open
   note: D1–D18 are not all carried. Rows still open are listed below. D19 is left undecided.
@@ -48,7 +48,7 @@ The module does not import `WitnessedDifference.H3SeedSixth`. D19 is not decided
   still-open: that `(a, b)` stays absent after every sequence once the names are one term.
 - D8: partial
   witnessed: cleared_minimum, size_can_fall
-  already live: `H3SeedFifth.cleared_minimum` for this one task
+  witnessed on this carrier: `cleared_minimum`. `lean4/WitnessedDifference/H3SeedFifth.lean` is not a DAG node.
   still-open: the formula for every state; rise by at most one for every change; every writing; which changes raise the cost by one; every change moves the cost by an odd amount; the FREE closed form.
 - D9: still-open
   note: no theorem that every legal state on this carrier is a result, and no comparison with the fourth seed's results.

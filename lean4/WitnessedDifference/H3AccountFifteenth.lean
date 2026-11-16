@@ -68,7 +68,23 @@ theorem record_is_not_a_kind (s : Tagged) :
       step s .addAssertion ≠ ⟨s.n, .admitted⟩ ∧
       step s .remove ≠ ⟨s.n, .admitted⟩ ∧
       step s .identify ≠ ⟨s.n, .admitted⟩ := by
-  simp [step, reaching]
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro h
+    unfold step reaching at h
+    injection h with _ hadm
+    cases hadm
+  · intro h
+    unfold step reaching at h
+    injection h with _ hadm
+    cases hadm
+  · intro h
+    unfold step reaching at h
+    injection h with _ hadm
+    cases hadm
+  · intro h
+    unfold step reaching at h
+    injection h with _ hadm
+    cases hadm
 
 /-- The record names no relation: one admission field covers the result. -/
 theorem admission_names_no_relation (q : Bool) :

@@ -4,7 +4,7 @@ Order-invariance of three additions on a finite carrier, with `addedCount` kept 
 
 Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Sources: `paper/twentieth/paper.md`, `lean4/Twentieth/Order.lean`, `code/twentieth/order.py`.
-The earlier account `WitnessedDifference.H3AccountTwentieth` already records `addedCount` values `-1` and `-2`. This node carries the order census that account left out.
+`lean4/WitnessedDifference/H3AccountTwentieth.lean` is not a DAG node and not a Lake root. This node does not use it as a witness. The registered readings are `added_cleared` (`addedCount` is `-1`) and `added_oneTerm` (`addedCount` is `-2`) in `WitnessedDifference.H3DischargeTwentieth`, together with the order census `order_invariance` and `added_count_both_orders`.
 
 Lean: `lean4/WitnessedDifference/H3DischargeTwentieth.lean`, namespace `WitnessedDifference.H3DischargeTwentieth`.
 Rust: `code/rust/checks/checks_g10/src/h3_discharge_twentieth.rs`, called as `checks_g10::h3_discharge_twentieth`.

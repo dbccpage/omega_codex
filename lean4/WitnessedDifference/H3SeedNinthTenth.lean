@@ -261,30 +261,33 @@ theorem mem_allTuples : ∀ k t xs, xs ∈ allTuples k t ↔ xs.length = k ∧ l
     | zero =>
       constructor
       · intro h
-        have hxs : xs = [] := by simpa [allTuples, List.mem_singleton] using h
+        rw [allTuples] at h
+        have hxs : xs = [] := List.eq_of_mem_singleton h
         subst hxs
         exact ⟨rfl, rfl⟩
       · intro h
         rcases h with ⟨hlen, _⟩
-        have hxs : xs = [] := by
-          cases xs with
-          | nil => rfl
-          | cons _ _ =>
-            simp [List.length_cons] at hlen
-        subst hxs
-        rw [allTuples]
-        exact List.mem_singleton.2 rfl
-    | succ t =>
+        cases xs with
+        | nil =>
+          rw [allTuples]
+          exact List.mem_singleton.2 rfl
+        | cons _ _ =>
+          rw [List.length_cons] at hlen
+          cases hlen
+    | succ _ =>
       constructor
       · intro h
-        simp [allTuples] at h
+        rw [allTuples] at h
+        exact False.elim (List.not_mem_nil h)
       · intro h
         rcases h with ⟨hlen, hsum⟩
         cases xs with
         | nil =>
-          simp [listSum] at hsum
+          rw [listSum] at hsum
+          cases hsum
         | cons _ _ =>
-          simp [List.length_cons] at hlen
+          rw [List.length_cons] at hlen
+          cases hlen
   | succ k ih =>
     intro t xs
     rw [allTuples, mem_tupleBlocks (allTuples k) t t (Nat.le_refl t)]
@@ -292,26 +295,30 @@ theorem mem_allTuples : ∀ k t xs, xs ∈ allTuples k t ↔ xs.length = k ∧ l
     · rintro ⟨hd, tl, he, hle, _, htl⟩
       have ⟨hlen, hsum⟩ := (ih (t - hd) tl).1 htl
       subst he
-      refine ⟨by simp [List.length_cons, hlen], ?_⟩
-      simp [listSum, hsum]
-      omega
+      refine ⟨?_, ?_⟩
+      · rw [List.length_cons, hlen]
+      · rw [listSum, hsum]
+        exact Nat.add_sub_of_le hle
     · intro h
       cases xs with
       | nil =>
-        simp [List.length_nil] at h
+        have hlen := h.1
+        rw [List.length_nil] at hlen
+        cases hlen
       | cons hd tl =>
         have hlen : tl.length = k := by
-          have := h.1
-          simp [List.length_cons] at this
-          omega
-        have hsum : listSum (hd :: tl) = t := h.2
-        have hhd : hd ≤ t := by
-          simp [listSum] at hsum
-          omega
-        refine ⟨hd, tl, rfl, hhd, by omega, (ih (t - hd) tl).2 ?_⟩
+          have hlen' := h.1
+          rw [List.length_cons] at hlen'
+          exact Nat.succ_inj.mp hlen'
+        have hsum : hd + listSum tl = t := by
+          have hs := h.2
+          rw [listSum] at hs
+          exact hs
+        have hhd : hd ≤ t := hsum ▸ Nat.le_add_right hd (listSum tl)
+        refine ⟨hd, tl, rfl, hhd, Nat.sub_le _ _, (ih (t - hd) tl).2 ?_⟩
         refine ⟨hlen, ?_⟩
-        simp [listSum] at hsum
-        omega
+        rw [← hsum]
+        exact (Nat.add_sub_cancel_left hd (listSum tl)).symm
 
 theorem nodup_map_cons (h : Nat) : ∀ {l : List (List Nat)}, l.Nodup →
     ((l.map (fun xs => h :: xs)).Nodup)

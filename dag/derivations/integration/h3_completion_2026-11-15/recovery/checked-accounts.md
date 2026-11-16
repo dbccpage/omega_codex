@@ -1,16 +1,16 @@
 # Checked seed accounts
 
-These four Lean modules are Lake roots and built on Lean 4.33.0 core. The Rust checks below were run with `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g10`.
+The registered carriers below are the discharge nodes and DER-503. Fragment files for these seeds are not Lake roots and not DAG nodes. The Rust checks were run with `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g10`.
 
-| Seed | Module | Theorem | Task | Comparison class | Cost | Axioms |
+| Seed | Node | Theorem | Task | Comparison class | Cost | Axioms |
 |---|---|---|---|---|---|---|
-| fifth | `WitnessedDifference.H3SeedFifth` | `cleared_minimum` | reach the one-term state with nothing asserted from `a b; arb` | fifth-seed changes (`isStep5`) | number of changes; minimum 2, equal to `cost5` gap | propext, Quot.sound |
-| sixth | `WitnessedDifference.H3SeedSixth` | `merged_loop_minimum` | reach `loopState 1` from `givenA` | four sixth-seed changes | number of changes; minimum 1 | none |
-| sixth | same | `fifth_potential_not_lower_bound` | the same reach | the same sequences | the fifth potential is not a lower bound | none |
-| tenth | `WitnessedDifference.H3SeedTenth` | `clearable_minimum` | reach the one-term state tagged clearable | five tagged changes of the C-L2 fragment | number of changes; minimum 3; nothing-left tag costs 1 | propext, Quot.sound |
-| seventeenth | `WitnessedDifference.H3SeedSeventeenth` | `seventeenth_attainment_refuted` | OWE-41's claimed attainment | loop-free well-formed targets with `a = 0` and `b ∈ {0, 1}` | number of changes in `Reach17` | propext, Quot.sound |
+| fifth | DER-9307 `H3DischargeFifth` | `cleared_minimum` | reach the one-term state with nothing asserted from `a b; arb` | fifth-seed changes (`isStep5`) | number of changes; minimum 2, equal to `cost5` gap | propext, Quot.sound |
+| sixth | DER-9308 `H3DischargeSixth` | `one_change_reaches_loopState` | reach `loopState 1` from `givenA` | four sixth-seed changes | number of changes; minimum 1 | none |
+| sixth | same | `fifth_potential_differs_on_loop` | the same reach | the same sequences | the fifth potential is not a lower bound | none |
+| tenth | DER-9312 `H3DischargeTenth` | `clearable_minimum` | reach the one-term state tagged clearable | five tagged changes of the C-L2 fragment | number of changes; minimum 3; nothing-left tag costs 1 | propext, Quot.sound |
+| seventeenth | DER-503 `Owe41Counterexample` | `owe41_as_worded_false` | OWE-41's claimed attainment | loop-free well-formed targets with `a = 0` and `b ∈ {0, 1}` | number of changes in `Reach17` | propext, Quot.sound |
 
-`seventeenth_attainment_refuted` is `Owe41Counterexample.owe41_as_worded_false` (DER-503). It does not prove OWE-41.
+`owe41_as_worded_false` on DER-503 is the seventeenth account. It does not establish OWE-41.
 
 Rust, all passing on this slice:
 
@@ -19,4 +19,4 @@ Rust, all passing on this slice:
 - `h3_seed_tenth` walks the five tagged changes.
 - `h3_seed_sixteenth` runs `carrying_census(3, 5, 2)` and checks the computed pair count `167 * 167 = 27889`.
 
-Sources are the pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`, named in each module. Seventeenth is `recovery=full`: the DAG node DER-503, the claim ledger, and the change log name the refutation. Fifth, sixth, and tenth in this note stay partial. The other seed drafts are not part of this slice.
+Sources are the pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`, named in each module. Seventeenth is `recovery=full`: the DAG node DER-503, the claim ledger, and the change log name the refutation. Fifth and sixth in this note stay partial. Tenth is `recovery=full`. The other seed drafts are not part of this slice.

@@ -56,7 +56,7 @@ Added the five-theorem shared-boundary result, 502 fragment comparisons and 27 e
 
 ## Seventeenth seed recovery records the OWE-41 refutation
 
-The seventeenth row of the H3 archive gate is `recovery=full`. The account is [DER-503](atlas_claim_ledger.md#der-503). `H3SeedSeventeenth.seventeenth_attainment_refuted` names `owe41_as_worded_false`. The false attainment statement is not a theorem. The other 24 blocking seeds stay partial. Fifth, sixth, seventh, eleventh, thirteenth, fourteenth, fifteenth, and nineteenth now name a live module and still leave a gap.
+The seventeenth row of the H3 archive gate is `recovery=full`. The account is [DER-503](atlas_claim_ledger.md#der-503). The registered theorem is `WitnessedDifference.Owe41Counterexample.owe41_as_worded_false`. The false attainment statement is not a theorem. The discharge-account entry above records the later count: fifteen blocking rows are `recovery=full`, and ten stay `partial`.
 
 ## Conditional finite lift of attained repair weights
 

@@ -29,7 +29,7 @@ The six-term census is not a Lean theorem. The live Rust walk is called, not re-
 One concrete explored state (`exploredBoth`: two terms, both directions, nothing destroyed, round 1) matches the cost formula. The pin-bound exploration, including answer failures equal to 0, stays the live Rust function.
 
 - witness: `WitnessedDifference.H3DischargeBase.explored_cost_equals_round`; `checks_g10::h3_close_base_second::base_exploration_cost_answers_and_frontier`, called by `discharge_base`
-- already live, cited, not restated: `WitnessedDifference.H3AccountBase.loop_cost_equals_rounds`
+- note: `lean4/WitnessedDifference/H3AccountBase.lean` is not a DAG node and not a Lake root. This clause does not use it as a witness. The registered loop-cost witness is `WitnessedDifference.H3DischargeBase.loop_cost_equals_rounds`.
 - status: witnessed
 - source paths: `lean4/H3V7N5QF/Cost.lean`, `code/xry/cost.py`, `code/xry/explore.py`
 
@@ -38,13 +38,13 @@ One concrete explored state (`exploredBoth`: two terms, both directions, nothing
 Cost 0 keeps the two anchors. Cost 1 keeps the loop. The Rust check builds the three orbits and filters by cost.
 
 - witness: `WitnessedDifference.H3DischargeBase.answer_table_zero`, `WitnessedDifference.H3DischargeBase.answer_table_one`; `checks_g10::h3_discharge_base::base_answer_table`
-- already live, cited, not restated: `WitnessedDifference.H3AccountBase.answer_table_zero`, `WitnessedDifference.H3AccountBase.answer_table_one`
+- note: `lean4/WitnessedDifference/H3AccountBase.lean` is not a DAG node and not a Lake root. This clause does not use it as a witness.
 - status: witnessed
 - source paths: `lean4/H3V7N5QF/Basic.lean`, `code/xry/explore.py`, `code/xry/cost.py`
 
 ### Basic.lean and Cost.lean are partial
 
-The derived claims above are witnessed on the three-orbit carrier and on one explored state. Helper lemmas of those two files are not each restated in `H3DischargeBase.lean`. Not restated here: `given_distinct`, `bra_not_refuted`, `bra_not_derived`, `two_states_on_given_terms`, `two_states_differ`, `passing_on_refutes_bra`, `image_loop_iff`, `identification_obstructed_iff`, `loop_survives_replacement`, `loop_survives_additions`, `only_removal_restores`, `Step.costA_le`, `Step.costB_le`, `fewest_changes_lower_A`, `fewest_changes_lower_B`, `givenA_to_givenB`, `givenB_to_givenA`. Several of those statements already have a home in `WitnessedDifference.H3SeedBaseSecond` and `WitnessedDifference.H3AccountBase`. This discharge does not restate them.
+The derived claims above are witnessed on the three-orbit carrier and on one explored state. Helper lemmas of those two files are not each restated in `H3DischargeBase.lean`. Not restated here: `given_distinct`, `bra_not_refuted`, `bra_not_derived`, `two_states_on_given_terms`, `two_states_differ`, `passing_on_refutes_bra`, `image_loop_iff`, `identification_obstructed_iff`, `loop_survives_replacement`, `loop_survives_additions`, `only_removal_restores`, `Step.costA_le`, `Step.costB_le`, `fewest_changes_lower_A`, `fewest_changes_lower_B`, `givenA_to_givenB`, `givenB_to_givenA`. `lean4/WitnessedDifference/H3SeedBaseSecond.lean` and `lean4/WitnessedDifference/H3AccountBase.lean` are not DAG nodes and not Lake roots. This discharge does not restate those helpers, and those files are not witnesses of this node.
 
 - witness: none for a lemma-by-lemma restatement
 - status: still-open

@@ -45033,7 +45033,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Unrestated helpers of the second seed",
-      "statement": "Historical helper declarations of the second seed are not restated one by one. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.",
+      "statement": "Historical helper declarations of the second seed are not restated one by one. The only-if direction of the carrying map is not a theorem of DER-9304. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],

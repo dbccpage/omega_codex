@@ -8277,7 +8277,7 @@ OWED: DER-500 carries the correspondence with Nat (Corr) and the composition law
 
 In lean4/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.
 
-The seventeenth seed in the H3 archive gate takes this refutation as its account. `WitnessedDifference.H3SeedSeventeenth.seventeenth_attainment_refuted` is `owe41_as_worded_false`. Task: the claimed attainment for every loop-free well-formed target with `a = 0` and `b` in `{0, 1}`. Comparison class: those targets under `Reach17`. Cost measure: the number of changes `n`. The fixture `clearedRev` has cost 4, and no run of length 1 reaches it. Sources: `paper/seventeenth/paper.md`, `lean4/Seventeenth/Answers.lean`, `lean4/Seventeenth/Rename.lean`, pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. The false attainment statement is not a theorem.
+The seventeenth seed in the H3 archive gate takes this refutation as its account. The registered theorem is `WitnessedDifference.Owe41Counterexample.owe41_as_worded_false`. Task: the claimed attainment for every loop-free well-formed target with `a = 0` and `b` in `{0, 1}`. Comparison class: those targets under `Reach17`. Cost measure: the number of changes `n`. The fixture `clearedRev` has cost 4, and no run of length 1 reaches it. Sources: `paper/seventeenth/paper.md`, `lean4/Seventeenth/Answers.lean`, `lean4/Seventeenth/Rename.lean`, pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. The false attainment statement is not a theorem.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
@@ -10587,7 +10587,7 @@ Historical helper declarations of the base seed are not restated one by one. Bas
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the second seed are not restated one by one. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.
+Historical helper declarations of the second seed are not restated one by one. The only-if direction of the carrying map is not a theorem of DER-9304. Second/Cost.lean and Second/Rename.lean stay open on DER-9304. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 

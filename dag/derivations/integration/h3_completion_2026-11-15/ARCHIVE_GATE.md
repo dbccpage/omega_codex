@@ -28,7 +28,7 @@ A seed is `full` when an Omega derivation accounts for the pin derived claims an
 | derivation | files | recovery | omega nodes | what full recovery still requires |
 |---|---:|---|---|---|
 | base | 57 | partial | DER-87, OWE-5000, DER-9303 | Basic.lean and Cost.lean stay open on DER-9303. |
-| second | 69 | partial | DER-147, OWE-5001, DER-9304 | Second/Cost.lean and Second/Rename.lean stay open on DER-9304. |
+| second | 69 | partial | DER-147, OWE-5001, DER-9304 | The only-if direction of the carrying map is not a theorem of DER-9304. Second/Cost.lean and Second/Rename.lean stay open. |
 | third | 67 | partial | DER-149, OWE-5002, DER-9305 | Answers, Contain, and Step stay open beyond the witnessed headlines. |
 | fourth | 111 | partial | DER-149, OWE-5003, DER-9306 | D17, D18 on a general counted state, and the Answers, State, and Step declarations stay open. |
 | fifth | 111 | partial | DER-9307, OWE-5004 | D3, D5, D6, D9, D10, and D14 stay open. Row D19 is not assigned to another seed. |

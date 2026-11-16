@@ -1927,7 +1927,16 @@ theorem noBra_ge (r i : Nat) (_hi : i ≤ r) (hlt : ¬ r / 2 ≤ i) : r / 2 ≤ 
 
 theorem swapped_pair (r i : Nat) (hi : i ≤ r) (hlt : ¬ r / 2 ≤ i) :
     1 + (r - 1 - i) = r - i ∧ r - (r - 1 - i) = 1 + i := by
-  omega
+  have hiLt : i < r / 2 := Nat.lt_of_not_ge hlt
+  have hle1 : i + 1 ≤ r := Nat.le_trans (Nat.add_one_le_of_lt hiLt) (Nat.div_le_self r 2)
+  have hpos : 1 ≤ r - i := (Nat.le_sub_iff_add_le hi).2 (Nat.add_comm i 1 ▸ hle1)
+  have hre : (r - i) - 1 = r - 1 - i := by
+    rw [Nat.sub_sub, Nat.sub_sub, Nat.add_comm]
+  refine ⟨?_, ?_⟩
+  · rw [← hre]
+    exact Nat.add_sub_of_le hpos
+  · rw [Nat.sub_sub, Nat.add_comm]
+    exact Nat.sub_sub_self (Nat.add_comm i 1 ▸ hle1)
 
 theorem noBraCanon_spec (r : Nat) : ∀ i, i ≤ r →
     r / 2 ≤ noBraCanon r i ∧ noBraCanon r i ≤ r ∧
