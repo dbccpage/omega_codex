@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 3050 | 100.0% |
-| Unconditionally Perfected Nodes | 498 | 16.3% |
+| Unconditionally Perfected Nodes | 500 | 16.4% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2544 | 83.4% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2542 | 83.3% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2394 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1939 | N/A |
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 152 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 173 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 155 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 170 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -52208,7 +52208,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9127` — LGGR-F2-INTERVAL-DOMAIN: LGGR F2: interval curves and extension-independent interior derivatives
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs', 'code/rust/checks/checks_g09/tests/test_f2_registration.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -52243,8 +52243,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] The targeted controls do not exhaust possible hypothesis changes.
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs`: `GATED_RECEIPT_STALE` (insufficient)
-- `code/rust/checks/checks_g09/tests/test_f2_registration.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_f2_registration.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -52342,7 +52342,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9133` — LGGR-F2-MINIMUM-POLYNOMIAL: LGGR F2: local minima and Horner derivatives
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_f2_minimum_polynomial.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54486,7 +54486,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-380` | `ENGINE-ATTESTATION-EXPIRY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-381` | `ENGINE-FPR-NONIDENTIFICATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-382` | `ENGINE-FDP-POOLING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9127` | `LGGR-F2-INTERVAL-DOMAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 24 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9127` | `LGGR-F2-INTERVAL-DOMAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 24 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-383` | `ENGINE-EFFECT-ACK-CRASH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9132` | `LGGR-F3-CONDITIONAL-SINGLE-CROSSING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `CONDITIONALLY_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-204` | `LGGR-F3-MEAN-VALUE-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
@@ -54496,7 +54496,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9129` | `LGGR-F5-EXPERT-AGGREGATION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 24 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9130` | `LGGR-I-P2-SYNTHETIC-FIGURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 1 | 0 | **1** |
 | `DER-9131` | `LGGR-I-P3-REFERENCE-ENGINE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 1 | 0 | **1** |
-| `DER-9133` | `LGGR-F2-MINIMUM-POLYNOMIAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9133` | `LGGR-F2-MINIMUM-POLYNOMIAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9134` | `ACTOR-REPORT-PRICED-INSPECTION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9135` | `ACTION-SET-BELLMAN-CERTIFICATE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9140` | `INCIDENCE-IDENTITY-COMPLETION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
