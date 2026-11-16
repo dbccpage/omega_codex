@@ -1,5 +1,24 @@
 # Publication description
 
+Edition 6.9.26 · 2026-11-15. Republication candidate; not deposited.
+
+The paper quantifies correlation loss under factorized quantum dynamics.
+A local trace-norm bound controls the onset of a two-site defect. A two-qubit
+entropy model certifies a continuous 1% quadratic approximation window.
+On an Ising ring at the graph-state time, all pair marginals agree with the
+maximally mixed product, while the stated one- and three-site observables
+give a positive minimax error against every product state.
+
+The new shortest cycle theorem in §6.6.1 determines the first possible
+Taylor order of the purity difference between bond signings at fixed
+magnitudes. Square and hexagon controls split at fourth and sixth order.
+The package includes exact local Python receipts, scoped Lean 4 source and
+axiom output, and the PRA companion draft with the historical Aer square
+count data. The native verifier is optional. The standalone Python path
+checks the new evidence and verifies the ZIP by SHA-256.
+
+## Historical release description
+
 Edition 6.9.18 · 2026-10-14. Author-review revision; not deposited.
 
 Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional L1 Diagnostics, and Exact Short-Time Defect Bounds

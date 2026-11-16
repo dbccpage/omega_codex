@@ -53,6 +53,11 @@ REQUIRED_LEDGER_CLAIM_IDS = REQUIRED_CLAIM_IDS
 
 
 PROSE_SUPPLEMENT_CLAIMS = {
+    "V6924-SCALED-CLIFFORD-LGGR": "Noisy Clifford observation order and minimax, section 7.8.3",
+    "V6925-COSINE-TAYLOR-WINDOW": "Continuous cosine-remainder entropy window, section 6.4",
+    "V6925-CUT-ENTROPY": "Cut-entropy moment expansion and four-cycle coefficient, section 6.6",
+    "V6926-SIGNED-CYCLE-ONSET": "Shortest changed cut cycle, section 6.6.1",
+    "V6926-EXACT-RING-CONTROLS": "All-time signed ring purity gap, section 6.6.1",
     "NUM1": "Residual uncertainty and correction budgets, section 5.18; scoped Lean supplement",
     "E-LIMITS": "Theorem 5.7 and Corollary 5.8, §5.10",
     "V65-METRIC": "Theorem 5.9 and Proposition 5.10, §5.11",

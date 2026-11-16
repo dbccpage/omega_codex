@@ -7,7 +7,7 @@ statement or replace the explicitly scoped reproduction records below.
 
 **Title:** Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional $\ell^1$ Diagnostics, and Exact Short-Time Defect Bounds
 **Author:** Jeremy H. Carroll
-**Status:** Author-review revision (v6.9.20); not a new external deposit
+**Status:** Republication candidate (v6.9.26); not deposited
 
 *(Rewritten 2026-08-31 for the v6.3 Zenodo republication: the previous README
 said v6.1 and described a `src/po000/` production package, a root `tests/`
@@ -23,18 +23,37 @@ place. Everything below is stated against the actual package contents.)*
 ## Release identity and verification profiles
 
 [`release_identity.json`](release_identity.json) declares manuscript/release
-**6.9.20**, Python code **6.9.6**, and release date **2026-10-23**. These are
+**6.9.26**, Python code **6.9.7**, and release date **2026-11-15**. These are
 separate version identities. The archive and PDF title use the release version;
 `pyproject.toml` declares the code version.
 
+The complete standalone profile needs Lean 4.35.0 and the prepared Mathlib
+cache described in the [Lean setup guide](docs/projection_formalization.md).
+Set `PROJECTION_MATHLIB` to the prepared checkout before running it.
+The exact signed-ring calculation and the focused Python tests run separately.
+
 ```bash
 pip install .[jets]
-python scripts/regen_sha256sums.py
-python scripts/build_release_zip.py --output dist/ --check
-python verify_deposit.py --profile standalone --archive dist/projection_obstruction_v6.9.20.zip
+python verify_deposit.py --profile standalone
+# If the original ZIP and sidecar are beside the extracted directory:
+python verify_deposit.py --profile standalone --require-archive --archive ../projection_obstruction_v6.9.26.zip
 # Optional partial custody check, explicitly without tests or replay:
-python verify_deposit.py --integrity-only --lean-source-scan --archive dist/projection_obstruction_v6.9.20.zip
+python verify_deposit.py --integrity-only --lean-source-scan --archive dist/projection_obstruction_v6.9.26.zip
 ```
+
+Verify the downloaded files before regenerating any manifest. Hash regeneration
+accepts the current working bytes and belongs to the maintainer build process,
+not to checking an unmodified download.
+
+The focused [journal companion](docs/physical_review_a/manuscript.pdf) develops
+the shortest-cycle result, the square/hexagon comparison and the shot budget.
+The monograph retains the wider projection-obstruction theory. See the [complete release review](docs/release_review.md) and [PDF build receipt](docs/pdf_build_receipt.md) for the audit scope and remaining evidence limits. Rebuild both
+PDFs with `python scripts/build_publication.py` after installing ReportLab,
+Pandoc 3.7.0.2 and Tectonic 0.17.0 with its prepared standard TeX cache.
+`TECTONIC_CACHE_DIR` selects that cache; the build uses `--only-cached`.
+Then maintainers regenerate manifests and build the deterministic ZIP:
+`python scripts/regen_sha256sums.py` followed by
+`python scripts/build_release_zip.py --output dist --check`.
 
 Standalone verification disables ambient native imports and deliberately
 **deselects 11 native integration cases**. Selected tests must pass without
@@ -268,7 +287,7 @@ without it the exact test modules are explicitly skipped. The v6.5 metric,
 phase and cumulant helpers reject floating-point inputs and malformed tensor
 block data; supply exact rational or algebraic values. Earlier certificate
 and replay tests retain their original scope and can be run by individual
-file. Rendering additionally requires Pandoc and XeLaTeX; the `--check` rebuild compares the TeX against one Pandoc writer version, so a different Pandoc reports a mismatch rather than a content defect.
+file. Rendering additionally requires Pandoc and a XeTeX-compatible engine; the v6.9.26 PDF was built with Pandoc 3.7.0.2 and Tectonic 0.17.0 as recorded in `docs/pdf_build_receipt.md`, and the `--check` rebuild compares the TeX against one Pandoc writer version, so a different Pandoc reports a mismatch rather than a content defect.
 
 Optional notebooks use `pip install .[notebooks]`. No external deposit is
 created by rebuilding the local artifacts.
@@ -290,23 +309,29 @@ created by rebuilding the local artifacts.
 ```text
 Paper claim (ledger row, typed status)
         │
-        ├─► Python (flat modules)  code/   ── pytest code/tests/
-        ├─► Replay certificate     evidence/000_mechanization_run.json
+        ├─► Python (flat modules)  code/                  ── pytest code/tests/
+        ├─► Rust numerical checks  code/rust/             ── linear_algebra crate pilots
+        ├─► Republication scripts  code/republication/    ── verify_evidence.py + QPU runner
+        ├─► Receipts & QPU plan    docs/republication_evidence/
         ├─► Jupyter front door     jupyter_notebooks/00_enter_po000.ipynb  (+ reviewer / falsify wings)
         ├─► Historical Lean cores lean4/po000_*.lean  (per-file historical scope)
+        ├─► Signed-cut sign products lean4/SignedCutCycle.lean  (Lean 4.35.0, Std)
+        ├─► Supplemental real bounds lean4/ProjectionBounds.lean  (Lean 4.35.0, pinned Mathlib)
         └─► E.1/E.6 scoped Lake build lean4/Po000JordanLie*.lean + Po000JordanTrace.lean
 ```
 
 | Surface | Path | Notes |
 | --- | --- | --- |
-| **Python source** | [`code/`](code/) | Flat modules; the only Python layout in this deposit; notebooks and tests use `sys.path`/`pythonpath` = `code` |
+| **Python source** | [`code/`](code/) | Flat modules; the main Python source in this deposit; notebooks and tests use `sys.path`/`pythonpath` = `code` |
+| **Rust checks** | [`code/rust/`](code/rust/README.md) | `entropy_taylor.rs` and `graph_state_timing.rs` using Anomalon's `linear_algebra` Hermitian eigensolver |
+| **Republication & QPU drivers** | [`code/republication/`](code/republication/) | `verify_evidence.py`, §§6.4–6.6 / 7.8.1–7.8.3 scripts, `bond_sign_swap.py`, and prepared `qpu_experiment.py` runner |
 | **Tests** | [`code/tests/`](code/tests/) | `python -m pytest code/tests` from the package root |
-| **Replay evidence** | [`evidence/`](evidence/) | Retained historical certificate; generate a fresh v4 receipt as below. Verified finite supplements require the native host/adapter and SymPy for independent replay. |
-| **Monograph** | [`projection_obstruction.md`](projection_obstruction.md) | v6.9.20 |
+| **Replay receipts & QPU protocol** | [Evidence guide](docs/republication_evidence/README.md) | Archived CSVs, Brev simulator receipts, exact local receipts, and prepared 117-circuit [QPU protocol](docs/republication_evidence/qpu_protocol.md) |
+| **Monograph** | [`projection_obstruction.md`](projection_obstruction.md) | v6.9.26 |
 | **Reader formats** | [`projection_obstruction.tex`](projection_obstruction.tex), [`projection_obstruction.pdf`](projection_obstruction.pdf) | Generated with the toolchain reported by `scripts/build_paper_artifacts.py`; tracked so the release archive rebuilds from a clean checkout |
-| **Legacy claim index** | [`projection_obstruction_claim_ledger.md`](projection_obstruction_claim_ledger.md) | Retained earlier rows (+ `.yaml`); not the new v6.9 theorem inventory |
+| **Claim ledgers** | [Markdown](projection_obstruction_claim_ledger.md) · [YAML](projection_obstruction_claim_ledger.yaml) | Claim, proof and evidence scope |
 | **Change log** | [`projection_obstruction_change_log.md`](projection_obstruction_change_log.md) | Newest first |
-| **Lean 4 sources** | [`lean4/`](lean4/) | Scoped three-module E.1/E.6 Lake target with Lean/Mathlib 4.34.0; historical standalone files retain their separate build statuses. See `lean4/README.md`. |
+| **Lean 4 sources** | [`lean4/`](lean4/) | Scoped three-module E.1/E.6 Lake target with Lean/Mathlib 4.34.0; `SignedCutCycle.lean` (Lean 4.35.0, Std) and the 20-theorem `ProjectionBounds.lean` census (Lean 4.35.0); historical standalone files retain their separate build statuses. See `lean4/README.md`. |
 | **Quick start** | [`docs/quick_start.md`](docs/quick_start.md) | Tier-1 card |
 | **Notebooks** | [`jupyter_notebooks/`](jupyter_notebooks/) | `00_enter_po000.ipynb` is the front door |
 
@@ -335,7 +360,7 @@ manifest does not make it current.
 
 **Release archive.** The obsolete v6.1-era archives were deleted because
 their contents contradicted the tree they sat in: they packaged the retired
-sympy v6.1.1 code. This tree does not commit the release archive: the builder
+sympy v6.1.1 code. This release tracks the archive for review. The builder
 writes it and its external checksum sidecar under `dist/`, which the manifest
 excludes. They are derived release objects,
 not independent evidence, and must be regenerated after any covered payload
@@ -355,7 +380,7 @@ have different scopes:
 | --- | --- | --- |
 | archive member `MANIFEST.sha256` | admitted payload files, excluding both checksum controls | shipped *inside* the archive; checked independently |
 | archive member `SHA256SUMS` | payload plus `MANIFEST.sha256`, as stored in the archive (LF-normalised) | shipped *inside* the archive; verifies an extraction |
-| `dist/projection_obstruction_v6.9.20.zip.sha256` | the archive itself | the external sidecar for the `.zip` |
+| `dist/projection_obstruction_v6.9.26.zip.sha256` | the archive itself | the external sidecar for the `.zip` |
 
 The root `SHA256SUMS` describes the working-tree bytes and does not hash the
 archive. The builder derives the archive member with hashes of the
@@ -450,7 +475,7 @@ section and the monograph for them and reports FAIL if any is missing.
 finite floating-point diagnostics, outside the manuscript's numbered theorem
 inventory. Proposition 5.13 continues to concern reference-support decomposition.
 Source-hash registration records custody; it does not certify new propositions.
-No new Theorem 5.13--5.13.4 or Physical Review A readiness is asserted.
+No new Theorem 5.13--5.13.4 is asserted; the v6.9.26 *Physical Review A* companion (`docs/physical_review_a/manuscript.md`) is an unsubmitted draft, and no journal submission or acceptance is asserted.
 
 Sampled trapezoidal integration is exposed as `compute_cumulative_duhamel_estimate`
 and can underestimate the integral. `compute_cumulative_duhamel_bound` instead
@@ -494,6 +519,39 @@ before a release claim; earlier totals apply only to their earlier revisions.
 
 - **Text and Figures:** [Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE)
 - **Code and Notebooks:** [Apache License 2.0](LICENSE)
+
+## 6.9.26 — 2026-11-15
+
+The new theorem in §6.6.1 gives the first possible Taylor order and signed
+coefficient of cut purity for two bond signings of fixed magnitudes. The
+square and hexagon have exact gaps of $1/8$ and $-1/32$ at $\theta=\pi/8$.
+The revised front matter points to this result, the two-qubit 1% Taylor
+interval, and the Local Green / Global Red ring example.
+
+- Run `python -I -B code/signed_cut_purity.py --check` to confirm the exact integer receipt (or `python -I -B code/signed_cut_purity.py > docs/republication_evidence/signed_cut_receipt.json` with LF line endings to regenerate it).
+- Run `python -m pytest -q code/tests/test_signed_cut_purity.py` to check the receipt and the six source mutations.
+- With Lean 4.35.0 installed, run `lean lean4/SignedCutCycle.lean` for the scoped sign-product bookkeeping lemma and its axiom reports. The graph argument and analytic coefficient of §6.6.1 are written proofs.
+- The journal draft includes the original square Aer counts. [PRA draft](docs/physical_review_a/manuscript.md)
+
+## 6.9.25 — 2026-11-15
+
+A scalar cosine remainder sharpens the continuous 1% cancellation window in §6.4. Section 6.6 gives the all-order moment expression for the entropy of an Ising cut, the quartic four-cycle coefficient, and a certified entropy separation on two matched 12-spin graphs.
+
+## 6.9.24 — 2026-11-15
+
+Section 7.8.3 extends the noisy Clifford experiment to 1,000, 10,000 and one million sites using an exact reduction of the observed circuits. It establishes equality through three-site marginals, a four-site distinguishing observable, and an exact noisy minimax formula for the four-matching schedule. The evidence bundle preserves raw counts, confidence bounds and a separate shot-budget study.
+
+## 6.9.23 — 2026-11-15
+
+Section 7.8.2 adds an eight-qubit Aer noise sweep with raw counts and simultaneous confidence bounds, exact Clifford controls through 10,000 qubits, and ideal size-uniform inequalities for a connected degree-four family.
+
+## 6.9.22 — 2026-11-15
+
+Section 6.5 compares the original and cubic matrix bounds on four- and eight-qubit transverse-field Ising paths and rings. Exact rational witnesses certify the time intervals, and the Brev receipt records 3,848 numerical checks against ideal state-vector evolution.
+
+## 6.9.21 — 2026-11-15
+
+Section 6.4 adds the linear-entropy window at quartic cancellation and a fifth-order trace-norm lower bound for the same two-qubit model. Section 7.8.1 gives exact edge defects and a product-observer lower bound under a graph-state timing offset. The [evidence index](docs/republication_evidence/README.md) links the rational checks, numerical results, public replay instructions, and run scopes. No new hardware observations enter the release.
 
 ## 6.9.20 — 2026-10-23
 

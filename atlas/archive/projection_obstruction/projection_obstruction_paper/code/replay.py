@@ -14,7 +14,7 @@ from pathlib import Path
 
 from exactsym import Matrix, Rational
 
-__version__ = "6.9.6"
+__version__ = "6.9.7"
 from claim_coverage import (
     CHART_PROSE_CLAIMS,
     CLAIM_COVERAGE,

@@ -1,6 +1,6 @@
 # Primary-source registry for *Projection Obstruction*
 
-**Date:** 2026-10-11
+**Updated:** 2026-11-15
 
 **Scope:** Bibliographic and support-role registry for
 `projection_obstruction.md`. A registry entry identifies a source and the claim
@@ -39,6 +39,24 @@ Consultation labels are:
   bibliographic data; the entry must not support a released claim until fixed.
 
 ---
+
+## v6.9.26 bibliography review
+
+The printed reference numbers below refer to the [manuscript](../projection_obstruction.md).
+The REF-PO identifiers in the historical registry have their own numbering.
+
+| Printed reference | Primary record and role |
+| --- | --- |
+| [10] | [Martinazzo and Burghardt](https://doi.org/10.1103/PhysRevLett.124.150601), *Local-in-Time Error in Variational Quantum Dynamics*. Prior variational residual bounds. |
+| [11] | [Zoufal, Sutter, and Woerner](https://doi.org/10.1103/PhysRevApplied.20.044059), *Phys. Rev. Applied* 20, 044059 (2023). Prior variational error bounds. |
+| [25] | [Tran et al.](https://doi.org/10.1103/PhysRevX.10.031009), *Phys. Rev. X* 10, 031009 (2020), with [erratum](https://doi.org/10.1103/PhysRevX.13.029901). Long-range comparison in §1.1. |
+| [27] | [Hartmann et al.](https://doi.org/10.1088/0953-4075/40/9/S01). Weighted graph-state reductions used to position §6.6. |
+| [28] | [De Simone et al.](https://arxiv.org/abs/2609.20390). Motif expansion in the Katz parameter for a different observable. |
+| [29] | [Harary](https://doi.org/10.1307/mmj/1028989917). Signed graph balance and cycle sign products in §6.6.1. |
+| [30] | [Bluvstein et al.](https://doi.org/10.1038/s41586-022-04592-6). Two-copy Bell measurement method used in the PRA square companion. |
+
+References marked companion note or private source are historical context
+or provenance. The signed cycle theorem uses the proof in §6.6.1.
 
 ## Primary References
 
@@ -112,12 +130,12 @@ Consultation labels are:
 - **Affected sections:** §1.2, §5.11.
 - **Boundary:** Does not supply dual witness certificates or local repair quotients.
 
-### REF-PO-022 — OpenAI (2026, Metric Markov Cotype Two)
-- **Record:** OpenAI, "Metric Markov Cotype Two of $\ell^1$," preprint, October 5, 2026.
-- **Consultation:** `PRIMARY METADATA AND PRIMARY PDF VERIFIED`
-- **Support role:** External extension premise $(E_K)$ in Proposition D.1.
-- **Affected sections:** Appendix D.
-- **Boundary:** Proof of $(E_K)$ is external; Proposition D.1 conditions on it explicitly.
+### REF-PO-022 — Withdrawn registry entry
+- **Record:** Withdrawn from this registry. The external premise $(E_K)$ of former Proposition D.1 belongs to Appendix D, which is omitted from the streamlined edition (v6.9.18 onward) and preserved in archived revision `90e6231546`.
+- **Consultation:** `UNRESOLVED`
+- **Support role:** None in the current manuscript.
+- **Affected sections:** None (former Appendix D only).
+- **Boundary:** Must not support any released claim.
 
 ### REF-PO-024 — Brunton et al. (2016)
 - **Record:** S. L. Brunton, B. W. Brunton, J. L. Proctor, and J. N. Kutz, "Koopman Invariant Subspaces and Finite Linear Representations of Nonlinear Dynamical Systems for Control," *PLOS ONE* **11**(2) (2016), e0150171. [DOI 10.1371/journal.pone.0150171](https://doi.org/10.1371/journal.pone.0150171).
@@ -153,3 +171,22 @@ Consultation labels are:
 - **Support role:** Characterization of completely positive maps on matrix algebras.
 - **Affected sections:** Appendix E.3, E.5.
 - **Boundary:** Does not establish Jordan-algebraic operational classifications.
+
+
+## Current short-time purity references (v6.9.26)
+
+The REF-PO identifiers above are historical registry identifiers, not the current
+printed reference numbers. Appendix E entries refer to the archived reconstruction,
+now developed in the Finite QM companion, and do not support a current Appendix E.
+Current §6.6 and the journal companion add the following source-specific comparisons:
+
+- Hartmann et al. (2007), weighted graph-state reductions, J. Phys. B 40, S1–S44, DOI 10.1088/0953-4075/40/9/S01. Publisher-deposited metadata verified; no priority claim for the reduction.
+- De Simone, Capra and Franzosi (2026), arXiv:2609.20390. Primary metadata and abstract checked: Katz-parameter motif expansion, distinct from the time expansion of cut purity here.
+- Harary (1953), signed-graph balance, Michigan Math. J. 2, 143–146, DOI 10.1307/mmj/1028989917. Used for classical switching context; the quantum invariance is proved directly.
+- Bluvstein et al. (2022), Nature 604, 451–456, DOI 10.1038/s41586-022-04592-6. Primary two-copy measurement context; the Bell-score derivation and synthetic simulator protocol are specified in the companion.
+- Duminil-Copin, arXiv:1607.06933v2 (2017 revision). Primary full text §2.1, equations (4)–(9), checked for the integer-current parity expansion. It supports the prior-art comparison, not the quantum Taylor coefficient.
+
+Self-authored contextual notes without public records are labeled as such in the
+main bibliography. No proof here depends on access to those notes. The complete
+publisher-metadata retrieval record, including rate-limit failures and primary-site
+fallbacks, is retained in the repository release review.

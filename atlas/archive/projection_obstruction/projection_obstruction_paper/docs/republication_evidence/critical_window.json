@@ -1,0 +1,92 @@
+{
+  "status": "pass",
+  "basis": [
+    "1",
+    "sqrt(2)"
+  ],
+  "grid_denominator": 4096,
+  "coefficients": {
+    "2": [
+      "1/8",
+      "0"
+    ],
+    "4": [
+      "0",
+      "0"
+    ],
+    "6": [
+      "7/10",
+      "-1/2"
+    ],
+    "8": [
+      "-911/840",
+      "23/30"
+    ],
+    "10": [
+      "3538/4725",
+      "-37/70"
+    ],
+    "12": [
+      "-2399/7700",
+      "1039/4725"
+    ],
+    "14": [
+      "114362/1289925",
+      "-887/14175"
+    ],
+    "16": [
+      "-346921/18711000",
+      "15871/1212750"
+    ]
+  },
+  "windows": [
+    {
+      "order": 2,
+      "certified_grid_index": 14,
+      "time": "7/2048",
+      "relative_error_bound": 0.00897216796875
+    },
+    {
+      "order": 4,
+      "certified_grid_index": 218,
+      "time": "109/2048",
+      "relative_error_bound": 0.009859783644787967
+    },
+    {
+      "order": 6,
+      "certified_grid_index": 595,
+      "time": "595/4096",
+      "relative_error_bound": 0.00992169933249076
+    },
+    {
+      "order": 8,
+      "certified_grid_index": 1040,
+      "time": "65/256",
+      "relative_error_bound": 0.009940243167503166
+    },
+    {
+      "order": 10,
+      "certified_grid_index": 1501,
+      "time": "1501/4096",
+      "relative_error_bound": 0.009955161160519439
+    },
+    {
+      "order": 12,
+      "certified_grid_index": 1944,
+      "time": "243/512",
+      "relative_error_bound": 0.009977734080290715
+    },
+    {
+      "order": 14,
+      "certified_grid_index": 2325,
+      "time": "2325/4096",
+      "relative_error_bound": 0.009991874784769301
+    },
+    {
+      "order": 16,
+      "certified_grid_index": 2559,
+      "time": "2559/4096",
+      "relative_error_bound": 0.009994780822717066
+    }
+  ]
+}

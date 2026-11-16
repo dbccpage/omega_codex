@@ -1,5 +1,12 @@
 # TEST_INFRA: Independent Opaque-Box E2E Testing Infrastructure for Paper PO-000 Extension
 
+The portable v6.9.26 test command is in [TEST_READY.md](TEST_READY.md).
+The specification and tier counts below document the historical PO-000
+extension suite. The new cycle checks use exact integer and rational
+arithmetic, the archived result, and source mutations.
+
+## Historical extension infrastructure
+
 **AuthorityEffect**: None.  
 **Project**: Paper PO-000 Extension (*Projection Obstruction Anchor: Certified Predictive Bounds, Open-System Robustness, Boundary Geometry, and Calibration Quotients*)  
 **Specification Reference**: `PROJECT.md`, `spec_inventory.md`, `ORIGINAL_REQUEST.md`  

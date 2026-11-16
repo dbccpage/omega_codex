@@ -526,3 +526,27 @@ defects:
   resolution_note: Documented po000_beyond_paper_advancements.lean as a parked non-compiling draft
     in lean4/manifest.json.
   status: RESOLVED
+- id: ERR-V6926-CLAIM-COVERAGE
+  file: code/verify_certificate.py
+  severity: HIGH
+  source_snippet: Five recent claims were absent from the independent disposition map.
+  resolution_note: Reconciled both ledgers, dependencies and producer/verifier maps; negative tests reject false executable dispositions.
+  status: RESOLVED
+- id: ERR-V6926-TAYLOR-PREMISES
+  file: projection_obstruction_claim_ledger.md
+  severity: HIGH
+  source_snippet: The Taylor ledger named the wrong initial state and endpoint.
+  resolution_note: Restored the tilted product state and 2658/4096 endpoint; independent Hamiltonian-amplitude series checks all coefficients through eighth order.
+  status: RESOLVED
+- id: ERR-V6926-WITNESS-ADMISSION
+  file: code/verify_certificate.py
+  severity: HIGH
+  source_snippet: Substring and float conversion admitted malformed fixed-edge witnesses.
+  resolution_note: Require the exact independently reconstructed fixed-edge witness; negative tests include NaN, infinity and substring forgeries.
+  status: RESOLVED
+- id: ERR-V6926-DOCUMENT-STACK
+  file: docs/pdf_build_receipt.md
+  severity: HIGH
+  source_snippet: Stale build metadata, front-matter inventory and an untypeset companion obscured the results.
+  resolution_note: Rebuilt both manuscripts, moved the sibling inventory to the appendix, added the generic attainment proof, ring figure and sufficient shot budget, and reviewed every rendered page.
+  status: RESOLVED

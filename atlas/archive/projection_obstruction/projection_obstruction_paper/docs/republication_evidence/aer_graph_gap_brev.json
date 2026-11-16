@@ -1,0 +1,166 @@
+{
+  "host": "brev-7mwgam9ne",
+  "python": "3.12.12",
+  "numpy": "2.5.4",
+  "qiskit": "2.3.1",
+  "aer": "0.17.2",
+  "available_logical_cpus": 32,
+  "aer_max_threads": 8,
+  "source_sha256": "61ba1f6e9d4f088cf8a6381401e78b6d8cba0429be671352e9576b7c48198b81",
+  "statistics_sha256": "b835fe27453518d3f6f537cfe553034550accee390af3f3e29442232821ab36a",
+  "counts_sha256": "0ec929652f28019949100135973df9f2fc0f786ec84f28eb53c701d8972931d7",
+  "intervals_sha256": "2cbe5ceb4278e9c637e8829694734c74ade0fa1947cd89325e880086369f57f0",
+  "ideal": [
+    {
+      "offset": -0.02,
+      "edge_defect": 6.389970696855208e-05,
+      "star": 0.9968042635732636,
+      "predicted_edge_defect": 6.389970696825539e-05,
+      "predicted_star": 0.996804263573263
+    },
+    {
+      "offset": 0.0,
+      "edge_defect": 5.676609642224838e-17,
+      "star": 1.0,
+      "predicted_edge_defect": 0.0,
+      "predicted_star": 1.0
+    },
+    {
+      "offset": 0.02,
+      "edge_defect": 6.389970696803047e-05,
+      "star": 0.9968042635732625,
+      "predicted_edge_defect": 6.389970696825539e-05,
+      "predicted_star": 0.996804263573263
+    }
+  ],
+  "clifford_controls": [
+    {
+      "qubits": 8,
+      "edges": 16,
+      "method": "Aer stabilizer",
+      "offset": 0,
+      "observables": {
+        "IX": 0.0,
+        "IY": 0.0,
+        "IZ": 0.0,
+        "XI": 0.0,
+        "XX": 0.0,
+        "XY": 0.0,
+        "XZ": 0.0,
+        "YI": 0.0,
+        "YX": 0.0,
+        "YY": 0.0,
+        "YZ": 0.0,
+        "ZI": 0.0,
+        "ZX": 0.0,
+        "ZY": 0.0,
+        "ZZ": 0.0,
+        "star": 1.0
+      },
+      "wall_seconds": 0.005474290999700315
+    },
+    {
+      "qubits": 128,
+      "edges": 256,
+      "method": "Aer stabilizer",
+      "offset": 0,
+      "observables": {
+        "IX": 0.0,
+        "IY": 0.0,
+        "IZ": 0.0,
+        "XI": 0.0,
+        "XX": 0.0,
+        "XY": 0.0,
+        "XZ": 0.0,
+        "YI": 0.0,
+        "YX": 0.0,
+        "YY": 0.0,
+        "YZ": 0.0,
+        "ZI": 0.0,
+        "ZX": 0.0,
+        "ZY": 0.0,
+        "ZZ": 0.0,
+        "star": 1.0
+      },
+      "wall_seconds": 0.008698229998117313
+    },
+    {
+      "qubits": 1000,
+      "edges": 2000,
+      "method": "Aer stabilizer",
+      "offset": 0,
+      "observables": {
+        "IX": 0.0,
+        "IY": 0.0,
+        "IZ": 0.0,
+        "XI": 0.0,
+        "XX": 0.0,
+        "XY": 0.0,
+        "XZ": 0.0,
+        "YI": 0.0,
+        "YX": 0.0,
+        "YY": 0.0,
+        "YZ": 0.0,
+        "ZI": 0.0,
+        "ZX": 0.0,
+        "ZY": 0.0,
+        "ZZ": 0.0,
+        "star": 1.0
+      },
+      "wall_seconds": 0.04677165999964927
+    },
+    {
+      "qubits": 4096,
+      "edges": 8192,
+      "method": "Aer stabilizer",
+      "offset": 0,
+      "observables": {
+        "IX": 0.0,
+        "IY": 0.0,
+        "IZ": 0.0,
+        "XI": 0.0,
+        "XX": 0.0,
+        "XY": 0.0,
+        "XZ": 0.0,
+        "YI": 0.0,
+        "YX": 0.0,
+        "YY": 0.0,
+        "YZ": 0.0,
+        "ZI": 0.0,
+        "ZX": 0.0,
+        "ZY": 0.0,
+        "ZZ": 0.0,
+        "star": 1.0
+      },
+      "wall_seconds": 0.19655788700038102
+    },
+    {
+      "qubits": 10000,
+      "edges": 20000,
+      "method": "Aer stabilizer",
+      "offset": 0,
+      "observables": {
+        "IX": 0.0,
+        "IY": 0.0,
+        "IZ": 0.0,
+        "XI": 0.0,
+        "XX": 0.0,
+        "XY": 0.0,
+        "XZ": 0.0,
+        "YI": 0.0,
+        "YX": 0.0,
+        "YY": 0.0,
+        "YZ": 0.0,
+        "ZI": 0.0,
+        "ZX": 0.0,
+        "ZY": 0.0,
+        "ZZ": 0.0,
+        "star": 1.0
+      },
+      "wall_seconds": 0.5600233229997684
+    }
+  ],
+  "wall_seconds": 5.365527630998258,
+  "cpu_seconds": 25.053494854,
+  "peak_process_rss_kib": 266132
+}
