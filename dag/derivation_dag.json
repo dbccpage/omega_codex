@@ -112492,6 +112492,650 @@
           "dag/derivations/10_snf_retirement/source_file_receipts.md"
         ]
       }
+    },
+    {
+      "id": "OWE-7100",
+      "code": "SNF-M3-AONF-TWO-RULE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on the two-rule at an active obstruction",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7101",
+      "code": "SNF-M3-AONF-PROPOSAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on a proposal that is not execution",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7102",
+      "code": "SNF-M3-AONF-EXTENSION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on extension resolution",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7103",
+      "code": "SNF-M3-AONF-REFUSAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on an inert refusal",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7104",
+      "code": "SNF-M3-AONF-STATION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open AONF obligation on a supplied station order",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.station_order_is_supplied_not_derived, status declared_upstream, ref 19L57G1, section paper/primitive_difference_passage.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7105",
+      "code": "SNF-M3-APNF-EQUIV",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open APNF obligation on indistinguishability equivalence",
+      "statement": "The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.indist_equivalence_theorem, status upstream_theorem, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean, section lean4/Derivation/Apartness.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7106",
+      "code": "SNF-M3-APNF-EXHAUST",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open APNF obligation on minimal countermodel exhaustion",
+      "statement": "The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.minimal_countermodel_exhaustion, status finite_computation, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py, section finite relation-table exhaustion; inspect the source enumeration bound. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7107",
+      "code": "SNF-M3-OBNF-COLLIDE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open OBNF obligation on identification as a collision",
+      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7108",
+      "code": "SNF-M3-OBNF-IRREFL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open OBNF obligation on a collision under irreflexivity",
+      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7109",
+      "code": "SNF-M3-PDNF-DISTINCT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on irreflexivity and distinctness",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7110",
+      "code": "SNF-M3-PDNF-SUBSINGLETON",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on a subsingleton with no witness",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7111",
+      "code": "SNF-M3-PDNF-TWO",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on two-element realization",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.two_element_realization_classification, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7112",
+      "code": "SNF-M3-PDNF-HORN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on a Horn axiom lattice",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.horn_axiom_lattice_classification, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7113",
+      "code": "SNF-M3-PDNF-INITIAL",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on morphism-class initiality",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.morphism_class_initiality, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7114",
+      "code": "SNF-M3-PDNF-WITNESS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open PDNF obligation on witness types",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.proof_relevant_witness_types, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7115",
+      "code": "SNF-M3-RPNF-REPLAY",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open RPNF obligation on deterministic replay",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7116",
+      "code": "SNF-M3-RPNF-PRESENT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open RPNF obligation on presentation distinct from admission",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.presentation_is_not_admission, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7117",
+      "code": "SNF-M3-RPNF-READING",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open RPNF obligation on an unresolved reading of admission",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.reading_of_admission_unresolved, status open_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7118",
+      "code": "SNF-M3-SCNF-SEPARATION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on a first separation of two items",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.first_separation_costs_two_items, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7119",
+      "code": "SNF-M3-SCNF-TIED",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on tied item-count minimizers",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.item_count_measure_admits_tied_minimizers, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7120",
+      "code": "SNF-M3-SCNF-LEX",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on a lexicographic measure up to isomorphism",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.lexicographic_measure_is_unique_up_to_isomorphism, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7121",
+      "code": "SNF-M3-SCNF-DECLARED",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SCNF obligation on measures that are declared",
+      "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-7122",
+      "code": "SNF-M3-SERNF-RETRACT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open SERNF obligation on split retraction identity",
+      "statement": "The contract nf.derivation.sernf declares this proof obligation, whitespace collapsed: id sernf.split_retraction_identity, status upstream_theorem, ref 002_s_n, section grammar/sn.ebnf. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "recovered_claim_intake_2026_11_16"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -155538,6 +156182,144 @@
       "to": "OWE-7050",
       "kind": "requires_admission",
       "note": "OWE-7050 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7100",
+      "kind": "requires_admission",
+      "note": "OWE-7100 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7101",
+      "kind": "requires_admission",
+      "note": "OWE-7101 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7102",
+      "kind": "requires_admission",
+      "note": "OWE-7102 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7103",
+      "kind": "requires_admission",
+      "note": "OWE-7103 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7104",
+      "kind": "requires_admission",
+      "note": "OWE-7104 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7105",
+      "kind": "requires_admission",
+      "note": "OWE-7105 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7106",
+      "kind": "requires_admission",
+      "note": "OWE-7106 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7107",
+      "kind": "requires_admission",
+      "note": "OWE-7107 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7108",
+      "kind": "requires_admission",
+      "note": "OWE-7108 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7109",
+      "kind": "requires_admission",
+      "note": "OWE-7109 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7110",
+      "kind": "requires_admission",
+      "note": "OWE-7110 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7111",
+      "kind": "requires_admission",
+      "note": "OWE-7111 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7112",
+      "kind": "requires_admission",
+      "note": "OWE-7112 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7113",
+      "kind": "requires_admission",
+      "note": "OWE-7113 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7114",
+      "kind": "requires_admission",
+      "note": "OWE-7114 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7115",
+      "kind": "requires_admission",
+      "note": "OWE-7115 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7116",
+      "kind": "requires_admission",
+      "note": "OWE-7116 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7117",
+      "kind": "requires_admission",
+      "note": "OWE-7117 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7118",
+      "kind": "requires_admission",
+      "note": "OWE-7118 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7119",
+      "kind": "requires_admission",
+      "note": "OWE-7119 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7120",
+      "kind": "requires_admission",
+      "note": "OWE-7120 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7121",
+      "kind": "requires_admission",
+      "note": "OWE-7121 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
+    },
+    {
+      "from": "OWE-3000",
+      "to": "OWE-7122",
+      "kind": "requires_admission",
+      "note": "OWE-7122 takes the recovered-claim admission from OWE-3000 and stays off the seven rungs."
     }
   ],
   "admissions_catalog": {

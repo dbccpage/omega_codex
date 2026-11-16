@@ -40133,3 +40133,233 @@ The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isom
 The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7100"></a>
+
+## OWE-7100 · Open AONF obligation on the two-rule at an active obstruction
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7101"></a>
+
+## OWE-7101 · Open AONF obligation on a proposal that is not execution
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7102"></a>
+
+## OWE-7102 · Open AONF obligation on extension resolution
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7103"></a>
+
+## OWE-7103 · Open AONF obligation on an inert refusal
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7104"></a>
+
+## OWE-7104 · Open AONF obligation on a supplied station order
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.station_order_is_supplied_not_derived, status declared_upstream, ref 19L57G1, section paper/primitive_difference_passage.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7105"></a>
+
+## OWE-7105 · Open APNF obligation on indistinguishability equivalence
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.indist_equivalence_theorem, status upstream_theorem, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean, section lean4/Derivation/Apartness.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7106"></a>
+
+## OWE-7106 · Open APNF obligation on minimal countermodel exhaustion
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.minimal_countermodel_exhaustion, status finite_computation, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py, section finite relation-table exhaustion; inspect the source enumeration bound. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7107"></a>
+
+## OWE-7107 · Open OBNF obligation on identification as a collision
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7108"></a>
+
+## OWE-7108 · Open OBNF obligation on a collision under irreflexivity
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7109"></a>
+
+## OWE-7109 · Open PDNF obligation on irreflexivity and distinctness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7110"></a>
+
+## OWE-7110 · Open PDNF obligation on a subsingleton with no witness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7111"></a>
+
+## OWE-7111 · Open PDNF obligation on two-element realization
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.two_element_realization_classification, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7112"></a>
+
+## OWE-7112 · Open PDNF obligation on a Horn axiom lattice
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.horn_axiom_lattice_classification, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7113"></a>
+
+## OWE-7113 · Open PDNF obligation on morphism-class initiality
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.morphism_class_initiality, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7114"></a>
+
+## OWE-7114 · Open PDNF obligation on witness types
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.proof_relevant_witness_types, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7115"></a>
+
+## OWE-7115 · Open RPNF obligation on deterministic replay
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7116"></a>
+
+## OWE-7116 · Open RPNF obligation on presentation distinct from admission
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.presentation_is_not_admission, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7117"></a>
+
+## OWE-7117 · Open RPNF obligation on an unresolved reading of admission
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.reading_of_admission_unresolved, status open_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7118"></a>
+
+## OWE-7118 · Open SCNF obligation on a first separation of two items
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.first_separation_costs_two_items, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7119"></a>
+
+## OWE-7119 · Open SCNF obligation on tied item-count minimizers
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.item_count_measure_admits_tied_minimizers, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7120"></a>
+
+## OWE-7120 · Open SCNF obligation on a lexicographic measure up to isomorphism
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.lexicographic_measure_is_unique_up_to_isomorphism, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7121"></a>
+
+## OWE-7121 · Open SCNF obligation on measures that are declared
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7122"></a>
+
+## OWE-7122 · Open SERNF obligation on split retraction identity
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.derivation.sernf declares this proof obligation, whitespace collapsed: id sernf.split_retraction_identity, status upstream_theorem, ref 002_s_n, section grammar/sn.ebnf. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
