@@ -10174,7 +10174,7 @@ For two supplied fixed-point-free involutions on one carrier, the composite is i
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
 
-For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.
+For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/repair_mass_bridge/README.md) · [Lean](../lean4/WitnessedDifference/RepairMassBridge.lean) · [Lean receipt](../dag/derivations/06_wdp/repair_mass_bridge/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs).
 
@@ -10184,6 +10184,6 @@ For two supplied weighted integer cycle charts sharing the root and one other ve
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Outside models and analysis
 
-On a supplied weighted cycle family, scaled charges determine exactly the nonzero-charge stages, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.
+On a supplied weighted cycle family, scaled charges determine the stage values exactly on sectors with nonzero base charge, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md) · [Lean](../lean4/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](../dag/derivations/06_wdp/return_pairing_bridge/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).

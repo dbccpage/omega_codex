@@ -55,7 +55,7 @@ fn canonical_dag_validates() {
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
     assert_eq!(summary.total_nodes, 625);
-    assert_eq!(summary.total_edges, 2031);
+    assert_eq!(summary.total_edges, 2032);
     assert_eq!(summary.requires_admission_edges, 766);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
     assert_eq!(counts, vec![("DERIVED", 532), ("IMAGINED", 10), ("OWED", 83)]);
