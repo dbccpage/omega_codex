@@ -1,0 +1,425 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/F2/ScoreBounds.lean",
+  "source_sha256": "f0a4c3fbabafd02f3ed69e66e729ddca4b98e1366a7d24e476df185e762f060e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/F2/DyadicSchedules.lean": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+    "lean4/WitnessedDifference/F2/MinimumPolynomial.lean": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+    "lean4/WitnessedDifference/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+    "lean4/WitnessedDifference/F2/DyadicSchedules.lean": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+    "lean4/WitnessedDifference/F2/FundamentalCalculus.lean": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+    "lean4/WitnessedDifference/F2/IntervalDomain.lean": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+    "lean4/WitnessedDifference/F2/MinimumPolynomial.lean": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalCalculus.lean": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 106,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "addModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scaleModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lipschitzModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundedBy_nonneg": [
+      "propext"
+    ],
+    "boundedBy_mono": [],
+    "boundedBy_const": [
+      "propext"
+    ],
+    "boundedBy_zero": [
+      "propext"
+    ],
+    "boundedBy_one": [
+      "propext"
+    ],
+    "unitPoint_mag_le_one": [
+      "propext"
+    ],
+    "boundedBy_val": [
+      "propext"
+    ],
+    "boundedBy_neg": [
+      "propext"
+    ],
+    "boundedBy_add": [
+      "propext"
+    ],
+    "boundedBy_sub": [
+      "propext"
+    ],
+    "boundedBy_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundedBy_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundedBy_one_sub": [
+      "propext"
+    ],
+    "boundedBy_one_sub_unit": [
+      "propext"
+    ],
+    "unit_step_mag_le_one": [
+      "propext"
+    ],
+    "const_remainder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "const_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "val_remainder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "val_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control_congr": [
+      "propext"
+    ],
+    "control_mono_modulus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remainder_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remainder_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remainder_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_sub_increment": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_sub_remainder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_sub_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lipConst_nonneg": [
+      "propext"
+    ],
+    "increment_bound_of_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linear_three_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remainder_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "productModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "control_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scoreSlope_eq_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_remainder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scoreModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scoreUnitDefectModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_control_unit_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_controlled_unit_deriv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_interior_max_deriv_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_controlled_interior_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_oriented_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_dyadic_converges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "score_ftc_accumulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_extends": [],
+    "horner_unit_deriv_from_der9133": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyUnitBound_nonneg": [
+      "propext"
+    ],
+    "hornerCurve_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyDerivUnitBound_nonneg": [
+      "propext"
+    ],
+    "hornerSlope_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyRemLip_nonneg": [
+      "propext"
+    ],
+    "polyRemLip_const": [
+      "propext"
+    ],
+    "polyRemLip_affine": [
+      "propext"
+    ],
+    "polyRemLip_quadratic": [
+      "propext"
+    ],
+    "horner_cons_remainder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hornerModulus_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_linear_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyScoreLip_nonneg": [
+      "propext"
+    ],
+    "hornerScoreModulus_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_score_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_score_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyScoreUnitDefectLip_nonneg": [
+      "propext"
+    ],
+    "hornerScoreUnitDefectModulus_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_score_unit_defect_control": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_score_unit_defect_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horner_score_unit_defect_oriented_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_nonneg_field": [
+      "propext",
+      "Quot.sound"
+    ],
+    "poly3_eval": [],
+    "quadDef_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadDef_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadScore_both_terms_active": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadScore_lip_constants": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadScore_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadScore_dyadic_converges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedDef_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedDef_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diff_of_squares": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedCap_ring_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedDef_ring_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedCap_factored_val": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_sub_balancedDef_factored_val": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_quad_step_val": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_factored": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_le_midpoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_unit_maximum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_both_terms_active": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_interior_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balancedScore_dyadic_converges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyRemLip_cubic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hornerCurve_nonneg_of_coeffs": [
+      "propext"
+    ],
+    "cubicDef_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cubicDef_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cubicScore_both_terms_active": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cubicScore_lip_constants": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cubicScore_dyadic_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cubicScore_dyadic_converges": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

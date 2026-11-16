@@ -5,7 +5,7 @@ use omega_codex_kernels::spine::information::ordered_field_calculus::comparison_
 use std::{env, fs, path::Path, process::Command, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_minimum_polynomial";
-const INTERVAL: &str = "dag/derivations/09_information/f2_interval_domain/IntervalDomain";
+const SOURCE: &str = "lean4/WitnessedDifference/F2/MinimumPolynomial.lean";
 const MODULE: &str = "F2MinimumPolynomial";
 const THEOREMS: &[&str] = &[
     "local_min_deriv_zero",
@@ -29,7 +29,7 @@ fn source_custody() {
     let bytes = fs::read(root.join(DIR).join("sources.json")).unwrap();
     assert_eq!(
         sha256_hex(&bytes),
-        "5e13d10b563804acd91952e3343aaee3594da27df29407c897cb7dba3840b5fe"
+        "96008013e6a36344e5805833fd82d34936b299ed70e6539f41eb902b95053b31"
     );
     let manifest: serde_json::Value = serde_json::from_slice(&bytes).unwrap();
     assert_eq!(
@@ -55,36 +55,13 @@ fn proofs_and_ordered_rational_replay() {
     let dir = &scratch.0;
     let mut command = Command::new("lake");
     command
-        .args(["build", "WitnessedDifference.ActivationScore"])
+        .args(["build", "WitnessedDifference.F2.MinimumPolynomial"])
         .current_dir(&root);
     let base = run_captured(command, Some(LEAN_LIMIT));
     assert!(base.ok(), "{}", base.out);
 
-    let interval = dir.join(format!("{INTERVAL}.olean"));
-    fs::create_dir_all(interval.parent().unwrap()).unwrap();
-    let checked = lean(
-        dir,
-        &[
-            "--root=.",
-            "-o",
-            interval.to_str().unwrap(),
-            &format!("{INTERVAL}.lean"),
-        ],
-    );
-    assert!(checked.ok(), "{}", checked.out);
-
-    let source = root.join(DIR).join("MinimumPolynomial.lean");
-    let proof = dir.join(DIR).join("MinimumPolynomial.olean");
-    fs::create_dir_all(proof.parent().unwrap()).unwrap();
-    let checked = lean(
-        dir,
-        &[
-            "--root=.",
-            "-o",
-            proof.to_str().unwrap(),
-            source.to_str().unwrap(),
-        ],
-    );
+    let source = root.join(SOURCE);
+    let checked = lean(dir, &[source.to_str().unwrap()]);
     assert!(checked.ok(), "{}", checked.out);
     let reports = THEOREMS
         .iter()

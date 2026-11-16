@@ -8,12 +8,12 @@
   "lggr_deletion_eligible": false,
   "inputs": [
     {
-      "path": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
-      "sha256": "0d7877091506699b8bce07411c0e50db92d821394a10620fb77b3bd86fd74110"
+      "path": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+      "sha256": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e"
     },
     {
       "path": "dag/derivations/09_information/f2_minimum_polynomial/Oracle.lean",
-      "sha256": "326d6f2ae16a95bf8f35ea6d7c5041ba633a1fc501d09851df715308f602f6d4"
+      "sha256": "2f985ea1dc8ee584c00a944fa10fa2d1df6d3cead4f1d2021232f2d5943751eb"
     },
     {
       "path": "dag/derivations/09_information/f2_minimum_polynomial/comparison.tsv",
@@ -24,12 +24,12 @@
       "sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f"
     },
     {
-      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
       "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
     },
     {
       "path": "dag/derivations/09_information/f2_minimum_polynomial/lean.json",
-      "sha256": "e4dabc8ffdbcd72a08496feb0123dadb46a4ad087d62ed1ef42904d8d2ef2a46"
+      "sha256": "df0f86ba44ceaf73f29f89ee55e5beabe0e1fdbc35cfaf06ab2c39bc44c9dafb"
     },
     {
       "path": "lean-toolchain",

@@ -1,3 +1,5 @@
+> Moved: `CompatibilityProbe.lean` now lives at [lean4/WitnessedDifference/F2/CompatibilityProbe.lean](../../../../lean4/WitnessedDifference/F2/CompatibilityProbe.lean) (module `WitnessedDifference.F2.CompatibilityProbe`, a `WitnessedDifference` Lake root).
+
 # F2 real-host compatibility audit
 
 ## Result and scope
@@ -103,7 +105,7 @@ The scalar interface requires `Lean.Grind.Field R`, `LE R`, `LT R`,
 
 ## Checked minimal adapter
 
-[CompatibilityProbe.lean](CompatibilityProbe.lean) checks five statements:
+[CompatibilityProbe.lean](../../../../lean4/WitnessedDifference/F2/CompatibilityProbe.lean) checks five statements:
 
 - `point_iff_increment`: the nearby-point derivative over `x != a` is equivalent
   to `HasDerivAt` over nonzero `h`, using `x=a+h` and `h=x-a`. Positive
@@ -133,7 +135,7 @@ From the repository root, using the existing offline cache:
 
 ```powershell
 lake build
-lake env lean dag/derivations/09_information/f2_real_host_audit/CompatibilityProbe.lean
+lake build WitnessedDifference.F2.CompatibilityProbe
 lake env lean dag/derivations/09_information/f2_real_host_audit/RejectedHosts.lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.LocalCalculus --verify-receipt
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ActivationScore --verify-receipt

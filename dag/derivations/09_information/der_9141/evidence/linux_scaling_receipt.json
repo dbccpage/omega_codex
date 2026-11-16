@@ -1102,7 +1102,7 @@
         "OmegaCodexExperiment.fixture_polynomial_slope",
         "OmegaCodexExperiment.fixture_values_at_q0_m1_k1"
       ],
-      "lean_file": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+      "lean_file": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
       "node": "DER-9133",
       "rust_module_and_functions_used": [
         "code/rust/src/spine/information/ordered_field_calculus.rs::{Q, rational, Polynomial::value, Polynomial::derivative}"

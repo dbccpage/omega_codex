@@ -38,7 +38,7 @@
       "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
     },
     {
-      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
       "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
-      "sha256": "6a4ef32c679d56ec6b699493d0959e8b022db2124dc693a6f70fb5e4961bca70"
+      "sha256": "2c22e224c43d7a4f13ae40480c656044cc324fdde960b053b3f3d74e381ea48f"
     },
     {
       "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",

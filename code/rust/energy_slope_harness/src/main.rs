@@ -952,7 +952,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "atlas_heading": "## DER-9133 · LGGR F2: local minima and Horner derivatives",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
                 "derivation_path": "dag/derivations/09_information/f2_minimum_polynomial/README.md",
-                "lean_file": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+                "lean_file": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
                 "lean_declarations_used": [
                     "F2MinimumPolynomial.polynomial",
                     "F2MinimumPolynomial.polynomialDerivative",

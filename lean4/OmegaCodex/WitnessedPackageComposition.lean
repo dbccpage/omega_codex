@@ -27,7 +27,7 @@ Separates:
    move concatenation (`ReachCertPkg.seq`) via `ReachCertificate.run_append`.
 4. Concrete `swapRules` witness evaluated via `decide`.
 
-Lean 4 core only (`propext`, `Quot.sound` ceiling; zero `Classical.choice`, zero `sorry`).
+Lean 4 core only (`propext`, `Quot.sound` ceiling; zero `Classical.choice`, no proof placeholder).
 AuthorityEffect: None.
 -/
 

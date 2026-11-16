@@ -1,4 +1,4 @@
-import dag.derivations.«09_information».f2_minimum_polynomial.MinimumPolynomial
+import WitnessedDifference.F2.MinimumPolynomial
 open WitnessedDifference FiniteHermitianization LocalCalculus F2MinimumPolynomial
 set_option warn.classDefReducibility false
 instance : Inhabited Q := ⟨0⟩

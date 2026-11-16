@@ -9,7 +9,7 @@ const H: Harness = Harness {
     prebuild: Some("WitnessedDifference.ActivationScore"),
     timeout: true,
     ..Harness::new(
-        "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
         "IntervalDomainMutant.lean",
     )
 };

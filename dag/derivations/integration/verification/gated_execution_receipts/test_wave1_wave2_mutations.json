@@ -1,0 +1,61 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
+  "nodes": [
+    "DER-9707",
+    "DER-9709",
+    "DER-9710"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_wave1_wave2_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.97.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-16T10:56:29+00:00",
+  "exit_code": 0,
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs": "e3e167c2340d5cc6e24e902f2b32e9caac8e9824857b426edf9a9dad77491536",
+    "dag/derivations/11_registered_modules/fermat_primes/lean.json": "92cdf378d6a56f7aaad78f91277ded28cf5656bba56f7efb017c6a9c43eabb24",
+    "dag/derivations/11_registered_modules/incremental_f2_repair/lean.json": "634fb0584625bfa1d7fb035e12047b2dea2b717e4fd992e3b242b571d4060c22",
+    "dag/derivations/11_registered_modules/witnessed_package_composition/lean.json": "fe3beb19d4a4719fce6577f25b006895530d984cb8fb7efc7e30f10439832a99",
+    "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
+    "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+    "lean4/NumberTheory/FermatPrimes.lean": "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
+    "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+    "lean4/OmegaCodex/WitnessedPackageComposition.lean": "420eac5eb23d9d5bb1805d69794ef4bd2f8efca7719b82e6e5a6bbeee3b184a9",
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
+    "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/F2WitnessTrichotomy.lean": "31804958d4f02035ef4ff57fb1d7864a444748e607c23c4bc32edc55e4a63006",
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/FiniteWindowObstruction.lean": "0f64cbcb0ef2b7a73a9952340d1997916dd6bcc0fcc4f3aaa0b5fa6b169cdf20",
+    "lean4/WitnessedDifference/IncrementalF2Repair.lean": "f3ae9549932f8a297da3d95373da0046386dcafeac618aa1d78a7163868a37a1",
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+    "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
