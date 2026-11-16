@@ -147,6 +147,7 @@ roots = [
   "WitnessedDifference.PairedPartnerReturn",
   "WitnessedDifference.RepairMassBridge",
   "WitnessedDifference.ReturnPairingBridge",
+  "WitnessedDifference.BellFragmentBoundary",
   "WitnessedDifference.ConditionalCoordinateLift",
   "WitnessedDifference.SignedBellReconstruction",
   "WitnessedDifference.NoisyTriangleMarginals",

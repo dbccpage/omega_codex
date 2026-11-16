@@ -1295,6 +1295,10 @@ For binary pair marginals, the signed reconstruction and the existence of a nonn
 
 For noisy binary triangle reports with uniform singles, the three mismatch triangle inequalities and the perimeter bound give exact positive joint feasibility. Full pair support alone can pass on an infeasible report [DER-9160]. [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
 
+Retaining each fragment's feasible boundary interval detects incompatibility that separate success bits lose. For the supplied isotropic Bell reports the intervals overlap exactly at visibility at most one half; at three fifths each fragment succeeds separately but no common boundary completes both. This concerns a candidate reconstruction interface, and supplies no phase or physical selection rule [DER-9161]. [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md).
+
+The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
+
 ### What is forced, what is admitted, what is missing
 
 The spine gives these lists to rungs only; the nodes support the following.
@@ -2353,6 +2357,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
 | [DER-9159 · Signed reconstruction and positive joint feasibility](atlas_claim_ledger.md#der-9159) | DERIVED | Obstruction geometry | Yes |
 | [DER-9160 · Positive joint feasibility for noisy triangle marginals](atlas_claim_ledger.md#der-9160) | DERIVED | Obstruction geometry | Yes |
+| [DER-9161 · Shared-boundary feasibility for isotropic Bell fragments](atlas_claim_ledger.md#der-9161) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

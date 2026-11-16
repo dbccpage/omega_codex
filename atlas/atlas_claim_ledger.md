@@ -10225,3 +10225,15 @@ For a supplied binary two-setting report, a signed section reproduces all report
 For three supplied binary edge tables with uniform single marginals and disagreement probabilities p/d, q/d and r/d, with d positive, one nonnegative joint exists exactly when the three triangle inequalities hold and p+q+r is at most 2d. The common scale is 4d. The full-support report p=q=r=3 and d=4 is infeasible. Rust compares the criterion with direct complementary-assignment enumeration on 783 bounded triples.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md) · [Lean](../lean4/WitnessedDifference/NoisyTriangleMarginals.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs).
+
+<a id="der-9161"></a>
+
+## DER-9161 · Shared-boundary feasibility for isotropic Bell fragments
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For supplied isotropic binary Bell reports of visibility p/d, with d positive and 0 &lt;= p &lt;= d, the two uniform-single triple reconstructions have shared-correlation intervals [2p-d,d] and [-d,d-2p] at numerator t. A common boundary exists exactly when 2p &lt;= d, equivalently some nonnegative four-bit joint realizes the original reports. At p/d=3/5 each fragment is separately feasible with full-support pair tables, but the intervals are disjoint. Rust checks 502 fragment comparisons and 27 exact primal/dual LP baselines.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md) · [Lean](../lean4/WitnessedDifference/BellFragmentBoundary.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs) · [Rust check 2](../code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs).
+
+- Rust LP module: [cf_negative_mass](../code/rust/checks/checks_g03/src/cf_negative_mass.rs).

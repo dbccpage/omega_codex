@@ -1,0 +1,37 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g09)
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g03)
+    Finished `test` profile [unoptimized] target(s) in 4.20s
+     Running tests\test_bell_fragment_boundary_lp.rs (C:/Users/a343o/.codex/visualizations/2026/11/13/01a1d2e6-b563-7702-a46c-de8f0374a41c/checkpoint-files/packet-wire-2/target\debug\deps\test_bell_fragment_boundary_lp-a1b69d94b7ca3bcc.exe)
+
+running 1 test
+test boundary_overlap_matches_exact_four_bit_lp_on_27_cases ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests\test_bell_fragment_boundary.rs (C:/Users/a343o/.codex/visualizations/2026/11/13/01a1d2e6-b563-7702-a46c-de8f0374a41c/checkpoint-files/packet-wire-2/target\debug\deps\test_bell_fragment_boundary-49a83460236681e3.exe)
+
+running 2 tests
+test separate_feasibility_and_full_support_lose_compatibility ... ok
+test all_502_fragment_comparisons_match_direct_assignments ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

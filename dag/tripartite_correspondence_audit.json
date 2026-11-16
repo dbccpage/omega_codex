@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 628 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 499 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 629 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 500 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 499 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 500 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 628,
-    "perfected_count": 499,
+    "total_nodes": 629,
+    "perfected_count": 500,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 121,
     "bucket_counts": {
-      "DERIVED": 535,
+      "DERIVED": 536,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 531,
+      "lean_verified": 532,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 521,
+      "checks_present": 522,
       "checks_missing": 107,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 257,
-      "prose_documented": 628,
+      "rust_mechanized": 258,
+      "prose_documented": 629,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 517
+      "nodes_with_ungated_checks": 518
     },
-    "lean_formalized_total_theorems": 10424,
-    "lean_formalized_total_modules": 407,
-    "unique_rust_checks": 344,
-    "nodes_with_rust_checks_count": 521,
+    "lean_formalized_total_theorems": 10429,
+    "lean_formalized_total_modules": 408,
+    "unique_rust_checks": 346,
+    "nodes_with_rust_checks_count": 522,
     "rust_verified": true,
-    "rust_files_present": 871,
-    "rust_mechanized_nodes_count": 257
+    "rust_files_present": 873,
+    "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [
     "DER-52",
@@ -551,7 +551,8 @@
     "DER-9153",
     "DER-9154",
     "DER-9159",
-    "DER-9160"
+    "DER-9160",
+    "DER-9161"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -64467,6 +64468,87 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9161",
+      "code": "BELL-FRAGMENT-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Shared-boundary feasibility for isotropic Bell fragments",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.BellFragmentBoundary",
+          "source_file": "lean4/WitnessedDifference/BellFragmentBoundary.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "first_fragment_interval",
+            "second_fragment_interval",
+            "common_boundary_iff",
+            "common_boundary_iff_positive_joint",
+            "separate_feasibility_loses_compatibility"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs",
+            "code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs",
+            "code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g03/src/cf_negative_mass.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md"
           ],
           "research_map_refs": [
             "N08",

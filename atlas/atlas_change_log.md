@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Shared-boundary feasibility for isotropic Bell fragments
+
+[DER-9161](atlas_claim_ledger.md#der-9161) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md).
+
+Added the five-theorem shared-boundary result, 502 fragment comparisons and 27 exact LP baselines. Preserved the [Gemini/Alpha source and six API review outputs](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md), including the equation-readability limitation and subsequent recovery. Further suggestions remain proposals; OWE-05 and IMG-03 remain open.
+
 ## Positive joint feasibility for noisy triangle marginals
 
 [DER-9160](atlas_claim_ledger.md#der-9160) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).

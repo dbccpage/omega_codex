@@ -1,0 +1,168 @@
+{
+  "schema": "omega-codex.review-custody/1",
+  "date": "2026-11-16",
+  "source_sha256": "5222b35ddf707353c823769914f64de0e12e261b2bd61ac23b4471498d7acd7d",
+  "math_annotations_sha256": "c6ac532fe5e1d5a91f3878e4f6521b01f6a99d37c352c8acaf820649e807ada7",
+  "calls": [
+    {
+      "name": "sol-chunk-1",
+      "model": "gpt-6.1-sol",
+      "status": "completed",
+      "reasoning": "high",
+      "receipt": "sol-chunk-1.receipt.json",
+      "request_sha256": "407e46420451a9ac8292b22f5adbe3676d9b494a829354b7d835d307c8a5bfa0",
+      "usage": {
+        "input_tokens": 54588,
+        "input_tokens_details": {
+          "cache_write_tokens": 54585,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 54585
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 4822,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 59410
+      }
+    },
+    {
+      "name": "sol-chunk-2",
+      "model": "gpt-6.1-sol",
+      "status": "completed",
+      "reasoning": "high",
+      "receipt": "sol-chunk-2.receipt.json",
+      "request_sha256": "0e2e37761c263b2c9b4bfc429ef672fee7c8be38bc21a6e871f2e5765ccb3640",
+      "usage": {
+        "input_tokens": 47307,
+        "input_tokens_details": {
+          "cache_write_tokens": 47304,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 47304
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 4833,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 52140
+      }
+    },
+    {
+      "name": "sol-chunk-3",
+      "model": "gpt-6.1-sol",
+      "status": "completed",
+      "reasoning": "high",
+      "receipt": "sol-chunk-3.receipt.json",
+      "request_sha256": "2cbb63a9672ccb471ce238746df442d17bd68aa5d8166bce6a96be04be38100b",
+      "usage": {
+        "input_tokens": 32483,
+        "input_tokens_details": {
+          "cache_write_tokens": 32480,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 32480
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 4749,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 37232
+      }
+    },
+    {
+      "name": "sol-chunk-4",
+      "model": "gpt-6.1-sol",
+      "status": "completed",
+      "reasoning": "high",
+      "receipt": "sol-chunk-4.receipt.json",
+      "request_sha256": "1957b86d6f078ccb88a52e9c6de22cc9fda61e747ff0fa8111bb602a50fa3381",
+      "usage": {
+        "input_tokens": 52964,
+        "input_tokens_details": {
+          "cache_write_tokens": 52961,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 52961
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 4715,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 57679
+      }
+    },
+    {
+      "name": "sol-equation-supplement",
+      "model": "gpt-6.1-sol",
+      "status": "completed",
+      "reasoning": "high",
+      "receipt": "sol-equation-supplement.receipt.json",
+      "request_sha256": "65fd7906d625cf7f002c459cdf12a1be8816101516572f05a9968a22d08a5862",
+      "usage": {
+        "input_tokens": 93542,
+        "input_tokens_details": {
+          "cache_write_tokens": 93539,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 93539
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 4584,
+        "output_tokens_details": {
+          "reasoning_tokens": 2070
+        },
+        "total_tokens": 98126
+      }
+    },
+    {
+      "name": "astra-final",
+      "model": "gpt-6-astra",
+      "status": "completed",
+      "reasoning": "xhigh",
+      "receipt": "astra-final.receipt.json",
+      "request_sha256": "bb06841bd1bfa88d12c4603bfacaa67d7dd8fdbe510b4d023fd8434b48c4c28d",
+      "usage": {
+        "input_tokens": 161558,
+        "input_tokens_details": {
+          "cache_write_tokens": 161555,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 161555
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 10270,
+        "output_tokens_details": {
+          "reasoning_tokens": 6214
+        },
+        "total_tokens": 171828
+      }
+    }
+  ],
+  "totals": {
+    "input_tokens": 442442,
+    "output_tokens": 33973,
+    "total_tokens": 476415
+  },
+  "checks": [
+    "Original source hash verified",
+    "Six request/response/visible-answer hashes verified",
+    "Prompt files equal request input text",
+    "Returned models equal requested models",
+    "Every response completed with nonempty visible text",
+    "Every output cap is 128000 tokens",
+    "Math transfer:400 annotations,285 distinct,6405 joined characters"
+  ],
+  "cost_status": "Actual provider token usage recorded. Dollar settlement not obtained; no estimated amount presented as billed.",
+  "scope": "Custody and completed API calls, not verification of the mathematical assertions in the replies."
+}
