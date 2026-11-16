@@ -4223,6 +4223,20 @@
         "WitnessedDifference.ObserverResolution"
       ],
       "receipt": "dag/derivations/06_wdp/paired_partner_return/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.RepairMassBridge",
+      "namespace": "WitnessedDifference.RepairMassBridge.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.CycleRepairOverlap",
+        "WitnessedDifference.SignedCycleWeightBlocks",
+        "WitnessedDifference.MultiplicityNormalization"
+      ],
+      "receipt": "dag/derivations/06_wdp/repair_mass_bridge/lean.json"
     }
   ]
 }
