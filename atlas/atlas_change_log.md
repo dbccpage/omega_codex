@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Common repair on a carrier with two shared vertices
+
+[DER-9156](atlas_claim_ledger.md#der-9156) · [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).
+
 ## Pairwise overlap for supplied repair charts
 
 [DER-9155](atlas_claim_ledger.md#der-9155) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).

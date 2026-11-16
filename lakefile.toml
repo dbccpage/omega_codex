@@ -145,6 +145,7 @@ roots = [
   "WitnessedDifference.ReceiptAdmission",
   "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.FourIntervalGluing",
+  "WitnessedDifference.SharedCarrierGluing",
   "WitnessedDifference.PairedPartnerReturn",
   "WitnessedDifference.RepairMassBridge",
   "WitnessedDifference.ReturnPairingBridge",

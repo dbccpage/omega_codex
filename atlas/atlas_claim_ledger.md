@@ -10207,3 +10207,13 @@ For a supplied scalar field, nonzero total, roots of the normalized weights, and
 For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md) · [Lean](../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/four_interval_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
+
+<a id="der-9156"></a>
+
+## DER-9156 · Common repair on a carrier with two shared vertices
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied finite family of split cycles whose carrier identifies only the common root and common overlap and keeps all strict interiors private to each arc, pairwise joint attainment is equivalent to one rooted carrier potential attaining every independent chart minimum. Lean constructs the potential and checks the original costs. Identifying a third vertex can raise the joint minimum from zero to two in the two unit-price triangle example. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md) · [Lean](../lean4/WitnessedDifference/SharedCarrierGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/shared_carrier_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs).

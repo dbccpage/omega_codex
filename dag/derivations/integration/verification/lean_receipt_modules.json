@@ -4272,6 +4272,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.RepairMassBridge"],
       "receipt": "dag/derivations/06_wdp/four_interval_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.SharedCarrierGluing",
+      "namespace": "WitnessedDifference.SharedCarrierGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "receipt": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json"
     }
   ]
 }

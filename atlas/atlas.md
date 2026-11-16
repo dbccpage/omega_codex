@@ -1708,6 +1708,8 @@ A declared scalar field with the required normalized roots and unit pairs gives 
 
 For three supplied split cycles sharing a root and overlap, pairwise attainment yields one overlap value and a separate attaining potential for each. For four nonempty closed intervals, the twelve directed inequalities give a common point and each is needed in the specified grammar [DER-9155]. [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
 
+Pairwise joint attainment in a supplied finite family of split cycles gives one potential attaining every minimum when only the root and overlap are shared. Identifying another vertex can prevent joint attainment [DER-9156]. [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2350,6 +2352,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
 | [DER-9155 · Pairwise overlap for supplied repair charts](atlas_claim_ledger.md#der-9155) | DERIVED | Obstruction geometry | Yes |
+| [DER-9156 · Common repair on a carrier with two shared vertices](atlas_claim_ledger.md#der-9156) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
