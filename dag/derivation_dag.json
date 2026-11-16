@@ -5489,6 +5489,56 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CheapPhases.CliffordFromBookedPhases",
+      "source": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CheapPhases.SymplecticPresentation",
+      "source": "lean4/CheapPhases/SymplecticPresentation.lean",
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CheapPhases.WeightsFromTable",
+      "source": "lean4/CheapPhases/WeightsFromTable.lean",
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CheapPhases.EighthTurnBoundary",
+      "source": "lean4/CheapPhases/EighthTurnBoundary.lean",
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json",
+      "theorems_checked": 29,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CheapPhases.QutritWigner",
+      "source": "lean4/CheapPhases/QutritWigner.lean",
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -110181,6 +110231,240 @@
       "artifacts": {
         "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
       }
+    },
+    {
+      "id": "DER-9820",
+      "code": "CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES",
+      "title": "The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N23"
+      ],
+      "statement": "In lean4/CheapPhases/CliffordFromBookedPhases.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CheapPhases/CliffordFromBookedPhases.lean",
+        "lean_module": "CheapPhases.CliffordFromBookedPhases",
+        "receipt_json": "dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json",
+        "lean_theorems": [
+          "pvp_eq_zeta8_hadamard",
+          "zeta8_hadamard_square",
+          "clifford_card",
+          "clifford_closed",
+          "clifford_words",
+          "clifford_unitary",
+          "clifford_not_proportional",
+          "pointing_rays_distinct",
+          "clifford_permutes_pointing_rays",
+          "clifford_faithful_on_rays",
+          "pointing_orbit_is_six",
+          "clifford_raw_card",
+          "drop_quarter_turn",
+          "drop_half_swap",
+          "only_V",
+          "only_P"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+        ],
+        "rust_correspondence": "Rebuilds the 24 classes, the 96 raw matrices and the drop-one counts from the scale-2 Gaussian generators."
+      }
+    },
+    {
+      "id": "DER-9821",
+      "code": "CHEAP-PHASES-SYMPLECTIC-PRESENTATION",
+      "title": "Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N23"
+      ],
+      "statement": "In lean4/CheapPhases/SymplecticPresentation.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Each of the 24 classes of DER-9820 conjugates X and Z to signed Paulis; the induced F2 map is one of the 6 symplectic 2x2 matrices, each hit by exactly 4 classes, the classes of I, X, Y, Z act trivially, and the map with signs is faithful (24 = 4 x 6). For two registers the dense 4x4 matrices of V and P on each register and the controlled sign conjugate the Pauli generators to the stated F2 columns; exactly 720 of the 65536 F2 4x4 matrices reproduce the form on every basis pair i < j, and the form is alternating and symmetric on the 16 vectors, so these 720 are exactly the symplectic matrices (the count cuts a branch at the first failing pair), and the five images generate all 720 (36 without the controlled sign). Known results (the Clifford group mod Paulis is Sp(2n, F2)); no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CheapPhases/SymplecticPresentation.lean",
+        "lean_module": "CheapPhases.SymplecticPresentation",
+        "receipt_json": "dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json",
+        "lean_theorems": [
+          "one_conj_signed_pauli",
+          "sp2_card",
+          "one_image_symplectic",
+          "one_image_card",
+          "one_fibres_four",
+          "one_kernel_is_pauli",
+          "one_faithful_with_signs",
+          "two_gate_images",
+          "omega_alt_symm",
+          "sp4_card",
+          "two_generated_card",
+          "two_generated_symplectic",
+          "two_without_cz"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+        ],
+        "rust_correspondence": "Counts Sp(2, F2) and Sp(4, F2) by brute force and regenerates the 720 and 36 closures from the five columns."
+      }
+    },
+    {
+      "id": "DER-9822",
+      "code": "CHEAP-PHASES-WEIGHTS-FROM-TABLE",
+      "title": "Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N23"
+      ],
+      "statement": "In lean4/CheapPhases/WeightsFromTable.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CheapPhases/WeightsFromTable.lean",
+        "lean_module": "CheapPhases.WeightsFromTable",
+        "receipt_json": "dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json",
+        "lean_theorems": [
+          "two_reached",
+          "one_states_card",
+          "two_states_card",
+          "one_exact_closed",
+          "two_exact_closed",
+          "one_distinct",
+          "two_distinct",
+          "one_weights",
+          "two_weights",
+          "two_stabilizer_four",
+          "two_support_from_table"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+        ],
+        "rust_correspondence": "Enumerates stabilizer rays for one to four registers with V, P and CZ and checks uniform weights on affine supports."
+      }
+    },
+    {
+      "id": "DER-9823",
+      "code": "CHEAP-PHASES-EIGHTH-TURN-BOUNDARY",
+      "title": "The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N23"
+      ],
+      "statement": "In lean4/CheapPhases/EighthTurnBoundary.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over Z[zeta8] (the Z8 carrier of DER-262) the eighth turn T = diag(1, zeta8) squares to the quarter turn P, T X T^H is not proportional to I, X, Y or Z (while P X P^H = Y), and with M = sqrt2 H T = [[1, z], [1, -z]] no power M^(n+1) has a zero lower-left entry, so no power of H T is scalar (ht_never_scalar), for every n. The proof writes the lower-left entry as t^n g_n with t = 1 - z and g_n odd under the ring map z -> 1, using 2z = t^2 r and the injectivity of multiplication by t; by contrast (sqrt2 H P)^3 is scalar. Known results (T is outside the Clifford group; H T has infinite order); no novelty is claimed. The complexity reading past the boundary is conditional and only cited. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CheapPhases/EighthTurnBoundary.lean",
+        "lean_module": "CheapPhases.EighthTurnBoundary",
+        "receipt_json": "dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json",
+        "lean_theorems": [
+          "t_sq_eq_p",
+          "txt_not_pauli",
+          "pxp_is_y",
+          "hp_cube_scalar",
+          "mT_def",
+          "z8_ext",
+          "mul_def",
+          "add_def",
+          "m2c",
+          "m2d",
+          "two_z_eq",
+          "cS_succ",
+          "dS_succ",
+          "c_rec",
+          "t_mul_add",
+          "iterT_add",
+          "t_r_comm",
+          "iterT_r",
+          "ttr",
+          "cS_one",
+          "cS_two",
+          "c_eq_iter",
+          "par_add",
+          "par_r",
+          "g_odd",
+          "t_mul_inj",
+          "iterT_inj",
+          "ht_lower_left_ne",
+          "ht_never_scalar"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+        ],
+        "rust_correspondence": "Checks the T X T^H ratio, the nonzero lower-left entries and their odd t-adic quotients for k <= 40, and the scalar cube of sqrt2 H P."
+      }
+    },
+    {
+      "id": "DER-9824",
+      "code": "CHEAP-PHASES-QUTRIT-WIGNER",
+      "title": "Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "N23"
+      ],
+      "statement": "In lean4/CheapPhases/QutritWigner.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Eisenstein integers (DER-347) the Fourier step and the phase step diag(1, 1, w) generate exactly 12 states from |0> up to Q(w) scalars. With the phase-point operators A(a, b)|j> = w^(b (j - a)) |2a - j>, every Wigner numerator is a real Eisenstein integer, and each of the 12 tables is nonnegative, sums to 1 and is uniform on 3 of the 9 points. The state (0, 1, -1) has W(0, 0) = -1/3; the sign step diag(1, 1, -1), which is not cheap (R X R^H is proportional to no X^a Z^b), sends |+> to a table with two entries -1/9; total negative masses 1/3 and 2/9. Fixtures of Gross's theorem for odd N, not the theorem; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CheapPhases/QutritWigner.lean",
+        "lean_module": "CheapPhases.QutritWigner",
+        "receipt_json": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json",
+        "lean_theorems": [
+          "emul_is_der347",
+          "qutrit_states_card",
+          "qutrit_closed",
+          "qutrit_distinct",
+          "wig_real",
+          "qutrit_tables_glue",
+          "strange_negative",
+          "sign_step_negative",
+          "sign_step_not_cheap",
+          "negative_mass_values"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/10_quantum_intake/cheap_phases/README.md"
+        ],
+        "rust_correspondence": "Regenerates the 12 qutrit states, checks their tables, and the two negative-mass controls."
+      }
     }
   ],
   "edges": [
@@ -152423,6 +152707,66 @@
       "to": "OWE-5004",
       "kind": "motivates_bridge",
       "note": "The module H3SeedFifth bears on the fifth seed; its open remainder stays OWE-5004."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9820",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-262",
+      "to": "DER-9820",
+      "kind": "derives",
+      "note": "CheapPhases.CliffordFromBookedPhases imports WitnessedDifference.DropOneImports."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9821",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-9820",
+      "to": "DER-9821",
+      "kind": "derives",
+      "note": "CheapPhases.SymplecticPresentation imports CheapPhases.CliffordFromBookedPhases."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9822",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-9821",
+      "to": "DER-9822",
+      "kind": "derives",
+      "note": "CheapPhases.WeightsFromTable imports CheapPhases.SymplecticPresentation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9823",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-262",
+      "to": "DER-9823",
+      "kind": "derives",
+      "note": "CheapPhases.EighthTurnBoundary imports WitnessedDifference.DropOneImports."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9824",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-347",
+      "to": "DER-9824",
+      "kind": "derives",
+      "note": "CheapPhases.QutritWigner imports WitnessedDifference.QuadraticPathSum."
     }
   ],
   "admissions_catalog": {
@@ -152524,7 +152868,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 642,
+      "count": 647,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -152537,9 +152881,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 642 derived results (checked by 12993 constructive Lean 4.33.0 theorems across 514 modules with 100% theorem coverage and Rust check programs), 2507 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 647 derived results (checked by 13072 constructive Lean 4.33.0 theorems across 519 modules with 100% theorem coverage and Rust check programs), 2507 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2494 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3159-node derivation DAG is explicitly typed as DERIVED (642), OWED (2507), or IMAGINED (10), all 12993 theorems across 514 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3164-node derivation DAG is explicitly typed as DERIVED (647), OWED (2507), or IMAGINED (10), all 13072 theorems across 519 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

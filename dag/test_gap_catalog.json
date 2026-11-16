@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3159 Derivation DAG Nodes",
-  "generated_at": "2026-11-16T21:24:27.441075+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3164 Derivation DAG Nodes",
+  "generated_at": "2026-11-16T21:45:42.123971+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3159 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3164 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,8 +133,8 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3159,
-    "perfected_nodes": 576,
+    "total_nodes_audited": 3164,
+    "perfected_nodes": 581,
     "conditionally_perfected_nodes": 8,
     "non_perfected_nodes": 2575,
     "nodes_missing_standalone_rust_mechanization": 7,
@@ -144,7 +144,7 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 189,
+    "existing_tests_with_sufficient_execution_evidence": 194,
     "existing_tests_with_insufficient_execution_evidence": 155
   },
   "nodes": {
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 672
+        "outgoing_edge_count": 677
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -31188,7 +31188,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 10,
-        "outgoing_edge_count": 16
+        "outgoing_edge_count": 18
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -33167,7 +33167,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -138220,6 +138220,251 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9820": {
+      "id": "DER-9820",
+      "code": "CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)",
+      "current_coverage": {
+        "lean_theorems_count": 16,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9821": {
+      "id": "DER-9821",
+      "code": "CHEAP-PHASES-SYMPLECTIC-PRESENTATION",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))",
+      "current_coverage": {
+        "lean_theorems_count": 13,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9822": {
+      "id": "DER-9822",
+      "code": "CHEAP-PHASES-WEIGHTS-FROM-TABLE",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)",
+      "current_coverage": {
+        "lean_theorems_count": 11,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9823": {
+      "id": "DER-9823",
+      "code": "CHEAP-PHASES-EIGHTH-TURN-BOUNDARY",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order",
+      "current_coverage": {
+        "lean_theorems_count": 29,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
+    "DER-9824": {
+      "id": "DER-9824",
+      "code": "CHEAP-PHASES-QUTRIT-WIGNER",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
+          "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
       "adversarial_review": "PENDING"
     }
   }

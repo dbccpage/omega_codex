@@ -5066,6 +5066,66 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json"
+    },
+    {
+      "module": "CheapPhases.CliffordFromBookedPhases",
+      "namespace": "CheapPhases.M1.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.DropOneImports"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/lean.json"
+    },
+    {
+      "module": "CheapPhases.SymplecticPresentation",
+      "namespace": "CheapPhases.M2.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "CheapPhases.CliffordFromBookedPhases"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/lean.json"
+    },
+    {
+      "module": "CheapPhases.WeightsFromTable",
+      "namespace": "CheapPhases.M3.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "CheapPhases.SymplecticPresentation"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/lean.json"
+    },
+    {
+      "module": "CheapPhases.EighthTurnBoundary",
+      "namespace": "CheapPhases.M4.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.DropOneImports"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/lean.json"
+    },
+    {
+      "module": "CheapPhases.QutritWigner",
+      "namespace": "CheapPhases.M5.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.QuadraticPathSum"
+      ],
+      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/lean.json"
     }
   ]
 }

@@ -1,5 +1,12 @@
 # Atlas change log
 
+## Cheap phases: which booked phases simulate cheaply
+
+[DER-9820 to DER-9824](atlas_claim_ledger.md#der-9820) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md).
+
+Registered the five cheap-phases Lean modules (attack plan M1 to M5) under `lean4/CheapPhases/`, one node each, with receipts (79 theorems, axioms within propext and Quot.sound), a Rust replay that extends the stabilizer-weight check to four registers, and two statement mutations per module. Recovered from the booked half steps, not imported: the single-qubit Clifford group (24 classes, 6 pointing rays), Sp(4, F2) (720), Gottesman-Knill weights (6 and 60 states in Lean; 1080 and 36720 in Rust), the T boundary (H T has infinite order, for every power), and the qutrit Wigner fixtures (12 gluing tables, negative mass 1/3 and 2/9 past them). Status: known results, verified; no novelty is claimed. The complexity reading past the boundary stays conditional and cited.
+
+
 ## H3V7N5QF frozen
 
 On 16 November 2026 H3V7N5QF was frozen at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38` until Jeremy unfreezes it. The fifteen partial seeds stay owed on OWE-5000 through OWE-5022. See `dag/derivations/integration/h3_completion_2026-11-15/FROZEN.md`.
