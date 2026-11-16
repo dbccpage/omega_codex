@@ -292,6 +292,9 @@ fn campaign_run(args: &[std::ffi::OsString]) -> Result<(), String> {
             let mut request = provider.request(model.id(), &scenario, limit, effort);
             if matches!(provider, Provider::OpenAi) {
                 request["service_tier"] = json!("default");
+                request["truncation"] = json!("disabled");
+                // An explicit cache mode with no breakpoints avoids paid writes.
+                request["prompt_cache_options"] = json!({ "mode": "explicit" });
             }
             let request_sha256 = format!("{:x}", Sha256::digest(request.to_string()));
             let (reservation, reply) = ledger.reserve_and_run(bound, &request_sha256, |slot| {
@@ -326,9 +329,23 @@ fn campaign_run(args: &[std::ffi::OsString]) -> Result<(), String> {
                 limit,
                 effort,
                 &output,
-            )
+            )?;
+            require_completed_campaign_answer(&provider, &reply)
         }
         _ => Err("unknown campaign command".into()),
+    }
+}
+
+fn require_completed_campaign_answer(provider: &Provider, reply: &Value) -> Result<(), String> {
+    let (text, finish) = provider.text_and_finish(reply);
+    let completed = match provider {
+        Provider::Anthropic => finish == "end_turn",
+        Provider::OpenAi => finish == "completed",
+    };
+    if completed && text.iter().any(|block| !block.trim().is_empty()) {
+        Ok(())
+    } else {
+        Err("campaign returned no complete visible answer; see the saved receipt".into())
     }
 }
 
@@ -424,8 +441,8 @@ fn write_receipt(
         return Err("provider returned a different model; review the configuration".into());
     }
 
-    let (text, finish) = provider.text_and_finish(&reply);
-    let receipt = json!({
+    let (text, finish) = provider.text_and_finish(reply);
+    let mut receipt = json!({
         "schema": "omega-codex.first-things-review/1",
         "provider": provider.name(),
         "requested_model": model,
@@ -439,6 +456,9 @@ fn write_receipt(
         "usage": reply["usage"],
         "answer": text.join("\n\n"),
     });
+    if let Some(reason) = reply["incomplete_details"]["reason"].as_str() {
+        receipt["incomplete_reason"] = json!(reason);
+    }
     let mut destination = fs::OpenOptions::new()
         .write(true)
         .create_new(true)
@@ -467,6 +487,30 @@ fn main() -> std::process::ExitCode {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn campaign_requires_completed_visible_answers() {
+        let mut reply = json!({
+            "status": "incomplete",
+            "incomplete_details": { "reason": "max_output_tokens" },
+            "output": [{ "type": "message", "content": [
+                { "type": "output_text", "text": "partial answer" }
+            ] }]
+        });
+        assert!(require_completed_campaign_answer(&Provider::OpenAi, &reply).is_err());
+        reply["status"] = json!("completed");
+        assert!(require_completed_campaign_answer(&Provider::OpenAi, &reply).is_ok());
+        reply["output"][0]["content"][0]["text"] = json!(" ");
+        assert!(require_completed_campaign_answer(&Provider::OpenAi, &reply).is_err());
+
+        let mut reply = json!({
+            "stop_reason": "max_tokens",
+            "content": [{ "type": "text", "text": "partial answer" }]
+        });
+        assert!(require_completed_campaign_answer(&Provider::Anthropic, &reply).is_err());
+        reply["stop_reason"] = json!("end_turn");
+        assert!(require_completed_campaign_answer(&Provider::Anthropic, &reply).is_ok());
+    }
 
     #[test]
     fn anthropic_stream_preserves_visible_blocks_and_thinking_only_stops() {
