@@ -70,7 +70,7 @@ fn mul2(a: &[[GI; 2]; 2], b: &[[GI; 2]; 2]) -> [[GI; 2]; 2] {
 
 /// Classes up to the units, via the ray normal form of the four entries.
 fn one_register_classes(gens: &[[[GI; 2]; 2]], quotient: bool) -> usize {
-    let id = [[(2, 0), (0, 0)], [(0, 0), (2, 0)]];
+    let unit = [[(2, 0), (0, 0)], [(0, 0), (2, 0)]];
     let key = |m: &[[GI; 2]; 2]| -> Vec<GI> {
         let flat = vec![m[0][0], m[0][1], m[1][0], m[1][1]];
         if quotient {
@@ -80,8 +80,8 @@ fn one_register_classes(gens: &[[[GI; 2]; 2]], quotient: bool) -> usize {
         }
     };
     let mut seen = HashSet::new();
-    let mut front = vec![id];
-    seen.insert(key(&id));
+    let mut front = vec![unit];
+    seen.insert(key(&unit));
     while let Some(m) = front.pop() {
         for g in gens {
             let n = mul2(&m, g);
@@ -129,9 +129,9 @@ fn compose(m: &[u32; 4], g: &[u32; 4]) -> [u32; 4] {
 }
 
 fn generated(gens: &[[u32; 4]]) -> usize {
-    let id = [1, 2, 4, 8];
-    let mut seen = HashSet::from([id]);
-    let mut front = vec![id];
+    let unit = [1, 2, 4, 8];
+    let mut seen = HashSet::from([unit]);
+    let mut front = vec![unit];
     while let Some(m) = front.pop() {
         for g in gens {
             let n = compose(&m, g);
