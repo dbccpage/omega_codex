@@ -1,6 +1,6 @@
 # Cognitive warfare migration progress
 
-M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M07 is done. M08 through M35 are not done.
+M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M07 is done. M08 is done. M09 through M35 are not done.
 
 | id | theme | status |
 |---|---|---|
@@ -11,7 +11,7 @@ M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M0
 | M05 | papers 004-008 institutional, warfare, observer, and first-contact drafts | done |
 | M06 | papers 009-014 warrant, inquiry, correction, and evaluation drafts | done |
 | M07 | research dossiers, curriculum, and archive indexes | done |
-| M08 | atlas spine manuscript and claim ledger | not done |
+| M08 | atlas spine manuscript and claim ledger | done |
 | M09 | code manipulation arena | not done |
 | M10 | perception divergence cascades | not done |
 | M11 | deficiency LP and bounded loss | not done |

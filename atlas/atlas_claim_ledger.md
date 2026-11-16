@@ -40013,3 +40013,77 @@ Verification logs, release JSON, wheel logs, supplied-packet scripts, and dossie
 The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10535"></a>
+
+## DER-10535 · Report fibre and authorization fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On Bool reports, a postprocessor of equal reports stays equal, and no Bool map sends one report to both true and false. The constant report true on both states differs from the identity answer. Discrepancy 3 is above tolerance 2 and is not above tolerance 4. Authorization is the conjunction of the evaluation flag and the mandate: true with false is refused, and true with true is accepted. The three sets {0,1}, {1,2}, and {0,2} meet in pairs and have empty total intersection at 0, 1, and 2. An occupied fibre whose report is true and whose correctness flag is false is refused, and an unoccupied report false is accepted. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10536"></a>
+
+## DER-10536 · CHSH score and click numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For every assignment of four Bool bits, with true read as +1 and false as -1, the CHSH combination a0*(b0+b1)+a1*(b0-b1) equals 2 or -2. The archived scores satisfy 344 > 2*125 and 14 > 2*5. The cleared-denominator arithmetic gives (4*125-344)/2 = 78 and 125-78 = 47, with repair numerator 2*47 = 94, and (4*5-14)/2 = 3 and 5-3 = 2, with repair numerator 2*2 = 4. The nine-context count satisfies 9 = 2*4+1, 9-2*4 = 1, 9-2*3 = 3, and 9 differs from 2*0 through 2*4 while 2*5 exceeds 9 and 9 % 2 = 1. Eighteen rays equal 2*9. The star edge-mismatch numeral 2 differs from 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general CHSH argument stays at DER-200.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10537"></a>
+
+## DER-10537 · Ranking, stopping, and cochain numerals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The three edges 0 to 1, 1 to 2, and 2 to 0 form a cycle only when all three are present; each pair that drops one edge is open. A cover of length 3 is shorter than the four reports 0<1<2<3. On a joint carrier of size 2*3 = 6, the code of each index below 6 is that index, and index 6 repeats index 0. The alternating trace agrees at lag 2 and disagrees between the two residues. The budget numerals satisfy 3+2 <= 5, 4+1 = 3+2, 2*(1+1) = 4, 3*3 = 9, and min(4,2) = 2. For all integers a, b, and c, the coboundary sum (b-a)+(c-b)+(a-c) equals 0. The filled triangle 0+0+0 equals 0, the unfilled circulation 1 differs from 0, and stale opposite edges 1+(-1) equal 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general cochain and ranking arguments stay at DER-52.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10538"></a>
+
+## DER-10538 · Ledger status numerals sum to the stated total
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The fifteen status numerals in the source ledger header sum to 40781. The source-claim review numeral 27109 differs from 40781. The finite Rust replay numeral 1 differs from 40781. The Lean replay numeral 599 and the source-bound receipt numeral 725 sum to 1324. The change log has 111 section headings, and 111 differs from 40781. The state-pair numeral 2^16 equals 65536, and adaptive depth 2 is below panel size 3. These are arithmetic identities of the stated numerals in CognitiveWarfare.AtlasSpineLinks. They are not a replay of the 40781 rows. Individual rows stay at OWE-8022. Relational checks stay at DER-154.
+
+- Lean: `CognitiveWarfare.AtlasSpineLinks`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8021"></a>
+
+## OWE-8021 · Manuscript prose stays unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Institutional growth, actor narratives, and the embedded paper bodies in the atlas spine are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The fibre fixtures are DER-10535. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8022"></a>
+
+## OWE-8022 · Individual ledger rows stay owed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The 40781 ledger rows are provenance and review obligations, not checked theorems in CognitiveWarfare.AtlasSpineLinks. They stay owed. The status sum is DER-10538. Relational checks stay at DER-154.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8023"></a>
+
+## OWE-8023 · Change-log replay pointers stay observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The change log section list, 111 headings, records host notes about later replays. Those notes are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The spine numerals are DER-10536 and DER-10537. The general cochain argument stays at DER-52.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
