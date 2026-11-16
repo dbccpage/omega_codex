@@ -702,4 +702,5 @@ roots = [
 [[lean_lib]]
 name = "CognitiveWarfare"
 srcDir = "lean4"
-roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual"]
+roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions"]
+

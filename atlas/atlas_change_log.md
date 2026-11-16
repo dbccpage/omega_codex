@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Paper 002 institutions that can know
+
+[DER-10513](atlas_claim_ledger.md#der-10513) through [DER-10516](atlas_claim_ledger.md#der-10516), with [OWE-8006](atlas_claim_ledger.md#owe-8006), [OWE-8007](atlas_claim_ledger.md#owe-8007), and [OWE-8008](atlas_claim_ledger.md#owe-8008). [Derivation](../dag/derivations/cw_migration/der_10513_paper002_institutions.md).
+
+Added the relative separation check, the Nat-pair decoder, the joint chain, and the mandate and access-cut fixtures. Variance, host logs, and the choice-bearing image decoder stay owed. The fixed-bit side bound remains at DER-209.
+
 ## Paper 001 contextual prediction and self-certification
 
 [DER-10509](atlas_claim_ledger.md#der-10509) through [DER-10512](atlas_claim_ledger.md#der-10512), with [OWE-8003](atlas_claim_ledger.md#owe-8003), [OWE-8004](atlas_claim_ledger.md#owe-8004), and [OWE-8005](atlas_claim_ledger.md#owe-8005). [Derivation](../dag/derivations/cw_migration/der_10509_paper001_contextual.md).
@@ -681,3 +687,5 @@ Added [corrected Rust reproduction instructions](archive/projection_obstruction/
 ## 2026-11-15 · Genesis-Ongoing archive gate
 
 Filed the GitHub pin `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38` against the historical archive. 1779 of 1897 tracked archive paths match the pin after newline normalization. The 123 pin files that differ, or that the archive does not contain, are in [genesis_ongoing_pin_e38945d](archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/PIN_DELTA.md), with SHA-256 sums. The historical archive was not edited. The [archive gate](../dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md) lists all 1902 pin files and the 25 seeds that are not yet full Omega derivations. No DAG node, claim-ledger entry, Lean file, or Rust check was added.
+
+

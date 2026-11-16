@@ -4830,6 +4830,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.Paper002Institutions",
+      "source": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+      "receipt": "dag/derivations/cw_migration/paper002_institutions_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -106130,6 +106140,206 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10513",
+      "code": "CW-M03-INVARIANT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Relative separation and a failed scan is not a certificate",
+      "statement": "If an admitted relation preserves a supplied invariant and the invariant values differ, the pair is not admitted. On Bool, equality of the bit refuses true against false. A Nat separation status returns no-admitted when the preservation flag is false, certified-distinct when the flag is true and the values differ, and no-admitted when the values agree. A scan of [false, false] returns no-admitted, the empty scan is not certified-distinct, and appending true changes the scan to found. A failed scan of a supplied list is not a certificate about an element outside that list. The statement is about supplied Bool and Nat data in CognitiveWarfare.Paper002Institutions.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+        "lean_module": "CognitiveWarfare.Paper002Institutions",
+        "receipt_json": "dag/derivations/cw_migration/paper002_institutions_verification.json",
+        "lean_theorems": [
+          "failed_pair_is_not_a_certificate",
+          "empty_search_is_not_certified",
+          "found_outside_a_failed_prefix",
+          "relative_non_identification",
+          "bool_values_separate",
+          "unverified_is_not_certified",
+          "verified_difference_is_certified",
+          "verified_equality_is_not_certified"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper002.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10514",
+      "code": "CW-M03-LIST-DECODER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Nat-pair consistency, sum-versus-order collision, and profile split",
+      "statement": "On a list of Nat pairs, consistency means a repeated first component carries the same second component. The tail of a consistent cons is consistent, a stored answer agrees with the head, and the head lookup returns that answer. Nat.beq is reflexive. A total decoder cannot send one compression to two answers. The rows [(2, 0), (2, 1)] are inconsistent. The bit triples (true, false, false) and (false, true, false) have the same sum and distinct packs. A two-question profile is stable on a compression exactly when each question is. The fixed-bit side bound and the 216-case count remain at DER-209. This node does not restate that bound.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+        "lean_module": "CognitiveWarfare.Paper002Institutions",
+        "receipt_json": "dag/derivations/cw_migration/paper002_institutions_verification.json",
+        "lean_theorems": [
+          "consistent_tail",
+          "stored_answer_agrees",
+          "nat_beq_refl",
+          "lookup_head",
+          "collision_blocks",
+          "vote_count_inconsistent",
+          "same_sum_different_order",
+          "profile_splits",
+          "profile_not_constant"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper002.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10515",
+      "code": "CW-M03-JOINT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "An empty joint chain, list intersection, and axis coverage",
+      "statement": "Every Bool triple fails the three constraints of equality on the first pair, equality on the second pair, and inequality on the closing pair. The witnesses are (false, false, false), (false, false, true), and (false, true, true). An equality cycle a = b, b = c, and c different from a is empty. Membership in every supplied Nat list implies membership in the head list. Token 0 sits in both [[0, 1], [0, 2]] and token 1 does not. The lists [[0], [1]] share neither token. The shared token does not identify reason codes 1 and 2. The relations [(0, 0), (1, 1)] and [(0, 1), (1, 0)] hit both 0 and 1 on each axis. These are finite Bool and Nat checks, not a claim about institutional authority.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+        "lean_module": "CognitiveWarfare.Paper002Institutions",
+        "receipt_json": "dag/derivations/cw_migration/paper002_institutions_verification.json",
+        "lean_theorems": [
+          "joint_chain_empty",
+          "pair_locals",
+          "equality_cycle_false",
+          "shutdown_in_both",
+          "repair_not_shared",
+          "opposed_actions_empty",
+          "in_all_implies_head",
+          "reasons_stay_distinct",
+          "projections_cover"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper002.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10516",
+      "code": "CW-M03-MANDATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "A Nat mandate gate and a finite access cut",
+      "statement": "A Nat mandate gate accepts action 7, executor 1, time 10, identifier 1, expiry 20, and a true verification flag. It refuses a missing mandate, a false flag, action 8, executor 2, and time 20. Acceptance of action 7 does not accept action 8. On the path 0 to 1 to 2, fuel 4 reaches 2. Deleting the edge from 0 leaves the edge from 1 to 2 and drops that reach. The path 0 to 3 to 2 reaches 2 again. The archive token 2 is still the successor of 1 after the cut. This is a token gate and a finite path, not an authorization and not an institutional collapse.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+        "lean_module": "CognitiveWarfare.Paper002Institutions",
+        "receipt_json": "dag/derivations/cw_migration/paper002_institutions_verification.json",
+        "lean_theorems": [
+          "missing_mandate_refuses",
+          "unsigned_refuses",
+          "signed_accepts",
+          "wrong_action_refuses",
+          "wrong_executor_refuses",
+          "expired_refuses",
+          "cut_drops_reach",
+          "repair_restores_reach",
+          "archive_edge_remains"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper002.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8006",
+      "code": "CW-M03-NONFINITE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Variance and institutional hypotheses stay unformalized",
+      "statement": "Variance identities, named capacity lists, belonging and mediation stories, a proposed council protocol, and imported background readings in the paper 002 archive are not finite theorems. They stay owed because they are statistical, empirical, or institutional hypotheses rather than statements about a finite carrier in CognitiveWarfare.Paper002Institutions. The checked Nat and Bool fixtures are DER-10513, DER-10514, DER-10515, and DER-10516.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8007",
+      "code": "CW-M03-HOST-LOGS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Paper 002 host logs are observations",
+      "statement": "Paper 002 citation files, deposit tooling, render receipts, census scripts, and package logs are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper002Institutions.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8008",
+      "code": "CW-M03-CHOICE-DECODER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "The choice-bearing image decoder stays unported",
+      "statement": "The source image decoder selects a fiber element by a choice principle and is not ported. The fixed-bit side bound and the 216-case count remain at DER-209, which already carries the monograph and the source core. Those lines are not theorems of CognitiveWarfare.Paper002Institutions.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -147436,6 +147646,90 @@
       "to": "OWE-8005",
       "kind": "motivates_bridge",
       "note": "Statistical readings stay owed beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10513",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the Bool invariant separation."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10513",
+      "kind": "extends_to",
+      "note": "Records a Bool invariant separation beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10514",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the Nat pair decoder."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10514",
+      "kind": "extends_to",
+      "note": "Records a Nat pair decoder beside the fixed-bit bound at DER-209, without restating that bound."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10515",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the joint constraint checks."
+    },
+    {
+      "from": "DER-349",
+      "to": "DER-10515",
+      "kind": "extends_to",
+      "note": "Records a finite joint-constraint obstruction beside the accountability instances at DER-349."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10516",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the Nat mandate gate."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10516",
+      "kind": "extends_to",
+      "note": "Records a Nat mandate gate and a finite access cut beside the contract reading at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8006",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the non-finite institutional hypotheses."
+    },
+    {
+      "from": "DER-209",
+      "to": "OWE-8006",
+      "kind": "motivates_bridge",
+      "note": "Statistical and institutional hypotheses stay owed beside the finite bound at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8007",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the paper 002 host logs."
+    },
+    {
+      "from": "DER-209",
+      "to": "OWE-8007",
+      "kind": "motivates_bridge",
+      "note": "Deposit logs sit beside the checked finite bound at DER-209 and stay owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8008",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unported image decoder."
+    },
+    {
+      "from": "DER-209",
+      "to": "OWE-8008",
+      "kind": "motivates_bridge",
+      "note": "The choice-bearing image decoder stays owed; the fixed-bit bound remains at DER-209."
     }
   ],
   "admissions_catalog": {
@@ -147537,11 +147831,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 579,
+      "count": 583,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2490,
+      "count": 2493,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -147550,9 +147844,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 579 derived results (checked by 11531 constructive Lean 4.33.0 theorems across 440 modules with 100% theorem coverage and Rust check programs), 2490 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2477 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3079-node derivation DAG is explicitly typed as DERIVED (579), OWED (2490), or IMAGINED (10), all 11531 theorems across 440 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 583 derived results (checked by 11566 constructive Lean 4.33.0 theorems across 441 modules with 100% theorem coverage and Rust check programs), 2493 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2480 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3086-node derivation DAG is explicitly typed as DERIVED (583), OWED (2493), or IMAGINED (10), all 11566 theorems across 441 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

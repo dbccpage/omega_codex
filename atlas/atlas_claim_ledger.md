@@ -38572,3 +38572,79 @@ Paper 001 host trial logs, deposit tooling, native logs, and campaign prose are 
 The static fibre criterion remains at DER-117 and TFQ-0626, the query budget remains at DER-152, and the contract reading remains at DER-153. Statistical and institutional readings of those files stay owed because they are not finite theorems.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10513"></a>
+
+## DER-10513 · Relative separation and a failed scan is not a certificate
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If an admitted relation preserves a supplied invariant and the invariant values differ, the pair is not admitted. On Bool, equality of the bit refuses true against false. A Nat separation status returns no-admitted when the preservation flag is false, certified-distinct when the flag is true and the values differ, and no-admitted when the values agree. A scan of [false, false] returns no-admitted, the empty scan is not certified-distinct, and appending true changes the scan to found. A failed scan of a supplied list is not a certificate about an element outside that list.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Receipt: [paper002_institutions_verification.json](../dag/derivations/cw_migration/paper002_institutions_verification.json)
+- Note: [der_10513_paper002_institutions.md](../dag/derivations/cw_migration/der_10513_paper002_institutions.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10514"></a>
+
+## DER-10514 · Nat-pair consistency, sum-versus-order collision, and profile split
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+On a list of Nat pairs, consistency means a repeated first component carries the same second component. The tail of a consistent cons is consistent, a stored answer agrees with the head, and the head lookup returns that answer. A total decoder cannot send one compression to two answers. The rows [(2, 0), (2, 1)] are inconsistent. The bit triples (true, false, false) and (false, true, false) have the same sum and distinct packs. A two-question profile is stable on a compression exactly when each question is. The fixed-bit side bound and the 216-case count remain at DER-209.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10515"></a>
+
+## DER-10515 · An empty joint chain, list intersection, and axis coverage
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Every Bool triple fails the three constraints of equality on the first pair, equality on the second pair, and inequality on the closing pair. Each pair of those constraints has a witness. An equality cycle a = b, b = c, and c different from a is empty. Membership in every supplied Nat list implies membership in the head list. Token 0 sits in both supplied lists and token 1 does not. Two opposed singleton lists share neither token. The shared token does not identify two distinct reason codes. Two binary relations hit both values on each axis. These are finite Bool and Nat checks, not a claim about institutional authority.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10516"></a>
+
+## DER-10516 · A Nat mandate gate and a finite access cut
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A Nat mandate gate accepts action 7, executor 1, time 10, identifier 1, expiry 20, and a true verification flag. It refuses a missing mandate, a false flag, action 8, executor 2, and time 20. Acceptance of action 7 does not accept action 8. On the path 0 to 1 to 2, fuel 4 reaches 2. Deleting the edge from 0 leaves the edge from 1 to 2 and drops that reach. The path 0 to 3 to 2 reaches 2 again. The archive token 2 is still the successor of 1 after the cut. This is a token gate and a finite path, not an authorization and not an institutional collapse.
+
+- Lean: `CognitiveWarfare.Paper002Institutions`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8006"></a>
+
+## OWE-8006 · Variance and institutional hypotheses stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Variance identities, named capacity lists, belonging and mediation stories, a proposed council protocol, and imported background readings in the paper 002 archive are not finite theorems. They stay owed because they are statistical, empirical, or institutional hypotheses rather than statements about a finite carrier in CognitiveWarfare.Paper002Institutions. The checked Nat and Bool fixtures are DER-10513, DER-10514, DER-10515, and DER-10516.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8007"></a>
+
+## OWE-8007 · Paper 002 host logs are observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 002 citation files, deposit tooling, render receipts, census scripts, and package logs are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper002Institutions.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8008"></a>
+
+## OWE-8008 · The choice-bearing image decoder stays unported
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The source image decoder selects a fiber element by a choice principle and is not ported. The fixed-bit side bound and the 216-case count remain at DER-209, which already carries the monograph and the source core. Those lines are not theorems of CognitiveWarfare.Paper002Institutions.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
