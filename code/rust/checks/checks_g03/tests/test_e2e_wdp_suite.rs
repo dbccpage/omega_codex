@@ -1065,6 +1065,45 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
     assert_eq!(owed, expected);
 }
 
+#[test]
+fn tier1_f12_intake_bridge_census() {
+    let intake: BTreeSet<String> =
+        (3001..=4999).chain(6000..=6400).map(|k| format!("OWE-{k:02}")).collect();
+    let mut from_neighbor = BTreeSet::new();
+    let mut bears_on_imagined = BTreeSet::new();
+    for e in dag().g("edges").items() {
+        if e.g("kind").as_str() != Some("motivates_bridge") {
+            continue;
+        }
+        let from = text(e.g("from"));
+        let to = text(e.g("to"));
+        let note = text(e.g("note"));
+        if intake.contains(to) && !intake.contains(from) {
+            assert!(note.starts_with("Recovered claim that belongs next to "), "{from} -> {to}: {note}");
+            assert!(from_neighbor.insert(to.to_string()), "{to} has two neighbor arrows");
+        }
+        if intake.contains(from) {
+            assert!(to.starts_with("IMG-"), "{from} -> {to} is not an imagined node");
+            assert!(note.starts_with("Recovered claim that bears on "), "{from} -> {to}: {note}");
+            assert!(bears_on_imagined.insert(from.to_string()), "{from} has two imagined arrows");
+        }
+    }
+    assert!(from_neighbor.is_disjoint(&bears_on_imagined));
+    assert_eq!(from_neighbor.len(), 2186);
+    assert_eq!(bears_on_imagined.len(), 134);
+    assert_eq!(intake.len() - from_neighbor.len() - bears_on_imagined.len(), 80);
+    let hub = dag()
+        .g("nodes")
+        .items()
+        .iter()
+        .find(|n| n.g("id").as_str() == Some("OWE-3000"))
+        .unwrap();
+    let statement = text(hub.g("statement"));
+    assert!(statement.contains(
+        "2,186 of them have a motivates_bridge from the node the claim belongs next to, and 134 have a motivates_bridge to an imagined node they bear on. The other 80 have no such arrow yet."
+    ));
+}
+
 // F13: receipts and axiom dependencies
 #[test]
 fn tier1_f13_module_receipt_census() {

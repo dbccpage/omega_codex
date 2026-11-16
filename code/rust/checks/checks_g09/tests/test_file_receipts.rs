@@ -33,15 +33,17 @@ fn lf_sha256(bytes: &[u8]) -> String {
     sha256_hex(&out)
 }
 
-fn tracked_files(root: &Path) -> Option<Vec<String>> {
+fn tracked_files(root: &Path) -> Vec<String> {
     let out = Command::new("git")
         .args(["ls-files", "-z", "--", "dag/derivations"])
         .current_dir(root)
         .output()
-        .ok()?;
-    if !out.status.success() {
-        return None;
-    }
+        .unwrap_or_else(|e| panic!("git ls-files failed to start: {e}"));
+    assert!(
+        out.status.success(),
+        "git ls-files failed: {}",
+        String::from_utf8_lossy(&out.stderr)
+    );
     let mut files: Vec<String> = out
         .stdout
         .split(|b| *b == 0)
@@ -50,7 +52,7 @@ fn tracked_files(root: &Path) -> Option<Vec<String>> {
         .filter(|p| p != MANIFEST)
         .collect();
     files.sort();
-    Some(files)
+    files
 }
 
 fn rows(root: &Path) -> BTreeMap<String, Vec<String>> {
@@ -76,10 +78,7 @@ fn rows(root: &Path) -> BTreeMap<String, Vec<String>> {
 #[test]
 fn every_tracked_file_has_a_current_receipt() {
     let root = repo_root();
-    let Some(files) = tracked_files(&root) else {
-        eprintln!("git is not available; the receipt set check needs the tracked file list");
-        return;
-    };
+    let files = tracked_files(&root);
     let rows = rows(&root);
     let missing: Vec<&String> = files.iter().filter(|f| !rows.contains_key(*f)).collect();
     let extra: Vec<&String> = rows.keys().filter(|p| files.binary_search(p).is_err()).collect();
