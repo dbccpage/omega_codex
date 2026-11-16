@@ -11,7 +11,7 @@ A milestone is done only when this file says done. The lowest milestone that is 
 - M02 paper 001 contextual prediction and self-certification: done
 - M03 paper 002 institutions that can know: done
 - M04 paper 003 Bell extensions and research history: done
-- M05 papers 004-008 institutional, warfare, observer, and first-contact drafts: not done
+- M05 papers 004-008 institutional, warfare, observer, and first-contact drafts: done
 - M06 papers 009-014 warrant, inquiry, correction, and evaluation drafts: not done
 - M07 research dossiers, curriculum, and archive indexes: not done
 - M08 atlas spine manuscript and claim ledger: not done
