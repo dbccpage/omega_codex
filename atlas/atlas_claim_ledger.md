@@ -40363,3 +40363,273 @@ The contract nf.derivation.scnf declares this proof obligation, whitespace colla
 The contract nf.derivation.sernf declares this proof obligation, whitespace collapsed: id sernf.split_retraction_identity, status upstream_theorem, ref 002_s_n, section grammar/sn.ebnf. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7300"></a>
+
+## OWE-7300 · Open GBQNF obligation on the Stokes nilpotence identity
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.stokes_nilpotence_identity, status upstream_theorem, ref 19L57G1, section lean4/Derivation/BoundaryCancellation.lean. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7301"></a>
+
+## OWE-7301 · Open GBQNF obligation on coboundary repair soundness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.coboundary_repair_soundness, status upstream_theorem, ref coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean, statement An exact defect (omega = d0 alpha) preserves target state invariants under incremental repair. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7302"></a>
+
+## OWE-7302 · Open MSSN boundary-quotient obligation on nilpotence
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7303"></a>
+
+## OWE-7303 · Open MSSN boundary-quotient obligation on exactness solvability
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.exactness_solvability, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13 (finite examples; general exact-solver obligations remain separate). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7304"></a>
+
+## OWE-7304 · Open MSSN boundary-quotient obligation on an unverified receipt firewall
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.receipt_unverified_firewall, status theorem_shaped, ref ow/omega_engine_pfp_v0.2/grammar/README.md, section Source and wire boundaries. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7305"></a>
+
+## OWE-7305 · Open EQNF obligation on the claim-hygiene invariant
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.coda.eqnf declares this proof obligation, whitespace collapsed: id eqnf.claim_hygiene_invariant, status declared_upstream, ref AGENTS.md, section Claim Hygiene Rule. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7306"></a>
+
+## OWE-7306 · Open EFNF obligation on a permission-soundness precondition
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.permission_soundness_precondition, status open_proof_obligation, note Independent verification that pi_U correctly implements declared authorization policy. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7307"></a>
+
+## OWE-7307 · Open EFNF obligation on a typed commutation square
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.typed_commutation_square, status theorem_shaped, statement pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound projections. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7308"></a>
+
+## OWE-7308 · Open schema-totality obligation on semantic fourth through sixth forms
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.operational.schema-totality declares this proof obligation, whitespace collapsed: id sql_totality.semantic_nf4_nf5_nf6, status open, statement Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7309"></a>
+
+## OWE-7309 · Open TSNF obligation on the boundary nilpotence identity
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.boundary_nilpotence_identity, status machine_checked, ref coda_all_universe/1_the_tower/2_mathematics/lean4/k_simplex_homology.lean, statement Boundary of boundary vanishes identically on any oriented k-simplex. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7310"></a>
+
+## OWE-7310 · Open TSNF obligation on Euler-Poincare invariance
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.euler_poincare_invariance, status open_proof_obligation, ref coda_all_universe/1_the_tower/2_mathematics/lean4/integral_homology_torsion.lean, note Formal proof pending integration into repo NormalFormsCore target. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7311"></a>
+
+## OWE-7311 · Open ASCNF obligation on sheaf-gluing exactness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.ai.ascnf declares this proof obligation, whitespace collapsed: id ascnf.sheaf_gluing_exactness, status theorem_shaped. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7312"></a>
+
+## OWE-7312 · Open BSSNF obligation on holonomy soundness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.fsp.bssnf declares this proof obligation, whitespace collapsed: id bssnf.holonomy_soundness, status theorem_shaped, ref ../demos/demo_2/sign_switching.py, section 4. Binary graph switching. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7313"></a>
+
+## OWE-7313 · Open MICNF obligation on involution-cancellation soundness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.fsp.micnf declares this proof obligation, whitespace collapsed: id micnf.involution_cancellation_soundness, status theorem_shaped, ref ../demos/demo_2/meron_witness.py, section Meron pairing gate. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7314"></a>
+
+## OWE-7314 · Open MSSN obligation on split-extension retraction
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.split_extension_retraction, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.1 (chain-retraction obstruction). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7315"></a>
+
+## OWE-7315 · Open MSSN obligation on rent-rule diagonal avoidance
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.rent_rule_diagonal_avoidance, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 15 (repair obligations; no general diagonal-avoidance theorem claimed). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7316"></a>
+
+## OWE-7316 · Open MSSN obligation on syntactic firewall soundness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.syntactic_firewall_soundness, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 14 (grammar recognition and its semantic limits). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7317"></a>
+
+## OWE-7317 · Open MSSN obligation on radical-void container refusal
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.radical_void_container_refusal, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 1 (input distinctions; no object-level void-generation theorem). The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7318"></a>
+
+## OWE-7318 · Open HENF obligation on exterior authority soundness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.motion.horizon_emission declares this proof obligation, whitespace collapsed: id henf.exterior_authority_soundness, statement exterior authority is limited to emitted packets and declared finite lifts, status deferred. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7319"></a>
+
+## OWE-7319 · Open LRBNF obligation on a finite locality bound
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.motion.locality_lrb declares this proof obligation, whitespace collapsed: id lrbnf.finite_locality_bound, statement finite propagation bound is sound for the declared graph metric and dependency radius, status deferred. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7320"></a>
+
+## OWE-7320 · Open ZFNF obligation on zero-float optimality
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.runtime.zfnf declares this proof obligation, whitespace collapsed: id zfnf.zero_float_optimality, status theorem_shaped, ref ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md, section 1. The Zero-Float Law and Exact Duality. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7321"></a>
+
+## OWE-7321 · Open seventh-form obligation with no declared id
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.experimental.7nf declares this proof obligation, whitespace collapsed: status Experimental conjecture, item define executable observer-separation checks before any promotion from research status. The entry has no id. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7322"></a>
+
+## OWE-7322 · Open WDNF obligation on a support-size floor
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7323"></a>
+
+## OWE-7323 · Open PFNF obligation on base-retraction invariance
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.pfp.pfnf declares this proof obligation, whitespace collapsed: id pfnf.base_retraction_invariance, status upstream_theorem, ref 030_the_symbol_game_proposal_fidelity_protocol_pfp, section 0_how_to_play_the_symbol_game. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7324"></a>
+
+## OWE-7324 · Open bridge obligation on lossless relvar encoding
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.bridge.wir_relvar declares this proof obligation, whitespace collapsed: id bridge.lossless_relvar_encoding, status theorem_shaped, statement Bridging WIR into a relvar preserves all adjacency facts and introduces zero spurious tuples. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7325"></a>
+
+## OWE-7325 · Open BQNF obligation on boundary exactness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_exactness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.1. The index record is bqnf.obligation.boundary_exactness. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+
+<a id="owe-7326"></a>
+
+## OWE-7326 · Open BQNF obligation on boundary repair soundness
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_repair_soundness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.2. The index record is bqnf.obligation.boundary_repair_soundness. The declaration does not discharge the obligation. No Lean module on this branch states it. A result that exists only on this branch was not on origin/main at b5b912bc70c2239dc96226c8404f0730475d2ff4.
+
+- Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
