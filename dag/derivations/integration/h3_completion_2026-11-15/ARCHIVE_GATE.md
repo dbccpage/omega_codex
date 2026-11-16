@@ -21,11 +21,11 @@ GitHub can be archived when both of these are true.
 
 `archive-match` means the historical archive has the same text after newline normalization. `pin-delta` means the pin bytes are the files under `atlas/archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/`, named in that directory's `SHA256SUMS.txt`. The historical archive was not edited. Five archive paths are absent from the pin and are not part of this gate: `run_contract.md`, `tests/test_live_round_axiom_policy.py`, and three files under `meta/next_ten/02-relation-cross-guard/derivation/` (`cost.py`, `evidence/cost_checks.json`, `evidence/formal_status.json`).
 
-Fourteen blocking seeds stay partial: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, and twentyfifth. Their pin paths are listed in [open_seed_files.tsv](open_seed_files.tsv). Every pin path also stays in [pin_files.tsv](pin_files.tsv).
+Fifteen blocking seeds stay partial: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, twentyfourth, and twentyfifth. Their pin paths are listed in [open_seed_files.tsv](open_seed_files.tsv). Every pin path also stays in [pin_files.tsv](pin_files.tsv).
 
 ## Seeds with blocks_archive=yes
 
-A seed is `full` when an Omega derivation accounts for the pin derived claims and its computed checks, and names the source paths. A seed is not `full` while its account sets `full_recovery_honest: no`, or names a pin claim as open, not carried, or outside its carrier; `checks_g10` tests `h3_recovery_dispositions` enforce this. Seventeenth is full by the DER-503 refutation. Eleven blocking rows are `recovery=full`. Fourteen stay `partial` because the named account still leaves a clause open. Condition 2 is not met. The source repository was not archived.
+A seed is `full` when an Omega derivation accounts for the pin derived claims and its computed checks, and names the source paths. A seed is not `full` while its account sets `full_recovery_honest: no`, or names a pin claim as open, not carried, or outside its carrier; `checks_g10` tests `h3_recovery_dispositions` enforce this. Seventeenth is full by the DER-503 refutation. Ten blocking rows are `recovery=full`. Fifteen stay `partial` because the named account still leaves a clause open. Condition 2 is not met. The source repository was not archived.
 
 | derivation | files | recovery | omega nodes | what full recovery still requires |
 |---|---:|---|---|---|
@@ -52,10 +52,10 @@ A seed is `full` when an Omega derivation accounts for the pin derived claims an
 | twentyfirst | 20 | full | DER-95, OWE-5018, DER-9322 | Closed by DER-9322. The refused image stays outside the discharge closure. |
 | twentysecond | 69 | partial | DER-88, OWE-5019, DER-9323 | DER-9323 works on a chosen excess list, not on the pin's operations. merge_loses on ninth size, two_additions_return_iff for every atom, recorded as the pair (n, plain length), identify_takes for every even drop, and readBack_none_phi stay open. |
 | twentythird | 63 | partial | DER-97, OWE-37, OWE-5020, DER-9324 | Map.lean has no declaration-level home. Equality with Phi_1 stays OWE-37. |
-| twentyfourth | 67 | full | DER-148, DER-9302, OWE-5021, DER-9325 | Map, record, rename, and swap headlines are on DER-9325. Reading C-I3 stays DER-9302. Filled-mark cost stays DER-148. |
+| twentyfourth | 67 | partial | DER-148, DER-9302, OWE-5021, DER-9325 | The pin's FSt.swap exchanges relations r and s and keeps the filled terms; DER-9325 swaps term names 0 and 1, a renaming example. Relation exchange, its balance theorem at the same index, and the change, cost and reachability symmetries of Twentyfourth/Swap.lean stay open. Map, record and rename are on DER-9325. Reading C-I3 stays DER-9302. Filled-mark cost stays DER-148. |
 | twentyfifth | 74 | partial | DER-98, DER-148, DER-9302, OWE-5022, DER-9326 | Equality with Phi_1 stays OWE-37, and the account keeps full_recovery_honest no. The zero-loop rank stays DER-9302. |
 
-The file list for each row is the paths in `pin_files.tsv` with that `derivation` value. `open_seed_files.tsv` collects paths for the fourteen blocking rows that are `recovery=partial`.
+The file list for each row is the paths in `pin_files.tsv` with that `derivation` value. `open_seed_files.tsv` collects paths for the fifteen blocking rows that are `recovery=partial`.
 
 ## Lean files with no live home
 

@@ -57,6 +57,7 @@ code/lean_report_sixth.py	sixth	archive-match
 code/lean_report_tenth.py	tenth	archive-match	
 code/lean_report_third.py	third	archive-match	
 code/lean_report_twentyfifth.py	twentyfifth	archive-match	
+code/lean_report_twentyfourth.py	twentyfourth	archive-match	
 code/lean_report_twentysecond.py	twentysecond	archive-match	
 code/lean_report_twentythird.py	twentythird	archive-match	
 code/lean_report.py	base	archive-match	
@@ -73,6 +74,7 @@ code/ninth/orbits.py	ninth	archive-match
 code/ninth/reach.py	ninth	archive-match	
 code/ninth/state.py	ninth	archive-match	
 code/run_twentyfifth.py	twentyfifth	archive-match	
+code/run_twentyfourth.py	twentyfourth	archive-match	
 code/run_twentysecond.py	twentysecond	archive-match	
 code/run_twentythird.py	twentythird	archive-match	
 code/second/__init__.py	second	archive-match	
@@ -159,6 +161,19 @@ code/twentyfifth/reach.py	twentyfifth	archive-match
 code/twentyfifth/readings.py	twentyfifth	archive-match	
 code/twentyfifth/state.py	twentyfifth	archive-match	
 code/twentyfifth/told.py	twentyfifth	archive-match	
+code/twentyfourth/__init__.py	twentyfourth	archive-match	
+code/twentyfourth/__main__.py	twentyfourth	archive-match	
+code/twentyfourth/changes.py	twentyfourth	archive-match	
+code/twentyfourth/cost.py	twentyfourth	archive-match	
+code/twentyfourth/embed.py	twentyfourth	archive-match	
+code/twentyfourth/evidence.py	twentyfourth	archive-match	
+code/twentyfourth/explore.py	twentyfourth	archive-match	
+code/twentyfourth/follows.py	twentyfourth	archive-match	
+code/twentyfourth/leanreport.py	twentyfourth	pin-delta	
+code/twentyfourth/orbits.py	twentyfourth	archive-match	
+code/twentyfourth/reach.py	twentyfourth	archive-match	
+code/twentyfourth/readings.py	twentyfourth	archive-match	
+code/twentyfourth/state.py	twentyfourth	archive-match	
 code/twentysecond/__init__.py	twentysecond	archive-match	
 code/twentysecond/__main__.py	twentysecond	archive-match	
 code/twentysecond/changes.py	twentysecond	archive-match	
@@ -687,6 +702,26 @@ evidence/twentyfifth/rounds_bound3_rounds10.csv	twentyfifth	archive-match
 evidence/twentyfifth/rounds_bound5_rounds8.csv	twentyfifth	archive-match	
 evidence/twentyfifth/summary.json	twentyfifth	archive-match	
 evidence/twentyfifth/unseen.csv	twentyfifth	archive-match	
+evidence/twentyfourth/attempts_bound2_rounds3.jsonl	twentyfourth	archive-match	
+evidence/twentyfourth/counts.csv	twentyfourth	archive-match	
+evidence/twentyfourth/follows_bound2_rounds16.csv	twentyfourth	archive-match	
+evidence/twentyfourth/follows_bound3_rounds9.csv	twentyfourth	archive-match	
+evidence/twentyfourth/follows_bound5_rounds7.csv	twentyfourth	archive-match	
+evidence/twentyfourth/frontier_bound2_rounds16.csv	twentyfourth	archive-match	
+evidence/twentyfourth/frontier_bound3_rounds9.csv	twentyfourth	archive-match	
+evidence/twentyfourth/frontier_bound5_rounds7.csv	twentyfourth	archive-match	
+evidence/twentyfourth/given.json	twentyfourth	archive-match	
+evidence/twentyfourth/lean_axioms.txt	twentyfourth	archive-match	
+evidence/twentyfourth/MANIFEST.sha256	twentyfourth	archive-match	
+evidence/twentyfourth/reach_bound2_rounds4.csv	twentyfourth	archive-match	
+evidence/twentyfourth/readings.json	twentyfourth	archive-match	
+evidence/twentyfourth/results_bound2_rounds16.csv	twentyfourth	archive-match	
+evidence/twentyfourth/results_bound3_rounds9.csv	twentyfourth	archive-match	
+evidence/twentyfourth/results_bound5_rounds7.csv	twentyfourth	archive-match	
+evidence/twentyfourth/rounds_bound2_rounds16.csv	twentyfourth	archive-match	
+evidence/twentyfourth/rounds_bound3_rounds9.csv	twentyfourth	archive-match	
+evidence/twentyfourth/rounds_bound5_rounds7.csv	twentyfourth	archive-match	
+evidence/twentyfourth/summary.json	twentyfourth	archive-match	
 evidence/twentysecond/added_bound2_rounds24.csv	twentysecond	archive-match	
 evidence/twentysecond/added_bound3_rounds10.csv	twentysecond	archive-match	
 evidence/twentysecond/added_bound5_rounds8.csv	twentysecond	archive-match	
@@ -743,6 +778,17 @@ lean4_core/Twentyfifth/Map.lean	twentyfifth	archive-match	absent
 lean4_core/Twentyfifth/Reach.lean	twentyfifth	archive-match	partial
 lean4_core/Twentyfifth/Record.lean	twentyfifth	archive-match	absent
 lean4_core/Twentyfifth/Rename.lean	twentyfifth	archive-match	absent
+lean4_core/Twentyfourth.lean	twentyfourth	archive-match	reference-only
+lean4_core/Twentyfourth/Axioms.lean	twentyfourth	archive-match	reference-only
+lean4_core/Twentyfourth/Basic.lean	twentyfourth	archive-match	partial
+lean4_core/Twentyfourth/Cost.lean	twentyfourth	archive-match	partial
+lean4_core/Twentyfourth/Map.lean	twentyfourth	archive-match	absent
+lean4_core/Twentyfourth/Reach.lean	twentyfourth	archive-match	partial
+lean4_core/Twentyfourth/Record.lean	twentyfourth	archive-match	absent
+lean4_core/Twentyfourth/Rename.lean	twentyfourth	archive-match	absent
+lean4_core/Twentyfourth/Same.lean	twentyfourth	archive-match	partial
+lean4_core/Twentyfourth/Swap.lean	twentyfourth	archive-match	absent
+lean4_core/Twentyfourth/Tell.lean	twentyfourth	archive-match	partial
 lean4_core/Twentysecond.lean	twentysecond	archive-match	reference-only
 lean4_core/Twentysecond/Axioms.lean	twentysecond	archive-match	reference-only
 lean4_core/Twentysecond/Basic.lean	twentysecond	archive-match	partial
@@ -887,6 +933,9 @@ paper/third/paper.md	third	archive-match
 paper/twentyfifth/change_log.md	twentyfifth	pin-delta	
 paper/twentyfifth/claim_ledger.md	twentyfifth	archive-match	
 paper/twentyfifth/paper.md	twentyfifth	archive-match	
+paper/twentyfourth/change_log.md	twentyfourth	pin-delta	
+paper/twentyfourth/claim_ledger.md	twentyfourth	archive-match	
+paper/twentyfourth/paper.md	twentyfourth	archive-match	
 paper/twentysecond/change_log.md	twentysecond	pin-delta	
 paper/twentysecond/claim_ledger.md	twentysecond	archive-match	
 paper/twentysecond/paper.md	twentysecond	archive-match	
@@ -917,6 +966,8 @@ prompt/third/prompt.md	third	pin-delta
 prompt/third/seed_prompt.md	third	archive-match	
 prompt/twentyfifth/prompt.md	twentyfifth	pin-delta	
 prompt/twentyfifth/seed_prompt.md	twentyfifth	archive-match	
+prompt/twentyfourth/prompt.md	twentyfourth	pin-delta	
+prompt/twentyfourth/seed_prompt.md	twentyfourth	archive-match	
 prompt/twentysecond/prompt.md	twentysecond	pin-delta	
 prompt/twentysecond/seed_prompt.md	twentysecond	archive-match	
 prompt/twentythird/prompt.md	twentythird	pin-delta	
@@ -945,6 +996,18 @@ research/twentyfifth/try_bite.py	twentyfifth	archive-match
 research/twentyfifth/try_counts.py	twentyfifth	archive-match	
 research/twentyfifth/try_readings.py	twentyfifth	archive-match	
 research/twentyfifth/watch_file.py	twentyfifth	archive-match	
+research/twentyfourth/check_earlier.py	twentyfourth	archive-match	
+research/twentyfourth/make_axioms_file.py	twentyfourth	archive-match	
+research/twentyfourth/probe_choice.lean	twentyfourth	archive-match	
+research/twentyfourth/probe_decidable.lean	twentyfourth	archive-match	
+research/twentyfourth/reading_the_seed.md	twentyfourth	archive-match	
+research/twentyfourth/show_follows.py	twentyfourth	archive-match	
+research/twentyfourth/show_summary.py	twentyfourth	archive-match	
+research/twentyfourth/try_audit.py	twentyfourth	archive-match	
+research/twentyfourth/try_bite.py	twentyfourth	archive-match	
+research/twentyfourth/try_bounds.py	twentyfourth	archive-match	
+research/twentyfourth/try_counts.py	twentyfourth	archive-match	
+research/twentyfourth/try_small_plan.py	twentyfourth	archive-match	
 research/twentysecond/check_counts.py	twentysecond	archive-match	
 research/twentysecond/check_earlier.py	twentysecond	archive-match	
 research/twentysecond/make_axioms_file.py	twentysecond	archive-match	
@@ -1052,6 +1115,10 @@ tests/test_twentyfifth_explore_orbits.py	twentyfifth	archive-match
 tests/test_twentyfifth_launchers.py	twentyfifth	pin-delta	
 tests/test_twentyfifth_state_cost.py	twentyfifth	archive-match	
 tests/test_twentyfifth_told_embed_reach.py	twentyfifth	archive-match	
+tests/test_twentyfourth_evidence.py	twentyfourth	archive-match	
+tests/test_twentyfourth_explore_embed.py	twentyfourth	archive-match	
+tests/test_twentyfourth_launchers.py	twentyfourth	pin-delta	
+tests/test_twentyfourth_state_changes.py	twentyfourth	archive-match	
 tests/test_twentysecond_embed_readings.py	twentysecond	archive-match	
 tests/test_twentysecond_evidence.py	twentysecond	archive-match	
 tests/test_twentysecond_explore_orbits.py	twentysecond	archive-match	

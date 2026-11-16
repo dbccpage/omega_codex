@@ -2,7 +2,7 @@
 
 ## H3V7N5QF frozen
 
-On 16 November 2026 H3V7N5QF was frozen at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38` until Jeremy unfreezes it. The fourteen partial seeds stay owed on OWE-5000 through OWE-5022. See `dag/derivations/integration/h3_completion_2026-11-15/FROZEN.md`.
+On 16 November 2026 H3V7N5QF was frozen at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38` until Jeremy unfreezes it. The fifteen partial seeds stay owed on OWE-5000 through OWE-5022. See `dag/derivations/integration/h3_completion_2026-11-15/FROZEN.md`.
 
 ## H3 account and seed modules
 
@@ -10,7 +10,7 @@ On 16 November 2026 H3V7N5QF was frozen at pin `e38945d146faaa2c60dcae96cb6b6c6c
 
 ## H3 discharge accounts
 
-[DER-9303](atlas_claim_ledger.md#der-9303) through [DER-9326](atlas_claim_ledger.md#der-9326) record a live Lean and Rust account for each previously partial blocking seed at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Eleven blocking seed rows are `recovery=full`. Fourteen stay `partial` where the account still leaves a pin claim open: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, and twentyfifth. The sixteenth finite search is on [DER-9318](atlas_claim_ledger.md#der-9318). The 27889-pair clause and the carrying criterion for every well-formed state stay [OWE-26](atlas_claim_ledger.md#owe-26). Equality with Phi_1 stays [OWE-37](atlas_claim_ledger.md#owe-37). The named eighth cost for every well-formed state stays [OWE-42](atlas_claim_ledger.md#owe-42). The seventeenth refutation stays [DER-503](atlas_claim_ledger.md#der-503). Condition 2 of the archive gate is not met. The source repository was not archived.
+[DER-9303](atlas_claim_ledger.md#der-9303) through [DER-9326](atlas_claim_ledger.md#der-9326) record a live Lean and Rust account for each previously partial blocking seed at pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Ten blocking seed rows are `recovery=full`. Fifteen stay `partial` where the account still leaves a pin claim open: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, twentyfourth, and twentyfifth. The sixteenth finite search is on [DER-9318](atlas_claim_ledger.md#der-9318). The 27889-pair clause and the carrying criterion for every well-formed state stay [OWE-26](atlas_claim_ledger.md#owe-26). Equality with Phi_1 stays [OWE-37](atlas_claim_ledger.md#owe-37). The named eighth cost for every well-formed state stays [OWE-42](atlas_claim_ledger.md#owe-42). The seventeenth refutation stays [DER-503](atlas_claim_ledger.md#der-503). Condition 2 of the archive gate is not met. The source repository was not archived.
 
 ## Finite H3 pin accounts
 

@@ -10558,7 +10558,7 @@ On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping twice returns the marks and keeps the balance bit. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.
+On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping term names 0 and 1 twice returns the marks and keeps the balance bit at the image. The term-name swap is a renaming example, not the pin's relation exchange. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs)
 
@@ -11088,7 +11088,7 @@ Historical helper declarations of the twentythird seed are not restated one by o
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the twentyfourth seed are not restated one by one. The blocking sentences are on DER-9325. This node adds no further blocking claim.
+Historical helper declarations of the twentyfourth seed are not restated one by one. The pin's FSt.swap exchanges relations r and s and keeps the filled terms; DER-9325 swaps term names 0 and 1, a renaming example. Relation exchange, its balance theorem at the same index, and the change, cost and reachability symmetries of Twentyfourth/Swap.lean stay open. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 

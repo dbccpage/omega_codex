@@ -55,7 +55,7 @@ fn gate_counts() {
     assert_eq!(
         full,
         ["eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "seventeenth", "eighteenth", "nineteenth",
-         "twentieth", "twentyfirst", "twentyfourth"]
+         "twentieth", "twentyfirst"]
     );
 }
 
@@ -65,7 +65,7 @@ fn open_seed_files_are_the_partial_pin_rows() {
     let expected = expected_open_files(&read(&format!("{GATE_DIR}/pin_files.tsv")), &rows);
     let actual = read(&format!("{GATE_DIR}/open_seed_files.tsv"));
     assert_eq!(actual, expected);
-    assert_eq!(actual.lines().count() - 1, 1063);
+    assert_eq!(actual.lines().count() - 1, 1130);
 }
 
 #[test]
@@ -84,7 +84,7 @@ fn archive_gate_table_matches_derivations() {
 fn marking_an_open_seed_full_is_rejected() {
     let accounts = accounts();
     let remainders = remainders();
-    for seed in ["seventh", "ninth", "tenth", "twentysecond"] {
+    for seed in ["seventh", "ninth", "tenth", "twentysecond", "twentyfourth"] {
         let mut rows = rows();
         let row = rows.iter_mut().find(|r| r.derivation == seed).unwrap();
         assert_eq!(row.recovery, "partial", "{seed}");
