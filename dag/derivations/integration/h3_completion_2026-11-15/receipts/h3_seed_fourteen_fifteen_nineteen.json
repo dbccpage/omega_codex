@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
+  "source_sha256": "25ca2e9e4b9ee5f133469fc829f21a59eedb7e70312a1a005de02f8ffd674252",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 55,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "leftover_split": [],
+    "leftover_not_assertion": [],
+    "leftover_not_answer": [],
+    "r_leftover_is_s": [],
+    "leftover_remove_ne_nothing": [],
+    "clearing_not_a_kind": [],
+    "rel_two": [
+      "propext"
+    ],
+    "leftover_identify_merge": [],
+    "reachNothing": [],
+    "reachLoop": [],
+    "reachPair": [],
+    "reachTwo": [],
+    "reachMerge": [],
+    "three_one_term_results": [],
+    "atoms_need_two": [],
+    "pair_tag_lower": [],
+    "pair_tag_minimum": [],
+    "tagged_cost_fails14": [],
+    "admission_split": [
+      "propext"
+    ],
+    "admission_not_assertion": [],
+    "reaching_does_not_admit": [],
+    "reaching_ne_admitted": [],
+    "admission_names_no_relation": [],
+    "step_reaches_not_or_record": [],
+    "every_reached_can_be_admitted": [],
+    "admOneNot": [],
+    "admOneYes": [],
+    "one_not_lower": [],
+    "admitted_tag_lower": [],
+    "two_one_term_results": [],
+    "admitted_tag_minimum": [],
+    "tagged_cost_fails15": [],
+    "performPartial_terms": [],
+    "subTerm_left": [],
+    "subTerm_right": [],
+    "cooccur_is_loop": [
+      "propext"
+    ],
+    "side_partial_eq": [],
+    "side_partial_legal": [],
+    "side_not_identify": [],
+    "identify_smaller": [],
+    "length_insert_ge": [],
+    "PStep.card_ge": [],
+    "PReach.card_ge": [],
+    "givenA_card": [],
+    "oneTerm_card": [],
+    "oneTerm_unreachable": [],
+    "global_identification_not_recovered": [],
+    "addTerm_preserves_legal": [],
+    "no_last_result": [],
+    "maxTerm_mem_le": [
+      "propext"
+    ],
+    "fresh_not_mem": [
+      "propext"
+    ],
+    "length_insert_new": [
+      "propext"
+    ],
+    "card_can_rise": [
+      "propext"
+    ],
+    "four_does_not_return": [],
+    "reachable_inside_three": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -8,6 +8,13 @@
 //! * [`pyjson`]: insertion-ordered JSON printing in Python's `json.dumps` layout.
 
 pub mod h3_accounts;
+pub mod h3_close_base_second;
+pub mod h3_close_eleventh_thirteenth;
+pub mod h3_close_fourteen;
+pub mod h3_close_ninth_tenth;
+pub mod h3_close_seventeen_family;
+pub mod h3_close_sixteenth;
+pub mod h3_close_twentyfifth;
 pub mod mirror_models;
 pub mod mutations;
 pub mod oq05_regime4;
