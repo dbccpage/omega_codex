@@ -2,7 +2,7 @@
 
 ## LGGR imported whole as a sub-DAG
 
-[`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b2eb1162bf31aea69c67b1e92f2112bf8f` · [Atlas section](atlas.md#lggr-local-green-global-red-imported-sub-dag) · [index](lggr/README.md). The main DAG is unchanged. Core-claim registration is the next slice.
+[`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b2eb1162bf31aea69c67b1e92f2112bf8f` · [Atlas section](atlas.md#lggr-local-green-global-red-imported-sub-dag) · [index](lggr/README.md). The main DAG is unchanged. LGGR results join it only as Omega slices reconstruct them.
 
 ## Positive joint feasibility for noisy triangle marginals
 

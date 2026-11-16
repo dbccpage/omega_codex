@@ -27,7 +27,7 @@ Both the Lean package and the Rust crate stand alone. Omega's root `lakefile.tom
 
 ## Not yet done
 
-- The 171 core claims are not yet DER nodes in [the main DAG](../../dag/derivation_dag.json). That is the next slice.
+- No bulk registration in [the main DAG](../../dag/derivation_dag.json) is planned. LGGR results join it as Omega slices reconstruct or reuse them.
 - 491 paper assertions remain `ARCHIVED_UNREPLAYED`, and 5 claims are `OPEN` (LGGR-O01–O05).
 - `volume_i_audit` keeps its original bytes, because a replay receipt hashes them. It therefore still resolves paths in the old LGGR layout.
 - The 91 live-benchmark records and `lggr_retired_code/` await relocation to Omega Engine.
