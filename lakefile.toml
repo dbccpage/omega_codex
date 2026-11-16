@@ -160,6 +160,7 @@ roots = [
   "WitnessedDifference.ConditionalCoordinateLift",
   "WitnessedDifference.SignedBellReconstruction",
   "WitnessedDifference.NoisyTriangleMarginals",
+  "WitnessedDifference.ComparisonPropagation",
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
   "WitnessedDifference.FiniteDistinction",
