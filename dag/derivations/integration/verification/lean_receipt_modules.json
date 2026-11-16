@@ -4203,6 +4203,13 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.BoundaryReceipt", "WitnessedDifference.FirstThings"],
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ReceiptPartnerIncidence",
+      "namespace": "WitnessedDifference.ReceiptPartnerIncidence.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.ReceiptAdmission", "IncidenceIdentity"],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json"
     }
   ]
 }

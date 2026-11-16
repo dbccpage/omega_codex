@@ -10147,3 +10147,13 @@ For a supplied framed byte list, receipt emits the existing literal supply event
 For a supplied frame, carrier, and Boolean report, exact receipt and matching supplied scopes with exactly one occupant in each report fiber yield a unique unordered occurrence. Complementing the report preserves licensing. Rust compares 744 indexed cases with Lean and a direct fiber count, including exactly four licenses. Framing, arrival, the report and its trusted binding to the presentation are inputs. OWE-05 remains open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md) · [Lean](../lean4/WitnessedDifference/ReceiptAdmission.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_receipt_admission.rs).
+
+<a id="der-9150"></a>
+
+## DER-9150 · Receipt-certified partners and incidence links
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
+
+With a supplied endpoint function for both report values, a licensed receipt determines one partner on its supplied carrier. Complementing the report and endpoint labels preserves the partner and the unordered occurrence. For a supplied family of sites and declared links, locally distinct completion on tagged endpoints is equivalent to no local collapse on transported poles. Rust and Lean compare 48 endpoint checks and 64 gluing cases. The source of the sites and their links remains supplied, and OWE-05 remains open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md) · [Lean](../lean4/WitnessedDifference/ReceiptPartnerIncidence.lean) · [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/receipt_partner_incidence_verification.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_receipt_partner_incidence.rs).

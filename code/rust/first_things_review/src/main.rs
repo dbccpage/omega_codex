@@ -1,3 +1,5 @@
+mod campaign;
+
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 use std::{
@@ -153,7 +155,7 @@ fn credential(file: &Path, name: &str) -> Result<String, String> {
     Ok(value.to_owned())
 }
 
-fn call(provider: &Provider, key: &str, request: &Value) -> Result<Value, String> {
+fn call(provider: &Provider, key: &str, endpoint: &str, request: &Value) -> Result<Value, String> {
     // Pass credentials through stdin. curl's command line and failure output stay redacted.
     let auth = match provider {
         Provider::Anthropic => format!("x-api-key: {key}"),
@@ -161,7 +163,7 @@ fn call(provider: &Provider, key: &str, request: &Value) -> Result<Value, String
     };
     let mut config = format!(
         "url = {}\nheader = {}\nheader = \"Content-Type: application/json\"\ndata-binary = {}\n",
-        json!(provider.endpoint()),
+        json!(endpoint),
         json!(auth),
         json!(request.to_string())
     );
@@ -218,12 +220,119 @@ fn call(provider: &Provider, key: &str, request: &Value) -> Result<Value, String
     }
 }
 
-fn run() -> Result<(), String> {
-    let args: Vec<_> = env::args_os().skip(1).collect();
-    let [provider, env_file, model, scenario_file, output_file, budget @ ..] = args.as_slice()
-    else {
-        return Err("usage: first_things_review <anthropic|openai> <.ENV> <model> <scenario.md> <new-output.json> [max-output-tokens effort]".into());
+fn campaign_run(args: &[std::ffi::OsString]) -> Result<(), String> {
+    let [command, others @ ..] = args else {
+        return Err("missing campaign command".into());
     };
+    match command.to_str() {
+        Some("--init-campaign") => {
+            let [ledger] = others else {
+                return Err("usage: first_things_review --init-campaign <new-ledger-dir>".into());
+            };
+            campaign::Ledger::initialize(Path::new(ledger))
+        }
+        Some("--campaign-status") => {
+            let [ledger] = others else {
+                return Err("usage: first_things_review --campaign-status <ledger-dir>".into());
+            };
+            let status = campaign::Ledger::open(Path::new(ledger))?.status()?;
+            println!(
+                "{}",
+                serde_json::to_string_pretty(&status).expect("serializable status")
+            );
+            Ok(())
+        }
+        Some("--campaign") => {
+            let [ledger, env_file, model, scenario, output, budget @ ..] = others else {
+                return Err("usage: first_things_review --campaign <ledger-dir> <.ENV> <model> <scenario.md> <new-output.json> [max-output-tokens effort]".into());
+            };
+            let model = campaign::Model::parse(model.to_str().ok_or("model ID must be UTF-8")?)?;
+            let (limit, effort) = budget_args(budget)?;
+            if limit > campaign::OUTPUT_CAP {
+                return Err("output token limit exceeds campaign cap".into());
+            }
+            let ledger = campaign::Ledger::open(Path::new(ledger))?;
+            let provider = match model {
+                campaign::Model::Fable => Provider::Anthropic,
+                campaign::Model::Sol | campaign::Model::Astra => Provider::OpenAi,
+            };
+            let output = new_output(output)?;
+            let scenario_path = Path::new(scenario);
+            let bytes = fs::metadata(scenario_path)
+                .map_err(|_| "cannot inspect scenario")?
+                .len();
+            if bytes > 32 * 1024 {
+                return Err("scenario exceeds the campaign's 32 KiB input file cap".into());
+            }
+            let scenario = scenario_text(scenario_path)?;
+            if scenario.len() > 32 * 1024 {
+                return Err("scenario exceeds the campaign's 32 KiB input file cap".into());
+            }
+            let count_request = if matches!(provider, Provider::OpenAi) {
+                Some(json!({ "model": model.id(), "input": scenario }))
+            } else {
+                None
+            };
+            let key = credential(Path::new(env_file), provider.key_name())?;
+            let counted_input = count_request
+                .as_ref()
+                .map(|request| {
+                    let reply = call(
+                        &provider,
+                        &key,
+                        "https://api.openai.com/v1/responses/input_tokens",
+                        request,
+                    )?;
+                    reply["input_tokens"]
+                        .as_u64()
+                        .ok_or_else(|| "OpenAI did not return a verified input count".to_owned())
+                })
+                .transpose()?;
+            let bound = campaign::Bound::new(model, counted_input, limit)?;
+            let mut request = provider.request(model.id(), &scenario, limit, effort);
+            if matches!(provider, Provider::OpenAi) {
+                request["service_tier"] = json!("default");
+            }
+            let request_sha256 = format!("{:x}", Sha256::digest(request.to_string()));
+            let (reservation, reply) = ledger.reserve_and_run(bound, &request_sha256, |slot| {
+                println!(
+                    "campaign slot {:02} reserved {} nanodollars for {}",
+                    slot.slot(),
+                    slot.reserved_nanodollars(),
+                    model.id()
+                );
+                call(&provider, &key, provider.endpoint(), &request)
+            })?;
+            if reply["model"].as_str() != Some(model.id()) {
+                ledger.halt(&reservation, "unexpected response model")?;
+                return Err("provider response model differs from the requested model".into());
+            }
+            match campaign::usage(&reservation, &reply) {
+                campaign::Usage::Bounded(charge) => ledger.settle(&reservation, &reply, charge)?,
+                campaign::Usage::Unknown => {
+                    eprintln!("campaign usage incomplete; the full reservation remains");
+                }
+                campaign::Usage::Breach(reason) => {
+                    ledger.halt(&reservation, reason)?;
+                    return Err(reason.into());
+                }
+            }
+            write_receipt(
+                &provider,
+                model.id(),
+                &scenario,
+                &request,
+                &reply,
+                limit,
+                effort,
+                &output,
+            )
+        }
+        _ => Err("unknown campaign command".into()),
+    }
+}
+
+fn budget_args(budget: &[std::ffi::OsString]) -> Result<(u64, &str), String> {
     let (limit, effort) = match budget {
         [] => (128000, "high"),
         [tokens, effort] => (
@@ -239,6 +348,44 @@ fn run() -> Result<(), String> {
     if !matches!(effort, "low" | "medium" | "high") {
         return Err("effort must be low, medium, or high".into());
     }
+    Ok((limit, effort))
+}
+
+fn new_output(output: &std::ffi::OsStr) -> Result<PathBuf, String> {
+    let path = PathBuf::from(output);
+    if path.exists() {
+        return Err("choose a new output path to preserve the original receipt".into());
+    }
+    if let Some(parent) = path.parent() {
+        if !parent.as_os_str().is_empty() && !parent.is_dir() {
+            return Err("response receipt directory is absent".into());
+        }
+    }
+    Ok(path)
+}
+
+fn scenario_text(path: &Path) -> Result<String, String> {
+    let scenario = fs::read_to_string(path).map_err(|_| "cannot read scenario")?;
+    if scenario.trim().is_empty() {
+        return Err("empty scenario".into());
+    }
+    Ok(scenario)
+}
+
+fn run() -> Result<(), String> {
+    let args: Vec<_> = env::args_os().skip(1).collect();
+    if args
+        .first()
+        .and_then(|arg| arg.to_str())
+        .is_some_and(|arg| arg.starts_with("--"))
+    {
+        return campaign_run(&args);
+    }
+    let [provider, env_file, model, scenario_file, output_file, budget @ ..] = args.as_slice()
+    else {
+        return Err("usage: first_things_review <anthropic|openai> <.ENV> <model> <scenario.md> <new-output.json> [max-output-tokens effort], or --campaign".into());
+    };
+    let (limit, effort) = budget_args(budget)?;
     let provider = match provider.to_str() {
         Some("anthropic") => Provider::Anthropic,
         Some("openai") => Provider::OpenAi,
@@ -252,21 +399,31 @@ fn run() -> Result<(), String> {
     {
         return Err("invalid model ID".into());
     }
-    let output = PathBuf::from(output_file);
-    if output.exists() {
-        return Err("choose a new output path to preserve the original receipt".into());
-    }
-    let scenario = fs::read_to_string(scenario_file).map_err(|_| "cannot read scenario")?;
-    if scenario.trim().is_empty() {
-        return Err("empty scenario".into());
-    }
+    let output = new_output(output_file)?;
+    let scenario = scenario_text(Path::new(scenario_file))?;
     let key = credential(Path::new(env_file), provider.key_name())?;
     let request = provider.request(model, &scenario, limit, effort);
-    let reply = call(&provider, &key, &request)?;
+    let reply = call(&provider, &key, provider.endpoint(), &request)?;
+    write_receipt(
+        &provider, model, &scenario, &request, &reply, limit, effort, &output,
+    )
+}
+
+fn write_receipt(
+    provider: &Provider,
+    model: &str,
+    scenario: &str,
+    request: &Value,
+    reply: &Value,
+    limit: u64,
+    effort: &str,
+    output: &Path,
+) -> Result<(), String> {
     let actual = reply["model"].as_str().ok_or("response has no model ID")?;
     if actual != model && !actual.starts_with(&format!("{model}-")) {
         return Err("provider returned a different model; review the configuration".into());
     }
+
     let (text, finish) = provider.text_and_finish(&reply);
     let receipt = json!({
         "schema": "omega-codex.first-things-review/1",

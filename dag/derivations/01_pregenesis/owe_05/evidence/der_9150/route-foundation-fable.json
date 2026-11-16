@@ -1,0 +1,33 @@
+{
+  "finish": "end_turn",
+  "output_token_limit": 128000,
+  "provider": "anthropic",
+  "reasoning_effort": "high",
+  "request_sha256": "86a2b998a17736303c3f999b7a01100b39f1326c83957b38753be814edb78cbc",
+  "requested_model": "claude-fable-5-2",
+  "response_id": "msg_011Ch5cFBJAfQC71HFSZjFgm",
+  "response_model": "claude-fable-5-2",
+  "scenario_sha256": "bf649ff84e6bd9e3c4df7a443ce8817b862f8c793654557a3420b730232a85b9",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 871,
+    "output_tokens": 28424,
+    "output_tokens_details": {
+      "thinking_tokens": 22830
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "scenario_file": "route-foundation-fable.prompt.md",
+  "answer_file": "route-foundation-fable.answer.md",
+  "answer_sha256": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
+  "reservation_nanodollars": 13120000000,
+  "usage_charge_upper_bound_nanodollars": 1143928000
+}

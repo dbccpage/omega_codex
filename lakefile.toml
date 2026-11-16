@@ -143,6 +143,7 @@ roots = [
   "WitnessedDifference.FirstThings",
   "WitnessedDifference.BoundaryReceipt",
   "WitnessedDifference.ReceiptAdmission",
+  "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
   "WitnessedDifference.FiniteDistinction",
