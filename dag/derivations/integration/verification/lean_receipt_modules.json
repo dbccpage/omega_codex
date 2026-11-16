@@ -4419,6 +4419,198 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeBase",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeBase.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSecond",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeThird",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeThird.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFourth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFifth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSixth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSixth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSeventh",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSeventh.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEighth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeEighth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeNinth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeNinth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEleventh",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeEleventh.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwelfth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwelfth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeThirteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeThirteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFourteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFourteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFifteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeFifteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSixteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeSixteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEighteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeEighteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeNineteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeNineteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentieth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentieth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfirst",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentyfirst.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentysecond",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentysecond.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentythird",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentythird.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfourth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentyfourth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfifth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3DischargeTwentyfifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json"
     }
   ]
 }

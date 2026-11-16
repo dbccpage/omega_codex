@@ -19,39 +19,39 @@ GitHub can be archived when both of these are true.
 
 `archive-match` means the historical archive has the same text after newline normalization. `pin-delta` means the pin bytes are the files under `atlas/archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/`, named in that directory's `SHA256SUMS.txt`. The historical archive was not edited. Five archive paths are absent from the pin and are not part of this gate: `run_contract.md`, `tests/test_live_round_axiom_policy.py`, and three files under `meta/next_ten/02-relation-cross-guard/derivation/` (`cost.py`, `evidence/cost_checks.json`, `evidence/formal_status.json`).
 
-The 1447 files of the seeds that are not yet full derivations are [open_seed_files.tsv](open_seed_files.tsv). Seventeenth's 30 pin paths stay in [pin_files.tsv](pin_files.tsv) and are absent from that open list.
+The 849 files of the seeds that stay partial are [open_seed_files.tsv](open_seed_files.tsv). Seventeenth and the seeds now marked full stay in [pin_files.tsv](pin_files.tsv) and are absent from that open list.
 
 ## Derivations that still block archiving
 
-A seed is `full` when an Omega derivation accounts for the pin's derived claims and its computed checks, and names the source paths. Seventeenth is full: the claim still required was attainment for every target, and DER-503 records that this wording is false. The other 24 are not full. `partial` means a live node covers some of the pin and leaves a named gap. `absent` means no live module and no Rust check of that seed.
+A seed is `full` when an Omega derivation accounts for the pin derived claims and its computed checks, and names the source paths. Seventeenth was already full by the DER-503 refutation. This discharge adds a live account for each of the other 24. Thirteen of those accounts close the named gap. Eleven stay partial because a named remainder is still open. The gate is not met. `partial` means a live node covers some of the pin and leaves a named gap.
 
 | derivation | files | recovery | omega nodes | what full recovery still requires |
 |---|---:|---|---|---|
-| base | 57 | partial | DER-87 | Orbit census, cost equality against explored rounds, and the answer tables. `Basic.lean` and `Cost.lean` are partial. |
-| second | 69 | partial | DER-147 | Carrying-map converse and the pair search. `Second/Cost.lean` and `Second/Rename.lean` have no live home. |
-| third | 67 | partial | DER-149 | Up-to-writing clause. `Answers.lean`, `Contain.lean`, and `Step.lean` have no live home. |
-| fourth | 111 | partial | DER-149 | Two-term closed form and the bra-once bijection. `Answers.lean`, `Rename.lean`, `State.lean`, and `Step.lean` have no live home. |
-| fifth | 111 | partial | | `H3SeedFifth.cleared_minimum`. The rest of Fifth has no live home. |
-| sixth | 110 | partial | | `H3SeedSixth.merged_loop_minimum`. The rest of Sixth has no live home. |
-| seventh | 59 | partial | | `H3AccountSeventh.fewest_changes7`. `Compare.lean`, `Rename.lean`, `State.lean`, and `Step.lean` have no live home. |
-| eighth | 110 | partial | DER-99, OWE-42 | The named cost and reach, which are OWE-42. `Compare.lean`, `Rename.lean`, `State.lean`, and `Step.lean` have no live home. |
-| ninth | 59 | partial | DER-99 | Counts past the bound in `two_relation_counts.rs`. `Compare.lean` and `Rename.lean` have no live home. |
-| tenth | 47 | partial | DER-146, DER-172 | Tagged-cost reading C-L2. `Rename.lean` has no live home. |
-| eleventh | 47 | partial | | `H3AccountEleventh` separates an r collision from s. `Rename.lean` and the ninth-state quotient have no live home. |
-| twelfth | 47 | partial | DER-146 | Reading C-M2. `Rename.lean` and `State.lean` have no live home. |
-| thirteenth | 47 | partial | | `H3AccountThirteenth` separates `0 r 1` from `0 s 1` after the coarser sum. The ninth-state quotient has no live home. |
-| fourteenth | 47 | partial | | `H3AccountFourteenth.remove_minimum`. The two-relation census has no live home. |
-| fifteenth | 47 | partial | | `H3AccountFifteenth.admitted_minimum`. `Rename.lean` has no live home. |
-| sixteenth | 57 | partial | DER-144, DER-145, OWE-26, OWE-35 | Carrying-criterion search of 27,889 pairs (OWE-26) and the totals map (OWE-35). |
-| seventeenth | 30 | full | DER-95, DER-165, DER-503 | Recorded by DER-503. The false attainment statement is not a theorem. `H3SeedSeventeenth.seventeenth_attainment_refuted` names `owe41_as_worded_false`. |
-| eighteenth | 21 | partial | DER-95 | Letter supply, and named-round cost as a theorem. |
-| nineteenth | 21 | partial | | `H3AccountNineteenth` keeps three terms under the one-pair rewrite. The 68-result census has no live home. |
-| twentieth | 20 | partial | DER-95 | The order-invariance census. |
-| twentyfirst | 20 | partial | DER-95 | `Refusal.lean`, and the refusing closure against the base exploration. |
-| twentysecond | 69 | partial | DER-88 | `Merge.lean`, `Undo.lean`, `Record.lean`, and `Seventh.lean`. |
-| twentythird | 63 | partial | DER-97, OWE-37 | `Map.lean`, and equality with Phi_1. |
-| twentyfourth | 67 | partial | DER-148 | `Map.lean`, `Record.lean`, `Rename.lean`, `Swap.lean`, and reading C-I3. |
-| twentyfifth | 74 | partial | DER-98, DER-148 | `Map.lean`, `Record.lean`, `Rename.lean`, and the rank `C(n-1, 2)`. |
+| base | 57 | partial | DER-87, OWE-5000, DER-9303 | Answer tables, explored cost, and the shipped orbit census are on DER-9303. Basic.lean and Cost.lean still omit declarations. |
+| second | 69 | partial | DER-147, OWE-5001, DER-9304 | The converse and the shipped pair search are on DER-9304. Second cost and rename files still omit declarations. |
+| third | 67 | partial | DER-149, OWE-5002, DER-9305 | Up-to-writing, containment, unique length, and no return are on DER-9305. Permutation reach and rows D8 and D13 stay open. |
+| fourth | 111 | partial | DER-149, OWE-5003, DER-9306 | The closed form and the bra-once bijection are on DER-9306. Rows D17 and D18 stay open. |
+| fifth | 111 | partial | DER-9307, OWE-5004 | The cleared minimum is on DER-9307. The remaining Fifth rows stay open. Row D19 is not decided. |
+| sixth | 110 | partial | DER-9308, OWE-5005 | The one-change loop and the separation from the fifth potential are on DER-9308. The remaining Sixth rows stay open. Row D19 is not decided. |
+| seventh | 59 | full | DER-9309, OWE-5006 | Closed by DER-9309. Historical helper declarations are not restated one by one. |
+| eighth | 110 | partial | DER-99, OWE-42, OWE-5007, DER-9310 | Size steps are on DER-9310. The named cost and reach stay OWE-42. |
+| ninth | 59 | full | DER-99, OWE-5008, DER-9311 | Closed by DER-9311. The two-term count is not the twenty-fourth orbit count. |
+| tenth | 47 | full | DER-146, DER-172, OWE-5009, DER-9312 | Closed by DER-9312. Reading C-L2 is stated there. |
+| eleventh | 47 | full | DER-9300, OWE-5010, DER-9313 | Closed by DER-9313. |
+| twelfth | 47 | full | DER-146, DER-9300, OWE-5011, DER-9314 | Closed by DER-9314. Reading C-M2 is stated there. |
+| thirteenth | 47 | full | DER-9300, OWE-5012, DER-9315 | Closed by DER-9315. |
+| fourteenth | 47 | full | DER-9301, OWE-5013, DER-9316 | Closed by DER-9316. The shipped tagged census is the live home. |
+| fifteenth | 47 | full | DER-9301, OWE-5014, DER-9317 | Closed by DER-9317. This admission bit is not the sixteenth aggregate. |
+| sixteenth | 57 | partial | DER-144, DER-145, OWE-26, OWE-35, DER-9318 | The finite census is on DER-9318. The search of 27889 pairs stays OWE-26. |
+| seventeenth | 30 | full | DER-95, DER-165, DER-503 | Recorded by DER-503. The false attainment statement is not a theorem. |
+| eighteenth | 21 | full | DER-95, OWE-5015, DER-9319 | Closed by DER-9319. The shipped letter_supply call is the Rust check. |
+| nineteenth | 21 | full | DER-9301, OWE-5016, DER-9320 | Closed by DER-9320. The census length is the value that function returns. |
+| twentieth | 20 | full | DER-95, OWE-5017, DER-9321 | Closed by DER-9321. |
+| twentyfirst | 20 | partial | DER-95, OWE-5018, DER-9322 | The discharge carrier refusal is on DER-9322. That reach is not Reach17. |
+| twentysecond | 69 | full | DER-88, OWE-5019, DER-9323 | Closed by DER-9323. |
+| twentythird | 63 | partial | DER-97, OWE-37, OWE-5020, DER-9324 | The example cost is on DER-9324. Equality with Phi_1 stays OWE-37. |
+| twentyfourth | 67 | full | DER-148, DER-9302, OWE-5021, DER-9325 | Map, record, rename, and swap headlines are on DER-9325. Reading C-I3 stays DER-9302. Filled-mark cost stays DER-148. |
+| twentyfifth | 74 | partial | DER-98, DER-148, DER-9302, OWE-5022, DER-9326 | Map, record, and rename facts are on DER-9326. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37. |
 
 The file list for each row is the paths in `pin_files.tsv` with that `derivation` value. `open_seed_files.tsv` collects those paths for the rows that are not `recovery=full`.
 

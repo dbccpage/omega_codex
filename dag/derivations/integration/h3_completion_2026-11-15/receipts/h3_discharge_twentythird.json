@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+  "source_sha256": "bc14f863e5642f4d27e4180cf9b0f73cf9977ae4272ae7b682c7d1db973968d4",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "triple_edges": [],
+    "cancel_shift": [
+      "propext"
+    ],
+    "pair_abs_ge": [
+      "propext"
+    ],
+    "add_sub_assoc": [
+      "propext"
+    ],
+    "rearrange": [
+      "propext"
+    ],
+    "two_way": [
+      "propext"
+    ],
+    "edge_01": [
+      "propext"
+    ],
+    "edge_12": [
+      "propext"
+    ],
+    "loop_zero": [
+      "propext"
+    ],
+    "term_loop_0": [
+      "propext"
+    ],
+    "term_loop_1": [
+      "propext"
+    ],
+    "term_loop_2": [
+      "propext"
+    ],
+    "le_rest": [],
+    "shiftSum_ge_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_at_zero_is_least": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_on_example": [],
+    "shift_sum_differs_from_triple_total": [],
+    "cost_not_identified_with_owed_translation": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

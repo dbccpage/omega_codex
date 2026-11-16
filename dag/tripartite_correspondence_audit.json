@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 661 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 509 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 144 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 685 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 533 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 144 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 509 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 533 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 93 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 661,
-    "perfected_count": 509,
+    "total_nodes": 685,
+    "perfected_count": 533,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 144,
     "bucket_counts": {
-      "DERIVED": 545,
+      "DERIVED": 569,
       "OWED": 106,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 541,
+      "lean_verified": 565,
       "lean_partial": 3,
       "lean_missing": 117,
-      "checks_present": 531,
+      "checks_present": 555,
       "checks_missing": 130,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 258,
-      "prose_documented": 661,
+      "prose_documented": 685,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 527
+      "nodes_with_ungated_checks": 551
     },
-    "lean_formalized_total_theorems": 10759,
-    "lean_formalized_total_modules": 417,
-    "unique_rust_checks": 356,
-    "nodes_with_rust_checks_count": 531,
+    "lean_formalized_total_theorems": 11037,
+    "lean_formalized_total_modules": 441,
+    "unique_rust_checks": 380,
+    "nodes_with_rust_checks_count": 555,
     "rust_verified": true,
-    "rust_files_present": 880,
+    "rust_files_present": 988,
     "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [
@@ -561,7 +561,31 @@
     "DER-9163",
     "DER-9300",
     "DER-9301",
-    "DER-9302"
+    "DER-9302",
+    "DER-9303",
+    "DER-9304",
+    "DER-9305",
+    "DER-9306",
+    "DER-9307",
+    "DER-9308",
+    "DER-9309",
+    "DER-9310",
+    "DER-9311",
+    "DER-9312",
+    "DER-9313",
+    "DER-9314",
+    "DER-9315",
+    "DER-9316",
+    "DER-9317",
+    "DER-9318",
+    "DER-9319",
+    "DER-9320",
+    "DER-9321",
+    "DER-9322",
+    "DER-9323",
+    "DER-9324",
+    "DER-9325",
+    "DER-9326"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -65226,7 +65250,10 @@
             "twoBetween_size",
             "coarse_twoBetween_minimum"
           ],
-          "allowed_axioms": ["Quot.sound", "propext"],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
           "source_file_exists": true,
@@ -65236,27 +65263,37 @@
           "status": "PRESENT",
           "language": "rust",
           "scripts_count": 1,
-          "scripts": ["code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"],
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"
+          ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
           "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": ["code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"
+          ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
           "doc_files_count": 1,
-          "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md"],
-          "research_map_refs": ["N16"],
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
           "all_docs_exist": true
         }
       },
       "admissions_and_bridges": {
-        "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
       }
@@ -65337,7 +65374,10 @@
             "four_does_not_return",
             "reachable_inside_three"
           ],
-          "allowed_axioms": ["Quot.sound", "propext"],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
           "source_file_exists": true,
@@ -65347,27 +65387,37 @@
           "status": "PRESENT",
           "language": "rust",
           "scripts_count": 1,
-          "scripts": ["code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"],
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"
+          ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
           "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": ["code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"
+          ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
           "doc_files_count": 1,
-          "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md"],
-          "research_map_refs": ["N16"],
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
           "all_docs_exist": true
         }
       },
       "admissions_and_bridges": {
-        "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
       }
@@ -65482,7 +65532,10 @@
             "cone_drop_not_fullRank",
             "rank_is_minimum"
           ],
-          "allowed_axioms": ["Quot.sound", "propext"],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
           "source_file_exists": true,
@@ -65492,27 +65545,1971 @@
           "status": "PRESENT",
           "language": "rust",
           "scripts_count": 1,
-          "scripts": ["code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"],
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"
+          ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
           "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": ["code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"
+          ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
           "doc_files_count": 1,
-          "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md"],
-          "research_map_refs": ["N16"],
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
           "all_docs_exist": true
         }
       },
       "admissions_and_bridges": {
-        "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9303",
+      "code": "H3-BASE-ANSWER-AND-COST",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Answer tables and explored cost on the base carrier",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeBase",
+          "source_file": "lean4/WitnessedDifference/H3DischargeBase.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "answer_table_zero",
+            "answer_table_one",
+            "loop_cost_equals_rounds",
+            "explored_cost_equals_round"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_base.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_base.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9304",
+      "code": "H3-SECOND-CARRYING-CONVERSE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Carrying converse and one rename on the second carrier",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeSecond",
+          "source_file": "lean4/WitnessedDifference/H3DischargeSecond.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "one_rename_does_not_return",
+            "two_renames_return",
+            "carrying_converse",
+            "size_unchanged_under_swap",
+            "step_image_is_swapped_step",
+            "concrete_size_gap"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_second.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_second.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9305",
+      "code": "H3-THIRD-CONTAINMENT-LENGTH",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Containment, unique length, and no return",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeThird",
+          "source_file": "lean4/WitnessedDifference/H3DischargeThird.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "up_to_writing",
+            "missing_mark_blocks",
+            "step_length",
+            "reach_length",
+            "reach_eq_of_zero",
+            "length_unique",
+            "contain_of_reach",
+            "reach_append",
+            "up_to_writing_reach",
+            "later_only_when_inside",
+            "reach_antisymm",
+            "no_return",
+            "append_length_zero_left",
+            "suffix_antisymm",
+            "contain_marks",
+            "answers_obstructed_mask",
+            "step_two_kinds"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_third.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_third.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9306",
+      "code": "H3-FOURTH-CLOSED-FORM",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two-term closed form and the bra-once bijection",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeFourth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "ordered_index",
+            "closed_form_sum",
+            "bra_once_shift",
+            "bra_once_injective",
+            "bra_once_bijection",
+            "bra_once_inverse",
+            "sumSucc_double",
+            "ordered_sum_through_100",
+            "given_state_size",
+            "add_bra_raises_size",
+            "answers_diag_blocks",
+            "swap_preserves_size_and_legal"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9307",
+      "code": "H3-FIFTH-CLEARED-MINIMUM",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cleared minimum on the fifth carrier",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeFifth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeFifth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json",
+          "receipt_verified": true,
+          "theorems_count": 55,
+          "theorems": [
+            "names_apart_given",
+            "names_apart_if_arb",
+            "cost_given",
+            "cost_cleared",
+            "cost_gap",
+            "remove_arb",
+            "perform_remove",
+            "identify_bare",
+            "perform_identify",
+            "identify_given_blocked",
+            "add_term_given",
+            "add_loop_refused",
+            "add_loop_refused_on_given",
+            "reach_bare",
+            "reach_cleared",
+            "not_in_one",
+            "cleared_minimum",
+            "rename_given",
+            "rename_preserves_cost",
+            "add_bra_step",
+            "perform_add_bra",
+            "remove_bra_step",
+            "perform_remove_bra",
+            "removing_bra_is_a_step",
+            "reach_bra",
+            "reach_back",
+            "no_return_fails",
+            "cycle2_given",
+            "length_not_unique",
+            "size_can_fall",
+            "step_names_stay_merged",
+            "reach_names_stay_merged",
+            "merged_never_given",
+            "passes_on_given",
+            "passes_on_fails_on_bra",
+            "begun_bra_both_directions",
+            "reach_two_plus",
+            "step_bra_on_two_plus",
+            "perform_bra_on_two_plus",
+            "reach_three_from_term",
+            "reach_three_from_bra",
+            "two_plus_ne_bra",
+            "three_bra_cost_gap",
+            "not_three_bra_one",
+            "three_bra_minimum",
+            "routes_to_three_bra",
+            "remove_on_two_plus",
+            "perform_remove_on_two_plus",
+            "reach_three_bare_from_term",
+            "reach_three_bare_from_bare",
+            "three_bare_cost_gap",
+            "bare_ne_two_plus",
+            "not_three_bare_one",
+            "three_bare_minimum",
+            "routes_to_three_bare"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9308",
+      "code": "H3-SIXTH-ONE-CHANGE-LOOP",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "One change reaches the merged loop",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeSixth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeSixth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "one_le_succ",
+            "Reach.zero_eq",
+            "reach_one",
+            "not_reach_zero",
+            "one_change_reaches_loopState",
+            "fifth_potential_differs_on_loop",
+            "swap_names_preserves_cost6"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9309",
+      "code": "H3-SEVENTH-FEWEST-CHANGES",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fewest changes equal the counted size",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeSeventh",
+          "source_file": "lean4/WitnessedDifference/H3DischargeSeventh.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json",
+          "receipt_verified": true,
+          "theorems_count": 21,
+          "theorems": [
+            "empty_size",
+            "state_size",
+            "size_step",
+            "first_change_adds_term",
+            "size_reach",
+            "Reach.trans",
+            "add_eq_zero",
+            "reach_empty_iff",
+            "reach_add_terms_at",
+            "reach_add_asserts",
+            "pos_add_right",
+            "length_eq_gap",
+            "added_gap",
+            "reach_from_empty",
+            "fewest_changes7_has_term",
+            "fewest_from_empty",
+            "fewest_changes7",
+            "zero_terms_only_empty",
+            "no_asserts_from_empty",
+            "rename",
+            "compare_one_term"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9310",
+      "code": "H3-EIGHTH-SIZE-STEP",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "One step changes the eighth size by one",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeEighth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeEighth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json",
+          "receipt_verified": true,
+          "theorems_count": 16,
+          "theorems": [
+            "given_lists",
+            "given_carrier_le_two",
+            "one_concrete_step",
+            "add_r_changes_size_by_one",
+            "concrete_step_exists",
+            "add_term_step",
+            "add_term_changes_size_by_one",
+            "add_s_step",
+            "add_s_changes_size_by_one",
+            "remove_step",
+            "remove_changes_size_by_one",
+            "identify_step_on_given",
+            "identify_changes_size_by_one",
+            "rename_swaps_given",
+            "rename_preserves_size",
+            "compare_pair_split"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9311",
+      "code": "H3-NINTH-TWO-TERM-COUNT",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fewest changes on one term, and the two-term count",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeNinth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeNinth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "past_total_bound",
+            "fixed_term_at_eight",
+            "series_through_five_not_the_other",
+            "Reach.zero_eq",
+            "one_term_reached",
+            "one_term_not_zero",
+            "one_term_fewest_is_size",
+            "eighth_formula_fails_on_one_term",
+            "rename_preserves_size"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9312",
+      "code": "H3-TENTH-TAGGED-COST",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Tagged cost of the clearable result",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "Reach.zero_eq",
+            "tagged_one_nothing",
+            "tagged_clearable_route",
+            "tagged_extra",
+            "c_l2_tags_the_result",
+            "clearable_not_sooner",
+            "clearable_minimum",
+            "clearable_costs_three_against_size",
+            "one_step_bare",
+            "cross_not_bare",
+            "swapRel_invol",
+            "relation_swap_one_state"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9313",
+      "code": "H3-ELEVENTH-COLLISION",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "An r collision is not s",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeEleventh",
+          "source_file": "lean4/WitnessedDifference/H3DischargeEleventh.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "collision_r_not_s",
+            "swaps_keep_the_size",
+            "swap_rel_moves_the_assertion",
+            "swap_names_moves_the_assertion",
+            "canonical_left",
+            "canonical_right",
+            "writings_differ",
+            "quotient_two_writings",
+            "collision_is_coarser",
+            "canonical_apart_not_collision"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9314",
+      "code": "H3-TWELFTH-TAGGED-FIXTURES",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two tagged fixtures keep their records",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwelfth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwelfth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "non_identify_keeps_tag",
+            "identify_sets_tag",
+            "tag_sticks",
+            "run_keeps_tag",
+            "fixture_isolated_not_restored",
+            "fixture_between_not_restored",
+            "two_fixtures_differ",
+            "swap_preserves_tagged_bit",
+            "swap_preserves_size",
+            "swap_preserves_tag_inequality",
+            "isolated_tag_differs",
+            "between_tag_differs",
+            "both_fixtures_survive_swap",
+            "swap_between_exchanges_marks"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9315",
+      "code": "H3-THIRTEENTH-COARSER-SUM",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "The coarser sum does not separate r from s",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeThirteenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeThirteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "Cell4.ext",
+            "coarse_swap",
+            "quotient_pairs"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9316",
+      "code": "H3-FOURTEENTH-LEFTOVER-MINIMUM",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Three changes reach the one-term leftover",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeFourteenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeFourteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "route_three",
+            "size_one",
+            "not_in_zero",
+            "not_in_one",
+            "not_in_two",
+            "remove_length_three_size_one"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9317",
+      "code": "H3-FIFTEENTH-ADMITTED-MINIMUM",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two acts reach the admitted one-term tag",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeFifteenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeFifteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "two_acts_reach",
+            "plain_one_act",
+            "one_act_does_not",
+            "plain_at_least_one",
+            "admitted_at_least_two",
+            "plain_minimum",
+            "admitted_minimum",
+            "four_kinds_land_unadmitted",
+            "record_keeps_n",
+            "admission_swap",
+            "admission_swap_admitted",
+            "swap_keeps_admission",
+            "swap_leaves_admitted_on_concrete",
+            "Step15.swap"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9318",
+      "code": "H3-SIXTEENTH-CARRYING-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite carrying census on one and three terms",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeSixteenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeSixteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "identify_keeps",
+            "potential_empty",
+            "potential_term",
+            "potential_loop",
+            "potential_pair",
+            "one_term_bounds",
+            "totals_empty",
+            "totals_term",
+            "totals_loop",
+            "totals_pair",
+            "identify_pair",
+            "one_term_four",
+            "one_term_pairs",
+            "open_pair_wording_is_not_this_census"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9319",
+      "code": "H3-EIGHTEENTH-LETTER-SUPPLY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Letter supply, orbit times stabilizer, and the named round",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeEighteenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeEighteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "letter_supply_unbounded",
+            "orbit_times_stab_on_two",
+            "named_round_eq_cost"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9320",
+      "code": "H3-NINETEENTH-ONE-PAIR",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "One pair rewrite keeps three terms",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeNineteenth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeNineteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "side_partial_eq",
+            "rewrite_keeps_three"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9321",
+      "code": "H3-TWENTIETH-ORDER-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two orders meet, and additions diverge",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwentieth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwentieth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "added_cleared",
+            "added_oneTerm",
+            "additions_diverge",
+            "order_invariance",
+            "added_count_both_orders"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9322",
+      "code": "H3-TWENTYFIRST-REFUSAL",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "A refused identification does not enter",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwentyfirst",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwentyfirst.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json",
+          "receipt_verified": true,
+          "theorems_count": 14,
+          "theorems": [
+            "false_eq_true_elim",
+            "refusal_leaves_given",
+            "identify_image_spec",
+            "add_changes_given",
+            "remove_changes_given",
+            "refusal_is_not_the_image",
+            "step_target_legal",
+            "reach_target_legal",
+            "identify_given_refused",
+            "refusal_continues_by_a_term",
+            "refusal_continues_by_removal",
+            "add_in_closure",
+            "remove_in_closure",
+            "refusal_does_not_enter"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9323",
+      "code": "H3-TWENTYSECOND-EXCESS-COST",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cost is the term count plus absolute excess",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwentysecond",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwentysecond.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "cost_formula",
+            "cost_formula_on_example",
+            "cost_at_least_terms",
+            "merge_adds_excesses",
+            "merge_adds_signed",
+            "undo_returns_parts",
+            "record_of_example",
+            "seventh_cost_not_nm_when_excess_nonzero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9324",
+      "code": "H3-TWENTYTHIRD-SHIFT-COST",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cost is the term count plus the least shift sum",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwentythird",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "triple_edges",
+            "cancel_shift",
+            "pair_abs_ge",
+            "add_sub_assoc",
+            "rearrange",
+            "two_way",
+            "edge_01",
+            "edge_12",
+            "loop_zero",
+            "term_loop_0",
+            "term_loop_1",
+            "term_loop_2",
+            "le_rest",
+            "shiftSum_ge_two",
+            "shift_at_zero_is_least",
+            "cost_on_example",
+            "shift_sum_differs_from_triple_total",
+            "cost_not_identified_with_owed_translation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9325",
+      "code": "H3-TWENTYFOURTH-MAP-RECORD",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Map, record, rename, and swap on the twenty-fourth carrier",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwentyfourth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwentyfourth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "map_one_swap",
+            "record_two_filled",
+            "rename_keeps_count",
+            "swap_twice_id",
+            "swap_keeps_balance_bit"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9326",
+      "code": "H3-TWENTYFIFTH-MAP-RENAME",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Map, record, and rename on the twenty-fifth carrier",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3DischargeTwentyfifth",
+          "source_file": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "map_renames_entry",
+            "record_triple",
+            "rename_keeps_blind"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
       }
@@ -65533,11 +67530,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5001",
@@ -65555,11 +67595,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5002",
@@ -65577,11 +67660,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5003",
@@ -65599,11 +67725,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5004",
@@ -65621,11 +67790,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5005",
@@ -65643,18 +67855,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5006",
       "code": "H3-SEVENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the seventh seed",
+      "title": "Unrestated helpers of the seventh seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65665,11 +67920,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5007",
@@ -65687,18 +67985,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5008",
       "code": "H3-NINTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the ninth seed",
+      "title": "Unrestated helpers of the ninth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65709,18 +68050,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5009",
       "code": "H3-TENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the tenth seed",
+      "title": "Unrestated helpers of the tenth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65731,18 +68115,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5010",
       "code": "H3-ELEVENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the eleventh seed",
+      "title": "Unrestated helpers of the eleventh seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65753,18 +68180,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5011",
       "code": "H3-TWELFTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twelfth seed",
+      "title": "Unrestated helpers of the twelfth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65775,18 +68245,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5012",
       "code": "H3-THIRTEENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the thirteenth seed",
+      "title": "Unrestated helpers of the thirteenth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65797,18 +68310,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5013",
       "code": "H3-FOURTEENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the fourteenth seed",
+      "title": "Unrestated helpers of the fourteenth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65819,18 +68375,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5014",
       "code": "H3-FIFTEENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the fifteenth seed",
+      "title": "Unrestated helpers of the fifteenth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65841,18 +68440,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5015",
       "code": "H3-EIGHTEENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the eighteenth seed",
+      "title": "Unrestated helpers of the eighteenth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65863,18 +68505,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5016",
       "code": "H3-NINETEENTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the nineteenth seed",
+      "title": "Unrestated helpers of the nineteenth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65885,18 +68570,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5017",
       "code": "H3-TWENTIETH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentieth seed",
+      "title": "Unrestated helpers of the twentieth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65907,11 +68635,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5018",
@@ -65929,18 +68700,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5019",
       "code": "H3-TWENTYSECOND-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentysecond seed",
+      "title": "Unrestated helpers of the twentysecond seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65951,11 +68765,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5020",
@@ -65973,18 +68830,61 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5021",
       "code": "H3-TWENTYFOURTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentyfourth seed",
+      "title": "Unrestated helpers of the twentyfourth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -65995,11 +68895,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     },
     {
       "id": "OWE-5022",
@@ -66017,11 +68960,54 @@
         "Lacks Rust mechanization."
       ],
       "facets": {
-        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
-        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
-        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
       },
-      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 661 nodes: 376 on the seven rungs, 254 in bands off the ladder, 31 unsorted.
+The DAG has 685 nodes: 376 on the seven rungs, 254 in bands off the ladder, 55 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
@@ -152,4 +152,4 @@ DER-337, OWE-117, DER-804, DER-805, DER-806, DER-811, DER-812
 
 ## Unsorted
 
-DER-338, DER-339, DER-340, DER-341, DER-342, DER-9300, DER-9301, DER-9302, OWE-5000, OWE-5001, OWE-5002, OWE-5003, OWE-5004, OWE-5005, OWE-5006, OWE-5007, OWE-5008, OWE-5009, OWE-5010, OWE-5011, OWE-5012, OWE-5013, OWE-5014, OWE-5015, OWE-5016, OWE-5017, OWE-5018, OWE-5019, OWE-5020, OWE-5021, OWE-5022
+DER-338, DER-339, DER-340, DER-341, DER-342, DER-9300, DER-9301, DER-9302, DER-9303, DER-9304, DER-9305, DER-9306, DER-9307, DER-9308, DER-9309, DER-9310, DER-9311, DER-9312, DER-9313, DER-9314, DER-9315, DER-9316, DER-9317, DER-9318, DER-9319, DER-9320, DER-9321, DER-9322, DER-9323, DER-9324, DER-9325, DER-9326, OWE-5000, OWE-5001, OWE-5002, OWE-5003, OWE-5004, OWE-5005, OWE-5006, OWE-5007, OWE-5008, OWE-5009, OWE-5010, OWE-5011, OWE-5012, OWE-5013, OWE-5014, OWE-5015, OWE-5016, OWE-5017, OWE-5018, OWE-5019, OWE-5020, OWE-5021, OWE-5022

@@ -1,10 +1,4 @@
 path	derivation	byte_home	lean_inventory_status
-code/eighteenth/__init__.py	eighteenth	archive-match	
-code/eighteenth/__main__.py	eighteenth	archive-match	
-code/eighteenth/evidence.py	eighteenth	archive-match	
-code/eighteenth/explore.py	eighteenth	archive-match	
-code/eighteenth/leanreport.py	eighteenth	archive-match	
-code/eighteenth/writing.py	eighteenth	archive-match	
 code/eighth/__init__.py	eighth	archive-match	
 code/eighth/__main__.py	eighth	archive-match	
 code/eighth/changes.py	eighth	archive-match	
@@ -17,30 +11,6 @@ code/eighth/leanreport.py	eighth	archive-match
 code/eighth/orbits.py	eighth	archive-match	
 code/eighth/reach.py	eighth	archive-match	
 code/eighth/state.py	eighth	archive-match	
-code/eleventh/__init__.py	eleventh	archive-match	
-code/eleventh/__main__.py	eleventh	archive-match	
-code/eleventh/changes.py	eleventh	archive-match	
-code/eleventh/cost.py	eleventh	archive-match	
-code/eleventh/evidence.py	eleventh	archive-match	
-code/eleventh/explore.py	eleventh	archive-match	
-code/eleventh/follows.py	eleventh	archive-match	
-code/eleventh/invariants.py	eleventh	archive-match	
-code/eleventh/leanreport.py	eleventh	archive-match	
-code/eleventh/reach.py	eleventh	archive-match	
-code/eleventh/state.py	eleventh	archive-match	
-code/eleventh/writing.py	eleventh	archive-match	
-code/fifteenth/__init__.py	fifteenth	archive-match	
-code/fifteenth/__main__.py	fifteenth	archive-match	
-code/fifteenth/admission.py	fifteenth	archive-match	
-code/fifteenth/changes.py	fifteenth	archive-match	
-code/fifteenth/cost.py	fifteenth	archive-match	
-code/fifteenth/evidence.py	fifteenth	archive-match	
-code/fifteenth/explore.py	fifteenth	archive-match	
-code/fifteenth/follows.py	fifteenth	archive-match	
-code/fifteenth/invariants.py	fifteenth	archive-match	
-code/fifteenth/leanreport.py	fifteenth	archive-match	
-code/fifteenth/reach.py	fifteenth	archive-match	
-code/fifteenth/state.py	fifteenth	archive-match	
 code/fifth/__init__.py	fifth	archive-match	
 code/fifth/__main__.py	fifth	archive-match	
 code/fifth/changes.py	fifth	archive-match	
@@ -53,18 +23,6 @@ code/fifth/leanreport.py	fifth	archive-match
 code/fifth/orbits.py	fifth	archive-match	
 code/fifth/reach.py	fifth	archive-match	
 code/fifth/state.py	fifth	archive-match	
-code/fourteenth/__init__.py	fourteenth	archive-match	
-code/fourteenth/__main__.py	fourteenth	archive-match	
-code/fourteenth/changes.py	fourteenth	archive-match	
-code/fourteenth/cost.py	fourteenth	archive-match	
-code/fourteenth/evidence.py	fourteenth	archive-match	
-code/fourteenth/explore.py	fourteenth	archive-match	
-code/fourteenth/follows.py	fourteenth	archive-match	
-code/fourteenth/invariants.py	fourteenth	archive-match	
-code/fourteenth/leanreport.py	fourteenth	archive-match	
-code/fourteenth/leftover.py	fourteenth	archive-match	
-code/fourteenth/reach.py	fourteenth	archive-match	
-code/fourteenth/state.py	fourteenth	archive-match	
 code/fourth/__init__.py	fourth	archive-match	
 code/fourth/__main__.py	fourth	archive-match	
 code/fourth/changes.py	fourth	archive-match	
@@ -78,70 +36,26 @@ code/fourth/orbits.py	fourth	archive-match
 code/fourth/reach.py	fourth	archive-match	
 code/fourth/state.py	fourth	archive-match	
 code/generate_eighth.py	eighth	archive-match	
-code/generate_eleventh.py	eleventh	archive-match	
-code/generate_fifteenth.py	fifteenth	archive-match	
 code/generate_fifth.py	fifth	archive-match	
-code/generate_fourteenth.py	fourteenth	archive-match	
 code/generate_fourth.py	fourth	archive-match	
-code/generate_ninth.py	ninth	archive-match	
 code/generate_second.py	second	archive-match	
-code/generate_seventh.py	seventh	archive-match	
 code/generate_sixteenth.py	sixteenth	archive-match	
 code/generate_sixth.py	sixth	archive-match	
-code/generate_tenth.py	tenth	archive-match	
 code/generate_third.py	third	archive-match	
-code/generate_thirteenth.py	thirteenth	archive-match	
-code/generate_twelfth.py	twelfth	archive-match	
 code/generate.py	base	archive-match	
-code/lean_report_eighteenth.py	eighteenth	archive-match	
 code/lean_report_eighth.py	eighth	archive-match	
-code/lean_report_eleventh.py	eleventh	archive-match	
-code/lean_report_fifteenth.py	fifteenth	archive-match	
 code/lean_report_fifth.py	fifth	archive-match	
-code/lean_report_fourteenth.py	fourteenth	archive-match	
 code/lean_report_fourth.py	fourth	archive-match	
-code/lean_report_nineteenth.py	nineteenth	archive-match	
-code/lean_report_ninth.py	ninth	archive-match	
 code/lean_report_second.py	second	archive-match	
-code/lean_report_seventh.py	seventh	archive-match	
 code/lean_report_sixteenth.py	sixteenth	archive-match	
 code/lean_report_sixth.py	sixth	archive-match	
-code/lean_report_tenth.py	tenth	archive-match	
 code/lean_report_third.py	third	archive-match	
-code/lean_report_thirteenth.py	thirteenth	archive-match	
-code/lean_report_twelfth.py	twelfth	archive-match	
-code/lean_report_twentieth.py	twentieth	archive-match	
 code/lean_report_twentyfifth.py	twentyfifth	archive-match	
 code/lean_report_twentyfirst.py	twentyfirst	archive-match	
-code/lean_report_twentyfourth.py	twentyfourth	archive-match	
-code/lean_report_twentysecond.py	twentysecond	archive-match	
 code/lean_report_twentythird.py	twentythird	archive-match	
 code/lean_report.py	base	archive-match	
-code/nineteenth/__init__.py	nineteenth	archive-match	
-code/nineteenth/__main__.py	nineteenth	archive-match	
-code/nineteenth/changes.py	nineteenth	archive-match	
-code/nineteenth/evidence.py	nineteenth	archive-match	
-code/nineteenth/explore.py	nineteenth	archive-match	
-code/nineteenth/leanreport.py	nineteenth	archive-match	
-code/ninth/__init__.py	ninth	archive-match	
-code/ninth/__main__.py	ninth	archive-match	
-code/ninth/changes.py	ninth	archive-match	
-code/ninth/cost.py	ninth	archive-match	
-code/ninth/evidence.py	ninth	archive-match	
-code/ninth/explore.py	ninth	archive-match	
-code/ninth/follows.py	ninth	archive-match	
-code/ninth/invariants.py	ninth	archive-match	
-code/ninth/leanreport.py	ninth	archive-match	
-code/ninth/orbits.py	ninth	archive-match	
-code/ninth/reach.py	ninth	archive-match	
-code/ninth/state.py	ninth	archive-match	
-code/run_eighteenth.py	eighteenth	archive-match	
-code/run_nineteenth.py	nineteenth	archive-match	
-code/run_twentieth.py	twentieth	archive-match	
 code/run_twentyfifth.py	twentyfifth	archive-match	
 code/run_twentyfirst.py	twentyfirst	archive-match	
-code/run_twentyfourth.py	twentyfourth	archive-match	
-code/run_twentysecond.py	twentysecond	archive-match	
 code/run_twentythird.py	twentythird	archive-match	
 code/second/__init__.py	second	archive-match	
 code/second/__main__.py	second	archive-match	
@@ -154,18 +68,6 @@ code/second/invariants.py	second	archive-match
 code/second/leanreport.py	second	archive-match	
 code/second/orbits.py	second	archive-match	
 code/second/reach.py	second	archive-match	
-code/seventh/__init__.py	seventh	archive-match	
-code/seventh/__main__.py	seventh	archive-match	
-code/seventh/changes.py	seventh	archive-match	
-code/seventh/cost.py	seventh	archive-match	
-code/seventh/evidence.py	seventh	archive-match	
-code/seventh/explore.py	seventh	archive-match	
-code/seventh/follows.py	seventh	archive-match	
-code/seventh/invariants.py	seventh	archive-match	
-code/seventh/leanreport.py	seventh	archive-match	
-code/seventh/orbits.py	seventh	archive-match	
-code/seventh/reach.py	seventh	archive-match	
-code/seventh/state.py	seventh	archive-match	
 code/sixteenth/__init__.py	sixteenth	archive-match	
 code/sixteenth/__main__.py	sixteenth	archive-match	
 code/sixteenth/changes.py	sixteenth	archive-match	
@@ -191,18 +93,6 @@ code/sixth/leanreport.py	sixth	archive-match
 code/sixth/orbits.py	sixth	archive-match	
 code/sixth/reach.py	sixth	archive-match	
 code/sixth/state.py	sixth	archive-match	
-code/tenth/__init__.py	tenth	archive-match	
-code/tenth/__main__.py	tenth	archive-match	
-code/tenth/changes.py	tenth	archive-match	
-code/tenth/cost.py	tenth	archive-match	
-code/tenth/evidence.py	tenth	archive-match	
-code/tenth/explore.py	tenth	archive-match	
-code/tenth/follows.py	tenth	archive-match	
-code/tenth/invariants.py	tenth	archive-match	
-code/tenth/leanreport.py	tenth	archive-match	
-code/tenth/leftover.py	tenth	archive-match	
-code/tenth/reach.py	tenth	archive-match	
-code/tenth/state.py	tenth	archive-match	
 code/third/__init__.py	third	archive-match	
 code/third/__main__.py	third	archive-match	
 code/third/changes.py	third	archive-match	
@@ -214,35 +104,6 @@ code/third/invariants.py	third	archive-match
 code/third/leanreport.py	third	archive-match	
 code/third/orbits.py	third	archive-match	
 code/third/reach.py	third	archive-match	
-code/thirteenth/__init__.py	thirteenth	archive-match	
-code/thirteenth/__main__.py	thirteenth	archive-match	
-code/thirteenth/changes.py	thirteenth	archive-match	
-code/thirteenth/coarse.py	thirteenth	archive-match	
-code/thirteenth/cost.py	thirteenth	archive-match	
-code/thirteenth/evidence.py	thirteenth	archive-match	
-code/thirteenth/explore.py	thirteenth	archive-match	
-code/thirteenth/follows.py	thirteenth	archive-match	
-code/thirteenth/invariants.py	thirteenth	archive-match	
-code/thirteenth/leanreport.py	thirteenth	archive-match	
-code/thirteenth/reach.py	thirteenth	archive-match	
-code/thirteenth/state.py	thirteenth	archive-match	
-code/twelfth/__init__.py	twelfth	archive-match	
-code/twelfth/__main__.py	twelfth	archive-match	
-code/twelfth/changes.py	twelfth	archive-match	
-code/twelfth/cost.py	twelfth	archive-match	
-code/twelfth/evidence.py	twelfth	archive-match	
-code/twelfth/explore.py	twelfth	archive-match	
-code/twelfth/follows.py	twelfth	archive-match	
-code/twelfth/invariants.py	twelfth	archive-match	
-code/twelfth/leanreport.py	twelfth	archive-match	
-code/twelfth/reach.py	twelfth	archive-match	
-code/twelfth/record.py	twelfth	archive-match	
-code/twelfth/state.py	twelfth	archive-match	
-code/twentieth/__init__.py	twentieth	archive-match	
-code/twentieth/__main__.py	twentieth	archive-match	
-code/twentieth/evidence.py	twentieth	archive-match	
-code/twentieth/leanreport.py	twentieth	archive-match	
-code/twentieth/order.py	twentieth	archive-match	
 code/twentyfifth/__init__.py	twentyfifth	archive-match	
 code/twentyfifth/__main__.py	twentyfifth	archive-match	
 code/twentyfifth/cost.py	twentyfifth	archive-match	
@@ -261,31 +122,6 @@ code/twentyfirst/__main__.py	twentyfirst	archive-match
 code/twentyfirst/evidence.py	twentyfirst	archive-match	
 code/twentyfirst/leanreport.py	twentyfirst	archive-match	
 code/twentyfirst/refusal.py	twentyfirst	archive-match	
-code/twentyfourth/__init__.py	twentyfourth	archive-match	
-code/twentyfourth/__main__.py	twentyfourth	archive-match	
-code/twentyfourth/changes.py	twentyfourth	archive-match	
-code/twentyfourth/cost.py	twentyfourth	archive-match	
-code/twentyfourth/embed.py	twentyfourth	archive-match	
-code/twentyfourth/evidence.py	twentyfourth	archive-match	
-code/twentyfourth/explore.py	twentyfourth	archive-match	
-code/twentyfourth/follows.py	twentyfourth	archive-match	
-code/twentyfourth/leanreport.py	twentyfourth	pin-delta	
-code/twentyfourth/orbits.py	twentyfourth	archive-match	
-code/twentyfourth/reach.py	twentyfourth	archive-match	
-code/twentyfourth/readings.py	twentyfourth	archive-match	
-code/twentyfourth/state.py	twentyfourth	archive-match	
-code/twentysecond/__init__.py	twentysecond	archive-match	
-code/twentysecond/__main__.py	twentysecond	archive-match	
-code/twentysecond/changes.py	twentysecond	archive-match	
-code/twentysecond/embed.py	twentysecond	archive-match	
-code/twentysecond/evidence.py	twentysecond	archive-match	
-code/twentysecond/explore.py	twentysecond	archive-match	
-code/twentysecond/follows.py	twentysecond	archive-match	
-code/twentysecond/leanreport.py	twentysecond	pin-delta	
-code/twentysecond/orbits.py	twentysecond	archive-match	
-code/twentysecond/reach.py	twentysecond	archive-match	
-code/twentysecond/readings.py	twentysecond	archive-match	
-code/twentysecond/state.py	twentysecond	archive-match	
 code/twentythird/__init__.py	twentythird	archive-match	
 code/twentythird/__main__.py	twentythird	archive-match	
 code/twentythird/cost.py	twentythird	archive-match	
@@ -318,9 +154,6 @@ evidence/attempts_bound3_anchored_without_bra.jsonl	base	archive-match
 evidence/attempts_bound3_free_with_bra.jsonl	base	archive-match	
 evidence/attempts_bound3_free_without_bra.jsonl	base	archive-match	
 evidence/counts.csv	base	archive-match	
-evidence/eighteenth/lean_axioms.txt	eighteenth	archive-match	
-evidence/eighteenth/MANIFEST.sha256	eighteenth	archive-match	
-evidence/eighteenth/summary.json	eighteenth	archive-match	
 evidence/eighth/added_bound2_rounds8_anchored_with_bra.csv	eighth	archive-match	
 evidence/eighth/added_bound2_rounds8_anchored_without_bra.csv	eighth	archive-match	
 evidence/eighth/added_bound2_rounds8_free_with_bra.csv	eighth	archive-match	
@@ -394,34 +227,6 @@ evidence/eighth/rounds_bound3_rounds6_free_without_bra.csv	eighth	archive-match
 evidence/eighth/rounds_bound4_rounds5_free_with_bra.csv	eighth	archive-match	
 evidence/eighth/rounds_bound4_rounds5_free_without_bra.csv	eighth	archive-match	
 evidence/eighth/summary.json	eighth	archive-match	
-evidence/eleventh/attempts_bound2_rounds3.jsonl	eleventh	archive-match	
-evidence/eleventh/given.json	eleventh	archive-match	
-evidence/eleventh/labeled.json	eleventh	archive-match	
-evidence/eleventh/lean_axioms.txt	eleventh	archive-match	
-evidence/eleventh/MANIFEST.sha256	eleventh	archive-match	
-evidence/eleventh/summary_bound2_rounds3.json	eleventh	archive-match	
-evidence/eleventh/summary_bound2_rounds8.json	eleventh	archive-match	
-evidence/eleventh/summary_bound3_rounds5.json	eleventh	archive-match	
-evidence/eleventh/summary_bound3_rounds6.json	eleventh	archive-match	
-evidence/eleventh/summary.json	eleventh	archive-match	
-evidence/eleventh/writings_bound2_rounds3.csv	eleventh	archive-match	
-evidence/eleventh/writings_bound2_rounds8.csv	eleventh	archive-match	
-evidence/eleventh/writings_bound3_rounds5.csv	eleventh	archive-match	
-evidence/eleventh/writings_bound3_rounds6.csv	eleventh	archive-match	
-evidence/fifteenth/admissions_bound2_rounds3.csv	fifteenth	archive-match	
-evidence/fifteenth/admissions_bound2_rounds8.csv	fifteenth	archive-match	
-evidence/fifteenth/admissions_bound3_rounds5.csv	fifteenth	archive-match	
-evidence/fifteenth/admissions_bound3_rounds6.csv	fifteenth	archive-match	
-evidence/fifteenth/attempts_bound2_rounds3.jsonl	fifteenth	archive-match	
-evidence/fifteenth/given.json	fifteenth	archive-match	
-evidence/fifteenth/lean_axioms.txt	fifteenth	archive-match	
-evidence/fifteenth/MANIFEST.sha256	fifteenth	archive-match	
-evidence/fifteenth/summary_bound2_rounds3.json	fifteenth	archive-match	
-evidence/fifteenth/summary_bound2_rounds8.json	fifteenth	archive-match	
-evidence/fifteenth/summary_bound3_rounds5.json	fifteenth	archive-match	
-evidence/fifteenth/summary_bound3_rounds6.json	fifteenth	archive-match	
-evidence/fifteenth/summary.json	fifteenth	archive-match	
-evidence/fifteenth/tagged.json	fifteenth	archive-match	
 evidence/fifth/added_bound2_rounds100_anchored_with_bra.csv	fifth	archive-match	
 evidence/fifth/added_bound2_rounds100_anchored_without_bra.csv	fifth	archive-match	
 evidence/fifth/added_bound2_rounds100_free_with_bra.csv	fifth	archive-match	
@@ -499,20 +304,6 @@ evidence/follows_anchored_with_bra.csv	base	archive-match
 evidence/follows_anchored_without_bra.csv	base	archive-match	
 evidence/follows_free_with_bra.csv	base	archive-match	
 evidence/follows_free_without_bra.csv	base	archive-match	
-evidence/fourteenth/attempts_bound2_rounds3.jsonl	fourteenth	archive-match	
-evidence/fourteenth/given.json	fourteenth	archive-match	
-evidence/fourteenth/lean_axioms.txt	fourteenth	archive-match	
-evidence/fourteenth/leftovers_bound2_rounds3.csv	fourteenth	archive-match	
-evidence/fourteenth/leftovers_bound2_rounds8.csv	fourteenth	archive-match	
-evidence/fourteenth/leftovers_bound3_rounds5.csv	fourteenth	archive-match	
-evidence/fourteenth/leftovers_bound3_rounds6.csv	fourteenth	archive-match	
-evidence/fourteenth/MANIFEST.sha256	fourteenth	archive-match	
-evidence/fourteenth/summary_bound2_rounds3.json	fourteenth	archive-match	
-evidence/fourteenth/summary_bound2_rounds8.json	fourteenth	archive-match	
-evidence/fourteenth/summary_bound3_rounds5.json	fourteenth	archive-match	
-evidence/fourteenth/summary_bound3_rounds6.json	fourteenth	archive-match	
-evidence/fourteenth/summary.json	fourteenth	archive-match	
-evidence/fourteenth/tagged.json	fourteenth	archive-match	
 evidence/fourth/added_bound2_rounds100_anchored_with_bra.csv	fourth	archive-match	
 evidence/fourth/added_bound2_rounds100_anchored_without_bra.csv	fourth	archive-match	
 evidence/fourth/added_bound2_rounds100_free_with_bra.csv	fourth	archive-match	
@@ -593,31 +384,6 @@ evidence/frontier_free_without_bra.csv	base	archive-match
 evidence/given.json	base	archive-match	
 evidence/lean_axioms.txt	base	archive-match	
 evidence/MANIFEST.sha256	base	archive-match	
-evidence/nineteenth/lean_axioms.txt	nineteenth	archive-match	
-evidence/nineteenth/MANIFEST.sha256	nineteenth	archive-match	
-evidence/nineteenth/summary.json	nineteenth	archive-match	
-evidence/ninth/added_bound2_rounds12.csv	ninth	archive-match	
-evidence/ninth/added_bound3_rounds9.csv	ninth	archive-match	
-evidence/ninth/added_bound5_rounds8.csv	ninth	archive-match	
-evidence/ninth/attempts_bound2_rounds3.jsonl	ninth	archive-match	
-evidence/ninth/counts.csv	ninth	archive-match	
-evidence/ninth/follows_bound2_rounds12.csv	ninth	archive-match	
-evidence/ninth/follows_bound3_rounds9.csv	ninth	archive-match	
-evidence/ninth/follows_bound5_rounds8.csv	ninth	archive-match	
-evidence/ninth/frontier_bound2_rounds12.csv	ninth	archive-match	
-evidence/ninth/frontier_bound3_rounds9.csv	ninth	archive-match	
-evidence/ninth/frontier_bound5_rounds8.csv	ninth	archive-match	
-evidence/ninth/given.json	ninth	archive-match	
-evidence/ninth/lean_axioms.txt	ninth	archive-match	
-evidence/ninth/MANIFEST.sha256	ninth	archive-match	
-evidence/ninth/reach_bound3_rounds5.csv	ninth	archive-match	
-evidence/ninth/results_bound2_rounds12.csv	ninth	archive-match	
-evidence/ninth/results_bound3_rounds9.csv	ninth	archive-match	
-evidence/ninth/results_bound5_rounds8.csv	ninth	archive-match	
-evidence/ninth/rounds_bound2_rounds12.csv	ninth	archive-match	
-evidence/ninth/rounds_bound3_rounds9.csv	ninth	archive-match	
-evidence/ninth/rounds_bound5_rounds8.csv	ninth	archive-match	
-evidence/ninth/summary.json	ninth	archive-match	
 evidence/results_anchored_with_bra.csv	base	archive-match	
 evidence/results_anchored_without_bra.csv	base	archive-match	
 evidence/results_free_with_bra.csv	base	archive-match	
@@ -659,28 +425,6 @@ evidence/second/rounds_anchored_without_bra.csv	second	archive-match
 evidence/second/rounds_free_with_bra.csv	second	archive-match	
 evidence/second/rounds_free_without_bra.csv	second	archive-match	
 evidence/second/summary.json	second	archive-match	
-evidence/seventh/added_bound2_rounds40.csv	seventh	archive-match	
-evidence/seventh/added_bound3_rounds14.csv	seventh	archive-match	
-evidence/seventh/added_bound5_rounds11.csv	seventh	archive-match	
-evidence/seventh/attempts_bound2_rounds4.jsonl	seventh	archive-match	
-evidence/seventh/counts.csv	seventh	archive-match	
-evidence/seventh/follows_bound2_rounds40.csv	seventh	archive-match	
-evidence/seventh/follows_bound3_rounds14.csv	seventh	archive-match	
-evidence/seventh/follows_bound5_rounds11.csv	seventh	archive-match	
-evidence/seventh/frontier_bound2_rounds40.csv	seventh	archive-match	
-evidence/seventh/frontier_bound3_rounds14.csv	seventh	archive-match	
-evidence/seventh/frontier_bound5_rounds11.csv	seventh	archive-match	
-evidence/seventh/given.json	seventh	archive-match	
-evidence/seventh/lean_axioms.txt	seventh	archive-match	
-evidence/seventh/MANIFEST.sha256	seventh	archive-match	
-evidence/seventh/reach_bound3_rounds6.csv	seventh	archive-match	
-evidence/seventh/results_bound2_rounds40.csv	seventh	archive-match	
-evidence/seventh/results_bound3_rounds14.csv	seventh	archive-match	
-evidence/seventh/results_bound5_rounds11.csv	seventh	archive-match	
-evidence/seventh/rounds_bound2_rounds40.csv	seventh	archive-match	
-evidence/seventh/rounds_bound3_rounds14.csv	seventh	archive-match	
-evidence/seventh/rounds_bound5_rounds11.csv	seventh	archive-match	
-evidence/seventh/summary.json	seventh	archive-match	
 evidence/sixteenth/alternatives.json	sixteenth	archive-match	
 evidence/sixteenth/attempts_bound2_rounds3.jsonl	sixteenth	archive-match	
 evidence/sixteenth/counts.csv	sixteenth	archive-match	
@@ -775,20 +519,6 @@ evidence/sixth/rounds_bound5_rounds8_free_with_bra.csv	sixth	archive-match
 evidence/sixth/rounds_bound5_rounds8_free_without_bra.csv	sixth	archive-match	
 evidence/sixth/summary.json	sixth	archive-match	
 evidence/summary.json	base	archive-match	
-evidence/tenth/attempts_bound2_rounds3.jsonl	tenth	archive-match	
-evidence/tenth/given.json	tenth	archive-match	
-evidence/tenth/lean_axioms.txt	tenth	archive-match	
-evidence/tenth/leftovers_bound2_rounds3.csv	tenth	archive-match	
-evidence/tenth/leftovers_bound2_rounds8.csv	tenth	archive-match	
-evidence/tenth/leftovers_bound3_rounds5.csv	tenth	archive-match	
-evidence/tenth/leftovers_bound3_rounds6.csv	tenth	archive-match	
-evidence/tenth/MANIFEST.sha256	tenth	archive-match	
-evidence/tenth/summary_bound2_rounds3.json	tenth	archive-match	
-evidence/tenth/summary_bound2_rounds8.json	tenth	archive-match	
-evidence/tenth/summary_bound3_rounds5.json	tenth	archive-match	
-evidence/tenth/summary_bound3_rounds6.json	tenth	archive-match	
-evidence/tenth/summary.json	tenth	archive-match	
-evidence/tenth/tagged.json	tenth	archive-match	
 evidence/third/added_anchored_with_bra.csv	third	archive-match	
 evidence/third/added_anchored_without_bra.csv	third	archive-match	
 evidence/third/added_free_with_bra.csv	third	archive-match	
@@ -822,37 +552,6 @@ evidence/third/rounds_anchored_without_bra.csv	third	archive-match
 evidence/third/rounds_free_with_bra.csv	third	archive-match	
 evidence/third/rounds_free_without_bra.csv	third	archive-match	
 evidence/third/summary.json	third	archive-match	
-evidence/thirteenth/attempts_bound2_rounds3.jsonl	thirteenth	archive-match	
-evidence/thirteenth/coarse.json	thirteenth	archive-match	
-evidence/thirteenth/coarses_bound2_rounds3.csv	thirteenth	archive-match	
-evidence/thirteenth/coarses_bound2_rounds8.csv	thirteenth	archive-match	
-evidence/thirteenth/coarses_bound3_rounds5.csv	thirteenth	archive-match	
-evidence/thirteenth/coarses_bound3_rounds6.csv	thirteenth	archive-match	
-evidence/thirteenth/given.json	thirteenth	archive-match	
-evidence/thirteenth/lean_axioms.txt	thirteenth	archive-match	
-evidence/thirteenth/MANIFEST.sha256	thirteenth	archive-match	
-evidence/thirteenth/summary_bound2_rounds3.json	thirteenth	archive-match	
-evidence/thirteenth/summary_bound2_rounds8.json	thirteenth	archive-match	
-evidence/thirteenth/summary_bound3_rounds5.json	thirteenth	archive-match	
-evidence/thirteenth/summary_bound3_rounds6.json	thirteenth	archive-match	
-evidence/thirteenth/summary.json	thirteenth	archive-match	
-evidence/twelfth/attempts_bound2_rounds3.jsonl	twelfth	archive-match	
-evidence/twelfth/given.json	twelfth	archive-match	
-evidence/twelfth/lean_axioms.txt	twelfth	archive-match	
-evidence/twelfth/MANIFEST.sha256	twelfth	archive-match	
-evidence/twelfth/recorded.json	twelfth	archive-match	
-evidence/twelfth/records_bound2_rounds3.csv	twelfth	archive-match	
-evidence/twelfth/records_bound2_rounds8.csv	twelfth	archive-match	
-evidence/twelfth/records_bound3_rounds5.csv	twelfth	archive-match	
-evidence/twelfth/records_bound3_rounds6.csv	twelfth	archive-match	
-evidence/twelfth/summary_bound2_rounds3.json	twelfth	archive-match	
-evidence/twelfth/summary_bound2_rounds8.json	twelfth	archive-match	
-evidence/twelfth/summary_bound3_rounds5.json	twelfth	archive-match	
-evidence/twelfth/summary_bound3_rounds6.json	twelfth	archive-match	
-evidence/twelfth/summary.json	twelfth	archive-match	
-evidence/twentieth/lean_axioms.txt	twentieth	archive-match	
-evidence/twentieth/MANIFEST.sha256	twentieth	archive-match	
-evidence/twentieth/summary.json	twentieth	archive-match	
 evidence/twentyfifth/added_bound2_rounds24.csv	twentyfifth	archive-match	
 evidence/twentyfifth/added_bound3_rounds10.csv	twentyfifth	archive-match	
 evidence/twentyfifth/added_bound5_rounds8.csv	twentyfifth	archive-match	
@@ -884,49 +583,6 @@ evidence/twentyfifth/unseen.csv	twentyfifth	archive-match
 evidence/twentyfirst/lean_axioms.txt	twentyfirst	archive-match	
 evidence/twentyfirst/MANIFEST.sha256	twentyfirst	archive-match	
 evidence/twentyfirst/summary.json	twentyfirst	archive-match	
-evidence/twentyfourth/attempts_bound2_rounds3.jsonl	twentyfourth	archive-match	
-evidence/twentyfourth/counts.csv	twentyfourth	archive-match	
-evidence/twentyfourth/follows_bound2_rounds16.csv	twentyfourth	archive-match	
-evidence/twentyfourth/follows_bound3_rounds9.csv	twentyfourth	archive-match	
-evidence/twentyfourth/follows_bound5_rounds7.csv	twentyfourth	archive-match	
-evidence/twentyfourth/frontier_bound2_rounds16.csv	twentyfourth	archive-match	
-evidence/twentyfourth/frontier_bound3_rounds9.csv	twentyfourth	archive-match	
-evidence/twentyfourth/frontier_bound5_rounds7.csv	twentyfourth	archive-match	
-evidence/twentyfourth/given.json	twentyfourth	archive-match	
-evidence/twentyfourth/lean_axioms.txt	twentyfourth	archive-match	
-evidence/twentyfourth/MANIFEST.sha256	twentyfourth	archive-match	
-evidence/twentyfourth/reach_bound2_rounds4.csv	twentyfourth	archive-match	
-evidence/twentyfourth/readings.json	twentyfourth	archive-match	
-evidence/twentyfourth/results_bound2_rounds16.csv	twentyfourth	archive-match	
-evidence/twentyfourth/results_bound3_rounds9.csv	twentyfourth	archive-match	
-evidence/twentyfourth/results_bound5_rounds7.csv	twentyfourth	archive-match	
-evidence/twentyfourth/rounds_bound2_rounds16.csv	twentyfourth	archive-match	
-evidence/twentyfourth/rounds_bound3_rounds9.csv	twentyfourth	archive-match	
-evidence/twentyfourth/rounds_bound5_rounds7.csv	twentyfourth	archive-match	
-evidence/twentyfourth/summary.json	twentyfourth	archive-match	
-evidence/twentysecond/added_bound2_rounds24.csv	twentysecond	archive-match	
-evidence/twentysecond/added_bound3_rounds10.csv	twentysecond	archive-match	
-evidence/twentysecond/added_bound5_rounds8.csv	twentysecond	archive-match	
-evidence/twentysecond/attempts_bound2_rounds3.jsonl	twentysecond	archive-match	
-evidence/twentysecond/counts.csv	twentysecond	archive-match	
-evidence/twentysecond/follows_bound2_rounds24.csv	twentysecond	archive-match	
-evidence/twentysecond/follows_bound3_rounds10.csv	twentysecond	archive-match	
-evidence/twentysecond/follows_bound5_rounds8.csv	twentysecond	archive-match	
-evidence/twentysecond/frontier_bound2_rounds24.csv	twentysecond	archive-match	
-evidence/twentysecond/frontier_bound3_rounds10.csv	twentysecond	archive-match	
-evidence/twentysecond/frontier_bound5_rounds8.csv	twentysecond	archive-match	
-evidence/twentysecond/given.json	twentysecond	archive-match	
-evidence/twentysecond/lean_axioms.txt	twentysecond	archive-match	
-evidence/twentysecond/MANIFEST.sha256	twentysecond	archive-match	
-evidence/twentysecond/reach_bound3_rounds4.csv	twentysecond	archive-match	
-evidence/twentysecond/readings.json	twentysecond	archive-match	
-evidence/twentysecond/results_bound2_rounds24.csv	twentysecond	archive-match	
-evidence/twentysecond/results_bound3_rounds10.csv	twentysecond	archive-match	
-evidence/twentysecond/results_bound5_rounds8.csv	twentysecond	archive-match	
-evidence/twentysecond/rounds_bound2_rounds24.csv	twentysecond	archive-match	
-evidence/twentysecond/rounds_bound3_rounds10.csv	twentysecond	archive-match	
-evidence/twentysecond/rounds_bound5_rounds8.csv	twentysecond	archive-match	
-evidence/twentysecond/summary.json	twentysecond	archive-match	
 evidence/twentythird/added_bound2_rounds24.csv	twentythird	archive-match	
 evidence/twentythird/added_bound3_rounds10.csv	twentythird	archive-match	
 evidence/twentythird/added_bound5_rounds8.csv	twentythird	archive-match	
@@ -960,31 +616,6 @@ lean4_core/Twentyfifth/Map.lean	twentyfifth	archive-match	absent
 lean4_core/Twentyfifth/Reach.lean	twentyfifth	archive-match	partial
 lean4_core/Twentyfifth/Record.lean	twentyfifth	archive-match	absent
 lean4_core/Twentyfifth/Rename.lean	twentyfifth	archive-match	absent
-lean4_core/Twentyfourth.lean	twentyfourth	archive-match	reference-only
-lean4_core/Twentyfourth/Axioms.lean	twentyfourth	archive-match	reference-only
-lean4_core/Twentyfourth/Basic.lean	twentyfourth	archive-match	partial
-lean4_core/Twentyfourth/Cost.lean	twentyfourth	archive-match	partial
-lean4_core/Twentyfourth/Map.lean	twentyfourth	archive-match	absent
-lean4_core/Twentyfourth/Reach.lean	twentyfourth	archive-match	partial
-lean4_core/Twentyfourth/Record.lean	twentyfourth	archive-match	absent
-lean4_core/Twentyfourth/Rename.lean	twentyfourth	archive-match	absent
-lean4_core/Twentyfourth/Same.lean	twentyfourth	archive-match	partial
-lean4_core/Twentyfourth/Swap.lean	twentyfourth	archive-match	absent
-lean4_core/Twentyfourth/Tell.lean	twentyfourth	archive-match	partial
-lean4_core/Twentysecond.lean	twentysecond	archive-match	reference-only
-lean4_core/Twentysecond/Axioms.lean	twentysecond	archive-match	reference-only
-lean4_core/Twentysecond/Basic.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Cost.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Merge.lean	twentysecond	archive-match	absent
-lean4_core/Twentysecond/Plain.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Reach.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Record.lean	twentysecond	archive-match	absent
-lean4_core/Twentysecond/Rename.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Same.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Seventh.lean	twentysecond	archive-match	absent
-lean4_core/Twentysecond/State.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Swap.lean	twentysecond	archive-match	partial
-lean4_core/Twentysecond/Undo.lean	twentysecond	archive-match	absent
 lean4_core/Twentythird.lean	twentythird	archive-match	reference-only
 lean4_core/Twentythird/Axioms.lean	twentythird	archive-match	reference-only
 lean4_core/Twentythird/Cost.lean	twentythird	archive-match	partial
@@ -995,9 +626,6 @@ lean4_core/Twentythird/Raise.lean	twentythird	archive-match	partial
 lean4_core/Twentythird/Reach.lean	twentythird	archive-match	partial
 lean4_core/Twentythird/Rename.lean	twentythird	archive-match	partial
 lean4_core/Twentythird/Same.lean	twentythird	archive-match	partial
-lean4/Eighteenth.lean	eighteenth	archive-match	reference-only
-lean4/Eighteenth/Axioms.lean	eighteenth	archive-match	do-not-import
-lean4/Eighteenth/Writing.lean	eighteenth	archive-match	partial
 lean4/Eighth.lean	eighth	archive-match	reference-only
 lean4/Eighth/Axioms.lean	eighth	archive-match	do-not-import
 lean4/Eighth/Compare.lean	eighth	archive-match	absent
@@ -1006,18 +634,6 @@ lean4/Eighth/Reach.lean	eighth	archive-match	partial
 lean4/Eighth/Rename.lean	eighth	archive-match	absent
 lean4/Eighth/State.lean	eighth	archive-match	absent
 lean4/Eighth/Step.lean	eighth	archive-match	absent
-lean4/Eleventh.lean	eleventh	archive-match	reference-only
-lean4/Eleventh/Axioms.lean	eleventh	archive-match	do-not-import
-lean4/Eleventh/Compare.lean	eleventh	archive-match	absent
-lean4/Eleventh/Rename.lean	eleventh	archive-match	absent
-lean4/Eleventh/State.lean	eleventh	archive-match	partial
-lean4/Eleventh/Step.lean	eleventh	archive-match	partial
-lean4/Fifteenth.lean	fifteenth	archive-match	reference-only
-lean4/Fifteenth/Axioms.lean	fifteenth	archive-match	do-not-import
-lean4/Fifteenth/Compare.lean	fifteenth	archive-match	partial
-lean4/Fifteenth/Rename.lean	fifteenth	archive-match	absent
-lean4/Fifteenth/State.lean	fifteenth	archive-match	absent
-lean4/Fifteenth/Step.lean	fifteenth	archive-match	absent
 lean4/Fifth.lean	fifth	archive-match	reference-only
 lean4/Fifth/Answers.lean	fifth	archive-match	absent
 lean4/Fifth/Axioms.lean	fifth	archive-match	do-not-import
@@ -1027,12 +643,6 @@ lean4/Fifth/Reach.lean	fifth	archive-match	absent
 lean4/Fifth/Rename.lean	fifth	archive-match	absent
 lean4/Fifth/State.lean	fifth	archive-match	absent
 lean4/Fifth/Step.lean	fifth	archive-match	absent
-lean4/Fourteenth.lean	fourteenth	archive-match	reference-only
-lean4/Fourteenth/Axioms.lean	fourteenth	archive-match	do-not-import
-lean4/Fourteenth/Compare.lean	fourteenth	archive-match	partial
-lean4/Fourteenth/Rename.lean	fourteenth	archive-match	absent
-lean4/Fourteenth/State.lean	fourteenth	archive-match	absent
-lean4/Fourteenth/Step.lean	fourteenth	archive-match	absent
 lean4/Fourth.lean	fourth	archive-match	reference-only
 lean4/Fourth/Answers.lean	fourth	archive-match	absent
 lean4/Fourth/Axioms.lean	fourth	archive-match	do-not-import
@@ -1049,17 +659,6 @@ lean4/H3V7N5QF/Basic.lean	base	archive-match	partial
 lean4/H3V7N5QF/Cost.lean	base	archive-match	partial
 lean4/H3V7N5QF/Finite.lean	base	archive-match	partial
 lean4/H3V7N5QF/Paths.lean	base	archive-match	partial
-lean4/Nineteenth.lean	nineteenth	archive-match	reference-only
-lean4/Nineteenth/Axioms.lean	nineteenth	archive-match	do-not-import
-lean4/Nineteenth/Partial.lean	nineteenth	archive-match	absent
-lean4/Ninth.lean	ninth	archive-match	reference-only
-lean4/Ninth/Axioms.lean	ninth	archive-match	do-not-import
-lean4/Ninth/Compare.lean	ninth	archive-match	absent
-lean4/Ninth/Cost.lean	ninth	archive-match	partial
-lean4/Ninth/Reach.lean	ninth	archive-match	partial
-lean4/Ninth/Rename.lean	ninth	archive-match	absent
-lean4/Ninth/State.lean	ninth	archive-match	partial
-lean4/Ninth/Step.lean	ninth	archive-match	partial
 lean4/Second.lean	second	archive-match	reference-only
 lean4/Second/Answers.lean	second	archive-match	partial
 lean4/Second/Axioms.lean	second	archive-match	do-not-import
@@ -1067,14 +666,6 @@ lean4/Second/Carry.lean	second	archive-match	partial
 lean4/Second/Cost.lean	second	archive-match	absent
 lean4/Second/Rename.lean	second	pin-delta	absent
 lean4/Second/Step.lean	second	archive-match	partial
-lean4/Seventh.lean	seventh	archive-match	reference-only
-lean4/Seventh/Axioms.lean	seventh	archive-match	do-not-import
-lean4/Seventh/Compare.lean	seventh	archive-match	absent
-lean4/Seventh/Cost.lean	seventh	archive-match	absent
-lean4/Seventh/Reach.lean	seventh	archive-match	absent
-lean4/Seventh/Rename.lean	seventh	archive-match	absent
-lean4/Seventh/State.lean	seventh	archive-match	absent
-lean4/Seventh/Step.lean	seventh	archive-match	absent
 lean4/Sixteenth.lean	sixteenth	archive-match	reference-only
 lean4/Sixteenth/Axioms.lean	sixteenth	archive-match	do-not-import
 lean4/Sixteenth/Compare.lean	sixteenth	archive-match	partial
@@ -1090,12 +681,6 @@ lean4/Sixth/Reach.lean	sixth	archive-match	absent
 lean4/Sixth/Rename.lean	sixth	archive-match	absent
 lean4/Sixth/State.lean	sixth	archive-match	absent
 lean4/Sixth/Step.lean	sixth	archive-match	absent
-lean4/Tenth.lean	tenth	archive-match	reference-only
-lean4/Tenth/Axioms.lean	tenth	archive-match	do-not-import
-lean4/Tenth/Compare.lean	tenth	archive-match	partial
-lean4/Tenth/Rename.lean	tenth	archive-match	absent
-lean4/Tenth/State.lean	tenth	archive-match	partial
-lean4/Tenth/Step.lean	tenth	archive-match	partial
 lean4/Third.lean	third	archive-match	reference-only
 lean4/Third/Answers.lean	third	archive-match	absent
 lean4/Third/Axioms.lean	third	archive-match	do-not-import
@@ -1103,162 +688,74 @@ lean4/Third/Contain.lean	third	archive-match	absent
 lean4/Third/Cost.lean	third	archive-match	partial
 lean4/Third/Rename.lean	third	archive-match	partial
 lean4/Third/Step.lean	third	archive-match	absent
-lean4/Thirteenth.lean	thirteenth	archive-match	reference-only
-lean4/Thirteenth/Axioms.lean	thirteenth	archive-match	do-not-import
-lean4/Thirteenth/Compare.lean	thirteenth	archive-match	absent
-lean4/Thirteenth/Rename.lean	thirteenth	archive-match	absent
-lean4/Thirteenth/State.lean	thirteenth	archive-match	absent
-lean4/Thirteenth/Step.lean	thirteenth	archive-match	absent
-lean4/Twelfth.lean	twelfth	archive-match	reference-only
-lean4/Twelfth/Axioms.lean	twelfth	archive-match	do-not-import
-lean4/Twelfth/Compare.lean	twelfth	archive-match	partial
-lean4/Twelfth/Rename.lean	twelfth	archive-match	absent
-lean4/Twelfth/State.lean	twelfth	archive-match	absent
-lean4/Twelfth/Step.lean	twelfth	archive-match	partial
-lean4/Twentieth.lean	twentieth	archive-match	reference-only
-lean4/Twentieth/Axioms.lean	twentieth	archive-match	do-not-import
-lean4/Twentieth/Order.lean	twentieth	archive-match	partial
 lean4/Twentyfirst.lean	twentyfirst	archive-match	reference-only
 lean4/Twentyfirst/Axioms.lean	twentyfirst	archive-match	do-not-import
 lean4/Twentyfirst/Refusal.lean	twentyfirst	archive-match	absent
 paper/change_log.md	base	pin-delta	
 paper/claim_ledger.md	base	archive-match	
-paper/eighteenth/change_log.md	eighteenth	pin-delta	
-paper/eighteenth/claim_ledger.md	eighteenth	archive-match	
-paper/eighteenth/paper.md	eighteenth	archive-match	
 paper/eighth/change_log.md	eighth	pin-delta	
 paper/eighth/claim_ledger.md	eighth	archive-match	
 paper/eighth/paper.md	eighth	archive-match	
-paper/eleventh/change_log.md	eleventh	pin-delta	
-paper/eleventh/claim_ledger.md	eleventh	archive-match	
-paper/eleventh/paper.md	eleventh	archive-match	
-paper/fifteenth/change_log.md	fifteenth	pin-delta	
-paper/fifteenth/claim_ledger.md	fifteenth	archive-match	
-paper/fifteenth/paper.md	fifteenth	archive-match	
 paper/fifth/change_log.md	fifth	pin-delta	
 paper/fifth/claim_ledger.md	fifth	archive-match	
 paper/fifth/paper.md	fifth	archive-match	
-paper/fourteenth/change_log.md	fourteenth	pin-delta	
-paper/fourteenth/claim_ledger.md	fourteenth	archive-match	
-paper/fourteenth/paper.md	fourteenth	archive-match	
 paper/fourth/change_log.md	fourth	pin-delta	
 paper/fourth/claim_ledger.md	fourth	archive-match	
 paper/fourth/paper.md	fourth	archive-match	
-paper/nineteenth/change_log.md	nineteenth	pin-delta	
-paper/nineteenth/claim_ledger.md	nineteenth	archive-match	
-paper/nineteenth/paper.md	nineteenth	archive-match	
-paper/ninth/change_log.md	ninth	pin-delta	
-paper/ninth/claim_ledger.md	ninth	archive-match	
-paper/ninth/paper.md	ninth	archive-match	
 paper/paper.md	base	archive-match	
 paper/second/change_log.md	second	pin-delta	
 paper/second/claim_ledger.md	second	archive-match	
 paper/second/paper.md	second	archive-match	
-paper/seventh/change_log.md	seventh	pin-delta	
-paper/seventh/claim_ledger.md	seventh	archive-match	
-paper/seventh/paper.md	seventh	archive-match	
 paper/sixteenth/change_log.md	sixteenth	pin-delta	
 paper/sixteenth/claim_ledger.md	sixteenth	archive-match	
 paper/sixteenth/paper.md	sixteenth	archive-match	
 paper/sixth/change_log.md	sixth	pin-delta	
 paper/sixth/claim_ledger.md	sixth	archive-match	
 paper/sixth/paper.md	sixth	archive-match	
-paper/tenth/change_log.md	tenth	pin-delta	
-paper/tenth/claim_ledger.md	tenth	archive-match	
-paper/tenth/paper.md	tenth	archive-match	
 paper/third/change_log.md	third	pin-delta	
 paper/third/claim_ledger.md	third	archive-match	
 paper/third/paper.md	third	archive-match	
-paper/thirteenth/change_log.md	thirteenth	pin-delta	
-paper/thirteenth/claim_ledger.md	thirteenth	archive-match	
-paper/thirteenth/paper.md	thirteenth	archive-match	
-paper/twelfth/change_log.md	twelfth	pin-delta	
-paper/twelfth/claim_ledger.md	twelfth	archive-match	
-paper/twelfth/paper.md	twelfth	archive-match	
-paper/twentieth/change_log.md	twentieth	pin-delta	
-paper/twentieth/claim_ledger.md	twentieth	archive-match	
-paper/twentieth/paper.md	twentieth	archive-match	
 paper/twentyfifth/change_log.md	twentyfifth	pin-delta	
 paper/twentyfifth/claim_ledger.md	twentyfifth	archive-match	
 paper/twentyfifth/paper.md	twentyfifth	archive-match	
 paper/twentyfirst/change_log.md	twentyfirst	pin-delta	
 paper/twentyfirst/claim_ledger.md	twentyfirst	archive-match	
 paper/twentyfirst/paper.md	twentyfirst	archive-match	
-paper/twentyfourth/change_log.md	twentyfourth	pin-delta	
-paper/twentyfourth/claim_ledger.md	twentyfourth	archive-match	
-paper/twentyfourth/paper.md	twentyfourth	archive-match	
-paper/twentysecond/change_log.md	twentysecond	pin-delta	
-paper/twentysecond/claim_ledger.md	twentysecond	archive-match	
-paper/twentysecond/paper.md	twentysecond	archive-match	
 paper/twentythird/change_log.md	twentythird	pin-delta	
 paper/twentythird/claim_ledger.md	twentythird	archive-match	
 paper/twentythird/paper.md	twentythird	archive-match	
-prompt/eighteenth/prompt.md	eighteenth	pin-delta	
-prompt/eighteenth/seed_prompt.md	eighteenth	archive-match	
 prompt/eighth/prompt.md	eighth	pin-delta	
 prompt/eighth/seed_prompt.md	eighth	archive-match	
-prompt/eleventh/prompt.md	eleventh	pin-delta	
-prompt/eleventh/seed_prompt.md	eleventh	archive-match	
-prompt/fifteenth/prompt.md	fifteenth	pin-delta	
-prompt/fifteenth/seed_prompt.md	fifteenth	archive-match	
 prompt/fifth/prompt.md	fifth	pin-delta	
 prompt/fifth/seed_prompt.md	fifth	archive-match	
-prompt/fourteenth/prompt.md	fourteenth	pin-delta	
-prompt/fourteenth/seed_prompt.md	fourteenth	archive-match	
 prompt/fourth/prompt.md	fourth	pin-delta	
 prompt/fourth/seed_prompt.md	fourth	archive-match	
-prompt/nineteenth/prompt.md	nineteenth	pin-delta	
-prompt/nineteenth/seed_prompt.md	nineteenth	archive-match	
-prompt/ninth/prompt.md	ninth	pin-delta	
-prompt/ninth/seed_prompt.md	ninth	archive-match	
 prompt/prompt.md	base	pin-delta	
 prompt/second/prompt.md	second	pin-delta	
 prompt/second/seed_prompt.md	second	archive-match	
 prompt/seed_prompt.md	base	archive-match	
-prompt/seventh/prompt.md	seventh	pin-delta	
-prompt/seventh/seed_prompt.md	seventh	archive-match	
 prompt/sixteenth/prompt.md	sixteenth	pin-delta	
 prompt/sixteenth/seed_prompt.md	sixteenth	archive-match	
 prompt/sixth/prompt.md	sixth	pin-delta	
 prompt/sixth/seed_prompt.md	sixth	archive-match	
-prompt/tenth/prompt.md	tenth	pin-delta	
-prompt/tenth/seed_prompt.md	tenth	archive-match	
 prompt/third/prompt.md	third	pin-delta	
 prompt/third/seed_prompt.md	third	archive-match	
-prompt/thirteenth/prompt.md	thirteenth	pin-delta	
-prompt/thirteenth/seed_prompt.md	thirteenth	archive-match	
-prompt/twelfth/prompt.md	twelfth	pin-delta	
-prompt/twelfth/seed_prompt.md	twelfth	archive-match	
-prompt/twentieth/prompt.md	twentieth	pin-delta	
-prompt/twentieth/seed_prompt.md	twentieth	archive-match	
 prompt/twentyfifth/prompt.md	twentyfifth	pin-delta	
 prompt/twentyfifth/seed_prompt.md	twentyfifth	archive-match	
 prompt/twentyfirst/prompt.md	twentyfirst	pin-delta	
 prompt/twentyfirst/seed_prompt.md	twentyfirst	archive-match	
-prompt/twentyfourth/prompt.md	twentyfourth	pin-delta	
-prompt/twentyfourth/seed_prompt.md	twentyfourth	archive-match	
-prompt/twentysecond/prompt.md	twentysecond	pin-delta	
-prompt/twentysecond/seed_prompt.md	twentysecond	archive-match	
 prompt/twentythird/prompt.md	twentythird	pin-delta	
 prompt/twentythird/seed_prompt.md	twentythird	archive-match	
 research/eighth/reading_the_seed.md	eighth	archive-match	
-research/eleventh/reading_the_seed.md	eleventh	archive-match	
-research/fifteenth/reading_the_seed.md	fifteenth	archive-match	
 research/fifth/reading_the_seed.md	fifth	archive-match	
-research/fourteenth/reading_the_seed.md	fourteenth	archive-match	
 research/fourth/reading_the_seed.md	fourth	archive-match	
 research/identification_only.py	base	archive-match	
-research/ninth/reading_the_seed.md	ninth	pin-delta	
 research/notes.md	base	archive-match	
 research/reading_the_seed.md	base	archive-match	
 research/second/reading_the_seed.md	second	archive-match	
-research/seventh/reading_the_seed.md	seventh	archive-match	
 research/sixteenth/reading_the_seed.md	sixteenth	archive-match	
 research/sixth/reading_the_seed.md	sixth	archive-match	
-research/tenth/reading_the_seed.md	tenth	archive-match	
 research/third/reading_the_seed.md	third	archive-match	
-research/thirteenth/reading_the_seed.md	thirteenth	archive-match	
-research/twelfth/reading_the_seed.md	twelfth	archive-match	
 research/twentyfifth/check_earlier.py	twentyfifth	archive-match	
 research/twentyfifth/make_axioms_file.py	twentyfifth	archive-match	
 research/twentyfifth/reading_the_seed.md	twentyfifth	archive-match	
@@ -1270,34 +767,12 @@ research/twentyfifth/try_bite.py	twentyfifth	archive-match
 research/twentyfifth/try_counts.py	twentyfifth	archive-match	
 research/twentyfifth/try_readings.py	twentyfifth	archive-match	
 research/twentyfifth/watch_file.py	twentyfifth	archive-match	
-research/twentyfourth/check_earlier.py	twentyfourth	archive-match	
-research/twentyfourth/make_axioms_file.py	twentyfourth	archive-match	
-research/twentyfourth/probe_choice.lean	twentyfourth	archive-match	
-research/twentyfourth/probe_decidable.lean	twentyfourth	archive-match	
-research/twentyfourth/reading_the_seed.md	twentyfourth	archive-match	
-research/twentyfourth/show_follows.py	twentyfourth	archive-match	
-research/twentyfourth/show_summary.py	twentyfourth	archive-match	
-research/twentyfourth/try_audit.py	twentyfourth	archive-match	
-research/twentyfourth/try_bite.py	twentyfourth	archive-match	
-research/twentyfourth/try_bounds.py	twentyfourth	archive-match	
-research/twentyfourth/try_counts.py	twentyfourth	archive-match	
-research/twentyfourth/try_small_plan.py	twentyfourth	archive-match	
-research/twentysecond/check_counts.py	twentysecond	archive-match	
-research/twentysecond/check_earlier.py	twentysecond	archive-match	
-research/twentysecond/make_axioms_file.py	twentysecond	archive-match	
-research/twentysecond/reading_the_seed.md	twentysecond	archive-match	
-research/twentysecond/show_follows.py	twentysecond	archive-match	
-research/twentysecond/show_summary.py	twentysecond	archive-match	
-research/twentysecond/timing.py	twentysecond	archive-match	
-research/twentysecond/try_audit.py	twentysecond	archive-match	
 research/twentythird/check_earlier.py	twentythird	archive-match	
 research/twentythird/make_axioms_file.py	twentythird	archive-match	
 research/twentythird/reading_the_seed.md	twentythird	archive-match	
 research/twentythird/scratch_check.py	twentythird	archive-match	
 research/twentythird/try_audit.py	twentythird	archive-match	
 research/twentythird/try_counts.py	twentythird	archive-match	
-tests/test_eighteenth_leanreport.py	eighteenth	archive-match	
-tests/test_eighteenth.py	eighteenth	archive-match	
 tests/test_eighth_changes.py	eighth	archive-match	
 tests/test_eighth_cost_reach.py	eighth	archive-match	
 tests/test_eighth_evidence.py	eighth	archive-match	
@@ -1307,20 +782,6 @@ tests/test_eighth_launchers.py	eighth	archive-match
 tests/test_eighth_leanreport.py	eighth	archive-match	
 tests/test_eighth_orbits.py	eighth	archive-match	
 tests/test_eighth_state.py	eighth	archive-match	
-tests/test_eleventh_changes.py	eleventh	archive-match	
-tests/test_eleventh_evidence.py	eleventh	archive-match	
-tests/test_eleventh_explore.py	eleventh	archive-match	
-tests/test_eleventh_follows.py	eleventh	archive-match	
-tests/test_eleventh_launchers.py	eleventh	archive-match	
-tests/test_eleventh_leanreport.py	eleventh	archive-match	
-tests/test_eleventh_writing.py	eleventh	archive-match	
-tests/test_fifteenth_admission.py	fifteenth	archive-match	
-tests/test_fifteenth_changes.py	fifteenth	archive-match	
-tests/test_fifteenth_evidence.py	fifteenth	archive-match	
-tests/test_fifteenth_explore.py	fifteenth	archive-match	
-tests/test_fifteenth_follows.py	fifteenth	archive-match	
-tests/test_fifteenth_launchers.py	fifteenth	archive-match	
-tests/test_fifteenth_leanreport.py	fifteenth	archive-match	
 tests/test_fifth_changes.py	fifth	archive-match	
 tests/test_fifth_cost_reach.py	fifth	archive-match	
 tests/test_fifth_evidence.py	fifth	archive-match	
@@ -1330,13 +791,6 @@ tests/test_fifth_launchers.py	fifth	archive-match
 tests/test_fifth_leanreport.py	fifth	archive-match	
 tests/test_fifth_orbits.py	fifth	archive-match	
 tests/test_fifth_state.py	fifth	archive-match	
-tests/test_fourteenth_changes.py	fourteenth	archive-match	
-tests/test_fourteenth_evidence.py	fourteenth	archive-match	
-tests/test_fourteenth_explore.py	fourteenth	archive-match	
-tests/test_fourteenth_follows.py	fourteenth	archive-match	
-tests/test_fourteenth_launchers.py	fourteenth	archive-match	
-tests/test_fourteenth_leanreport.py	fourteenth	archive-match	
-tests/test_fourteenth_leftover.py	fourteenth	archive-match	
 tests/test_fourth_changes.py	fourth	archive-match	
 tests/test_fourth_cost_reach.py	fourth	archive-match	
 tests/test_fourth_evidence.py	fourth	archive-match	
@@ -1346,17 +800,6 @@ tests/test_fourth_launchers.py	fourth	archive-match
 tests/test_fourth_leanreport.py	fourth	archive-match	
 tests/test_fourth_orbits.py	fourth	archive-match	
 tests/test_fourth_state.py	fourth	archive-match	
-tests/test_nineteenth_leanreport.py	nineteenth	archive-match	
-tests/test_nineteenth.py	nineteenth	archive-match	
-tests/test_ninth_changes.py	ninth	archive-match	
-tests/test_ninth_cost_reach.py	ninth	archive-match	
-tests/test_ninth_evidence.py	ninth	archive-match	
-tests/test_ninth_explore.py	ninth	archive-match	
-tests/test_ninth_follows_invariants.py	ninth	archive-match	
-tests/test_ninth_launchers.py	ninth	archive-match	
-tests/test_ninth_leanreport.py	ninth	archive-match	
-tests/test_ninth_orbits.py	ninth	archive-match	
-tests/test_ninth_state.py	ninth	archive-match	
 tests/test_second_changes.py	second	archive-match	
 tests/test_second_cost.py	second	archive-match	
 tests/test_second_evidence.py	second	archive-match	
@@ -1367,15 +810,6 @@ tests/test_second_launchers.py	second	archive-match
 tests/test_second_leanreport.py	second	archive-match	
 tests/test_second_orbits.py	second	archive-match	
 tests/test_second_reach.py	second	archive-match	
-tests/test_seventh_changes.py	seventh	archive-match	
-tests/test_seventh_cost_reach.py	seventh	archive-match	
-tests/test_seventh_evidence.py	seventh	archive-match	
-tests/test_seventh_explore.py	seventh	archive-match	
-tests/test_seventh_follows_invariants.py	seventh	archive-match	
-tests/test_seventh_launchers.py	seventh	archive-match	
-tests/test_seventh_leanreport.py	seventh	archive-match	
-tests/test_seventh_orbits.py	seventh	archive-match	
-tests/test_seventh_state.py	seventh	archive-match	
 tests/test_sixteenth_changes.py	sixteenth	archive-match	
 tests/test_sixteenth_cost_reach.py	sixteenth	archive-match	
 tests/test_sixteenth_evidence.py	sixteenth	archive-match	
@@ -1394,13 +828,6 @@ tests/test_sixth_launchers.py	sixth	archive-match
 tests/test_sixth_leanreport.py	sixth	archive-match	
 tests/test_sixth_orbits.py	sixth	archive-match	
 tests/test_sixth_state.py	sixth	archive-match	
-tests/test_tenth_changes.py	tenth	archive-match	
-tests/test_tenth_evidence.py	tenth	archive-match	
-tests/test_tenth_explore.py	tenth	archive-match	
-tests/test_tenth_follows.py	tenth	archive-match	
-tests/test_tenth_launchers.py	tenth	archive-match	
-tests/test_tenth_leanreport.py	tenth	archive-match	
-tests/test_tenth_leftover.py	tenth	archive-match	
 tests/test_third_changes.py	third	archive-match	
 tests/test_third_evidence.py	third	archive-match	
 tests/test_third_explore.py	third	archive-match	
@@ -1409,22 +836,6 @@ tests/test_third_launchers.py	third	archive-match
 tests/test_third_leanreport.py	third	archive-match	
 tests/test_third_reach.py	third	archive-match	
 tests/test_third_reused.py	third	archive-match	
-tests/test_thirteenth_changes.py	thirteenth	archive-match	
-tests/test_thirteenth_coarse.py	thirteenth	archive-match	
-tests/test_thirteenth_evidence.py	thirteenth	archive-match	
-tests/test_thirteenth_explore.py	thirteenth	archive-match	
-tests/test_thirteenth_follows.py	thirteenth	archive-match	
-tests/test_thirteenth_launchers.py	thirteenth	archive-match	
-tests/test_thirteenth_leanreport.py	thirteenth	archive-match	
-tests/test_twelfth_changes.py	twelfth	archive-match	
-tests/test_twelfth_evidence.py	twelfth	archive-match	
-tests/test_twelfth_explore.py	twelfth	archive-match	
-tests/test_twelfth_follows.py	twelfth	archive-match	
-tests/test_twelfth_launchers.py	twelfth	archive-match	
-tests/test_twelfth_leanreport.py	twelfth	archive-match	
-tests/test_twelfth_record.py	twelfth	archive-match	
-tests/test_twentieth_leanreport.py	twentieth	archive-match	
-tests/test_twentieth.py	twentieth	archive-match	
 tests/test_twentyfifth_evidence.py	twentyfifth	archive-match	
 tests/test_twentyfifth_explore_orbits.py	twentyfifth	archive-match	
 tests/test_twentyfifth_launchers.py	twentyfifth	pin-delta	
@@ -1432,15 +843,6 @@ tests/test_twentyfifth_state_cost.py	twentyfifth	archive-match
 tests/test_twentyfifth_told_embed_reach.py	twentyfifth	archive-match	
 tests/test_twentyfirst_leanreport.py	twentyfirst	archive-match	
 tests/test_twentyfirst.py	twentyfirst	archive-match	
-tests/test_twentyfourth_evidence.py	twentyfourth	archive-match	
-tests/test_twentyfourth_explore_embed.py	twentyfourth	archive-match	
-tests/test_twentyfourth_launchers.py	twentyfourth	pin-delta	
-tests/test_twentyfourth_state_changes.py	twentyfourth	archive-match	
-tests/test_twentysecond_embed_readings.py	twentysecond	archive-match	
-tests/test_twentysecond_evidence.py	twentysecond	archive-match	
-tests/test_twentysecond_explore_orbits.py	twentysecond	archive-match	
-tests/test_twentysecond_launchers.py	twentysecond	pin-delta	
-tests/test_twentysecond_state_changes.py	twentysecond	archive-match	
 tests/test_twentythird_embed_reach_readings.py	twentythird	archive-match	
 tests/test_twentythird_evidence.py	twentythird	archive-match	
 tests/test_twentythird_explore_orbits.py	twentythird	archive-match	

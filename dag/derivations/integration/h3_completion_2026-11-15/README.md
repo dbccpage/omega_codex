@@ -80,9 +80,9 @@ Paper and ledger files for seeds 2–25 match the historical archive after newli
 
 ## Archive gate
 
-The exact list is [ARCHIVE_GATE.md](ARCHIVE_GATE.md). [pin_files.tsv](pin_files.tsv) is every file at the pin (1902 paths). [derivations.tsv](derivations.tsv) is every derivation. Seventeenth is `recovery=full` by the DER-503 refutation. [open_seed_files.tsv](open_seed_files.tsv) is the 1447 files of the 24 seeds that are not yet full Omega derivations.
+The exact list is [ARCHIVE_GATE.md](ARCHIVE_GATE.md). [pin_files.tsv](pin_files.tsv) is every file at the pin (1902 paths). [derivations.tsv](derivations.tsv) is every derivation. Fourteen blocking seeds are `recovery=full`: seventeenth by the DER-503 refutation, and thirteen by DER-9309, DER-9311, DER-9312, DER-9313, DER-9314, DER-9315, DER-9316, DER-9317, DER-9319, DER-9320, DER-9321, DER-9323, and DER-9325. [open_seed_files.tsv](open_seed_files.tsv) is the 849 files of the eleven seeds that stay partial.
 
-Every pin file already has a byte home in this tree: 1779 match the historical archive after newline normalization, and 123 are the pin delta. Zero pin paths are missing. The five archive-only paths are not on GitHub. Archiving GitHub after those bytes are on `main` drops no pin byte. Seventeenth is a full derivation by the recorded refutation DER-503. The other 24 seeds in `derivations.tsv` with `blocks_archive=yes` still block the gate.
+Every pin file already has a byte home in this tree: 1779 match the historical archive after newline normalization, and 123 are the pin delta. Zero pin paths are missing. The five archive-only paths are not on GitHub. Archiving GitHub after those bytes are on `main` drops no pin byte. Fourteen seeds in `derivations.tsv` with `blocks_archive=yes` are full. The other eleven still block the gate. The gate is not met.
 
 ## Checks
 

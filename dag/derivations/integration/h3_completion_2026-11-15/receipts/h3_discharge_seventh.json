@@ -1,0 +1,65 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3DischargeSeventh.lean",
+  "source_sha256": "453d7aa1a5feb63447b817f3893772db06cf2b02d850db4dbd1b040d6206ca8f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "empty_size": [],
+    "state_size": [],
+    "size_step": [],
+    "first_change_adds_term": [],
+    "size_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach.trans": [],
+    "add_eq_zero": [
+      "propext"
+    ],
+    "reach_empty_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_add_terms_at": [],
+    "reach_add_asserts": [],
+    "pos_add_right": [],
+    "length_eq_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "added_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_from_empty": [],
+    "fewest_changes7_has_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_from_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes7": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_terms_only_empty": [
+      "propext"
+    ],
+    "no_asserts_from_empty": [
+      "propext"
+    ],
+    "rename": [],
+    "compare_one_term": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

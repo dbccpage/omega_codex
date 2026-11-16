@@ -1,3 +1,3 @@
 # Open seed remainders
 
-Each OWE-5000 node records one partial H3 seed whose pin files are byte-custodied and whose remaining sentence is not a theorem in this repository. A finite fragment, when one exists, is a separate DER-9300 node. These nodes do not discharge the seed rows.
+Each node OWE-5000 through OWE-5022 records the remainder of one H3 seed. Where the seed row is now full, the node adds no further blocking claim and the blocking sentences are on DER-9303 through DER-9326. Where the seed row stays partial, the node names the remainder that is still open. Sixteenth stays on OWE-26. Seventeenth stays the refutation DER-503.

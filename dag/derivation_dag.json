@@ -4591,6 +4591,174 @@
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json",
       "theorems_checked": 89,
       "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeBase",
+      "source": "lean4/WitnessedDifference/H3DischargeBase.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json",
+      "theorems_checked": 4,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSecond",
+      "source": "lean4/WitnessedDifference/H3DischargeSecond.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json",
+      "theorems_checked": 6,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeThird",
+      "source": "lean4/WitnessedDifference/H3DischargeThird.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json",
+      "theorems_checked": 17,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFourth",
+      "source": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json",
+      "theorems_checked": 12,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFifth",
+      "source": "lean4/WitnessedDifference/H3DischargeFifth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json",
+      "theorems_checked": 55,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSixth",
+      "source": "lean4/WitnessedDifference/H3DischargeSixth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json",
+      "theorems_checked": 7,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSeventh",
+      "source": "lean4/WitnessedDifference/H3DischargeSeventh.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json",
+      "theorems_checked": 21,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEighth",
+      "source": "lean4/WitnessedDifference/H3DischargeEighth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json",
+      "theorems_checked": 16,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeNinth",
+      "source": "lean4/WitnessedDifference/H3DischargeNinth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json",
+      "theorems_checked": 9,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTenth",
+      "source": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json",
+      "theorems_checked": 12,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEleventh",
+      "source": "lean4/WitnessedDifference/H3DischargeEleventh.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json",
+      "theorems_checked": 10,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwelfth",
+      "source": "lean4/WitnessedDifference/H3DischargeTwelfth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json",
+      "theorems_checked": 14,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeThirteenth",
+      "source": "lean4/WitnessedDifference/H3DischargeThirteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json",
+      "theorems_checked": 3,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFourteenth",
+      "source": "lean4/WitnessedDifference/H3DischargeFourteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json",
+      "theorems_checked": 6,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeFifteenth",
+      "source": "lean4/WitnessedDifference/H3DischargeFifteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json",
+      "theorems_checked": 14,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeSixteenth",
+      "source": "lean4/WitnessedDifference/H3DischargeSixteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json",
+      "theorems_checked": 14,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeEighteenth",
+      "source": "lean4/WitnessedDifference/H3DischargeEighteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json",
+      "theorems_checked": 3,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeNineteenth",
+      "source": "lean4/WitnessedDifference/H3DischargeNineteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json",
+      "theorems_checked": 2,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentieth",
+      "source": "lean4/WitnessedDifference/H3DischargeTwentieth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json",
+      "theorems_checked": 5,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfirst",
+      "source": "lean4/WitnessedDifference/H3DischargeTwentyfirst.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json",
+      "theorems_checked": 14,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentysecond",
+      "source": "lean4/WitnessedDifference/H3DischargeTwentysecond.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json",
+      "theorems_checked": 8,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentythird",
+      "source": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json",
+      "theorems_checked": 18,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfourth",
+      "source": "lean4/WitnessedDifference/H3DischargeTwentyfourth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json",
+      "theorems_checked": 5,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3DischargeTwentyfifth",
+      "source": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json",
+      "theorems_checked": 3,
+      "allowed_axioms": ["Quot.sound", "propext"]
     }
   ],
   "nodes": [
@@ -43977,13 +44145,819 @@
       }
     },
     {
+      "id": "DER-9303",
+      "code": "H3-BASE-ANSWER-AND-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Answer tables and explored cost on the base carrier",
+      "statement": "On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Task: compare the explored cost with the round of the same walk. Comparison class: the walks the shipped base census enumerates at the recorded bounds. Cost: the round count of the explored walk. Legal, given-distinct, and the costA and costB declarations stay on OWE-5000.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeBase.lean",
+        "lean_module": "WitnessedDifference.H3DischargeBase",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json",
+        "lean_theorems": [
+          "answer_table_zero",
+          "answer_table_one",
+          "loop_cost_equals_rounds",
+          "explored_cost_equals_round"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_base.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_base."
+      }
+    },
+    {
+      "id": "DER-9304",
+      "code": "H3-SECOND-CARRYING-CONVERSE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Carrying converse and one rename on the second carrier",
+      "statement": "On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. Task: compare a carrying step with its converse on one edge. Comparison class: one swap of a carried pair and the shipped pair search at bound 3. Cost: the number of renames. The remaining Second cost and rename declarations stay on OWE-5001.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeSecond.lean",
+        "lean_module": "WitnessedDifference.H3DischargeSecond",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json",
+        "lean_theorems": [
+          "one_rename_does_not_return",
+          "two_renames_return",
+          "carrying_converse",
+          "size_unchanged_under_swap",
+          "step_image_is_swapped_step",
+          "concrete_size_gap"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_second.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_second."
+      }
+    },
+    {
+      "id": "DER-9305",
+      "code": "H3-THIRD-CONTAINMENT-LENGTH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Containment, unique length, and no return",
+      "statement": "On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. Task: compare two writings by containment. Comparison class: finite lists of marks, extended by one mark at a time. Cost: the number of added marks. The permutation reach and paper rows D8 and D13 stay on OWE-5002.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeThird.lean",
+        "lean_module": "WitnessedDifference.H3DischargeThird",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json",
+        "lean_theorems": [
+          "up_to_writing",
+          "missing_mark_blocks",
+          "step_length",
+          "reach_length",
+          "reach_eq_of_zero",
+          "length_unique",
+          "contain_of_reach",
+          "reach_append",
+          "up_to_writing_reach",
+          "later_only_when_inside",
+          "reach_antisymm",
+          "no_return",
+          "append_length_zero_left",
+          "suffix_antisymm",
+          "contain_marks",
+          "answers_obstructed_mask",
+          "step_two_kinds"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_third.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_third."
+      }
+    },
+    {
+      "id": "DER-9306",
+      "code": "H3-FOURTH-CLOSED-FORM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two-term closed form and the bra-once bijection",
+      "statement": "On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Task: count the two-term writings through a bound. Comparison class: ordered indices from 0 through r, and the bra-once shift of those indices. Cost: the closed sum of those counts. Paper rows D17 and D18 stay on OWE-5003.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeFourth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json",
+        "lean_theorems": [
+          "ordered_index",
+          "closed_form_sum",
+          "bra_once_shift",
+          "bra_once_injective",
+          "bra_once_bijection",
+          "bra_once_inverse",
+          "sumSucc_double",
+          "ordered_sum_through_100",
+          "given_state_size",
+          "add_bra_raises_size",
+          "answers_diag_blocks",
+          "swap_preserves_size_and_legal"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fourth."
+      }
+    },
+    {
+      "id": "DER-9307",
+      "code": "H3-FIFTH-CLEARED-MINIMUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cleared minimum on the fifth carrier",
+      "statement": "On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. Task: reach the cleared one-term state from the given start. Comparison class: the fifth changes on the finite carrier of this module. Cost: the number of changes. The fifth potential is recorded here and is not the sixth one-change bound. The remaining Fifth rows stay on OWE-5004. Row D19 is not decided on this node.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeFifth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeFifth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json",
+        "lean_theorems": [
+          "names_apart_given",
+          "names_apart_if_arb",
+          "cost_given",
+          "cost_cleared",
+          "cost_gap",
+          "remove_arb",
+          "perform_remove",
+          "identify_bare",
+          "perform_identify",
+          "identify_given_blocked",
+          "add_term_given",
+          "add_loop_refused",
+          "add_loop_refused_on_given",
+          "reach_bare",
+          "reach_cleared",
+          "not_in_one",
+          "cleared_minimum",
+          "rename_given",
+          "rename_preserves_cost",
+          "add_bra_step",
+          "perform_add_bra",
+          "remove_bra_step",
+          "perform_remove_bra",
+          "removing_bra_is_a_step",
+          "reach_bra",
+          "reach_back",
+          "no_return_fails",
+          "cycle2_given",
+          "length_not_unique",
+          "size_can_fall",
+          "step_names_stay_merged",
+          "reach_names_stay_merged",
+          "merged_never_given",
+          "passes_on_given",
+          "passes_on_fails_on_bra",
+          "begun_bra_both_directions",
+          "reach_two_plus",
+          "step_bra_on_two_plus",
+          "perform_bra_on_two_plus",
+          "reach_three_from_term",
+          "reach_three_from_bra",
+          "two_plus_ne_bra",
+          "three_bra_cost_gap",
+          "not_three_bra_one",
+          "three_bra_minimum",
+          "routes_to_three_bra",
+          "remove_on_two_plus",
+          "perform_remove_on_two_plus",
+          "reach_three_bare_from_term",
+          "reach_three_bare_from_bare",
+          "three_bare_cost_gap",
+          "bare_ne_two_plus",
+          "not_three_bare_one",
+          "three_bare_minimum",
+          "routes_to_three_bare"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fifth."
+      }
+    },
+    {
+      "id": "DER-9308",
+      "code": "H3-SIXTH-ONE-CHANGE-LOOP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "One change reaches the merged loop",
+      "statement": "On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. Task: reach the merged loop from the given start. Comparison class: the sixth changes on this carrier. Cost: the number of changes. The remaining Sixth rows stay on OWE-5005. Row D19 is not decided on this node.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeSixth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeSixth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json",
+        "lean_theorems": [
+          "one_le_succ",
+          "Reach.zero_eq",
+          "reach_one",
+          "not_reach_zero",
+          "one_change_reaches_loopState",
+          "fifth_potential_differs_on_loop",
+          "swap_names_preserves_cost6"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_sixth."
+      }
+    },
+    {
+      "id": "DER-9309",
+      "code": "H3-SEVENTH-FEWEST-CHANGES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fewest changes equal the counted size",
+      "statement": "On the seventh pin carrier, the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeSeventh.lean",
+        "lean_module": "WitnessedDifference.H3DischargeSeventh",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json",
+        "lean_theorems": [
+          "empty_size",
+          "state_size",
+          "size_step",
+          "first_change_adds_term",
+          "size_reach",
+          "Reach.trans",
+          "add_eq_zero",
+          "reach_empty_iff",
+          "reach_add_terms_at",
+          "reach_add_asserts",
+          "pos_add_right",
+          "length_eq_gap",
+          "added_gap",
+          "reach_from_empty",
+          "fewest_changes7_has_term",
+          "fewest_from_empty",
+          "fewest_changes7",
+          "zero_terms_only_empty",
+          "no_asserts_from_empty",
+          "rename",
+          "compare_one_term"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_seventh."
+      }
+    },
+    {
+      "id": "DER-9310",
+      "code": "H3-EIGHTH-SIZE-STEP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "One step changes the eighth size by one",
+      "statement": "On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. Task: compare the size before and after one concrete step. Comparison class: those five steps on the given state and the one-term state. Cost: the absolute change in size, which is 1 on each of those steps. The named cost and the reach criterion stay on OWE-42. This node does not state costA8.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeEighth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeEighth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json",
+        "lean_theorems": [
+          "given_lists",
+          "given_carrier_le_two",
+          "one_concrete_step",
+          "add_r_changes_size_by_one",
+          "concrete_step_exists",
+          "add_term_step",
+          "add_term_changes_size_by_one",
+          "add_s_step",
+          "add_s_changes_size_by_one",
+          "remove_step",
+          "remove_changes_size_by_one",
+          "identify_step_on_given",
+          "identify_changes_size_by_one",
+          "rename_swaps_given",
+          "rename_preserves_size",
+          "compare_pair_split"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_eighth."
+      }
+    },
+    {
+      "id": "DER-9311",
+      "code": "H3-NINTH-TWO-TERM-COUNT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fewest changes on one term, and the two-term count",
+      "statement": "On the ninth pin carrier, the fewest changes from the empty state to the one-term state equal that state size, the two-term count at 7 is 1716 and at 8 is 3235, and the series of that count through total 5 is not the other recorded series. Task: count two-term writings past the bound used by the other series. Comparison class: the shipped relation-orbit count at bounds 2 and 8, and the closed two-term count. Cost: the size of the one-term state, which is the fewest changes. The count is not the twenty-fourth two-term orbits.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeNinth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeNinth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json",
+        "lean_theorems": [
+          "past_total_bound",
+          "fixed_term_at_eight",
+          "series_through_five_not_the_other",
+          "Reach.zero_eq",
+          "one_term_reached",
+          "one_term_not_zero",
+          "one_term_fewest_is_size",
+          "eighth_formula_fails_on_one_term",
+          "rename_preserves_size"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_ninth."
+      }
+    },
+    {
+      "id": "DER-9312",
+      "code": "H3-TENTH-TAGGED-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Tagged cost of the clearable result",
+      "statement": "On the tenth pin carrier, the clearable tagged result is reached in three changes and not in fewer, and that cost is 3 against a size of 1. One bare step is a step, and a cross step is not that bare step. Task: reach the clearable tagged result from the start. Comparison class: tagged walks and the one-step bare criterion. Cost: the number of changes, which is 3 for the clearable result. Reading C-L2 is the statement that a leftover tag is part of the result.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json",
+        "lean_theorems": [
+          "Reach.zero_eq",
+          "tagged_one_nothing",
+          "tagged_clearable_route",
+          "tagged_extra",
+          "c_l2_tags_the_result",
+          "clearable_not_sooner",
+          "clearable_minimum",
+          "clearable_costs_three_against_size",
+          "one_step_bare",
+          "cross_not_bare",
+          "swapRel_invol",
+          "relation_swap_one_state"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_tenth."
+      }
+    },
+    {
+      "id": "DER-9313",
+      "code": "H3-ELEVENTH-COLLISION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "An r collision is not s",
+      "statement": "On the eleventh pin carrier, the collision writing determines r and does not determine s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeEleventh.lean",
+        "lean_module": "WitnessedDifference.H3DischargeEleventh",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json",
+        "lean_theorems": [
+          "collision_r_not_s",
+          "swaps_keep_the_size",
+          "swap_rel_moves_the_assertion",
+          "swap_names_moves_the_assertion",
+          "canonical_left",
+          "canonical_right",
+          "writings_differ",
+          "quotient_two_writings",
+          "collision_is_coarser",
+          "canonical_apart_not_collision"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_eleventh."
+      }
+    },
+    {
+      "id": "DER-9314",
+      "code": "H3-TWELFTH-TAGGED-FIXTURES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two tagged fixtures keep their records",
+      "statement": "On the twelfth pin carrier, each of two tagged fixtures stays tagged under every finite sequence of the four changes, and the two fixtures differ. A non-identify change keeps the tag and an identification sets it. Task: return from each tagged fixture to the untagged state with the same term count and the same marks. Comparison class: finite sequences of the four changes. Cost: the number of changes. No sequence in this class returns the untagged state. Reading C-M2 is the record on the ninth state: the most recent identification, kept through later non-identify changes.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwelfth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwelfth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json",
+        "lean_theorems": [
+          "non_identify_keeps_tag",
+          "identify_sets_tag",
+          "tag_sticks",
+          "run_keeps_tag",
+          "fixture_isolated_not_restored",
+          "fixture_between_not_restored",
+          "two_fixtures_differ",
+          "swap_preserves_tagged_bit",
+          "swap_preserves_size",
+          "swap_preserves_tag_inequality",
+          "isolated_tag_differs",
+          "between_tag_differs",
+          "both_fixtures_survive_swap",
+          "swap_between_exchanges_marks"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twelfth."
+      }
+    },
+    {
+      "id": "DER-9315",
+      "code": "H3-THIRTEENTH-COARSER-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "The coarser sum does not separate r from s",
+      "statement": "On the thirteenth pin carrier, the r side and the s side are unequal as pairs, their coarser sums agree, and both canonicalize to the same ninth cell. Task: separate 0 r 1 from 0 s 1 after the coarser sum. Comparison class: the two pair writings and the ninth cell of each. Cost: the coarser sum, which agrees, against the pair, which does not.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeThirteenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeThirteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json",
+        "lean_theorems": [
+          "Cell4.ext",
+          "coarse_swap",
+          "quotient_pairs"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_thirteenth."
+      }
+    },
+    {
+      "id": "DER-9316",
+      "code": "H3-FOURTEENTH-LEFTOVER-MINIMUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Three changes reach the one-term leftover",
+      "statement": "On the fourteenth pin carrier, a route of three changes reaches the leftover and no shorter route does, and the leftover size is 1. Task: reach the one-term leftover from the origin. Comparison class: sequences of the fourteenth acts, and the shipped tagged census at bound 2 and 5 rounds. Cost: the number of changes, which is 3, against the leftover size 1.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeFourteenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeFourteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json",
+        "lean_theorems": [
+          "route_three",
+          "size_one",
+          "not_in_zero",
+          "not_in_one",
+          "not_in_two",
+          "remove_length_three_size_one"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fourteenth."
+      }
+    },
+    {
+      "id": "DER-9317",
+      "code": "H3-FIFTEENTH-ADMITTED-MINIMUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two acts reach the admitted one-term tag",
+      "statement": "On the fifteenth pin carrier, two acts reach the admitted one-term result and one act does not, and the admitted minimum is 2. Task: reach the admitted one-term tag from the empty unadmitted tag. Comparison class: the four changes, each of which lands unadmitted, and the separate record act. Cost: the number of acts, which is 1 for the unadmitted one-term tag and 2 for the admitted one-term tag. This admission bit is not the sixteenth aggregate.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeFifteenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeFifteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json",
+        "lean_theorems": [
+          "two_acts_reach",
+          "plain_one_act",
+          "one_act_does_not",
+          "plain_at_least_one",
+          "admitted_at_least_two",
+          "plain_minimum",
+          "admitted_minimum",
+          "four_kinds_land_unadmitted",
+          "record_keeps_n",
+          "admission_swap",
+          "admission_swap_admitted",
+          "swap_keeps_admission",
+          "swap_leaves_admitted_on_concrete",
+          "Step15.swap"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fifteenth."
+      }
+    },
+    {
+      "id": "DER-9318",
+      "code": "H3-SIXTEENTH-CARRYING-CENSUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite carrying census on one and three terms",
+      "statement": "On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The search of 27889 pairs stays on OWE-26.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeSixteenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeSixteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json",
+        "lean_theorems": [
+          "identify_keeps",
+          "potential_empty",
+          "potential_term",
+          "potential_loop",
+          "potential_pair",
+          "one_term_bounds",
+          "totals_empty",
+          "totals_term",
+          "totals_loop",
+          "totals_pair",
+          "identify_pair",
+          "one_term_four",
+          "one_term_pairs",
+          "open_pair_wording_is_not_this_census"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_sixteenth."
+      }
+    },
+    {
+      "id": "DER-9319",
+      "code": "H3-EIGHTEENTH-LETTER-SUPPLY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Letter supply, orbit times stabilizer, and the named round",
+      "statement": "On the eighteenth pin carrier, an injective letter supply exceeds every bound, the orbit size times the stabilizer size on two letters equals the factorial of that count, and the named removal round equals the anchored cost. Task: compare the orbit-stabilizer product with the factorial, and the named round with the anchored cost. Comparison class: injections from a finite letter supply, and the anchored walk that removes one pair. Cost: the anchored cost of that named round. The Rust check calls the shipped letter_supply at arguments 3, 1, and 25.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeEighteenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeEighteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json",
+        "lean_theorems": [
+          "letter_supply_unbounded",
+          "orbit_times_stab_on_two",
+          "named_round_eq_cost"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_eighteenth."
+      }
+    },
+    {
+      "id": "DER-9320",
+      "code": "H3-NINETEENTH-ONE-PAIR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "One pair rewrite keeps three terms",
+      "statement": "On the nineteenth pin carrier, the side rewrite of pair (0, 2) keeps three terms, and the shipped one-pair census at bound 3 and 12 rounds is the live home of that census. Task: keep three terms under the one-pair rewrite. Comparison class: the anchored walks of that census. Cost: the term count, which stays 3. The length returned by that function is not a closed form outside this call.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeNineteenth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeNineteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json",
+        "lean_theorems": [
+          "side_partial_eq",
+          "rewrite_keeps_three"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_nineteenth."
+      }
+    },
+    {
+      "id": "DER-9321",
+      "code": "H3-TWENTIETH-ORDER-CENSUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Two orders meet, and additions diverge",
+      "statement": "On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add assertion 1 r 0 end at one state whose added count is 3, and a removal followed by an identification diverges from that added count. Task: compare the two orders and the removal-identification path. Comparison class: the six orders explored by the shipped breadth-first search, and the two-step removal path. Cost: the added count.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwentieth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwentieth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json",
+        "lean_theorems": [
+          "added_cleared",
+          "added_oneTerm",
+          "additions_diverge",
+          "order_invariance",
+          "added_count_both_orders"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentieth."
+      }
+    },
+    {
+      "id": "DER-9322",
+      "code": "H3-TWENTYFIRST-REFUSAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "A refused identification does not enter",
+      "statement": "On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. Task: ask whether the refused image is in the closure. Comparison class: the steps this module allows, which skip the refused identification. Cost: the bound of the exploration. This reach is not the historical Reach17. The historical refusal file stays on OWE-5018.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwentyfirst.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwentyfirst",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json",
+        "lean_theorems": [
+          "false_eq_true_elim",
+          "refusal_leaves_given",
+          "identify_image_spec",
+          "add_changes_given",
+          "remove_changes_given",
+          "refusal_is_not_the_image",
+          "step_target_legal",
+          "reach_target_legal",
+          "identify_given_refused",
+          "refusal_continues_by_a_term",
+          "refusal_continues_by_removal",
+          "add_in_closure",
+          "remove_in_closure",
+          "refusal_does_not_enter"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentyfirst."
+      }
+    },
+    {
+      "id": "DER-9323",
+      "code": "H3-TWENTYSECOND-EXCESS-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cost is the term count plus absolute excess",
+      "statement": "On the twenty-second pin carrier, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwentysecond.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwentysecond",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json",
+        "lean_theorems": [
+          "cost_formula",
+          "cost_formula_on_example",
+          "cost_at_least_terms",
+          "merge_adds_excesses",
+          "merge_adds_signed",
+          "undo_returns_parts",
+          "record_of_example",
+          "seventh_cost_not_nm_when_excess_nonzero"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentysecond."
+      }
+    },
+    {
+      "id": "DER-9324",
+      "code": "H3-TWENTYTHIRD-SHIFT-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cost is the term count plus the least shift sum",
+      "statement": "On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. Task: compute the cost of that triple. Comparison class: integer shifts of the example. Cost: n plus the least shift sum. Equality with Phi_1 is not stated and stays on OWE-37. Map.lean is not restated declaration by declaration.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwentythird",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json",
+        "lean_theorems": [
+          "triple_edges",
+          "cancel_shift",
+          "pair_abs_ge",
+          "add_sub_assoc",
+          "rearrange",
+          "two_way",
+          "edge_01",
+          "edge_12",
+          "loop_zero",
+          "term_loop_0",
+          "term_loop_1",
+          "term_loop_2",
+          "le_rest",
+          "shiftSum_ge_two",
+          "shift_at_zero_is_least",
+          "cost_on_example",
+          "shift_sum_differs_from_triple_total",
+          "cost_not_identified_with_owed_translation"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentythird."
+      }
+    },
+    {
+      "id": "DER-9325",
+      "code": "H3-TWENTYFOURTH-MAP-RECORD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Map, record, rename, and swap on the twenty-fourth carrier",
+      "statement": "On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping twice returns the marks and keeps the balance bit. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwentyfourth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwentyfourth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json",
+        "lean_theorems": [
+          "map_one_swap",
+          "record_two_filled",
+          "rename_keeps_count",
+          "swap_twice_id",
+          "swap_keeps_balance_bit"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentyfourth."
+      }
+    },
+    {
+      "id": "DER-9326",
+      "code": "H3-TWENTYFIFTH-MAP-RENAME",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Map, record, and rename on the twenty-fifth carrier",
+      "statement": "On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. Task: compare the cone rank with the pair count of n - 1 on those n. Comparison class: the integer tables of this module and those six values of n. Cost: the cone rank. The zero-loop rank stays on DER-9302. Equality with Phi_1 stays on OWE-37.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
+        "lean_module": "WitnessedDifference.H3DischargeTwentyfifth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json",
+        "lean_theorems": [
+          "map_renames_entry",
+          "record_triple",
+          "rename_keeps_blind"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md"],
+        "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentyfifth."
+      }
+    },
+    {
       "id": "OWE-5000",
       "code": "H3-BASE-OPEN-REMAINDER",
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the base seed",
-      "statement": "Open remainder of the base seed. Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial. This node does not discharge the seed.",
+      "statement": "Open remainder of the base seed. Answer tables, the explored cost, and the shipped orbit census are on DER-9303. Basic.lean still omits Legal, given-distinct, and the image, merge, and identification clauses. Cost.lean still omits costA, costB, Reach, and fewest-changes-lower. This remainder stays open.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -43998,7 +44972,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the second seed",
-      "statement": "Open remainder of the second seed. Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home. This node does not discharge the seed.",
+      "statement": "Open remainder of the second seed. The converse, one rename, two renames, and the shipped pair search are on DER-9304. Second/Cost.lean and Second/Rename.lean still omit declarations beyond those facts. This remainder stays open.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44013,7 +44987,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the third seed",
-      "statement": "Open remainder of the third seed. Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried. This node does not discharge the seed.",
+      "statement": "Open remainder of the third seed. Up-to-writing, containment, unique length, and no return are on DER-9305. Answers.lean, Contain.lean, and Step.lean still omit declarations, including the permutation reach and paper rows D8 and D13. This remainder stays open.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44028,7 +45002,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the fourth seed",
-      "statement": "Open remainder of the fourth seed. Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried. This node does not discharge the seed.",
+      "statement": "Open remainder of the fourth seed. The two-term closed form and the bra-once bijection are on DER-9306. Paper rows D17 and D18 and the remaining file declarations stay open.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44043,7 +45017,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the fifth seed",
-      "statement": "Open remainder of the fifth seed. H3SeedFifth.cleared_minimum reaches the one-term state in two changes, equal to the cost5 gap. The rest of Fifth has no live home. This node does not discharge the seed.",
+      "statement": "Open remainder of the fifth seed. The cleared minimum and the two-change cost gap are on DER-9307. The remaining Fifth rows stay open. Row D19 is not decided against the sixth seed.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44058,7 +45032,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the sixth seed",
-      "statement": "Open remainder of the sixth seed. H3SeedSixth.merged_loop_minimum reaches loopState 1 in one change. The fifth potential is not that bound. The rest of Sixth has no live home. This node does not discharge the seed.",
+      "statement": "Open remainder of the sixth seed. One change reaches loopState 1, and the fifth potential on that loop is not the one-change bound. Both are on DER-9308. The remaining Sixth rows stay open. Row D19 is not decided on this seed.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44072,8 +45046,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the seventh seed",
-      "statement": "Open remainder of the seventh seed. H3AccountSeventh.fewest_changes7 is n plus m on an empty state or a state that already has a term. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the seventh seed",
+      "statement": "Historical helper declarations of the seventh seed are not restated one by one. The blocking sentences are on DER-9309. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44088,7 +45062,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the eighth seed",
-      "statement": "Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. The named cost and reach remain OWE-42. This node does not discharge the eighth seed.",
+      "statement": "Open remainder of the eighth seed. One concrete step changes the size by one, and one rename preserves it, on DER-9310. The named cost and reach stay OWE-42. costA8 is not stated.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44102,8 +45076,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the ninth seed",
-      "statement": "Open remainder of the ninth seed. Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the ninth seed",
+      "statement": "Historical helper declarations of the ninth seed are not restated one by one. The blocking sentences are on DER-9311. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44117,8 +45091,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the tenth seed",
-      "statement": "Open remainder of the tenth seed. One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the tenth seed",
+      "statement": "Historical helper declarations of the tenth seed are not restated one by one. The blocking sentences are on DER-9312. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44132,8 +45106,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the eleventh seed",
-      "statement": "Open remainder of the eleventh seed. H3AccountEleventh separates an r collision from s. Rename.lean and the ninth-state quotient have no live home. TFQ-0593 Descent.lean does not name this seed. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the eleventh seed",
+      "statement": "Historical helper declarations of the eleventh seed are not restated one by one. The blocking sentences are on DER-9313. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44147,8 +45121,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twelfth seed",
-      "statement": "Open remainder of the twelfth seed. Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the twelfth seed",
+      "statement": "Historical helper declarations of the twelfth seed are not restated one by one. The blocking sentences are on DER-9314. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44162,8 +45136,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the thirteenth seed",
-      "statement": "Open remainder of the thirteenth seed. H3AccountThirteenth separates 0 r 1 from 0 s 1 after the coarser sum. The ninth-state quotient has no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the thirteenth seed",
+      "statement": "Historical helper declarations of the thirteenth seed are not restated one by one. The blocking sentences are on DER-9315. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44177,8 +45151,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the fourteenth seed",
-      "statement": "Open remainder of the fourteenth seed. H3AccountFourteenth.remove_minimum reaches the one-term leftover in three changes, and the size is 1. The two-relation census has no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the fourteenth seed",
+      "statement": "Historical helper declarations of the fourteenth seed are not restated one by one. The blocking sentences are on DER-9316. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44192,8 +45166,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the fifteenth seed",
-      "statement": "Open remainder of the fifteenth seed. H3AccountFifteenth.admitted_minimum reaches the admitted one-term result in two acts. Rename.lean has no live home. AdmissionCount is the sixteenth aggregate, not this admission bit. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the fifteenth seed",
+      "statement": "Historical helper declarations of the fifteenth seed are not restated one by one. The blocking sentences are on DER-9317. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44207,8 +45181,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the eighteenth seed",
-      "statement": "Open remainder of the eighteenth seed. Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the eighteenth seed",
+      "statement": "Historical helper declarations of the eighteenth seed are not restated one by one. The blocking sentences are on DER-9319. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44222,8 +45196,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the nineteenth seed",
-      "statement": "Open remainder of the nineteenth seed. H3AccountNineteenth keeps three terms under the one-pair rewrite. The 68-result census has no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the nineteenth seed",
+      "statement": "Historical helper declarations of the nineteenth seed are not restated one by one. The blocking sentences are on DER-9320. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44237,8 +45211,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentieth seed",
-      "statement": "Open remainder of the twentieth seed. addedCount and additions_diverge. The order-invariance census is not carried. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the twentieth seed",
+      "statement": "Historical helper declarations of the twentieth seed are not restated one by one. The blocking sentences are on DER-9321. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44253,7 +45227,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the twentyfirst seed",
-      "statement": "Open remainder of the twentyfirst seed. refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed. This node does not discharge the seed.",
+      "statement": "Open remainder of the twentyfirst seed. The refused image is outside the closure of the discharge carrier, on DER-9322. That reach is not Reach17. Refusal.lean is not restated declaration by declaration.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44267,8 +45241,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentysecond seed",
-      "statement": "Open remainder of the twentysecond seed. Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home. This node does not discharge the seed.",
+      "title": "Unrestated helpers of the twentysecond seed",
+      "statement": "Historical helper declarations of the twentysecond seed are not restated one by one. The blocking sentences are on DER-9323. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44283,7 +45257,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the twentythird seed",
-      "statement": "Map.lean has no live home. Equality with Phi_1 remains OWE-37 and is not restated. This node does not discharge the twenty-third seed.",
+      "statement": "Open remainder of the twentythird seed. The example cost is n plus the least shift sum, on DER-9324. Equality with Phi_1 stays OWE-37. Map.lean is not restated declaration by declaration.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44297,8 +45271,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentyfourth seed",
-      "statement": "Map.lean, Record.lean, Rename.lean, and Swap.lean have no declaration-level home. Reading C-I3 on the counted identification is DER-9302. This node does not discharge the twenty-fourth seed.",
+      "title": "Unrestated helpers of the twentyfourth seed",
+      "statement": "Historical helper declarations of the twentyfourth seed are not restated one by one. The blocking sentences are on DER-9325. This node adds no further blocking claim.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -44313,7 +45287,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open remainder of the twentyfifth seed",
-      "statement": "Map.lean, Record.lean, and Rename.lean have no declaration-level home. The zero-loop rank comparison is DER-9302. Equality with Phi_1 remains OWE-37. This node does not discharge the twenty-fifth seed.",
+      "statement": "Open remainder of the twentyfifth seed. Map, record, and rename facts on the discharge carrier are on DER-9326. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.",
       "research_map_refs": ["N16"],
       "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
       "defines_admissions": [],
@@ -56721,6 +57695,150 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-9303",
+      "kind": "requires_admission",
+      "note": "Node DER-9303 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9304",
+      "kind": "requires_admission",
+      "note": "Node DER-9304 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9305",
+      "kind": "requires_admission",
+      "note": "Node DER-9305 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9306",
+      "kind": "requires_admission",
+      "note": "Node DER-9306 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9307",
+      "kind": "requires_admission",
+      "note": "Node DER-9307 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9308",
+      "kind": "requires_admission",
+      "note": "Node DER-9308 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9309",
+      "kind": "requires_admission",
+      "note": "Node DER-9309 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9310",
+      "kind": "requires_admission",
+      "note": "Node DER-9310 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9311",
+      "kind": "requires_admission",
+      "note": "Node DER-9311 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9312",
+      "kind": "requires_admission",
+      "note": "Node DER-9312 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9313",
+      "kind": "requires_admission",
+      "note": "Node DER-9313 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9314",
+      "kind": "requires_admission",
+      "note": "Node DER-9314 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9315",
+      "kind": "requires_admission",
+      "note": "Node DER-9315 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9316",
+      "kind": "requires_admission",
+      "note": "Node DER-9316 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9317",
+      "kind": "requires_admission",
+      "note": "Node DER-9317 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9318",
+      "kind": "requires_admission",
+      "note": "Node DER-9318 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9319",
+      "kind": "requires_admission",
+      "note": "Node DER-9319 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9320",
+      "kind": "requires_admission",
+      "note": "Node DER-9320 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9321",
+      "kind": "requires_admission",
+      "note": "Node DER-9321 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9322",
+      "kind": "requires_admission",
+      "note": "Node DER-9322 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9323",
+      "kind": "requires_admission",
+      "note": "Node DER-9323 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9324",
+      "kind": "requires_admission",
+      "note": "Node DER-9324 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9325",
+      "kind": "requires_admission",
+      "note": "Node DER-9325 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9326",
+      "kind": "requires_admission",
+      "note": "Node DER-9326 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
       "to": "OWE-5000",
       "kind": "requires_admission",
       "note": "Node OWE-5000 requires the constructive host admitted by OWE-01."
@@ -56888,6 +58006,150 @@
       "note": "The finite check DER-9302 leaves the open remainder OWE-5022."
     },
     {
+      "from": "DER-9303",
+      "to": "OWE-5000",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9303 leaves the recorded remainder OWE-5000."
+    },
+    {
+      "from": "DER-9304",
+      "to": "OWE-5001",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9304 leaves the recorded remainder OWE-5001."
+    },
+    {
+      "from": "DER-9305",
+      "to": "OWE-5002",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9305 leaves the recorded remainder OWE-5002."
+    },
+    {
+      "from": "DER-9306",
+      "to": "OWE-5003",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9306 leaves the recorded remainder OWE-5003."
+    },
+    {
+      "from": "DER-9307",
+      "to": "OWE-5004",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9307 leaves the recorded remainder OWE-5004."
+    },
+    {
+      "from": "DER-9308",
+      "to": "OWE-5005",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9308 leaves the recorded remainder OWE-5005."
+    },
+    {
+      "from": "DER-9309",
+      "to": "OWE-5006",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9309 leaves the recorded remainder OWE-5006."
+    },
+    {
+      "from": "DER-9310",
+      "to": "OWE-5007",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9310 leaves the recorded remainder OWE-5007."
+    },
+    {
+      "from": "DER-9311",
+      "to": "OWE-5008",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9311 leaves the recorded remainder OWE-5008."
+    },
+    {
+      "from": "DER-9312",
+      "to": "OWE-5009",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9312 leaves the recorded remainder OWE-5009."
+    },
+    {
+      "from": "DER-9313",
+      "to": "OWE-5010",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9313 leaves the recorded remainder OWE-5010."
+    },
+    {
+      "from": "DER-9314",
+      "to": "OWE-5011",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9314 leaves the recorded remainder OWE-5011."
+    },
+    {
+      "from": "DER-9315",
+      "to": "OWE-5012",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9315 leaves the recorded remainder OWE-5012."
+    },
+    {
+      "from": "DER-9316",
+      "to": "OWE-5013",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9316 leaves the recorded remainder OWE-5013."
+    },
+    {
+      "from": "DER-9317",
+      "to": "OWE-5014",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9317 leaves the recorded remainder OWE-5014."
+    },
+    {
+      "from": "DER-9318",
+      "to": "OWE-26",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9318 leaves the recorded remainder OWE-26."
+    },
+    {
+      "from": "DER-9319",
+      "to": "OWE-5015",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9319 leaves the recorded remainder OWE-5015."
+    },
+    {
+      "from": "DER-9320",
+      "to": "OWE-5016",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9320 leaves the recorded remainder OWE-5016."
+    },
+    {
+      "from": "DER-9321",
+      "to": "OWE-5017",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9321 leaves the recorded remainder OWE-5017."
+    },
+    {
+      "from": "DER-9322",
+      "to": "OWE-5018",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9322 leaves the recorded remainder OWE-5018."
+    },
+    {
+      "from": "DER-9323",
+      "to": "OWE-5019",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9323 leaves the recorded remainder OWE-5019."
+    },
+    {
+      "from": "DER-9324",
+      "to": "OWE-5020",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9324 leaves the recorded remainder OWE-5020."
+    },
+    {
+      "from": "DER-9325",
+      "to": "OWE-5021",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9325 leaves the recorded remainder OWE-5021."
+    },
+    {
+      "from": "DER-9326",
+      "to": "OWE-5022",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9326 leaves the recorded remainder OWE-5022."
+    },
+    {
       "from": "DER-9301",
       "to": "OWE-5013",
       "kind": "motivates_bridge",
@@ -57004,7 +58266,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 545,
+      "count": 569,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -57017,9 +58279,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 545 derived results (checked by 10759 constructive Lean 4.33.0 theorems across 417 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 569 derived results (checked by 11037 constructive Lean 4.33.0 theorems across 441 modules with 100% theorem coverage and Rust check programs), 106 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 93 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 661-node derivation DAG is explicitly typed as DERIVED (545), OWED (106), or IMAGINED (10), all 10759 theorems across 417 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 685-node derivation DAG is explicitly typed as DERIVED (569), OWED (106), or IMAGINED (10), all 11037 theorems across 441 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

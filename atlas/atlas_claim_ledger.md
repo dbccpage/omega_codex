@@ -10331,13 +10331,253 @@ On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged 
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md) · [Lean](../lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs)
 
+<a id="der-9303"></a>
+
+## DER-9303 · Answer tables and explored cost on the base carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Task: compare the explored cost with the round of the same walk. Comparison class: the walks the shipped base census enumerates at the recorded bounds. Cost: the round count of the explored walk. Legal, given-distinct, and the costA and costB declarations stay on OWE-5000.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md) · [Lean](../lean4/WitnessedDifference/H3DischargeBase.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_base.rs)
+
+<a id="der-9304"></a>
+
+## DER-9304 · Carrying converse and one rename on the second carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. Task: compare a carrying step with its converse on one edge. Comparison class: one swap of a carried pair and the shipped pair search at bound 3. Cost: the number of renames. The remaining Second cost and rename declarations stay on OWE-5001.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_second.rs)
+
+<a id="der-9305"></a>
+
+## DER-9305 · Containment, unique length, and no return
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. Task: compare two writings by containment. Comparison class: finite lists of marks, extended by one mark at a time. Cost: the number of added marks. The permutation reach and paper rows D8 and D13 stay on OWE-5002.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md) · [Lean](../lean4/WitnessedDifference/H3DischargeThird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_third.rs)
+
+<a id="der-9306"></a>
+
+## DER-9306 · Two-term closed form and the bra-once bijection
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Task: count the two-term writings through a bound. Comparison class: ordered indices from 0 through r, and the bra-once shift of those indices. Cost: the closed sum of those counts. Paper rows D17 and D18 stay on OWE-5003.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs)
+
+<a id="der-9307"></a>
+
+## DER-9307 · Cleared minimum on the fifth carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. Task: reach the cleared one-term state from the given start. Comparison class: the fifth changes on the finite carrier of this module. Cost: the number of changes. The fifth potential is recorded here and is not the sixth one-change bound. The remaining Fifth rows stay on OWE-5004. Row D19 is not decided on this node.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs)
+
+<a id="der-9308"></a>
+
+## DER-9308 · One change reaches the merged loop
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. Task: reach the merged loop from the given start. Comparison class: the sixth changes on this carrier. Cost: the number of changes. The remaining Sixth rows stay on OWE-5005. Row D19 is not decided on this node.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSixth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs)
+
+<a id="der-9309"></a>
+
+## DER-9309 · Fewest changes equal the counted size
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the seventh pin carrier, the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSeventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs)
+
+<a id="der-9310"></a>
+
+## DER-9310 · One step changes the eighth size by one
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. Task: compare the size before and after one concrete step. Comparison class: those five steps on the given state and the one-term state. Cost: the absolute change in size, which is 1 on each of those steps. The named cost and the reach criterion stay on OWE-42. This node does not state costA8.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEighth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs)
+
+<a id="der-9311"></a>
+
+## DER-9311 · Fewest changes on one term, and the two-term count
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the ninth pin carrier, the fewest changes from the empty state to the one-term state equal that state size, the two-term count at 7 is 1716 and at 8 is 3235, and the series of that count through total 5 is not the other recorded series. Task: count two-term writings past the bound used by the other series. Comparison class: the shipped relation-orbit count at bounds 2 and 8, and the closed two-term count. Cost: the size of the one-term state, which is the fewest changes. The count is not the twenty-fourth two-term orbits.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeNinth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_ninth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs)
+
+<a id="der-9312"></a>
+
+## DER-9312 · Tagged cost of the clearable result
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the tenth pin carrier, the clearable tagged result is reached in three changes and not in fewer, and that cost is 3 against a size of 1. One bare step is a step, and a cross step is not that bare step. Task: reach the clearable tagged result from the start. Comparison class: tagged walks and the one-step bare criterion. Cost: the number of changes, which is 3 for the clearable result. Reading C-L2 is the statement that a leftover tag is part of the result.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_tenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs)
+
+<a id="der-9313"></a>
+
+## DER-9313 · An r collision is not s
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eleventh pin carrier, the collision writing determines r and does not determine s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEleventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eleventh.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs)
+
+<a id="der-9314"></a>
+
+## DER-9314 · Two tagged fixtures keep their records
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twelfth pin carrier, each of two tagged fixtures stays tagged under every finite sequence of the four changes, and the two fixtures differ. A non-identify change keeps the tag and an identification sets it. Task: return from each tagged fixture to the untagged state with the same term count and the same marks. Comparison class: finite sequences of the four changes. Cost: the number of changes. No sequence in this class returns the untagged state. Reading C-M2 is the record on the ninth state: the most recent identification, kept through later non-identify changes.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwelfth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twelfth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs)
+
+<a id="der-9315"></a>
+
+## DER-9315 · The coarser sum does not separate r from s
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the thirteenth pin carrier, the r side and the s side are unequal as pairs, their coarser sums agree, and both canonicalize to the same ninth cell. Task: separate 0 r 1 from 0 s 1 after the coarser sum. Comparison class: the two pair writings and the ninth cell of each. Cost: the coarser sum, which agrees, against the pair, which does not.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeThirteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_thirteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs)
+
+<a id="der-9316"></a>
+
+## DER-9316 · Three changes reach the one-term leftover
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fourteenth pin carrier, a route of three changes reaches the leftover and no shorter route does, and the leftover size is 1. Task: reach the one-term leftover from the origin. Comparison class: sequences of the fourteenth acts, and the shipped tagged census at bound 2 and 5 rounds. Cost: the number of changes, which is 3, against the leftover size 1.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFourteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs)
+
+<a id="der-9317"></a>
+
+## DER-9317 · Two acts reach the admitted one-term tag
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fifteenth pin carrier, two acts reach the admitted one-term result and one act does not, and the admitted minimum is 2. Task: reach the admitted one-term tag from the empty unadmitted tag. Comparison class: the four changes, each of which lands unadmitted, and the separate record act. Cost: the number of acts, which is 1 for the unadmitted one-term tag and 2 for the admitted one-term tag. This admission bit is not the sixteenth aggregate.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFifteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs)
+
+<a id="der-9318"></a>
+
+## DER-9318 · Finite carrying census on one and three terms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The search of 27889 pairs stays on OWE-26.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs)
+
+<a id="der-9319"></a>
+
+## DER-9319 · Letter supply, orbit times stabilizer, and the named round
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eighteenth pin carrier, an injective letter supply exceeds every bound, the orbit size times the stabilizer size on two letters equals the factorial of that count, and the named removal round equals the anchored cost. Task: compare the orbit-stabilizer product with the factorial, and the named round with the anchored cost. Comparison class: injections from a finite letter supply, and the anchored walk that removes one pair. Cost: the anchored cost of that named round. The Rust check calls the shipped letter_supply at arguments 3, 1, and 25.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEighteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs)
+
+<a id="der-9320"></a>
+
+## DER-9320 · One pair rewrite keeps three terms
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the nineteenth pin carrier, the side rewrite of pair (0, 2) keeps three terms, and the shipped one-pair census at bound 3 and 12 rounds is the live home of that census. Task: keep three terms under the one-pair rewrite. Comparison class: the anchored walks of that census. Cost: the term count, which stays 3. The length returned by that function is not a closed form outside this call.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeNineteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_nineteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs)
+
+<a id="der-9321"></a>
+
+## DER-9321 · Two orders meet, and additions diverge
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add assertion 1 r 0 end at one state whose added count is 3, and a removal followed by an identification diverges from that added count. Task: compare the two orders and the removal-identification path. Comparison class: the six orders explored by the shipped breadth-first search, and the two-step removal path. Cost: the added count.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentieth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentieth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs)
+
+<a id="der-9322"></a>
+
+## DER-9322 · A refused identification does not enter
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. Task: ask whether the refused image is in the closure. Comparison class: the steps this module allows, which skip the refused identification. Cost: the bound of the exploration. This reach is not the historical Reach17. The historical refusal file stays on OWE-5018.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfirst.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs)
+
+<a id="der-9323"></a>
+
+## DER-9323 · Cost is the term count plus absolute excess
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-second pin carrier, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentysecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs)
+
+<a id="der-9324"></a>
+
+## DER-9324 · Cost is the term count plus the least shift sum
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. Task: compute the cost of that triple. Comparison class: integer shifts of the example. Cost: n plus the least shift sum. Equality with Phi_1 is not stated and stays on OWE-37. Map.lean is not restated declaration by declaration.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentythird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs)
+
+<a id="der-9325"></a>
+
+## DER-9325 · Map, record, rename, and swap on the twenty-fourth carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping twice returns the marks and keeps the balance bit. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs)
+
+<a id="der-9326"></a>
+
+## DER-9326 · Map, record, and rename on the twenty-fifth carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. Task: compare the cone rank with the pair count of n - 1 on those n. Comparison class: the integer tables of this module and those six values of n. Cost: the cone rank. The zero-loop rank stays on DER-9302. Equality with Phi_1 stays on OWE-37.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs)
+
 <a id="owe-5000"></a>
 
 ## OWE-5000 · Open remainder of the base seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the base seed. Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial. This node does not discharge the seed.
+Open remainder of the base seed. Answer tables, the explored cost, and the shipped orbit census are on DER-9303. Basic.lean still omits Legal, given-distinct, and the image, merge, and identification clauses. Cost.lean still omits costA, costB, Reach, and fewest-changes-lower. This remainder stays open.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10347,7 +10587,7 @@ Open remainder of the base seed. Loop criterion only. The orbit census, the cost
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the second seed. Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home. This node does not discharge the seed.
+Open remainder of the second seed. The converse, one rename, two renames, and the shipped pair search are on DER-9304. Second/Cost.lean and Second/Rename.lean still omit declarations beyond those facts. This remainder stays open.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10357,7 +10597,7 @@ Open remainder of the second seed. Only-if carrying map and split monotonicity. 
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the third seed. Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried. This node does not discharge the seed.
+Open remainder of the third seed. Up-to-writing, containment, unique length, and no return are on DER-9305. Answers.lean, Contain.lean, and Step.lean still omit declarations, including the permutation reach and paper rows D8 and D13. This remainder stays open.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10367,7 +10607,7 @@ Open remainder of the third seed. Containment, unique length, and no return. Ans
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the fourth seed. Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried. This node does not discharge the seed.
+Open remainder of the fourth seed. The two-term closed form and the bra-once bijection are on DER-9306. Paper rows D17 and D18 and the remaining file declarations stay open.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10377,7 +10617,7 @@ Open remainder of the fourth seed. Counted containment. Answers.lean, Rename.lea
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the fifth seed. H3SeedFifth.cleared_minimum reaches the one-term state in two changes, equal to the cost5 gap. The rest of Fifth has no live home. This node does not discharge the seed.
+Open remainder of the fifth seed. The cleared minimum and the two-change cost gap are on DER-9307. The remaining Fifth rows stay open. Row D19 is not decided against the sixth seed.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10387,17 +10627,17 @@ Open remainder of the fifth seed. H3SeedFifth.cleared_minimum reaches the one-te
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the sixth seed. H3SeedSixth.merged_loop_minimum reaches loopState 1 in one change. The fifth potential is not that bound. The rest of Sixth has no live home. This node does not discharge the seed.
+Open remainder of the sixth seed. One change reaches loopState 1, and the fifth potential on that loop is not the one-change bound. Both are on DER-9308. The remaining Sixth rows stay open. Row D19 is not decided on this seed.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5006"></a>
 
-## OWE-5006 · Open remainder of the seventh seed
+## OWE-5006 · Unrestated helpers of the seventh seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the seventh seed. H3AccountSeventh.fewest_changes7 is n plus m on an empty state or a state that already has a term. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. This node does not discharge the seed.
+Historical helper declarations of the seventh seed are not restated one by one. The blocking sentences are on DER-9309. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10407,107 +10647,107 @@ Open remainder of the seventh seed. H3AccountSeventh.fewest_changes7 is n plus m
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. The named cost and reach remain OWE-42. This node does not discharge the eighth seed.
+Open remainder of the eighth seed. One concrete step changes the size by one, and one rename preserves it, on DER-9310. The named cost and reach stay OWE-42. costA8 is not stated.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5008"></a>
 
-## OWE-5008 · Open remainder of the ninth seed
+## OWE-5008 · Unrestated helpers of the ninth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the ninth seed. Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed. This node does not discharge the seed.
+Historical helper declarations of the ninth seed are not restated one by one. The blocking sentences are on DER-9311. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5009"></a>
 
-## OWE-5009 · Open remainder of the tenth seed
+## OWE-5009 · Unrestated helpers of the tenth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the tenth seed. One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home. This node does not discharge the seed.
+Historical helper declarations of the tenth seed are not restated one by one. The blocking sentences are on DER-9312. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5010"></a>
 
-## OWE-5010 · Open remainder of the eleventh seed
+## OWE-5010 · Unrestated helpers of the eleventh seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the eleventh seed. H3AccountEleventh separates an r collision from s. Rename.lean and the ninth-state quotient have no live home. TFQ-0593 Descent.lean does not name this seed. This node does not discharge the seed.
+Historical helper declarations of the eleventh seed are not restated one by one. The blocking sentences are on DER-9313. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5011"></a>
 
-## OWE-5011 · Open remainder of the twelfth seed
+## OWE-5011 · Unrestated helpers of the twelfth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twelfth seed. Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home. This node does not discharge the seed.
+Historical helper declarations of the twelfth seed are not restated one by one. The blocking sentences are on DER-9314. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5012"></a>
 
-## OWE-5012 · Open remainder of the thirteenth seed
+## OWE-5012 · Unrestated helpers of the thirteenth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the thirteenth seed. H3AccountThirteenth separates 0 r 1 from 0 s 1 after the coarser sum. The ninth-state quotient has no live home. This node does not discharge the seed.
+Historical helper declarations of the thirteenth seed are not restated one by one. The blocking sentences are on DER-9315. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5013"></a>
 
-## OWE-5013 · Open remainder of the fourteenth seed
+## OWE-5013 · Unrestated helpers of the fourteenth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the fourteenth seed. H3AccountFourteenth.remove_minimum reaches the one-term leftover in three changes, and the size is 1. The two-relation census has no live home. This node does not discharge the seed.
+Historical helper declarations of the fourteenth seed are not restated one by one. The blocking sentences are on DER-9316. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5014"></a>
 
-## OWE-5014 · Open remainder of the fifteenth seed
+## OWE-5014 · Unrestated helpers of the fifteenth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the fifteenth seed. H3AccountFifteenth.admitted_minimum reaches the admitted one-term result in two acts. Rename.lean has no live home. AdmissionCount is the sixteenth aggregate, not this admission bit. This node does not discharge the seed.
+Historical helper declarations of the fifteenth seed are not restated one by one. The blocking sentences are on DER-9317. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5015"></a>
 
-## OWE-5015 · Open remainder of the eighteenth seed
+## OWE-5015 · Unrestated helpers of the eighteenth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the eighteenth seed. Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems. This node does not discharge the seed.
+Historical helper declarations of the eighteenth seed are not restated one by one. The blocking sentences are on DER-9319. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5016"></a>
 
-## OWE-5016 · Open remainder of the nineteenth seed
+## OWE-5016 · Unrestated helpers of the nineteenth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the nineteenth seed. H3AccountNineteenth keeps three terms under the one-pair rewrite. The 68-result census has no live home. This node does not discharge the seed.
+Historical helper declarations of the nineteenth seed are not restated one by one. The blocking sentences are on DER-9320. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5017"></a>
 
-## OWE-5017 · Open remainder of the twentieth seed
+## OWE-5017 · Unrestated helpers of the twentieth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twentieth seed. addedCount and additions_diverge. The order-invariance census is not carried. This node does not discharge the seed.
+Historical helper declarations of the twentieth seed are not restated one by one. The blocking sentences are on DER-9321. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10517,17 +10757,17 @@ Open remainder of the twentieth seed. addedCount and additions_diverge. The orde
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twentyfirst seed. refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed. This node does not discharge the seed.
+Open remainder of the twentyfirst seed. The refused image is outside the closure of the discharge carrier, on DER-9322. That reach is not Reach17. Refusal.lean is not restated declaration by declaration.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5019"></a>
 
-## OWE-5019 · Open remainder of the twentysecond seed
+## OWE-5019 · Unrestated helpers of the twentysecond seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twentysecond seed. Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home. This node does not discharge the seed.
+Historical helper declarations of the twentysecond seed are not restated one by one. The blocking sentences are on DER-9323. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10537,17 +10777,17 @@ Open remainder of the twentysecond seed. Cost is n plus the sum of absolute exce
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Map.lean has no live home. Equality with Phi_1 remains OWE-37 and is not restated. This node does not discharge the twenty-third seed.
+Open remainder of the twentythird seed. The example cost is n plus the least shift sum, on DER-9324. Equality with Phi_1 stays OWE-37. Map.lean is not restated declaration by declaration.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5021"></a>
 
-## OWE-5021 · Open remainder of the twentyfourth seed
+## OWE-5021 · Unrestated helpers of the twentyfourth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Map.lean, Record.lean, Rename.lean, and Swap.lean have no declaration-level home. Reading C-I3 on the counted identification is DER-9302. This node does not discharge the twenty-fourth seed.
+Historical helper declarations of the twentyfourth seed are not restated one by one. The blocking sentences are on DER-9325. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10557,6 +10797,6 @@ Map.lean, Record.lean, Rename.lean, and Swap.lean have no declaration-level home
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Map.lean, Record.lean, and Rename.lean have no declaration-level home. The zero-loop rank comparison is DER-9302. Equality with Phi_1 remains OWE-37. This node does not discharge the twenty-fifth seed.
+Open remainder of the twentyfifth seed. Map, record, and rename facts on the discharge carrier are on DER-9326. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
