@@ -1313,6 +1313,12 @@ Integer path discrepancy does not select a rational rotation. Within a supplied 
 
 A finite reconstruction certificate can check its own metric and orbit without trusting the producer. Finite symmetry, inverse, isometry, basis and receipt equations yield a nondegenerate rational bilinear realization and shift invariance in the observed window. Both positive and indefinite examples are admitted. A nonsymmetric table that passed the old arithmetic checks is rejected independently; future operation remains supplied [DER-9163]. [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
 
+A rational transport can preserve a rational positive-definite form without any realization in standard rational coordinates. For H=[[1,c],[c,1]] and T=[[0,-1],[1,2c]], such a realization exists exactly when 1-c^2 is a rational square; at c=1/2 it does not, while T has order six over the integers. The rotation carrier of DER-9162 is exactly the square case [DER-9164]. [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).
+
+The same isotropic Bell fragments also glue at every common boundary value. Dividing the product of the two fragments by their shared table cancels, and the result is the signed section plus the shared character; it is nonnegative exactly on the common interval. This fills the arbitrary-boundary gap stated in DER-9161 for the supplied reconstruction interface [DER-9165]. [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md).
+
+When the triangle report has no positive joint, the cost of a signed one is exact: the larger of zero, the perimeter excess and the three triangle-inequality excesses, divided by twice the denominator. The full-support report p=q=r=3, d=4 costs one eighth [DER-9166]. [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
+
 The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
 
 ### What is forced, what is admitted, what is missing
@@ -2388,6 +2394,9 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9161 · Shared-boundary feasibility for isotropic Bell fragments](atlas_claim_ledger.md#der-9161) | DERIVED | Obstruction geometry | Yes |
 | [DER-9162 · Generator freedom and calibrated transport identifiability](atlas_claim_ledger.md#der-9162) | DERIVED | Obstruction geometry | Yes |
 | [DER-9163 · Finite reconstruction certificate soundness](atlas_claim_ledger.md#der-9163) | DERIVED | Obstruction geometry | Yes |
+| [DER-9164 · Rational form transport and the coordinate square criterion](atlas_claim_ledger.md#der-9164) | DERIVED | Obstruction geometry | Yes |
+| [DER-9165 · Boundary-preserving gluing of the Bell fragments](atlas_claim_ledger.md#der-9165) | DERIVED | Obstruction geometry | Yes |
+| [DER-9166 · Exact negative mass of a triangle](atlas_claim_ledger.md#der-9166) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

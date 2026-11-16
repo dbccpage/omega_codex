@@ -10298,3 +10298,33 @@ For a supplied rational plane and proper orthogonal integer transport, every uni
 An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md) · [Lean](../lean4/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json) · [Rust kernel](../code/rust/src/reconstruction_certificate.rs) · [Rust checks](../code/rust/tests/port/reconstruction_certificate.rs).
+
+<a id="der-9164"></a>
+
+## DER-9164 · Rational form transport and the coordinate square criterion
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied rational c, the transport T=[[0,-1],[1,2c]] preserves the form H=[[1,c],[c,1]], which is positive definite when c^2 &lt; 1. A rational S with S^T S=H exists exactly when 1-c^2 is a rational square, and then S carries T to the rational rotation (c,s). At c=1/2 no such S exists, though T is an integer matrix of order six. The form, transport and coordinate notion are supplied. Rust checks the identities on 979 rationals, the 25 square cases and an independent bounded search.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md) · [Lean](../lean4/WitnessedDifference/RationalFormTransport.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/rational_form_transport/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_rational_form_transport.rs).
+
+<a id="der-9165"></a>
+
+## DER-9165 · Boundary-preserving gluing of the Bell fragments
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For the supplied DER-9161 fragments and any shared B0/B1 numerator t, the conditional-independence gluing P0*P1/M, with zero where M vanishes, is the four-bit joint d+p*chsh+t*b0*b1 at scale 16d. It has the isotropic report and shared moment 16t, and is nonnegative exactly when 2p-d &lt;= t &lt;= d-2p. Two pointwise facets give the converse, so both fragments accept t exactly when a nonnegative joint keeps t. Rust checks 524 parameter triples and arbitrary fragment witnesses.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md) · [Lean](../lean4/WitnessedDifference/BellFragmentGluing.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/bell_fragment_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs).
+
+<a id="der-9166"></a>
+
+## DER-9166 · Exact negative mass of a triangle
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For three supplied binary edge tables with uniform singles and disagreement numerators p, q, r over d, the minimum negative mass of a normalized signed joint is max(0, p+q+r-2d, p-q-r, q-p-r, r-p-q)/(2d). The lower bound uses only the total and the three disagreement counts; splitting each antipodal class mass equally attains it. The report p=q=r=3, d=4 costs 1/8. Rust independently minimizes over the whole one-parameter solution line on 4,355 instances.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md) · [Lean](../lean4/WitnessedDifference/TriangleNegativeMass.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs).

@@ -1,0 +1,59 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+  "source_sha256": "04c3daa41a0309be8d35ca27b68cd15dbe54cd02b1f8e46f5ee2762b0ac4def4",
+  "direct_imports": {
+    "lean4/WitnessedDifference/BellFragmentBoundary.lean": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BellFragmentBoundary.lean": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0",
+    "lean4/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
+    "lean4/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "glued_report": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glued_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glued_nonneg_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_preserving_joint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fragments_iff_boundary_preserving_joint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frag_first_reports": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frag_second_reports": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glued_marginals": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
