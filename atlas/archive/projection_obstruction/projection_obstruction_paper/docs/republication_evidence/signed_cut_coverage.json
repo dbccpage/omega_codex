@@ -1,0 +1,18 @@
+{
+  "schema": "po000.signed-cut-purity.coverage.v1",
+  "scope": "The new exact Python module",
+  "measured_with": "CPython and coverage.py 3.12.12 7.17.3",
+  "tests": 14,
+  "source_mutations_rejected": 6,
+  "summary": {
+    "covered_lines": 58,
+    "num_statements": 58,
+    "covered_branches": 18,
+    "num_branches": 18
+  },
+  "source_hashes": {
+    "code/signed_cut_purity.py": "42dd892cbdbda3834e2ede86145baf486a56a0366044bca6614d2a88bd3b8b9e",
+    "code/tests/test_signed_cut_purity.py": "7a16b4c5d89839e6660dea63230ce039f29eddcfd60d84de349cc6d6401bf83e"
+  },
+  "review_note": "Fresh final-release replay corrected the stale statement denominator; all statements and branches are exercised. This is scoped coverage, not whole-package mutation adequacy."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "platform": "Windows x86_64",
+  "rustc": "1.99.0",
+  "anomalon_revision": "a3303b18e23ca76ee95bdb864c8292b19657eda5",
+  "hermitian_eigen_source_sha256": "b5a6ee9d3c125eeac4780294020d6e5808eae0f64355f238f0064cc329b05b6b",
+  "runtime_wall_seconds": 2.4494282,
+  "direct_triangle_free_rows": 42,
+  "direct_edge_cases": 560,
+  "direct_star_cases": 308,
+  "largest_edge_disagreement": 3.3306690738754696e-16,
+  "largest_star_disagreement": 5.562217353372034e-14,
+  "triangle_control_edge_defect": 0.9999999999999998,
+  "formula_rows": 28,
+  "source_sha256": "ff3c444be33d8443a61264530c7b57daa30d7ddb26fed3fdb39b4dfa806f9f0b",
+  "csv_sha256": "e5495cb86254ce3414824230f7a81618bda0d30743f11a2e7aeb61f656e108a5"
+}

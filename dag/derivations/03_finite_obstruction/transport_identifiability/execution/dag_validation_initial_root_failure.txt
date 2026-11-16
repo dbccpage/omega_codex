@@ -1,0 +1,15 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g03)
+    Finished `dev` profile [unoptimized] target(s) in 18.32s
+     Running `code\rust\target\debug\validate_derivation_dag.exe`
+ValueError: C:\Users\a343o\.codex\worktrees\unnamed-structure-review\omega_codex\dag/derivation_dag.json: The system cannot find the path specified. (os error 3)
+error: process didn't exit successfully: `code\rust\target\debug\validate_derivation_dag.exe` (exit code: 1)

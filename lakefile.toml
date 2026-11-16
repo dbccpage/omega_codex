@@ -144,10 +144,19 @@ roots = [
   "WitnessedDifference.BoundaryReceipt",
   "WitnessedDifference.ReceiptAdmission",
   "WitnessedDifference.ReceiptPartnerIncidence",
+  "WitnessedDifference.FourIntervalGluing",
+  "WitnessedDifference.SharedCarrierGluing",
+  "WitnessedDifference.AttainedCarrierCoordinateLift",
+  "WitnessedDifference.IntervalCandidateSearch",
   "WitnessedDifference.PairedPartnerReturn",
   "WitnessedDifference.RepairMassBridge",
   "WitnessedDifference.ReturnPairingBridge",
+  "WitnessedDifference.BellFragmentBoundary",
+  "WitnessedDifference.TransportIdentifiability",
+  "WitnessedDifference.ReconstructionCertificate",
   "WitnessedDifference.ConditionalCoordinateLift",
+  "WitnessedDifference.SignedBellReconstruction",
+  "WitnessedDifference.NoisyTriangleMarginals",
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
   "WitnessedDifference.FiniteDistinction",
@@ -526,7 +535,16 @@ roots = [
   "WitnessedDifference.QuadraticPathSum",
   # Where action first appears, slice 6 (DER-348): a finite Noether statement for one relabelling
   # that keeps the step cost; core only, imports PathSum only.
-  "WitnessedDifference.RelabelNoether"
+  "WitnessedDifference.RelabelNoether",
+  # LGGR recovery batch 01. Core only. Adapters cite existing owners; fixtures keep source strength.
+  "WitnessedDifference.LggrRecovery.Batch01.Histories",
+  "WitnessedDifference.LggrRecovery.Batch01.Cochains",
+  "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
+  "WitnessedDifference.LggrRecovery.Batch01.Reports",
+  "WitnessedDifference.LggrRecovery.Batch01.Contextual",
+  "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
+  "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
+  "WitnessedDifference.LggrRecovery.Batch01.HostRule"
 ]
 
 [[lean_lib]]

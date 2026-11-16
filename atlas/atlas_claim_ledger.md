@@ -124,6 +124,14 @@ The [final Lean candidate dispositions](../dag/derivations/architecture_review/2
 
 The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven source revisions and artifact digests. See the [report](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md), [spine records](../dag/derivations/architecture_review/2026-11-13/spine_nodes.json), and [compressed duplicate inventory](../dag/derivations/architecture_review/2026-11-13/dual_homes.json.gz). The registration records review evidence and leaves the mathematical node classifications as they were.
 
+## PO000-V6.9.26-ARCHIVE-SYNC
+
+Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
+
+**PO000-V6.9.26-ARCHIVE-SYNC** · Reconstructed in archive · AuthorityEffect: None
+
+Reconstructed [atlas/archive/projection_obstruction/projection_obstruction_paper](../atlas/archive/projection_obstruction/projection_obstruction_paper/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` plus the unique 117-circuit IBM Open Plan QPU design pilot from `projection_obstruction_taylor_review` ([protocol](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md), [plan](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_plan.json), [runner](../atlas/archive/projection_obstruction/projection_obstruction_paper/code/republication/qpu_experiment.py)), consolidating the Rust numerical pilots under [code/rust/](../atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md) and Python evidence/PRA drivers under `code/republication/`. The standalone deposit check (`verify_deposit.py`, `1,157` passed / `11` native deselected, including `code/republication/verify_evidence.py`, Rust CSV invariants, and exact `qpu_plan.json` unitary verification), republication evidence scripts, Pandoc 3.7.0.2 TeX regeneration, Tectonic 0.17.0 local PDF rebuilds (`projection_obstruction.pdf` 84 pages, `manuscript.pdf` 6 pages; `audit_log()` 0 missing chars / 0 overfull > 10pt), `Lean 4.35.0` cycle lemma compilation (`SignedCutCycle.lean`, `[propext]`), 20 supplemental Mathlib theorems, offline `anomalon` Rust CSV cross-checks, live Qiskit 2.6.2 `prepare` replay, and deterministic ZIP build (`dist/projection_obstruction_v6.9.26.zip`, SHA-256 `35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9`, `246` members) pass. `docs/physical_review_a/cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab vector figure (`reportlab` is absent on host, while `cycle_comparison.csv` is tested by pytest), offline `coverage==7.17.3` was unavailable offline (upstream `signed_cut_coverage.json` binds unchanged `code/signed_cut_purity.py`), and this archive reconstruction leaves the core `Lean 4.33.0` DAG bucket counts and module bindings unchanged (see [release review](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md) and [change log](atlas_change_log.md#2026-11-15--projection-obstruction-paper-reconstruction-v6926)).
+
 <a id="der-52"></a>
 
 ## DER-52 · Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
@@ -3151,15 +3159,15 @@ The quotient space Q^1 = C^1 / im(d_0) inherits an exact seminorm Phi_1([H]) = m
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
 
-The factorized retraction Pi satisfies Pi(Pi(rho)) = Pi(rho). Projected stillness and normal velocity residuals n_e = Q_e d/dt rho_e(0) are structurally distinct.
+For the supplied Boolean two-field state, retraction clears the leftover and is idempotent. From a state without leftover, the supplied ambient step creates a leftover while its retraction returns the original state. This finite model does not establish a product-state derivative or normal velocity.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md](../dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md)
 - Lean: [lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean](../lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean) · `ProjectionObstruction.Factorization.ProjectionFactor`
 - Lean declarations: `retract_idempotent`, `retract_lands_on_slice`, `orbit_leaves`, `projected_identity`, `leftover_with_still_picture`, `residual_does_not_entail_authorization`, `collapse_disagrees_with_legal_engine`, `residual_not_coboundary_without_adapter`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_projection_factor_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_projection_factor_verification.json)
-- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)
-- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md](../dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md)
+- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs](../code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs)
+- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md](../dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md), [dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.yaml](../atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.yaml), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/release_identity.json](../atlas/archive/projection_obstruction/projection_obstruction_paper/release_identity.json)
 
 <a id="tfq-0601"></a>
 
@@ -3303,7 +3311,7 @@ Under an explicit Taylor remainder envelope bound E_2(t) &lt;= 24 g^2 t^2 (disch
 - Lean declarations: `one_site_rising`, `two_site_rising`, `one_site_factor`, `two_site_factor`, `sum_of_two_equal_bounds`, `factorial_normalization`, `integral_remainder_normalization`, `first_remainder`, `second_remainder`, `third_remainder`, `short_time_two_site_defect_lower_bound`, `short_time_two_site_defect_positive_window`, `connected_cumulant_steiner_onset_factor`, `second_order_commutator_factor_two_site_eq_remainder`, `leibniz_correlation_second_deriv_bound`, `hamiltonian_taylor_remainder_norm_bound`, `hamiltonian_model_discharges_remainder_envelope`, `hamiltonian_trace_defect_lower_bound`, `hamiltonian_trace_defect_positive_window`, `norm1_zero`, `norm1_neg`, `norm1_subadditive`, `norm1_smul`, `add_neg_cancel_right`, `norm1_reverse_triangle`, `concrete_commutators_non_zero`, `concrete_hamiltonian_defect_certified`, `intSmul_one`, `norm1_intSmul`, `trace_intSmul`, `natAbs_trace_le_norm1`, `add_neg_self`, `norm1_4x4_zero`, `norm1_4x4_neg`, `norm1_4x4_subadditive`, `norm1_4x4_smul`, `add_neg_4x4_cancel_right`, `norm1_4x4_reverse_triangle`, `norm1_kron`, `trace_partialTraceA`, `trace_partialTraceB`, `norm1_partialTraceA_le`, `norm1_partialTraceB_le`, `partialTraceB_kron`, `partialTraceA_kron`, `partialTrace_kron_unit_trace`, `correlationDefectOp_kron_unit_trace`, `kron_cross_velocity_norm_bound`, `kron_marginal_second_deriv_norm_bounds`, `concrete_4x4_kronecker_partial_trace_witness`, `concrete_4x4_hamiltonian_defect_certified`, `intSmul_4x4_one`, `intSmul_4x4_zero`, `norm1_4x4_intSmul`, `trace_4x4_intSmul`, `natAbs_trace_4x4_le_norm1`, `nSiteEnvTraceProd_unit_trace`, `nSitePartialTraceExceptPair_unit_trace`, `nSiteCorrelationDefect_unit_trace`, `norm1_8x8_zero`, `norm1_8x8_neg`, `norm1_8x8_subadditive`, `norm1_8x8_smul`, `add_neg_8x8_cancel_right`, `norm1_8x8_reverse_triangle`, `norm1_kron1_2`, `norm1_kron3`, `norm1_partialTraceExceptPair_le`, `partialTraceOut2_kron1_2`, `partialTraceOut1_kron1_2`, `partialTraceOut0_kron1_2`, `partialTraceExceptPair_kron3_unit_trace`, `bool_or_disjoint_indicator`, `single_edge_degree_partition`, `edge_degree_add_two_self_eq_vertex_degree_sum`, `edge_degree_eq_vertex_degree_sum_sub_two`, `graph_degree_factor_eq_two_mul_deg_sub_two`, `multi_edge_non_self_commutator_bound`, `multi_edge_adjacent_commutator_degree_factor_bound`, `concrete_8x8_multi_edge_partial_trace_and_degree_witness`, `concrete_8x8_multi_edge_defect_certified`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_short_time_jets_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_short_time_jets_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)
-- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md](../dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md)
+- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md](../dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/critical_window.json](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/critical_window.json), [atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md)
 
 <a id="tfq-0610"></a>
 
@@ -3335,7 +3343,7 @@ At optimal cluster time t_*, all 2-site reduced states are unentangled (Local Gr
 - Lean declarations: `presheaf_marginalization_commutes`, `bell_chsh_deterministic_bound`, `pr_box_chsh_parameter`, `pr_box_violates_classical_bound`, `pr_box_non_lhv`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/po_presheaf_sheaf_contextuality_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/po_presheaf_sheaf_contextuality_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)
-- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md](../dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md)
+- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md](../dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md), [atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md](../atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md)
 
 <a id="tfq-0612"></a>
 
@@ -10199,3 +10207,96 @@ On a supplied weighted cycle family, scaled charges determine the stage values e
 For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/conditional_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs).
+
+<a id="der-9155"></a>
+
+## DER-9155 · Pairwise overlap for supplied repair charts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md) · [Lean](../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/four_interval_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
+
+<a id="der-9156"></a>
+
+## DER-9156 · Common repair on a carrier with two shared vertices
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied finite family of split cycles whose carrier identifies only the common root and common overlap and keeps all strict interiors private to each arc, pairwise joint attainment is equivalent to one rooted carrier potential attaining every independent chart minimum. Lean constructs the potential and checks the original costs. Identifying a third vertex can raise the joint minimum from zero to two in the two unit-price triangle example. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md) · [Lean](../lean4/WitnessedDifference/SharedCarrierGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/shared_carrier_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs).
+
+<a id="der-9157"></a>
+
+## DER-9157 · Coordinate masses from jointly attained carrier costs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied finite split-cycle carrier sharing only the root and overlap, pairwise joint attainment supplies one rooted potential attaining every independent chart minimum. Over the declared rational field, if the sum of the minima is nonzero and square roots of the normalized minima and unit-mass pairs are supplied for every chart, the squared coordinate masses equal the actual attained repair costs divided by their total, and sum to one. The readout equality holds for every attaining potential. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs).
+
+<a id="der-9158"></a>
+
+## DER-9158 · Formal replay of the interval candidate search
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For four nonempty closed integer intervals, the grammar of subsets of the twelve ordered cross inequalities has 4096 masks. The Lean result equates the Boolean acceptance test with soundness for all integer endpoint assignments. Mask 4095 selects all twelve inequalities and is the sole sound mask in this grammar. The independent Rust search reproduces that survivor on the 50625 bounded configurations. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md) · [Lean](../lean4/WitnessedDifference/IntervalCandidateSearch.lean) · [Lean receipt](../dag/derivations/06_wdp/interval_candidate_search/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
+
+<a id="der-9159"></a>
+
+## DER-9159 · Signed reconstruction and positive joint feasibility
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied binary two-setting report, a signed section reproduces all reported moments after the declared scaling. On the supplied isotropic CHSH family with visibility p/d between zero and one and d positive, the minimum negative mass of normalized signed extensions is max(0,p/d-1/2), attained by the signed section, and a nonnegative joint exists exactly when 2p is at most d. For an all-correlations-one report the canonical signed section has negative mass 3/8 but the same report has a nonnegative joint. The scope is finite signed weights at a common integer scale.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md) · [Lean](../lean4/WitnessedDifference/SignedBellReconstruction.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs) · [Rust check 2](../code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs).
+
+<a id="der-9160"></a>
+
+## DER-9160 · Positive joint feasibility for noisy triangle marginals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For three supplied binary edge tables with uniform single marginals and disagreement probabilities p/d, q/d and r/d, with d positive, one nonnegative joint exists exactly when the three triangle inequalities hold and p+q+r is at most 2d. The common scale is 4d. The full-support report p=q=r=3 and d=4 is infeasible. Rust compares the criterion with direct complementary-assignment enumeration on 783 bounded triples.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md) · [Lean](../lean4/WitnessedDifference/NoisyTriangleMarginals.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs).
+
+<a id="der-9161"></a>
+
+## DER-9161 · Shared-boundary feasibility for isotropic Bell fragments
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For supplied isotropic binary Bell reports of visibility p/d, with d positive and 0 &lt;= p &lt;= d, the two uniform-single triple reconstructions have shared-correlation intervals [2p-d,d] and [-d,d-2p] at numerator t. A common boundary exists exactly when 2p &lt;= d, equivalently some nonnegative four-bit joint realizes the original reports. At p/d=3/5 each fragment is separately feasible with full-support pair tables, but the intervals are disjoint. Rust checks 502 fragment comparisons and 27 exact primal/dual LP baselines.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md) · [Lean](../lean4/WitnessedDifference/BellFragmentBoundary.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs) · [Rust check 2](../code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs).
+
+- Rust LP module: [cf_negative_mass](../code/rust/checks/checks_g03/src/cf_negative_mass.rs).
+
+<a id="der-9162"></a>
+
+## DER-9162 · Generator freedom and calibrated transport identifiability
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md) · [Lean](../lean4/WitnessedDifference/TransportIdentifiability.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/transport_identifiability/lean.json) · [Rust checks](../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
+
+
+<a id="der-9163"></a>
+
+## DER-9163 · Finite reconstruction certificate soundness
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md) · [Lean](../lean4/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json) · [Rust kernel](../code/rust/src/reconstruction_certificate.rs) · [Rust checks](../code/rust/tests/port/reconstruction_certificate.rs).

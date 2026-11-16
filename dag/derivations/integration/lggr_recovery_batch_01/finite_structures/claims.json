@@ -1,0 +1,428 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "finite_structures",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
+  "claims": [
+    {
+      "source_id": "LGGR-L-LggrVIII-l1_dual_witness_subgradient_weight_sensitivity",
+      "statement": "Theorem 22 (`l1_dual_witness_subgradient_weight_sensitivity`): 1. (Dual Feasibility Under Non-Negative Weight Increases): If a dual witness `(z1, z2, z3)` satisfies `|zi| \u2264 wi` and weight increments satisfy `dwi \u2265 0`, then `|zi| \u2264 wi + dwi`. 2. (Monotonicity of Weighted L1 Residual): For any residual vector `(r1, r2, r3)` and non-negative weight increments `dw1, dw2, dw3 \u2265 0`, the weighted L1 cost satisfies `weightedL1Cost3 (w1 + dw1) (w2 + dw2) (w3 + dw3) r1 r2 r3 - weightedL1Cost3 w1 w2 w3 r1 r2 r3 = dw1 * |r1| + dw2 * |r2| + dw3 * |r3| \u2265 0`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.l1_dual_witness_subgradient_weight_sensitivity"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "l1_dual_witness_subgradient_weight_sensitivity"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-cycle_bottleneck_weight_pivot_threshold",
+      "statement": "Theorem 23 (`cycle_bottleneck_weight_pivot_threshold`): Consider a frustrated cycle (or coupled cycle cut) with nonzero defect magnitude `d > 0`, where breaking the active chord `e` incurs cost `w_e * d` while breaking the alternative tree cut incurs cost `C_alt * d`: 1. Below the critical weight (`w_e < C_alt`), breaking `e` is strictly cheaper (`w_e * d < C_alt * d`), 2. At the critical weight (`w_e = C_alt`), both bases achieve identical repair cost (`w_e * d = C_alt * d`), 3. Above the critical weight (`w_e > C_alt`), pivoting `e` into the spanning tree and breaking the alternative cut is strictly cheaper (`C_alt * d < w_e * d`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.cycle_bottleneck_weight_pivot_threshold"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "cycle_bottleneck_weight_pivot_threshold"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-realizable_defect_soundness_kernel_intersection",
+      "statement": "Theorem 30 (`realizable_defect_soundness_kernel_intersection`): Explicit integer defect-vector, coupled-coordinate, and Minkowski fixtures from LGGR V. Realization by the paper's restriction maps is a separate obligation; this declaration establishes the displayed finite vector claims. 1. (Stealth Defect Scaling \u2014 Theorem 3): For any amplitude `lam \u2265 0`, the 6-edge stealth defect with per-edge L1 norm `lam` has total inconsistency `6 * lam` while each coordinate-deleting watcher scores `0`. 2. (Coupled Soundness With Nontrivial Blind Spots \u2014 Theorem 6): Watchers `q0(v1, v2) = -v1` and `q1(v1, v2) = -v2` each have nontrivial blind spots (`q0(0, 1) = 0` and `q1(1, 0) = 0`), yet on the coupled defect `((-v1, -v2), (-v1, -v2))`, `(-v1 = 0 \u2227 -v2 = 0) \u2194 (v1 = 0 \u2227 v2 = 0)`. 3. (Minkowski Coupled Repair Lower Bound): For any repair shift `alpha : Int` on `\u03c9 = (1, -1)`, `|1 + alpha| + |alpha - 1| \u2265 2`, with equality at `alpha = 0`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.realizable_defect_soundness_kernel_intersection"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "realizable_defect_soundness_kernel_intersection"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-product_retraction_residual_vs_local_extension",
+      "statement": "Theorem 33 (`product_retraction_residual_vs_local_extension`): Formalizes the LGGR VII Separation between Product-State Retraction Residuals `F_p = p - p_A \u2297 p_B` and Bell Nonlocality: 1. (Zero Row & Column Marginals of the 2x2 Determinant Pattern `(d, -d, -d, d)`): For any determinant value `d : Int`, `d + (-d) = 0` and `(-d) + d = 0`, and `|d| + |-d| + |-d| + |d| = 4 * |d|`. 2. (Product Factorization vs. Classical Shared Randomness): - The uniform product table `(1, 1, 1, 1)` (scaled by 4) has `scaledProdRes 1 1 1 1 = (0, 0, 0, 0)` and `scaledProdResL1 1 1 1 1 = 0`. - The classical shared-randomness coin `(1, 0, 0, 1)` (scaled by `S = 2`, representing `1/2 [00] + 1/2 [11]`) has `scaledProdRes 1 0 0 1 = (1, -1, -1, 1)` and `scaledProdResL1 1 0 0 1 = 4 > 0` (so `\u2016F_p\u2016_1 = 4 / S^2 = 1 > 0`), yet assigning this correlated table across all 4 CHSH contexts (`E_xy = 1`) yields `chshForm 1 1 1 1 = 2 \u2264 2` (zero Bell polytope violation, `N_min = 0`). 3. (PR-Box Nonlocal Contexts): Replacing context `(1, 1)` by the anti-correlated coin `(0, 1, 1, 0)` (`scaledProdRes 0 1 1 0 = (-1, 1, 1, -1)`, `scaledProdResL1 0 1 1 0 = 4`, `E_11 = -1`) keeps every single-context product residual at `\u2016F_p\u2016_1 = 1` while driving `chshForm 1 1 1 (-1) = 4 > 2`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.product_retraction_residual_vs_local_extension"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "product_retraction_residual_vs_local_extension"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-two_player_shapley_efficiency_and_symmetry",
+      "statement": "Theorem 35 (`two_player_shapley_efficiency_and_symmetry`): Formalizes the LGGR II Coalitional Shapley Attribution Laws and Separation from Non-Additive Raw Evaluator Defects: 1. (Efficiency \u2014 Scaled by 2): For any coalitional characteristic values `v0, v1, v2, v12`, `shapley2P1 v0 v1 v2 v12 + shapley2P2 v0 v1 v2 v12 = 2 * (v12 - v0)`. 2. (Symmetry): Whenever `v1 = v2`, `shapley2P1 v0 v1 v2 v12 = shapley2P2 v0 v1 v2 v12`. 3. (Dummy Player Axiom): Whenever `v1 = v0 \u2227 v12 = v2`, `shapley2P1 v0 v1 v2 v12 = 0`. 4. (Non-Additive Evaluator Defect Witness): On the canonical `NGD` trace `(e1, e2, eg) = (1, 1, 0)` with `v0 = 0, v1 = -1, v2 = -1, v12 = -1`, `shapley2P1 0 (-1) (-1) (-1) = -1` and `shapley2P2 0 (-1) (-1) (-1) = -1` (summing to `2 * (-1) = -2`), whereas the twice-scaled naive singleton sum `2 * (v1 + v2) = -4 \u2260 -2`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.two_player_shapley_efficiency_and_symmetry"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "two_player_shapley_efficiency_and_symmetry"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-quorum_threshold_vs_product_defect_separation",
+      "statement": "Theorem 36 (`quorum_threshold_vs_product_defect_separation`): Formalizes the LGGR II k-of-n Quorum Threshold vs. Strict Product Aggregator Defect Separation Laws: 1. (Exhaustive Monotonicity & Defect Difference Identity over `{0, 1}^3`): For all binary validator verdicts `e1, e2, e3 \u2208 {0, 1}` and global verdict `eg : Int`, `prod3 e1 e2 e3 \u2264 maj2of3 e1 e2 e3` and `(eg - prod3 e1 e2 e3) - (eg - maj2of3 e1 e2 e3) = maj2of3 e1 e2 e3 - prod3 e1 e2 e3`. 2. (Quorum-Masked Defect vs. Unanimous NGD Separation): - On `(1, 1, 0)` with `eg = 0` (validator 3 vetoes, global fails): `0 - prod3 1 1 0 = 0` (no product NGD), whereas `0 - maj2of3 1 1 0 = -1` (quorum overrides the veto and incurs a quorum-masked negative defect). - On `(1, 1, 1)` with `eg = 0` (all 3 validators pass, global fails): both `0 - prod3 1 1 1 = -1` and `0 - maj2of3 1 1 1 = -1` (unanimous NGD).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.quorum_threshold_vs_product_defect_separation"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "quorum_threshold_vs_product_defect_separation"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-kraus_trace_preservation_and_blindspot_residual",
+      "statement": "Theorem 37 (`kraus_trace_preservation_and_blindspot_residual`): Formalizes the LGGR Kraus Channel Trace-Preservation Residual, State-Blindspot, and Two-Channel Composition Identity: 1. (Two-Channel Composition Residual Telescoping): For any diagonal channel sums `(s0, s1)` and composed diagonal entries `(st0, st1)` where `E_1^\u2020(R_TP(E_2)) = (st0 - s0, st1 - s1)`, `(s0 - 1) + (st0 - s0) = st0 - 1` and `(s1 - 1) + (st1 - s1) = st1 - 1`. 2. (State Blindspot vs. Operator Non-TP Residual): For the non-trace-preserving diagonal Kraus sum `(s0, s1) = (2, 0)`, the operator residual is `tpResDiag 2 0 = (1, -1) \u2260 (0, 0)`, yet on the equal-weight state `(rho0, rho1) = (1, 1)` the state trace discrepancy vanishes (`(2 * 1 + 0 * 1) - (1 + 1) = 0` and `tpStateDisc 1 (-1) 1 1 = 0`), while on `(rho0, rho1) = (1, 0)` it equals `1 \u2260 0`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.kraus_trace_preservation_and_blindspot_residual"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "kraus_trace_preservation_and_blindspot_residual"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-simplicial_cup_product_and_leibniz_cocycle_identity",
+      "statement": "Theorem 40 (`simplicial_cup_product_and_leibniz_cocycle_identity`): Formalizes the Alexander-Whitney Simplicial Cup Product and Graded Leibniz Coboundary Identity on an Oriented 2-Simplex `(v0, v1, v2)`: 1. (Exact 1-Coboundary Annihilation `d^1(d^0 f) = 0`): For any 0-cochain vertex potentials `f0, f1, f2 : Int`, `simplexD1 (f1 - f0) (f2 - f1) (f2 - f0) = 0`. 2. (Graded Leibniz Telescoping `d^1(f \u2323 \u03b1) = (d^0 f \u2323 \u03b1) + (f \u2323 d^1 \u03b1)`): For any local edge products `f0_a01, f0_a02, f0_a12, f1_a12 : Int`, `(f1_a12 - f0_a12) + (f0_a12 - f0_a02 + f0_a01) = f1_a12 - f0_a02 + f0_a01`. 3. (Non-Trivial Cup Product on Closed 1-Cocycles): For the closed 1-cocycles `\u03b1 = (2, 3, 5)` (`simplexD1 2 3 5 = 0`) and `\u03b2 = (4, -1, 3)` (`simplexD1 4 (-1) 3 = 0`), their Alexander-Whitney cup product on `(v0, v1, v2)` is `cup2Simplex 2 (-1) = -2 \u2260 0` and their cup commutator is `cup2Simplex 2 (-1) - cup2Simplex 4 3 = -14 \u2260 0`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.simplicial_cup_product_and_leibniz_cocycle_identity"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "simplicial_cup_product_and_leibniz_cocycle_identity"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-mayer_vietoris_local_exactness_gluing_obstruction",
+      "statement": "Theorem 41 (`mayer_vietoris_local_exactness_gluing_obstruction`): Formalizes the Mayer-Vietoris Connecting Homomorphism `\u2202* : H^0(U \u2229 V) \u2192 H^1(U \u222a V)` and Local-Exactness Gluing Equivalence for a Two-Subcomplex Cover `K = U \u222a V` meeting at two boundary components `a, b \u2208 U \u2229 V`: 1. (Connecting Homomorphism Identity): Given local vertex potentials `(fUa, fUb)` on `U` and `(fVa, fVb)` on `V` with intersection difference 0-cocycle `\u03b4_a = fUa - fVa` and `\u03b4_b = fUb - fVb`, the difference across components equals the closed-loop circulation around `U \u222a V`: `\u03b4_b - \u03b4_a = (fUb - fUa) - (fVb - fVa)`. 2. (Exact Gluing Equivalence): `\u03b4_a = \u03b4_b \u2194 fUb - fUa = fVb - fVa`, and when `c = fUa - fVa`, the shifted potential `fVa + c = fUa` matches on `a` while preserving `(fVb + c) - (fVa + c) = fVb - fVa`. 3. (Locally Exact Cover with Non-Zero Connecting Obstruction): For `(fUa, fUb) = (0, 2)` and `(fVa, fVb) = (0, -1)`, both `U` and `V` are locally exact, yet `\u03b4_a = 0 \u2260 3 = \u03b4_b` and the connecting loop holonomy is `\u03b4_b - \u03b4_a = 3 \u2260 0`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.mayer_vietoris_local_exactness_gluing_obstruction"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "mayer_vietoris_local_exactness_gluing_obstruction"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-discrete_hodge_harmonic_orthogonality_and_decomposition",
+      "statement": "Theorem 42: Concrete Hodge decomposition of h = (3,0,0) on the forward triangle. Exact component (2,-1,-1), harmonic component (1,1,1), zero inner product and equal squared energies. This declaration does not quantify arbitrary h.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.discrete_hodge_harmonic_orthogonality_and_decomposition"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "discrete_hodge_harmonic_orthogonality_and_decomposition"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner. The vector is h=(3,0,0) only.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-dfa_concatenation_state_mismatch_obstruction",
+      "statement": "Theorem 43 (`dfa_concatenation_state_mismatch_obstruction`): Formalizes the Finite-State Automaton (DFA) Tape Grammar Concatenation Homomorphism and Non-Reset Accepting State Obstruction (`NGD`): 1. (Transition Monoid Homomorphism): For any start state `q` and segments `w\u2081, w\u2082`, `dfaRun q (w\u2081 ++ w\u2082) = dfaRun (dfaRun q w\u2081) w\u2082`. 2. (Reset-State Gluing Sufficiency): If `dfaRun q\u2080 w\u2081 = q\u2080`, then `dfaAccepts q\u2080 (w\u2081 ++ w\u2082) = dfaAccepts q\u2080 w\u2082`. 3. (Non-Reset Boundary State Mismatch `NGD`): For `w\u2081 = [1]` and `w\u2082 = [1]`, both segments are locally accepted from `q\u2080 = 0` (`dfaAccepts 0 [1] = 1`), so the local product aggregator is `L = 1 * 1 = 1`, yet `dfaRun 0 [1] = 1 \u2260 0` shifts the boundary state so that `dfaRun 0 ([1] ++ [1]) = 2 \u2260 1` and `dfaAccepts 0 ([1] ++ [1]) = 0` (`\u0394_E = 0 - 1 = -1`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.dfa_concatenation_state_mismatch_obstruction"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "dfa_concatenation_state_mismatch_obstruction"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-catalyst_residual_accumulation_and_cycle_ceiling",
+      "statement": "Theorem 44 (`catalyst_residual_accumulation_and_cycle_ceiling`): Formalizes Constructor Catalyst Residual Wear Telescoping, Uniform-Wear Cycle Ceiling, and Multi-Cycle Catalyst Exhaustion `NGD`: 1. (Catalyst State Telescoping): For catalyst trajectory `c\u2080, c\u2081, c\u2082, c\u2083 : Int` with single-cycle wear increments `\u03b4\u2081 = c\u2081 - c\u2080, \u03b4\u2082 = c\u2082 - c\u2081, \u03b4\u2083 = c\u2083 - c\u2082`, the cumulative catalyst drift equals `(c\u2083 - c\u2080) = \u03b4\u2081 + \u03b4\u2082 + \u03b4\u2083`. 2. (Uniform-Wear Cycle Ceiling): For per-cycle wear `\u03b4 = 2` and catalyst tolerance `\u03c4_cat = 5`, the cycle ceiling is `\u03c4_cat / \u03b4 = 2`: after `n = 2` cycles, `2 * \u03b4 = 4 \u2264 5 = \u03c4_cat` remains within tolerance, whereas on cycle `n = 3`, each single cycle satisfies `\u03b4 = 2 \u2264 2 = \u03b5_local` locally (`L = 1`), yet cumulative wear `3 * \u03b4 = 6 > 5 = \u03c4_cat` breaches the catalyst threshold (`E_g = 0`, `\u0394_E = E_g - L = -1`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.catalyst_residual_accumulation_and_cycle_ceiling"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "catalyst_residual_accumulation_and_cycle_ceiling"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-hodge_laplacian_energy_sum_of_squares_kernel",
+      "statement": "Theorem 45 (`hodge_laplacian_energy_sum_of_squares_kernel`): Formalizes the Discrete 1-Form Hodge-Laplacian Quadratic Dirichlet Energy Identity `<h, L\u2081 h> = ||D\u2080\u1d40 h||\u2082\u00b2 + ||D\u2081 h||\u2082\u00b2` and Harmonic Kernel Separation: 1. (Zero-Divergence & Zero-Curl Kernel Sufficiency): If `d\u2080 = 0, d\u2081 = 0, d\u2082 = 0, c = 0`, then `dirichletEnergy d\u2080 d\u2081 d\u2082 c = 0`. 2. (Gradient vs Harmonic vs Filled-Cell Energy Separation on `C\u2083`): - For the gradient `g = (1, 2, -3) = D\u2080(0, 1, 3)`, the curl vanishes (`1 + 2 - 3 = 0`) while `||D\u2080\u1d40 g||\u2082\u00b2 = (-4)\u00b2 + (-1)\u00b2 + 5\u00b2 = 42 = <g, L_down g>`. - On the unfilled triangle (`c = 0`), the constant circulation `h = (1, 1, 1)` has vertex divergences `d\u2080 = 1 - 1 = 0, d\u2081 = 1 - 1 = 0, d\u2082 = 1 - 1 = 0`, so `dirichletEnergy d\u2080 d\u2081 d\u2082 0 = 0` (`h \u2208 ker(L\u2081)` is a non-zero harmonic 1-form with `||h||\u2082\u00b2 = 3 > 0`), whereas filling the 2-cell (`c = 1 + 1 + 1 = 3`) raises `dirichletEnergy d\u2080 d\u2081 d\u2082 3 = 9 > 0`, removing `h` from `ker(L\u2081)`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.hodge_laplacian_energy_sum_of_squares_kernel"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "hodge_laplacian_energy_sum_of_squares_kernel"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-discrete_regge_hinge_deficit_and_gauss_bonnet",
+      "statement": "Theorem 47 (`discrete_regge_hinge_deficit_and_gauss_bonnet`): Formalizes Discrete 2D Regge Hinge Deficit Curvature, the Gauss-Bonnet Euler Characteristic Identity (scaled by 6 so `1 turn = 6`, `1/2 turn = 3`, and equilateral angle `1/6 turn = 1`), and Conical Star `NGD`: 1. (Gauss-Bonnet Combinatorial Identity): For any triangulation with `V_int` interior vertices, `V_bnd` boundary vertices, `E` edges, and `F` Euclidean triangles satisfying `2 * E = 3 * F + V_bnd` and `V = V_int + V_bnd`, the scaled total curvature `6 * V_int + 3 * V_bnd - 3 * F` equals `6 * (V - E + F) = 6 * \u03c7(K)`. 2. (6-Triangle Flat Star vs. 4-Triangle Conical Pyramid Star `NGD`): - Around a 6-equilateral-triangle interior vertex (`k = 6`), the scaled interior deficit is `6 - 6 * 1 = 0` (flat). - Around a 4-equilateral-triangle pyramid apex (`V_int = 1, V_bnd = 4, E = 8, F = 4`), every triangle satisfies `1 + 1 + 1 = 3` locally (`L = 1`), yet the interior apex has scaled deficit `\u03b5_apex = 6 - 4 * 1 = 2 \u2260 0` (`E_g = 0`, `\u0394_E = -1`), and combined with the 4 boundary vertices (`\u03ba_b = 3 - 2 = 1` each), `\u03b5_apex + 4 * \u03ba_b = 2 + 4 = 6 = 6 * (5 - 8 + 4) = 6 * \u03c7`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.discrete_regge_hinge_deficit_and_gauss_bonnet"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "discrete_regge_hinge_deficit_and_gauss_bonnet"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-fibered_pullback_compatibility_and_mediator_uniqueness",
+      "statement": "Theorem 48 (`fibered_pullback_compatibility_and_mediator_uniqueness`): Formalizes the Categorical Fibered Pullback Canonical Mediator Uniqueness and Interface Mismatch `NGD`: 1. (Canonical Mediator Existence & Uniqueness): For any cospan `f : A \u2192 C`, `g : B \u2192 C` and cone `pA : W \u2192 A`, `pB : W \u2192 B` with `f (pA w) = g (pB w)`, the mediator `u w = (pA w, pB w)` satisfies `(u w).1 = pA w \u2227 (u w).2 = pB w` and `f (u w).1 = g (u w).2`, and any map `u' : W \u2192 A \u00d7 B` satisfying `(u' w).1 = pA w \u2227 (u' w).2 = pB w` equals `u w`. 2. (Pullback Interface Mismatch `NGD`): Under parity projections `f a = a % 2` and `g b = b % 2`, locally valid branch states `a = 2` (`EA = 1`) and `b = 3` (`EB = 1`) yield local product `L = 1 * 1 = 1`, yet `f 2 = 0 \u2260 1 = g 3` violates pullback compatibility (`Eg = 0`, `\u0394_E = Eg - L = -1`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.fibered_pullback_compatibility_and_mediator_uniqueness"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "fibered_pullback_compatibility_and_mediator_uniqueness"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-optional_stopping_expectation_conservation_vs_skew",
+      "statement": "Theorem 49 (`optional_stopping_expectation_conservation_vs_skew`): Two fair-tree sum identities and a fixed terminal-loss budget example, in units scaled by 4 over `Int`: 1. For root `x0`, step-1 states `xu, xd` satisfying `xu + xd = 2 * x0`, and step-2 states satisfying `xuu + xud = 2 * xu` and `xdu + xdd = 2 * xd`, both the full-horizon sum `xuu + xud + xdu + xdd` and the asymmetric stopped sum `2 * xu + xdu + xdd` equal `4 * x0`. 2. The fixed stopped values `xu_w = 1, xdu_w = 1, xdd_w = -3` conserve the scaled expectation at `x0_w = 0`, while terminal loss `3` exceeds budget `1`. The local product is assigned `1` in this example. These are finite optional-stopping arithmetic identities. The proposition does not count a `3/4` win probability, quantify arbitrary rational branch probabilities, or cover all four stopping rules in the Python interface. Terminal loss from the initial value is not peak-to-trough drawdown.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.optional_stopping_expectation_conservation_vs_skew"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "optional_stopping_expectation_conservation_vs_skew"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-skew_repair_norm_attainment_divergence_and_obstruction",
+      "statement": "Theorem 51 (`skew_repair_norm_attainment_divergence_and_obstruction`): Formalizes LGGR V \u00a74 Remark LGR-R4 (Norm-Dependent Minimum Repair Attainment on the Skew Non-Diagonal Exact Subspace `S = {(-\u03b1, -2\u03b1)}`): 1. (Strict Minimizer Divergence for `2a \u2260 b`): In cleared-denominator units scaled by `30`, for `\u03b1\u2081 = -15 * b`, `\u03b1\u2082 = -6 * (a + 2 * b)`, and `\u03b1_\u221e = -10 * (a + b)`, we have `\u03b1\u2081 - \u03b1\u2082 = 3 * (2 * a - b)`, `\u03b1\u2082 - \u03b1_\u221e = 2 * (2 * a - b)`, and `\u03b1\u2081 - \u03b1_\u221e = 5 * (2 * a - b)`, so whenever `2 * a \u2260 b`, the three norm-minimizing parameters are pairwise distinct. 2. (Concrete Witness `\u03c9 = (1, -1)` & `\u2113^\u221e`-vs-`\u2113^1` Budget Breach `NGD`): For `\u03c9 = (1, -1)` (`2a - b = 3`), the scaled minimizers `\u03b1\u2081_30 = 15` (`1/2`), `\u03b1\u2082_30 = 6` (`1/5`), and `\u03b1_\u221e_30 = 0` (`0`) satisfy: - At `\u03b1_\u221e = 0`, coordinate residuals are `(1, -1)` with `max(|1|, |-1|) = 1 = \u03a6_\u221e` (`L = 1`), - Yet its `\u2113^1` cost is `|1| + |-1| = 2 = 4/2 > 3/2 = \u03a6\u2081` (whereas at `\u03b1\u2081 = 1/2`, the doubled `\u2113^1` cost is `|2 + 1| + |-2 + 2| = 3 = 2 * \u03a6\u2081`), breaching the `\u2113^1` minimum repair budget (`Eg = 0`, `\u0394_E = Eg - L = -1`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.skew_repair_norm_attainment_divergence_and_obstruction"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "skew_repair_norm_attainment_divergence_and_obstruction"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-side_information_channel_capacity_and_fiber_error_floor",
+      "statement": "Theorem 53 (`side_information_channel_capacity_and_fiber_error_floor`): Formalizes the Side-Information Channel Capacity & Fiber Error Floor (`012_rsi/002` Claims IK-04/IK-05 & LGGR I \u00a75): 1. (All-Assignment 4-State Fiber Error Floor under 1-Bit Side Channel `S = 2 < K = 4`): For any 4 pairwise distinct target query values `v\u2080, v\u2081, v\u2082, v\u2083 : Int`, any 2-symbol side-channel assignment `b\u2080, b\u2081, b\u2082, b\u2083 : Bool`, and any deterministic 2-symbol decoder outputs `d\u2080, d\u2081 : Int`, the number of misclassified fiber states satisfies `err\u2080 + err\u2081 + err\u2082 + err\u2083 \u2265 2 = K - S`. 2. (Concrete Capacity-Deficit Witness `NGD`): For `K = 4` distinct query values and channel capacity `S = 2`, every state emits a valid side-channel symbol (`L = 1`), yet the capacity error floor `K - S = 2 > 0` blocks zero-error decoding (`Eg = 0`, `\u0394_E = Eg - L = -1`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.side_information_channel_capacity_and_fiber_error_floor"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "side_information_channel_capacity_and_fiber_error_floor"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-product_of_experts_disjoint_support_collapse_vs_mixture",
+      "statement": "Theorem 54 (`product_of_experts_disjoint_support_collapse_vs_mixture`): Formalizes the Product-of-Experts Disjoint-Support Collapse vs. Mixture-of-Experts Positivity (LGGR I \u00a77.2 & LGGR II \u00a72.2): 1. (All-Assignment Positivity of Mixture vs. Vanishing Product on Disjoint Supports): For any non-negative expert scores `p1_1, p1_2, p2_1, p2_2 : Int` with `p1_1 \u2265 0`, `p1_2 \u2265 0`, `p2_1 \u2265 0`, `p2_2 \u2265 0`, if Expert 1 has positive mass (`p1_1 + p1_2 > 0`) and Expert 2 has positive mass (`p2_1 + p2_2 > 0`), the unnormalized symmetric mixture sum `(p1_1 + p1_2) + (p2_1 + p2_2)` is strictly positive (`\u2265 2`). 2. (Concrete Disjoint-Support Collapse Witness `NGD`): For `p\u2081 = (1, 0)` and `p\u2082 = (0, 1)`, both experts have positive total mass (`L = 1`) and positive mixture partition sum `D_MoE_scaled = 2 > 0`, whereas their pointwise Product-of-Experts partition sum vanishes (`D_PoE = 1 * 0 + 0 * 1 = 0`, `Eg = 0`, `\u0394_E = Eg - L = -1`).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.product_of_experts_disjoint_support_collapse_vs_mixture"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "product_of_experts_disjoint_support_collapse_vs_mixture"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry",
+      "statement": "Theorem 55: fixed evaluator-defect arithmetic and one scaled skew example. The first conjunct sets L = 1, Eg = 0 and repaired L = Eg = 1, then checks defects -1 and 0 and their difference 1. The second checks three fixed residual vectors (20, -20), (24, -12), and (30, 0) against integer budgets 30. These are finite arithmetic identities. No repair process, convergence, termination, comparison with retry, or result for all five runtime monitors is defined or proved here. The historical declaration name is retained for source compatibility.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence",
+      "statement": "Theorem 56 (coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence): Formalizes Coupled Multi-Monitor Joint Closed-Loop Repair & Cross-Monitor Whack-a-Mole Obstruction vs. Pareto Convergence: 1. (Cross-Monitor Whack-a-Mole Obstruction): For two coupled monitors A, B with joint local aggregator L_joint = L_A * L_B and joint global evaluator Eg_joint = Eg_A * Eg_B, if a partial repair resolves Monitor A (L_A = 1, Eg_A = 1) while leaving or inducing an NGD obstruction in Monitor B (L_B = 1, Eg_B = 0), then L_joint = 1, Eg_joint = 0, and \u0394_{E,joint} = Eg_joint - L_joint = -1. 2. (Coupled Side-Channel Capacity & Skew \u2113\u00b9 Budget Tradeoff Witness): For K = 4 distinct fiber queries and coupled skew cochain \u03c9(S) = (2 + max(0, S - 4), 0) with B_1 = 2: - Over-provisioning S = 5 resolves the capacity deficit (max(0, 4 - 5) = 0, Eg_A = 1), yet raises the minimum \u2113\u00b9 repair cost on \u03c9(5) = (3, 0) to \u03a6_1(5) = 3 > 2 = B_1 (Eg_B = 0, Eg_A * Eg_B = 0); - Selecting the exact Pareto-minimal capacity S = 4 (max(0, 4 - 4) = 0, Eg_A = 1) together with \u03b1 = 0 on \u03c9(4) = (2, 0) attains \u2016r(0)\u2016\u2081 = 2 \u2264 2 = B_1 (Eg_B = 1, Eg_A * Eg_B = 1, \u0394_{E,joint} = 0).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation",
+      "statement": "Theorem 57 (infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation): Formalizes Infeasible Coupled Multi-Monitor Empty-Intersection Regimes, Whack-a-Mole Oscillation (1, 0) \u2194 (0, 1), and Halt-and-Escalate Trigger: 1. (Empty Intersection of Global Feasible Sets Over \u2124): When Monitor A requires channel capacity S \u2265 4 (K = 4 queries, zero-error decoding) while Monitor B requires S \u2264 2 (skew cochain \u03c9(S) = (S, 0) under tight \u2113\u00b9 budget B_1 = 2), no integer S \u2208 \u2124 satisfies both constraints simultaneously: \u2200 s : Int, \u00ac (s \u2265 4 \u2227 s \u2264 2). 2. (Whack-a-Mole Oscillation & Halt-and-Escalate Certification): - Round 1 prioritizing Monitor A (S_1 = 4) yields (Eg_A, Eg_B) = (1, 0) and \u0394_{E,joint} = -1; - Round 2 prioritizing Monitor B (S_2 = 2) yields (Eg_A, Eg_B) = (0, 1) and \u0394_{E,joint} = -1; - The consecutive repair rounds flip Whack-a-Mole polarity with \u2113\u00b9 step distance |Eg_A(S_2) - Eg_A(S_1)| + |Eg_B(S_2) - Eg_B(S_1)| = 2 while Eg_joint = 0 at both rounds, triggering the halt-and-escalate guard (halt_and_escalate = 1).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-linearized_pipeline_jacobian_soundness_vs_stealth_blindspot",
+      "statement": "67. Linearized state-estimation Jacobian soundness (im(D) \u2229 ker(Q) = {0}) vs. stealth blind-spot defect: 1. Universal 3-stage linearized state-estimation law: for state perturbation s = (s1, s2, s3) \u2208 \u2124\u00b3 and linearized interface defect Jacobian D(s) = (s1 - s2, s2 - s3, s1 - s3), every realizable defect \u03c9 = (\u03c91, \u03c92, \u03c93) \u2208 im(D) satisfies the exact coboundary compatibility law \u03c93 = \u03c91 + \u03c92: - Under a collapsing 1-row observer Jacobian Q_blind(\u03c9) = \u03c91 + \u03c92 (which monitors only net endpoint drift while ignoring the internal stage handoff s2), any internal perturbation with s1 = s3 \u2260 s2 produces \u03c9 = (s1 - s2, s2 - s1, 0) \u2260 0 (total L1 defect |s1 - s2| + |s2 - s1| > 0) yet Q_blind(D(s)) = (s1 - s2) + (s2 - s1) = 0, so \u03c9 \u2208 im(D) \u2229 ker(Q_blind) \u2260 {0}; - Under a 2-row coupled observer Jacobian Q_coupled(\u03c9) = (\u03c91, \u03c92) (whose ambient kernel ker(Q_coupled) is the 1D span of (0, 0, 1)), any realizable defect \u03c9 = D(s) \u2208 ker(Q_coupled) has \u03c91 = 0 and \u03c92 = 0, which by \u03c93 = \u03c91 + \u03c92 forces \u03c93 = 0 and hence \u03c9 = (0, 0, 0), establishing that im(D) \u2229 ker(Q_coupled) = {0} despite dim(ker(Q_coupled)) = 1 > 0; 2. Concrete witness separation on s_stealth = (1, 0, 1) with D(s_stealth) = (1, -1, 0) and L1 inconsistency I(s_stealth) = |1| + |-1| + |0| = 2 > 0: - Regime 1 (Blind observer Q_blind(\u03c9) = \u03c91 + \u03c92): Q_blind(D(s_stealth)) = 0 (local green L_blind = 1) while I(s_stealth) = 2 > 0 (global red Eg_blind = 0, \u0394_{E,blind} = -1); - Regime 2 (Coupled observer Q_coupled(\u03c9) = (\u03c91, \u03c92)): Q_coupled(D(s_stealth)) = (1, -1) with measured L1 score |1| + |-1| = 2 > 0, and im(D) \u2229 ker(Q_coupled) = {0} (rank(D) = 2 = rank(Q_coupled D), L_coupled = 1, Eg_coupled = 1, \u0394_{E,coupled} = 0).",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.linearized_pipeline_jacobian_soundness_vs_stealth_blindspot"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "linearized_pipeline_jacobian_soundness_vs_stealth_blindspot"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner. Rank numbers in the concrete conjunct are literals.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-disjoint_colliding_pairs_additive_error_lower_bound",
+      "statement": "Theorem 26 (`disjoint_colliding_pairs_additive_error_lower_bound`): Formalizes the LGGR I / V / VI Disjoint Colliding-Pairs Additive Error Ceiling and Post-Processing Invariance: 1. Across any two colliding pairs `(x1, y1)` and `(x2, y2)`, any deterministic report-only predictor `E : A \u2192 B` incurs at least `2` classification errors: `(err(x1) + err(y1)) + (err(x2) + err(y2)) \u2265 2`. 2. For any deterministic post-processing map `f : A \u2192 A'` and downstream predictor `E' : A' \u2192 B`, the post-processed predictor `E' \u2218 f \u2218 p` obeys the same additive error lower bound `\u2265 2`.",
+      "lggr_status": "PROVED_LEAN",
+      "lggr_correspondence": "DOCSTRING_ONLY",
+      "source_lean_names": [
+        "LggrVIII.disjoint_colliding_pairs_additive_error_lower_bound"
+      ],
+      "closure": "fixture_closed_at_type",
+      "omega_theorems": [
+        "disjoint_colliding_pairs_additive_error_lower_bound"
+      ],
+      "note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner. The disjointness hypothesis is unused, matching the source argument.",
+      "counts_as_closed": true,
+      "recovered_on_canonical_main": false,
+      "merged": false
+    }
+  ]
+}

@@ -1,0 +1,1459 @@
+{
+  "schema": "lggr.omega_gemini_handoff/1",
+  "observed_at": "2026-11-15T10:56:05.508Z",
+  "purpose": "Execution handoff and dated inventory; not an all-claims completion certificate or deletion authorization.",
+  "source": {
+    "repository": "dbccpage/local_green_global_red_lggr",
+    "main": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+    "files": [
+      {
+        "path": "dag/derivations/derivation_dag.json",
+        "git_blob": "5f2893138b6a8fc24e7b0e73f24eb11b3434b112",
+        "sha256": "6156481baf5e1b29bf408901101999165539875b36b7146e3ac22dcb53d0cc98",
+        "bytes": 2130160
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "git_blob": "7da95d37cc2d1d2ed317f17fe779445ddab0aed9",
+        "sha256": "901961682f8c791cb02f338cecf8a41fbb0b5b366138df9af8e65e4fcdb14eb4",
+        "bytes": 375143
+      },
+      {
+        "path": "atlas/migration_contract.md",
+        "git_blob": "fb834c108c6c2445c8892ed4d7f1e44d5b7a1bc7",
+        "sha256": "84e1eb2ec7e9670fd79b57486fe165bd013334f5a09a29556fd72d5dc224bbdb",
+        "bytes": 3374
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/paper_inventory.json",
+        "git_blob": "6039e5741ae0e6508f8b722ba369420a894a44f4",
+        "sha256": "e5d33f6bf81a120dd1f66d8d0cb8b1cdac6834c84136029d4bc7d196830e7871",
+        "bytes": 64200
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/archive_manifest.json",
+        "git_blob": "944dbf84e1f8202cf6f7f71f4d908e512640f73c",
+        "sha256": "d08ea748ae4de9148e3628abeba5648586894ac72644202c19e62baba69ea253",
+        "bytes": 223078
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/volume_i/claim_correspondence.json",
+        "git_blob": "ca46e38b2ba4b1be4e42f7ecbc551ccdb8b8633c",
+        "sha256": "486c4f8be4f62fd74bd8e665c3493b26001e368381c5d1c355552f4dbfeac967",
+        "bytes": 356578
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/volume_i/milestone_after_p3.json",
+        "git_blob": "2f715651c6e62f04b1b87049adf0f40f010f9616",
+        "sha256": "d0c3b39e12d6713958b78be71816a95619b18d893eee9cf1ce44ee41eb760688",
+        "bytes": 101687
+      },
+      {
+        "path": "dag/derivations/11_archive_papers/volume_i/migration_gate.json",
+        "git_blob": "adebbd2122b70463fd5e483043c1031d38879711",
+        "sha256": "a3eb1d591cf2fa81132b97cb960eb1575428806e984de1ab526ed48185057643",
+        "bytes": 5987
+      }
+    ]
+  },
+  "destination": {
+    "repository": "dbccpage/omega_codex",
+    "main": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+    "tree": "a66b938973bd051002276f6bc2abf97f026fc112",
+    "lean_toolchain": "leanprover/lean4:v4.33.0",
+    "initial_snapshot_main": "c6322cb5f224c5a6b8e55c04a69c56bd1d2d3d9b",
+    "initial_snapshot_tree": "612555a35316ca8749234aa41b82b867ffb24458"
+  },
+  "constraints": {
+    "lggr_deletion_allowed": false,
+    "repository_retirement_allowed": false,
+    "published_editions_immutable": true,
+    "new_runtime_languages": [
+      "Lean",
+      "Rust"
+    ],
+    "historical_publication_sources": "Preserve all original languages and formats verbatim under archive conventions.",
+    "merge_authorization": "Specific authorizations for PRs 203 and 213 have been executed; no further merges authorized by this handoff.",
+    "pr_202_instruction": "LEAVE_OPEN"
+  },
+  "source_inventory": {
+    "records": 662,
+    "core_records": 171,
+    "archive_records": 491,
+    "papers": 19,
+    "status_counts": {
+      "PROVED_LEAN": 148,
+      "TESTED_RUST": 11,
+      "EMPIRICAL": 7,
+      "OPEN": 5,
+      "ARCHIVED_UNREPLAYED": 491
+    },
+    "lean_correspondence_counts": {
+      "AUTHOR_MATCHED": 26,
+      "DOCSTRING_ONLY": 122,
+      "REVIEWED": 0
+    },
+    "semantic_exhaustiveness": "NOT_CERTIFIED: record inventory is not a proof of completeness of every manuscript assertion or compound conjunct.",
+    "independent_obligation_count": null,
+    "independent_obligation_count_reason": "Full semantic equivalence grouping is unfinished."
+  },
+  "accounting_checkpoint": {
+    "scope": "Historical scoped archive recovery accounting plus later merged recovery packages; not a fresh replay of every completed record.",
+    "historical_scoped_complete": 27,
+    "additional_archive_claims": {
+      "pr_195": [
+        "B1",
+        "D1"
+      ],
+      "pr_199": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5",
+        "I6",
+        "I7a",
+        "I7b"
+      ],
+      "pr_201": [
+        "H1",
+        "H2a",
+        "H2b",
+        "H2c"
+      ]
+    },
+    "archive_scoped_complete": 41,
+    "archive_historical_partial_or_assessment": 6,
+    "archive_without_completed_checkpoint": 444,
+    "volume_i_records": 62,
+    "volume_i_without_completed_checkpoint": 15,
+    "core_pr_203_claims": [
+      "LGGR-C01",
+      "LGGR-C03",
+      "LGGR-C04",
+      "LGGR-C11"
+    ],
+    "counting_warning": "Core and archive occurrences overlap. Do not add these counts as independent obligations. Initial mapping is not absence of existing mathematics.",
+    "core_pr_213_claims": [
+      "LGGR-C14"
+    ]
+  },
+  "merged_prs": [
+    {
+      "number": 195,
+      "state": "closed",
+      "merged": true,
+      "merge_commit": "5f7bc8be35a4256fc38e168314a4a971f88bdc38",
+      "head": "f5de94290f70cdb6339d3a6b88188ef91f5f8ace",
+      "url": "https://github.com/dbccpage/omega_codex/pull/195"
+    },
+    {
+      "number": 199,
+      "state": "closed",
+      "merged": true,
+      "merge_commit": "aa3810b850c3c7cfdf07be9680045291434a4c61",
+      "head": "8dc12bfe23d9747a0f5e4dd385a68876e2e54d23",
+      "url": "https://github.com/dbccpage/omega_codex/pull/199"
+    },
+    {
+      "number": 201,
+      "state": "closed",
+      "merged": true,
+      "merge_commit": "9a6199e628c06f77fca7aa9ed64929b2484f94d7",
+      "head": "fa49df350f8b93a8a4e41482f42f22b702fe193f",
+      "url": "https://github.com/dbccpage/omega_codex/pull/201"
+    },
+    {
+      "number": 203,
+      "state": "closed",
+      "merged": true,
+      "merge_commit": "c6322cb5f224c5a6b8e55c04a69c56bd1d2d3d9b",
+      "head": "5cf14ba8467b4351d904c384a2eadcf32356d151",
+      "url": "https://github.com/dbccpage/omega_codex/pull/203",
+      "verification": {
+        "changed_remote_files": 38,
+        "exact_remote_file_blobs_matched": true,
+        "merge_tree": "612555a35316ca8749234aa41b82b867ffb24458",
+        "reviewed_head_tree": "612555a35316ca8749234aa41b82b867ffb24458",
+        "reviewed_head_is_ancestor": true,
+        "existing_evidence_log_hashes_checked": 8,
+        "native_replay_tests": 2,
+        "native_replay_skips": 0,
+        "integrated_regressions": [
+          23,
+          13,
+          6
+        ],
+        "fresh_full_suite_replay": false
+      }
+    },
+    {
+      "number": 213,
+      "state": "closed",
+      "merged": true,
+      "merge_commit": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+      "head": "71de201661c42538768b2b5aa8f83a1089bf4718",
+      "url": "https://github.com/dbccpage/omega_codex/pull/213",
+      "claims": [
+        "LGGR-C14"
+      ],
+      "partial_obligations": [
+        "LGGR-O02: C22 minimax remains open"
+      ],
+      "verification": {
+        "changed_remote_files": 47,
+        "exact_remote_file_blobs_matched": true,
+        "merge_tree": "a66b938973bd051002276f6bc2abf97f026fc112",
+        "reviewed_head_tree": "a66b938973bd051002276f6bc2abf97f026fc112",
+        "reviewed_head_is_ancestor": true,
+        "execution_log_hashes_checked": 11,
+        "proof_runtime_input_hashes_checked": 23,
+        "native_tests": 2,
+        "skipped": 0,
+        "integrated_regressions": 42,
+        "runtime_regressions": 5
+      },
+      "limits": [
+        "Typed Rust API only; Python/CLI interfaces and complete publication custody remain separate.",
+        "No LGGR deletion authorization."
+      ]
+    }
+  ],
+  "open_prs": [
+    {
+      "number": 212,
+      "title": "F2 Milestone B: quantitative score controls and Horner polynomial bounds",
+      "head": "77933fd77fa131d2fe10c81c4930fab42101ee8c",
+      "branch": "gemini/f2-score-bounds",
+      "base": "gemini/f2-dyadic-schedules",
+      "url": "https://github.com/dbccpage/omega_codex/pull/212"
+    },
+    {
+      "number": 209,
+      "title": "Wave 7: closed-world transitive closure probe census and W27-W32 mutations",
+      "head": "66b5f90fcdccdc71775aa3bbbbe8f71f18d49b66",
+      "branch": "omega_codex_wave7",
+      "base": "main",
+      "url": "https://github.com/dbccpage/omega_codex/pull/209"
+    },
+    {
+      "number": 207,
+      "title": "Audit M1 starting point from U0 to clock synchronization and relativity precursors",
+      "head": "23e6771b14181d16179c2cd1423eca5e372e1820",
+      "branch": "codex/m1-starting-point",
+      "base": "main",
+      "url": "https://github.com/dbccpage/omega_codex/pull/207"
+    },
+    {
+      "number": 206,
+      "title": "Recover LGGR C02 through DER-11's constructive finite decoder",
+      "head": "dc4794e54c79ea487c045606eb6ae250b168a93a",
+      "branch": "codex/lggr-finite-decoder-recovery",
+      "base": "main",
+      "url": "https://github.com/dbccpage/omega_codex/pull/206"
+    },
+    {
+      "number": 205,
+      "title": "F2: cofinal dyadic schedules and quantitative rational convergence",
+      "head": "01dc430ad958aea9ea7274370d6d63140c24963c",
+      "branch": "gemini/f2-dyadic-schedules",
+      "base": "main",
+      "url": "https://github.com/dbccpage/omega_codex/pull/205"
+    },
+    {
+      "number": 204,
+      "title": "Align WDP finite-distinction and retention evidence",
+      "head": "24d7bde9d94dfddb01dc2cbb78ff9fd377775696",
+      "branch": "codex/wdp-finite-distinction-trace",
+      "base": "main",
+      "url": "https://github.com/dbccpage/omega_codex/pull/204"
+    },
+    {
+      "number": 202,
+      "title": "Recover LGGR P5 through existing finite-sum composition",
+      "head": "aa0b2570ab40bfe014dab9b0c2b4094217d6e5b0",
+      "branch": "codex/lggr-proposal-recovery",
+      "base": "main",
+      "url": "https://github.com/dbccpage/omega_codex/pull/202"
+    }
+  ],
+  "canonical_leads": [
+    {
+      "id": "DER-05",
+      "title": "Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination",
+      "lean_path": "lean4/ZeroEquivalence.lean",
+      "lean_module": "ZeroEquivalence",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd"
+    },
+    {
+      "id": "DER-11",
+      "title": "Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)",
+      "lean_path": "lean4/RetentionAndRefusal.lean",
+      "lean_module": "RetentionAndRefusal",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623"
+    },
+    {
+      "id": "DER-115",
+      "title": "General Box-Cocycle Certificate Derives Weak Duality Field",
+      "lean_path": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean",
+      "lean_module": "ProjectionObstruction.DualWitness.GeneralCertificate",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "56114cce6f68d0731258b59af54ce7efe433098e"
+    },
+    {
+      "id": "DER-116",
+      "title": "Parity Certificates for Contextuality on Context Lists, with Mermin-Peres, GHZ and Specker Tables",
+      "lean_path": "lean4/WitnessedDifference/ContextParityCertificates.lean",
+      "lean_module": "WitnessedDifference.ContextParityCertificates",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "4aaa24d123751aebe1e91a6f1017b9c1022a88eb"
+    },
+    {
+      "id": "DER-153",
+      "title": "Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor",
+      "lean_path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "lean_module": "WitnessedDifference.FiberMinimaxAcceptor",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "cf0aefa621ee69870662f6961bce7c0f7ef73804"
+    },
+    {
+      "id": "DER-162",
+      "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
+      "lean_path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "lean_module": "WitnessedDifference.EvaluatorGluingDefect",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238"
+    },
+    {
+      "id": "DER-164",
+      "title": "Contextual Fraction Against Minimal Negative Mass on the Mermin p* and Q_{5/8} Tables, Decided on an Int Scale",
+      "lean_path": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
+      "lean_module": "WitnessedDifference.CfNegativeMassFixtures",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "d4b21e2eb39bea711c593939001f128616518df1"
+    },
+    {
+      "id": "DER-201",
+      "title": "Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates",
+      "lean_path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+      "lean_module": "WitnessedDifference.ContextualFractionCertificates",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "79a579ce07f69ea929807e7301a7bb9193ba2be0"
+    },
+    {
+      "id": "DER-208",
+      "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking",
+      "lean_path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+      "lean_module": "WitnessedDifference.PrefixEndpointAdmissibility",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "09991f1ef4a840299c61b47ef35f8bc1e353d662"
+    },
+    {
+      "id": "DER-219",
+      "title": "Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder",
+      "lean_path": "lean4/WitnessedDifference/DecoderMinimax.lean",
+      "lean_module": "WitnessedDifference.DecoderMinimax",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "69aff800a997fa0f3dd9a613b464349ec23536c1"
+    },
+    {
+      "id": "DER-344",
+      "title": "Finite Path Sums: Composition over a Supplied List of Middle Configurations and a Noncancelling Two-Configuration Sign Fixture",
+      "lean_path": "lean4/WitnessedDifference/PathSum.lean",
+      "lean_module": "WitnessedDifference.PathSum",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "75ffd71cccc2617ed97a8eccd7a99afb5e666e7e"
+    },
+    {
+      "id": "DER-9101",
+      "title": "LGGR I C1: evaluated kernel composition on independent complete finite corpora",
+      "lean_path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+      "lean_module": "WitnessedDifference.LggrIKernelComposition",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "8f62a596a877e7e85b9ee10b07fe309913f303e2"
+    },
+    {
+      "id": "DER-9125",
+      "title": "Local epsilon-delta calculus over an ordered field",
+      "lean_path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "lean_module": "WitnessedDifference.LocalCalculus",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "1ccad696fa6cdfc3d94f881f206b5fc46a348f88"
+    },
+    {
+      "id": "DER-9126",
+      "title": "LGGR F2: derivative and necessary interior condition",
+      "lean_path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "lean_module": "WitnessedDifference.ActivationScore",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "b681e0c055c07bf4bd3494c32d4f6e760268e5b7"
+    },
+    {
+      "id": "DER-9127",
+      "title": "LGGR F2: interval curves and extension-independent interior derivatives",
+      "lean_path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "lean_module": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "aa7b65c1713cf57e3f8285ce1834b602b7e875fa"
+    },
+    {
+      "id": "DER-9133",
+      "title": "LGGR F2: local minima and Horner derivatives",
+      "lean_path": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+      "lean_module": "dag.derivations.09_information.f2_minimum_polynomial.MinimumPolynomial",
+      "status": "CANDIDATE_UNLESS_COVERED_BY_A_LISTED_RECOVERY",
+      "git_blob": "a9d133d2983c7ca4a927d846b8df0c8f884b68c6"
+    }
+  ],
+  "first_family": {
+    "claims": [
+      {
+        "id": "LGGR-C06",
+        "layer": "2_histories",
+        "title": "Signed increments telescope",
+        "statement": "For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.",
+        "status": "PROVED_LEAN",
+        "scope": "general (Lean: streaming_chain_telescoping over lists)",
+        "sources": [
+          "lggr/witnesses.py"
+        ],
+        "lean_theorems": [
+          "LggrVII.two_step_telescope",
+          "LggrVII.three_step_telescope",
+          "LggrVIII.streaming_chain_telescoping"
+        ],
+        "rust_tests": [
+          "c06_telescoping_all_short_histories"
+        ],
+        "claim_correspondence": "AUTHOR_MATCHED",
+        "depends_on": [],
+        "archive_refs": [],
+        "notes": ""
+      },
+      {
+        "id": "LGGR-C07",
+        "layer": "2_histories",
+        "title": "Local step bounds do not imply the endpoint bound",
+        "statement": "With B = 1, the history (0, 1, 2) has every |dx_i| <= 1 but |x_2 - x_0| = 2 > 1.",
+        "status": "PROVED_LEAN",
+        "scope": "instance (0,1,2), B = 1",
+        "sources": [
+          "examples/bad_history.json"
+        ],
+        "lean_theorems": [
+          "LggrVII.local_steps_do_not_imply_endpoint_bound"
+        ],
+        "rust_tests": [
+          "c07_local_steps_do_not_imply_endpoint_bound"
+        ],
+        "claim_correspondence": "AUTHOR_MATCHED",
+        "depends_on": [
+          "LGGR-C06"
+        ],
+        "archive_refs": [],
+        "notes": ""
+      },
+      {
+        "id": "LGGR-C08",
+        "layer": "2_histories",
+        "title": "Every-prefix boundedness is strictly stronger than endpoint boundedness",
+        "statement": "Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 is endpoint-bounded but not prefix-bounded.",
+        "status": "PROVED_LEAN",
+        "scope": "implication general; separation on the instance (0,1,2,1)",
+        "sources": [
+          "lggr/witnesses.py",
+          "cookbooks/02_streaming_budget_audit.py"
+        ],
+        "lean_theorems": [
+          "LggrVII.every_prefix_strictly_stronger_than_endpoint",
+          "LggrVIII.prefix_implies_endpoint",
+          "LggrVIII.online_prefix_strictly_stronger_than_endpoint"
+        ],
+        "rust_tests": [
+          "c08_every_prefix_strictly_stronger_than_endpoint"
+        ],
+        "claim_correspondence": "AUTHOR_MATCHED",
+        "depends_on": [
+          "LGGR-C06"
+        ],
+        "archive_refs": [],
+        "notes": ""
+      },
+      {
+        "id": "LGGR-C09",
+        "layer": "2_histories",
+        "title": "Unsigned step reports collide; signed reports separate",
+        "statement": "(0, 1, 0) and (0, 1, 2) have the same unsigned step report (1, 1) but different endpoint verdicts; the signed report separates them.",
+        "status": "PROVED_LEAN",
+        "scope": "instance",
+        "sources": [
+          "examples/report_collision.json",
+          "examples/refined_reports.json"
+        ],
+        "lean_theorems": [
+          "LggrVII.unsigned_report_collision_good_vs_bad",
+          "LggrVIII.streaming_unsigned_report_collision"
+        ],
+        "rust_tests": [
+          "c09_unsigned_reports_collide_signed_reports_separate",
+          "c09_report_examples_collision_and_refinement"
+        ],
+        "claim_correspondence": "AUTHOR_MATCHED",
+        "depends_on": [
+          "LGGR-C01",
+          "LGGR-C07"
+        ],
+        "archive_refs": [],
+        "notes": ""
+      },
+      {
+        "id": "LGGR-C10",
+        "layer": "2_histories",
+        "title": "Prefix violations latch (online early stopping is sound)",
+        "statement": "Once a prefix exceeds the bound, no extension restores prefix admissibility, so stopping at the first excursion loses nothing.",
+        "status": "PROVED_LEAN",
+        "scope": "general",
+        "sources": [
+          "lggr/streaming.py",
+          "cookbooks/02_streaming_budget_audit.py"
+        ],
+        "lean_theorems": [
+          "LggrVIII.prefix_violation_monotonicity"
+        ],
+        "rust_tests": [
+          "c10_prefix_violation_latches",
+          "cookbook02_prefix_excursion_alert"
+        ],
+        "claim_correspondence": "AUTHOR_MATCHED",
+        "depends_on": [
+          "LGGR-C08"
+        ],
+        "archive_refs": [],
+        "notes": ""
+      }
+    ],
+    "candidate_node": "DER-208",
+    "canonical_rust": "code/rust/src/spine/succession/prefix_endpoint.rs",
+    "canonical_existing_test": "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
+    "source_custody_reuse": "dag/derivations/09_information/lggr_collision_recovery/source_custody.json",
+    "state": "PRELIMINARY_COMPARISON_ONLY_NO_RECOVERY_IMPLEMENTATION_COMMITTED",
+    "known_boundaries": [
+      "Lean Int versus Rust i64 overflow and intermediate arithmetic",
+      "Empty history and singleton conventions",
+      "Negative budgets and baseline membership",
+      "First alert index and latching versus static prefix predicate",
+      "Exact source fixtures and full witness/policy interfaces are distinct from pure history predicates"
+    ]
+  },
+  "semantic_scope_findings": [
+    {
+      "source": "LggrVIII.mayer_vietoris_local_exactness_gluing_obstruction",
+      "established_scope": "Four-integer identities and one fixed arithmetic example; not a general exact sequence."
+    },
+    {
+      "source": "LggrVIII.discrete_hodge_harmonic_orthogonality_and_decomposition",
+      "established_scope": "A single triangle vector; not an arbitrary-vector decomposition theorem."
+    },
+    {
+      "source": "LggrVIII.discrete_regge_hinge_deficit_and_gauss_bonnet",
+      "established_scope": "Counting identity from a supplied edge-count equation and a fixed cone."
+    },
+    {
+      "source": "LggrVIII.optional_stopping_expectation_conservation_vs_skew",
+      "established_scope": "Two finite fair-tree sum identities."
+    },
+    {
+      "source": "LggrVIII.derived_limit_projective_tower_lifting_obstruction",
+      "established_scope": "Three residues and nonexistence of an integer solution of 3*x+1=0; not general completion theory."
+    }
+  ],
+  "publication_custody": {
+    "historical_volume_i_gate": "dag/derivations/11_archive_papers/volume_i/migration_gate.json",
+    "historical_gate_eligible": false,
+    "historical_source_files": 87,
+    "historical_matching_files": 80,
+    "historical_differing_files": 7,
+    "fresh_comparison_required": true,
+    "original_manifest_must_not_be_shrunk": true
+  },
+  "retirement_requirements": [
+    "Complete per-edition publication byte custody and source/destination mapping",
+    "Every assertion in each removal unit classified with actual theorem correspondence and unresolved gaps kept explicit",
+    "Destination native Lean execution with types and actual axiom audit",
+    "Required source-compatible runtime behavior and meaningful Rust checks",
+    "Canonical Atlas, ledger, DAG, derivation and execution-evidence links",
+    "Reverse dependencies and all live interfaces/workflows accounted for",
+    "Verified merged remote destination independent of source checkout and this chat",
+    "Separate reviewed exact retirement plan; deletion remains disabled in this pass"
+  ],
+  "remote_refreshed_at": "2026-11-15T15:14:06.022Z",
+  "remote_refresh": {
+    "source_main": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+    "destination_main": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+    "pr_203": "MERGED",
+    "pr_202": "OPEN_KEEP_OPEN",
+    "source_inventory_pins_verified": 8,
+    "canonical_lean_blob_pins_verified": 16,
+    "open_pr_list_is_complete_at_refresh": true,
+    "pr_213": "MERGED_REMOTE_VERIFIED"
+  },
+  "inflight_local_work": [
+    {
+      "family": "C21/C22/C37 and remaining O02 minimax",
+      "state": "MERGED_EXTERNALLY",
+      "pr": 216,
+      "branch": "codex/lggr-minimax-recovery",
+      "head": "e3379500eff22ff6acd0f83106de61090166c0a9",
+      "canonical_node": "DER-219",
+      "new_nodes": 0,
+      "new_edges": 2,
+      "native_tests": 2,
+      "regressions": 42,
+      "existing_runtime_tests": 8,
+      "tables": 2113,
+      "remaining": "Minimax proof/runtime recovery is merged; publication, full interface and whole-repository retirement remain separate.",
+      "deletion_allowed": false,
+      "merge_commit": "7ca08baa26f19ad9d406d57ca1129f0f9723224a",
+      "reviewed_proof_runtime_unchanged": true
+    },
+    {
+      "family": "C06-C10 finite histories",
+      "state": "MERGED_EXTERNALLY",
+      "owner": "Codex active LGGR goal",
+      "branch": "codex/lggr-prefix-recovery",
+      "base": "8de3b2e5e6918138c32a29c2bdac34e83c8a0f19",
+      "canonical_node": "DER-208",
+      "path": "dag/derivations/08_succession/lggr_history_recovery",
+      "scope": "Exact source definition bridges and reuse, native Lean/Rust checks, checked arithmetic and first-alert/latching conventions.",
+      "known_boundary": "The source streaming monitor does not check the baseline at construction; negative-budget equivalence to whole-history prefix boundedness is false.",
+      "pr": 218,
+      "head": "29e6f5d66d52d222124e4b7e17224fb4c5003df9",
+      "native_tests": 2,
+      "regressions": 51,
+      "remote_blobs": 80,
+      "deletion_allowed": false,
+      "merge_commit": "8170a1752125d8b46ee2af31de23b9288b37e3bc"
+    },
+    {
+      "family": "C19/C20 transport",
+      "state": "PR_OPEN",
+      "owner": "Codex active LGGR goal",
+      "branch": "codex/lggr-cochain-recovery",
+      "pr": 220,
+      "head": "15d73adde3d632c0b9665e2a80ef6f482cf25a95",
+      "canonical_nodes": [
+        "DER-38",
+        "DER-208"
+      ],
+      "new_nodes": 0,
+      "new_edges": 0,
+      "native_tests": 2,
+      "regressions": 51,
+      "remote_blobs": 44,
+      "deletion_allowed": false,
+      "remaining": "Explicit merge instruction and current-main verification. Finite rank replay is not a general Lean rank theorem; full CLI/API transfer remains separate."
+    }
+  ],
+  "concurrent_scope_notes": [
+    "PRs 208, 210 and 211 are merged into refreshed main. Their work is separate from LGGR publication retirement.",
+    "PR 212 owns F2 quantitative score controls and Horner bounds and is based on PR 205.",
+    "PR 216 contains the reviewed C21/C22/C37 rational minimax recovery through DER-219. Its remote head is verified, but it is not merged. Reuse this package rather than duplicating it."
+  ],
+  "last_pr_213_reverification": {
+    "observed_at": "2026-11-15T12:04:38.669Z",
+    "remote_main": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+    "reviewed_head": "71de201661c42538768b2b5aa8f83a1089bf4718",
+    "remote_tree": "a66b938973bd051002276f6bc2abf97f026fc112",
+    "tree_equal": true,
+    "reviewed_head_is_ancestor": true,
+    "changed_blobs_verified": 47,
+    "execution_hashes_verified": 11,
+    "proof_runtime_input_hashes_verified": 23,
+    "pr_202": "OPEN_KEEP_OPEN",
+    "new_merges_this_reverification": 0,
+    "lggr_deletion_allowed": false
+  },
+  "minimax_pr_verification": {
+    "observed_at": "2026-11-15T12:44:05.026Z",
+    "pr": 216,
+    "url": "https://github.com/dbccpage/omega_codex/pull/216",
+    "status": "PR_OPEN_REMOTE_HEAD_VERIFIED_NOT_MERGED",
+    "head": "e3379500eff22ff6acd0f83106de61090166c0a9",
+    "base": "4ad1a808a34e310f22cc1a91021924f8c40b4606",
+    "tree": "6b7148bddec318aa50ed58984b7e4123a259b385",
+    "changed_remote_blobs_verified": 59,
+    "bound_inputs_verified": 26,
+    "execution_hashes_verified": 17,
+    "source_custody_files": 4,
+    "mergeable": true,
+    "pr_202": "OPEN_KEEP_OPEN",
+    "lggr_deletion_allowed": false
+  },
+  "latest_history_recovery": {
+    "schema": "lggr-omega-history-pr-verification/1",
+    "verified_at": "2026-11-15T13:48:08.896Z",
+    "pr": {
+      "number": 218,
+      "url": "https://github.com/dbccpage/omega_codex/pull/218",
+      "head": "29e6f5d66d52d222124e4b7e17224fb4c5003df9",
+      "base": "8de3b2e5e6918138c32a29c2bdac34e83c8a0f19",
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "mergeable_state": "clean"
+    },
+    "changed_remote_blobs_verified": 80,
+    "proof_runtime_inputs_verified": 24,
+    "execution_hash_bindings_verified": 24,
+    "original_source_files_verified": 9,
+    "new_nodes": 0,
+    "new_edges": 0,
+    "regressions": 51,
+    "native_tests": 2,
+    "native_skips": 0,
+    "lggr_deletion_allowed": false,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "sha": "49967ce00f1f92a2618464cdb62554c8e86f369d",
+        "status": "modified"
+      },
+      {
+        "path": "atlas/atlas.md",
+        "sha": "05b528814458a6100c11a5bb365a3b2371af10ba",
+        "status": "modified"
+      },
+      {
+        "path": "atlas/atlas_change_log.md",
+        "sha": "67def459a99a032da2f7f17b187a5bd3db251fdf",
+        "status": "modified"
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "sha": "7fa5c3f343ebc6ba18e51956f756226d54548b1a",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+        "sha": "8cc7874a96d43aca474448788b74f8789be206ec",
+        "status": "added"
+      },
+      {
+        "path": "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs",
+        "sha": "b04bf94dfaa1fe52814cd7b150ee130b1842474a",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+        "sha": "dee93dea538d439c8339ba06b2937d0a5cdbc984",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/src/spine/succession.rs",
+        "sha": "e398bfd8e8886f42fb97260be4cdaa76317f8b79",
+        "status": "modified"
+      },
+      {
+        "path": "code/rust/src/spine/succession/lggr_history.rs",
+        "sha": "ebbf100ffb239c68d1c21df60f59b5a587394666",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "sha": "d3e66785f939018fb5a27902132d5a3d63aac0e2",
+        "status": "modified"
+      },
+      {
+        "path": "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
+        "sha": "142a756b2f04dcd341f7ba925ff09607ece99a26",
+        "status": "modified"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean",
+        "sha": "863824742edb3c455cfeae2b7895d4559970c177",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/Oracle.lean",
+        "sha": "a8afadf168efaf725dbf2d0ccf76baf196037e9e",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/README.md",
+        "sha": "0208493a5ce3fe898f53f7122d3c7dcbc7aa03e2",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/Statements.lean",
+        "sha": "7f226d74aac6fc92d8cb3d2547a5ab65a2a2777f",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/HistoryRecovery.txt",
+        "sha": "fdb165a421adf347db2942f3d088da07973fac50",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/atlas.txt",
+        "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/audit.txt",
+        "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/catalog.txt",
+        "sha": "e9df25b0705acef425995279195c832d23dc3820",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-HistoryRecovery.txt",
+        "sha": "fdb165a421adf347db2942f3d088da07973fac50",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-corrupt.txt",
+        "sha": "9650f8b2ce065416cd62b354c2ff14f92bfd5b9f",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-endpoint_breach_persists.txt",
+        "sha": "685455b124525c97c590da6d7bfe5a9db4d52701",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-endpoint_implies_prefix.txt",
+        "sha": "aa60d94f4a99b8eb322696e79ac340b75642f270",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-local_implies_endpoint.txt",
+        "sha": "ee41339e9c52a2e3748c579a96f7f7b2ea52ea9e",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-oracle.txt",
+        "sha": "6ab066caa01e944951640372c9752d47923caa6d",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-statements.txt",
+        "sha": "4ca0edd70ac7ac5b1f2a4fe5a3c4fe83130cb73e",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-wrong_telescope_sign.txt",
+        "sha": "7448aa1c112b3851f8183016fa326919896cb857",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/corrupt.txt",
+        "sha": "9650f8b2ce065416cd62b354c2ff14f92bfd5b9f",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/current-regressions-census-edit-failed.txt",
+        "sha": "43a16371015eae4604fb384c374525ee3943a0d2",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/current-regressions-stale-census-failed.txt",
+        "sha": "21d7e30bdd56f4ab3d15feda44fb1d403caf6d31",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/current-workspace-file-lock-failed.txt",
+        "sha": "f59f8e998937827c4768748aecc8ee2f035071ef",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/dag.txt",
+        "sha": "559be41531060f21bd43392ba753a4d5091aa4d4",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-audit.txt",
+        "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-catalog.txt",
+        "sha": "f6db047be9147a68f7882e9c2d1aed815f63c36f",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-final-gated.json",
+        "sha": "16ba36f638c5a2b996015cedb69e36604bde3dfc",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-final-gated.txt",
+        "sha": "9118cea70b4082f105084f6a830c881a83f67ab1",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/endpoint_breach_persists.txt",
+        "sha": "4ccb6d675393a6c8fbe33085aff83691e492887b",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/endpoint_implies_prefix.txt",
+        "sha": "c4af0fe037d55a977f835c81fe83b54a420d999a",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/existing-runtime.txt",
+        "sha": "a73bfef3cdb24f77640166c18e659341843a0dd3",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/first-failed.txt",
+        "sha": "21e22f4ce7eaae85f58798a938e29b8aa4621045",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/fisher.txt",
+        "sha": "0c3a88d71dd504b885cbef658f35c05c5e3c69fb",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/gated.txt",
+        "sha": "9118cea70b4082f105084f6a830c881a83f67ab1",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-native-first.txt",
+        "sha": "57148b96045b5e3a942b96305f50421db23c5122",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-fifth.txt",
+        "sha": "0ce2772416808ff3b10415b72f165fd7947559bf",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-fourth.txt",
+        "sha": "e4faf8676065673c72f4227c595f770b2557ff3d",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-second.txt",
+        "sha": "d4040fb5f358e35b1d2e902446cc7f0b564198c0",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-third.txt",
+        "sha": "4df34282f0c068066111bb07e9582fa675e33fc0",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/initial-replay.txt",
+        "sha": "aee58f8acbd95262b6e024407ff017f3b7f096a9",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-atlas.txt",
+        "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-audit.txt",
+        "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-catalog.txt",
+        "sha": "7b33a1e0cd98c17989334961c18052463ffff3e1",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-dag.txt",
+        "sha": "06b1b2b9510d349d31b72dd87a255b943b89e299",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-fisher.txt",
+        "sha": "f8130ba7736d1ea6422d4bda3f7471765e557a39",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-regressions.txt",
+        "sha": "049ebf1726abc4d71dc168dc2652b048dd39a434",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-workspace.txt",
+        "sha": "d585f35ad9889130d8121da256bba0d36917e158",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration_8de3b2e5.json",
+        "sha": "15ca357dbb815e0dfd67610d81007fbdd70e95c9",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/local_implies_endpoint.txt",
+        "sha": "f135a0be18a7071e938db94fff9bb3a7fb9bffcc",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/oracle.txt",
+        "sha": "6ab066caa01e944951640372c9752d47923caa6d",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/preintegration-gated.json",
+        "sha": "803a15f1caaf16a2acef9d532345dba4f4ad96a1",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/preintegration-gated.txt",
+        "sha": "4b1a9d9d27494f3b7179631e74a6d14b01ab7f69",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/preintegration-workspace.txt",
+        "sha": "946344fc5ecae43c572f1e310f5dee9c5a42e61b",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/regressions.txt",
+        "sha": "e0ac9239c39b218c91eaeee99e51c251a3126e3a",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/review-before-budget-gated.json",
+        "sha": "906c2fa8cbbb3326e2c91f7ca216d1c26bd7fa84",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/review-before-budget-gated.txt",
+        "sha": "69d234c50329df65483f9cb73d41f0f5184023e5",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/statements.txt",
+        "sha": "4ca0edd70ac7ac5b1f2a4fe5a3c4fe83130cb73e",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/summary.json",
+        "sha": "ee7690b8175aaa63fa24bee7cbe331b3b037144d",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/workspace.txt",
+        "sha": "870bac4a98efe956f905800e40aee9ea6c4f9cfe",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/execution/wrong_telescope_sign.txt",
+        "sha": "0ba785c08e5769cf30142a71ee47148d52085c7a",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/inputs.json",
+        "sha": "eaab9fb917d1630760d8167f4dad58fea2b6d643",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
+        "sha": "2f88e777013b96405646f648825be9612a474598",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/bad_history.json",
+        "sha": "89477cd4e0ae915d1a2b48fb4295c728848e72fc",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/refined_reports.json",
+        "sha": "264515833c977b8481d01669deb16d5a7a049185",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/report_collision.json",
+        "sha": "07a916f61003cf7432b329fc11160e8cafd827ce",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs",
+        "sha": "d451ff2ed75f122ba2fab6be4968fb9413807a80",
+        "status": "added"
+      },
+      {
+        "path": "dag/derivations/08_succession/lggr_history_recovery/source_custody.json",
+        "sha": "54fa6ebf1cc2d7ee1f3ab9a428ab7a4db41f390e",
+        "status": "added"
+      },
+      {
+        "path": "dag/test_gap_catalog.json",
+        "sha": "dd980ae8d906dd4ba55ad2ba51972914afff8478",
+        "status": "modified"
+      },
+      {
+        "path": "dag/test_gap_catalog.md",
+        "sha": "09743aaaade6952b2e2a4f1bf787969d47c190b1",
+        "status": "modified"
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.json",
+        "sha": "a594c6cbc8f217a5a3ffcadea4d1f951bd9ded5d",
+        "status": "modified"
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.md",
+        "sha": "0bbefd24e66170fc23a621178064453a7e827eb8",
+        "status": "modified"
+      },
+      {
+        "path": "docs/gated_execution_receipts/test_lggr_history_recovery.json",
+        "sha": "16ba36f638c5a2b996015cedb69e36604bde3dfc",
+        "status": "added"
+      }
+    ]
+  },
+  "latest_observed_main": "3df0a73d657a7cfbae50f872dc90929fbb214fe8",
+  "external_state_changes": {
+    "202": {
+      "merged": true,
+      "merge_commit": "1c71c6c5d4798e656ddc8f99fa01d78576a74b01",
+      "merged_at": "2026-11-15T13:27:10Z",
+      "performed_in_this_chat": false,
+      "conflicts_with_requested_open_state": true
+    },
+    "216": {
+      "merged": true,
+      "merge_commit": "7ca08baa26f19ad9d406d57ca1129f0f9723224a",
+      "merged_at": "2026-11-15T13:23:49Z",
+      "performed_in_this_chat": false,
+      "reviewed_minimax_proof_and_runtime_files_unchanged": true
+    }
+  },
+  "latest_open_prs": [
+    {
+      "number": 220,
+      "title": "Recover LGGR C19/C20 through existing transport and chord-drop proofs",
+      "head": "15d73adde3d632c0b9665e2a80ef6f482cf25a95",
+      "base": "e0783debb165836e5783b1e567ae046e5075ca70",
+      "url": "https://github.com/dbccpage/omega_codex/pull/220"
+    }
+  ],
+  "open_prs_observation_superseded_by": "latest_open_prs and external_state_changes; earlier fields are historical observations",
+  "latest_transport_recovery": {
+    "schema": "lggr-omega-transport-pr-verification/1",
+    "verified_at": "2026-11-15T14:17:05.791Z",
+    "pr": {
+      "number": 220,
+      "url": "https://github.com/dbccpage/omega_codex/pull/220",
+      "state": "open",
+      "merged": false,
+      "head": "15d73adde3d632c0b9665e2a80ef6f482cf25a95",
+      "base": "e0783debb165836e5783b1e567ae046e5075ca70",
+      "mergeable": true
+    },
+    "changed_remote_blobs_verified": 44,
+    "proof_runtime_inputs_verified": 24,
+    "original_source_files_verified": 7,
+    "native_tests": 2,
+    "native_skips": 0,
+    "integration_regressions": 51,
+    "new_nodes": 0,
+    "new_edges": 0,
+    "lggr_deletion_allowed": false,
+    "hosted_workflow_runs": 0,
+    "files": [
+      {
+        "filename": ".gitattributes",
+        "sha": "cb60558ab6cdb5005f72f19678a695dda11ccb10",
+        "status": "modified"
+      },
+      {
+        "filename": "atlas/atlas.md",
+        "sha": "e0ea2d9f454adbc8b98e13d79ee90342018a0552",
+        "status": "modified"
+      },
+      {
+        "filename": "atlas/atlas_change_log.md",
+        "sha": "62e087fb2516c9a2970b2b13a4056daba3a9aa64",
+        "status": "modified"
+      },
+      {
+        "filename": "atlas/atlas_claim_ledger.md",
+        "sha": "1a76de76a558c12a5b2de1db696c9804c4de1e4a",
+        "status": "modified"
+      },
+      {
+        "filename": "code/rust/checks/checks_g05/tests/test_audit_and_gap_catalog.rs",
+        "sha": "556242b35e3cc69b413d12182d8927c8bf3edc1e",
+        "status": "modified"
+      },
+      {
+        "filename": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+        "sha": "7470f19e63d26ec3aee2b62ccd61b0c9c52e053a",
+        "status": "added"
+      },
+      {
+        "filename": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+        "sha": "a94e4f87da575bb068b340d40000b0a67f156f33",
+        "status": "modified"
+      },
+      {
+        "filename": "dag/derivation_dag.json",
+        "sha": "81e959e97eddfa2d8d25f6b3d1ea26af658bba44",
+        "status": "modified"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md",
+        "sha": "84a22607d75c0c8cf9aedc2b0fda93be45dd2556",
+        "status": "modified"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/Oracle.lean",
+        "sha": "8fc14a180abe18015ba4fd0ede847f3305cac114",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
+        "sha": "6db61e791e0ce379517f4379f3f28a99a7f001bf",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/Statements.lean",
+        "sha": "9156e1969acaf3492c67408b3e0c1a2b8135e3f1",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+        "sha": "af6b54eaf7293111a3e3f8f756ac7ae3eef26701",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/LggrVII.txt",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/LggrVIII.txt",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/TransportRecovery.txt",
+        "sha": "e72e9898d003df982bdde54d0e61203068edc59a",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/atlas.txt",
+        "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/audit.txt",
+        "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/catalog.txt",
+        "sha": "7b33a1e0cd98c17989334961c18052463ffff3e1",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/corrupt.txt",
+        "sha": "6cfd7cb7810ad7b00c99f7f7c3c44b9a0b768346",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/dag.txt",
+        "sha": "06b1b2b9510d349d31b72dd87a255b943b89e299",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/exact_chord_is_obstructed.txt",
+        "sha": "557324d2a6910890933d104ffad6cd74b6398dbc",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/fisher_compile.txt",
+        "sha": "680c43fb1581d6b462396dfb63f04e39482961c2",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/native_record.txt",
+        "sha": "e25b88b464152ac8a86968db8a63aca9dc2d358c",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/oracle.txt",
+        "sha": "a9542712d907e37bfb5add87ac4a23d1b5394098",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/regressions.txt",
+        "sha": "0618d943e3812d92d6368c0d51e196ccfffe178b",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/remove_backward_square.txt",
+        "sha": "6e47beb7c42634968adf6c4869744325f3437e3e",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/remove_left_inverse.txt",
+        "sha": "e11112d6fa27e5a4440265cdbfd14f6e2af747b3",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/statements.txt",
+        "sha": "10d4a80663738452ca65d621914213e09119133d",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json",
+        "sha": "ee6e509bbe5585767e41890feee650bcf90e8bca",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/workspace.txt",
+        "sha": "f832a9041c4d6375be46f93eef9f0dcd15c6a515",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+        "sha": "e299453ecbe4583cb7241aa702a468afc73dd605",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+        "sha": "6cfccffa29b3f99c497846cb7df7e3ed2d603bf0",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/faithful_transport.json",
+        "sha": "de4f253292c9e0efea78500b4887d43b67a0c86d",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/lossy_transport.json",
+        "sha": "b7c95d9e00eb0174c25298761615e8ea565166ca",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/linear.rs",
+        "sha": "c43cfe5a1e6c2451c0ed9b5b6ea97e1be94fbfc7",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs",
+        "sha": "03ba07bdd8c862119c6233ec3d40f4ad1f41469b",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+        "sha": "7abc17a6da206ba56413ccd13f0e7efb41d216cf",
+        "status": "added"
+      },
+      {
+        "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+        "sha": "2d96e1c3115d9e90cd099374523521de113e127a",
+        "status": "added"
+      },
+      {
+        "filename": "dag/test_gap_catalog.json",
+        "sha": "56e02d3dbe289af3f5a4b73e518f5b1ef126fc0d",
+        "status": "modified"
+      },
+      {
+        "filename": "dag/test_gap_catalog.md",
+        "sha": "2724489cc862d6879d802f9dfc94f9f510e1a265",
+        "status": "modified"
+      },
+      {
+        "filename": "dag/tripartite_correspondence_audit.json",
+        "sha": "19bca091c7c436525415ab92bb221f6820c48fdf",
+        "status": "modified"
+      },
+      {
+        "filename": "dag/tripartite_correspondence_audit.md",
+        "sha": "92db1495123267393fffb6917aa882a037f77663",
+        "status": "modified"
+      },
+      {
+        "filename": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
+        "sha": "64d45b88d888c27782623a10633e104c4804b233",
+        "status": "added"
+      }
+    ],
+    "status": "MERGED_REMOTE_TREE_VERIFIED",
+    "pr_number": 220,
+    "merge_sha": "3df0a73d657a7cfbae50f872dc90929fbb214fe8"
+  },
+  "history_merge_checkpoint": {
+    "number": 218,
+    "merged": true,
+    "merge_commit": "8170a1752125d8b46ee2af31de23b9288b37e3bc",
+    "merged_at": "2026-11-15T13:48:13Z",
+    "head": "29e6f5d66d52d222124e4b7e17224fb4c5003df9"
+  },
+  "latest_cochain_recovery": {
+    "observed_at": "2026-11-15T15:14:06.022Z",
+    "status": "MERGED_REMOTE_TREE_VERIFIED",
+    "pr": {
+      "url": "https://github.com/dbccpage/omega_codex/pull/222",
+      "number": 222,
+      "head": "88828f50266d65e5e29ac440a78025ab89707861",
+      "base": "9a620f238297f02bc03b96c72775a26ddec8db12",
+      "state": "closed",
+      "merged": true,
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "merge_sha": "4be88e5f7f4beb38c2b5242d09039f7bbedc7c9f"
+    },
+    "claims": [
+      "LGGR-C15",
+      "LGGR-C16",
+      "LGGR-C17",
+      "LGGR-C18"
+    ],
+    "canonical_nodes": [
+      "DER-51",
+      "DER-114",
+      "DER-214"
+    ],
+    "new_nodes": 0,
+    "new_edges": 4,
+    "verification_file": "cochain_pr_222_verification.json",
+    "remaining": [
+      "General graph acyclicity to existence of a leaf-peeling order remains OPEN.",
+      "Rational cycle uniqueness, real-valued extensions and general graph minima are not included.",
+      "No full runtime API, publication custody or retirement conclusion."
+    ],
+    "lggr_deletion_enabled": false
+  },
+  "final_stopping_checkpoint": {
+    "observed_at": "2026-11-15T15:46:01.880Z",
+    "goal_status": "paused",
+    "omega_main": "3df0a73d657a7cfbae50f872dc90929fbb214fe8",
+    "merged_prs": [
+      {
+        "number": 222,
+        "sha": "4be88e5f7f4beb38c2b5242d09039f7bbedc7c9f",
+        "reviewed_head": "3f8a66a2e049f2de56f6673697b34d2a17f21d2a",
+        "remote_files_verified": 97
+      },
+      {
+        "number": 220,
+        "sha": "3df0a73d657a7cfbae50f872dc90929fbb214fe8",
+        "reviewed_head": "40e49af47e27dd9bba99c342d3e4dd52cbfff5ad",
+        "remote_files_verified": 56
+      }
+    ],
+    "verification_file": "final_stopping_verification_2026-11-15.json",
+    "remaining_report": "https://github.com/dbccpage/omega_codex/blob/main/research/handoffs/2026-11-15_lggr_claude/REMAINING.md",
+    "deletion_enabled": false
+  }
+}

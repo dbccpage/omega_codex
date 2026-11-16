@@ -1,0 +1,91 @@
+{
+  "scope": "Multinomial design simulations at the strongest noise setting",
+  "confidence": 0.95,
+  "monte_carlo_joint_radius": 0.02745243156828675,
+  "budgets": [
+    {
+      "schedule": "row",
+      "shots_per_circuit": 65536,
+      "seed": 123824,
+      "trials": 4096,
+      "resolved": 0
+    },
+    {
+      "schedule": "row",
+      "shots_per_circuit": 262144,
+      "seed": 123825,
+      "trials": 4096,
+      "resolved": 0
+    },
+    {
+      "schedule": "row",
+      "shots_per_circuit": 1048576,
+      "seed": 123826,
+      "trials": 4096,
+      "resolved": 0
+    },
+    {
+      "schedule": "row",
+      "shots_per_circuit": 4194304,
+      "seed": 123827,
+      "trials": 4096,
+      "resolved": 0
+    },
+    {
+      "schedule": "row",
+      "shots_per_circuit": 16777216,
+      "seed": 123828,
+      "trials": 4096,
+      "resolved": 1393
+    },
+    {
+      "schedule": "row",
+      "shots_per_circuit": 33554432,
+      "seed": 123829,
+      "trials": 4096,
+      "resolved": 4096
+    },
+    {
+      "schedule": "matching",
+      "shots_per_circuit": 65536,
+      "seed": 123834,
+      "trials": 4096,
+      "resolved": 0
+    },
+    {
+      "schedule": "matching",
+      "shots_per_circuit": 262144,
+      "seed": 123835,
+      "trials": 4096,
+      "resolved": 0
+    },
+    {
+      "schedule": "matching",
+      "shots_per_circuit": 1048576,
+      "seed": 123836,
+      "trials": 4096,
+      "resolved": 504
+    },
+    {
+      "schedule": "matching",
+      "shots_per_circuit": 4194304,
+      "seed": 123837,
+      "trials": 4096,
+      "resolved": 4096
+    },
+    {
+      "schedule": "matching",
+      "shots_per_circuit": 16777216,
+      "seed": 123838,
+      "trials": 4096,
+      "resolved": 4096
+    },
+    {
+      "schedule": "matching",
+      "shots_per_circuit": 33554432,
+      "seed": 123839,
+      "trials": 4096,
+      "resolved": 4096
+    }
+  ]
+}

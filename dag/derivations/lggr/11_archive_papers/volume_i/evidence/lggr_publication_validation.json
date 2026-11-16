@@ -1,0 +1,109 @@
+{
+  "schema": "lggr.publication_validation/1",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_checkpoint": "cf7518990996e22d556997f8f269307085471e4f",
+  "scope": "Local verification for publishing the accumulated LGGR archive review. Hosted CI is verified separately on the PR head.",
+  "rust_command": "cargo test --locked --manifest-path code/rust/Cargo.toml",
+  "rust": {
+    "passed": 70,
+    "failed": 0,
+    "ignored": 0,
+    "log": "dag/derivations/11_archive_papers/volume_i/evidence/lggr_publication_rust_tests.txt",
+    "sha256": "d144b8ecf4f15f02042ecc564237cc45c3757f6674677ba599f78630b4be29f0",
+    "results": [
+      {
+        "status": "ok",
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 5,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 4,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 7,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 30,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 12,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 7,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 4,
+        "failed": 0,
+        "ignored": 0
+      },
+      {
+        "status": "ok",
+        "passed": 0,
+        "failed": 0,
+        "ignored": 0
+      }
+    ]
+  },
+  "fresh_proof_replay": "dag/derivations/11_archive_papers/volume_i/evidence/active_replay.json",
+  "review": {
+    "original_171_dag_nodes_unchanged": true,
+    "original_edges_unchanged": true,
+    "archive_files_unchanged": 941,
+    "secret_pattern_scan_findings": 0,
+    "issues_repaired": [
+      "Repeated proof audit overwrote historical evidence: isolated exclusive run directories now preserve prior receipts and a regression rejects replacement.",
+      "Stale branch integration followups: current merged-main checkpoint now coexists with immutable history.",
+      "Three broken ledger proof links now resolve to the exact preserved publication source."
+    ]
+  },
+  "source_sha256_lf": {
+    "code/rust/src/volume_i.rs": "12961581e304fc358f7b3156ff35b0c58b684c086e31da5dc89c962aa68f14cc",
+    "code/rust/src/bin/volume_i_audit.rs": "a1d9e9b5ad2eae6c80f89be11baf86b2b0d36b0b103da151cb059080f2444c2e",
+    "code/rust/tests/archive_review.rs": "d8f8dc341103e61baa9ae0ada8a7ef4c208cd9032f2110c287baf78bbc2c4a97",
+    "code/rust/tests/volume_i.rs": "e426e4801dbe8d9a8eef7773ef557f63a6a2a8c5529c420c799b59c4bc55ccb1",
+    "code/rust/tests/volume_i_review.rs": "866bb6e28ddcfe7c128bcdfc57697b886a02699016a77a20572ecee771c736a8"
+  },
+  "full_volume_i_import": false,
+  "deletion_eligible": false
+}

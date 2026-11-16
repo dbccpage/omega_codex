@@ -1,0 +1,647 @@
+{
+  "schema": "lggr.volume_i_f3_numerical_remote_import/1",
+  "source_claim": "LGGR-PI-F3",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "verified_at": "2026-11-15T01:03:55.708Z",
+  "status": "REMOTE_NUMERICAL_PORT_VERIFIED_FULL_F3_IMPORT_INCOMPLETE",
+  "pr": {
+    "url": "https://github.com/dbccpage/omega_codex/pull/175",
+    "number": 175,
+    "head": "e2f41295a95f1c3bc4f3a75fc7f9c722a52cdb3c",
+    "base": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean"
+  },
+  "parent_pr": {
+    "number": 174,
+    "head": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+    "mergeable": true,
+    "merged": false,
+    "base_main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521"
+  },
+  "verified_remote_main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+  "artifact_paths_relative_to": "dbccpage/omega_codex",
+  "remote_blob_verification": [
+    {
+      "path": ".gitattributes",
+      "sha": "e7128a32d47ad8c91b85d74a79737f56ced98245",
+      "status": "modified",
+      "sha256": "2dfc78cf7916ead6a19aef45b44729b6c55265ba49afadafde88c8b03c4e18b4"
+    },
+    {
+      "path": "atlas/atlas.md",
+      "sha": "fa6255b4e7997c755c073ea80fd82f857ad8293a",
+      "status": "modified",
+      "sha256": "4941d17fccefe97ddb0553a082e4ab5788055a00cffda4aed91a49db2da7aad1"
+    },
+    {
+      "path": "atlas/atlas_change_log.md",
+      "sha": "0dbbb0fb689ff712d2d44eea4afe336e8fb51dbc",
+      "status": "modified",
+      "sha256": "af448478b461e74714cd0601bbbe1075afa58a73824f1fd792d6b31a922ad400"
+    },
+    {
+      "path": "atlas/atlas_claim_ledger.md",
+      "sha": "c3f196156bf13d2c61089dd3e24fe60c3e2482a7",
+      "status": "modified",
+      "sha256": "5bec80b57bc8f7a58b0d5963c2d94b99505fd3cdb7dc921595d999f51e197397"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "sha": "d7ba48337874b530ea30436acbc0cc9f94a02bf5",
+      "status": "added",
+      "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "sha": "26309b978884e304261c5ed95b98803c02896462",
+      "status": "modified",
+      "sha256": "4f364701f1ace6cbe8504c64267f1e8002cb4463855c818a08acc3f33eff4c00"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_density.rs",
+      "sha": "b20d024c5e6da2368ebb78892c287dbb1bee6f07",
+      "status": "added",
+      "sha256": "b6ee51280b4906324aa0ff025c4024de5618a8ecdaae92e643a8c0f96903adfa"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+      "sha": "4fee4e404e0107e2b004f9091f370357109fbee1",
+      "status": "modified",
+      "sha256": "1d18a9f1c4886420ad982b3fa455df6024712fc2ddb85313676d46e6c0072477"
+    },
+    {
+      "path": "dag/derivation_dag.json",
+      "sha": "3054a8369cf645a4e759cb63a2a43d91404bf7d8",
+      "status": "modified",
+      "sha256": "dc6b4b7804e01ebad9fafa19fd66331166c762342671330acc46a65102756724"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean",
+      "sha": "f896792d31e8492926c9cd8de18ae729dd3dcae1",
+      "status": "added",
+      "sha256": "91b6fb6c28c1679f2f7091cbc4ac0490b6b77cf9e2ec8effb5cbcef50a74d896"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/author_review.md",
+      "sha": "57d06e418b059963fe18fbdf77a1e32f894dec8d",
+      "status": "added",
+      "sha256": "1cee32a70c5a7af20f80a45c934b2e79a3c29d946228137e2f681d347087e8a4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/bit_review_driver.txt",
+      "sha": "42425aad17ca20cbf7652f29eaff4e2d3adafb7a",
+      "status": "added",
+      "sha256": "6b65b804240a54ef013d356fdd7b8e7e982e0bb62b8fa84595c0cb1d25d8497e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/corpus.json",
+      "sha": "d73cb9435f3a0936f658f74ae197d030d86a6275",
+      "status": "added",
+      "sha256": "2823891978ea5672a522b6cb18954f74d32eb1e1e8627dba0b4847225307c989"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-first.txt",
+      "sha": "84b529f3b760d16c61b18cff835b2eceddaea880",
+      "status": "added",
+      "sha256": "6594e9f36c2e199402aa628284c8e15e2cb9756e54b6da585f4d07557e6fddf1"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-lean-first.txt",
+      "sha": "68edad10f5d90f3a3854a7573e05e0cf34d9a276",
+      "status": "added",
+      "sha256": "d03ab5d30a6c245f5a1d99c2144d96d0420cfdaecf4f34f8d6dc60baf6ddf219"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-lean-repaired.txt",
+      "sha": "f35bf86303ea78f08f951680a4bf5a0c58e9692f",
+      "status": "added",
+      "sha256": "e4d5f13e26cc2f002e68351e17ad1964b737b945c69f475331844f96f380cbf5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-repaired.txt",
+      "sha": "ba54c03572f9881589b33d45137f2a4c4891ac64",
+      "status": "added",
+      "sha256": "e21cb3e18eb3c4df3fafbb6f484c857489d3133f153e51bc2ad35be914392f64"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numpy-capture.txt",
+      "sha": "daf62058f85c07cfcfe9d083811973abd5391b0c",
+      "status": "added",
+      "sha256": "1e94da20bc1e0f51d58d5953f6784421e963124b0e68f38762074608e92ad2fd"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-atlas.txt",
+      "sha": "f7c6ae303f94cb972a0536a0c6f6721d8a0d70ad",
+      "status": "added",
+      "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-audit.txt",
+      "sha": "62f6bcca77919e6179bdb923697b2903fbf6ed0d",
+      "status": "added",
+      "sha256": "005b48c4480f2df97c946feba2e3d740362855d52dcf0358123d96fc08c115d9"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-bit-review.txt",
+      "sha": "292fa1832d67fdc4880b5a2e923634324fa6a78f",
+      "status": "added",
+      "sha256": "5d565f2089d68929a62f05b2b12c533d33b9967a7881c21ab4dda26bc9b3e240"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-catalog.txt",
+      "sha": "3a3698fbec1302c7930891bf655d5eb2bcb87150",
+      "status": "added",
+      "sha256": "f9beaa0d2770431d0a94a124fb4dcbb6f27c201e3d010f5bc607faa55fba0ffb"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-dag.txt",
+      "sha": "95893fc9cc189ab2cc368c136ba67ee679408c6c",
+      "status": "added",
+      "sha256": "fc8cf5d3cc6fc6cc7186b9a3375fa74505db977a93220f0a64a89f07f3dfd5bd"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-fisher-build.txt",
+      "sha": "7b6a409ccf5552daf9abad5ad33ee010724ffebd",
+      "status": "added",
+      "sha256": "244b6eca1a255306971b1c6e218b3f85846ad7294a7f0e706af9d1ece429b602"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-regressions.txt",
+      "sha": "92f3f1466e5b4db3e11cf01779412f0c39a8af61",
+      "status": "added",
+      "sha256": "1ca530365120052bdb2a17a5ddced33de924212d9ad8f0ac219b92c0e96622e2"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-scoped.txt",
+      "sha": "08ef4d0451f09a56acd93ddb6d6100a2f9823afb",
+      "status": "added",
+      "sha256": "0ecba369f550d21ded61dd733332847a3de0174b76901b1056d6b49d539cf839"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-workspace-build.txt",
+      "sha": "3f5dcb3b08770f95ea49b59f640c2f0faf770a7f",
+      "status": "added",
+      "sha256": "6235b88dfd60bc9bbcd62f23cd564bee5b8a2255ccbf3630d31c02e1560ec823"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_atlas_execution.txt",
+      "sha": "f7c6ae303f94cb972a0536a0c6f6721d8a0d70ad",
+      "status": "added",
+      "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_dag_execution.txt",
+      "sha": "f080da6eb853a18664d8db0ea64a8ae64f9d0dec",
+      "status": "added",
+      "sha256": "102a87ec75da01b6c176097e9424a7c19db29b7718421307e87ad70f60cbf49a"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_regressions_execution.txt",
+      "sha": "58565235a5c5f686568b3ca594d87c2cef46be73",
+      "status": "added",
+      "sha256": "e30d4894f98c12094f2eb8d01d4b36438fcd08f4e4c726d6dbcb7304b3db18b4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/final_scoped_execution.txt",
+      "sha": "a090ff24c265886e76a3e94d40c2000aca5d093c",
+      "status": "added",
+      "sha256": "9a0d177c24e2e8de00b3edcbadbc70bce5a8d1178ae3988344fdef6adfaf0a50"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/lean_comparison.tsv",
+      "sha": "c41bfa2f144e578064a6e58cbe3584531e010e87",
+      "status": "added",
+      "sha256": "e4ea0052090da1e07aec52990af27fb5e2fb7a6ce408a362c69f62c90441abc5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.bin",
+      "sha": "eca49248cc684d581c8ff10ec3e69604f0a979d2",
+      "status": "added",
+      "sha256": "492988c7cace87dea17d83a32ea3340e3a5da90368c4c10a7f9dd5a8f42b4a73"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json",
+      "sha": "493c9ecbb237b00912f1470340aa44ad1fc0da49",
+      "status": "added",
+      "sha256": "1a2d33884420ee51e400aba0ef4e0aecfe02360c30d5b26820bf810908003a22"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
+      "sha": "f35d6bd8f9a421970267d01e18593332671ad5ce",
+      "status": "added",
+      "sha256": "030adb380a9cc011df2b6056e6f9cdecb5db9f636b3c3f10adb989e5d9588528"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/validation.json",
+      "sha": "5cd4e6ea4e0358ef5f796e3eeccb76aa03bb6c29",
+      "status": "added",
+      "sha256": "1da39088220950e92bdb459485f71eb02e3a6ccb33b7282691f355a30ac53cad"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md",
+      "sha": "bdee95acbed33c927c549a9f65a8ac769649e7cf",
+      "status": "modified",
+      "sha256": "c0d11a34d0f7acd9f27f2ba5dc0dd6b4229415c3f9eec4bde6260b7e5ec08e3f"
+    },
+    {
+      "path": "dag/derivations/09_information/f3_activation_numerics.md",
+      "sha": "3fdf2d4d6118e82d0e5f523bfec19c695f136076",
+      "status": "added",
+      "sha256": "fd040ab08bfa3c93968619065fbfe639b082e655ba1109962a007a68c940f202"
+    },
+    {
+      "path": "dag/test_gap_catalog.json",
+      "sha": "9254e0d7284555a0bb9acc2d9d2f93a496f86e01",
+      "status": "modified",
+      "sha256": "c67f02ce7f298826ebcae516ea69b94e0f1b2d3bb0d3e04d6bde9c96ad61396f"
+    },
+    {
+      "path": "dag/test_gap_catalog.md",
+      "sha": "2d534b4c0a7c21a171395407c1e0acd8acd95314",
+      "status": "modified",
+      "sha256": "9ae7171418e8ce9b04ccd1bf45b99789970eac578ba8f911dd91e15d8543d07d"
+    },
+    {
+      "path": "dag/tripartite_correspondence_audit.json",
+      "sha": "e5debd2a61e462b99cb2387784d974b2f5311dcf",
+      "status": "modified",
+      "sha256": "141f860ac6efb0fb34029f381dd729748db1a3072769058fb959aa2cc606bf93"
+    },
+    {
+      "path": "dag/tripartite_correspondence_audit.md",
+      "sha": "0ace0a0d8325e14b61aea62ebed46f05b7afc020",
+      "status": "modified",
+      "sha256": "709666a9d4f72045014a49b56163274fb69577fb88ac0a59964b1f26d7b78e7d"
+    }
+  ],
+  "critical_remote_raw_verification": [
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "bytes": 3003,
+      "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
+      "git_blob": "d7ba48337874b530ea30436acbc0cc9f94a02bf5"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_density.rs",
+      "bytes": 11310,
+      "sha256": "b6ee51280b4906324aa0ff025c4024de5618a8ecdaae92e643a8c0f96903adfa",
+      "git_blob": "b20d024c5e6da2368ebb78892c287dbb1bee6f07"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean",
+      "bytes": 2900,
+      "sha256": "91b6fb6c28c1679f2f7091cbc4ac0490b6b77cf9e2ec8effb5cbcef50a74d896",
+      "git_blob": "f896792d31e8492926c9cd8de18ae729dd3dcae1"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.bin",
+      "bytes": 522752,
+      "sha256": "492988c7cace87dea17d83a32ea3340e3a5da90368c4c10a7f9dd5a8f42b4a73",
+      "git_blob": "eca49248cc684d581c8ff10ec3e69604f0a979d2"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
+      "bytes": 3035,
+      "sha256": "030adb380a9cc011df2b6056e6f9cdecb5db9f636b3c3f10adb989e5d9588528",
+      "git_blob": "f35d6bd8f9a421970267d01e18593332671ad5ce"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/validation.json",
+      "bytes": 7937,
+      "sha256": "1da39088220950e92bdb459485f71eb02e3a6ccb33b7282691f355a30ac53cad",
+      "git_blob": "5cd4e6ea4e0358ef5f796e3eeccb76aa03bb6c29"
+    }
+  ],
+  "source_bound_inputs": [
+    {
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
+      "git_blob": "d7ba48337874b530ea30436acbc0cc9f94a02bf5"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_activation_density.rs",
+      "sha256": "b6ee51280b4906324aa0ff025c4024de5618a8ecdaae92e643a8c0f96903adfa",
+      "git_blob": "b20d024c5e6da2368ebb78892c287dbb1bee6f07"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/corpus.json",
+      "sha256": "2823891978ea5672a522b6cb18954f74d32eb1e1e8627dba0b4847225307c989",
+      "git_blob": "d73cb9435f3a0936f658f74ae197d030d86a6275"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.json",
+      "sha256": "1a2d33884420ee51e400aba0ef4e0aecfe02360c30d5b26820bf810908003a22",
+      "git_blob": "493c9ecbb237b00912f1470340aa44ad1fc0da49"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/numpy_reference.bin",
+      "sha256": "492988c7cace87dea17d83a32ea3340e3a5da90368c4c10a7f9dd5a8f42b4a73",
+      "git_blob": "eca49248cc684d581c8ff10ec3e69604f0a979d2"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/NumericOracle.lean",
+      "sha256": "91b6fb6c28c1679f2f7091cbc4ac0490b6b77cf9e2ec8effb5cbcef50a74d896",
+      "git_blob": "f896792d31e8492926c9cd8de18ae729dd3dcae1"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/numerical_port/lean_comparison.tsv",
+      "sha256": "e4ea0052090da1e07aec52990af27fb5e2fb7a6ce408a362c69f62c90441abc5",
+      "git_blob": "c41bfa2f144e578064a6e58cbe3584531e010e87"
+    },
+    {
+      "path": "lean4/WitnessedDifference/SingleCrossing.lean",
+      "sha256": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e",
+      "git_blob": "101a2e6724ad1c194abd6c0d49bd492a976a7bd4"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+      "git_blob": "b681e0c055c07bf4bd3494c32d4f6e760268e5b7"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9127/evidence/lean.json",
+      "sha256": "36481c06e580dd26070add3c1136db258094e769f73aed84ba1011ee35a8fe58",
+      "git_blob": "1b0efc85e370a87861e29584358165d7af6d6452"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "git_blob": "025e59548e48cf71f2744154e2890beefe30a258"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
+      "git_blob": "b54b939befe91bde489cb50e614d1bf449e62007"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
+      "git_blob": "a01ab2c243c62504e3679ab337091f6374dad996"
+    },
+    {
+      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
+      "git_blob": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe"
+    }
+  ],
+  "validation": {
+    "schema": "omega_codex.f3_numerical_validation/1",
+    "status": "LOCAL_VERIFIED_NUMERICAL_PORT_ANALYTICAL_IMPORT_INCOMPLETE",
+    "reviewed_at": "2026-11-15T00:55:32.293Z",
+    "stack_base_commit": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+    "remote_main_checked": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+    "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+    "toolchain": {
+      "lean": "4.33.0 d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "rust": "1.99.0 b940084d7",
+      "cargo": "1.99.0 5f94df478",
+      "python_reference_capture": "3.12.10",
+      "numpy_reference_capture": "2.4.2",
+      "platform": "Windows x86_64"
+    },
+    "original_reference": {
+      "models": 16,
+      "rows": 16336,
+      "grid_optima_matched": 16,
+      "finite_bit_differences": 0,
+      "nan_representation_differences": 4,
+      "maximum_normalized_finite_error_epsilon_units": 0,
+      "declared_finite_test_budget_epsilon_units": 32,
+      "all_input_equivalence": false
+    },
+    "lean": {
+      "unchanged_module": "WitnessedDifference.SingleCrossing",
+      "existing_theorems": 20,
+      "new_theorems": 0,
+      "software_model_grid_rows": 3003,
+      "corrupted_tables_rejected": 13,
+      "original_integer_sign_axioms": [],
+      "analytic_allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "executions": {
+      "scoped": {
+        "passed": 6,
+        "failed": 0,
+        "ignored": 0,
+        "exit_code": 0,
+        "unconditional": true
+      },
+      "reference_binary_corruptions": 8,
+      "rust_workspace_build": {
+        "exit_code": 0,
+        "offline": true,
+        "locked": true,
+        "jobs": 1
+      },
+      "fisher_test_compilation": {
+        "exit_code": 0,
+        "targets": 2,
+        "execution": false
+      },
+      "dag_validation": {
+        "exit_code": 0,
+        "nodes": 582
+      },
+      "atlas_validation": {
+        "exit_code": 0,
+        "nodes": 582
+      },
+      "audit_generation": {
+        "exit_code": 0
+      },
+      "catalog_generation": {
+        "exit_code": 0
+      },
+      "regressions": {
+        "passed": 53,
+        "target_counts": [
+          22,
+          13,
+          7,
+          5,
+          6
+        ],
+        "targets": [
+          "test_derivation_dag",
+          "test_test_gap_catalog",
+          "test_codex_spine",
+          "test_dag_scope_counts",
+          "test_tripartite_correspondence_audit"
+        ],
+        "exit_code": 0
+      }
+    },
+    "scope": {
+      "full_lean_build": "not triggered; no Lean module/toolchain/Lake source change relative to stack base; scoped imported target built by test",
+      "autop_and_s4": "not triggered by this diff; no physical execution",
+      "full_rust_workspace_tests": false,
+      "hosted_ci": "repository uses local-gate; explicit required commands run",
+      "numpy_execution": "one-time source reference capture only; Rust/Lean normal checks"
+    },
+    "failed_attempts": [
+      {
+        "log": "f3-numeric-first.txt",
+        "reason": "generic powf differed from NumPy sqrt dispatch at negative infinity; corrected source behavior"
+      },
+      {
+        "log": "f3-numeric-lean-first.txt",
+        "reason": "abbreviated Lean namespace did not resolve ofNat/ofBits; qualified the core names"
+      }
+    ],
+    "logs": [
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numpy-capture.txt",
+        "sha256": "1e94da20bc1e0f51d58d5953f6784421e963124b0e68f38762074608e92ad2fd",
+        "bytes": 2412
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-first.txt",
+        "sha256": "6594e9f36c2e199402aa628284c8e15e2cb9756e54b6da585f4d07557e6fddf1",
+        "bytes": 1379
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-repaired.txt",
+        "sha256": "e21cb3e18eb3c4df3fafbb6f484c857489d3133f153e51bc2ad35be914392f64",
+        "bytes": 805
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-lean-first.txt",
+        "sha256": "d03ab5d30a6c245f5a1d99c2144d96d0420cfdaecf4f34f8d6dc60baf6ddf219",
+        "bytes": 2324
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3-numeric-lean-repaired.txt",
+        "sha256": "e4d5f13e26cc2f002e68351e17ad1964b737b945c69f475331844f96f380cbf5",
+        "bytes": 833
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-scoped.txt",
+        "sha256": "0ecba369f550d21ded61dd733332847a3de0174b76901b1056d6b49d539cf839",
+        "bytes": 1265
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-workspace-build.txt",
+        "sha256": "6235b88dfd60bc9bbcd62f23cd564bee5b8a2255ccbf3630d31c02e1560ec823",
+        "bytes": 1300
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-fisher-build.txt",
+        "sha256": "244b6eca1a255306971b1c6e218b3f85846ad7294a7f0e706af9d1ece429b602",
+        "bytes": 863
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-dag.txt",
+        "sha256": "fc8cf5d3cc6fc6cc7186b9a3375fa74505db977a93220f0a64a89f07f3dfd5bd",
+        "bytes": 950
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-atlas.txt",
+        "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4",
+        "bytes": 235
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-audit.txt",
+        "sha256": "005b48c4480f2df97c946feba2e3d740362855d52dcf0358123d96fc08c115d9",
+        "bytes": 877
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-catalog.txt",
+        "sha256": "f9beaa0d2770431d0a94a124fb4dcbb6f27c201e3d010f5bc607faa55fba0ffb",
+        "bytes": 1130
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-regressions.txt",
+        "sha256": "1ca530365120052bdb2a17a5ddced33de924212d9ad8f0ac219b92c0e96622e2",
+        "bytes": 4697
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/f3n-bit-review.txt",
+        "sha256": "5d565f2089d68929a62f05b2b12c533d33b9967a7881c21ab4dda26bc9b3e240",
+        "bytes": 510
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/final_scoped_execution.txt",
+        "sha256": "9a0d177c24e2e8de00b3edcbadbc70bce5a8d1178ae3988344fdef6adfaf0a50",
+        "bytes": 1382
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/final_dag_execution.txt",
+        "sha256": "102a87ec75da01b6c176097e9424a7c19db29b7718421307e87ad70f60cbf49a",
+        "bytes": 833
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/final_atlas_execution.txt",
+        "sha256": "a0b3e6ff4bc8dd1095fe7cd41ee35abe9188b2de2eaa2286c83683b73b4752c4",
+        "bytes": 235
+      },
+      {
+        "path": "dag/derivations/09_information/der_9127/numerical_port/final_regressions_execution.txt",
+        "sha256": "e30d4894f98c12094f2eb8d01d4b36438fcd08f4e4c726d6dbcb7304b3db18b4",
+        "bytes": 4464
+      }
+    ],
+    "bit_review_driver_sha256": "6b65b804240a54ef013d356fdd7b8e7e982e0bb62b8fa84595c0cb1d25d8497e",
+    "proof_receipt_unchanged": true,
+    "published_files_unchanged": true,
+    "complete_f3_import": false,
+    "lggr_deletion_eligible": false,
+    "derivation_status": "DERIVED_CONDITIONALLY",
+    "open_obligations": [
+      "OWE-204"
+    ],
+    "independent_review": false,
+    "review": "dag/derivations/09_information/der_9127/numerical_port/author_review.md",
+    "initial_tested_base_commit": "ebac995de81a772340efd08600f2eb8695b2fae6",
+    "main_integration": {
+      "main": "fd8ce2aa37ef211c7d6059a1844ea56b4ba53521",
+      "parent": "be7fb44d340ebb52ee7dce2868a71ebb08d53cf3",
+      "conflict": ".gitattributes append-only raw evidence rules; all three blocks retained",
+      "code_and_proof_inputs_unchanged": true
+    },
+    "source_binding_commit": "8cc4ba9c41510a8b99cac818eb166c6c4f645868",
+    "final_integration_checks": {
+      "scoped_passed": 6,
+      "regressions_passed": 53,
+      "dag_exit": 0,
+      "atlas_exit": 0,
+      "all_input_hashes_unchanged": true
+    }
+  },
+  "reviews": 0,
+  "inline_comments": 0,
+  "hosted_workflow_verification": {
+    "state": "unavailable",
+    "reason": "GitHub CLI Actions endpoint returned HTTP 403; repository requires local gates",
+    "required_local_gates_passed": true
+  },
+  "transport": {
+    "github_connector": "closed during recursive tree fetch",
+    "fallback": "authenticated GitHub CLI fetched full remote tree and six Git blobs; git ls-remote confirmed both branch heads and main"
+  },
+  "source_claim_derived": false,
+  "complete_remote_import": false,
+  "deletion_eligible": false,
+  "remaining": [
+    "Compatible real host and derivative match",
+    "Mean-value existence for intended source curves",
+    "No all-input/platform numerical equivalence theorem or full NumPy ndarray API claim"
+  ],
+  "lggr_preservation": {
+    "pending": false,
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test archive_review --test volume_i_review",
+    "exit_code": 0,
+    "passed": 7,
+    "failed": 0,
+    "ignored": 0,
+    "log": "dag/derivations/11_archive_papers/volume_i/evidence/f3_numerical_preservation_execution.txt",
+    "sha256": "8d0e8c7160ae4be0e938c047b3c99510a590615d9148159d3ff6be4c6e2cd581",
+    "published_archive_unchanged": true,
+    "deleted_paths": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "completion_finite",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
+  "rows": [
+    {
+      "source_id": "LGGR-PIV-M1",
+      "source_statement": "Moving-witness collision criterion on a finite complete state list: with one default output value extending each stage map off its image, $\\neg\\operatorname{FinDesc}(D)$ if and only if every stage has a colliding pair. An arbitrary non-enumerated carrier is not a separate Lean theorem.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "The moving-witness collision criterion on a finite complete state list is not formalized.",
+      "strength_note": "The moving-witness collision criterion on a finite complete state list is not formalized."
+    },
+    {
+      "source_id": "LGGR-PIV-M2",
+      "source_statement": "Finite-chain thread: one element of the last stage, pulled back along a finite list of transition maps, yields a nonempty compatible thread whose last entry is that element. Finiteness of the fibers is not used. The cofiltered nonemptiness statement is cited from Stacks Tag 086J and is outside this row.",
+      "omega_theorems": [
+        "finite_chain_thread"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "One last-stage element pulls back along a finite list of maps. Fiber finiteness is unused. The cofiltered citation is outside the row."
+    },
+    {
+      "source_id": "LGGR-PIV-M3",
+      "source_statement": "Explicit finite-stage solution: For $x_n = -\\sum_{k=0}^{n-1} (-2)^k$, the identity $3x_n + 1 = (-2)^n$ holds for all $n \\ge 1$; in particular $2^n \\mid (3x_n + 1)$ (Local Green).",
+      "omega_theorems": [
+        "finite_stage_closed_form",
+        "finite_stage_solution"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "3*x_{n+1}+1 = (-2)^{n+1}. No 2-adic limit is constructed."
+    },
+    {
+      "source_id": "LGGR-PIV-M4",
+      "source_statement": "Sequence compatibility: $x_{n+1} - x_n = -(-2)^n$, so $x_{n+1} \\equiv x_n \\pmod{2^n}$, forming a compatible thread in $\\varprojlim \\mathbb{Z}/2^n\\mathbb{Z}$.",
+      "omega_theorems": [
+        "xAt_step",
+        "finite_stage_solution"
+      ],
+      "discharge": "partial",
+      "unresolved": "The step congruence is proved. Membership in the inverse limit is not.",
+      "strength_note": "The step congruence is proved. Membership in the inverse limit is not."
+    },
+    {
+      "source_id": "LGGR-PIV-M5",
+      "source_statement": "Absence of integral global lift: There exists no integer $x \\in \\mathbb{Z}$ satisfying $2^n \\mid (3x+1)$ for all $n \\ge 1$ (Global Red in original carrier).",
+      "omega_theorems": [
+        "no_integral_global_lift"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "No single integer is divisible by every 2^n in the required sense."
+    },
+    {
+      "source_id": "LGGR-PIV-M8",
+      "source_statement": "Finite probability-simplex overlap identity: for a finite carrier $U$ and finite nonempty list of nonempty subsets $T_1, \\dots, T_B \\subseteq U$, with $B$ the family count and $k^* = \\max_{u \\in U} \\#\\{b : u \\in T_b\\}$, the primal defect on $\\Delta(U)$ is $J = 2(B - k^*)$. That defect equals the exact rational dual lower bound $\\mu - \\sum \\alpha_i$, where $\\mu = B - 2k^*$ and each $\\alpha_i = -1$ when $k^* < B$, and both are $0$ when $k^*=B$. A nonempty list with $k^*=B$ has an element common to every family. Stacks Tag 07KV is a citation and is outside this row.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "The finite overlap identity is not formalized.",
+      "strength_note": "The finite overlap identity is not formalized."
+    }
+  ]
+}

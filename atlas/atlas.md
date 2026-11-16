@@ -20,6 +20,18 @@ Three habits run through every chapter, and they are the point of the exercise.
 2. A minimum or a lower bound is stated with its task, its comparison class and its cost measure, as the node states it.
 3. Where the story needs a gloss that no node states, the text marks it as a reading.
 
+## LGGR: Local Green, Global Red (imported sub-DAG)
+
+LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.
+
+| Path | Contents |
+|---|---|
+| [`atlas/lggr/`](lggr/README.md) | LGGR atlas, claim ledger, change log and custody files |
+| [`atlas/archive/lggr/`](archive/lggr/papers/) | The 19 published paper packages and the original source (941 files, byte-locked) |
+| [`dag/derivations/lggr/`](../dag/derivations/lggr/derivation_dag.json) | The LGGR DAG and its layer fixtures, receipts and Volume I review evidence |
+| [`lean4/LGGR/`](../lean4/LGGR/README.md) | Standalone Lake package: 235 theorems under Lean core |
+| [`code/rust/lggr/`](../code/rust/lggr/README.md) | Standalone crate `lggr_derivations`: 93 exact tests plus a path-map test |
+
 ## Architecture review checkpoint
 
 Start with the [short architecture review](../dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md).
@@ -1289,7 +1301,19 @@ What comes next is a plan. Arbitrary $k$-simplex cochain complexes for $k \ge 5$
 
 The active scope of [DER-48] is conditional size and growth bounds over the naturals. Its Rust checks include geometric-sum and coefficient-mass fixtures. The earlier operator-norm wording survives in Git history. Its geometric-sum declarations are also catalogued in [TFQ-0665]. The list-sum pack historically described as subdivision residual invariance is recorded in [TFQ-0671]. For products of $3 \times 3$ integer matrices, trace, determinant and the full characteristic polynomial are invariant under cyclic permutation of the word and under reversal with transpose, and non-cyclic reorderings can split trace and characteristic polynomial [DER-49].
 
-Beside the cochain strand, a factorized retraction is idempotent, and projected stillness is structurally distinct from the normal velocity residual [TFQ-0600]; an oblique tangent projector preserves all single-site marginals, is idempotent and annihilates 1-local variations [TFQ-0607]; higher-cell tangent isolation and support locality hold for degree-$k$ cochain projectors on finite cellular complexes [TFQ-0685]. One node is a refusal: the sequence $S(n)$ cannot be the Postnikov tower of a single space, because such towers preserve $\pi_0$ and $S(0)$, $S(1)$ differ there [TFQ-0520]. One concerns precision: a classifier working on thickened affine intervals avoids false verdicts by abstaining in the boundary zone [TFQ-0581].
+Beside the cochain strand, a Boolean retraction is idempotent, and a supplied ambient step can create a leftover while its projection looks unchanged [TFQ-0600]; an oblique tangent projector preserves all single-site marginals, is idempotent and annihilates 1-local variations [TFQ-0607]; higher-cell tangent isolation and support locality hold for degree-$k$ cochain projectors on finite cellular complexes [TFQ-0685]. One node is a refusal: the sequence $S(n)$ cannot be the Postnikov tower of a single space, because such towers preserve $\pi_0$ and $S(0)$, $S(1)$ differ there [TFQ-0520]. One concerns precision: a classifier working on thickened affine intervals avoids false verdicts by abstaining in the boundary zone [TFQ-0581].
+
+For binary pair marginals, the signed reconstruction and the existence of a nonnegative joint are separate checks. The isotropic family gives an exact minimum negative mass, and another report has a positive joint despite negative entries in its chosen section [DER-9159]. [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md).
+
+For noisy binary triangle reports with uniform singles, the three mismatch triangle inequalities and the perimeter bound give exact positive joint feasibility. Full pair support alone can pass on an infeasible report [DER-9160]. [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
+
+Retaining each fragment's feasible boundary interval detects incompatibility that separate success bits lose. For the supplied isotropic Bell reports the intervals overlap exactly at visibility at most one half; at three fifths each fragment succeeds separately but no common boundary completes both. This concerns a candidate reconstruction interface, and supplies no phase or physical selection rule [DER-9161]. [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md).
+
+Integer path discrepancy does not select a rational rotation. Within a supplied proper orthogonal transport model, a calibrated first component leaves two branches at 3/5, identical under the entire first-component history. A signed second calibrated component distinguishes them relative to its reference [DER-9162]. [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md).
+
+A finite reconstruction certificate can check its own metric and orbit without trusting the producer. Finite symmetry, inverse, isometry, basis and receipt equations yield a nondegenerate rational bilinear realization and shift invariance in the observed window. Both positive and indefinite examples are admitted. A nonsymmetric table that passed the old arithmetic checks is rejected independently; future operation remains supplied [DER-9163]. [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
+
+The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
 
 ### What is forced, what is admitted, what is missing
 
@@ -1705,6 +1729,14 @@ Two cycle charts with one shared root and one additional shared vertex attain th
 The paired-partner orbit supplies the four-return order. Shared staging and a common anchor preserve the pairing, while squared-coordinate readout descends for exactly the row-sparse matrices in the denominator-cleared comparison [DER-9153]. [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).
 
 A declared scalar field with the required normalized roots and unit pairs gives the same sector masses as the finite rational refinement. The checked lift recovers the conditional normalization statement with its carrier and phase inputs exposed [DER-9154, IMG-03]. [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
+
+For three supplied split cycles sharing a root and overlap, pairwise attainment yields one overlap value and a separate attaining potential for each. For four nonempty closed intervals, the twelve directed inequalities give a common point and each is needed in the specified grammar [DER-9155]. [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
+
+The Lean replay enumerates all 4,096 masks for the four-interval criterion. Its acceptance test is equivalent to soundness for arbitrary integer endpoints, and the unique accepted mask selects all twelve cross inequalities [DER-9158]. [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md).
+
+Pairwise joint attainment in a supplied finite family of split cycles gives one potential attaining every minimum when only the root and overlap are shared. Identifying another vertex can prevent joint attainment [DER-9156]. [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).
+
+On a supplied carrier whose charts share only the root and overlap, the costs of one jointly attaining potential give normalized weights equal to the squared coordinate masses under supplied rational roots and unit pairs [DER-9157]. [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).
 
 ## DAG index
 
@@ -2347,6 +2379,15 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
 | [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
+| [DER-9155 · Pairwise overlap for supplied repair charts](atlas_claim_ledger.md#der-9155) | DERIVED | Obstruction geometry | Yes |
+| [DER-9156 · Common repair on a carrier with two shared vertices](atlas_claim_ledger.md#der-9156) | DERIVED | Obstruction geometry | Yes |
+| [DER-9157 · Coordinate masses from jointly attained carrier costs](atlas_claim_ledger.md#der-9157) | DERIVED | Obstruction geometry | Yes |
+| [DER-9158 · Formal replay of the interval candidate search](atlas_claim_ledger.md#der-9158) | DERIVED | Obstruction geometry | Yes |
+| [DER-9159 · Signed reconstruction and positive joint feasibility](atlas_claim_ledger.md#der-9159) | DERIVED | Obstruction geometry | Yes |
+| [DER-9160 · Positive joint feasibility for noisy triangle marginals](atlas_claim_ledger.md#der-9160) | DERIVED | Obstruction geometry | Yes |
+| [DER-9161 · Shared-boundary feasibility for isotropic Bell fragments](atlas_claim_ledger.md#der-9161) | DERIVED | Obstruction geometry | Yes |
+| [DER-9162 · Generator freedom and calibrated transport identifiability](atlas_claim_ledger.md#der-9162) | DERIVED | Obstruction geometry | Yes |
+| [DER-9163 · Finite reconstruction certificate soundness](atlas_claim_ledger.md#der-9163) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory
@@ -2551,3 +2592,11 @@ The C19/C20 [recovery package](../dag/derivations/06_wdp/lggr_transport_recovery
 - Separate sector readouts and relative quarter turns in a two-coordinate pairing [DER-9201]
 - Finite sector calibration and the squared repair-cost obstruction [DER-9202]
 - Real pairing from separate repair minima and collapse through their total [DER-9203]
+
+<a id="projection-obstruction-v6-9-26-archive"></a>
+
+## Projection Obstruction v6.9.26 archive
+
+Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
+
+The archived paper package [projection_obstruction_paper](archive/projection_obstruction/projection_obstruction_paper/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) is reconstructed from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` together with the unique unexecuted 117-circuit IBM Open Plan QPU pilot from the former `projection_obstruction_taylor_review` folder ([protocol](archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md), [runner](archive/projection_obstruction/projection_obstruction_paper/code/republication/qpu_experiment.py)), with Rust numerical sweeps organized under [code/rust/](archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md) (`entropy_taylor.rs`, `graph_state_timing.rs`) and republication/PRA Python scripts consolidated under `code/republication/`. The standalone archive passes `verify_deposit.py` (`1,157` passed, `11` native tests deselected, `20` Mathlib theorems compiled under Lean `4.35.0`), `SignedCutCycle.lean` compiles under Lean `4.35.0` with `[propext]`, exact rational evidence scripts pass in standard and `-O` modes, both TeX manuscripts (`Pandoc 3.7.0.2`) and PDFs (`projection_obstruction.pdf` 84 pages and `docs/physical_review_a/manuscript.pdf` 6 pages via local `Tectonic 0.17.0`, `--only-cached`) build with clean log audits (`cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab plot while `cycle_comparison.csv` is tested), exact NumPy and Qiskit `2.6.2` `prepare` replay check all `117` QPU plan circuits, and the Rust sweeps match the archived CSVs after offline compilation against `anomalon`. Within the Atlas taxonomy, these archive artifacts sit beside the core `Lean 4.33.0` DAG nodes [TFQ-0325, TFQ-0600, TFQ-0609, TFQ-0611, TFQ-0613] without altering the core node buckets or module bindings. See [PO000-V6.9.26-ARCHIVE-SYNC](atlas_claim_ledger.md#po000-v6926-archive-sync) and [the reconstruction change log](atlas_change_log.md#2026-11-15--projection-obstruction-paper-reconstruction-v6926).

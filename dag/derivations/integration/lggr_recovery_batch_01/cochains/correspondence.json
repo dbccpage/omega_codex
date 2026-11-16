@@ -1,0 +1,107 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "cochains",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
+  "rows": [
+    {
+      "source_id": "LGGR-PVII-C-09",
+      "source_statement": "Dual annihilator $z = (1, 1, -1)$ and primal potential $(0, 1, 2)$ certify $\\min_{x \\in \\mathbb{Z}^3} \\|(1,1,1) - D_0 x\\|_1 = 1$.",
+      "omega_theorems": [
+        "triangle_repair_distance_one"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Dual (1,1,-1) gives repair distance at least 1, attained at (0,1,2)."
+    },
+    {
+      "source_id": "LGGR-PVII-C-10",
+      "source_statement": "$D_1 D_0 = 0$; $D_1(1, 1, 1) = 1 \\ne 0$ (closure failure on filled triangle); budget vector $(1, 1, 2) = D_0(0, 1, 2)$ is exact.",
+      "omega_theorems": [
+        "d1_d0_and_exactness"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Open coboundaries are cycles, the filled triangle has circulation 1, and (1,1,2) is exact."
+    },
+    {
+      "source_id": "LGGR-PVII-C-11",
+      "source_statement": "Left-inverse chain retraction ($G_1 D_T = D_S G_0$, $G_1 F_1 = I$) pulls back repairs and reflects source nonrepairability.",
+      "omega_theorems": [
+        "retraction_pulls_back_repairs",
+        "collision_blocks_left_inverse"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A left inverse pulls a target repair back to the source. The contrapositive is source nonrepairability. A collision blocks a left inverse."
+    },
+    {
+      "source_id": "LGGR-PVII-C-12",
+      "source_statement": "On a two-point fiber with target values $a \\le b$, any prediction $z$ incurs $2\\max(|a-z|, |b-z|) \\ge b - a$, attained at midpoint $m$.",
+      "omega_theorems": [
+        "observer_fiber_two_point_minimax"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Integer two-point fiber bound, including midpoint attainment. This row is not a real-valued fiber theorem."
+    },
+    {
+      "source_id": "LGGR-PVII-C-13",
+      "source_statement": "Scaled $m$-context packing identity $U - R = S - (mN - N)$ and constructive bound $CF(p) \\le (m - 1) N(q)$.",
+      "omega_theorems": [
+        "contextual_fraction_packing_mass_identity"
+      ],
+      "discharge": "partial",
+      "unresolved": "The scaled packing identity is proved. The general contextual-fraction supremum is not typed.",
+      "strength_note": "The scaled packing identity is proved. The general contextual-fraction supremum is not typed."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-09",
+      "source_statement": "Acyclic tree handoffs have zero circulation $D_1 = 0$, exact potential $(0, h_1, h_1 + h_2)$, and zero $\\ell^1$ repair cost.",
+      "omega_theorems": [
+        "open_chain_exactness"
+      ],
+      "discharge": "partial",
+      "unresolved": "An open two-edge chain is exact with repair 0. A general acyclic forest, and acyclicity implying a peeling order, are not proved.",
+      "strength_note": "An open two-edge chain is exact with repair 0. A general acyclic forest, and acyclicity implying a peeling order, are not proved."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-10",
+      "source_statement": "Incremental cycle closure obstruction: closing open chain with edge $h_3$ yields circulation $D_1 h = h_1 + h_2 - h_3 \\ne 0$ with dual witness $z = (1, 1, -1)$ certifying $\\ell^1$ repair distance $\\ge 1$.",
+      "omega_theorems": [
+        "cycle_closure_obstruction"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Nonzero chord circulation h1+h2-h3 forces repair distance at least 1."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-11",
+      "source_statement": "Boundary-sufficient gluing certifies composable LGGG: under conditional gluing hypotheses G1\u2013G4 and local passes, global integration passes with zero defect ($\\Delta_E = 0$).",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "G1-G4 boundary gluing is not a theorem in this batch.",
+      "strength_note": "G1-G4 boundary gluing is not a theorem in this batch."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-12",
+      "source_statement": "Boundary insufficiency forces defect: colliding fiber with divergent global outcomes forces at least one branch to incur $\\Delta_E = -1$ (LGGR).",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "No theorem was added for boundary insufficiency.",
+      "strength_note": "No theorem was added for boundary insufficiency."
+    }
+  ]
+}

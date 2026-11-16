@@ -65,6 +65,9 @@ _CHART_PROSE_CLAIMS = (
     "C4l",
 )
 PROSE_SUPPLEMENT_CLAIMS = (
+    'V6924-SCALED-CLIFFORD-LGGR', 'V6925-COSINE-TAYLOR-WINDOW',
+    'V6925-CUT-ENTROPY', 'V6926-SIGNED-CYCLE-ONSET',
+    'V6926-EXACT-RING-CONTROLS',
     'E-LIMITS', 'V65-METRIC', 'V65-PURE', 'V65-SUPPORT', 'V65-CUMULANT',
     'V65-DENSITY', 'V65-PHASE', 'V65-PREDICTION', 'V65-OBSERVABILITY',
     'V65-EXTENSION', 'V66-ONSET', 'V66-APPLICATIONS', 'V68-CANCELLATION',
@@ -219,6 +222,7 @@ REQUIRED_SOURCE_PATHS = {
             "retraction_geometry",
             "short_time_defect_numerical_certificate",
             "short_time_jets",
+            "signed_cut_purity",
             "so_k_3cell_benchmark",
             "transfer",
             "verify_certificate",
@@ -269,6 +273,7 @@ REQUIRED_SOURCE_PATHS = {
             "test_sharp_onset",
             "test_short_time_defect_numerical_certificate",
             "test_short_time_jets",
+            "test_signed_cut_purity",
             "test_so_k_3cell_benchmark",
             "test_tangent_certification_boundary",
             "test_theorem_falsification",
@@ -549,26 +554,15 @@ def verify_document(data: Any, package_root: Path) -> list[str]:
                                 errors.append(
                                     f"{prefix}.witness missing required covering-edge field {req_fld!r}"
                                 )
-                        if "raw_I" in witness and "bound" in witness:
-                            try:
-                                raw_val = float(witness["raw_I"])
-                                bound_val = float(witness["bound"])
-                                if raw_val < 0.0 or bound_val < 0.0:
-                                    errors.append(
-                                        f"{prefix}.witness: raw_I and bound must be non-negative"
-                                    )
-                                elif raw_val > bound_val:
-                                    errors.append(
-                                        f"{prefix}.witness: raw_I ({witness['raw_I']}) exceeds bound ({witness['bound']})"
-                                    )
-                            except ValueError:
-                                pass
-                        if "defect" in witness:
-                            defect_repr = str(witness["defect"]).strip()
-                            if "2" not in defect_repr:
-                                errors.append(
-                                    f"{prefix}.witness.defect ({defect_repr}) does not match declared covering-edge defect"
-                                )
+                        # This is a fixed one-edge fixture, not an arbitrary
+                        # expression language. Reconstruct 1*3-1, its absolute
+                        # value, and 2*|E|*max(|1|,|3|) independently. Requiring
+                        # canonical strings rejects NaN and substring forgeries
+                        # without evaluating receipt-supplied expressions.
+                        expected = {"defect": "[['2']]", "raw_I": "2", "bound": "6"}
+                        for field, value in expected.items():
+                            if witness.get(field) != value:
+                                errors.append(f"{prefix}.witness.{field} does not match declared covering-edge fixture ({value})")
         limitations = result.get("limitations")
         if not isinstance(limitations, list) or not all(
             isinstance(item, str) for item in limitations

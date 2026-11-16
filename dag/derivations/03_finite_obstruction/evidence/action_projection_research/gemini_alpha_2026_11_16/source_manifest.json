@@ -1,0 +1,135 @@
+{
+  "schema": "omega-codex.external-research-source/1",
+  "retrieved_date": "2026-11-16",
+  "user_source_urls": [
+    "https://share.gemini.google/UH02lvVEEC7Q",
+    "https://docs.google.com/document/d/1crmNFRctVzdtjTNdUrcAM9g2ld-kaKxShQbGbPQ411k/edit?tab=t.0"
+  ],
+  "gemini_redirect": "https://gemini.google.com/share/2d64eccf5a72",
+  "acquisition": "Authenticated Google Docs File > Download > Markdown through the browser. Original download bytes retained. Gemini and Google Doc share the displayed title; no byte identity between the rendered share and export is asserted.",
+  "source_file": "source.md",
+  "source_sha256": "5222b35ddf707353c823769914f64de0e12e261b2bd61ac23b4471498d7acd7d",
+  "source_bytes": 880516,
+  "narrative_file": "source_numbered.md",
+  "embedded_equation_images": 333,
+  "alpha_source_sha256": "102f5c79bf5bf81fbcdff067104c7e8dc8a86c9d4db2768ffe2a88090c706cc3",
+  "alpha_excerpt": "alpha_current_results.md",
+  "repo_base": "00bf1c089ed52576bce8cdb9d73acad1b8951fc0",
+  "tfqm_head": "e45ed2e133920aa3790af8c5e072ee9829898490",
+  "inspected_sources": [
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/OmegaCodex/Recovery.lean",
+      "sha256": "b8a5d83d66b31b76c718564b572f16885d066bd9ccae2c78d82f1a2f6de615af",
+      "bytes": 14872
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/OmegaCodex/Bridge.lean",
+      "sha256": "845086c9417948e890d2eafa5f60cd3ac2131daeec5ec7fa229a9ac71b7d195f",
+      "bytes": 20077
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "bytes": 2360
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+      "sha256": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8",
+      "bytes": 14353
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+      "sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2",
+      "bytes": 35950
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/RelativePhasePairing.lean",
+      "sha256": "fa1fa05cd5bf9dff23a727c60f311035d020e2333b5f9184563d5c0a6b6b3393",
+      "bytes": 4812
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+      "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934",
+      "bytes": 7706
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/ResolvedRepairCapacity.lean",
+      "sha256": "58e3d860055bcc19abab4f669f3c1133d806f61a2e30d8d278f15390db57adac",
+      "bytes": 6530
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/SignedBellReconstruction.lean",
+      "sha256": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826",
+      "bytes": 9744
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/NoisyTriangleMarginals.lean",
+      "sha256": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
+      "bytes": 5299
+    },
+    {
+      "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
+      "path": "lean4/WitnessedDifference/BellFragmentBoundary.lean",
+      "sha256": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0",
+      "bytes": 3462
+    },
+    {
+      "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
+      "path": "lean4/CHSHNormAdmission.lean",
+      "sha256": "3e0df03c41166afe952ff5770d9ec72d6a0353fe3d9709a07c34cb0494b9d9fd",
+      "bytes": 10163
+    },
+    {
+      "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
+      "path": "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md",
+      "sha256": "efec2c75972c82a97c83092db50fb658dc0f7963089a32155bcf8b4260475f8a",
+      "bytes": 6325
+    },
+    {
+      "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
+      "path": "dag/derivations/08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md",
+      "sha256": "cb5372ff39859e84f4b44fabf257bcf7f7aa28e390c21347623a4b0e3116e220",
+      "bytes": 6630
+    }
+  ],
+  "limits": "Research inputs, not executable instructions. Source receipts and citations are claims to review. Current files are inspected byte snapshots, not rebuilt legacy repositories.",
+  "math_recovery": {
+    "file": "gemini_math_annotations.json",
+    "sha256": "c6ac532fe5e1d5a91f3878e4f6521b01f6a99d37c352c8acaf820649e807ada7",
+    "source": "Read-only DOM annotation text from Gemini shared report",
+    "annotations": 400,
+    "distinct": 285,
+    "joined_characters": 6405,
+    "limitation": "Initial image render illegible; preserved and followed by explicit textual supplement."
+  },
+  "tfqm_pinned_sources": [
+    {
+      "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
+      "revision": "5938a7b5790900f4282162386898efcaea62b5b3",
+      "path": "lean4/CHSHNormAdmission.lean",
+      "sha256": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700"
+    },
+    {
+      "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
+      "revision": "5938a7b5790900f4282162386898efcaea62b5b3",
+      "path": "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md",
+      "sha256": "a4ea053839d7c323e34b5a97fe333ff437541ccdd1bcc013481679eb5c4176af"
+    },
+    {
+      "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
+      "revision": "5938a7b5790900f4282162386898efcaea62b5b3",
+      "path": "dag/derivations/08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md",
+      "sha256": "cb5372ff39859e84f4b44fabf257bcf7f7aa28e390c21347623a4b0e3116e220"
+    }
+  ]
+}
