@@ -1698,6 +1698,8 @@ For a supplied finite list in the constructed rational field Q, summation commut
 
 The finite repair results cover rational weight blocks and the joint attainment of cycle minima [DER-9136, DER-9137, DER-9138, DER-9139]. The supplied weights and repairs also support Gaussian-rational width, sector readouts, and a pairing that the aggregate repair cost can erase [DER-9200, DER-9201, DER-9202, DER-9203]. The paired-cycle and return derivations check polarization, the four-position identity, and the additional premises for an exact four-step orbit [DER-9144, DER-9145, DER-9146, DER-9147].
 
+Two supplied free partners on the same carrier can generate a four-step return through composition. Eight positions suffice and are necessary for that task in the indexed comparison [DER-9151]. [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2335,6 +2337,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9148 · Exact boundary receipt and replay preservation](atlas_claim_ledger.md#der-9148) | DERIVED | Floor | Yes |
 | [DER-9149 · Scoped receipt and a two-ended occurrence](atlas_claim_ledger.md#der-9149) | DERIVED | Floor | Yes |
 | [DER-9150 · Receipt-certified partners and incidence links](atlas_claim_ledger.md#der-9150) | DERIVED | Floor | Yes |
+| [DER-9151 · Exact four-step return from two supplied partners](atlas_claim_ledger.md#der-9151) | DERIVED | Outside models and analysis | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Exact four-step return from two supplied partners
+
+[DER-9151](atlas_claim_ledger.md#der-9151) · [Derivation](../dag/derivations/06_wdp/paired_partner_return/README.md).
+
 ## Receipt-certified partners and incidence links
 
 [DER-9150](atlas_claim_ledger.md#der-9150) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md).
