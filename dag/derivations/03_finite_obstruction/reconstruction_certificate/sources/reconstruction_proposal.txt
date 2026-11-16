@@ -1,0 +1,721 @@
+Yes: dropping condition 1 still gives a unique realization, with a nondegenerate indefinite metric instead of a positive-definite one. A correction first: my last message said the theorem and certificate were "above", but they were never sent, so they are included here.
+
+Theorem
+Let 
+G
+G be a symmetric rational 
+(
+m
++
+1
+)
+×
+(
+m
++
+1
+)
+(m+1)×(m+1) matrix with 
+G
+(
+i
++
+1
+,
+j
++
+1
+)
+=
+G
+(
+i
+,
+j
+)
+G(i+1,j+1)=G(i,j) and 
+rank
+⁡
+G
+=
+rank
+⁡
+G
+[
+0
+:
+m
+,
+0
+:
+m
+]
+=
+r
+>
+0
+rankG=rankG[0:m,0:m]=r>0. Then there exist a nondegenerate symmetric rational 
+H
+H on 
+Q
+r
+Q 
+r
+ , spanning vectors 
+v
+i
+v 
+i
+​
+ , and exactly one linear 
+T
+T with
+
+G
+i
+j
+=
+v
+i
+T
+H
+v
+j
+,
+T
+v
+i
+=
+v
+i
++
+1
+ 
+(
+i
+<
+m
+)
+,
+T
+T
+H
+T
+=
+H
+.
+G 
+ij
+​
+ =v 
+i
+T
+​
+ Hv 
+j
+​
+ ,Tv 
+i
+​
+ =v 
+i+1
+​
+  (i<m),T 
+T
+ HT=H.
+Minimality and uniqueness: 
+T
+T is invertible, no realization has dimension below 
+r
+r, and any two 
+r
+r-dimensional ones differ by a simultaneous rational isometry.
+Role of condition 1: 
+H
+H is positive definite if and only if 
+G
+G is positive semidefinite.
+Proof.
+
+Let 
+V
+=
+Q
+m
++
+1
+/
+rad
+⁡
+G
+V=Q 
+m+1
+ /radG with the induced form, which is nondegenerate of dimension 
+r
+r, and let 
+v
+i
+v 
+i
+​
+  be the image of 
+e
+i
+e 
+i
+​
+ .
+The Gram matrices of 
+v
+0
+,
+…
+,
+v
+m
+−
+1
+v 
+0
+​
+ ,…,v 
+m−1
+​
+  and of 
+v
+1
+,
+…
+,
+v
+m
+v 
+1
+​
+ ,…,v 
+m
+​
+  both equal the leading block, of rank 
+r
+r, so each family spans 
+V
+V.
+Define 
+T
+(
+∑
+i
+<
+m
+a
+i
+v
+i
+)
+=
+∑
+i
+<
+m
+a
+i
+v
+i
++
+1
+T(∑ 
+i<m
+​
+ a 
+i
+​
+ v 
+i
+​
+ )=∑ 
+i<m
+​
+ a 
+i
+​
+ v 
+i+1
+​
+ . If 
+∑
+a
+i
+v
+i
+=
+0
+∑a 
+i
+​
+ v 
+i
+​
+ =0, shift invariance makes 
+∑
+a
+i
+v
+i
++
+1
+∑a 
+i
+​
+ v 
+i+1
+​
+  orthogonal to 
+v
+1
+,
+…
+,
+v
+m
+v 
+1
+​
+ ,…,v 
+m
+​
+ , hence zero. So 
+T
+T is well defined.
+T
+T preserves the form by shift invariance, so it is injective and invertible. It is unique because 
+v
+0
+,
+…
+,
+v
+m
+−
+1
+v 
+0
+​
+ ,…,v 
+m−1
+​
+  span.
+Any other 
+r
+r-dimensional realization has the same linear relations among its vectors (those in 
+rad
+⁡
+G
+radG), so 
+v
+i
+↦
+v
+i
+′
+v 
+i
+​
+ ↦v 
+i
+′
+​
+  is an isometry intertwining the maps.
+v
+0
+v 
+0
+​
+  is cyclic for 
+T
+T, so 
+v
+0
+,
+…
+,
+v
+r
+−
+1
+v 
+0
+​
+ ,…,v 
+r−1
+​
+  is a basis. In that basis 
+H
+H is the leading 
+r
+×
+r
+r×r block of 
+G
+G and 
+T
+T is a companion matrix. No square roots occur.
+Certificate
+The certificate is 
+(
+r
+,
+p
+)
+(r,p) with 
+p
+∈
+Q
+r
+p∈Q 
+r
+  solving 
+H
+p
+=
+(
+G
+0
+r
+,
+…
+,
+G
+r
+−
+1
+,
+r
+)
+T
+Hp=(G 
+0r
+​
+ ,…,G 
+r−1,r
+​
+ ) 
+T
+ . A checker needs only 
+G
+G and 
+(
+r
+,
+p
+)
+(r,p):
+
+Check 
+1
+≤
+r
+≤
+m
+1≤r≤m and that 
+H
+=
+G
+[
+0
+:
+r
+,
+0
+:
+r
+]
+H=G[0:r,0:r] is nonsingular (all elimination pivots positive in the positive case).
+Form the companion matrix 
+T
+T with last column 
+p
+p and check 
+T
+T
+H
+T
+=
+H
+T 
+T
+ HT=H.
+Check 
+G
+i
+j
+=
+(
+T
+i
+e
+0
+)
+T
+H
+(
+T
+j
+e
+0
+)
+G 
+ij
+​
+ =(T 
+i
+ e 
+0
+​
+ ) 
+T
+ H(T 
+j
+ e 
+0
+​
+ ) for all 
+i
+,
+j
+≤
+m
+i,j≤m.
+Passing these checks implies conditions 2 and 3, and condition 1 when 
+H
+H is positive definite. The model's next value is
+
+G
+(
+0
+,
+m
++
+1
+)
+=
+∑
+i
+<
+r
+p
+i
+ 
+G
+(
+0
+,
+ 
+m
++
+1
+−
+r
++
+i
+)
+.
+G(0,m+1)= 
+i<r
+∑
+​
+ p 
+i
+​
+ G(0,m+1−r+i).
+Exact examples
+All of these ran in Rust with exact rationals and passed. 
+
+Receipts, as lags 
+G
+(
+0
+,
+k
+)
+G(0,k)	Metric	
+r
+r	
+p
+p	Model 
+G
+(
+0
+,
+m
++
+1
+)
+G(0,m+1)
+2, 1, −1	positive	2	(−1, 1)	−2
+1, 3/5, −7/25	positive	2	(−1, 6/5)	−117/125
+1, 0, 0, 1	positive	3	(1, 0, 0)	0
+1, 1	positive	1	(1)	1
+1, 2, 1	indefinite	2	(1, 0)	2
+1, 5/4, 17/8	indefinite	2	(−1, 5/2)	65/16
+0, 1, 0	indefinite	2	(1, 0)	1
+The indefinite rows are the answer to your question: the same certificate passes unchanged. 
+
+What each condition buys
+Without condition 1: existence and uniqueness survive, but positivity is lost. Lags 1, 2, 1 violate Cauchy–Schwarz, so no positive-definite 
+H
+H exists. Lags 0, 1, 0 make every state null. Lags 1, 5/4, 17/8 give a boost-like map whose comparisons grow. 
+ 
+Without condition 2: no map exists at all. In the 
+4
+×
+4
+4×4 matrix with rows (1,0,1,1), (0,1,0,0), (1,0,1,1), (1,0,1,1), columns 0 and 2 agree, so 
+v
+2
+=
+v
+0
+v 
+2
+​
+ =v 
+0
+​
+ , but columns 1 and 3 differ, so 
+v
+3
+≠
+v
+1
+v 
+3
+​
+ 
+
+=v 
+1
+​
+ .
+Without condition 3: existence survives but uniqueness fails. For 
+G
+=
+I
+2
+G=I 
+2
+​
+ , two isometries carry 
+v
+0
+v 
+0
+​
+  to 
+v
+1
+v 
+1
+​
+  and predict 
+G
+(
+0
+,
+2
+)
+=
++
+1
+G(0,2)=+1 and 
+−
+1
+−1. 
+Uniqueness is not extrapolation
+The theorem says the supplied receipts fit exactly one linear isometric model. It does not say the labelled operation is that map.
+
+On the first example, a fixed non-linear operation that agrees with 
+T
+T on 
+v
+0
+,
+v
+1
+v 
+0
+​
+ ,v 
+1
+​
+  and sends 
+v
+2
+v 
+2
+​
+  back to 
+v
+0
+v 
+0
+​
+  reproduces every supplied receipt. It gives 
+G
+(
+0
+,
+3
+)
+=
+2
+G(0,3)=2 where the linear model gives 
+−
+2
+−2. 
+ It breaks shift invariance only at 
+G
+(
+2
+,
+3
+)
+G(2,3), which was never supplied.
+
+The assumption that authorizes extrapolation is that the extended record, including 
+x
+m
++
+1
+x 
+m+1
+​
+ , is still shift-invariant and still positive semidefinite. Under that assumption the value above is forced, because the kernel relation of the singular 
+G
+G propagates one step. In the indefinite case, positivity must be replaced by "the rank stays 
+r
+r". Both are assumptions about comparisons not yet made. The proofs of these two statements are mine and are not machine-checked.
+
+The finite discriminating experiment is to measure 
+G
+(
+0
+,
+m
++
+1
+)
+G(0,m+1) and 
+G
+(
+m
+,
+m
++
+1
+)
+G(m,m+1) directly.
+
+Notes on the run
+Rust was not installed, so I put a temporary toolchain under /tmp; it will not persist.
+The earlier countermodel file, which I had reported as uncompiled, now compiles and passes too. 
+The checker's metric test was relaxed from "positive definite" to "nonsingular" for the indefinite cases; positivity is still tested separately as condition 1.

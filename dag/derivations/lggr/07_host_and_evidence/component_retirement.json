@@ -1,0 +1,565 @@
+{
+  "schema": "lggr.component_retirement.v1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "source_state": "working tree before removal; includes earlier authorized path corrections",
+  "authority_effect": "None",
+  "scope": "Only learn and lggr_guard, plus their obsolete tests and active references. No Omega migration or new theorem is claimed.",
+  "rust_bindings": [
+    {
+      "path": "code/rust/src/finite_cases.rs",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C02",
+        "LGGR-C11",
+        "LGGR-C29",
+        "LGGR-C31",
+        "LGGR-C05",
+        "LGGR-C07",
+        "LGGR-C08",
+        "LGGR-C10",
+        "LGGR-C22",
+        "LGGR-C23",
+        "LGGR-C32",
+        "LGGR-C34"
+      ]
+    },
+    {
+      "path": "code/rust/src/selectors.rs",
+      "claim_ids": [
+        "LGGR-C32",
+        "LGGR-C33",
+        "LGGR-C34"
+      ]
+    }
+  ],
+  "source_dispositions": [
+    {
+      "source": "learn/GLOSSARY.md",
+      "sha256": "3e9884b9139a3e39710ccf5cff79946b846da11269d0a7d6b1777b12ea868cf5",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/HARNESS_CONTRACT.md",
+      "sha256": "0c9b9bcf5a3e6a44a7053bfb66a0c41c843f7dec422fd894838577762536bda2",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/README.md",
+      "sha256": "adb5a153a58132291a19c444f617b8f0cb577c9c3979e6bac06ab63ab530ae67",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/__init__.py",
+      "sha256": "7324d39694031ffb76c8550a9c283a277492681cdc432eb423cc78dc85c941fd",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/check.py",
+      "sha256": "05864203088a9ac549284f79d979a4ae5ac064feab7ced16c0c13ec375b37604",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/csharp/LggrSidecar.cs",
+      "sha256": "1f80f61981f5b50660db3a94463480f44f09d74f3827956471fb7f1e51a61090",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/csharp/LggrSidecar.csproj",
+      "sha256": "58dfd4a70b110c30547347cc8671342880623be2e2b38023f0c68a1dc7ab71cd",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/guides/00_where_lggr_fits.md",
+      "sha256": "635e8b7514caef06edc3894c8eaa676e3cc5db6978243cd81a0dc120ee3192a2",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/guides/01_report_collision.md",
+      "sha256": "cd759eafc22b24a3af4303a2ec0ad4eced187feb9d31ab9170518cc82b04bc27",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/guides/02_authority_firewall.md",
+      "sha256": "d21ceffdb7decc1d0ff58a60045beba618fd426214015bff8c4af086cdedbaf0",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/guides/03_collision_guided_checks.md",
+      "sha256": "ca7d8d3cc18f067cb3486c81b222ae54b497934e39c517c8fb37722509e93cb7",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/guides/04_checked_memory.md",
+      "sha256": "bf61b8cfae85b3478cf734752a90e713f814df1bbfd883ca013ff99158e76be1",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/harness_adapter.py",
+      "sha256": "c00af59b3c92a7d43eaeac44ce1a82a57632d5569dc8211083138913e5826cdc",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/img/authority_firewall.svg",
+      "sha256": "d35007d36702e708bcb9744941ad87de02f719ed4b4acf5c3ff35024ca5ad143",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C12",
+        "LGGR-C13"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/img/check_selection.svg",
+      "sha256": "316ade812031606a78f99461534559baf97a33c889d5d685fed6a262f06a4bf8",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/img/checked_memory.svg",
+      "sha256": "094c689e415e294fbbafdcc202a413f9d91e24ed0f392c409fddb40ea8f929ca",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C13"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/img/harness_map.svg",
+      "sha256": "feca06cd9d47b657600ffe07a8db4bf6cc758ee118491ca9d1d61e8721b0b755",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/img/lggr_in_one_picture.svg",
+      "sha256": "2c58ca0038add318e112c9f6daebae3033409258e3cf25348a32d8690e1d9c0a",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/img/prefix_vs_endpoint.svg",
+      "sha256": "9d885c5b808b2a09452936d5a089e13db230424ed63736d286362a1493713452",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/img/report_collision.svg",
+      "sha256": "3aa2cac75dc7d809b71ee3259299fb7d12ec525f2702c9393c8f320ce4f05efe",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/img/three_stops.svg",
+      "sha256": "a82652666f440cbbea9d7ca750572990b4c2960e2cfb815b91f9e8e989734c1a",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/lessons/00_name_the_question.py",
+      "sha256": "07f51665ef2a51f345ed3dbad6d1b5b0ca657f245bbb6ccd0a0eee6cc8ad4b4a",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/lessons/01_same_summary_different_job.py",
+      "sha256": "e2f1acb62a37ca56da5a3779983055387d343bc786f11edab58ad00b72317247",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C11"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/02_local_green_is_not_global.py",
+      "sha256": "78d34926fa0ace1786b47b6c525e6a95a27bf830e1853649c10521a3c6d6c13e",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C05"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/03_prefix_is_not_endpoint.py",
+      "sha256": "10b78b7b1359fcbf8d4a6b8463aad01cf60c9026790b6f63f44b53cdf99daaa9",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C07",
+        "LGGR-C08",
+        "LGGR-C10"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/04_the_review_cycle.py",
+      "sha256": "170fbb1ba19588c42292b5e97c5c09e74c91a3f7be424b7acc270552ea277698",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C16",
+        "LGGR-C17"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/05_moving_the_ledger.py",
+      "sha256": "717f6528b63c6a279a274221b3205b6fe52ad94d6b39a46c56f155a045d0fc73",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C19",
+        "LGGR-C20"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/06_a_boundary_that_holds.py",
+      "sha256": "a3151c2b7135c47a2b2814e5a225afe4f2c111f1271f71e9d936ee731cd24198",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C02",
+        "LGGR-C29",
+        "LGGR-C31"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/07_recursion_on_a_fixed_report.py",
+      "sha256": "b8da23ea01f5a0e7d7dd1d5d6aa4439de9ae4d211adc77d12d0aaa8556af3c37",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C22",
+        "LGGR-C23"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/08_three_ways_a_loop_stops.py",
+      "sha256": "2e2ed158f8808e0dcfe5144fd7269baa63931c79b4e20b2daa4f0d016b18794b",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C10",
+        "LGGR-C17"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/lessons/09_the_pass_comes_from_outside.py",
+      "sha256": "17782a01608575b783fc1534a50a0ed928b9fd3c7ed2a5c3bcc0906e67e282b3",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C12",
+        "LGGR-C13"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/recipes/__init__.py",
+      "sha256": "4fdceb56f84e9e9b03f34f77898a3df55a64a120bf8d1732a2c4c53a0d0d2177",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/recipes/authority_firewall.py",
+      "sha256": "c0197b2b524b452d7db9e5f88d7c110ff6df20d51a11cdb0df3c5ae320a9be01",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C12",
+        "LGGR-C13"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/recipes/check_selector.py",
+      "sha256": "1296a864be0dba43cfd7fdda2df26e460709fb4953a6586c399a32968b45b8fc",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C32",
+        "LGGR-C34"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/recipes/checked_memory.py",
+      "sha256": "ab614b16f89aa14b1757ed1b295a6e3c87fbd79eb2e9e2c41da75af421ea341e",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C13"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/recipes/collision_guard.py",
+      "sha256": "6aed3f66c0b9b95a4b58a5ad57aff8c706869f768820b90596c61f5c3ef4c15e",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C11"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/sidecar.py",
+      "sha256": "3589f7179ea4d41c73ee8e5c0cd519a9b82cda3851a0682bd64f4f0ad127f971",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/support.py",
+      "sha256": "af872b86c05474e74e2635c4903faf1c1c904eb6a7f8a2fc921ea7d964f33e78",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/traces/00_local_passes.json",
+      "sha256": "bd45c136f6cc7cec761e5204c788267d13c1e089b48fd703fdba1f10c103bc19",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "learn/traces/01_collision.json",
+      "sha256": "2a95e4fd82a4713eee6e813dc455d974f51ff46bc1cc2bf8146fe5d2333a3e4e",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C11"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/02_defects.json",
+      "sha256": "97be9154d1ca36c73f23097b1ca65701e79f795b34495a14877703c040a2af4f",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C05"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/03_histories.json",
+      "sha256": "82000c34b488d7696e22a59175b47fb27b126002c62075752767acd749cf2b20",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C07",
+        "LGGR-C08",
+        "LGGR-C10"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/04_cycle.json",
+      "sha256": "b2c982bdbf089199d86f6dbf41f4b38a48df131fbefbbcf3494134e83bb91193",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C16",
+        "LGGR-C17"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/05_examples.json",
+      "sha256": "31570dafca1c7566b7db5c00a3621cf26ebbc3b1daf32647c5ebe6c0c271d658",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C19",
+        "LGGR-C20"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/06_swarm.json",
+      "sha256": "05011a6515289669bce3019625df93eaf1dc11161e08b922e2033e71ae37c13c",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C02",
+        "LGGR-C29",
+        "LGGR-C31"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/07_generations.json",
+      "sha256": "f021202c16fac85fb127223e4d45551f65304334d5edebfe4c537709d72709e1",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C22",
+        "LGGR-C23"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/08_stops.json",
+      "sha256": "f1440f1635a381617a2e9a2d382ba7d10dbcc208a6f3de79ca070cf7404d622e",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C10",
+        "LGGR-C17"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "learn/traces/09_outside.json",
+      "sha256": "e2725a5839c08c6f168fb008b60b81b53c946b7ff490bf6efcb0f1d652bb19f6",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C12",
+        "LGGR-C13"
+      ],
+      "reason": "Retain or reuse only the finite mathematical component; remove lesson UI, wire/status adapters and application policy."
+    },
+    {
+      "source": "lggr_guard/LEDGER.md",
+      "sha256": "2371a1c8866e95b5819ac55d34ee5a1aec8a2158ede0cb4ea3f4ea06b1f3615d",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/README.md",
+      "sha256": "154573ffa0cdf4c35996e2b60ece5622b9ad72753c2ea863d2308ea00e41090a",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/__init__.py",
+      "sha256": "6ba3a4bcd8600f2c65ea5eacb5fa0e575a61519e5d0de33e4c0ec4bee38d9d10",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/__main__.py",
+      "sha256": "e44ea991b1784fae0737f1a8fb9c3af92b4fd32336f47620dbb6e2e2368a0748",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/compose.py",
+      "sha256": "af03da96684b9a20f149aa257752742e7a006db1d07718821dce9760a8bd365d",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C05",
+        "LGGR-C08",
+        "LGGR-C10"
+      ],
+      "reason": "Retain finite composition and exact drift cases; discard callback framework, behavior-policy rules and hosted reviewer service."
+    },
+    {
+      "source": "lggr_guard/demo.py",
+      "sha256": "0c15e118429b9af9069712c2203f5b0aa993991b064e2e0078b59ed2cf148b8c",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C05",
+        "LGGR-C08",
+        "LGGR-C10"
+      ],
+      "reason": "Retain finite composition and exact drift cases; discard callback framework, behavior-policy rules and hosted reviewer service."
+    },
+    {
+      "source": "lggr_guard/frozen.py",
+      "sha256": "6137b9c5395e586259a75ce8e076d918418a973300e744a787de5d8c9a7eaeaf",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/gate.py",
+      "sha256": "c84ce66eb812294204ad9e8c18d44033ca2423e9e3e99c8ad9f28e0fe805a509",
+      "disposition": "MATHEMATICS_REUSED_APPLICATION_REMOVED",
+      "claim_ids": [
+        "LGGR-C01",
+        "LGGR-C05",
+        "LGGR-C10",
+        "LGGR-C11"
+      ],
+      "reason": "Reuse existing collision, defect and prefix kernels; delete application gate, blame search and merge authorization policy."
+    },
+    {
+      "source": "lggr_guard/git.py",
+      "sha256": "25a17bc827a662a8028ce575ad8fcef1e57258a13c2e181f5e3c4ce455eaddc4",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/ledger.py",
+      "sha256": "6fb7f057502c3e0792742b2f55e0b67b4d943c016e9572194a854f6a471bc2ef",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/ledger_cli.py",
+      "sha256": "f68ea7d3ca928b5820e5968c874c885b671606749c1c0ffa7b39f2924c467f40",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/ledger_demo.py",
+      "sha256": "631e0021e9ea5818f0d175853e3ab0c7396e55ce1fabfc9e256a1ff8893683c6",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/log.py",
+      "sha256": "6e0027ecaceeb891e954681de8da3b1e6a3318c9c3d434fc72410dced0ec7abd",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/model.py",
+      "sha256": "05a8e60962402e609776d5beda6e4b22dc0ce4c58c667f786afe450ae8c18d3d",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    },
+    {
+      "source": "lggr_guard/replay.py",
+      "sha256": "188b2cfd0849aa6c5da938dd4ecb2701b4579f602c595c21844d1510510a4be8",
+      "disposition": "REMOVED_NON_DERIVATION",
+      "claim_ids": [],
+      "reason": "Delete application/presentation/support artifact; no standalone derivation is claimed."
+    }
+  ]
+}

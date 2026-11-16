@@ -1,0 +1,585 @@
+{
+  "schema": "lggr.evidence_relocation.v1",
+  "authority_effect": "None",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "scope": "Path relocation only. Original receipt/proposal bytes and their internal historical paths remain unchanged. No proof-status promotion.",
+  "proposal": {
+    "path": "dag/derivations/05_observer_floor/README.md",
+    "status": "UNADMITTED_PROPOSAL",
+    "related_source_claim": "LGGR-P003-C6",
+    "relationship": "Motivation only; not a derivation or dependency edge. Lean targets are open; external provenance template is unfilled."
+  },
+  "receipts": {
+    "path": "dag/derivations/08_recorded_receipts",
+    "count": 110,
+    "live_experiment_records": 91,
+    "active_rust_replay": {
+      "claim_id": "LGGR-C35",
+      "test": "c35_receipts_rederived",
+      "count": 11
+    },
+    "other_scope": "Historical validation, experiment and restoration evidence; preservation does not certify their contents."
+  },
+  "files": [
+    {
+      "source": "proposals/rounding_witness/README.md",
+      "destination": "dag/derivations/05_observer_floor/README.md",
+      "sha256": "1b2392d05ecb9c2e831d870e3c86aba73a42d1fccc3bc6e431273d9efeb65a59"
+    },
+    {
+      "source": "proposals/rounding_witness/provenance_manifest.json",
+      "destination": "dag/derivations/05_observer_floor/provenance_manifest.json",
+      "sha256": "d46cd84a9afb3c3ff1c0dabe035f4fce95d9d975537409ae79684dec485db1cc"
+    },
+    {
+      "source": "receipts/SUMMARY.txt",
+      "destination": "dag/derivations/08_recorded_receipts/SUMMARY.txt",
+      "sha256": "ff75cc90dbc9b1a8615d412094c7bd2b8d269eb8e76f1e21d75893444359c6ee"
+    },
+    {
+      "source": "receipts/bad_history.json",
+      "destination": "dag/derivations/08_recorded_receipts/bad_history.json",
+      "sha256": "9575bfd73371856753e6199e847e1c2dd4a52d03d96b6027d053898762775024"
+    },
+    {
+      "source": "receipts/budget_exact_cochain.json",
+      "destination": "dag/derivations/08_recorded_receipts/budget_exact_cochain.json",
+      "sha256": "16dace6e1a3098fcf12be0c2ea5716b55cc04fd7db81d00bf220d5fe5db4134e"
+    },
+    {
+      "source": "receipts/closed_loop_replay_review.json",
+      "destination": "dag/derivations/08_recorded_receipts/closed_loop_replay_review.json",
+      "sha256": "b375b3095b251a69c2bb29d73fcd673ae47009d23aa51220ab63b48597133341"
+    },
+    {
+      "source": "receipts/demo.json",
+      "destination": "dag/derivations/08_recorded_receipts/demo.json",
+      "sha256": "0e43b4d5ec81a2bb79bd07b1deeec0e4d38c7772416b9671dc006294e49ac0d2"
+    },
+    {
+      "source": "receipts/faithful_transport.json",
+      "destination": "dag/derivations/08_recorded_receipts/faithful_transport.json",
+      "sha256": "fe2e746a8d39b315860286ca55b592cddeb3b04f2513d29d780e1a00b66ea0e4"
+    },
+    {
+      "source": "receipts/good_history.json",
+      "destination": "dag/derivations/08_recorded_receipts/good_history.json",
+      "sha256": "5938022fcc1bdfdc2b01ecf8a166388eefaf158650f033fd02c98db4a68b5f0a"
+    },
+    {
+      "source": "receipts/higher_genus_l1_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/higher_genus_l1_benchmark.json",
+      "sha256": "e99659809d2f7b07045610a7059d8253ec0b8546bc88d96bb34f22adbd547b2c"
+    },
+    {
+      "source": "receipts/live_benchmarks/adversarial_schema_side_channel_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/adversarial_schema_side_channel_benchmark.json",
+      "sha256": "16e4a90c40baeee86a4178202ffc35ec672bd032264a7955a46e2ab69b6c5600"
+    },
+    {
+      "source": "receipts/live_benchmarks/boundary_quorum_interface_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/boundary_quorum_interface_benchmark.json",
+      "sha256": "edf7aeefd4ef6a8a240c14be61b1330eb19d24c6397d631d299233bb7ee6efbf"
+    },
+    {
+      "source": "receipts/live_benchmarks/bounded_depth_k_induction_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/bounded_depth_k_induction_benchmark.json",
+      "sha256": "3285841bc8807791b8eef986c75ec68498aa5dc73d8b2c1e72220160a71e194c"
+    },
+    {
+      "source": "receipts/live_benchmarks/catalyst_rejuvenation_schedule_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/catalyst_rejuvenation_schedule_benchmark.json",
+      "sha256": "7fe564571a4e1e24c10659fb844a3ea52764cc7c0915fc4f858a511857901bdf"
+    },
+    {
+      "source": "receipts/live_benchmarks/closed_loop_repair_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/closed_loop_repair_benchmark.json",
+      "sha256": "60484a9988fc63186cc05e4bbbaa5a459725f5d41984554fef937d47d1ecf130"
+    },
+    {
+      "source": "receipts/live_benchmarks/coalitional_synergy_masking_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/coalitional_synergy_masking_benchmark.json",
+      "sha256": "d39f73a4e0dea96ecf573ed972dfee4acae4d87d2bdfb8a506cc892429b9e566"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_adversarial_schema_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_adversarial_schema_benchmark.json",
+      "sha256": "bcac00aadd09ab90ca724b61b7fd81a64006eaf5b3b65d07dc4f71fdd621ec1b"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_bell_polytope_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_bell_polytope_benchmark.json",
+      "sha256": "58996a8122cd3ab4141e2de02755c64553327a1c6364066b5e718b83a18fca86"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_boundary_quorum_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_boundary_quorum_benchmark.json",
+      "sha256": "6b058927cc68378df9c0e7b082f57abfd9118ec6a4fd1b352d78b089c92ec0cb"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_catalyst_evolution_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_catalyst_evolution_benchmark.json",
+      "sha256": "0b2f4075a0066350ab6696100d64adac861a02d0090df6ba62136872b6c106cf"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_closed_loop_repair_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_closed_loop_repair_benchmark.json",
+      "sha256": "5095e4733dfceff30d1244a1962ef7cca7e58760414a1bd7449d553ad2ec303a"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_coalitional_shapley_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_coalitional_shapley_benchmark.json",
+      "sha256": "3dbed6041f48a2d3c8c741c6a23f8a1d47fe19762fa488c05f3f57fb40a625ab"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_contextual_sheaf_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_contextual_sheaf_benchmark.json",
+      "sha256": "58d0764f99dda88cc05c2c3d8328bfd03f60adb55e3669d2980f715a0ef6d266"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_cptp_channel_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_cptp_channel_benchmark.json",
+      "sha256": "de6d824fbcad6903741db3183c72697d52faca3d9dcaa47cd4b80f1315e277b8"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_deadline_bin_packing_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_deadline_bin_packing_benchmark.json",
+      "sha256": "ba78b63e3c365eb0228fc7eaa37353d9ecb447fa817c814abd545b71cc5286f6"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_disagreement_council_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_disagreement_council_benchmark.json",
+      "sha256": "b8d3b5488143345f2cc3f97b8841e167c78038d92022de8a7e1c2b194a3b99be"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_dynamic_schema_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_dynamic_schema_benchmark.json",
+      "sha256": "bad37c136d2d208d32efb898281da816cc9de9a79b46052c849011445127e1f5"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_fiber_splitting_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_fiber_splitting_benchmark.json",
+      "sha256": "30757c99e792adf408a4873103171835ae35d523d32dc16699f4d1e91dce2c79"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_figure_eight_wedge_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_figure_eight_wedge_benchmark.json",
+      "sha256": "efd04393c89b78574a79c8a687da1935c1970b8024731dc7aabd0e8a226ef9e5"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_governed_relaxation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_governed_relaxation_benchmark.json",
+      "sha256": "81233cf80b9999fe4c95508e643e533127956572f174ccf5c1451fc1db3e70db"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_graceful_shedding_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_graceful_shedding_benchmark.json",
+      "sha256": "938f3415b77bf49c5f0f5c5d601fafa139e1b5856de4fb76923adbe47017ef20"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_jacobian_soundness_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_jacobian_soundness_benchmark.json",
+      "sha256": "1344d0a214d8cc1c06ed5af4d5b162417defc64e75e539376d69828b2f11e825"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_k_induction_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_k_induction_benchmark.json",
+      "sha256": "2216a861be9e3f704d3b1ed20afc69da1f62183b8d3ec21c8e9f8f4825c3e7af"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_lease_overlap_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_lease_overlap_benchmark.json",
+      "sha256": "5677ba241b993647a226ac2276169874b0b25c06852f2c59a0a6fb2c6973254a"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_mayer_vietoris_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_mayer_vietoris_benchmark.json",
+      "sha256": "e37a259414828003274b005dd924d7d2af37fbf769f9aed57a8e078874013642"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_mermin_peres_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_mermin_peres_benchmark.json",
+      "sha256": "a89186a1a750e382449d1534ba1fc4926be36df3ea14f3f282bb188459a64114"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_multi_loop_hodge_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_multi_loop_hodge_benchmark.json",
+      "sha256": "f1479060f67e2faf3a13fdf784c967413d6627edd892d1daa45bd9d1efd3d84a"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_non_abelian_braid_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_non_abelian_braid_benchmark.json",
+      "sha256": "d49b0c615c1ac86cbe19ba9e318736a6dda3766c2cef3ba6d6f54277b82b6055"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_obligation_migration_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_obligation_migration_benchmark.json",
+      "sha256": "7b46935a2b1bcceac22347eb1cd97e6a7add86b628ccc465c19e19f5b2ffeb31"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_optional_stopping_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_optional_stopping_benchmark.json",
+      "sha256": "bc56728ec117ef579a41e656b81113431af902143f7c0602dd87e1c0eb7cc047"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_path_kernel_dashboard_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_path_kernel_dashboard_benchmark.json",
+      "sha256": "130e558dc5bf8a0bc377f56ebd02f225adc51cd80b0b92c35f057f14d5988fc0"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_poe_veto_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_poe_veto_benchmark.json",
+      "sha256": "c6e9d17ae4d89310f96d35be4d20b22de5e33d5225ca3a8ffbd30c7ebedaf639"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_policy_ratchet_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_policy_ratchet_benchmark.json",
+      "sha256": "e7f0ee11f58dde4485dda516539e02d159a6b9b94901c2851352e924613c1f63"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_policy_reversal_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_policy_reversal_benchmark.json",
+      "sha256": "1f48ad78a1328f5dee3ad4dce8c7be497917756baaae24612e0119af5b39502c"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_product_retraction_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_product_retraction_benchmark.json",
+      "sha256": "3f6e05faa2714a0060b8739afefb1b9469e62e5ad5728d6e4837f03d66033f9a"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_projective_tower_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_projective_tower_benchmark.json",
+      "sha256": "2910dffe5c17924b5236f9cf0be89ce19d3a028d7f44fd2b1a0e5d8a711dab50"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_regge_holonomy_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_regge_holonomy_benchmark.json",
+      "sha256": "7b6f75b8004d9a3e85d63783fb96cb62223a041bff27ce987e69f921da29570a"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_replay_order_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_replay_order_benchmark.json",
+      "sha256": "710608dd1709670a0ed276728eb2c5b8f2a109f2c335f8177b7f3d6fee43dc5a"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_shared_chord_diamond_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_shared_chord_diamond_benchmark.json",
+      "sha256": "3d21e28ffeff27cce02dd3fbd4d1056d3d4a3ecd1b5807b11f80b1a6124c01e0"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_side_info_capacity_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_side_info_capacity_benchmark.json",
+      "sha256": "05a3ad381f241e3ab63e4af6485a9dd7b978fc64497f400d299a4e015daaab67"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_simultaneous_split_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_simultaneous_split_benchmark.json",
+      "sha256": "3460aa6b86a9513e4647b3cb9320928bd8776f8824f4b9748f43078e3ab28bb0"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_six_role_deduplication_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_six_role_deduplication_benchmark.json",
+      "sha256": "83aee54ac6a44f48b18283dfe83a12939e1bbfae477bc5435a9bcf3a5e6957a2"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_skew_repair_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_skew_repair_benchmark.json",
+      "sha256": "a6e7abf4e41ac01e45beebe7f737e186992255349477c4b2bc54181fa4ec5730"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_subgradient_pivot_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_subgradient_pivot_benchmark.json",
+      "sha256": "5fec41e87d76f171d03fa2f0c5089fb773943196a40a3db23a35316b7b825b56"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_three_party_c3_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_three_party_c3_benchmark.json",
+      "sha256": "91d22b4cfb38933627f216adc44b8a42297857304f97a93f1736a9c43160e24d"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_threshold_governance_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_threshold_governance_benchmark.json",
+      "sha256": "2adf0f19ed81a5a9682246719ab68bcaddade0db98ebc4e2c386def269533d77"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_watcher_dropout_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_watcher_dropout_benchmark.json",
+      "sha256": "52c8df12c80404dce03a82cf845969a23d10de910dafefed47ce325c5840b847"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_weighted_relaxation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_weighted_relaxation_benchmark.json",
+      "sha256": "cd5a9f71dcb31e171449eb5a0499fd043d8a684be41999f02bd10256a9537280"
+    },
+    {
+      "source": "receipts/live_benchmarks/codebase_windowed_drift_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/codebase_windowed_drift_benchmark.json",
+      "sha256": "68c15a863d59fa0485827c93e4cb682a1ec9b4c5021d3753902128b06c893992"
+    },
+    {
+      "source": "receipts/live_benchmarks/concurrent_code_swarm_directive_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/concurrent_code_swarm_directive_benchmark.json",
+      "sha256": "17b044f3e2365fc0d3c506dd15163794ba87e6cb35d647b17addc3840e2a4b55"
+    },
+    {
+      "source": "receipts/live_benchmarks/concurrent_lease_overlap_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/concurrent_lease_overlap_benchmark.json",
+      "sha256": "eb831ce0c5bff40556123ae85c64fac302fab4fd288a12fdcb3deb472e7ca7c9"
+    },
+    {
+      "source": "receipts/live_benchmarks/cptp_blindspot_completion_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/cptp_blindspot_completion_benchmark.json",
+      "sha256": "7b27ad9bd5c365a52d74187eacfa2cb90367d7124b487e77bbaebfd5e4916697"
+    },
+    {
+      "source": "receipts/live_benchmarks/cross_role_deduplication_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/cross_role_deduplication_benchmark.json",
+      "sha256": "132c60459982c204d1b262306166d07ded6db3b822fdbd7827a4802e14db63b7"
+    },
+    {
+      "source": "receipts/live_benchmarks/deadline_priority_queue_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/deadline_priority_queue_benchmark.json",
+      "sha256": "ae7ea02fdde5381e0aecb5ded2865cf11a912bfc6f88b30b45c0c633a930f7b6"
+    },
+    {
+      "source": "receipts/live_benchmarks/dfa_reset_token_gluing_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/dfa_reset_token_gluing_benchmark.json",
+      "sha256": "8daa2268cf8293942e7586775c7aa75729f37cf7e2f5599e5db06b27a36fa8cb"
+    },
+    {
+      "source": "receipts/live_benchmarks/diamond_codebase_pullback_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/diamond_codebase_pullback_benchmark.json",
+      "sha256": "7a357f20aca81a10b555090511df0c208f485db61ad51418fa950ef9d7a9c80c"
+    },
+    {
+      "source": "receipts/live_benchmarks/disagreement_preserving_council_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/disagreement_preserving_council_benchmark.json",
+      "sha256": "253a131d375633ddd5a1cf9ec5ca057f4221f5600802bd42ae6e1665ecbd0f9c"
+    },
+    {
+      "source": "receipts/live_benchmarks/dynamic_schema_synthesis_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/dynamic_schema_synthesis_benchmark.json",
+      "sha256": "18d85573c2bdf7050ee23b6c9ae3fa3b3c0287435411c3fe4e1550dfe03fcd05"
+    },
+    {
+      "source": "receipts/live_benchmarks/empirical_ngd_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/empirical_ngd_benchmark.json",
+      "sha256": "4c92381a597b03a982bb17d149193dcf98cc14ad19a901d2955e7eb8a22e1c2f"
+    },
+    {
+      "source": "receipts/live_benchmarks/equal_info_migration_obligation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/equal_info_migration_obligation_benchmark.json",
+      "sha256": "e6ad2062dbd3cf1cddef46a5405fcc226a7864767886310f1be4f8f9fd09d3aa"
+    },
+    {
+      "source": "receipts/live_benchmarks/figure_eight_wedge_hodge_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/figure_eight_wedge_hodge_benchmark.json",
+      "sha256": "70a1a54f89c44b454b4c082ab0ea5dcf7820bcdd4d0d49ddc9560376d06b0ddc"
+    },
+    {
+      "source": "receipts/live_benchmarks/frontier_monitors_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/frontier_monitors_benchmark.json",
+      "sha256": "9de551341c0eb745e516283abb65ebde06ee37591426605853a2984c4895157d"
+    },
+    {
+      "source": "receipts/live_benchmarks/governed_policy_relaxation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/governed_policy_relaxation_benchmark.json",
+      "sha256": "a88759f9b2e660c06ed3068e716d6faeaf88976a3b33d5e76eb8f3c6abd96681"
+    },
+    {
+      "source": "receipts/live_benchmarks/infeasible_coupled_escalation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/infeasible_coupled_escalation_benchmark.json",
+      "sha256": "04a07a0b888647d272ea72a7e1fd45bb6ba299bb527126b61109803b3ddc29df"
+    },
+    {
+      "source": "receipts/live_benchmarks/joint_multi_monitor_repair_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/joint_multi_monitor_repair_benchmark.json",
+      "sha256": "1b3f8234566fe5e1f69684fbda00059a105b3806fc87c4287c99ddbe3eb72e11"
+    },
+    {
+      "source": "receipts/live_benchmarks/linearized_jacobian_soundness_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/linearized_jacobian_soundness_benchmark.json",
+      "sha256": "c198589d1842707ac8fba24521118ebcb6798f1d3a05aeacec296611c86832d8"
+    },
+    {
+      "source": "receipts/live_benchmarks/mayer_vietoris_reconciliation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/mayer_vietoris_reconciliation_benchmark.json",
+      "sha256": "df7812072763286aad3cadc482f61db1bccaf71cf3d3e965347e3e80b192f769"
+    },
+    {
+      "source": "receipts/live_benchmarks/minimum_slack_policy_relaxation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/minimum_slack_policy_relaxation_benchmark.json",
+      "sha256": "3d28a620409357020faa9bebffeb0ddffe78092fd16ac6a3f6c055244d26edf3"
+    },
+    {
+      "source": "receipts/live_benchmarks/multi_loop_cup_hodge_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/multi_loop_cup_hodge_benchmark.json",
+      "sha256": "42f727c88b4769d6023cfba77633f24c1c5a22852bef140c657cd5b89aeb38f1"
+    },
+    {
+      "source": "receipts/live_benchmarks/multi_turn_pairwise_contextuality_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/multi_turn_pairwise_contextuality_benchmark.json",
+      "sha256": "21642256c9231673ea60aca6f55cb1d276fcfe53618cb7e3b6f894dd17952e4b"
+    },
+    {
+      "source": "receipts/live_benchmarks/optional_stopping_drawdown_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/optional_stopping_drawdown_benchmark.json",
+      "sha256": "9326b71b9c5c83c34df0014999923f187eec6a8cf778375b4acf65b2348767c1"
+    },
+    {
+      "source": "receipts/live_benchmarks/overloaded_deadline_bin_packing_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/overloaded_deadline_bin_packing_benchmark.json",
+      "sha256": "0f877a701f0afa32a4806e250cad089bf9c90ca7c147d9c9763c45b4d6cf3049"
+    },
+    {
+      "source": "receipts/live_benchmarks/policy_ranking_order_reversal_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/policy_ranking_order_reversal_benchmark.json",
+      "sha256": "ec664fdf82e955af3f38adff497bc7d1f909c9611020f2d307e27d51ac7f6b31"
+    },
+    {
+      "source": "receipts/live_benchmarks/policy_ratchet_drift_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/policy_ratchet_drift_benchmark.json",
+      "sha256": "e382924c4530338954af396e9029777942779dec68ccc5a6a1af1620f8ddb525"
+    },
+    {
+      "source": "receipts/live_benchmarks/pullback_mediator_factorization_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/pullback_mediator_factorization_benchmark.json",
+      "sha256": "c6e29be328da7b07e6dd994ebc0487204986914d81cf33d156f60cd8f07f9550"
+    },
+    {
+      "source": "receipts/live_benchmarks/regge_gauss_bonnet_holonomy_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/regge_gauss_bonnet_holonomy_benchmark.json",
+      "sha256": "f5da8291ee879452bfd2f9a52386cc6c90989c60a023b7f3ffe613237da4d0c4"
+    },
+    {
+      "source": "receipts/live_benchmarks/replay_order_envelope_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/replay_order_envelope_benchmark.json",
+      "sha256": "2bf682f5b3ff07f1dd6e733342a67955dddc0369b7e7a5f84fd75be32dee18b4"
+    },
+    {
+      "source": "receipts/live_benchmarks/shared_chord_diamond_hodge_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/shared_chord_diamond_hodge_benchmark.json",
+      "sha256": "011c5f0ee0b1d122b7b951b256f425db5d3641530adc3e31bafbd754f6e86272"
+    },
+    {
+      "source": "receipts/live_benchmarks/simultaneous_budget_split_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/simultaneous_budget_split_benchmark.json",
+      "sha256": "1dddab3df3b460ae40c9e64cb9b73540c54e925d41205ea9b62a4ea86ab2b149"
+    },
+    {
+      "source": "receipts/live_benchmarks/stage_vs_e2e_integration_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/stage_vs_e2e_integration_benchmark.json",
+      "sha256": "531c403c4dba2ed60ab5627cc60f9df86dc01756f1db41a07da5fb2ee882b500"
+    },
+    {
+      "source": "receipts/live_benchmarks/stateful_codebase_dfa_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/stateful_codebase_dfa_benchmark.json",
+      "sha256": "ea4817756eae887438e36295c39a16ed1b8f56672b08827c359844be9ac6bbe0"
+    },
+    {
+      "source": "receipts/live_benchmarks/test1_fiber_collision.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/test1_fiber_collision.json",
+      "sha256": "5ace8189095ae6c4f66683507a1ed734ac26ed7470ab40237c9e3382fd0aa90a"
+    },
+    {
+      "source": "receipts/live_benchmarks/test2_prefix_breach.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/test2_prefix_breach.json",
+      "sha256": "ee8eae86e1c1520b565e9c8b166ddb17e2135edb08e8ce0659a69379acba7396"
+    },
+    {
+      "source": "receipts/live_benchmarks/test3_cochain_cycle.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/test3_cochain_cycle.json",
+      "sha256": "91446b0b0a75f9244bd2f2bd648a0c7b8fd67052e3ad3094b464a892d5e32d03"
+    },
+    {
+      "source": "receipts/live_benchmarks/test4_composable_lggg.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/test4_composable_lggg.json",
+      "sha256": "80a9fc329146358527ca7a12945660667bf8233937c5f67e5c1ebf648e6c5e6e"
+    },
+    {
+      "source": "receipts/live_benchmarks/three_party_c3_bound_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/three_party_c3_bound_benchmark.json",
+      "sha256": "f284bf0dab8dd68ea13f62633c594da5e1d3d9fde87473ab3a1a96306f8f24b7"
+    },
+    {
+      "source": "receipts/live_benchmarks/tool_assisted_fiber_splitting_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/tool_assisted_fiber_splitting_benchmark.json",
+      "sha256": "4b150526c4b7460cfd1eafe90ecce3aa81f57ef2fd0d9695d9e849710cbe730d"
+    },
+    {
+      "source": "receipts/live_benchmarks/variable_duration_graceful_shedding_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/variable_duration_graceful_shedding_benchmark.json",
+      "sha256": "ea7d02643cf5add8bc8104ad5024f4b5cdf03c29c1430d0798817d54173215ca"
+    },
+    {
+      "source": "receipts/live_benchmarks/watcher_dropout_gram_audit_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/watcher_dropout_gram_audit_benchmark.json",
+      "sha256": "86b6cf66b104503f34957502e7f7830c139426774a1df0aca644d56dacbd390a"
+    },
+    {
+      "source": "receipts/live_benchmarks/weighted_policy_relaxation_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/weighted_policy_relaxation_benchmark.json",
+      "sha256": "05d57fe7d78ac8288bb10561f7281a7b534cd0e78fc0f0f785cc9c3bcd8e9cd5"
+    },
+    {
+      "source": "receipts/live_benchmarks/windowed_drift_rebalancing_benchmark.json",
+      "destination": "dag/derivations/08_recorded_receipts/live_benchmarks/windowed_drift_rebalancing_benchmark.json",
+      "sha256": "de56d13154f37be61a95ab21d5d806b7ada418431b985bae346798ba1258aeb1"
+    },
+    {
+      "source": "receipts/lossy_transport.json",
+      "destination": "dag/derivations/08_recorded_receipts/lossy_transport.json",
+      "sha256": "ccfdc9b61a457ef7ff3cf1dc4080318157abbda7ed291501acbebbe8da0d84c1"
+    },
+    {
+      "source": "receipts/pr51_research_restoration.json",
+      "destination": "dag/derivations/08_recorded_receipts/pr51_research_restoration.json",
+      "sha256": "52427ccddc72f0a869568b0d26ebe2d166e5d58f0e50f4a68e1fc7f3b92e71a2"
+    },
+    {
+      "source": "receipts/refined_reports.json",
+      "destination": "dag/derivations/08_recorded_receipts/refined_reports.json",
+      "sha256": "4ba736004176c0f586f4b977558f690e732ffc7b07555ab200fe477d61b693c5"
+    },
+    {
+      "source": "receipts/report_collision.json",
+      "destination": "dag/derivations/08_recorded_receipts/report_collision.json",
+      "sha256": "99903fc6a480d3982245c66766545c1f68191a8054e35c987168f0026bc3ad5c"
+    },
+    {
+      "source": "receipts/reports_only.json",
+      "destination": "dag/derivations/08_recorded_receipts/reports_only.json",
+      "sha256": "a16282f3d551b56c3e7b8c26274c52d7f2b4048bf3e5e66ba28578fc0d951fd2"
+    },
+    {
+      "source": "receipts/tests-optimized.txt",
+      "destination": "dag/derivations/08_recorded_receipts/tests-optimized.txt",
+      "sha256": "a1981b83dcc3f75ed27ac5db04d6c8f64fe63874531676e1f79fc0dff060939f"
+    },
+    {
+      "source": "receipts/tests.txt",
+      "destination": "dag/derivations/08_recorded_receipts/tests.txt",
+      "sha256": "a193d22bee613958672f2272092e6509c902f5a3ff863b9923af641754279a8d"
+    },
+    {
+      "source": "receipts/triangle_filled.json",
+      "destination": "dag/derivations/08_recorded_receipts/triangle_filled.json",
+      "sha256": "61afc1888cdafe469dbe2afa447684af6edfc32415db769c178760cf129d099b"
+    },
+    {
+      "source": "receipts/triangle_l1.json",
+      "destination": "dag/derivations/08_recorded_receipts/triangle_l1.json",
+      "sha256": "46ec6286ff19c4bb144448f2a2addc987840eabfd5a4ed534da000ba44f3e189"
+    },
+    {
+      "source": "receipts/triangle_unfilled.json",
+      "destination": "dag/derivations/08_recorded_receipts/triangle_unfilled.json",
+      "sha256": "acc869f309bf630a8016e280047209dd8d0ff554404f6bffbfe9489c712a107d"
+    },
+    {
+      "source": "receipts/validation.json",
+      "destination": "dag/derivations/08_recorded_receipts/validation.json",
+      "sha256": "ab52b811dcabce32a6f88d0a2eded246ba7ecddecb528825a5680aaa890b7ae2"
+    }
+  ]
+}

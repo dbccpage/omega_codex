@@ -1,0 +1,113 @@
+{
+  "arithmetic": "JavaScript BigInt rational reference check; no floating point",
+  "assertions": 1005,
+  "rows": [
+    {
+      "name": "identity",
+      "relative": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "overlap": "1",
+      "signed_second": "0",
+      "coherent_quadratic": "4",
+      "separate_quadratic": "2"
+    },
+    {
+      "name": "minus_identity",
+      "relative": [
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ]
+      ],
+      "overlap": "-1",
+      "signed_second": "0",
+      "coherent_quadratic": "0",
+      "separate_quadratic": "2"
+    },
+    {
+      "name": "A_plus",
+      "relative": [
+        [
+          "3/5",
+          "-4/5"
+        ],
+        [
+          "4/5",
+          "3/5"
+        ]
+      ],
+      "overlap": "3/5",
+      "signed_second": "4/5",
+      "coherent_quadratic": "16/5",
+      "separate_quadratic": "2"
+    },
+    {
+      "name": "A_minus",
+      "relative": [
+        [
+          "3/5",
+          "4/5"
+        ],
+        [
+          "-4/5",
+          "3/5"
+        ]
+      ],
+      "overlap": "3/5",
+      "signed_second": "-4/5",
+      "coherent_quadratic": "16/5",
+      "separate_quadratic": "2"
+    },
+    {
+      "name": "B",
+      "relative": [
+        [
+          "5/13",
+          "-12/13"
+        ],
+        [
+          "12/13",
+          "5/13"
+        ]
+      ],
+      "overlap": "5/13",
+      "signed_second": "12/13",
+      "coherent_quadratic": "36/13",
+      "separate_quadratic": "2"
+    }
+  ],
+  "square": [
+    [
+      "-7/25",
+      "-24/25"
+    ],
+    [
+      "24/25",
+      "-7/25"
+    ]
+  ],
+  "cube": [
+    [
+      "-117/125",
+      "-44/125"
+    ],
+    [
+      "44/125",
+      "-117/125"
+    ]
+  ],
+  "rust_status": "source supplied; compiler unavailable",
+  "lean_status": "statements and proof scripts supplied; Lean/Mathlib unavailable"
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "lggr.handoff_disposition.v1",
+  "source_commit": "fefec59caced84c2b7dd7edac7e43cbca7d41f28",
+  "authority_effect": "None",
+  "files": [
+    {
+      "source": "docs/handoffs/GEMINI_LGGR_TO_OMEGA.md",
+      "sha256": "921de5f0ba33fb6e6f431b555ccc2b279a412f80a646089a35f1ff9ac123e538",
+      "disposition": "deleted_superseded_execution_script",
+      "reason": "Operational agent instructions, superseded by dated verification records and the migration contract; no proof or publication source is removed."
+    },
+    {
+      "source": "docs/handoffs/cochain_pr_222_verification.json",
+      "sha256": "7dc1fe719e547a15ad49ae5cdb47458e5ce17caa5f255bdbfa6d2ce390c4bacc",
+      "disposition": "preserved_evidence",
+      "destination": "dag/derivations/11_archive_papers/omega_recovery/cochain_pr_222_verification.json"
+    },
+    {
+      "source": "docs/handoffs/final_stopping_verification_2026-11-15.json",
+      "sha256": "ecfd117eeda1d76e4d7a175778845f70496149bbcbf98226ec8c2e12f5932fb2",
+      "disposition": "preserved_evidence",
+      "destination": "dag/derivations/11_archive_papers/omega_recovery/final_stopping_verification_2026-11-15.json"
+    },
+    {
+      "source": "docs/handoffs/history_pr_218_verification.json",
+      "sha256": "649dd3cb6d4e6926adff0d4ef1ddca08dc0b1dbb70ba950e72e0fc5d748078f7",
+      "disposition": "preserved_evidence",
+      "destination": "dag/derivations/11_archive_papers/omega_recovery/history_pr_218_verification.json"
+    },
+    {
+      "source": "docs/handoffs/lggr_omega_snapshot_2026-11-15.json",
+      "sha256": "59bc612baf035ddc9cc518be5bafee8bac8de5c74370146789f310befad3330f",
+      "disposition": "preserved_evidence",
+      "destination": "dag/derivations/11_archive_papers/omega_recovery/lggr_omega_snapshot_2026-11-15.json"
+    },
+    {
+      "source": "docs/handoffs/minimax_pr_216_verification.json",
+      "sha256": "f56dbaa1a1eaca36f987c5b20d36a66cd6a679a564af956b85d8cc6ed57cc971",
+      "disposition": "preserved_evidence",
+      "destination": "dag/derivations/11_archive_papers/omega_recovery/minimax_pr_216_verification.json"
+    },
+    {
+      "source": "docs/handoffs/transport_pr_220_verification.json",
+      "sha256": "c8cc4011736185871da16e4c15cc15a2b9489e0e3b4cbdf9e55492a260844ebd",
+      "disposition": "preserved_evidence",
+      "destination": "dag/derivations/11_archive_papers/omega_recovery/transport_pr_220_verification.json"
+    }
+  ]
+}

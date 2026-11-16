@@ -1,0 +1,24 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g04 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g04)
+    Finished `dev` profile [unoptimized] target(s) in 3.98s
+     Running `code\rust\target\debug\generate_tripartite_correspondence_audit.exe`
+Rust mechanization verification failed: Rust file SHA-256 digest mismatch against dag/derivations/integration/verification/rust_kernels_verification.json
+error: process didn't exit successfully: `code\rust\target\debug\generate_tripartite_correspondence_audit.exe` (exit code: 1)

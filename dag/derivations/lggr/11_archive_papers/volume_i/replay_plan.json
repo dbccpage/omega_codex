@@ -1,0 +1,954 @@
+{
+  "schema_version": 1,
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
+  "source_directory": "atlas/archive/papers/lggr_i_evaluated_path_kernels",
+  "source_toolchain": "leanprover/lean4:v4.35.0",
+  "omega_toolchain": "leanprover/lean4:v4.33.0",
+  "scope": "Volume I current source and five candidate Omega nodes. Replay proof types and axioms; compare finite executable outputs. No destination import or deletion is certified.",
+  "omega_modules": [
+    {
+      "module": "WitnessedDifference.EvaluatorGluingDefect",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    },
+    {
+      "module": "PrimitiveDifference",
+      "path": "lean4/PrimitiveDifference.lean",
+      "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+    },
+    {
+      "module": "ZeroEquivalence",
+      "path": "lean4/ZeroEquivalence.lean",
+      "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    },
+    {
+      "module": "MirrorNonIdentification",
+      "path": "lean4/MirrorNonIdentification.lean",
+      "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
+    },
+    {
+      "module": "TorsorAndOperations",
+      "path": "lean4/TorsorAndOperations.lean",
+      "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb"
+    },
+    {
+      "module": "RetentionAndRefusal",
+      "path": "lean4/RetentionAndRefusal.lean",
+      "sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc"
+    },
+    {
+      "module": "WitnessedDifference.ComponentReports",
+      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
+    },
+    {
+      "module": "WitnessedDifference.FiberMinimaxAcceptor",
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"
+    },
+    {
+      "module": "WitnessedDifference.Core",
+      "path": "lean4/WitnessedDifference/Core.lean",
+      "sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+    },
+    {
+      "module": "WitnessedDifference.Succession",
+      "path": "lean4/WitnessedDifference/Succession.lean",
+      "sha256": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+    },
+    {
+      "module": "WitnessedDifference.PathAction",
+      "path": "lean4/WitnessedDifference/PathAction.lean",
+      "sha256": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3"
+    },
+    {
+      "module": "WitnessedDifference.PathSum",
+      "path": "lean4/WitnessedDifference/PathSum.lean",
+      "sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b"
+    }
+  ],
+  "omega_theorems": [
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.zeroRel_equivalence"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonzero_irrefl"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonzero_symm"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonzero_implies_ne"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.unaryFactor_mk"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.unary_descends_iff"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.unaryFactor_unique"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binaryFactor_mk"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binary_descends_iff"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binaryFactor_unique"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.zero_status_descends_own"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.pair_descends_iff"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.constantAllZero_one_class"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binary_two_classes"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.binary_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.rich_zeroRel_classes"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.rich_two_classes"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.rich_failure_witness"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.rich_not_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.same_zeroRel_different_values"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.isolatedEdge_symm"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.isolatedEdge_witness"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.empty_quotient"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.singleton_quotient"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.empty_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.singleton_exact_descends"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.relabel_zeroRel"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.relabel_nonzero"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl"
+    },
+    {
+      "owner": "DER-05",
+      "name": "OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all"
+    },
+    {
+      "owner": "DER-11",
+      "name": "OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.midpoint_error"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.pair_floor"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.addObs_widens"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.addObs_contains"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling"
+    },
+    {
+      "owner": "DER-153",
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.pigeon_three"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.pigeon_four"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.key4_exact"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_green_red"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing"
+    },
+    {
+      "owner": "DER-162",
+      "name": "WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_congr"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_append"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_map"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.mul_sum"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_mul"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_add"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_zero"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_swap"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.amp_compose"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sum_flatMap"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.amp_eq_sum_over_paths"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.pathWeight_is_phase"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sign_two_step"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sign_single_sum_zero"
+    },
+    {
+      "owner": "DER-344",
+      "name": "WitnessedDifference.PathSum.sign_linear_cancels"
+    }
+  ],
+  "source_declarations": [
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant",
+    "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed",
+    "PaperAE004.activation_derivative_formula",
+    "PaperAE004.activation_first_order_condition",
+    "PaperAE004.sign_positive_before_single_crossing",
+    "PaperAE004.sign_negative_after_single_crossing",
+    "PaperAE004.witness_fabrication_indistinguishable",
+    "PaperAE004.defect_packet_plus_global_determines_local",
+    "PaperAE004.structural_guard_implies_lrgr_positive"
+  ],
+  "source_lean_files": [
+    {
+      "name": "01_local_green_counterexample.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"
+    },
+    {
+      "name": "02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18"
+    },
+    {
+      "name": "03b_product_of_sums.lean",
+      "sha256": "3142e58a5a550a60cec4a6ddafe59b5ab9e7e3be7958f8d5d7daf33f160ee465"
+    },
+    {
+      "name": "03c_g1_set_isomorphism.lean",
+      "sha256": "330d286aefd956358a0a059d3781f9f80815440f62216d9b91ec0af561bc9aa5"
+    },
+    {
+      "name": "03_kernel_composition.lean",
+      "sha256": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6"
+    },
+    {
+      "name": "04_defect_corrected_kernel.lean",
+      "sha256": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db"
+    },
+    {
+      "name": "05_proposal_weighted_composition.lean",
+      "sha256": "d6b20aa4594ff27c596eb1df431e944f624740bef794e56ad5a6f6bf84dbdeda"
+    },
+    {
+      "name": "06_activation_density.lean",
+      "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
+    },
+    {
+      "name": "07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe"
+    },
+    {
+      "name": "08_primitive_difference_bridge.lean",
+      "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061"
+    },
+    {
+      "name": "09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f"
+    },
+    {
+      "name": "10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2"
+    },
+    {
+      "name": "11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee"
+    },
+    {
+      "name": "12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a"
+    },
+    {
+      "name": "13_two_rate_dashboard_insufficiency.lean",
+      "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b"
+    },
+    {
+      "name": "14_defect_moment_reconstruction.lean",
+      "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179"
+    },
+    {
+      "name": "15_ngd_exposure_decomposition.lean",
+      "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826"
+    },
+    {
+      "name": "16_diagnostic_quotient_sufficiency.lean",
+      "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547"
+    },
+    {
+      "name": "17_defect_packet_non_sufficiency.lean",
+      "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811"
+    },
+    {
+      "name": "18_defect_packet_one_bit_reconstruction.lean",
+      "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d"
+    },
+    {
+      "name": "19_defect_kind_normal_form.lean",
+      "sha256": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3"
+    },
+    {
+      "name": "20_bool_dashboard_minimality.lean",
+      "sha256": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9"
+    },
+    {
+      "name": "21_carrier_kernel_quotient.lean",
+      "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"
+    },
+    {
+      "name": "22_detector_adequacy.lean",
+      "sha256": "a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4"
+    },
+    {
+      "name": "core.lean",
+      "sha256": "fe1c94f1910b0dfe6fbcb4a5410183d7d9d5d0f42aa20d3e60195f5c15dc5b4e"
+    },
+    {
+      "name": "lake-manifest.json",
+      "sha256": "0fd59c790fbea0ad865301872b0146c5d4f89d1e72ef5898d0b1d9756e6523c2"
+    },
+    {
+      "name": "lakefile.lean",
+      "sha256": "7d127372b0ef527c441f350fa7e048286ece5a3b4319e914ed63f063c4b47aeb"
+    },
+    {
+      "name": "lean-toolchain",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "name": "lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0"
+    },
+    {
+      "name": "primitive_difference.lean",
+      "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"
+    }
+  ],
+  "census_files": {
+    "omega": "dag/derivations/archive_review/volume_i/OmegaCensus.lean",
+    "source": "dag/derivations/archive_review/volume_i/SourceCensus.lean",
+    "oracle": "dag/derivations/archive_review/volume_i/OmegaOracle.lean",
+    "reuse": "dag/derivations/archive_review/volume_i/ReuseExamples.lean"
+  }
+}

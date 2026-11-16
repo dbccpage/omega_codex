@@ -82,3 +82,19 @@ run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "tools/atlas_r
 paths = ["atlas/atlas.md", "atlas/atlas_claim_ledger.md", "atlas/atlas_change_log.md", "dag/**", "tools/atlas_receipts/**"]
 timeout = 600
 why = "The three active Atlas files link together, and the Atlas citations, index, and claim ledger match the DAG."
+
+[[gate]]
+id = "lggr_lean"
+disposition = "REQUIRED"
+run = ["lake", "-d", "lean4/LGGR", "build"]
+paths = ["lean4/LGGR/**", "operations/cicd/gates.toml"]
+timeout = 1200
+why = "Build the imported LGGR Lean package (its own Lake package, pinned v4.33.0, Lean core only). CheckAxioms prints the axioms of 161 theorems; there are no sorry and no custom axioms."
+
+[[gate]]
+id = "lggr_rust"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/lggr/Cargo.toml"]
+paths = ["code/rust/lggr/**", "dag/derivations/lggr/**", "atlas/lggr/**", "atlas/archive/lggr/**", "atlas/archive/lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
+timeout = 1200
+why = "Execute the imported LGGR checks as their own Cargo workspace: 93 exact Rust tests, DAG/ledger agreement, 941-file archive byte preservation and Volume I review receipts, plus the path-map test. The Lean axiom and statement census is described in lean4/LGGR/README.md."

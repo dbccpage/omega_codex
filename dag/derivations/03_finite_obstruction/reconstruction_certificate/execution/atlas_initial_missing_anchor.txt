@@ -1,0 +1,5 @@
+warn: could not canonicalize path C:\Users\a343o
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check`
+FAIL atlas/atlas_claim_ledger.md: missing entry for DER-9163
+error: process didn't exit successfully: `tools\atlas_receipts\target\debug\atlas_receipts.exe --root . --check` (exit code: 1)

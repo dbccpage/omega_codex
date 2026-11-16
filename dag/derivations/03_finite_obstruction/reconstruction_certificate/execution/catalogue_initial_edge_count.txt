@@ -1,0 +1,139 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g09)
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g07)
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g03)
+   Compiling checks_g02 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g02)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g05)
+    Finished `test` profile [unoptimized] target(s) in 11.95s
+     Running tests\test_lean_receipts.rs (code\rust\target\debug\deps\test_lean_receipts-8c3f5644751f1241.exe)
+
+running 24 tests
+test test_crlf_source_census_preserves_theorem_dependencies ... ok
+test test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected ... ok
+test test_profile_preorder_der25_theorem_removal_and_weakening_are_rejected ... ok
+test test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected ... ok
+test test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected ... ok
+test test_unmutated_census_reproduces_the_reviewed_receipt ... ok
+test test_local_global_der27_theorem_removal_and_weakening_are_rejected ... ok
+test test_unused_theorem_removal_and_weakening_are_rejected ... ok
+test test_wave2_and_projection_obstruction_ast_mutations_are_rejected ... ok
+test test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected ... ok
+test test_closure_contains_transitive_sources ... ok
+test test_platform_text_and_dependency_order_do_not_change_contract ... ok
+test test_contract_changes_fail_closed ... ok
+test with_dag_validator::test_validator_parser_follows_every_import_form ... ok
+test with_dag_validator::test_transitive_change_fails_dag_validation ... ok
+test test_closure_parser_follows_every_import_form ... ok
+test test_mutation_table_matches_current_sources ... ok
+test with_dag_validator::test_dag_validator_rejects_omission_of_transitive_import ... ok
+test with_dag_validator::test_dag_validator_rejects_a_source_outside_the_closure ... ok
+test test_all_registered_receipts_match_source_hashes_and_schema ... ok
+test test_every_receipt_records_its_current_closure ... ok
+test with_dag_validator::test_checker_and_validator_read_the_same_closure ... ok
+test with_dag_validator::test_unedited_repository_validates ... ok
+test test_transitive_change_fails_receipt ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.69s
+
+     Running tests\test_build_dag.rs (code\rust\target\debug\deps\test_build_dag-44628a125de6f390.exe)
+
+running 3 tests
+test validator_accepts_existing_rust_modules_and_refuses_others ... ok
+test rust_modules_survive_a_rebuild ... ok
+test rebuild_is_idempotent_and_keeps_the_node_set ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.84s
+
+     Running tests\test_dag_evidence_class.rs (code\rust\target\debug\deps\test_dag_evidence_class-1d76ac3185029164.exe)
+
+running 16 tests
+test check_roles_are_declared_not_inferred_from_directory ... ok
+test stale_receipt_hash_refused_in_schema ... ok
+test pinned_classes ... ok
+test canonical_classes_are_witnessed ... ok
+test an_unwitnessed_class_is_an_error_and_an_absent_one_is_none ... ok
+test class_on_owed_node_refused ... ok
+test missing_receipt_refused ... ok
+test no_lean_theorems_refused ... ok
+test receipt_for_another_file_refused ... ok
+test theorem_outside_receipt_refused ... ok
+test formal_with_any_extra_computation_refused ... ok
+test unknown_class_refused ... ok
+test anchored_check_cannot_promote_itself ... ok
+test anchored_without_computation_refused ... ok
+test computation_moved_to_tests_cannot_promote ... ok
+test edited_lean_source_refuses_the_validator ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
+
+     Running tests\test_dag_mutations.rs (code\rust\target\debug\deps\test_dag_mutations-21347643d2400117.exe)
+
+running 32 tests
+test all_admission_edges_come_from_owed_providers ... FAILED
+test dangling_node_reference_in_node_statement_fails_and_recovers ... ok
+test cycle_injection_terminal_sinks_reports_exactly_those_nodes ... ok
+test cycle_injection_layer4_to_layer6_fails_and_recovers ... ok
+test dangling_node_reference_in_node_title_fails_and_recovers ... ok
+test cycle_injection_multihop_fails_and_recovers ... ok
+test cycle_injection_layer6_cross_depth_fails_and_recovers ... ok
+test cycle_injection_2node_fails_and_recovers ... ok
+test dangling_node_reference_in_edge_note_fails_and_recovers ... ok
+test bridge_obligation_status_revocation_fails_and_recovers ... ok
+test admissions_catalog_provider_bucket_tampering_fails_and_recovers ... ok
+test admission_edge_drop_path_amplitude_fails_and_recovers ... ok
+test discharged_obligation_needs_a_checked_result ... ok
+test admission_edge_drop_s0_host_fails_and_recovers ... ok
+test admission_edge_drop_with_compensating_edge_fails_and_recovers ... ok
+test disconnected_bridge_node_deletion_fails_and_recovers ... ok
+test s0_host_removal_fails_and_recovers ... ok
+test substrate_admission_token_removal_fails_and_recovers ... ok
+test self_loop_fails_and_recovers ... ok
+test spurious_admission_edge_fails_and_recovers ... ok
+test invalid_node_bucket_label_fails_and_recovers ... ok
+test top_level_bucket_count_mismatch_fails_and_recovers ... ok
+test epistemic_ordering_imagined_to_derived_fails_and_recovers ... ok
+test epistemic_ordering_imagined_to_owed_fails_and_recovers ... ok
+test invalid_edge_kind_fails_and_recovers ... ok
+test nonexistent_child_node_fails_and_recovers ... ok
+test nonexistent_parent_node_fails_and_recovers ... ok
+test unpriced_debt_injection_fails_and_recovers ... ok
+test unresolved_admission_token_fails_and_recovers ... ok
+test unearned_promotion_of_conditional_derivations_fails_closed ... ok
+test admission_edge_drop_bridge_debts_fails_and_recovers ... ok
+test unearned_promotion_of_open_bridge_obligations_fails_closed ... ok
+
+failures:
+
+---- all_admission_edges_come_from_owed_providers stdout ----
+
+thread 'all_admission_edges_come_from_owed_providers' (39996) panicked at checks\checks_g03\tests\test_dag_mutations.rs:334:5:
+assertion `left == right` failed
+  left: 772
+ right: 771
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    all_admission_edges_come_from_owed_providers
+
+test result: FAILED. 31 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.04s
+
+error: test failed, to rerun pass `-p checks_g03 --test test_dag_mutations`

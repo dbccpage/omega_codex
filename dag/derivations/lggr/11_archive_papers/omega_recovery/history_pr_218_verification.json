@@ -1,0 +1,426 @@
+{
+  "schema": "lggr-omega-history-pr-verification/1",
+  "verified_at": "2026-11-15T13:48:08.896Z",
+  "pr": {
+    "number": 218,
+    "url": "https://github.com/dbccpage/omega_codex/pull/218",
+    "head": "29e6f5d66d52d222124e4b7e17224fb4c5003df9",
+    "base": "8de3b2e5e6918138c32a29c2bdac34e83c8a0f19",
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean"
+  },
+  "changed_remote_blobs_verified": 80,
+  "proof_runtime_inputs_verified": 24,
+  "execution_hash_bindings_verified": 24,
+  "original_source_files_verified": 9,
+  "new_nodes": 0,
+  "new_edges": 0,
+  "regressions": 51,
+  "native_tests": 2,
+  "native_skips": 0,
+  "lggr_deletion_allowed": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha": "49967ce00f1f92a2618464cdb62554c8e86f369d",
+      "status": "modified"
+    },
+    {
+      "path": "atlas/atlas.md",
+      "sha": "05b528814458a6100c11a5bb365a3b2371af10ba",
+      "status": "modified"
+    },
+    {
+      "path": "atlas/atlas_change_log.md",
+      "sha": "67def459a99a032da2f7f17b187a5bd3db251fdf",
+      "status": "modified"
+    },
+    {
+      "path": "atlas/atlas_claim_ledger.md",
+      "sha": "7fa5c3f343ebc6ba18e51956f756226d54548b1a",
+      "status": "modified"
+    },
+    {
+      "path": "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+      "sha": "8cc7874a96d43aca474448788b74f8789be206ec",
+      "status": "added"
+    },
+    {
+      "path": "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs",
+      "sha": "b04bf94dfaa1fe52814cd7b150ee130b1842474a",
+      "status": "modified"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+      "sha": "dee93dea538d439c8339ba06b2937d0a5cdbc984",
+      "status": "modified"
+    },
+    {
+      "path": "code/rust/src/spine/succession.rs",
+      "sha": "e398bfd8e8886f42fb97260be4cdaa76317f8b79",
+      "status": "modified"
+    },
+    {
+      "path": "code/rust/src/spine/succession/lggr_history.rs",
+      "sha": "ebbf100ffb239c68d1c21df60f59b5a587394666",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivation_dag.json",
+      "sha": "d3e66785f939018fb5a27902132d5a3d63aac0e2",
+      "status": "modified"
+    },
+    {
+      "path": "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
+      "sha": "142a756b2f04dcd341f7ba925ff09607ece99a26",
+      "status": "modified"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/HistoryRecovery.lean",
+      "sha": "863824742edb3c455cfeae2b7895d4559970c177",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/Oracle.lean",
+      "sha": "a8afadf168efaf725dbf2d0ccf76baf196037e9e",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/README.md",
+      "sha": "0208493a5ce3fe898f53f7122d3c7dcbc7aa03e2",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/Statements.lean",
+      "sha": "7f226d74aac6fc92d8cb3d2547a5ab65a2a2777f",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/HistoryRecovery.txt",
+      "sha": "fdb165a421adf347db2942f3d088da07973fac50",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/atlas.txt",
+      "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/audit.txt",
+      "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/catalog.txt",
+      "sha": "e9df25b0705acef425995279195c832d23dc3820",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-HistoryRecovery.txt",
+      "sha": "fdb165a421adf347db2942f3d088da07973fac50",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-corrupt.txt",
+      "sha": "9650f8b2ce065416cd62b354c2ff14f92bfd5b9f",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-endpoint_breach_persists.txt",
+      "sha": "685455b124525c97c590da6d7bfe5a9db4d52701",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-endpoint_implies_prefix.txt",
+      "sha": "aa60d94f4a99b8eb322696e79ac340b75642f270",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-local_implies_endpoint.txt",
+      "sha": "ee41339e9c52a2e3748c579a96f7f7b2ea52ea9e",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-oracle.txt",
+      "sha": "6ab066caa01e944951640372c9752d47923caa6d",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-statements.txt",
+      "sha": "4ca0edd70ac7ac5b1f2a4fe5a3c4fe83130cb73e",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/committed-wrong_telescope_sign.txt",
+      "sha": "7448aa1c112b3851f8183016fa326919896cb857",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/corrupt.txt",
+      "sha": "9650f8b2ce065416cd62b354c2ff14f92bfd5b9f",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/current-regressions-census-edit-failed.txt",
+      "sha": "43a16371015eae4604fb384c374525ee3943a0d2",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/current-regressions-stale-census-failed.txt",
+      "sha": "21d7e30bdd56f4ab3d15feda44fb1d403caf6d31",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/current-workspace-file-lock-failed.txt",
+      "sha": "f59f8e998937827c4768748aecc8ee2f035071ef",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/dag.txt",
+      "sha": "559be41531060f21bd43392ba753a4d5091aa4d4",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-audit.txt",
+      "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-catalog.txt",
+      "sha": "f6db047be9147a68f7882e9c2d1aed815f63c36f",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-final-gated.json",
+      "sha": "16ba36f638c5a2b996015cedb69e36604bde3dfc",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/df7e335d-final-gated.txt",
+      "sha": "9118cea70b4082f105084f6a830c881a83f67ab1",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/endpoint_breach_persists.txt",
+      "sha": "4ccb6d675393a6c8fbe33085aff83691e492887b",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/endpoint_implies_prefix.txt",
+      "sha": "c4af0fe037d55a977f835c81fe83b54a420d999a",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/existing-runtime.txt",
+      "sha": "a73bfef3cdb24f77640166c18e659341843a0dd3",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/first-failed.txt",
+      "sha": "21e22f4ce7eaae85f58798a938e29b8aa4621045",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/fisher.txt",
+      "sha": "0c3a88d71dd504b885cbef658f35c05c5e3c69fb",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/gated.txt",
+      "sha": "9118cea70b4082f105084f6a830c881a83f67ab1",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-native-first.txt",
+      "sha": "57148b96045b5e3a942b96305f50421db23c5122",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-fifth.txt",
+      "sha": "0ce2772416808ff3b10415b72f165fd7947559bf",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-fourth.txt",
+      "sha": "e4faf8676065673c72f4227c595f770b2557ff3d",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-second.txt",
+      "sha": "d4040fb5f358e35b1d2e902446cc7f0b564198c0",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/history-proof-third.txt",
+      "sha": "4df34282f0c068066111bb07e9582fa675e33fc0",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/initial-replay.txt",
+      "sha": "aee58f8acbd95262b6e024407ff017f3b7f096a9",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-atlas.txt",
+      "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-audit.txt",
+      "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-catalog.txt",
+      "sha": "7b33a1e0cd98c17989334961c18052463ffff3e1",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-dag.txt",
+      "sha": "06b1b2b9510d349d31b72dd87a255b943b89e299",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-fisher.txt",
+      "sha": "f8130ba7736d1ea6422d4bda3f7471765e557a39",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-regressions.txt",
+      "sha": "049ebf1726abc4d71dc168dc2652b048dd39a434",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration-8de-workspace.txt",
+      "sha": "d585f35ad9889130d8121da256bba0d36917e158",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/integration_8de3b2e5.json",
+      "sha": "15ca357dbb815e0dfd67610d81007fbdd70e95c9",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/local_implies_endpoint.txt",
+      "sha": "f135a0be18a7071e938db94fff9bb3a7fb9bffcc",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/oracle.txt",
+      "sha": "6ab066caa01e944951640372c9752d47923caa6d",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/preintegration-gated.json",
+      "sha": "803a15f1caaf16a2acef9d532345dba4f4ad96a1",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/preintegration-gated.txt",
+      "sha": "4b1a9d9d27494f3b7179631e74a6d14b01ab7f69",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/preintegration-workspace.txt",
+      "sha": "946344fc5ecae43c572f1e310f5dee9c5a42e61b",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/regressions.txt",
+      "sha": "e0ac9239c39b218c91eaeee99e51c251a3126e3a",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/review-before-budget-gated.json",
+      "sha": "906c2fa8cbbb3326e2c91f7ca216d1c26bd7fa84",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/review-before-budget-gated.txt",
+      "sha": "69d234c50329df65483f9cb73d41f0f5184023e5",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/statements.txt",
+      "sha": "4ca0edd70ac7ac5b1f2a4fe5a3c4fe83130cb73e",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/summary.json",
+      "sha": "ee7690b8175aaa63fa24bee7cbe331b3b037144d",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/workspace.txt",
+      "sha": "870bac4a98efe956f905800e40aee9ea6c4f9cfe",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/wrong_telescope_sign.txt",
+      "sha": "0ba785c08e5769cf30142a71ee47148d52085c7a",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/inputs.json",
+      "sha": "eaab9fb917d1630760d8167f4dad58fea2b6d643",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
+      "sha": "2f88e777013b96405646f648825be9612a474598",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/bad_history.json",
+      "sha": "89477cd4e0ae915d1a2b48fb4295c728848e72fc",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/refined_reports.json",
+      "sha": "264515833c977b8481d01669deb16d5a7a049185",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/source/examples/report_collision.json",
+      "sha": "07a916f61003cf7432b329fc11160e8cafd827ce",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs",
+      "sha": "d451ff2ed75f122ba2fab6be4968fb9413807a80",
+      "status": "added"
+    },
+    {
+      "path": "dag/derivations/08_succession/lggr_history_recovery/source_custody.json",
+      "sha": "54fa6ebf1cc2d7ee1f3ab9a428ab7a4db41f390e",
+      "status": "added"
+    },
+    {
+      "path": "dag/test_gap_catalog.json",
+      "sha": "dd980ae8d906dd4ba55ad2ba51972914afff8478",
+      "status": "modified"
+    },
+    {
+      "path": "dag/test_gap_catalog.md",
+      "sha": "09743aaaade6952b2e2a4f1bf787969d47c190b1",
+      "status": "modified"
+    },
+    {
+      "path": "dag/tripartite_correspondence_audit.json",
+      "sha": "a594c6cbc8f217a5a3ffcadea4d1f951bd9ded5d",
+      "status": "modified"
+    },
+    {
+      "path": "dag/tripartite_correspondence_audit.md",
+      "sha": "0bbefd24e66170fc23a621178064453a7e827eb8",
+      "status": "modified"
+    },
+    {
+      "path": "docs/gated_execution_receipts/test_lggr_history_recovery.json",
+      "sha": "16ba36f638c5a2b996015cedb69e36604bde3dfc",
+      "status": "added"
+    }
+  ]
+}
