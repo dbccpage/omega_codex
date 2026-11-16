@@ -38497,3 +38497,78 @@ Live-memory trials, native gateway logs, numerical completion logs, and pre-inte
 Synthetic async notes and vacuous async corollaries are not a transport law. The choice-bearing archive variant is not ported. The report-grounded part remains at DER-154.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10509"></a>
+
+## DER-10509 · A pinned digest tip separates a ledger from its prefix
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For a supplied digest, every prefix of a verified Nat ledger verifies, so an internal check accepts a truncation. Completeness against pin 20 accepts the full ledger and refuses its first entry. A changed payload fails the internal check. A verdict fixed by a relabeling agrees on a carrier and its image; the first-token test disagrees with the swap of tokens 0 and 1. A constant digest accepts two different histories.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Receipt: [paper001_contextual_verification.json](../dag/derivations/cw_migration/paper001_contextual_verification.json)
+- Note: [der_10509_paper001_contextual.md](../dag/derivations/cw_migration/der_10509_paper001_contextual.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10510"></a>
+
+## DER-10510 · Nat error envelope, waiting window, and capacity gap
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The Nat envelope starts at a supplied initial value and steps by L times the previous value plus the residual. For L = 1 and a constant residual, the closed form is the initial value plus k times the residual. Step 4 from initial 2 and residual 3 equals 14 and sits inside tolerance 14; step 5 equals 17 and sits outside 14. The capacity gap sends the defect remainder to the amount still left. Real Lipschitz and integral envelopes stay at OWE-8003.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10511"></a>
+
+## DER-10511 · Report fibres stay stable along a word, and swap does not descend
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If each action keeps equal reports equal, a whole word keeps them equal. A step that factors through the report keeps equal reports equal. On Bool pairs, no map on the report sends the swapped pair back to the report. The pairs (false, false) and (false, true) share a report and differ after one swap. The static fibre obstruction remains at DER-117 and TFQ-0626.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10512"></a>
+
+## DER-10512 · A Nat three-role gate refuses a self-role, prose, or a missing root
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The gate on Nat role identifiers accepts a packet with distinct roles, a false prose flag, and a root on the supplied list that is neither the proposer nor the evaluator. It refuses a self-role, a prose flag, a missing root, and a root equal to the proposer. A passed identifier gate leaves the action mark false. A Bool chain is false when any step is false.
+
+- Lean: `CognitiveWarfare.Paper001Contextual`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8003"></a>
+
+## OWE-8003 · Real Lipschitz envelopes and real simplex certificates stay unreconstructed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Real Lipschitz, Duhamel, and continuous integral envelopes, and the real or rational simplex certificates, stay unreconstructed because the source uses analysis or choice-bearing tactics. They are not finite theorems. Integer contextuality certificates remain at DER-201.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8004"></a>
+
+## OWE-8004 · Paper 001 host trial logs are observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Paper 001 host trial logs, deposit tooling, native logs, and campaign prose are observations or unchecked history, not finite theorems.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8005"></a>
+
+## OWE-8005 · Statistical readings of the fibre and query files stay owed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The static fibre criterion remains at DER-117 and TFQ-0626, the query budget remains at DER-152, and the contract reading remains at DER-153. Statistical and institutional readings of those files stay owed because they are not finite theorems.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

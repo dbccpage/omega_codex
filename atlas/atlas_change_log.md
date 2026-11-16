@@ -1,5 +1,10 @@
 # Atlas change log
 
+## Paper 001 contextual prediction and self-certification
+
+[DER-10509](atlas_claim_ledger.md#der-10509) through [DER-10512](atlas_claim_ledger.md#der-10512), with [OWE-8003](atlas_claim_ledger.md#owe-8003), [OWE-8004](atlas_claim_ledger.md#owe-8004), and [OWE-8005](atlas_claim_ledger.md#owe-8005). [Derivation](../dag/derivations/cw_migration/der_10509_paper001_contextual.md).
+
+Added the digest-chain prefix, the Nat envelope and capacity gap, the word-stable report and swap step, and the Nat role gate. Real analysis, host logs, and non-finite readings stay owed.
 ## Paper 000 finite memory bounds
 
 [DER-10500](atlas_claim_ledger.md#der-10500) through [DER-10508](atlas_claim_ledger.md#der-10508), with [OWE-8000](atlas_claim_ledger.md#owe-8000), [OWE-8001](atlas_claim_ledger.md#owe-8001), and [OWE-8002](atlas_claim_ledger.md#owe-8002). [Derivation](../dag/derivations/cw_migration/der_10500_paper000_relational.md).

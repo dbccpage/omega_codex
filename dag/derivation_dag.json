@@ -4820,6 +4820,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.Paper001Contextual",
+      "source": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+      "receipt": "dag/derivations/cw_migration/paper001_contextual_verification.json",
+      "theorems_checked": 33,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -105922,6 +105932,204 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10509",
+      "code": "CW-M02-CHAIN-PREFIX",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "A pinned digest tip separates a ledger from its prefix",
+      "statement": "For a supplied digest, every prefix of a verified Nat ledger verifies, so an internal check accepts a truncation. Completeness against pin 20 accepts the ledger [(5, 6), (7, 20)] and refuses its first entry. Payload (8, 20) fails the internal check. A verdict fixed by a relabeling agrees on a carrier and its image; the first-token test on [0] disagrees with the swap of tokens 0 and 1. A constant digest 0 accepts both the empty ledger and [(7, 0)]. The statement is about supplied Nat lists in CognitiveWarfare.Paper001Contextual.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+        "lean_module": "CognitiveWarfare.Paper001Contextual",
+        "receipt_json": "dag/derivations/cw_migration/paper001_contextual_verification.json",
+        "lean_theorems": [
+          "verify_append_left",
+          "prefix_verifies",
+          "ledger_verifies",
+          "truncation_invisible",
+          "pinned_tip_separates",
+          "tamper_detected",
+          "internal_check_is_not_completeness",
+          "invariant_verdict_blind",
+          "invariant_export_blind",
+          "noninvariant_first_token_separates",
+          "constant_hash_collides",
+          "constant_hash_histories_differ"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper001.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10510",
+      "code": "CW-M02-NAT-ENVELOPE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Nat error envelope, waiting window, and capacity gap",
+      "statement": "The Nat envelope starts at a supplied initial value and steps by L times the previous value plus the residual. If the error starts at most at that initial value and each next error is at most L times the current error plus the residual, the error stays under the envelope. For L = 1 and a constant residual eta the envelope equals the initial value plus k times eta. Initial 2, residual 3, and step 4 equal 14, inside tolerance 14; step 5 equals 17 and sits outside 14. If c is at most nu, nu times t is at most the defect, the removed amount is at most c times t, and the defect is at most the remaining amount plus the removed amount, then (nu - c) times t is at most the remaining amount. The fixture (5 - 2) * 4 is 12. Real Lipschitz and integral envelopes stay at OWE-8003.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+        "lean_module": "CognitiveWarfare.Paper001Contextual",
+        "receipt_json": "dag/derivations/cw_migration/paper001_contextual_verification.json",
+        "lean_theorems": [
+          "envelope_step_bound",
+          "envelope_one_closed",
+          "envelope_waiting_window",
+          "window_four_inside",
+          "window_five_outside",
+          "capacity_gap",
+          "capacity_example"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper001.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10511",
+      "code": "CW-M02-FIBER-STEP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Report fibres stay stable along a word, and swap does not descend",
+      "statement": "If each action keeps equal reports equal, a whole word keeps them equal, and that word condition is equivalent to the one-step condition. A step that factors through the report keeps equal reports equal. On Bool pairs, projection to the first bit sends the swapped pair to the second bit. No map on Bool satisfies projection after swap equals that map after projection. The pairs (false, false) and (false, true) share a report and differ after one swap. The static fibre obstruction remains at DER-117 and TFQ-0626; this node records the dynamics only.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+        "lean_module": "CognitiveWarfare.Paper001Contextual",
+        "receipt_json": "dag/derivations/cw_migration/paper001_contextual_verification.json",
+        "lean_theorems": [
+          "report_stable_along_word",
+          "fibers_iff_words",
+          "intertwining_preserves",
+          "hidden_bit_is_next_report",
+          "swap_not_descends",
+          "same_report_differs_after_swap"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper001.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10512",
+      "code": "CW-M02-ROLE-GATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "A Nat three-role gate refuses a self-role, prose, or a missing root",
+      "statement": "The gate on Nat role identifiers accepts proposer 1, evaluator 2, authorizer 3, prose false, and root 4 against the root list [4]. It refuses a proposer equal to the authorizer, an evaluator equal to the authorizer, a prose flag, a missing root, and a root equal to the proposer. Acceptance of that packet leaves the mark (1 == 0) false, so a passed identifier gate does not mark an action. A Bool chain is false when any step is false. This is an identifier gate on Nat tokens, not a claim about persons.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Paper001Contextual.lean",
+        "lean_module": "CognitiveWarfare.Paper001Contextual",
+        "receipt_json": "dag/derivations/cw_migration/paper001_contextual_verification.json",
+        "lean_theorems": [
+          "self_proposer_refused",
+          "self_evaluator_refused",
+          "prose_refused",
+          "missing_root_refused",
+          "delegated_nats_pass",
+          "root_equals_proposer_refused",
+          "pass_leaves_action_unmarked",
+          "chain_refuses_false"
+        ],
+        "rust_checks": ["code/rust/tests/cw_paper001.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8003",
+      "code": "CW-M02-REAL-ENVELOPE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Real Lipschitz envelopes and real simplex certificates stay unreconstructed",
+      "statement": "Real Lipschitz, Duhamel, and continuous integral envelopes, and the real or rational simplex and linear-program certificates in the paper 001 archive, stay unreconstructed because the source uses analysis or choice-bearing tactics. They are not finite theorems in CognitiveWarfare.Paper001Contextual. Integer contextuality certificates remain at DER-201. The Nat envelope is the separate checked statement at DER-10510.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8004",
+      "code": "CW-M02-HOST-LOGS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Paper 001 host trial logs are observations",
+      "statement": "Paper 001 host trial logs, deposit tooling, native logs, and campaign prose are observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper001Contextual.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8005",
+      "code": "CW-M02-CARRIED-FIBRE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Statistical readings of the fibre and query files stay owed",
+      "statement": "The static fibre criterion remains at DER-117 and TFQ-0626, the query budget remains at DER-152, and the contract reading remains at DER-153. Statistical and institutional readings of those files stay owed because they are not finite theorems in CognitiveWarfare.Paper001Contextual.",
+      "research_map_refs": ["N22"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -147144,6 +147352,90 @@
       "to": "OWE-8002",
       "kind": "motivates_bridge",
       "note": "Async notes stay owed beside the report-grounded fragment at DER-154."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10509",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the digest-chain prefix."
+    },
+    {
+      "from": "DER-09",
+      "to": "DER-10509",
+      "kind": "extends_to",
+      "note": "Extends the refusal hierarchy at DER-09 with an internal digest check that does not decide a pinned tip."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10510",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the Nat envelope."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10510",
+      "kind": "extends_to",
+      "note": "Extends the query bound at DER-152 with a Nat error envelope and a capacity gap."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10511",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the fibre step."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10511",
+      "kind": "extends_to",
+      "note": "Records word-stable reports and a swap that does not descend beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10512",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the Nat role gate."
+    },
+    {
+      "from": "DER-09",
+      "to": "DER-10512",
+      "kind": "extends_to",
+      "note": "Extends the refusal hierarchy at DER-09 with a Nat identifier gate."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8003",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unreconstructed real envelope."
+    },
+    {
+      "from": "DER-201",
+      "to": "OWE-8003",
+      "kind": "motivates_bridge",
+      "note": "Integer contextuality certificates stay at DER-201; the real simplex remains owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8004",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the paper 001 host logs."
+    },
+    {
+      "from": "DER-154",
+      "to": "OWE-8004",
+      "kind": "motivates_bridge",
+      "note": "Host trial logs sit beside the checked finite horizon at DER-154 and stay owed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8005",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the non-finite fibre readings."
+    },
+    {
+      "from": "DER-117",
+      "to": "OWE-8005",
+      "kind": "motivates_bridge",
+      "note": "Statistical readings stay owed beside the fibre criterion at DER-117."
     }
   ],
   "admissions_catalog": {
@@ -147245,11 +147537,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 575,
+      "count": 579,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2487,
+      "count": 2490,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -147258,9 +147550,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 575 derived results (checked by 11498 constructive Lean 4.33.0 theorems across 439 modules with 100% theorem coverage and Rust check programs), 2487 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2474 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3072-node derivation DAG is explicitly typed as DERIVED (575), OWED (2487), or IMAGINED (10), all 11498 theorems across 439 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 579 derived results (checked by 11531 constructive Lean 4.33.0 theorems across 440 modules with 100% theorem coverage and Rust check programs), 2490 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2477 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3079-node derivation DAG is explicitly typed as DERIVED (579), OWED (2490), or IMAGINED (10), all 11531 theorems across 440 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
