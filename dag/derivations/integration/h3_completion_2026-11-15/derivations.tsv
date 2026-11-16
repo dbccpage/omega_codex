@@ -1,0 +1,42 @@
+derivation	kind	files	archive_match	pin_delta	recovery	omega_nodes	blocks_archive	gap
+base	seed	57	55	2	partial	DER-87	yes	Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial.
+second	seed	69	66	3	partial	DER-147	yes	Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home.
+third	seed	67	65	2	partial	DER-149	yes	Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried.
+fourth	seed	111	109	2	partial	DER-149	yes	Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried.
+fifth	seed	111	109	2	absent		yes	No live module and no Rust check.
+sixth	seed	110	108	2	absent		yes	No live module and no Rust check.
+seventh	seed	59	57	2	absent		yes	No live module. part_fewest_changes sits on the ninth carrier.
+eighth	seed	110	108	2	partial	DER-99; OWE-42	yes	Additivity shape only. The named cost and reach are OWE-42. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home.
+ninth	seed	59	56	3	partial	DER-99	yes	Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed.
+tenth	seed	47	45	2	partial	DER-146; DER-172	yes	One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home.
+eleventh	seed	47	45	2	absent		yes	No live module. TFQ-0593 Descent.lean does not name this seed.
+twelfth	seed	47	45	2	partial	DER-146	yes	Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home.
+thirteenth	seed	47	45	2	absent		yes	No live module. C-C2 is unstated.
+fourteenth	seed	47	45	2	absent		yes	No live module. Compare.lean is cited by the ledger only.
+fifteenth	seed	47	45	2	absent		yes	No live module. AdmissionCount is the sixteenth aggregate, not this admission bit.
+sixteenth	seed	57	55	2	partial	DER-144; DER-145; OWE-26; OWE-35	yes	Potential minimum and reach facts. The carrying-criterion search of 27889 pairs is OWE-26.
+seventeenth	seed	30	28	2	partial	DER-95; DER-165; OWE-41; DER-503	yes	M1/M2, refuse and perform, and the lower bounds. Answers.lean and Rename.lean are the only fully carried Lean files in the pin. Attainment for every target is OWE-41. DER-503 refutes that owed statement as worded.
+eighteenth	seed	21	19	2	partial	DER-95	yes	Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems.
+nineteenth	seed	21	19	2	absent		yes	No live module for the one-pair rewrite.
+twentieth	seed	20	18	2	partial	DER-95	yes	addedCount and additions_diverge. The order-invariance census is not carried.
+twentyfirst	seed	20	18	2	partial	DER-95	yes	refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed.
+twentysecond	seed	69	65	4	partial	DER-88	yes	Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home.
+twentythird	seed	63	59	4	partial	DER-97; OWE-37	yes	Cost is n plus the least shift sum. Map.lean has no live home. Equality with Phi_1 is not stated.
+twentyfourth	seed	67	63	4	partial	DER-148	yes	Filled-mark cost and told-iff. Map.lean, Record.lean, Rename.lean, and Swap.lean have no live home. Reading C-I3 is not carried.
+twentyfifth	seed	74	70	4	partial	DER-98; DER-148	yes	Blindness and cone deciding sets on integer tables, and the triple cost. Map.lean, Record.lean, and Rename.lean have no live home. The rank C(n-1, 2) is not a theorem.
+next_ten	fenced	13	10	3	fenced		no	Toolkit around the ten packages. The pin fences meta. Bytes are held. Not an inherited derivation.
+next_ten/01-remove-bare-term	fenced	20	19	1	fenced		no	No live module. The pin fence says a claim here is not an inherited theorem. Bytes are held.
+next_ten/02-relation-cross-guard	fenced	21	11	10	partial	DER-96	no	Partial reconstruction on another carrier. The pin fence keeps it from being required as an inherited derivation. Bytes are held, including the pin-delta prose.
+next_ten/03-given-first-change	fenced	19	16	3	fenced		no	No live module. Fenced. Bytes are held.
+next_ten/04-written-refusal	fenced	16	9	7	fenced		no	No live module. The archive copy of Derivation.lean is longer than the pin. Fenced. Pin bytes of the differing files are in the pin delta.
+next_ten/05-refusal-memory	fenced	20	19	1	partial	DER-96	no	Partial reconstruction. Fenced. Bytes are held.
+next_ten/06-written-budget	fenced	19	18	1	fenced		no	No live module. Fenced. Bytes are held.
+next_ten/07-two-term-readings	fenced	15	14	1	fenced		no	No live module. Fenced. Bytes are held.
+next_ten/08-record-order	fenced	18	16	2	fenced		no	No live module. Fenced. Bytes are held.
+next_ten/09-two-step-leftover	fenced	15	14	1	fenced		no	No live module. Fenced. Bytes are held.
+next_ten/10-swap-as-change	fenced	20	19	1	fenced		no	No live module. Fenced. Bytes are held.
+climbing	fenced	29	19	10	fenced		no	Operator packets. Not a derivation. Pin-delta files hold the model id and clone URL that the archive rewrote.
+immune	fenced	7	6	1	fenced		no	Correspondence with 19L57G1. Not a DAG node. Bytes are held.
+meta-fence	fenced	3	1	2	fenced		no	meta/README.md states the fence. Bytes are held.
+review	machinery	152	147	5	not-a-derivation		no	Review logs and the suite runner. Bytes are held.
+repo	machinery	38	24	14	not-a-derivation		no	Root README, LICENSE, toolchain pins, ci, and GitHub files. The pin README and LICENSE are in the pin delta.

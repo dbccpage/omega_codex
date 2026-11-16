@@ -1,0 +1,42 @@
+{
+  "omega_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
+  "command": "OMEGA_TEST_LEAN_MUTATIONS=1 ELAN_TOOLCHAIN=leanprover/lean4:v4.33.0 cargo test --offline --locked --manifest-path <omega>/code/rust/Cargo.toml -p checks_g09 --test test_evaluator_gluing_defect_mutations -- --nocapture",
+  "result": {
+    "exit_code": 0,
+    "tests_passed": 3,
+    "mutation_anchors": 27,
+    "original_compiles": true,
+    "all_27_mutants_failed_to_compile": true,
+    "elapsed_seconds": 48.94
+  },
+  "scope": "Replayed existing Rust-driven Lean mutation suite with the real-Lean gate enabled. Failed compilation of mutants is not independent numerical evidence and may include reference/type errors.",
+  "sources": [
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
+      "sha256_lf": "95cef9d62aa1921914f7c746645b23d1a7fbdc6880d76c82c6c3494e4c07159d"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "sha256_lf": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
+    },
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256_lf": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    }
+  ],
+  "local_numeric_tests": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test volume_i",
+    "passed": 7,
+    "all_lists_up_to_length": 5,
+    "list_instances": 37449,
+    "scope": "Bounded finite examples and exhaustive finite domains, not a general proof or empirical result.",
+    "source_sha256_lf": {
+      "code/rust/src/volume_i.rs": "12961581e304fc358f7b3156ff35b0c58b684c086e31da5dc89c962aa68f14cc",
+      "code/rust/tests/volume_i.rs": "e426e4801dbe8d9a8eef7773ef557f63a6a2a8c5529c420c799b59c4bc55ccb1"
+    }
+  }
+}

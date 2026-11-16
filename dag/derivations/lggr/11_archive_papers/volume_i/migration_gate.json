@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "policy": "dag/derivations/11_archive_papers/migration_contract.md",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "destination_commit_observed": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
+  "removal_unit": "atlas/archive/papers/lggr_i_evaluated_path_kernels",
+  "source_file_count": 87,
+  "deletion_eligible": false,
+  "removal_candidates": [],
+  "source_archive_manifest": "dag/derivations/11_archive_papers/archive_manifest.json",
+  "archive_comparison": {
+    "status": "PACKAGE_CANDIDATE_FOUND",
+    "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+    "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels",
+    "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+    "manuscript_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+    "manuscript_identical": true,
+    "identical": 80,
+    "different": 7,
+    "missing": 0,
+    "nonidentical_files": [
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+        "status": "DIFFERENT"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+        "status": "DIFFERENT"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+        "status": "DIFFERENT"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+        "status": "DIFFERENT"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+        "status": "DIFFERENT"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+        "status": "DIFFERENT"
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "status": "DIFFERENT"
+      }
+    ]
+  },
+  "gates": [
+    {
+      "id": "publication_bytes",
+      "passed": false,
+      "reason": "Matched Omega package has 80 identical and 7 differing files. Exact edition has not been preserved as a separate complete target version."
+    },
+    {
+      "id": "claim_correspondence",
+      "passed": false,
+      "reason": "62 source records include missing adapters, source/formal mismatch, real-analysis and empirical obligations."
+    },
+    {
+      "id": "proof_replay",
+      "passed": true,
+      "reason": "Bounded replay: archived source package plus 175 candidate Omega declarations and explicit existing-proof applications. This is not full claim transport."
+    },
+    {
+      "id": "target_rust",
+      "passed": false,
+      "reason": "New independent oracle is local to LGGR; active Omega DER-162 has audit/mutation references, not this numerical kernel."
+    },
+    {
+      "id": "target_atlas_dag_derivations",
+      "passed": false,
+      "reason": "No complete Volume I correspondence package integrated into the target remote Atlas/DAG/derivations."
+    },
+    {
+      "id": "dependency_closure",
+      "passed": false,
+      "reason": "Reverse runtime, publication and supporting-proof dependencies have not been cleared for removal."
+    },
+    {
+      "id": "durable_remote_import",
+      "passed": false,
+      "reason": "No destination commit certifies the complete import and its custody manifest."
+    }
+  ],
+  "conclusion": "No source deletion. Direct proof reuse is evidence of reusable mathematics, not completion of publication/package migration.",
+  "current_remote_main": "88d430a326dbea354d28c69294b2ff144a3ec5df",
+  "remote_freshness": "dag/derivations/11_archive_papers/volume_i/evidence/remote_freshness.json",
+  "partial_imports": [
+    {
+      "state": "REMOTE_MAIN_VERIFIED",
+      "evidence": "dag/derivations/11_archive_papers/volume_i/evidence/b2_import.json",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/112",
+      "omega_commit": "7e4ec6f2875da13fec46b272d9e0493e5dc115c8",
+      "dag_nodes": [
+        "DER-364",
+        "DER-365"
+      ],
+      "deletion_eligible": false,
+      "scope": "B2 exact five-trace fixture only; complete Volume I migration remains incomplete."
+    }
+  ],
+  "followup_note": "B2 is now verified in Omega main. These package-wide gates remain closed: B2 does not resolve the other claims, seven publication-package differences or dependency closure. Original gate reasons refer to the initial comparison snapshot."
+}

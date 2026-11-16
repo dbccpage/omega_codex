@@ -1,0 +1,20 @@
+{
+  "omega_pr": "https://github.com/dbccpage/omega_codex/pull/239",
+  "omega_merge_commit": "5a07bfc38da31056efd5886d172de8897aa6fe40",
+  "omega_reviewed_head": "101581e14a4bd1955f145965c78d4e6e0509b031",
+  "omega_tree": "8c2a86371aca93305e88f669ab78be885a0cde28",
+  "merged_at_utc": "2026-11-16T02:39:17Z",
+  "omega_accounting_path": "dag/derivations/integration/lggr_recovery_batch_01/accounting.json",
+  "omega_accounting_git_blob": "a86164443005a266c8fdeaf2961134b848cdb459",
+  "lggr_accounting_git_blob": "08ea559243445ff11db419399fb34dac94ce3094",
+  "lf_normalized_accounting_sha256": "5fee534f3bb4e28f3c653787d1241de47ae546cba12f61650d5554e1f162a6fa",
+  "queue_size": 100,
+  "by_closure": {
+    "closed_at_type": 48,
+    "open": 15,
+    "fixture_closed_at_type": 30,
+    "partial": 6,
+    "reused_lean_rust_gap": 1
+  },
+  "scope": "External Omega landing evidence. LGGR local proof status, remote-import closure, and the estate-wide count are separate."
+}

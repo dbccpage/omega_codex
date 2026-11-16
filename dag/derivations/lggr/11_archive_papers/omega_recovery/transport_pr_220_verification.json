@@ -1,0 +1,245 @@
+{
+  "schema": "lggr-omega-transport-pr-verification/1",
+  "verified_at": "2026-11-15T14:17:05.791Z",
+  "pr": {
+    "number": 220,
+    "url": "https://github.com/dbccpage/omega_codex/pull/220",
+    "state": "open",
+    "merged": false,
+    "head": "15d73adde3d632c0b9665e2a80ef6f482cf25a95",
+    "base": "e0783debb165836e5783b1e567ae046e5075ca70",
+    "mergeable": true
+  },
+  "changed_remote_blobs_verified": 44,
+  "proof_runtime_inputs_verified": 24,
+  "original_source_files_verified": 7,
+  "native_tests": 2,
+  "native_skips": 0,
+  "integration_regressions": 51,
+  "new_nodes": 0,
+  "new_edges": 0,
+  "lggr_deletion_allowed": false,
+  "hosted_workflow_runs": 0,
+  "files": [
+    {
+      "filename": ".gitattributes",
+      "sha": "cb60558ab6cdb5005f72f19678a695dda11ccb10",
+      "status": "modified"
+    },
+    {
+      "filename": "atlas/atlas.md",
+      "sha": "e0ea2d9f454adbc8b98e13d79ee90342018a0552",
+      "status": "modified"
+    },
+    {
+      "filename": "atlas/atlas_change_log.md",
+      "sha": "62e087fb2516c9a2970b2b13a4056daba3a9aa64",
+      "status": "modified"
+    },
+    {
+      "filename": "atlas/atlas_claim_ledger.md",
+      "sha": "1a76de76a558c12a5b2de1db696c9804c4de1e4a",
+      "status": "modified"
+    },
+    {
+      "filename": "code/rust/checks/checks_g05/tests/test_audit_and_gap_catalog.rs",
+      "sha": "556242b35e3cc69b413d12182d8927c8bf3edc1e",
+      "status": "modified"
+    },
+    {
+      "filename": "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+      "sha": "7470f19e63d26ec3aee2b62ccd61b0c9c52e053a",
+      "status": "added"
+    },
+    {
+      "filename": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+      "sha": "a94e4f87da575bb068b340d40000b0a67f156f33",
+      "status": "modified"
+    },
+    {
+      "filename": "dag/derivation_dag.json",
+      "sha": "81e959e97eddfa2d8d25f6b3d1ea26af658bba44",
+      "status": "modified"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md",
+      "sha": "84a22607d75c0c8cf9aedc2b0fda93be45dd2556",
+      "status": "modified"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/Oracle.lean",
+      "sha": "8fc14a180abe18015ba4fd0ede847f3305cac114",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
+      "sha": "6db61e791e0ce379517f4379f3f28a99a7f001bf",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/Statements.lean",
+      "sha": "9156e1969acaf3492c67408b3e0c1a2b8135e3f1",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+      "sha": "af6b54eaf7293111a3e3f8f756ac7ae3eef26701",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/LggrVII.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/LggrVIII.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/TransportRecovery.txt",
+      "sha": "e72e9898d003df982bdde54d0e61203068edc59a",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/atlas.txt",
+      "sha": "4feac84088ab324fce62e8562cde39a0597457bd",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/audit.txt",
+      "sha": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/catalog.txt",
+      "sha": "7b33a1e0cd98c17989334961c18052463ffff3e1",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/corrupt.txt",
+      "sha": "6cfd7cb7810ad7b00c99f7f7c3c44b9a0b768346",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/dag.txt",
+      "sha": "06b1b2b9510d349d31b72dd87a255b943b89e299",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/exact_chord_is_obstructed.txt",
+      "sha": "557324d2a6910890933d104ffad6cd74b6398dbc",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/fisher_compile.txt",
+      "sha": "680c43fb1581d6b462396dfb63f04e39482961c2",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/native_record.txt",
+      "sha": "e25b88b464152ac8a86968db8a63aca9dc2d358c",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/oracle.txt",
+      "sha": "a9542712d907e37bfb5add87ac4a23d1b5394098",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/regressions.txt",
+      "sha": "0618d943e3812d92d6368c0d51e196ccfffe178b",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/remove_backward_square.txt",
+      "sha": "6e47beb7c42634968adf6c4869744325f3437e3e",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/remove_left_inverse.txt",
+      "sha": "e11112d6fa27e5a4440265cdbfd14f6e2af747b3",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/statements.txt",
+      "sha": "10d4a80663738452ca65d621914213e09119133d",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json",
+      "sha": "ee6e509bbe5585767e41890feee650bcf90e8bca",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/execution/workspace.txt",
+      "sha": "f832a9041c4d6375be46f93eef9f0dcd15c6a515",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+      "sha": "e299453ecbe4583cb7241aa702a468afc73dd605",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+      "sha": "6cfccffa29b3f99c497846cb7df7e3ed2d603bf0",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/faithful_transport.json",
+      "sha": "de4f253292c9e0efea78500b4887d43b67a0c86d",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/lossy_transport.json",
+      "sha": "b7c95d9e00eb0174c25298761615e8ea565166ca",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/linear.rs",
+      "sha": "c43cfe5a1e6c2451c0ed9b5b6ea97e1be94fbfc7",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs",
+      "sha": "03ba07bdd8c862119c6233ec3d40f4ad1f41469b",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+      "sha": "7abc17a6da206ba56413ccd13f0e7efb41d216cf",
+      "status": "added"
+    },
+    {
+      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+      "sha": "2d96e1c3115d9e90cd099374523521de113e127a",
+      "status": "added"
+    },
+    {
+      "filename": "dag/test_gap_catalog.json",
+      "sha": "56e02d3dbe289af3f5a4b73e518f5b1ef126fc0d",
+      "status": "modified"
+    },
+    {
+      "filename": "dag/test_gap_catalog.md",
+      "sha": "2724489cc862d6879d802f9dfc94f9f510e1a265",
+      "status": "modified"
+    },
+    {
+      "filename": "dag/tripartite_correspondence_audit.json",
+      "sha": "19bca091c7c436525415ab92bb221f6820c48fdf",
+      "status": "modified"
+    },
+    {
+      "filename": "dag/tripartite_correspondence_audit.md",
+      "sha": "92db1495123267393fffb6917aa882a037f77663",
+      "status": "modified"
+    },
+    {
+      "filename": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
+      "sha": "64d45b88d888c27782623a10633e104c4804b233",
+      "status": "added"
+    }
+  ]
+}

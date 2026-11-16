@@ -30,6 +30,10 @@ Added constructive integer transport, exact calibrated branches, all-integer obs
 
 Added the five-theorem shared-boundary result, 502 fragment comparisons and 27 exact LP baselines. Preserved the [Gemini/Alpha source and six API review outputs](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md), including the equation-readability limitation and subsequent recovery. Further suggestions remain proposals; OWE-05 and IMG-03 remain open.
 
+## LGGR imported whole as a sub-DAG
+
+[`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b2eb1162bf31aea69c67b1e92f2112bf8f` · [Atlas section](atlas.md#lggr-local-green-global-red-imported-sub-dag) · [index](lggr/README.md). The main DAG is unchanged. LGGR results join it only as Omega slices reconstruct them.
+
 ## Positive joint feasibility for noisy triangle marginals
 
 [DER-9160](atlas_claim_ledger.md#der-9160) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
@@ -640,3 +644,7 @@ Reconstructed [projection_obstruction/projection_obstruction_paper](archive/proj
 ## PR #245 reproduction repair — 2026-11-15
 
 Added [corrected Rust reproduction instructions](archive/projection_obstruction/REPRODUCTION.md) for the truncated entropy-source SHA-256 and quoted library wildcard. The paper payload, manifests, ZIP and historical receipts remain byte-identical. Local review passed 299 scoped tests, package integrity, Atlas reference checks and DAG validation. See [the checkpoint](atlas_claim_ledger.md#po000-v6926-archive-sync).
+
+## 2026-11-15 · Genesis-Ongoing archive gate
+
+Filed the GitHub pin `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38` against the historical archive. 1779 of 1897 tracked archive paths match the pin after newline normalization. The 123 pin files that differ, or that the archive does not contain, are in [genesis_ongoing_pin_e38945d](archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/PIN_DELTA.md), with SHA-256 sums. The historical archive was not edited. The [archive gate](../dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md) lists all 1902 pin files and the 25 seeds that are not yet full Omega derivations. No DAG node, claim-ledger entry, Lean file, or Rust check was added.

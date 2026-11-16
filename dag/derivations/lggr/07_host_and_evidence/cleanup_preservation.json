@@ -1,0 +1,111 @@
+{
+  "schema": "lggr.cleanup_preservation.v1",
+  "authority_effect": "None",
+  "baseline_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "protected_trees": [
+    {
+      "path": "atlas/archive",
+      "baseline_git_tree": "bb799c86d575e5b7dcdba6fe68b1f1ace1cd455d"
+    },
+    {
+      "path": "lean4",
+      "baseline_git_tree": "882c22c3fc6fca4f53b17cd90d266235a26e5f21"
+    },
+    {
+      "path": "workflows",
+      "baseline_git_tree": "659443a92d8effa374b3f49604b4d65be4b93f30"
+    }
+  ],
+  "receipt_and_proposal_custody": "dag/derivations/07_host_and_evidence/evidence_relocation.json",
+  "original_receipt_and_proposal_blobs_verified": 112,
+  "fixtures": [
+    {
+      "source": "examples/authority_changed.json",
+      "destination": "dag/derivations/02_histories/authority_changed.json",
+      "sha256": "d429b9d1cc2f40adf9c8716db4dc356b6fd2bede7f56a56c28df4b1ee1a7b2c0"
+    },
+    {
+      "source": "examples/bad_history.json",
+      "destination": "dag/derivations/02_histories/bad_history.json",
+      "sha256": "ef773ba47347a7f2d12083ec6848f5c84ca59b06d8f4e8db1506f5b2033411d9"
+    },
+    {
+      "source": "examples/budget_exact_cochain.json",
+      "destination": "dag/derivations/03_linear_cochains/budget_exact_cochain.json",
+      "sha256": "c8f163073a104299abe9c8ba2e0d32c3e9f24340095f33217b0215dc585f1987"
+    },
+    {
+      "source": "examples/faithful_transport.json",
+      "destination": "dag/derivations/04_transport/faithful_transport.json",
+      "sha256": "8225b200e1337c4824a5a2a43e6ccac74fb27c35423b3d375c841c14cd7edbb7"
+    },
+    {
+      "source": "examples/good_history.json",
+      "destination": "dag/derivations/02_histories/good_history.json",
+      "sha256": "e4deacfa0ed1af4081a52abf098a8b1a9b36fdbdc464445cd5aace788b9bd162"
+    },
+    {
+      "source": "examples/lossy_transport.json",
+      "destination": "dag/derivations/04_transport/lossy_transport.json",
+      "sha256": "588df99d4cf66b8f1f8e4f216ca3a31320d1a8970acb2ab37e753a9c8a59b51b"
+    },
+    {
+      "source": "examples/open_obligation.json",
+      "destination": "dag/derivations/02_histories/open_obligation.json",
+      "sha256": "9b1bdff5d55a95ffcdf2c218fd5b71f31c8214e42d4279dd969a58976e90f7c6"
+    },
+    {
+      "source": "examples/refined_reports.json",
+      "destination": "dag/derivations/01_descent/refined_reports.json",
+      "sha256": "daebbf76b61815fe3d01f2bffd11642cec6ef9462415d71f4e758a8a95b6f3f9"
+    },
+    {
+      "source": "examples/report_collision.json",
+      "destination": "dag/derivations/01_descent/report_collision.json",
+      "sha256": "5a83867eab4041a527c1d18973a7cba40c41c010bdd6332645465470016faaf7"
+    },
+    {
+      "source": "examples/reports_only.json",
+      "destination": "dag/derivations/02_histories/reports_only.json",
+      "sha256": "5d028866db431aaeca018babd66538a065e0fee531d5dc79da13d6c86e4048a3"
+    },
+    {
+      "source": "examples/triangle_filled.json",
+      "destination": "dag/derivations/03_linear_cochains/triangle_filled.json",
+      "sha256": "9ac70b0af656885f1463456ded89ea92a0ac24d9df13d984ffdb4dda5b85c258"
+    },
+    {
+      "source": "examples/triangle_l1.json",
+      "destination": "dag/derivations/03_linear_cochains/triangle_l1.json",
+      "sha256": "38c9fb43e4e84484b2a0e7ff14145a4fa58a6af064bc71f2c9b7a3067d8b5305"
+    },
+    {
+      "source": "examples/triangle_unfilled.json",
+      "destination": "dag/derivations/03_linear_cochains/triangle_unfilled.json",
+      "sha256": "f5b5f32adb9e9effa73a817f59c3a689208987c49220ff5dc98bc0b9c1e09e99"
+    }
+  ],
+  "dag": {
+    "nodes": 662,
+    "status_counts": {
+      "EMPIRICAL": 7,
+      "OPEN": 5,
+      "PROVED_LEAN": 148,
+      "TESTED_RUST": 11,
+      "ARCHIVED_UNREPLAYED": 491
+    },
+    "ids_statuses_dependencies_lean_bindings": "unchanged against baseline"
+  },
+  "review_fixes": [
+    "Preserve relocated hash-bound bytes with explicit -text attributes.",
+    "Supersede stale Gemini PR checkpoint with final recorded stopping verification.",
+    "Label Python validation report as historical.",
+    "Revert an overbroad path replacement in an external architecture diagram; it did not describe the relocated LGGR examples."
+  ],
+  "scope_limits": [
+    "Retired application tests are not a full Rust API port.",
+    "Rounding remains unadmitted, without a general Lean theorem.",
+    "Finite stopping census does not widen the cited Lean theorem.",
+    "No Omega import or proof-status promotion is performed by cleanup."
+  ]
+}

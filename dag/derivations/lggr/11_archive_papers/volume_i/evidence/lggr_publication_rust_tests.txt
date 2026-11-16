@@ -1,0 +1,145 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling lggr_derivations v0.1.0 (C:\Users\a343o\source\repos\lggr\code\rust)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.00s
+     Running unittests src\lib.rs (code\rust\target\debug\deps\lggr_derivations-c2c2a4d53d526698.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\bin\lean_census.rs (code\rust\target\debug\deps\lean_census-ed66d7747f4d5bab.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\bin\lggr_derive.rs (code\rust\target\debug\deps\lggr_derive-c02764b6f0fcf392.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\bin\volume_i_audit.rs (code\rust\target\debug\deps\volume_i_audit-dbb0370e3c4c83ec.exe)
+
+running 1 test
+test custody_tests::existing_replay_artifact_is_never_replaced ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\archive_review.rs (code\rust\target\debug\deps\archive_review-99161847e0760e37.exe)
+
+running 5 tests
+test comparisons_resolve_to_pinned_evidence_without_promoting_proofs ... ok
+test every_numbered_source_ledger_row_is_registered ... ok
+test each_paper_and_source_assertion_is_indexed_once ... ok
+test source_passages_match_lines_and_have_complete_display_formulas ... ok
+test every_archived_file_retains_its_bytes_and_path ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.14s
+
+     Running tests\boundary.rs (code\rust\target\debug\deps\boundary-ba346ba361e0e7a3.exe)
+
+running 4 tests
+test boundary_integer_two_point_optimum_is_ceiling ... ok
+test boundary_transport_rejects_incompatible_dimensions ... ok
+test boundary_cochain_rejects_length_mismatch ... ok
+test boundary_left_inverse_requires_injectivity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\dag.rs (code\rust\target\debug\deps\dag-d03b4af7f3fcb33c.exe)
+
+running 7 tests
+test dag_statuses_are_backed_by_evidence ... ok
+test dag_cited_theorems_have_pinned_statements ... ok
+test dag_rust_tests_exist ... ok
+test dag_ids_unique_and_edges_resolve ... ok
+test dag_is_acyclic ... ok
+test ledger_lists_every_node_with_its_status ... ok
+test dag_lean_theorems_exist_in_sources ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+     Running tests\derivations.rs (code\rust\target\debug\deps\derivations-1e4e3a5b6c586305.exe)
+
+running 30 tests
+test c05_evaluator_defect_partition ... ok
+test c08_every_prefix_strictly_stronger_than_endpoint ... ok
+test c07_local_steps_do_not_imply_endpoint_bound ... ok
+test c04_verdict_ceiling_on_collision ... ok
+test c09_unsigned_reports_collide_signed_reports_separate ... ok
+test c06_telescoping_all_short_histories ... ok
+test c01_collision_refutes_every_decoder ... ok
+test c11_online_collision_monotonicity ... ok
+test c03_postprocessing_preserves_collision ... ok
+test c10_prefix_violation_latches ... ok
+test c16_triangle_budget_differences_exact ... ok
+test c18_open_chain_exactness ... ok
+test c20_non_injective_projection_blocks_retraction ... ok
+test c21_two_point_fiber_minimax ... ok
+test c17_incremental_cycle_closure_certificate ... ok
+test c23_evidence_preserving_recursion_keeps_floor ... ok
+test c24_chsh_local_bound_and_pr_box ... ok
+test c25_odd_cycle_local_green_global_red ... ok
+test c27_contextual_fraction_packing_identity ... ok
+test c26_mermin_peres_parity_obstruction ... ok
+test c28_ghz_rnd2_cf_vs_neg_mass_arithmetic ... ok
+test c29_boundary_sufficient_gluing_zero_defect ... ok
+test c30_boundary_insufficiency_forces_ngd ... ok
+test c31_metadata_refinement_eliminates_collision ... ok
+test c33_host_rule_false_accept_out_of_model ... ok
+test c34_zero_verdict_pairs_iff_resolved ... ok
+test c02_decoder_or_collision_exhaustive_census ... ok
+test c14_l1_weak_duality_on_triangle ... ok
+test c32_host_rule_no_false_accept_in_model ... ok
+test c22_general_fiber_minimax_floor ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\examples.rs (code\rust\target\debug\deps\examples-324a591577141948.exe)
+
+running 12 tests
+test cookbook04_boundary_sufficient_lggg ... ok
+test cookbook02_prefix_excursion_alert ... ok
+test cookbook01_online_fiber_collision ... ok
+test c15_triangle_l1_optimality_example ... ok
+test c17_unfilled_triangle_nonzero_h1_example ... ok
+test c09_report_examples_collision_and_refinement ... ok
+test c16_filled_triangle_closure_vs_exactness_examples ... ok
+test c19_transport_examples ... ok
+test c13_policy_digest_replays ... ok
+test c12_history_examples_audit_outcomes ... ok
+test c35_receipts_rederived ... ok
+test c36_workflow_event_chains_verify ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.68s
+
+     Running tests\volume_i.rs (code\rust\target\debug\deps\volume_i-e1f78f8e8e2af1fb.exe)
+
+running 7 tests
+test v1_dashboard_countermodels_and_cancellation ... ok
+test v1_all_boolean_normal_forms_and_packet_fibers ... ok
+test v1_mutant_accounting_is_rejected_by_explicit_countermodels ... ok
+test v1_five_trace_rates_are_exact_and_not_population_estimates ... ok
+test v1_three_defect_classes_and_four_diagnostic_classes_are_distinct_tasks ... ok
+test v1_carrier_mixing_and_postprocessing_on_all_two_state_maps ... ok
+test v1_count_moments_failure_partition_and_strict_guard ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests\volume_i_review.rs (code\rust\target\debug\deps\volume_i_review-fcc8fe592a134635.exe)
+
+running 4 tests
+test initial_replay_runner_and_receipt_remain_preserved ... ok
+test volume_i_replay_receipt_binds_inputs_types_axioms_and_independent_outputs ... ok
+test volume_i_claims_resolve_to_checked_declarations_and_closed_migration_gate ... ok
+test migration_checkpoint_partitions_claims_and_keeps_publication_retirement_closed ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+   Doc-tests lggr_derivations
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
