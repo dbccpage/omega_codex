@@ -42,7 +42,9 @@ Ledger row D4 records `fewest_changes7` together with `Step7.size_step`: the few
 
 `fewest_changes7`: for `m = 0` or `0 < n`, the walk from `(0, 0)` to `(n, m)` has length `n + m`, and so does the walk from a state that already has a term which adds `n` terms and `m` assertions. `fewest_changes7_has_term` is the from-term clause with no extra restriction on the added pair. `no_asserts_from_empty` is the `(0, m)` refusal.
 
-full_recovery_honest: yes
+full_recovery_honest: no
+
+The seed row is recovery=partial. The counted walks here only add, while the pin's `Step7` also removes and identifies, so this account does not carry the lower bound over the pin's class. OWE-5006 records the open remainder.
 
 ## Proof lemmas
 

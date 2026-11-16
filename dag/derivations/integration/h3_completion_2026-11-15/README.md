@@ -80,9 +80,9 @@ Paper and ledger files for seeds 2–25 match the historical archive after newli
 
 ## Archive gate
 
-The exact list is [ARCHIVE_GATE.md](ARCHIVE_GATE.md). [pin_files.tsv](pin_files.tsv) is every file at the pin (1902 paths). [derivations.tsv](derivations.tsv) is every derivation. Fifteen blocking seeds are `recovery=full`, including seventeenth by the DER-503 refutation. Ten stay `partial`: base, second, third, fourth, fifth, sixth, eighth, sixteenth, twentythird, and twentyfifth. [open_seed_files.tsv](open_seed_files.tsv) lists the pin paths of those ten.
+The exact list is [ARCHIVE_GATE.md](ARCHIVE_GATE.md). [pin_files.tsv](pin_files.tsv) is every file at the pin (1902 paths). [derivations.tsv](derivations.tsv) is every derivation. Eleven blocking seeds are `recovery=full`, including seventeenth by the DER-503 refutation. Fourteen stay `partial`: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, and twentyfifth. [open_seed_files.tsv](open_seed_files.tsv) lists the pin paths of those fourteen (1063 paths).
 
-Every pin file already has a byte home in this tree: 1779 match the historical archive after newline normalization, and 123 are the pin delta. Zero pin paths are missing. The five archive-only paths are not on GitHub. Archiving GitHub after those bytes are on `main` drops no pin byte. Condition 2 of the archive gate is not met, because ten blocking rows are still partial. The source repository was not archived.
+Every pin file already has a byte home in this tree: 1779 match the historical archive after newline normalization, and 123 are the pin delta. Zero pin paths are missing. The five archive-only paths are not on GitHub. Archiving GitHub after those bytes are on `main` drops no pin byte. Condition 2 of the archive gate is not met, because fourteen blocking rows are still partial. The source repository was not archived.
 
 ## Checks
 

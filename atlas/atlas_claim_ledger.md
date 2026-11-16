@@ -38465,7 +38465,7 @@ On the sixth pin carrier, one change reaches loopState 1 from the given start, a
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the seventh pin carrier, the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.
+On the seventh pin carrier restricted to changes that add (the pin also removes and identifies), the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSeventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_seventh.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs)
 
@@ -38605,7 +38605,7 @@ On the twenty-first pin carrier, the image of an identification is not reached f
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the twenty-second pin carrier, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.
+On a finite excess list chosen for the twenty-second gap, not the pin's merge, undo, or record, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentysecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentysecond.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs)
 
@@ -38705,7 +38705,7 @@ Historical helper declarations of the sixth seed are not restated one by one. D2
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the seventh seed are not restated one by one. The blocking sentences are on DER-9309. This node adds no further blocking claim.
+Historical helper declarations of the seventh seed are not restated one by one. The pin's Step7 also removes and identifies; DER-9309 covers walks that only add. The lower bound over the pin's class (fewest_changes7_lower, shortest_are_additions), the removal and identification steps, and renaming for every permutation stay open. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -38725,7 +38725,7 @@ Historical helper declarations of the eighth seed are not restated one by one. T
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the ninth seed are not restated one by one. The blocking sentences are on DER-9311. This node adds no further blocking claim.
+Historical helper declarations of the ninth seed are not restated one by one. Fewest changes for every well-formed state and every writing, commutation of a general renaming with each change, the eighth-reach lower bound of 2 from the eighth given, and orbit counts for more than two terms past total 6 stay open. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -38735,7 +38735,7 @@ Historical helper declarations of the ninth seed are not restated one by one. Th
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the tenth seed are not restated one by one. The blocking sentences are on DER-9312. This node adds no further blocking claim.
+Historical helper declarations of the tenth seed are not restated one by one. The identification case of relation exchange in Tenth/Rename.lean, totality of the three-outcome classification as a function, the 2-term 4-round census, and the bare criterion for every state stay open. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -38835,7 +38835,7 @@ Historical helper declarations of the twentyfirst seed are not restated one by o
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Historical helper declarations of the twentysecond seed are not restated one by one. The blocking sentences are on DER-9323. This node adds no further blocking claim.
+Historical helper declarations of the twentysecond seed are not restated one by one. DER-9323 works on a chosen excess list, not on the pin's operations. merge_loses on ninth size, two_additions_return_iff for every atom, recorded as the pair (n, plain length), identify_takes for every even drop, and readBack_none_phi stay open. This node records that open remainder.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 

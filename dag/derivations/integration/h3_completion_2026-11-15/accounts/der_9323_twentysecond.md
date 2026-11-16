@@ -38,9 +38,9 @@ Bound: the example costs 5, and `2 ≤ 5`. The seventh `n + m` with `m` the posi
 - `record_of_example`
 - `seventh_cost_not_nm_when_excess_nonzero`
 
-full_recovery_honest: yes
+full_recovery_honest: no
 
-This flag is yes because the cost formula is a theorem and merge, undo, record, and the seventh comparison each have a theorem.
+The seed row is recovery=partial. Merge, undo, and record here are different operations from the pin's `merge_loses`, `two_additions_return_iff`, and `recorded`, so a theorem per topic does not carry the pin claims. OWE-5019 records the open remainder.
 
 ## Open
 
