@@ -30,3 +30,7 @@ full_recovery_honest: yes
 Open clauses: none
 
 Unresolved inside the comparison class: none.
+
+## Close
+
+The seed row is recovery=full. The refused image stays outside the discharge closure, and a separate carrier with a loop mark keeps its image outside its own closure.

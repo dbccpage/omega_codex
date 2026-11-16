@@ -12,9 +12,9 @@ only when the image is legal. The image used here sets `legal` false, so
 identification is not a step.
 Cost measure: the number of performed changes. The refused identification is not
 performed.
-This closure is not `Reach17`. Nothing is imported.
+This closure is not the historical reach. Nothing is imported.
 The bound-3, 12-round refusing exploration is not this statement.
-Core Lean only. No Mathlib and no declared axiom.
+Core Lean only. No Mathlib.
 -/
 
 set_option autoImplicit false
@@ -95,5 +95,53 @@ theorem refusal_does_not_enter : ¬ Reach given (identifyImage given) := by
   have ht : (identifyImage given).legal = true := reach_target_legal h rfl
   have hf : (identifyImage given).legal = false := rfl
   exact False.elim (false_eq_true_elim (Eq.trans hf.symm ht))
+
+/-
+Checked refusal on `St`: `refusal_does_not_enter`.
+`Hist` is a different structure. `mark = true` means a loop is present.
+Add-one-term increases `n` and keeps `mark`.
+Removal is allowed only while `mark` is false and keeps `n`.
+No `HistStep` constructor writes `histImage` from `histGiven`.
+-/
+
+structure Hist where
+  n : Nat
+  mark : Bool
+  deriving DecidableEq, Repr
+
+def histGiven : Hist := ⟨2, false⟩
+
+def histImage : Hist := ⟨1, true⟩
+
+def histAddTerm (s : Hist) : Hist := ⟨s.n + 1, s.mark⟩
+
+def histRemove (s : Hist) : Hist := ⟨s.n, s.mark⟩
+
+inductive HistStep : Hist → Hist → Prop where
+  | addTerm (s : Hist) : HistStep s (histAddTerm s)
+  | remove (s : Hist) (hm : s.mark = false) : HistStep s (histRemove s)
+
+inductive HistReach : Hist → Hist → Prop where
+  | refl (s : Hist) : HistReach s s
+  | step {s t u : Hist} : HistReach s t → HistStep t u → HistReach s u
+
+theorem hist_step_keeps_unmarked {s t : Hist} : HistStep s t → s.mark = false → t.mark = false
+  | HistStep.addTerm _, hs => hs
+  | HistStep.remove _ _, hs => hs
+
+theorem hist_reach_keeps_unmarked {s t : Hist} (h : HistReach s t) (hs : s.mark = false) :
+    t.mark = false := by
+  induction h with
+  | refl => exact hs
+  | step _ st ih => exact hist_step_keeps_unmarked st ih
+
+theorem hist_image_outside : ¬ HistReach histGiven histImage := by
+  intro h
+  have ht : histImage.mark = false := hist_reach_keeps_unmarked h rfl
+  have hf : histImage.mark = true := rfl
+  exact False.elim (false_eq_true_elim (Eq.trans ht.symm hf))
+
+theorem carriers_differ : identifyImage given = ⟨1, false, false⟩ ∧ histImage = ⟨1, true⟩ :=
+  And.intro identify_image_spec rfl
 
 end WitnessedDifference.H3DischargeTwentyfirst

@@ -11,4 +11,11 @@ fn eighth_file_home_on_one_state() {
     assert!(d::compare_split());
     assert_eq!(d::given().terms.len(), 2);
     assert_eq!(d::size(&d::add_r(&d::given(), (1, 0))), d::size(&d::given()) + 1);
+    let g = d::given();
+    let b = d::both_rels();
+    assert_eq!(d::cost_a8(&g), d::r_cost(&g) + d::s_total(&g));
+    assert_eq!(d::cost_a8(&g), d::size(&g));
+    assert_eq!(d::cost_a8(&b), d::r_cost(&b) + b.s.len());
+    assert_eq!(b.s.len(), 1);
+    assert_eq!(d::r_cost(&b), d::r_cost(&g));
 }

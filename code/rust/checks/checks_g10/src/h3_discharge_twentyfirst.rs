@@ -87,6 +87,96 @@ pub fn explore_skipping_refusals(bound: u8) -> RefusalReport {
     }
 }
 
+/// Historical-shaped carrier. `mark` is a loop when true.
+/// Add increases `n` and keeps `mark`. Removal runs only while `mark` is false and keeps `n`.
+/// The checked refusal on `St` stays `explore_skipping_refusals`. This walk is the other closure.
+#[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Debug)]
+pub struct Hist {
+    pub n: u8,
+    pub mark: bool,
+}
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+enum HistMove {
+    AddTerm,
+    Remove,
+}
+
+pub fn hist_given() -> Hist {
+    Hist { n: 2, mark: false }
+}
+
+pub fn hist_image() -> Hist {
+    Hist { n: 1, mark: true }
+}
+
+fn hist_apply(s: Hist, mv: HistMove) -> Option<Hist> {
+    match mv {
+        HistMove::AddTerm => {
+            if s.n == u8::MAX {
+                None
+            } else {
+                Some(Hist {
+                    n: s.n + 1,
+                    mark: s.mark,
+                })
+            }
+        }
+        HistMove::Remove => {
+            if s.mark {
+                None
+            } else {
+                Some(Hist {
+                    n: s.n,
+                    mark: s.mark,
+                })
+            }
+        }
+    }
+}
+
+pub struct HistReport {
+    pub reached: usize,
+    pub image_absent: bool,
+    pub marks_false: bool,
+}
+
+pub fn walk_hist(bound: u8) -> HistReport {
+    let start = hist_given();
+    let target = hist_image();
+    let mut seen = BTreeSet::new();
+    let mut queue = VecDeque::new();
+    if start.n <= bound {
+        seen.insert(start);
+        queue.push_back(start);
+    }
+    while let Some(s) = queue.pop_front() {
+        for mv in [HistMove::AddTerm, HistMove::Remove] {
+            if let Some(t) = hist_apply(s, mv) {
+                if t.n <= bound && seen.insert(t) {
+                    queue.push_back(t);
+                }
+            }
+        }
+    }
+    HistReport {
+        reached: seen.len(),
+        image_absent: !seen.contains(&target),
+        marks_false: seen.iter().all(|s| !s.mark),
+    }
+}
+
+pub fn carriers_differ() -> bool {
+    let image = identify_image(given());
+    image
+        == St {
+            n: 1,
+            asserted: false,
+            legal: false,
+        }
+        && hist_image() == Hist { n: 1, mark: true }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -105,5 +195,17 @@ mod tests {
         assert_eq!(image.n, 1);
         assert!(!image.asserted);
         assert!(!image.legal);
+    }
+
+    #[test]
+    fn hist_walk_refuses_the_image() {
+        let report = walk_hist(2);
+        assert_eq!(report.reached, 1);
+        assert!(report.image_absent);
+        assert!(report.marks_false);
+        assert!(carriers_differ());
+        let image = identify_image(given());
+        assert_eq!((image.n, image.asserted, image.legal), (1, false, false));
+        assert_eq!((hist_image().n, hist_image().mark), (1, true));
     }
 }

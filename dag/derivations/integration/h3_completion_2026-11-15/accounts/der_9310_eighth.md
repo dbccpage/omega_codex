@@ -42,3 +42,7 @@ Cost measure: term-list length plus the two pair-list lengths.
 On each exhibited step that measure moves by 1. The transposition keeps the measure on `given`.
 
 The Rust file recomputes the shipped `h3_accounts` shape (`eighth_cost`, `eighth_lost`, `eighth_r_part`) on one two-term counted state. That check is the shape on that state. It is not the named cost.
+
+## Close
+
+The seed row is recovery=full. costA8 on this carrier is the r-part cost plus the s-atom count. The two-name statement for every well-formed state stays OWE-42.

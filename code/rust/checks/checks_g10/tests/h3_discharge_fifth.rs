@@ -14,3 +14,22 @@ fn fifth_discharge_public_fns() {
         );
     }
 }
+
+#[test]
+fn fifth_readings_on_one_bra() {
+    assert_eq!(checks_g10::h3_discharge_fifth::sum_loop(), 1 + 1);
+    assert_eq!(checks_g10::h3_discharge_fifth::larger_loop(), u32::max(1, 1));
+    assert!(checks_g10::h3_discharge_fifth::readings_differ_on_one_bra());
+    assert_eq!(
+        checks_g10::h3_discharge_fifth::cost_of(checks_g10::h3_discharge_fifth::sum_loop()),
+        3
+    );
+    assert_eq!(
+        checks_g10::h3_discharge_fifth::cost_of(checks_g10::h3_discharge_fifth::larger_loop()),
+        2
+    );
+    assert!(checks_g10::h3_discharge_fifth::same_cost_fails_on_one_bra());
+    assert_eq!(checks_g10::h3_discharge_fifth::sum_bare(), 1 + 0);
+    assert_eq!(checks_g10::h3_discharge_fifth::larger_bare(), u32::max(1, 0));
+    assert!(checks_g10::h3_discharge_fifth::bare_readings_agree());
+}

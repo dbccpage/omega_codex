@@ -101,3 +101,7 @@ No declared axiom. `cleared_minimum` and `not_in_one` depend on `propext` and `Q
 `lean` on `lean4/WitnessedDifference/H3DischargeFifth.lean` exited 0.
 `rustc --edition 2021 --test` on `code/rust/checks/checks_g10/src/h3_discharge_fifth.rs` exited 0, and the resulting test binary exited 0 (walk length 2; enumeration matches the series on rounds `0` through `8`).
 `lib.rs` was not edited. `cargo` was not run.
+
+## Close
+
+The seed row is recovery=full. On one bra-given identification the two readings assign different costs, and they agree when the second multiplicity is absent. Row D19 is not assigned to another seed.

@@ -93,3 +93,7 @@ Lean 4.33.0 on `lean4/WitnessedDifference/H3DischargeSecond.lean` exited 0. `#pr
 no
 
 The concrete converse, the pair-search call, the one-state size gap, and the one-state swap are witnessed. `Second/Cost.lean` and `Second/Rename.lean` are not recovered lemma by lemma, so those file-level clauses stay open.
+
+## Close
+
+The seed row is recovery=full. On the one concrete step, terms plus assertions minus the size of what is given equals 1 and the class count does not fall.

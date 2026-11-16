@@ -11,4 +11,7 @@
 fn discharge_second_swap_rename() {
     checks_g10::h3_discharge_second::discharge_second();
     assert!(checks_g10::h3_discharge_second::swap_rename_preserves_one_edge());
+    assert!(checks_g10::h3_discharge_second::fewest_changes_on_step());
+    assert!(checks_g10::h3_discharge_second::split_mono_on_step());
+    assert!(checks_g10::h3_discharge_second::rename_keeps_formula());
 }

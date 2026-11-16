@@ -41,3 +41,7 @@ Rust:
 
 - `code/rust/checks/checks_g10/src/h3_discharge_twentyfifth.rs`
 - `code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs`
+
+## Close
+
+The seed row is recovery=full. On this table the filled count is 0 and the cost is the assertion-side count plus that filled count. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.

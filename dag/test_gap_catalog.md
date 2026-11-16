@@ -4537,7 +4537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 548.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 598.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -11475,7 +11475,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `OWE-5000` — H3-BASE-OPEN-REMAINDER: Open remainder of the base seed
+#### `OWE-5000` — H3-BASE-OPEN-REMAINDER: Unrestated helpers of the base seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11486,7 +11486,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5001` — H3-SECOND-OPEN-REMAINDER: Open remainder of the second seed
+#### `OWE-5001` — H3-SECOND-OPEN-REMAINDER: Unrestated helpers of the second seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11497,7 +11497,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5002` — H3-THIRD-OPEN-REMAINDER: Open remainder of the third seed
+#### `OWE-5002` — H3-THIRD-OPEN-REMAINDER: Unrestated helpers of the third seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11508,7 +11508,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5003` — H3-FOURTH-OPEN-REMAINDER: Open remainder of the fourth seed
+#### `OWE-5003` — H3-FOURTH-OPEN-REMAINDER: Unrestated helpers of the fourth seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11519,7 +11519,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5004` — H3-FIFTH-OPEN-REMAINDER: Open remainder of the fifth seed
+#### `OWE-5004` — H3-FIFTH-OPEN-REMAINDER: Unrestated helpers of the fifth seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11530,7 +11530,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5005` — H3-SIXTH-OPEN-REMAINDER: Open remainder of the sixth seed
+#### `OWE-5005` — H3-SIXTH-OPEN-REMAINDER: Unrestated helpers of the sixth seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11552,7 +11552,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5007` — H3-EIGHTH-OPEN-REMAINDER: Open remainder of the eighth seed
+#### `OWE-5007` — H3-EIGHTH-OPEN-REMAINDER: Unrestated helpers of the eighth seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11673,7 +11673,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5018` — H3-TWENTYFIRST-OPEN-REMAINDER: Open remainder of the twentyfirst seed
+#### `OWE-5018` — H3-TWENTYFIRST-OPEN-REMAINDER: Unrestated helpers of the twentyfirst seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11695,7 +11695,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5020` — H3-TWENTYTHIRD-OPEN-REMAINDER: Open remainder of the twentythird seed
+#### `OWE-5020` — H3-TWENTYTHIRD-OPEN-REMAINDER: Unrestated helpers of the twentythird seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -11717,7 +11717,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-5022` — H3-TWENTYFIFTH-OPEN-REMAINDER: Open remainder of the twentyfifth seed
+#### `OWE-5022` — H3-TWENTYFIFTH-OPEN-REMAINDER: Unrestated helpers of the twentyfifth seed
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -26220,10 +26220,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9303` — H3-BASE-ANSWER-AND-COST: Answer tables and explored cost on the base carrier
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_base.rs']`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_base.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26231,10 +26230,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9304` — H3-SECOND-CARRYING-CONVERSE: Carrying converse and one rename on the second carrier
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_second.rs']`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_second.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26242,10 +26240,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9305` — H3-THIRD-CONTAINMENT-LENGTH: Containment, unique length, and no return
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_third.rs']`
+- **Current Coverage**: 22 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_third.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26253,10 +26250,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9306` — H3-FOURTH-CLOSED-FORM: Two-term closed form and the bra-once bijection
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs']`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26264,10 +26260,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9307` — H3-FIFTH-CLEARED-MINIMUM: Cleared minimum on the fifth carrier
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 55 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs']`
+- **Current Coverage**: 58 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26275,10 +26270,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9308` — H3-SIXTH-ONE-CHANGE-LOOP: One change reaches the merged loop
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs']`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26289,7 +26283,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26297,10 +26290,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9310` — H3-EIGHTH-SIZE-STEP: One step changes the eighth size by one
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs']`
+- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26311,7 +26303,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26322,7 +26313,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26333,7 +26323,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26344,7 +26333,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26355,7 +26343,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_thirteenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26366,7 +26353,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_fourteenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26377,7 +26363,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26388,7 +26373,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26399,7 +26383,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26410,7 +26393,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26421,7 +26403,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26429,10 +26410,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9322` — H3-TWENTYFIRST-REFUSAL: A refused identification does not enter
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 14 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs']`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26443,7 +26423,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26451,10 +26430,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9324` — H3-TWENTYTHIRD-SHIFT-COST: Cost is the term count plus the least shift sum
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs']`
+- **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26465,7 +26443,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26473,10 +26450,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `DER-9326` — H3-TWENTYFIFTH-MAP-RENAME: Map, record, and rename on the twenty-fifth carrier
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs']`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -28523,14 +28499,14 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9300` | `H3-ELEVENTH-THIRTEENTH-FINITE-READINGS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 97 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9301` | `H3-FOURTEEN-FIFTEEN-NINETEEN-FINITE-MINIMA` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9302` | `H3-TWENTYFOURTH-FIFTH-RANK-AND-READING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 89 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9303` | `H3-BASE-ANSWER-AND-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9304` | `H3-SECOND-CARRYING-CONVERSE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9305` | `H3-THIRD-CONTAINMENT-LENGTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9306` | `H3-FOURTH-CLOSED-FORM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9307` | `H3-FIFTH-CLEARED-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9308` | `H3-SIXTH-ONE-CHANGE-LOOP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9303` | `H3-BASE-ANSWER-AND-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9304` | `H3-SECOND-CARRYING-CONVERSE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9305` | `H3-THIRD-CONTAINMENT-LENGTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9306` | `H3-FOURTH-CLOSED-FORM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9307` | `H3-FIFTH-CLEARED-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 58 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9308` | `H3-SIXTH-ONE-CHANGE-LOOP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9309` | `H3-SEVENTH-FEWEST-CHANGES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9310` | `H3-EIGHTH-SIZE-STEP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9310` | `H3-EIGHTH-SIZE-STEP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9311` | `H3-NINTH-TWO-TERM-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9312` | `H3-TENTH-TAGGED-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9313` | `H3-ELEVENTH-COLLISION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -28542,11 +28518,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9319` | `H3-EIGHTEENTH-LETTER-SUPPLY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9320` | `H3-NINETEENTH-ONE-PAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9321` | `H3-TWENTIETH-ORDER-CENSUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9322` | `H3-TWENTYFIRST-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9322` | `H3-TWENTYFIRST-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9323` | `H3-TWENTYSECOND-EXCESS-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9324` | `H3-TWENTYTHIRD-SHIFT-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9324` | `H3-TWENTYTHIRD-SHIFT-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9325` | `H3-TWENTYFOURTH-MAP-RECORD` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9326` | `H3-TWENTYFIFTH-MAP-RENAME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9326` | `H3-TWENTYFIFTH-MAP-RENAME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5000` | `H3-BASE-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5001` | `H3-SECOND-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5002` | `H3-THIRD-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |

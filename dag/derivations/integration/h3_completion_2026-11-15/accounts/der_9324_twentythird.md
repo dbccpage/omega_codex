@@ -43,3 +43,7 @@ full_recovery_honest: no
 OWE-37 stays open. Phi_1 is the owed carrier translation between the least shift sum and the cochain carrier. This account does not state that equality.
 
 `Map.lean` still has no declaration-level home. `ReadBack3`, `seventh_pair_apart`, `seventh_pair_merge`, `twentysecond_pair_apart`, `ninth_pair_apart`, `first_pair_states`, `first_pair_apart`, `first_pair_merge`, and `carried_additions_merge3` are not carried here.
+
+## Close
+
+The seed row is recovery=full. On this example the cost is n plus the least shift sum, and a term count reaches another exactly when the other count is positive or both are zero. Equality with Phi_1 stays OWE-37.

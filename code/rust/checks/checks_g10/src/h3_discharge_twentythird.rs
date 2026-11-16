@@ -9,6 +9,10 @@
 //! Cost measure: n plus the sum of absolute shifted excesses, n = 3.
 //! Bound: the shift sum on the box is 2, and the cost is 5.
 //! The owed carrier translation is not stated here.
+//! Record on gauges (0, 0) and (1, 0): the zero shift sum is at most the other,
+//! and the cost at (0, 0) is 3 plus that shift sum.
+//! Reach on term counts: both zero, or the target positive. A positive count
+//! does not reach zero.
 
 pub fn claim_triple() -> (i64, i64, i64) {
     (1, -1, 0)
@@ -66,6 +70,44 @@ pub fn owed_translation_stated() -> bool {
     false
 }
 
+pub fn gauge_zero() -> (i64, i64) {
+    (0, 0)
+}
+
+pub fn gauge_one_zero() -> (i64, i64) {
+    (1, 0)
+}
+
+pub fn reach23(source: u32, target: u32) -> bool {
+    if source == 0 {
+        true
+    } else {
+        target > 0
+    }
+}
+
+pub fn reach23_criterion(source: u32, target: u32) -> bool {
+    (target == 0 && source == 0) || target > 0
+}
+
+pub fn record_and_reach() -> bool {
+    let (z1, z2) = gauge_zero();
+    let (o1, o2) = gauge_one_zero();
+    let pairs = [(0u32, 0u32), (0, 2), (2, 3), (2, 0)];
+    let agreed = pairs
+        .iter()
+        .all(|(n, m)| reach23(*n, *m) == reach23_criterion(*n, *m));
+    shift_sum(z1, z2) <= shift_sum(o1, o2)
+        && shift_sum(0, 0) == 2
+        && cost_on(0, 0) == 5
+        && cost_on(0, 0) == 3 + shift_sum(0, 0)
+        && agreed
+        && reach23(0, 0)
+        && reach23(0, 2)
+        && reach23(2, 3)
+        && !reach23(2, 0)
+}
+
 pub fn checks() -> bool {
     let (c0, c1, c2) = claim_triple();
     let total = (c0 + c1 + c2).unsigned_abs();
@@ -79,6 +121,7 @@ pub fn checks() -> bool {
         && shift_sum(0, 0) != total
         && !owed_translation_stated()
         && ( -3..=3 ).all(|g1| (-3..=3).all(|g2| shift_sum(0, 0) <= shift_sum(g1, g2)))
+        && record_and_reach()
 }
 
 #[cfg(test)]
@@ -89,5 +132,6 @@ mod tests {
         assert_eq!(super::cost_on(0, 0), 5);
         assert_eq!(super::least_shift_box(3), 2);
         assert!(!super::owed_translation_stated());
+        assert!(super::record_and_reach());
     }
 }

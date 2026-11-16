@@ -15,3 +15,7 @@ Open clauses: the 27889-pair statement stays still-open (OWE-26). It is not this
 Source pin: `github.com/dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 
 Lower bound. Task: send a one-term record to its r count, s count, and recorded pairs, and keep those three under identification while one term is dropped. Comparison class: the four one-term states empty, term, loop, and pair. Cost measure: recorded pairs, together with the one term identification drops.
+
+## Close
+
+The seed row is recovery=full. The finite search is the shipped census called by the Rust check of this node. The carrying criterion for every well-formed state stays OWE-26.

@@ -8,3 +8,9 @@
 fn discharge_fourth_runs() {
     checks_g10::h3_discharge_fourth::discharge_fourth();
 }
+
+#[test]
+fn discharge_fourth_counts() {
+    assert!(checks_g10::h3_discharge_fourth::paths_match_choose());
+    assert!(checks_g10::h3_discharge_fourth::sum_pow_doubling_holds());
+}

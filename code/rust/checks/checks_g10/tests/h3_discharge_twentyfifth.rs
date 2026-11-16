@@ -6,6 +6,7 @@
 
 use checks_g10::h3_accounts::{pair_count, swap01};
 use checks_g10::h3_close_twentyfifth::{cone_rank, cone_row_count};
+use checks_g10::h3_discharge_twentyfifth::{assertion_cost, cost25, filled_triples, reach25};
 
 fn table(x: u32, y: u32) -> i32 {
     match (x, y) {
@@ -58,4 +59,16 @@ fn cone_rank_is_compared_by_calling_the_existing_walks() {
         assert_eq!(rank + (n - 1), pairs, "cone_rank against n*(n-1)/2 at {n}");
         assert_eq!(cone_row_count(n), earlier, "cone rows at {n}");
     }
+}
+
+#[test]
+fn cost25_and_four_reach_facts() {
+    assert_eq!(filled_triples(), 0);
+    assert_eq!(assertion_cost(), 3 + (1 + 1 + 1));
+    assert_eq!(cost25(), assertion_cost() + filled_triples());
+    assert_eq!(cost25(), 6);
+    assert!(reach25(0, 0));
+    assert!(reach25(0, 1));
+    assert!(reach25(3, 4));
+    assert!(!reach25(3, 0));
 }

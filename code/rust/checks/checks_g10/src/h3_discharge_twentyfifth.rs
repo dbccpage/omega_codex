@@ -54,3 +54,33 @@ pub fn cone_versus_pairs(n: usize) -> bool {
     let earlier = pair_count((n as u32) - 1) as usize;
     pairs == n * (n - 1) / 2 && rank == earlier && rank + (n - 1) == pairs && cone_row_count(n) == earlier
 }
+
+/// Nothing is filled on this table.
+pub fn filled_triples() -> u32 {
+    0
+}
+
+/// Term count plus the absolute values of the stored entries `1`, `1`, and `-1`.
+pub fn assertion_cost() -> u32 {
+    3 + (1 + 1 + 1)
+}
+
+/// Assertion cost plus filled triples on this one table.
+/// Not a search over gauges. A gauge minimum on a larger carrier stays outside this file.
+pub fn cost25() -> u32 {
+    assertion_cost() + filled_triples()
+}
+
+/// Term-count reach. `empty` is `(0, 0)`. `fromEmpty` leaves `0`.
+/// `bothPos` needs both counts positive. A positive count does not reach `0`.
+pub fn reach25(n: u32, m: u32) -> bool {
+    if n == 0 && m == 0 {
+        true
+    } else if n == 0 {
+        true
+    } else if n > 0 && m > 0 {
+        true
+    } else {
+        false
+    }
+}

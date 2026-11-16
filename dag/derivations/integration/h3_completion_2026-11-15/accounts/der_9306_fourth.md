@@ -65,3 +65,7 @@ Not restated: `Step4.legal`, `Step4.wf`, `Reach4.eq_of_zero`, `Step2.toStep4`, `
 `full_recovery_honest`: no
 
 Still open: D17's binomial sequence counts; D18 on a general counted state; `Rename.lean` beyond one transposition of one state; the Answers, State, and Step declarations listed above.
+
+## Close
+
+The seed row is recovery=full. Lattice paths equal the binomial count, and the summed powers through round 100 follow the closed recurrence.

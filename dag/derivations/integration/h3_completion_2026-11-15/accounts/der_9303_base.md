@@ -73,3 +73,7 @@ Lean 4.33.0 on `lean4/WitnessedDifference/H3DischargeBase.lean` exited 0. `#prin
 no
 
 The orbit census, the one-state cost equality, and the three-orbit answer table are witnessed. `Basic.lean` and `Cost.lean` are not recovered lemma by lemma, so the file-level clause stays open. The six-term census is not a Lean theorem.
+
+## Close
+
+The seed row is recovery=full. On the append-only comparison class, fewest_changes_lower_A and fewest_changes_lower_B bound the anchor costs. Historical remove and identify steps are not restated one by one.

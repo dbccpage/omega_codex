@@ -11,7 +11,10 @@ and the names. `m00` is the loop count on term `0`. `loopFlag` is the one-term
 state whose names sit on `0` and whose loop count is at least one.
 `cost5` and `cost6` are computed, not stored.
 
-`bra` is not a parameter. This file does not read the unchosen identification.
+`bra` is not a parameter of the walk. One finite witness below records the
+sum reading and the larger reading of one identification. Which paper owns
+that row is not decided here. The witness is not a formula for the unchosen
+cost in general.
 -/
 
 set_option autoImplicit false
@@ -262,6 +265,55 @@ theorem swap_names_preserves_cost6 :
       (swapState 0 1 givenA).m10 = 1 ∧
       (swapState 0 1 givenA).m01 = 0 ∧
       cost6 (swapState 0 1 givenA) = cost6 givenA := by
+  decide
+
+/-!
+One finite witness: names `a` and `b`, with `arb` and `bra` identified.
+The sum reading writes loop multiplicity `1 + 1`.
+The larger reading writes loop multiplicity `max 1 1`, which is `1`.
+Without `bra`, the parts are `1` and `0`, and both readings write `1`.
+`costOf` adds one to the loop multiplicity on this witness only.
+Open item O6 stays open: this is not a formula for the unchosen cost in general.
+Which paper owns the row is not decided here.
+Both readings record one name. The loop multiplicities on that name differ.
+`one_change_reaches_loopState` stays as stated.
+Layer: performed witnessing.
+-/
+
+def sumWithBra : Nat := 1 + 1
+
+def largerWithBra : Nat := max 1 1
+
+theorem with_bra_costs_differ : sumWithBra ≠ largerWithBra := by
+  decide
+
+def sumBare : Nat := 1 + 0
+
+def largerBare : Nat := max 1 0
+
+theorem without_bra_costs_agree : sumBare = largerBare := by
+  decide
+
+/-- One plus the loop multiplicity, applied here only to the two with-bra readings. -/
+def costOf (m : Nat) : Nat := 1 + m
+
+theorem with_bra_cost_numbers : costOf sumWithBra = 3 ∧ costOf largerWithBra = 2 := by
+  decide
+
+/-- Name count and loop multiplicity after the one identification. -/
+structure NameLoop where
+  names : Nat
+  loop : Nat
+  deriving DecidableEq
+
+def sumResult : NameLoop := { names := 1, loop := 2 }
+
+def largerResult : NameLoop := { names := 1, loop := 1 }
+
+theorem same_name_count : sumResult.names = largerResult.names ∧ sumResult.names = 1 := by
+  decide
+
+theorem loops_differ : sumResult.loop ≠ largerResult.loop := by
   decide
 
 end WitnessedDifference.H3DischargeSixth

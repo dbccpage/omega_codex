@@ -12,3 +12,17 @@ fn discharge_base_answer_table() {
     checks_g10::h3_discharge_base::discharge_base();
     assert!(checks_g10::h3_discharge_base::base_answer_table());
 }
+
+#[test]
+fn bool_obstruction_and_anchor_costs() {
+    use checks_g10::h3_discharge_base::{
+        arb_and_bra_obstruction_holds, arb_only_obstruction_holds, cost_a_given_a, cost_b_given_b,
+        lost_a_given_a, lost_b_given_b,
+    };
+    assert!(arb_only_obstruction_holds());
+    assert!(arb_and_bra_obstruction_holds());
+    assert_eq!(cost_a_given_a(), 3);
+    assert_eq!(cost_b_given_b(), 4);
+    assert_eq!(lost_a_given_a(), 0);
+    assert_eq!(lost_b_given_b(), 0);
+}

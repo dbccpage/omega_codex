@@ -10,6 +10,8 @@ Comparison class: indices `i ≤ r`, sent to `(1 + i, r - i)` and to `(1 + i, r 
 Cost measure: the number of writings. Ordered count is `r + 1`.
 The two free counts sum to `r + 2`.
 The swap of names `0` and `1` keeps size and legality on one counted state.
+Sequences to offsets `i`, `j` number `paths i j`, equal to `choose (i + j) i`.
+Round sizes double. Through round 100, `sumPow 100 + 1 = pow2 101`.
 Core Lean only. No Mathlib.
 -/
 
@@ -195,5 +197,81 @@ theorem swap_preserves_size_and_legal :
     rfl
   · unfold renameSwap swapName given4
     rfl
+
+/-! Lattice sequence count, and the doubled round sizes through round 100. -/
+
+def choose : Nat → Nat → Nat
+  | _, 0 => 1
+  | 0, _ + 1 => 0
+  | n + 1, k + 1 => choose n k + choose n (k + 1)
+
+theorem choose_step (n k : Nat) :
+    choose (n + 1) (k + 1) = choose n k + choose n (k + 1) := rfl
+
+theorem choose_zero : ∀ n : Nat, choose n 0 = 1
+  | 0 => rfl
+  | _ + 1 => rfl
+
+theorem choose_gt : ∀ n k : Nat, n < k → choose n k = 0
+  | 0, 0, h => by omega
+  | 0, _ + 1, _ => rfl
+  | _ + 1, 0, h => by omega
+  | n + 1, k + 1, h => by
+    rw [choose_step, choose_gt n k (by omega), choose_gt n (k + 1) (by omega)]
+
+theorem choose_self : ∀ n : Nat, choose n n = 1
+  | 0 => rfl
+  | n + 1 => by
+    rw [choose_step, choose_self n, choose_gt n (n + 1) (by omega)]
+
+def paths : Nat → Nat → Nat
+  | 0, 0 => 1
+  | 0, j + 1 => paths 0 j
+  | i + 1, 0 => paths i 0
+  | i + 1, j + 1 => paths (i + 1) j + paths i (j + 1)
+termination_by i j => i + j
+
+/-- Task: count sequences to a pair `(1 + i, j)`.
+Comparison class: lattice paths `paths i j`.
+Cost measure: the number of sequences. That number is `choose (i + j) i`. -/
+theorem paths_eq_choose (i j : Nat) : paths i j = choose (i + j) i := by
+  fun_induction paths i j
+  · rfl
+  · rename_i j ih
+    rw [ih, Nat.zero_add, Nat.zero_add, choose_zero j, choose_zero (j + 1)]
+  · rename_i i ih
+    rw [ih, Nat.add_zero, Nat.add_zero, choose_self, choose_self]
+  · rename_i i j ih1 ih2
+    rw [ih1, ih2]
+    have h1 : (i + 1) + j = i + j + 1 := by omega
+    have h2 : i + (j + 1) = i + j + 1 := by omega
+    have h3 : (i + 1) + (j + 1) = (i + j + 1) + 1 := by omega
+    rw [h1, h2, h3, choose_step (i + j + 1) i]
+    omega
+
+def pow2 : Nat → Nat
+  | 0 => 1
+  | n + 1 => 2 * pow2 n
+
+def sumPow : Nat → Nat
+  | 0 => 1
+  | n + 1 => sumPow n + pow2 (n + 1)
+
+theorem per_round (r : Nat) : pow2 (r + 1) = 2 * pow2 r := rfl
+
+theorem sumPow_closed : ∀ n, sumPow n + 1 = pow2 (n + 1)
+  | 0 => rfl
+  | n + 1 => by
+    have ih := sumPow_closed n
+    rw [sumPow, Nat.add_assoc, Nat.add_comm (pow2 (n + 1)) 1, ← Nat.add_assoc, ih, ← Nat.two_mul]
+    exact (per_round (n + 1)).symm
+
+theorem through_round_100 : sumPow 100 + 1 = pow2 101 :=
+  sumPow_closed 100
+
+/-- The bra-once map keeps the first index at `1 + i`. -/
+theorem bra_commutes_index (r i : Nat) (hi : i ≤ r) :
+    (anchoredBra r i).1 = 1 + i ∧ (anchored r i).1 = 1 + i := by
+  cases hi <;> exact ⟨rfl, rfl⟩
 
 end WitnessedDifference.H3DischargeFourth

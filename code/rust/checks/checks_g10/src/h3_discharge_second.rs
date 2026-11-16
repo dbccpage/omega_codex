@@ -67,6 +67,29 @@ fn same(left: &Mini, right: &Mini) -> bool {
         && left.b == right.b
 }
 
+fn concrete() -> Mini {
+    Mini {
+        terms: vec![0, 1],
+        asserts: vec![(0, 1)],
+        a: 0,
+        b: 1,
+    }
+}
+
+fn given_size() -> usize {
+    size(&concrete())
+}
+
+fn destroyed(s: &Mini) -> usize {
+    let missing0 = usize::from(!s.terms.contains(&0));
+    let missing1 = usize::from(!s.terms.contains(&1));
+    missing0 + missing1
+}
+
+fn classes(s: &Mini) -> usize {
+    s.terms.len()
+}
+
 /// Swap 0 and 1 on the arb edge and on one concrete state.
 /// The edge returns only on the second swap. The state keeps its size, and the
 /// step image is the swapped step.
@@ -88,6 +111,35 @@ pub fn swap_rename_preserves_one_edge() -> bool {
         && same(&rename01(&stepped), &step(&renamed))
 }
 
+/// Fewest changes on this step are terms plus assertions minus the size of
+/// what is given. That difference is 1. Destroyed original terms are 0 on
+/// the concrete state and on its step.
+pub fn fewest_changes_on_step() -> bool {
+    let start = concrete();
+    let stepped = step(&start);
+    let given = given_size();
+    size(&stepped) == stepped.terms.len() + stepped.asserts.len()
+        && size(&stepped) == given + 1
+        && size(&stepped) - given == 1
+        && destroyed(&start) == 0
+        && destroyed(&stepped) == 0
+}
+
+/// Class count is the term count. It does not drop on this step.
+pub fn split_mono_on_step() -> bool {
+    let start = concrete();
+    classes(&start) <= classes(&step(&start))
+}
+
+/// The swap keeps the size difference from what is given, and the renamed
+/// state still contains both original terms.
+pub fn rename_keeps_formula() -> bool {
+    let start = concrete();
+    let given = given_size();
+    let renamed = rename01(&start);
+    size(&renamed) - given == size(&start) - given && destroyed(&renamed) == 0
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -96,5 +148,8 @@ mod tests {
     fn second_discharge() {
         discharge_second();
         assert!(swap_rename_preserves_one_edge());
+        assert!(fewest_changes_on_step());
+        assert!(split_mono_on_step());
+        assert!(rename_keeps_formula());
     }
 }

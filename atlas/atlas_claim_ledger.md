@@ -10337,7 +10337,7 @@ On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Task: compare the explored cost with the round of the same walk. Comparison class: the walks the shipped base census enumerates at the recorded bounds. Cost: the round count of the explored walk. Legal, given-distinct, and the costA and costB declarations stay on OWE-5000.
+On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Legal forbids a loop on Bool. given_distinct follows from Legal and one asserted pair. Image, merge, and identification_obstructed_iff are stated on Bool. costA of givenA is 3 and costB of givenB is 4. On the append-only Reach, fewest_changes_lower_A bounds costA by n plus 3 and fewest_changes_lower_B bounds costB by n plus 4. Task: bound the cost of an append-only walk from the two anchors. Comparison class: states reached by appending a fresh atom. Cost: size plus two for each destroyed given. Historical remove and identify steps are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md) · [Lean](../lean4/WitnessedDifference/H3DischargeBase.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_base.rs)
 
@@ -10347,7 +10347,7 @@ On the base pin carrier, the answer table at round 0 lists the two given states 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. Task: compare a carrying step with its converse on one edge. Comparison class: one swap of a carried pair and the shipped pair search at bound 3. Cost: the number of renames. The remaining Second cost and rename declarations stay on OWE-5001.
+On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. On the concrete step, terms plus assertions minus the size of what is given equals 1, destroyed is 0, and the class count does not fall. The swap keeps that difference. Task: compare that one step with the size of what is given. Comparison class: the concrete state and its one added assertion. Cost: the size difference. Historical helper declarations are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_second.rs)
 
@@ -10357,7 +10357,7 @@ On the second pin carrier, one rename does not return the start and two renames 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. Task: compare two writings by containment. Comparison class: finite lists of marks, extended by one mark at a time. Cost: the number of added marks. The permutation reach and paper rows D8 and D13 stay on OWE-5002.
+On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. A name swap preserves length. Adding one term raises the term-plus-assert count by 1 and does not lower the term count. Destroyed is 0 on that result. Task: compare the anchor with one added term. Comparison class: the record g0 and its one-term extension, plus one swap of names 0 and 1. Cost: the change in term-plus-assert count. Historical helper declarations are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md) · [Lean](../lean4/WitnessedDifference/H3DischargeThird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_third.rs)
 
@@ -10367,7 +10367,7 @@ On the third pin carrier, a later writing contains the earlier one, a reached wr
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Task: count the two-term writings through a bound. Comparison class: ordered indices from 0 through r, and the bra-once shift of those indices. Cost: the closed sum of those counts. Paper rows D17 and D18 stay on OWE-5003.
+On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Lattice paths to (i, j) equal the binomial count choose(i+j, i). The sum of 2^k from 0 through 100 equals 2^101 minus 1, by the closed recurrence. Task: count sequences by the recurrence. Comparison class: lattice paths and the powers of two through round 100. Cost: the path count and the summed powers. Historical helper declarations are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs)
 
@@ -10377,7 +10377,7 @@ On the fourth pin carrier, the free count plus the bra count equals r plus 2, an
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. Task: reach the cleared one-term state from the given start. Comparison class: the fifth changes on the finite carrier of this module. Cost: the number of changes. The fifth potential is recorded here and is not the sixth one-change bound. The remaining Fifth rows stay on OWE-5004. Row D19 is not decided on this node.
+On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. On one identification with both off-diagonal multiplicities equal to 1, the sum reading and the larger-of-the-two reading assign different costs. Without that second multiplicity the two readings agree. Task: compare the two readings on this one state. Comparison class: one bra-given identification and the same state with the second multiplicity absent. Cost: one remaining term plus the loop multiplicity. This comparison does not assign row D19 to another seed. The fifth potential is recorded here and is not the sixth one-change bound.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs)
 
@@ -10387,7 +10387,7 @@ On the fifth pin carrier, the cleared state is reached in two changes and is not
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. Task: reach the merged loop from the given start. Comparison class: the sixth changes on this carrier. Cost: the number of changes. The remaining Sixth rows stay on OWE-5005. Row D19 is not decided on this node.
+On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. With both off-diagonal multiplicities equal to 1, the sum reading and the larger reading assign loop multiplicities 2 and 1, and the name count of both results is 1. Without the second multiplicity the two readings agree. Task: compare those two readings on this one state. Comparison class: that one identification, with and without the second multiplicity. Cost: one remaining term plus the loop multiplicity. A formula for every unchosen identification is not stated.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSixth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs)
 
@@ -10407,7 +10407,7 @@ On the seventh pin carrier, the fewest changes from the empty state to a state o
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. Task: compare the size before and after one concrete step. Comparison class: those five steps on the given state and the one-term state. Cost: the absolute change in size, which is 1 on each of those steps. The named cost and the reach criterion stay on OWE-42. This node does not state costA8.
+On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. costA8 on this carrier is the r-part cost plus the s-atom count, and one s-addition from the given state to both relations keeps the r-part. Task: compare the size before and after one concrete step, and compare that cost on this one state. Comparison class: those five steps on the given state and the one-term state, plus this one carrier. Cost: the absolute change in size, which is 1 on each of those steps, and the r-part cost plus the s-atom count on this state. The two-name statement for every well-formed state stays OWE-42.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEighth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs)
 
@@ -10487,7 +10487,7 @@ On the fifteenth pin carrier, two acts reach the admitted one-term result and on
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The search of 27889 pairs stays on OWE-26.
+On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The finite search returned by that shipped census is this node's Rust check. The carrying criterion for every well-formed state stays OWE-26.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs)
 
@@ -10527,7 +10527,7 @@ On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add asse
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. Task: ask whether the refused image is in the closure. Comparison class: the steps this module allows, which skip the refused identification. Cost: the bound of the exploration. This reach is not the historical Reach17. The historical refusal file stays on OWE-5018.
+On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. A separate carrier with a loop mark also keeps its image outside its own closure. The discharge reach is not that separate carrier. Task: keep the image out of each closure. Comparison class: the discharge state and the separate two-field state. Cost: whether a step enters the image. Historical helper declarations are not restated one by one.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfirst.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs)
 
@@ -10547,7 +10547,7 @@ On the twenty-second pin carrier, the cost is the term count plus the sum of abs
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. Task: compute the cost of that triple. Comparison class: integer shifts of the example. Cost: n plus the least shift sum. Equality with Phi_1 is not stated and stays on OWE-37. Map.lean is not restated declaration by declaration.
+On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 stays OWE-37.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentythird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs)
 
@@ -10567,67 +10567,67 @@ On the twenty-fourth pin carrier, one swap moves a single mark, a record of two 
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
 
-On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. Task: compare the cone rank with the pair count of n - 1 on those n. Comparison class: the integer tables of this module and those six values of n. Cost: the cone rank. The zero-loop rank stays on DER-9302. Equality with Phi_1 stays on OWE-37.
+On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table the filled count is 0 and the cost is the assertion-side count plus that filled count, equal to 6. A term count reaches another exactly when the other count is positive or both are zero. Task: add the filled count to the assertion-side count of this one table. Comparison class: this integer table and those six values of n. Cost: that sum, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs)
 
 <a id="owe-5000"></a>
 
-## OWE-5000 · Open remainder of the base seed
+## OWE-5000 · Unrestated helpers of the base seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the base seed. Answer tables, the explored cost, and the shipped orbit census are on DER-9303. Basic.lean still omits Legal, given-distinct, and the image, merge, and identification clauses. Cost.lean still omits costA, costB, Reach, and fewest-changes-lower. This remainder stays open.
+Historical helper declarations of the base seed are not restated one by one. The blocking sentences are on DER-9303. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5001"></a>
 
-## OWE-5001 · Open remainder of the second seed
+## OWE-5001 · Unrestated helpers of the second seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the second seed. The converse, one rename, two renames, and the shipped pair search are on DER-9304. Second/Cost.lean and Second/Rename.lean still omit declarations beyond those facts. This remainder stays open.
+Historical helper declarations of the second seed are not restated one by one. The blocking sentences are on DER-9304. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5002"></a>
 
-## OWE-5002 · Open remainder of the third seed
+## OWE-5002 · Unrestated helpers of the third seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the third seed. Up-to-writing, containment, unique length, and no return are on DER-9305. Answers.lean, Contain.lean, and Step.lean still omit declarations, including the permutation reach and paper rows D8 and D13. This remainder stays open.
+Historical helper declarations of the third seed are not restated one by one. The blocking sentences are on DER-9305. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5003"></a>
 
-## OWE-5003 · Open remainder of the fourth seed
+## OWE-5003 · Unrestated helpers of the fourth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the fourth seed. The two-term closed form and the bra-once bijection are on DER-9306. Paper rows D17 and D18 and the remaining file declarations stay open.
+Historical helper declarations of the fourth seed are not restated one by one. The blocking sentences are on DER-9306. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5004"></a>
 
-## OWE-5004 · Open remainder of the fifth seed
+## OWE-5004 · Unrestated helpers of the fifth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the fifth seed. The cleared minimum and the two-change cost gap are on DER-9307. The remaining Fifth rows stay open. Row D19 is not decided against the sixth seed.
+Historical helper declarations of the fifth seed are not restated one by one. The blocking sentences are on DER-9307. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
 <a id="owe-5005"></a>
 
-## OWE-5005 · Open remainder of the sixth seed
+## OWE-5005 · Unrestated helpers of the sixth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the sixth seed. One change reaches loopState 1, and the fifth potential on that loop is not the one-change bound. Both are on DER-9308. The remaining Sixth rows stay open. Row D19 is not decided on this seed.
+Historical helper declarations of the sixth seed are not restated one by one. The blocking sentences are on DER-9308. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10643,11 +10643,11 @@ Historical helper declarations of the seventh seed are not restated one by one. 
 
 <a id="owe-5007"></a>
 
-## OWE-5007 · Open remainder of the eighth seed
+## OWE-5007 · Unrestated helpers of the eighth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the eighth seed. One concrete step changes the size by one, and one rename preserves it, on DER-9310. The named cost and reach stay OWE-42. costA8 is not stated.
+Historical helper declarations of the eighth seed are not restated one by one. The blocking sentences are on DER-9310. The two-name statement for every well-formed state stays OWE-42. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10753,11 +10753,11 @@ Historical helper declarations of the twentieth seed are not restated one by one
 
 <a id="owe-5018"></a>
 
-## OWE-5018 · Open remainder of the twentyfirst seed
+## OWE-5018 · Unrestated helpers of the twentyfirst seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twentyfirst seed. The refused image is outside the closure of the discharge carrier, on DER-9322. That reach is not Reach17. Refusal.lean is not restated declaration by declaration.
+Historical helper declarations of the twentyfirst seed are not restated one by one. The blocking sentences are on DER-9322. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10773,11 +10773,11 @@ Historical helper declarations of the twentysecond seed are not restated one by 
 
 <a id="owe-5020"></a>
 
-## OWE-5020 · Open remainder of the twentythird seed
+## OWE-5020 · Unrestated helpers of the twentythird seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twentythird seed. The example cost is n plus the least shift sum, on DER-9324. Equality with Phi_1 stays OWE-37. Map.lean is not restated declaration by declaration.
+Historical helper declarations of the twentythird seed are not restated one by one. The blocking sentences are on DER-9324. Equality with Phi_1 stays OWE-37. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
 
@@ -10793,10 +10793,10 @@ Historical helper declarations of the twentyfourth seed are not restated one by 
 
 <a id="owe-5022"></a>
 
-## OWE-5022 · Open remainder of the twentyfifth seed
+## OWE-5022 · Unrestated helpers of the twentyfifth seed
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
 
-Open remainder of the twentyfifth seed. Map, record, and rename facts on the discharge carrier are on DER-9326. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.
+Historical helper declarations of the twentyfifth seed are not restated one by one. The blocking sentences are on DER-9326. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)

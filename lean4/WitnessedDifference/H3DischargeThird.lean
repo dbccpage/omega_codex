@@ -183,4 +183,62 @@ theorem step_two_kinds :
   refine ⟨KindStep.addTerm g0 2, KindStep.addAssert g0 1 0, rfl, ?_, ?_, ?_, ?_⟩
   all_goals decide
 
+/-! Swap of marks 0 and 1, the anchor count on `g0`, and the term count after one added mark. -/
+
+def swap01 (n : Nat) : Nat :=
+  if n = 0 then 1 else if n = 1 then 0 else n
+
+def permMarks (xs : List Nat) : List Nat :=
+  xs.map swap01
+
+theorem permMarks_length (xs : List Nat) : (permMarks xs).length = xs.length := by
+  induction xs with
+  | nil => rfl
+  | cons a xs ih =>
+    have hmap : permMarks (a :: xs) = swap01 a :: permMarks xs := rfl
+    have hlen := congrArg List.length hmap
+    rw [hlen]
+    exact congrArg Nat.succ ih
+
+def permPair (p : Nat × Nat) : Nat × Nat := (swap01 p.1, swap01 p.2)
+
+def permRec (s : Rec) : Rec :=
+  { terms := permMarks s.terms, asserts := s.asserts.map permPair }
+
+theorem perm_g0 :
+    (permRec g0).terms = [1, 0] ∧
+      (permRec g0).asserts = [(1, 0)] ∧
+        (permRec g0).terms.length + (permRec g0).asserts.length =
+          g0.terms.length + g0.asserts.length :=
+  ⟨rfl, rfl, rfl⟩
+
+/-- Two terms and one assert. -/
+def anchorSize : Nat := 3
+
+/-- Anchor marks missing from a record: term `0`, term `1`, and assert `(0, 1)`. -/
+def destroyed (s : Rec) : Nat :=
+  (if List.elem 0 s.terms then 0 else 1) +
+    (if List.elem 1 s.terms then 0 else 1) +
+      (if s.asserts.any (fun p => decide (p.1 = 0 ∧ p.2 = 1)) then 0 else 1)
+
+/-- Task: reach `addTerm g0 2` from `g0`.
+Comparison class: that one `KindStep`.
+Cost measure: the change count, equal to the term count plus the assert count,
+minus the same sum on `g0`. -/
+theorem fewest_changes_add_term :
+    g0.terms.length + g0.asserts.length = anchorSize ∧
+      (addTerm g0 2).terms.length + (addTerm g0 2).asserts.length -
+          (g0.terms.length + g0.asserts.length) = 1 :=
+  ⟨rfl, rfl⟩
+
+theorem destroyed_zero_on_result :
+    destroyed g0 = 0 ∧ destroyed (addTerm g0 2) = 0 :=
+  ⟨rfl, rfl⟩
+
+/-- Term count of a record. -/
+def classes (s : Rec) : Nat := s.terms.length
+
+theorem split_mono_add_term : g0.terms.length ≤ (addTerm g0 2).terms.length :=
+  Nat.le_succ (classes g0)
+
 end WitnessedDifference.H3DischargeThird

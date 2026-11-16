@@ -174,6 +174,44 @@ pub fn fifth_cleared_cost_gap() -> bool {
     cost(&c) == cost(&g) + 2 && dist == cost(&c) - cost(&g)
 }
 
+/// Fifth row D19 says the two readings give the same cost; on this one
+/// bra-given identification the costs differ. This file does not assign
+/// the row to another seed.
+pub fn sum_loop() -> u32 {
+    1 + 1
+}
+
+pub fn larger_loop() -> u32 {
+    u32::max(1, 1)
+}
+
+/// One remaining term plus the loop multiplicity.
+pub fn cost_of(loop_mult: u32) -> u32 {
+    1 + loop_mult
+}
+
+pub fn sum_bare() -> u32 {
+    1 + 0
+}
+
+pub fn larger_bare() -> u32 {
+    u32::max(1, 0)
+}
+
+pub fn readings_differ_on_one_bra() -> bool {
+    sum_loop() != larger_loop()
+}
+
+pub fn same_cost_fails_on_one_bra() -> bool {
+    cost_of(sum_loop()) == 3
+        && cost_of(larger_loop()) == 2
+        && cost_of(sum_loop()) != cost_of(larger_loop())
+}
+
+pub fn bare_readings_agree() -> bool {
+    sum_bare() == larger_bare()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

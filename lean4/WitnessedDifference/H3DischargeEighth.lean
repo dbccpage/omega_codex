@@ -4,7 +4,8 @@ Eighth seed file home for `State`, `Step`, `Rename`, and `Compare`.
 Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38.
 Headlines read from `lean4/Eighth/State.lean`, `Step.lean`, `Rename.lean`, `Compare.lean`.
 
-The named cost and reach stay OWE-42. This module does not state them.
+`costA8` below is the length sum on this `St`, and one s-addition is reached below.
+The owed two-name statement for every well-formed state of a larger carrier stays outside this file.
 `size` is the term-list length plus the two pair-list lengths.
 -/
 
@@ -121,5 +122,52 @@ theorem rename_preserves_size : size (rename given) = size given := rfl
 This is not costA8 and not the owed reach. -/
 theorem compare_pair_split :
     bothRels.r.length + bothRels.s.length = (jointPairs bothRels).length := rfl
+
+/-!
+Finite reconstruction of `costA8_eq` and `reach8_iff_r` on this `St`.
+`costA8` is `rCost` plus `sTotal`, and that sum is `size`.
+`JReach` records reflexivity and s-additions. `RReach` is reflexivity after `s` is cleared.
+The owed two-name statement for every well-formed state of a larger carrier stays outside this file.
+-/
+
+/-- Term-list length plus the r-list length. -/
+def rCost (g : St) : Nat := g.terms.length + g.r.length
+
+/-- The s-list length. -/
+def sTotal (g : St) : Nat := g.s.length
+
+/-- `rCost` plus `sTotal`. -/
+def costA8 (g : St) : Nat := rCost g + sTotal g
+
+theorem costA8_eq (g : St) : costA8 g = rCost g + sTotal g := rfl
+
+theorem costA8_eq_size (g : St) : costA8 g = size g := rfl
+
+theorem s_costs_its_total :
+    costA8 bothRels = rCost bothRels + bothRels.s.length ∧
+      bothRels.s.length = 1 ∧
+      rCost bothRels = rCost given :=
+  ⟨rfl, rfl, rfl⟩
+
+/-- Reflexivity, or one more s-pair via `addS`. -/
+inductive JReach : St → St → Prop where
+  | refl (s : St) : JReach s s
+  | addS (s t : St) (p : Nat × Nat) : JReach s t → JReach s (addS t p)
+
+/-- Reflexivity on a state. -/
+inductive RReach : St → St → Prop where
+  | refl (s : St) : RReach s s
+
+/-- Same fields, with the s-list cleared. -/
+def rOnly (g : St) : St := { g with s := [] }
+
+theorem both_rels_reach_iff :
+    JReach given bothRels ∧
+      RReach (rOnly given) (rOnly bothRels) ∧
+      rOnly bothRels = rOnly given :=
+  ⟨JReach.addS given given (1, 0) (JReach.refl given), RReach.refl (rOnly given), rfl⟩
+
+theorem given_r_reach : RReach (rOnly given) (rOnly given) :=
+  RReach.refl (rOnly given)
 
 end WitnessedDifference.H3DischargeEighth

@@ -1,12 +1,12 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
-  "source_sha256": "9c6550547dbcbe0cfac2e4f6eb46a4e7432794c61cb2e016d68141398448bed0",
+  "source_sha256": "6f03a59f0a95b48a1e9573bd7260b91c06ee678c288f32220dde507d34305d8c",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 3,
+  "theorems_checked": 10,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -14,7 +14,14 @@
   "dependencies": {
     "map_renames_entry": [],
     "record_triple": [],
-    "rename_keeps_blind": []
+    "rename_keeps_blind": [],
+    "nothing_filled": [],
+    "cost_is_assertions_plus_filled": [],
+    "reach25_zero_zero": [],
+    "reach25_zero_one": [],
+    "reach25_three_four": [],
+    "not_reach25_three_zero": [],
+    "reach25_criterion": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

@@ -10,6 +10,11 @@
 //! Fifth potential: `size + 2 * lost5`, with `lost5 = 2` when the names are one term.
 //! Sixth cost: `size + 2 * lost6`, with `lost6 = 1` when that term carries a loop.
 //! `bra` is not a parameter of this walk.
+//! One finite witness records the sum reading and the larger reading of
+//! identifying names `a` and `b` when `arb` and `bra` are both present.
+//! Which paper owns that row is not decided here.
+//! `cost_of` adds one to the loop multiplicity on this witness only.
+//! It is not a formula for the unchosen cost in general.
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 struct St {
@@ -223,6 +228,74 @@ pub fn sixth_merged_loop_gap() -> (u32, u32, bool) {
     let fifth = cost5(&reached);
     let sixth = cost6(&reached);
     (steps, fifth, fifth != sixth && fifth != steps)
+}
+
+/// Sum-reading loop multiplicity on the one witness with `arb` and `bra`.
+pub fn sum_with_bra() -> u32 {
+    1 + 1
+}
+
+/// Larger-reading loop multiplicity on that same witness: `max(1, 1)`.
+pub fn larger_with_bra() -> u32 {
+    u32::max(1, 1)
+}
+
+pub fn with_bra_costs_differ() -> bool {
+    sum_with_bra() != larger_with_bra()
+}
+
+/// Sum-reading loop multiplicity without `bra`: parts `1` and `0`.
+pub fn sum_bare() -> u32 {
+    1 + 0
+}
+
+/// Larger-reading loop multiplicity without `bra`: `max(1, 0)`.
+pub fn larger_bare() -> u32 {
+    u32::max(1, 0)
+}
+
+pub fn without_bra_costs_agree() -> bool {
+    sum_bare() == larger_bare()
+}
+
+/// One plus the loop multiplicity on this witness only.
+pub fn cost_of(m: u32) -> u32 {
+    1 + m
+}
+
+pub fn with_bra_cost_numbers() -> (u32, u32) {
+    (cost_of(sum_with_bra()), cost_of(larger_with_bra()))
+}
+
+/// Name count and loop multiplicity after the one identification.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub struct NameLoop {
+    pub names: u32,
+    pub loop_mult: u32,
+}
+
+pub fn sum_result() -> NameLoop {
+    NameLoop {
+        names: 1,
+        loop_mult: 2,
+    }
+}
+
+pub fn larger_result() -> NameLoop {
+    NameLoop {
+        names: 1,
+        loop_mult: 1,
+    }
+}
+
+pub fn same_name_count() -> bool {
+    let sum = sum_result();
+    let larger = larger_result();
+    sum.names == larger.names && sum.names == 1
+}
+
+pub fn loops_differ() -> bool {
+    sum_result().loop_mult != larger_result().loop_mult
 }
 
 #[cfg(test)]

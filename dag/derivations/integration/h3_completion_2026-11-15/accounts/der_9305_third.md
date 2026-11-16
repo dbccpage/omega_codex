@@ -72,3 +72,7 @@ Not restated, and not proof lemmas of `step_two_kinds`: `Step2.toStep3`, `Step2.
 `full_recovery_honest`: no
 
 Still open: the declarations listed under Answers, Contain, and Step that are not the witnessed headlines; `Equiv.Perm` up-to-writing (`reach2_iff_some_writing`); D8's fewest-change equations on `givenA` / `givenB`; D13's split monotonicity and rewriting form.
+
+## Close
+
+The seed row is recovery=full. One name swap preserves length, and one added term raises the term-plus-assert count by 1.

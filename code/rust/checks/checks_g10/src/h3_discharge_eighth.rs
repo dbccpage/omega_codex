@@ -4,6 +4,8 @@
 //! `eighth_r_part`). This file does not call that module. It recomputes the shape on
 //! one state, and it checks one rename and one step on list-of-pairs states.
 //! The recomputed shape is not costA8 and not the owed reach.
+//! `cost_a8` is the length sum on `given` and `both_rels`.
+//! The owed two-name statement for every well-formed state of a larger carrier stays outside this file.
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct State {
@@ -38,6 +40,22 @@ pub fn both_rels() -> State {
 
 pub fn size(g: &State) -> usize {
     g.terms.len() + g.r.len() + g.s.len()
+}
+
+pub fn r_cost(g: &State) -> usize {
+    g.terms.len() + g.r.len()
+}
+
+pub fn s_total(g: &State) -> usize {
+    g.s.len()
+}
+
+/// `r_cost` plus `s_total`: term-list length plus both pair-list lengths.
+pub fn cost_a8(g: &State) -> usize {
+    let terms = g.terms.clone();
+    let r = g.r.clone();
+    let s = g.s.clone();
+    terms.len() + r.len() + s.len()
 }
 
 pub fn add_term(g: &State, t: u8) -> State {

@@ -81,4 +81,41 @@ Cost measure: the change count, here 1, beside the size difference.
 -/
 theorem concrete_size_gap : size (step concrete) = 1 + size concrete := rfl
 
+/-- Size of what is given on this carrier. -/
+def givenSize : Nat := size concrete
+
+/-- `0` when the term list still contains the original terms `0` and `1`.
+Each missing original term adds one. -/
+def destroyed (s : Mini) : Nat :=
+  (if s.terms.contains 0 then 0 else 1) + (if s.terms.contains 1 then 0 else 1)
+
+/-- Fewest changes on this one step.
+Task: add the reverse assertion on the concrete state with names 0 and 1.
+Comparison class: that one step, not every second-seed sequence.
+Cost measure: terms plus assertions minus the size of what is given.
+-/
+theorem fewest_changes_on_step :
+    size (step concrete) =
+        (step concrete).terms.length + (step concrete).asserts.length ∧
+      size (step concrete) = givenSize + 1 ∧
+        size (step concrete) - givenSize = 1 ∧
+          destroyed concrete = 0 ∧
+            destroyed (step concrete) = 0 :=
+  ⟨rfl, rfl, rfl, rfl, rfl⟩
+
+/-- Term count. Each term is its own class when two terms joined by an
+assertion are not placed in one class. On these two states the count is the
+term count. -/
+def classes (s : Mini) : Nat := s.terms.length
+
+theorem split_mono_on_step : classes concrete ≤ classes (step concrete) :=
+  Nat.le_refl _
+
+/-- The swap keeps the difference from `givenSize`, and both original terms
+remain on the renamed term list. -/
+theorem rename_keeps_formula :
+    size (rename01 concrete) - givenSize = size concrete - givenSize ∧
+      destroyed (rename01 concrete) = 0 :=
+  ⟨rfl, rfl⟩
+
 end WitnessedDifference.H3DischargeSecond

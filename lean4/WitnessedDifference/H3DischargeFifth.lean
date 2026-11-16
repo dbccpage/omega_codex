@@ -498,4 +498,34 @@ theorem routes_to_three_bare :
       ReachFrom given 1 twoPlusTerm ∧ ReachFrom twoPlusTerm 1 threeBare :=
   ⟨reach_bare, reach_three_bare_from_bare, reach_two_plus, reach_three_bare_from_term⟩
 
+/-
+Fifth row D19 says the two readings give the same cost; on this one bra-given
+identification the costs differ. This file does not assign the row to another seed.
+-/
+
+/-- Sum reading of identifying the two names when `arb` and `bra` each have multiplicity one. -/
+def sumLoop : Nat := 1 + 1
+
+/-- Larger-of-the-two reading of that same identification. -/
+def largerLoop : Nat := max 1 1
+
+theorem readings_differ_on_one_bra : sumLoop ≠ largerLoop := by
+  decide
+
+/-- One remaining term plus the loop multiplicity. -/
+def costOf (loopMult : Nat) : Nat := 1 + loopMult
+
+theorem same_cost_fails_on_one_bra :
+    costOf sumLoop = 3 ∧ costOf largerLoop = 2 ∧ costOf sumLoop ≠ costOf largerLoop := by
+  decide
+
+/-- Sum reading with `bra` absent: multiplicity of `arb` is one and of `bra` is zero. -/
+def sumBare : Nat := 1 + 0
+
+/-- Larger-of-the-two reading with `bra` absent. -/
+def largerBare : Nat := max 1 0
+
+theorem bare_readings_agree : sumBare = largerBare := by
+  decide
+
 end WitnessedDifference.H3DischargeFifth

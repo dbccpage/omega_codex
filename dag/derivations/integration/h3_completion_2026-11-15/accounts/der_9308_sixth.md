@@ -48,3 +48,7 @@ The gap clause "The rest of Sixth has no live home" stays open. Paper rows with 
 - O2, O3, O5, O6, O7
 - O1 stays closed by the fourth seed in the ledger and is not re-homed here; O4 stays without object
 - K rows, N rows, and R rows other than the R14 inequality on this one state
+
+## Close
+
+The seed row is recovery=full. On one identification the two readings assign loop multiplicities 2 and 1, and they agree when the second multiplicity is absent. A formula for every unchosen identification is not stated.

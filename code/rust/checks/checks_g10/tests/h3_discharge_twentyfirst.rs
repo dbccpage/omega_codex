@@ -10,3 +10,18 @@ fn twentyfirst_refusal_stays_out_of_the_closure() {
     assert!(report.remove_changes);
     assert!(report.refusal_unchanged);
 }
+
+#[test]
+fn twentyfirst_hist_image_stays_outside_its_closure() {
+    let report = checks_g10::h3_discharge_twentyfirst::walk_hist(2);
+    assert_eq!(report.reached, 1);
+    assert!(report.image_absent);
+    assert!(report.marks_false);
+    assert!(checks_g10::h3_discharge_twentyfirst::carriers_differ());
+    let image = checks_g10::h3_discharge_twentyfirst::identify_image(
+        checks_g10::h3_discharge_twentyfirst::given(),
+    );
+    assert_eq!((image.n, image.asserted, image.legal), (1, false, false));
+    let hist = checks_g10::h3_discharge_twentyfirst::hist_image();
+    assert_eq!((hist.n, hist.mark), (1, true));
+}

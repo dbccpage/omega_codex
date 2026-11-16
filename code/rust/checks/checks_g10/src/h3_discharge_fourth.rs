@@ -73,6 +73,66 @@ pub fn discharge_fourth() {
     assert_eq!(rename_swap(swapped), given);
 }
 
+fn choose_count(n: u32, k: u32) -> u64 {
+    if k == 0 {
+        1
+    } else if n == 0 {
+        0
+    } else {
+        choose_count(n - 1, k - 1) + choose_count(n - 1, k)
+    }
+}
+
+fn path_count(i: u32, j: u32) -> u64 {
+    if i == 0 && j == 0 {
+        1
+    } else if i == 0 {
+        path_count(0, j - 1)
+    } else if j == 0 {
+        path_count(i - 1, 0)
+    } else {
+        path_count(i, j - 1) + path_count(i - 1, j)
+    }
+}
+
+pub fn paths_match_choose() -> bool {
+    let pairs = [
+        (0u32, 0u32),
+        (0, 4),
+        (3, 0),
+        (1, 1),
+        (2, 3),
+        (4, 2),
+        (5, 3),
+        (6, 1),
+    ];
+    for (i, j) in pairs {
+        if path_count(i, j) != choose_count(i + j, i) {
+            return false;
+        }
+    }
+    true
+}
+
+pub fn sum_pow_doubling_holds() -> bool {
+    let mut pow_n: u64 = 1;
+    let mut sum_n: u64 = 1;
+    for _r in 0u32..=12 {
+        let Some(pow_next) = pow_n.checked_mul(2) else {
+            return false;
+        };
+        if sum_n.checked_add(1) != Some(pow_next) {
+            return false;
+        }
+        let Some(sum_next) = sum_n.checked_add(pow_next) else {
+            return false;
+        };
+        sum_n = sum_next;
+        pow_n = pow_next;
+    }
+    true
+}
+
 #[cfg(test)]
 mod tests {
     #[test]

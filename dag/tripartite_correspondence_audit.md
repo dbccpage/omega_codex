@@ -2,7 +2,7 @@
 
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 685 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (441 modules, 11037 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (441 modules, 11098 theorems).
 2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 555 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 988 Rust source files covering 258 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 195 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (51 nodes with every gated check verified by a receipt of its own run; 144 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
@@ -33,7 +33,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 565 derived + 3 partial | 117 missing | 11037 theorems across 441 modules |
+| **Facet 1: Lean 4 Formalization** | 565 derived + 3 partial | 117 missing | 11098 theorems across 441 modules |
 | **Facet 2: Rust Mechanization** | 569 derived + 9 owed (258 Rust-mechanized) | 130 missing | 380 Rust checks + 988 Rust kernel files (presence; 51/195 gated nodes with verified Rust execution receipts, 144 recorded under Python) |
 | **Facet 3: Mathematical Prose** | 685 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
@@ -587,14 +587,14 @@ The nodes:
 | `DER-9300` | `H3-ELEVENTH-THIRTEENTH-FINITE-READINGS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3SeedEleventhThirteenth` | 97 | `code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md` |
 | `DER-9301` | `H3-FOURTEEN-FIFTEEN-NINETEEN-FINITE-MINIMA` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3SeedFourteenFifteenNineteen` | 55 | `code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md` |
 | `DER-9302` | `H3-TWENTYFOURTH-FIFTH-RANK-AND-READING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3SeedTwentyfourthFifth` | 89 | `code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md` |
-| `DER-9303` | `H3-BASE-ANSWER-AND-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeBase` | 4 | `code/rust/checks/checks_g10/tests/h3_discharge_base.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md` |
-| `DER-9304` | `H3-SECOND-CARRYING-CONVERSE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeSecond` | 6 | `code/rust/checks/checks_g10/tests/h3_discharge_second.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md` |
-| `DER-9305` | `H3-THIRD-CONTAINMENT-LENGTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeThird` | 17 | `code/rust/checks/checks_g10/tests/h3_discharge_third.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md` |
-| `DER-9306` | `H3-FOURTH-CLOSED-FORM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeFourth` | 12 | `code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md` |
-| `DER-9307` | `H3-FIFTH-CLEARED-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeFifth` | 55 | `code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md` |
-| `DER-9308` | `H3-SIXTH-ONE-CHANGE-LOOP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeSixth` | 7 | `code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md` |
+| `DER-9303` | `H3-BASE-ANSWER-AND-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeBase` | 17 | `code/rust/checks/checks_g10/tests/h3_discharge_base.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md` |
+| `DER-9304` | `H3-SECOND-CARRYING-CONVERSE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeSecond` | 9 | `code/rust/checks/checks_g10/tests/h3_discharge_second.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md` |
+| `DER-9305` | `H3-THIRD-CONTAINMENT-LENGTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeThird` | 22 | `code/rust/checks/checks_g10/tests/h3_discharge_third.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md` |
+| `DER-9306` | `H3-FOURTH-CLOSED-FORM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeFourth` | 21 | `code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md` |
+| `DER-9307` | `H3-FIFTH-CLEARED-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeFifth` | 58 | `code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md` |
+| `DER-9308` | `H3-SIXTH-ONE-CHANGE-LOOP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeSixth` | 12 | `code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md` |
 | `DER-9309` | `H3-SEVENTH-FEWEST-CHANGES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeSeventh` | 21 | `code/rust/checks/checks_g10/tests/h3_discharge_seventh.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md` |
-| `DER-9310` | `H3-EIGHTH-SIZE-STEP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeEighth` | 16 | `code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md` |
+| `DER-9310` | `H3-EIGHTH-SIZE-STEP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeEighth` | 21 | `code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md` |
 | `DER-9311` | `H3-NINTH-TWO-TERM-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeNinth` | 9 | `code/rust/checks/checks_g10/tests/h3_discharge_ninth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md` |
 | `DER-9312` | `H3-TENTH-TAGGED-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTenth` | 12 | `code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md` |
 | `DER-9313` | `H3-ELEVENTH-COLLISION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeEleventh` | 10 | `code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md` |
@@ -606,11 +606,11 @@ The nodes:
 | `DER-9319` | `H3-EIGHTEENTH-LETTER-SUPPLY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeEighteenth` | 3 | `code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md` |
 | `DER-9320` | `H3-NINETEENTH-ONE-PAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeNineteenth` | 2 | `code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md` |
 | `DER-9321` | `H3-TWENTIETH-ORDER-CENSUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentieth` | 5 | `code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md` |
-| `DER-9322` | `H3-TWENTYFIRST-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentyfirst` | 14 | `code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md` |
+| `DER-9322` | `H3-TWENTYFIRST-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentyfirst` | 18 | `code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md` |
 | `DER-9323` | `H3-TWENTYSECOND-EXCESS-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentysecond` | 8 | `code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md` |
-| `DER-9324` | `H3-TWENTYTHIRD-SHIFT-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentythird` | 18 | `code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md` |
+| `DER-9324` | `H3-TWENTYTHIRD-SHIFT-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentythird` | 25 | `code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md` |
 | `DER-9325` | `H3-TWENTYFOURTH-MAP-RECORD` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentyfourth` | 5 | `code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md` |
-| `DER-9326` | `H3-TWENTYFIFTH-MAP-RENAME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentyfifth` | 3 | `code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md` |
+| `DER-9326` | `H3-TWENTYFIFTH-MAP-RENAME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.H3DischargeTwentyfifth` | 10 | `code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs` | `dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md` |
 
 ---
 
@@ -1470,14 +1470,14 @@ The 144 non-perfected nodes include the following records.
 | `DER-9300` | `H3-ELEVENTH-THIRTEENTH-FINITE-READINGS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3SeedEleventhThirteenth` | 97 | 1 scripts | `PERFECTED` |
 | `DER-9301` | `H3-FOURTEEN-FIFTEEN-NINETEEN-FINITE-MINIMA` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3SeedFourteenFifteenNineteen` | 55 | 1 scripts | `PERFECTED` |
 | `DER-9302` | `H3-TWENTYFOURTH-FIFTH-RANK-AND-READING` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3SeedTwentyfourthFifth` | 89 | 1 scripts | `PERFECTED` |
-| `DER-9303` | `H3-BASE-ANSWER-AND-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeBase` | 4 | 1 scripts | `PERFECTED` |
-| `DER-9304` | `H3-SECOND-CARRYING-CONVERSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeSecond` | 6 | 1 scripts | `PERFECTED` |
-| `DER-9305` | `H3-THIRD-CONTAINMENT-LENGTH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeThird` | 17 | 1 scripts | `PERFECTED` |
-| `DER-9306` | `H3-FOURTH-CLOSED-FORM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeFourth` | 12 | 1 scripts | `PERFECTED` |
-| `DER-9307` | `H3-FIFTH-CLEARED-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeFifth` | 55 | 1 scripts | `PERFECTED` |
-| `DER-9308` | `H3-SIXTH-ONE-CHANGE-LOOP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeSixth` | 7 | 1 scripts | `PERFECTED` |
+| `DER-9303` | `H3-BASE-ANSWER-AND-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeBase` | 17 | 1 scripts | `PERFECTED` |
+| `DER-9304` | `H3-SECOND-CARRYING-CONVERSE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeSecond` | 9 | 1 scripts | `PERFECTED` |
+| `DER-9305` | `H3-THIRD-CONTAINMENT-LENGTH` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeThird` | 22 | 1 scripts | `PERFECTED` |
+| `DER-9306` | `H3-FOURTH-CLOSED-FORM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeFourth` | 21 | 1 scripts | `PERFECTED` |
+| `DER-9307` | `H3-FIFTH-CLEARED-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeFifth` | 58 | 1 scripts | `PERFECTED` |
+| `DER-9308` | `H3-SIXTH-ONE-CHANGE-LOOP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeSixth` | 12 | 1 scripts | `PERFECTED` |
 | `DER-9309` | `H3-SEVENTH-FEWEST-CHANGES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeSeventh` | 21 | 1 scripts | `PERFECTED` |
-| `DER-9310` | `H3-EIGHTH-SIZE-STEP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeEighth` | 16 | 1 scripts | `PERFECTED` |
+| `DER-9310` | `H3-EIGHTH-SIZE-STEP` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeEighth` | 21 | 1 scripts | `PERFECTED` |
 | `DER-9311` | `H3-NINTH-TWO-TERM-COUNT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeNinth` | 9 | 1 scripts | `PERFECTED` |
 | `DER-9312` | `H3-TENTH-TAGGED-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTenth` | 12 | 1 scripts | `PERFECTED` |
 | `DER-9313` | `H3-ELEVENTH-COLLISION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeEleventh` | 10 | 1 scripts | `PERFECTED` |
@@ -1489,11 +1489,11 @@ The 144 non-perfected nodes include the following records.
 | `DER-9319` | `H3-EIGHTEENTH-LETTER-SUPPLY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeEighteenth` | 3 | 1 scripts | `PERFECTED` |
 | `DER-9320` | `H3-NINETEENTH-ONE-PAIR` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeNineteenth` | 2 | 1 scripts | `PERFECTED` |
 | `DER-9321` | `H3-TWENTIETH-ORDER-CENSUS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentieth` | 5 | 1 scripts | `PERFECTED` |
-| `DER-9322` | `H3-TWENTYFIRST-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentyfirst` | 14 | 1 scripts | `PERFECTED` |
+| `DER-9322` | `H3-TWENTYFIRST-REFUSAL` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentyfirst` | 18 | 1 scripts | `PERFECTED` |
 | `DER-9323` | `H3-TWENTYSECOND-EXCESS-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentysecond` | 8 | 1 scripts | `PERFECTED` |
-| `DER-9324` | `H3-TWENTYTHIRD-SHIFT-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentythird` | 18 | 1 scripts | `PERFECTED` |
+| `DER-9324` | `H3-TWENTYTHIRD-SHIFT-COST` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentythird` | 25 | 1 scripts | `PERFECTED` |
 | `DER-9325` | `H3-TWENTYFOURTH-MAP-RECORD` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentyfourth` | 5 | 1 scripts | `PERFECTED` |
-| `DER-9326` | `H3-TWENTYFIFTH-MAP-RENAME` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentyfifth` | 3 | 1 scripts | `PERFECTED` |
+| `DER-9326` | `H3-TWENTYFIFTH-MAP-RENAME` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.H3DischargeTwentyfifth` | 10 | 1 scripts | `PERFECTED` |
 | `OWE-5000` | `H3-BASE-OPEN-REMAINDER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-5001` | `H3-SECOND-OPEN-REMAINDER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-5002` | `H3-THIRD-OPEN-REMAINDER` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -1524,7 +1524,7 @@ The 144 non-perfected nodes include the following records.
 
 ### 5.1 Lean 4.33.0 Formalization Facet
 - **Total Modules Bound**: 441 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 11037 theorems checked in constructive core Lean 4.33.0.
+- **Total Theorems Audited**: 11098 theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all 441 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 565 of 569 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 4 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`).

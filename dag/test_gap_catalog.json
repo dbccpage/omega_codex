@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 685 Derivation DAG Nodes",
-  "generated_at": "2026-11-16T12:13:26.666619+00:00",
+  "generated_at": "2026-11-16T13:24:50.537614+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 548.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 598.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -39573,7 +39573,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Answer tables and explored cost on the base carrier",
       "current_coverage": {
-        "lean_theorems_count": 4,
+        "lean_theorems_count": 17,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_base.rs"
         ],
@@ -39595,7 +39595,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39614,7 +39613,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Carrying converse and one rename on the second carrier",
       "current_coverage": {
-        "lean_theorems_count": 6,
+        "lean_theorems_count": 9,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_second.rs"
         ],
@@ -39636,7 +39635,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39655,7 +39653,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Containment, unique length, and no return",
       "current_coverage": {
-        "lean_theorems_count": 17,
+        "lean_theorems_count": 22,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_third.rs"
         ],
@@ -39677,7 +39675,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39696,7 +39693,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Two-term closed form and the bra-once bijection",
       "current_coverage": {
-        "lean_theorems_count": 12,
+        "lean_theorems_count": 21,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs"
         ],
@@ -39718,7 +39715,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39737,7 +39733,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cleared minimum on the fifth carrier",
       "current_coverage": {
-        "lean_theorems_count": 55,
+        "lean_theorems_count": 58,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs"
         ],
@@ -39759,7 +39755,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39778,7 +39773,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "One change reaches the merged loop",
       "current_coverage": {
-        "lean_theorems_count": 7,
+        "lean_theorems_count": 12,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_sixth.rs"
         ],
@@ -39800,7 +39795,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39841,7 +39835,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39860,7 +39853,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "One step changes the eighth size by one",
       "current_coverage": {
-        "lean_theorems_count": 16,
+        "lean_theorems_count": 21,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs"
         ],
@@ -39882,7 +39875,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39923,7 +39915,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -39964,7 +39955,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40005,7 +39995,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40046,7 +40035,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40087,7 +40075,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40128,7 +40115,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40169,7 +40155,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40210,7 +40195,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40251,7 +40235,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40292,7 +40275,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40333,7 +40315,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40352,7 +40333,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "A refused identification does not enter",
       "current_coverage": {
-        "lean_theorems_count": 14,
+        "lean_theorems_count": 18,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs"
         ],
@@ -40374,7 +40355,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40415,7 +40395,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40434,7 +40413,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cost is the term count plus the least shift sum",
       "current_coverage": {
-        "lean_theorems_count": 18,
+        "lean_theorems_count": 25,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs"
         ],
@@ -40456,7 +40435,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40497,7 +40475,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40516,7 +40493,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Map, record, and rename on the twenty-fifth carrier",
       "current_coverage": {
-        "lean_theorems_count": 3,
+        "lean_theorems_count": 10,
         "rust_checks": [
           "code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs"
         ],
@@ -40538,7 +40515,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -40555,7 +40531,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the base seed",
+      "title": "Unrestated helpers of the base seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -40594,7 +40570,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the second seed",
+      "title": "Unrestated helpers of the second seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -40633,7 +40609,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the third seed",
+      "title": "Unrestated helpers of the third seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -40672,7 +40648,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the fourth seed",
+      "title": "Unrestated helpers of the fourth seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -40711,7 +40687,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the fifth seed",
+      "title": "Unrestated helpers of the fifth seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -40750,7 +40726,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the sixth seed",
+      "title": "Unrestated helpers of the sixth seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -40828,7 +40804,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the eighth seed",
+      "title": "Unrestated helpers of the eighth seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -41257,7 +41233,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the twentyfirst seed",
+      "title": "Unrestated helpers of the twentyfirst seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -41335,7 +41311,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the twentythird seed",
+      "title": "Unrestated helpers of the twentythird seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -41413,7 +41389,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Open remainder of the twentyfifth seed",
+      "title": "Unrestated helpers of the twentyfifth seed",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],

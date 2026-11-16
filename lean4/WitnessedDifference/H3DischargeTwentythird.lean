@@ -17,6 +17,12 @@ Cost measure: `n` plus the sum of absolute shifted excesses, here `n = 3`.
 Bound: the shift sum is at least 2, and gauge 0 attains 2, so the cost is 5.
 
 The owed carrier translation is not stated in this module. The account names that open clause.
+
+Two further facts stay on this carrier.
+Record: gauges `(0, 0)` and `(1, 0)`. The zero shift sum is at most the other,
+and `cost_on_example` gives that shift sum as 2, so the cost is 3 plus the shift sum.
+Reach: term counts. A count reaches another when both are zero or the target is positive.
+A positive count does not reach zero.
 -/
 
 set_option autoImplicit false
@@ -159,5 +165,68 @@ def owedTranslationStated : Bool := false
 theorem cost_not_identified_with_owed_translation :
     costOn 0 0 = 5 ∧ owedTranslationStated = false := by
   decide
+
+/-!
+Finite record on two gauges, and reach on term counts.
+`gaugeZero` is `(0, 0)`. `gaugeOneZero` is `(1, 0)`.
+-/
+
+def gaugeZero : Int × Int := (0, 0)
+
+def gaugeOneZero : Int × Int := (1, 0)
+
+theorem record_at_least_shift : shiftSum 0 0 ≤ shiftSum 1 0 := by
+  have hz : shiftSum gaugeZero.1 gaugeZero.2 = shiftSum 0 0 := rfl
+  have ho : shiftSum gaugeOneZero.1 gaugeOneZero.2 = shiftSum 1 0 := rfl
+  rw [← hz, ← ho]
+  exact shift_at_zero_is_least gaugeOneZero.1 gaugeOneZero.2
+
+theorem same_least_record : shiftSum 0 0 = 2 ∧ costOn 0 0 = 3 + shiftSum 0 0 := by
+  have hdef : costOn 0 0 = 3 + shiftSum 0 0 := rfl
+  have hfive : 3 + shiftSum 0 0 = 5 := by
+    rw [← hdef]
+    exact cost_on_example
+  have hshift : shiftSum 0 0 = 2 := by
+    omega
+  exact And.intro hshift hdef
+
+inductive Reach23 : Nat → Nat → Prop where
+  | fromEmpty (n : Nat) : Reach23 0 n
+  | bothPositive (n m : Nat) (hm : 0 < m) (hn : 0 < n) : Reach23 n m
+
+theorem reach_criterion (n m : Nat) : Reach23 n m ↔ (m = 0 ∧ n = 0) ∨ 0 < m := by
+  constructor
+  · intro h
+    induction h with
+    | fromEmpty k =>
+      by_cases hk : k = 0
+      · exact Or.inl ⟨hk, rfl⟩
+      · exact Or.inr (by omega)
+    | bothPositive _ _ hm _ =>
+      exact Or.inr hm
+  · intro h
+    rcases h with ⟨hm, hn⟩ | hm
+    · subst hm
+      subst hn
+      exact Reach23.fromEmpty 0
+    · cases n with
+      | zero =>
+        exact Reach23.fromEmpty m
+      | succ n' =>
+        exact Reach23.bothPositive (Nat.succ n') m hm (by omega)
+
+theorem reach_zero_zero : Reach23 0 0 :=
+  Reach23.fromEmpty 0
+
+theorem reach_zero_two : Reach23 0 2 :=
+  Reach23.fromEmpty 2
+
+theorem reach_two_three : Reach23 2 3 :=
+  Reach23.bothPositive 2 3 (by decide) (by decide)
+
+theorem not_reach_two_zero : ¬ Reach23 2 0 := by
+  intro h
+  have hc := (reach_criterion 2 0).1 h
+  omega
 
 end WitnessedDifference.H3DischargeTwentythird

@@ -44,7 +44,7 @@
       "prose_missing": 0,
       "nodes_with_ungated_checks": 551
     },
-    "lean_formalized_total_theorems": 11037,
+    "lean_formalized_total_theorems": 11098,
     "lean_formalized_total_modules": 441,
     "unique_rust_checks": 380,
     "nodes_with_rust_checks_count": 555,
@@ -65598,12 +65598,25 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeBase.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_base.json",
           "receipt_verified": true,
-          "theorems_count": 4,
+          "theorems_count": 17,
           "theorems": [
             "answer_table_zero",
             "answer_table_one",
             "loop_cost_equals_rounds",
-            "explored_cost_equals_round"
+            "explored_cost_equals_round",
+            "given_distinct",
+            "image_loop_iff",
+            "identification_obstructed_iff",
+            "costA_givenA",
+            "costB_givenB",
+            "lostA_givenA",
+            "lostB_givenB",
+            "miss_of_mem",
+            "appendAtom_length",
+            "reach_anchor",
+            "fewest_changes_lower_A",
+            "fewest_changes_lower_B",
+            "identify_given_loops"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -65671,14 +65684,17 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeSecond.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_second.json",
           "receipt_verified": true,
-          "theorems_count": 6,
+          "theorems_count": 9,
           "theorems": [
             "one_rename_does_not_return",
             "two_renames_return",
             "carrying_converse",
             "size_unchanged_under_swap",
             "step_image_is_swapped_step",
-            "concrete_size_gap"
+            "concrete_size_gap",
+            "fewest_changes_on_step",
+            "split_mono_on_step",
+            "rename_keeps_formula"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -65746,7 +65762,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeThird.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_third.json",
           "receipt_verified": true,
-          "theorems_count": 17,
+          "theorems_count": 22,
           "theorems": [
             "up_to_writing",
             "missing_mark_blocks",
@@ -65764,7 +65780,12 @@
             "suffix_antisymm",
             "contain_marks",
             "answers_obstructed_mask",
-            "step_two_kinds"
+            "step_two_kinds",
+            "permMarks_length",
+            "perm_g0",
+            "fewest_changes_add_term",
+            "destroyed_zero_on_result",
+            "split_mono_add_term"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -65832,7 +65853,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeFourth.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fourth.json",
           "receipt_verified": true,
-          "theorems_count": 12,
+          "theorems_count": 21,
           "theorems": [
             "ordered_index",
             "closed_form_sum",
@@ -65845,7 +65866,16 @@
             "given_state_size",
             "add_bra_raises_size",
             "answers_diag_blocks",
-            "swap_preserves_size_and_legal"
+            "swap_preserves_size_and_legal",
+            "choose_step",
+            "choose_zero",
+            "choose_gt",
+            "choose_self",
+            "paths_eq_choose",
+            "per_round",
+            "sumPow_closed",
+            "through_round_100",
+            "bra_commutes_index"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -65913,7 +65943,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeFifth.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_fifth.json",
           "receipt_verified": true,
-          "theorems_count": 55,
+          "theorems_count": 58,
           "theorems": [
             "names_apart_given",
             "names_apart_if_arb",
@@ -65969,7 +65999,10 @@
             "bare_ne_two_plus",
             "not_three_bare_one",
             "three_bare_minimum",
-            "routes_to_three_bare"
+            "routes_to_three_bare",
+            "readings_differ_on_one_bra",
+            "same_cost_fails_on_one_bra",
+            "bare_readings_agree"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -66037,7 +66070,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeSixth.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_sixth.json",
           "receipt_verified": true,
-          "theorems_count": 7,
+          "theorems_count": 12,
           "theorems": [
             "one_le_succ",
             "Reach.zero_eq",
@@ -66045,7 +66078,12 @@
             "not_reach_zero",
             "one_change_reaches_loopState",
             "fifth_potential_differs_on_loop",
-            "swap_names_preserves_cost6"
+            "swap_names_preserves_cost6",
+            "with_bra_costs_differ",
+            "without_bra_costs_agree",
+            "with_bra_cost_numbers",
+            "same_name_count",
+            "loops_differ"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -66203,7 +66241,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeEighth.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_eighth.json",
           "receipt_verified": true,
-          "theorems_count": 16,
+          "theorems_count": 21,
           "theorems": [
             "given_lists",
             "given_carrier_le_two",
@@ -66220,7 +66258,12 @@
             "identify_changes_size_by_one",
             "rename_swaps_given",
             "rename_preserves_size",
-            "compare_pair_split"
+            "compare_pair_split",
+            "costA8_eq",
+            "costA8_eq_size",
+            "s_costs_its_total",
+            "both_rels_reach_iff",
+            "given_r_reach"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -67139,7 +67182,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeTwentyfirst.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfirst.json",
           "receipt_verified": true,
-          "theorems_count": 14,
+          "theorems_count": 18,
           "theorems": [
             "false_eq_true_elim",
             "refusal_leaves_given",
@@ -67154,7 +67197,11 @@
             "refusal_continues_by_removal",
             "add_in_closure",
             "remove_in_closure",
-            "refusal_does_not_enter"
+            "refusal_does_not_enter",
+            "hist_step_keeps_unmarked",
+            "hist_reach_keeps_unmarked",
+            "hist_image_outside",
+            "carriers_differ"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -67299,7 +67346,7 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentythird.json",
           "receipt_verified": true,
-          "theorems_count": 18,
+          "theorems_count": 25,
           "theorems": [
             "triple_edges",
             "cancel_shift",
@@ -67318,7 +67365,14 @@
             "shift_at_zero_is_least",
             "cost_on_example",
             "shift_sum_differs_from_triple_total",
-            "cost_not_identified_with_owed_translation"
+            "cost_not_identified_with_owed_translation",
+            "record_at_least_shift",
+            "same_least_record",
+            "reach_criterion",
+            "reach_zero_zero",
+            "reach_zero_two",
+            "reach_two_three",
+            "not_reach_two_zero"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -67460,11 +67514,18 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json",
           "receipt_verified": true,
-          "theorems_count": 3,
+          "theorems_count": 10,
           "theorems": [
             "map_renames_entry",
             "record_triple",
-            "rename_keeps_blind"
+            "rename_keeps_blind",
+            "nothing_filled",
+            "cost_is_assertions_plus_filled",
+            "reach25_zero_zero",
+            "reach25_zero_one",
+            "reach25_three_four",
+            "not_reach25_three_zero",
+            "reach25_criterion"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -67519,7 +67580,7 @@
       "code": "H3-BASE-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the base seed",
+      "title": "Unrestated helpers of the base seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -67584,7 +67645,7 @@
       "code": "H3-SECOND-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the second seed",
+      "title": "Unrestated helpers of the second seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -67649,7 +67710,7 @@
       "code": "H3-THIRD-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the third seed",
+      "title": "Unrestated helpers of the third seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -67714,7 +67775,7 @@
       "code": "H3-FOURTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the fourth seed",
+      "title": "Unrestated helpers of the fourth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -67779,7 +67840,7 @@
       "code": "H3-FIFTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the fifth seed",
+      "title": "Unrestated helpers of the fifth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -67844,7 +67905,7 @@
       "code": "H3-SIXTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the sixth seed",
+      "title": "Unrestated helpers of the sixth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -67974,7 +68035,7 @@
       "code": "H3-EIGHTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the eighth seed",
+      "title": "Unrestated helpers of the eighth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -68689,7 +68750,7 @@
       "code": "H3-TWENTYFIRST-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentyfirst seed",
+      "title": "Unrestated helpers of the twentyfirst seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -68819,7 +68880,7 @@
       "code": "H3-TWENTYTHIRD-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentythird seed",
+      "title": "Unrestated helpers of the twentythird seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -68949,7 +69010,7 @@
       "code": "H3-TWENTYFIFTH-OPEN-REMAINDER",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open remainder of the twentyfifth seed",
+      "title": "Unrestated helpers of the twentyfifth seed",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
