@@ -50,4 +50,8 @@ Participant A, GPT-6 Astra at xhigh, proposed dynamical sufficiency of a report,
 
 At the user's direction, participant B used Codex GPT-6 Astra at max in place of Fable. It received the same prompt bytes in an independent context. It proposed dynamic sufficiency, cycle holonomy, a Laplacian reconstruction defect, and a negative control distinguishing signed reconstruction from positive feasibility. Some inline math delimiters in the sealed response render incorrectly. The answer is preserved byte for byte. [Prompt](debate-r1-b.prompt.md) · [Complete answer](debate-r1-b.answer.md) · [Codex run record](debate-r1-b.json)
 
-Both proposal sets are research arguments awaiting independent formal and executable checks. Reciprocal critique is underway. The first round yields no selected winner.
+Both proposal sets contain research arguments for independent formal and executable checks.
+
+In the first reciprocal critique, A advanced B2 (cycle holonomy) and B4 (signed reconstruction and positive feasibility). B advanced A1 (report dynamics) and A3 (cycle defects and parity contexts). Both exposed limits to stronger versions of the claims. In particular, support can become full before positive joint feasibility returns, a particular signed section can have negative mass when another lift is positive, and the diffusion estimate needs nonnegative time. [A critique](debate-r2-a.answer.md) · [A prompt](debate-r2-a.prompt.md) · [A receipt](debate-r2-a.json) · [B critique](debate-r2-b.answer.md) · [B prompt](debate-r2-b.prompt.md) · [B run record](debate-r2-b.json)
+
+Both final-round prompts use the same round-two snapshot and the same four selected proposals. B's sealed critique later added clarifications about the regularity and units of the diffusion example and the distinction between the incidence report and the tree restriction. Those additions are preserved in the sealed critique. The nominations and selected proposal texts are unchanged.
