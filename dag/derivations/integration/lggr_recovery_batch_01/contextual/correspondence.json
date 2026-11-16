@@ -1,0 +1,30 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "contextual",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
+  "rows": [
+    {
+      "source_id": "LGGR-PVII-C-14",
+      "source_statement": "Three-party no-signalling table $p_*$ satisfies $CF(p_*) = 19/64 > 2N_{\\min}(p_*) = 25/128$ and reverses order against $Q_{5/8}$.",
+      "omega_theorems": [
+        "pvii_c14"
+      ],
+      "discharge": "reused_lean_rust_gap",
+      "unresolved": "Cites CfNegativeMassFixtures certificates. No new Rust recomputation of the table was added in this batch.",
+      "strength_note": "Cites CfNegativeMassFixtures certificates. No new Rust recomputation of the table was added in this batch."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
+  "source_sha256": "2fce251af74a31c72d2b3a4f086d6ceb2bcbd9bf1152c1770c8dc3922b6d45fe",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "buildList_ne_nil": [
+      "propext"
+    ],
+    "build_getLast": [
+      "propext"
+    ],
+    "build_length": [
+      "propext"
+    ],
+    "build_compat": [
+      "propext"
+    ],
+    "finite_chain_thread": [
+      "propext"
+    ],
+    "sub_three_mul": [
+      "propext"
+    ],
+    "xAt_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_dvd_neg_two_pow": [
+      "propext"
+    ],
+    "finite_stage_closed_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_stage_solution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_lt_two_pow": [],
+    "dvd_natAbs_lt_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_integral_global_lift": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

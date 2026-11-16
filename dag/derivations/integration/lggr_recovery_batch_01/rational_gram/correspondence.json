@@ -1,0 +1,52 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "rational_gram",
+  "module": null,
+  "rows": [
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C04",
+      "source_statement": "For every finite rational matrix, `Hx = 0` exactly when `Qx = 0`.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Rational matrix kernel equivalence Hx=0 iff Qx=0 is not proved. A finite specialization would not replace it.",
+      "strength_note": "Rational matrix kernel equivalence Hx=0 iff Qx=0 is not proved. A finite specialization would not replace it."
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C05",
+      "source_statement": "The centered two-query derivative of one-half the squared observation equals the Gram pairing for every nonzero rational step.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "The centered rational Gram probe is not proved.",
+      "strength_note": "The centered rational Gram probe is not proved."
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C06",
+      "source_statement": "Averaging the centered sign probe over the full cube recovers each coordinate of `Hx`.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "Sign-cube recovery of Hx is not proved.",
+      "strength_note": "Sign-cube recovery of Hx is not proved."
+    },
+    {
+      "source_id": "LGGR-PVI-LGGRVI-C07",
+      "source_statement": "The reference hidden vector is accepted, becomes visible after one watcher-coefficient mutation, and is hidden again after restoration.",
+      "omega_theorems": [],
+      "discharge": "open",
+      "unresolved": "The watcher-coefficient mutation fixture is not replayed.",
+      "strength_note": "The watcher-coefficient mutation fixture is not replayed."
+    }
+  ]
+}
