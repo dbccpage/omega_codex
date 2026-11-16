@@ -1,5 +1,7 @@
 # H3V7N5QF completion map (2026-11-15)
 
+**Frozen on 16 November 2026.** H3V7N5QF stays frozen at the pin until Jeremy unfreezes it. See [FROZEN.md](FROZEN.md).
+
 Source pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38` (GitHub `main`, committed 2026-10-24, message "Merge pull request #60"). The same pin is the one named by the November integration ledger and by the live `WitnessedDifference` modules below. This file adds no DAG node and changes no theorem.
 
 Goal of this slice: put Ongoing Genesis on the Omega Codex DAG homes so the GitHub repository can be deleted, while the historical archive stays as it is and live Lean stays core-only.
@@ -80,9 +82,9 @@ Paper and ledger files for seeds 2–25 match the historical archive after newli
 
 ## Archive gate
 
-The exact list is [ARCHIVE_GATE.md](ARCHIVE_GATE.md). [pin_files.tsv](pin_files.tsv) is every file at the pin (1902 paths). [derivations.tsv](derivations.tsv) is every derivation. Fifteen blocking seeds are `recovery=full`, including seventeenth by the DER-503 refutation. Ten stay `partial`: base, second, third, fourth, fifth, sixth, eighth, sixteenth, twentythird, and twentyfifth. [open_seed_files.tsv](open_seed_files.tsv) lists the pin paths of those ten.
+The exact list is [ARCHIVE_GATE.md](ARCHIVE_GATE.md). [pin_files.tsv](pin_files.tsv) is every file at the pin (1902 paths). [derivations.tsv](derivations.tsv) is every derivation. Eleven blocking seeds are `recovery=full`, including seventeenth by the DER-503 refutation. Fourteen stay `partial`: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, and twentyfifth. [open_seed_files.tsv](open_seed_files.tsv) lists the pin paths of those fourteen (1063 paths).
 
-Every pin file already has a byte home in this tree: 1779 match the historical archive after newline normalization, and 123 are the pin delta. Zero pin paths are missing. The five archive-only paths are not on GitHub. Archiving GitHub after those bytes are on `main` drops no pin byte. Condition 2 of the archive gate is not met, because ten blocking rows are still partial. The source repository was not archived.
+Every pin file already has a byte home in this tree: 1779 match the historical archive after newline normalization, and 123 are the pin delta. Zero pin paths are missing. The five archive-only paths are not on GitHub. Archiving GitHub after those bytes are on `main` drops no pin byte. Condition 2 of the archive gate is not met, because fourteen blocking rows are still partial. The source repository was not archived.
 
 ## Checks
 

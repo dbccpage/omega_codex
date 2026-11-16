@@ -12,7 +12,7 @@ the other three keep it.
 Cost measure: the number of changes.
 No length attains the return. The record is not an assertion, so the counted size
 stays the number of terms. The `r` record and the `s` record may differ.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

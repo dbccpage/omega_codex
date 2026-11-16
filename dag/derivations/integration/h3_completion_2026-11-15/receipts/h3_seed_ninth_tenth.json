@@ -1,0 +1,293 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedNinthTenth.lean",
+  "source_sha256": "139db93207c5a9d5439105fd988e5ff0013cf3a7e5cde210db2fe8a959247f5d",
+  "direct_imports": {
+    "lean4/WitnessedDifference/IdentificationUndo.lean": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/IdentificationUndo.lean": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 87,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "choose_pascal": [],
+    "choose_zero": [],
+    "choose_gt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choose_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countBlocks_congr": [],
+    "countBlocks_tupleZero": [],
+    "tupleCount_one": [],
+    "countBlocks_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countBlocks_hockey": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tupleCount_choose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_term_orbit_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_tupleBlocks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allTuples": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_tupleBlocks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTuples_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_tupleBlocks": [
+      "propext"
+    ],
+    "length_allTuples": [
+      "propext"
+    ],
+    "swap8_eight": [
+      "propext"
+    ],
+    "lexLe_refl": [],
+    "lexLe_antisymm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lexLe_total": [],
+    "bool_eq_false": [],
+    "lex_exclusive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bit_split": [
+      "propext"
+    ],
+    "isRep_swap": [
+      "propext"
+    ],
+    "isFix_iff": [
+      "propext"
+    ],
+    "repCount_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixCount_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_filter_del": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_del_of_mem_ne": [
+      "propext"
+    ],
+    "nodup_del": [
+      "propext"
+    ],
+    "not_mem_del": [
+      "propext"
+    ],
+    "natStrong": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_fix_double": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dest4": [
+      "propext"
+    ],
+    "dest8": [
+      "propext"
+    ],
+    "consEq8": [],
+    "fixed_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack4_inj": [
+      "propext"
+    ],
+    "swap8_invol_len": [
+      "propext"
+    ],
+    "length_swap8": [
+      "propext"
+    ],
+    "listSum_swap8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_filter_iff": [
+      "propext"
+    ],
+    "nodup_filter": [
+      "propext"
+    ],
+    "count_of_nodup_mem": [
+      "propext"
+    ],
+    "length_of_same_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_pack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_true_of_eq_false": [],
+    "filter_eq_nil": [
+      "propext"
+    ],
+    "even_of_fixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_term_orbits_double": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixCount_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fix_as_choose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_term_orbits_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_term_orbits_past_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod_two_sub_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "half_even_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_term_pin_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "round_at_most_two_pin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_rename": [
+      "propext"
+    ],
+    "wf_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_addTerm": [],
+    "rename_add": [
+      "propext"
+    ],
+    "mapT_inj": [],
+    "del_map": [
+      "propext"
+    ],
+    "rename_remove": [
+      "propext"
+    ],
+    "rename_identify_fails": [],
+    "Atom.swapQ_swapQ": [],
+    "Atom.swapQ_inj": [],
+    "swapQ_addTerm": [],
+    "swapQ_add": [
+      "propext"
+    ],
+    "swapQ_remove": [
+      "propext"
+    ],
+    "mapT_swapQ": [],
+    "swapQ_identify": [
+      "propext"
+    ],
+    "step_swapQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_swapQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_swapQ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exchange_symmetry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swapQ_addStep": [
+      "propext"
+    ],
+    "leftover_swap_addition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "leftover_swap_removal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clearable_ne_nothing": [],
+    "start_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tagged_two_results": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tagged_clearable_minimum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

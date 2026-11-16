@@ -1,7 +1,9 @@
 # DER-9311
 
 id: DER-9311
-full_recovery_honest: yes
+full_recovery_honest: no
+
+The seed row is recovery=partial. The claims listed under Still open are pin claims this account does not carry. OWE-5008 records the open remainder.
 
 Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38.
 

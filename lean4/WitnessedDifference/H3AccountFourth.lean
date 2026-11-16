@@ -10,7 +10,7 @@ Comparison class: indices `i ≤ r`, sent to `(1 + i, r - i)`, and their canonic
 Cost measure: the number of writings. Ordered count is `r + 1`.
 The two free counts sum to `r + 2`. Bra-once pairs both sit at least at 1.
 The sum of ordered counts through round 100 is `5151`.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false
@@ -57,11 +57,11 @@ theorem closed_form_sum (r : Nat) : freeCount r + freeBra r = r + 2 := by
 theorem bra_once_positive (r i : Nat) (_hi : i ≤ r) :
     1 ≤ (canon (1 + i) ((r - i) + 1)).1 ∧ 1 ≤ (canon (1 + i) ((r - i) + 1)).2 := by
   unfold canon
-  have hL : 1 ≤ 1 + i := Nat.le_add_right 1 i
-  have hR : 1 ≤ (r - i) + 1 := Nat.le_add_left 1 (r - i)
-  split
-  · exact ⟨hL, hR⟩
-  · exact ⟨hR, hL⟩
+  by_cases h : 1 + i ≤ (r - i) + 1
+  · rw [if_pos h]
+    exact ⟨Nat.le_add_right 1 i, Nat.le_add_left 1 (r - i)⟩
+  · rw [if_neg h]
+    exact ⟨Nat.le_add_left 1 (r - i), Nat.le_add_right 1 i⟩
 
 theorem free_touches_zero (r : Nat) : (canon (1 + r) 0).1 = 0 := by
   have hle : ¬ 1 + r ≤ 0 := by omega

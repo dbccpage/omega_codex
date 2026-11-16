@@ -6,7 +6,10 @@
 
 use checks_g10::h3_accounts::{pair_count, swap01};
 use checks_g10::h3_close_twentyfifth::{cone_rank, cone_row_count};
-use checks_g10::h3_discharge_twentyfifth::{assertion_cost, cost25, filled_triples, reach25};
+use checks_g10::h3_discharge_twentyfifth::{
+    cost25, cost25_search, filled_triples, invariant_lower_bound, nonzero_entries, reach25, record_projection,
+    shift_sum,
+};
 
 fn table(x: u32, y: u32) -> i32 {
     match (x, y) {
@@ -64,11 +67,37 @@ fn cone_rank_is_compared_by_calling_the_existing_walks() {
 #[test]
 fn cost25_and_four_reach_facts() {
     assert_eq!(filled_triples(), 0);
-    assert_eq!(assertion_cost(), 3 + (1 + 1 + 1));
-    assert_eq!(cost25(), assertion_cost() + filled_triples());
-    assert_eq!(cost25(), 6);
+    assert_eq!(record_projection(), 6);
+    assert_eq!(cost25(), 5);
+    assert_ne!(cost25(), record_projection() as u64);
     assert!(reach25(0, 0));
     assert!(reach25(0, 1));
     assert!(reach25(3, 4));
     assert!(!reach25(3, 0));
+}
+
+/// The pinned cost from all nine entries, independent of the record triple.
+#[test]
+fn cost25_from_all_nine_entries() {
+    assert_eq!(nonzero_entries(), 4);
+    // Raw: gauge zero, 3 terms plus absolute sum 4.
+    assert_eq!(3 + shift_sum([0, 0, 0]), 7);
+    // Witness gauge (0, 0, 1).
+    assert_eq!(3 + shift_sum([0, 0, 1]), 5);
+    // Invariant-pair lower bound.
+    assert_eq!(invariant_lower_bound(), 2);
+    for a in -4..=4i64 {
+        for b in -4..=4i64 {
+            for c in -4..=4i64 {
+                let g = [a, b, c];
+                assert!(3 + shift_sum(g) >= 3 + invariant_lower_bound(), "{g:?}");
+                // A constant shift of the gauge changes nothing.
+                assert_eq!(shift_sum(g), shift_sum([a + 1, b + 1, c + 1]));
+            }
+        }
+    }
+    let (best, at) = cost25_search(4);
+    assert_eq!(best, 5);
+    assert_eq!(3 + shift_sum(at), 5);
+    assert_eq!(best, 3 + invariant_lower_bound());
 }

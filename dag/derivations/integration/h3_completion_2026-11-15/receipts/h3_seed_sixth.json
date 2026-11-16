@@ -1,0 +1,55 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedSixth.lean",
+  "source_sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 26,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Reach.zero_eq": [],
+    "count_cons_self": [],
+    "count_rep": [],
+    "count_nil": [],
+    "count_cons": [],
+    "length_rep": [],
+    "givenA_only": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_perform_eq": [],
+    "cost5_given": [],
+    "cost6_given": [],
+    "cost5_loop1": [],
+    "cost6_loop1": [],
+    "try5_iff_step6": [],
+    "step5_to_step6": [],
+    "loops_allowed": [],
+    "xrx_is_a_result": [],
+    "apart_loop_costs_agree": [],
+    "merged_without_loop_costs_agree": [],
+    "cost_loopState": [],
+    "cost5_loopState": [],
+    "loop_cost_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "given_step_cost6_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_merged": [],
+    "merged_loop_minimum": [],
+    "fifth_potential_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fifth_potential_not_lower_bound": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

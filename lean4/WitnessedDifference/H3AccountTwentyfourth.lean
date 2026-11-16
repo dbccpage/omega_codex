@@ -12,7 +12,7 @@ L1 recurrence, not the reading-note list.
 Comparison class: three terms with a bystander at 2, and two-term norms through 5.
 Cost measure: whether identification still sees a filled mark, and the orbit count
 `(ways(4, t) + ways(2, t / 2) when t is even) / 2`.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

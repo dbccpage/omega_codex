@@ -13,7 +13,7 @@ Cost measure: distinctness of writings. The three written states below are three
 The exploration's new letter is the next index. For every bound `N` there is an injection
 whose second letter lies past `N`, so the letter-supply reading is not that exploration.
 The order-free census of 137 and 69 writings is not this theorem.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

@@ -39,6 +39,7 @@ pub mod h3_discharge_twentyfirst;
 pub mod h3_discharge_twentyfourth;
 pub mod h3_discharge_twentysecond;
 pub mod h3_discharge_twentythird;
+pub mod h3_recovery_dispositions;
 pub mod mirror_models;
 pub mod mutations;
 pub mod oq05_regime4;

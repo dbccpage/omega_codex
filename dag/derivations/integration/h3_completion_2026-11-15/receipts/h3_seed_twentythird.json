@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedTwentythird.lean",
+  "source_sha256": "3916eab4269ec5a18002ccbc4590f6660bc82def960fad6a018af5727a385a0d",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "phi1Ordered_eq_shiftSum": [],
+    "shiftSum_three_ge_residual": [],
+    "cost_eq_n_plus_ordered_phi1": [],
+    "ordered_phi1_ne_cycle_phi1": [],
+    "raised_gauge": [],
+    "ReadBack3.functional": [],
+    "ReadBack3.congr": [],
+    "readBack3_raisedPair": [],
+    "readBack3_none": [],
+    "readBack3_arb": [],
+    "readBack3_some_of_cost_le_three": [
+      "propext"
+    ],
+    "cost3_arbTwice": [],
+    "seventh_pair_apart": [],
+    "seventh_pair_merge": [],
+    "twentysecond_pair_apart": [],
+    "ninth_pair_apart": [],
+    "first_pair_states": [],
+    "first_pair_apart": [],
+    "first_pair_merge": [],
+    "carried_additions_merge3": [],
+    "ofR_same_iff": [
+      "propext"
+    ],
+    "ofR_sameW_iff": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

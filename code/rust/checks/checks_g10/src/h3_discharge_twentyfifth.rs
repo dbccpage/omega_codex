@@ -60,15 +60,60 @@ pub fn filled_triples() -> u32 {
     0
 }
 
-/// Term count plus the absolute values of the stored entries `1`, `1`, and `-1`.
-pub fn assertion_cost() -> u32 {
-    3 + (1 + 1 + 1)
+/// Term count plus the absolute values of the record triple `1`, `1`, and `-1`.
+/// A statistic of the record. It is not the pinned cost.
+pub fn record_projection() -> u32 {
+    let (a, b, c) = record_triple();
+    3 + a.unsigned_abs() + b.unsigned_abs() + c.unsigned_abs()
 }
 
-/// Assertion cost plus filled triples on this one table.
-/// Not a search over gauges. A gauge minimum on a larger carrier stays outside this file.
-pub fn cost25() -> u32 {
-    assertion_cost() + filled_triples()
+/// The pin's shifted absolute sum with `n = 3`: all nine ordered pairs of `0, 1, 2`,
+/// each entry `table(x, y) + g[x] - g[y]`.
+pub fn shift_sum(g: [i64; 3]) -> u64 {
+    let mut total = 0u64;
+    for x in 0..3u32 {
+        for y in 0..3u32 {
+            total += (table(x, y) as i64 + g[x as usize] - g[y as usize]).unsigned_abs();
+        }
+    }
+    total
+}
+
+/// Number of nonzero entries among the nine.
+pub fn nonzero_entries() -> usize {
+    (0..3u32).flat_map(|x| (0..3u32).map(move |y| (x, y))).filter(|&(x, y)| table(x, y) != 0).count()
+}
+
+/// The gauge-invariant lower bound: `|s01| + |s12|` where `s_xy = e(x,y) + e(y,x)`.
+/// Every gauge keeps both pair sums, and `|a| + |b| >= |a + b|`.
+pub fn invariant_lower_bound() -> u64 {
+    let mut bound = 0u64;
+    for (x, y) in [(0u32, 1u32), (0, 2), (1, 2)] {
+        bound += (table(x, y) as i64 + table(y, x) as i64).unsigned_abs();
+    }
+    bound
+}
+
+/// The pinned cost with nothing filled: `3 + min_g shift_sum(g)`, searched over every
+/// gauge with entries in `-radius..=radius` (shifting all three by one constant changes nothing).
+pub fn cost25_search(radius: i64) -> (u64, [i64; 3]) {
+    let mut best = (u64::MAX, [0, 0, 0]);
+    for a in -radius..=radius {
+        for b in -radius..=radius {
+            for c in -radius..=radius {
+                let s = 3 + shift_sum([a, b, c]);
+                if s < best.0 {
+                    best = (s, [a, b, c]);
+                }
+            }
+        }
+    }
+    best
+}
+
+/// The pinned cost on this table, nothing filled.
+pub fn cost25() -> u64 {
+    cost25_search(3).0
 }
 
 /// Term-count reach. `empty` is `(0, 0)`. `fromEmpty` leaves `0`.

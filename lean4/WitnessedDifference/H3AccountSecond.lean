@@ -10,7 +10,7 @@ The same swap, applied again, returns it.
 Comparison class: the names `0` and `1`, and the arb edge `(0, 1)`.
 Cost measure: the number of renames. One rename is not a return. Two renames are.
 The bound-3 pair search is not this one-edge converse.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

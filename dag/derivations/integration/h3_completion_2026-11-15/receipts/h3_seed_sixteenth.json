@@ -1,0 +1,201 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedSixteenth.lean",
+  "source_sha256": "676f0ecb99e22953c4be24e93ddb0e1e767276de26bdb19baa3491ea40abe98f",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FeedbackRecordCost.lean": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04",
+    "lean4/WitnessedDifference/FeedbackRecordReach.lean": "2c8e3a97175d4bcfd78e8691194292b3a2b4cf9b00d1dab7cef2e44cb19f75c6",
+    "lean4/WitnessedDifference/AdmissionCount.lean": "b4f03a959dcaa54967b5c2836b6a312208005352a572ab8098ad8775524082bd"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdmissionCount.lean": "b4f03a959dcaa54967b5c2836b6a312208005352a572ab8098ad8775524082bd",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/FeedbackRecordCost.lean": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04",
+    "lean4/WitnessedDifference/FeedbackRecordReach.lean": "2c8e3a97175d4bcfd78e8691194292b3a2b4cf9b00d1dab7cef2e44cb19f75c6",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 62,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "countRel_cons": [],
+    "countRel_cons_r": [],
+    "countRel_cons_r_on_s": [],
+    "countRel_cons_s": [],
+    "countRel_cons_s_on_r": [],
+    "countRel_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countRel_del_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "beq_false_of_ne": [],
+    "countRel_del_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countRel_del_other": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countRel_mapT": [],
+    "totals_empty": [],
+    "totals_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "totals_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "castStep": [],
+    "step16_totals_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_totals_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "totals_run_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumIdx_zero": [],
+    "sumIdx_one": [],
+    "pushed_diag": [],
+    "carries_source_empty": [],
+    "carries_of_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_carries_to_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_carries_heavier": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty16_wf": [],
+    "oneTerm16_wf": [],
+    "asa16_wf": [
+      "propext"
+    ],
+    "one_term_states_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_of_wf_from_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_self": [],
+    "not_reach_to_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_one_asa": [],
+    "reach_ara_asa": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_asa_ara": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_reach_ara_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_reach_asa_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iff_both": [],
+    "iff_neither": [],
+    "n_one_oneTerm": [],
+    "n_one_ara": [],
+    "n_one_asa": [],
+    "n_pos_oneTerm": [],
+    "n_pos_ara": [],
+    "n_pos_asa": [],
+    "pair_ee": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_eo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_er": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_ea": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_oe": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_oo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_or": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_oa": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_re": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_ro": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_rr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_ra": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_ae": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_ao": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_ar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_aa": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_term_round_two_agrees": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

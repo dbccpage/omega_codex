@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3129 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 539 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2582 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3159 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 576 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2575 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 539 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 576 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2494 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 3129,
-    "perfected_count": 539,
+    "total_nodes": 3159,
+    "perfected_count": 576,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2582,
+    "non_perfected_count": 2575,
     "bucket_counts": {
-      "DERIVED": 612,
+      "DERIVED": 642,
       "OWED": 2507,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 608,
+      "lean_verified": 638,
       "lean_partial": 3,
       "lean_missing": 2518,
-      "checks_present": 594,
-      "checks_missing": 2535,
+      "checks_present": 599,
+      "checks_missing": 2560,
       "gated_nodes": 230,
-      "gated_execution_verified": 53,
+      "gated_execution_verified": 85,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 258,
-      "prose_documented": 3129,
+      "prose_documented": 3159,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 579
+      "nodes_with_ungated_checks": 584
     },
-    "lean_formalized_total_theorems": 12428,
-    "lean_formalized_total_modules": 484,
-    "unique_rust_checks": 400,
-    "nodes_with_rust_checks_count": 594,
+    "lean_formalized_total_theorems": 12993,
+    "lean_formalized_total_modules": 514,
+    "unique_rust_checks": 405,
+    "nodes_with_rust_checks_count": 599,
     "rust_verified": true,
-    "rust_files_present": 1001,
+    "rust_files_present": 1003,
     "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [
@@ -562,9 +562,41 @@
     "DER-9164",
     "DER-9165",
     "DER-9166",
+    "DER-9700",
+    "DER-9701",
     "DER-9703",
     "DER-9705",
+    "DER-9707",
     "DER-9708",
+    "DER-9709",
+    "DER-9710",
+    "DER-9711",
+    "DER-9712",
+    "DER-9713",
+    "DER-9714",
+    "DER-9715",
+    "DER-9716",
+    "DER-9717",
+    "DER-9718",
+    "DER-9800",
+    "DER-9801",
+    "DER-9802",
+    "DER-9803",
+    "DER-9804",
+    "DER-9805",
+    "DER-9806",
+    "DER-9807",
+    "DER-9808",
+    "DER-9809",
+    "DER-9810",
+    "DER-9811",
+    "DER-9812",
+    "DER-9813",
+    "DER-9814",
+    "DER-9815",
+    "DER-9816",
+    "DER-9817",
+    "DER-9818",
     "DER-9300",
     "DER-9301",
     "DER-9302",
@@ -591,7 +623,12 @@
     "DER-9323",
     "DER-9324",
     "DER-9325",
-    "DER-9326"
+    "DER-9326",
+    "DER-9346",
+    "DER-9349",
+    "DER-9353",
+    "DER-9354",
+    "DER-9355"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -725,43 +762,11 @@
     "DER-9141",
     "DER-9142",
     "DER-9143",
-    "DER-9700",
-    "DER-9701",
     "DER-9702",
     "DER-9704",
     "DER-9706",
-    "DER-9707",
-    "DER-9709",
-    "DER-9710",
-    "DER-9711",
-    "DER-9712",
-    "DER-9713",
-    "DER-9714",
-    "DER-9715",
-    "DER-9716",
-    "DER-9717",
-    "DER-9718",
     "DER-9719",
     "DER-9720",
-    "DER-9800",
-    "DER-9801",
-    "DER-9802",
-    "DER-9803",
-    "DER-9804",
-    "DER-9805",
-    "DER-9806",
-    "DER-9807",
-    "DER-9808",
-    "DER-9809",
-    "DER-9810",
-    "DER-9811",
-    "DER-9812",
-    "DER-9813",
-    "DER-9814",
-    "DER-9815",
-    "DER-9816",
-    "DER-9817",
-    "DER-9818",
     "OWE-3000",
     "OWE-3001",
     "OWE-3002",
@@ -3163,6 +3168,31 @@
     "OWE-6398",
     "OWE-6399",
     "OWE-6400",
+    "DER-9327",
+    "DER-9328",
+    "DER-9329",
+    "DER-9330",
+    "DER-9331",
+    "DER-9332",
+    "DER-9333",
+    "DER-9334",
+    "DER-9335",
+    "DER-9336",
+    "DER-9337",
+    "DER-9338",
+    "DER-9339",
+    "DER-9340",
+    "DER-9341",
+    "DER-9342",
+    "DER-9343",
+    "DER-9344",
+    "DER-9345",
+    "DER-9347",
+    "DER-9348",
+    "DER-9350",
+    "DER-9351",
+    "DER-9352",
+    "DER-9356",
     "OWE-5000",
     "OWE-5001",
     "OWE-5002",
@@ -67832,12 +67862,10 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "title": "Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -67921,16 +67949,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_hilbert_lift_completion_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -67966,12 +68001,10 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "title": "Born normalization laws, the finite l1 defect, Hadamard mixing and the trace form on two-by-two Hermitian matrices",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -68065,16 +68098,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_born_normalization_laws_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -68849,12 +68889,10 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -68932,16 +68970,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_wave1_wave2_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 5
             }
           ],
           "ungated_checks": [
@@ -69050,12 +69095,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69145,16 +69188,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_wave1_wave2_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 5
             }
           ],
           "ungated_checks": [
@@ -69190,12 +69240,10 @@
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69384,16 +69432,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_wave1_wave2_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 5
             }
           ],
           "ungated_checks": [
@@ -69433,12 +69488,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: cochain, cycle, retraction and two-point floor rows",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69480,16 +69533,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -69524,12 +69584,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: finite threads and the stage formula 3 x_n + 1 = (-2)^n without a 2-adic limit",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69572,16 +69630,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -69616,12 +69681,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: the contextual-fraction row PVII-C-14 named on the DER-164 certificates",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69652,16 +69715,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -69696,12 +69766,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: twenty-five finite fixtures from LGGR VIII at their source types",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69756,16 +69824,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -69800,12 +69875,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: prefix, endpoint and telescope history rows on DER-208",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69850,16 +69923,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -69894,12 +69974,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: integer holonomy and tolerance statements for rational source rows",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -69941,16 +70019,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -69985,12 +70070,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: the survivor host rule, sound in model and false-accepting out of model",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70025,16 +70108,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -70069,12 +70159,10 @@
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "LGGR recovery batch 01: report collisions, Boolean defect trichotomy, samples and descent",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70134,16 +70222,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+              "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_lggr_batch01_lean.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 1
             }
           ],
           "ungated_checks": [],
@@ -70349,12 +70444,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Booked-phase branch kernel: booking a prefix of a Boolean phase presentation into 2^k AQ branches",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70423,16 +70516,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -70469,12 +70569,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Exact evaluator for affine-quadratic phase sums with a polynomial step bound",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70564,16 +70662,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -70610,12 +70715,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Clifford circuits compile to affine-quadratic path sums (amplitude-level Gottesman-Knill)",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70679,16 +70782,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -70725,12 +70835,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70777,16 +70885,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -70823,12 +70938,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Booking affine forms instead of coordinates",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70869,16 +70982,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -70915,12 +71035,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Clifford+CCZ circuits compile with one booked form per CCZ gate",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -70971,16 +71089,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71017,12 +71142,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Support-aware reduction of booked cubic terms",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71063,16 +71186,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71109,12 +71239,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Affine booking can be smaller than coordinate booking",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71148,16 +71276,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71194,12 +71329,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Third-difference lower bound for affine booking",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71250,16 +71383,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71296,12 +71436,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Two disjoint CCZ phases need two affine bookings",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71345,16 +71483,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71391,12 +71536,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Bookability is invariant under invertible affine changes of variables",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71437,16 +71580,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71483,12 +71633,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Pointwise equivalence test for affine-quadratic presentations",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71538,16 +71686,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71584,12 +71739,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Output-state equivalence of Clifford circuits from the zero state",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71641,16 +71794,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71687,12 +71847,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "The Choi inner product of two Clifford circuits as one AQ evaluation",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71740,16 +71898,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71786,12 +71951,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Clifford map equivalence up to a nonzero scalar",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71857,16 +72020,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71903,12 +72073,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Normalised Clifford map equivalence up to a global phase",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -71944,16 +72112,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -71990,12 +72165,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Clifford+CCZ map equivalence up to a phase",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -72051,16 +72224,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -72097,12 +72277,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -72164,16 +72342,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -72210,12 +72395,10 @@
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Checked equivalence procedures that refuse malformed circuits",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -72266,16 +72449,23 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
-          "gated_execution_status": "UNVERIFIED",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
           "gated_checks": [
             {
+              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+              "commit": "c317ace296b589a3e4356df025dc03e74255fed8",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_booked_phase_mutations.json",
-              "status": "GATED_RECEIPT_STALE"
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
             }
           ],
           "ungated_checks": [
@@ -235555,13 +235745,19 @@
           "source_file": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
           "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json",
           "receipt_verified": true,
-          "theorems_count": 10,
+          "theorems_count": 16,
           "theorems": [
             "map_renames_entry",
             "record_triple",
             "rename_keeps_blind",
             "nothing_filled",
-            "cost_is_assertions_plus_filled",
+            "record_projection_is_six",
+            "raw_cost",
+            "witness_cost",
+            "pair_sums_invariant",
+            "cost_lower_bound",
+            "cost25_is_gauge_minimum",
+            "cost25_ne_record_projection",
             "reach25_zero_zero",
             "reach25_zero_one",
             "reach25_three_four",
@@ -235601,6 +235797,2593 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9327",
+      "code": "H3-ACCOUNT-BASE-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Base seed: two answers at cost zero, and one loop at cost one",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountBase",
+          "source_file": "lean4/WitnessedDifference/H3AccountBase.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "answer_table_zero",
+            "answer_table_one",
+            "anchors_same_cost_different_orbit",
+            "loop_cost_equals_rounds",
+            "cost_separates_loop"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9328",
+      "code": "H3-ACCOUNT-EIGHTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Eighteenth seed: a different writing is a different result",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountEighteenth",
+          "source_file": "lean4/WitnessedDifference/H3AccountEighteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "writings_differ",
+            "exploration_uses_next_index",
+            "letter_supply_unbounded",
+            "letter_supply_outside_the_given_names"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9329",
+      "code": "H3-ACCOUNT-ELEVENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Eleventh seed: a writing can collide on one relation only",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountEleventh",
+          "source_file": "lean4/WitnessedDifference/H3AccountEleventh.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "r_collision_not_s",
+            "labeled_cost_is_size",
+            "writing_not_identify"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9330",
+      "code": "H3-ACCOUNT-FIFTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fifteenth seed: reaching leaves the result unadmitted",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountFifteenth",
+          "source_file": "lean4/WitnessedDifference/H3AccountFifteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "four_kinds_land_unadmitted",
+            "record_is_not_a_kind",
+            "admission_names_no_relation",
+            "path_plain",
+            "path_admitted",
+            "plain_minimum",
+            "admitted_minimum",
+            "admitted_cost_is_not_the_size"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9331",
+      "code": "H3-ACCOUNT-FOURTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fourteenth seed: a removal leftover is not the size",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountFourteenth",
+          "source_file": "lean4/WitnessedDifference/H3AccountFourteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "tagged_extra",
+            "path_one_add",
+            "path_one_remove",
+            "not_in_zero",
+            "not_in_one",
+            "not_in_two",
+            "remove_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9332",
+      "code": "H3-ACCOUNT-FOURTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fourth seed: two-term closed form and the bra-once image",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountFourth",
+          "source_file": "lean4/WitnessedDifference/H3AccountFourth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "ordered_index",
+            "closed_form_sum",
+            "bra_once_positive",
+            "free_touches_zero",
+            "sumSucc_double",
+            "fourth_results_through_100"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9333",
+      "code": "H3-ACCOUNT-NINETEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Nineteenth seed: one chosen assertion does not erase a term",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountNineteenth",
+          "source_file": "lean4/WitnessedDifference/H3AccountNineteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "apply_card",
+            "run_card",
+            "side_partial_eq",
+            "side_not_identify",
+            "one_term_unreachable"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9334",
+      "code": "H3-ACCOUNT-NINTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Ninth seed: two-term counts past the shipped total bound",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountNinth",
+          "source_file": "lean4/WitnessedDifference/H3AccountNinth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "past_total_bound",
+            "fixed_term_at_eight"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9335",
+      "code": "H3-ACCOUNT-SECOND-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Second seed: one rename moves the arb edge, and the second rename returns it",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountSecond",
+          "source_file": "lean4/WitnessedDifference/H3AccountSecond.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "swap_moves",
+            "one_rename_does_not_return",
+            "two_renames_return",
+            "carrying_converse"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9336",
+      "code": "H3-ACCOUNT-SEVENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventh seed: fewest changes from nothing is the size",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountSeventh",
+          "source_file": "lean4/WitnessedDifference/H3AccountSeventh.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "size_apply",
+            "size_le",
+            "run_append",
+            "termAdds_length",
+            "assertAdds_length",
+            "run_terms",
+            "run_asserts",
+            "fewest_changes7"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9337",
+      "code": "H3-ACCOUNT-SIXTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Sixteenth seed: the totals map on the one-term fragment",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountSixteenth",
+          "source_file": "lean4/WitnessedDifference/H3AccountSixteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "identify_keeps",
+            "one_term_bounds",
+            "one_term_four",
+            "one_term_pairs",
+            "totals_loop",
+            "totals_pair",
+            "identify_pair"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9338",
+      "code": "H3-ACCOUNT-THIRD-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Third seed: up to the writing",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountThird",
+          "source_file": "lean4/WitnessedDifference/H3AccountThird.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "up_to_writing",
+            "missing_mark_blocks",
+            "one_addition",
+            "up_to_writing_cost"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9339",
+      "code": "H3-ACCOUNT-THIRTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Thirteenth seed: under C-C2 the result is the coarser writing",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountThirteenth",
+          "source_file": "lean4/WitnessedDifference/H3AccountThirteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "coarse_extra",
+            "coarse_cost_descends",
+            "coarse_keeps_a_positive_pair",
+            "collision_not_forced"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9340",
+      "code": "H3-ACCOUNT-TWELFTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twelfth seed: under C-M2 a record is part of the result",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountTwelfth",
+          "source_file": "lean4/WitnessedDifference/H3AccountTwelfth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "recorded_extra",
+            "recorded_cost_is_size",
+            "records_can_differ",
+            "tag_sticks",
+            "run_keeps_tag",
+            "recorded_not_restored",
+            "empty_record_survives_addition",
+            "identify_then_add_stays_recorded"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9341",
+      "code": "H3-ACCOUNT-TWENTIETH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twentieth seed: additions and the round diverge",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountTwentieth",
+          "source_file": "lean4/WitnessedDifference/H3AccountTwentieth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "added_cleared",
+            "added_oneTerm",
+            "reach_cleared",
+            "reach_oneTerm",
+            "additions_diverge"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9342",
+      "code": "H3-ACCOUNT-TWENTYFIFTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-fifth seed: the deciding around-sums number C(n - 1, 2)",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountTwentyfifth",
+          "source_file": "lean4/WitnessedDifference/H3AccountTwentyfifth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "binom_one",
+            "pairCount_eq_binom",
+            "gradient_hol_zero",
+            "hol_spike_self",
+            "hol_spike_other",
+            "spike_not_gradient",
+            "dropped_pair_misses_spike",
+            "deciding_cost",
+            "four_term_cost"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9343",
+      "code": "H3-ACCOUNT-TWENTYFIRST-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-first seed: an obstructed identification is refused",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountTwentyfirst",
+          "source_file": "lean4/WitnessedDifference/H3AccountTwentyfirst.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "identify_given_refused",
+            "refusal_continues_by_a_term",
+            "refusal_continues_by_removal"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9344",
+      "code": "H3-ACCOUNT-TWENTYFOURTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-fourth seed: reading C-I3, blind records, and the two-term series",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3AccountTwentyfourth",
+          "source_file": "lean4/WitnessedDifference/H3AccountTwentyfourth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "reading_c_i3",
+            "records_blind",
+            "series_splits_at_four",
+            "half_without_fixed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9345",
+      "code": "H3-SEED-BASE-SECOND-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Base and second seeds: census, cost, answers, carrying maps",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedBaseSecond",
+          "source_file": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json",
+          "receipt_verified": true,
+          "theorems_count": 32,
+          "theorems": [
+            "given_distinct",
+            "bra_not_refuted",
+            "bra_not_derived",
+            "two_states_on_given_terms",
+            "two_states_differ",
+            "passing_on_refutes_bra",
+            "merge_of_ne",
+            "remove_answer_one_way",
+            "remove_answer_two_way",
+            "remove_obstruction_first_or_last",
+            "build_answer",
+            "build_answer_reverse",
+            "build_gives_back",
+            "build_gives_back_listed",
+            "build_reverse_gives_back",
+            "build_reverse_gives_back_listed",
+            "build_needs_term_and_assertion",
+            "fewest_changes_A",
+            "fewest_changes_B",
+            "fewest_changes3_A",
+            "fewest_changes3_B",
+            "one_term_unreachable_A",
+            "one_term_unreachable_B",
+            "givenB_never_givenA",
+            "result_iff_A",
+            "result_iff_B",
+            "fewest_changes3_every_writing_A",
+            "fewest_changes3_every_writing_B",
+            "carrying_only_if",
+            "carrying_map_converse",
+            "givenA_to_givenB",
+            "givenB_to_givenA"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9346",
+      "code": "H3-SEED-NINTH-TENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Ninth and tenth seeds: orbit counts past the census bound, and tagged cost C-L2",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedNinthTenth",
+          "source_file": "lean4/WitnessedDifference/H3SeedNinthTenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json",
+          "receipt_verified": true,
+          "theorems_count": 87,
+          "theorems": [
+            "choose_pascal",
+            "choose_zero",
+            "choose_gt",
+            "choose_self",
+            "countBlocks_congr",
+            "countBlocks_tupleZero",
+            "tupleCount_one",
+            "countBlocks_one",
+            "countBlocks_hockey",
+            "tupleCount_choose",
+            "one_term_orbit_count",
+            "mem_tupleBlocks",
+            "mem_allTuples",
+            "nodup_map_cons",
+            "nodup_tupleBlocks",
+            "allTuples_nodup",
+            "length_tupleBlocks",
+            "length_allTuples",
+            "swap8_eight",
+            "lexLe_refl",
+            "lexLe_antisymm",
+            "lexLe_total",
+            "bool_eq_false",
+            "lex_exclusive",
+            "bit_split",
+            "isRep_swap",
+            "isFix_iff",
+            "repCount_cons",
+            "fixCount_cons",
+            "length_filter_del",
+            "mem_del_of_mem_ne",
+            "nodup_del",
+            "not_mem_del",
+            "natStrong",
+            "rep_fix_double",
+            "dest4",
+            "dest8",
+            "consEq8",
+            "fixed_spec",
+            "pack_spec",
+            "pack4_inj",
+            "swap8_invol_len",
+            "length_swap8",
+            "listSum_swap8",
+            "mem_filter_iff",
+            "nodup_filter",
+            "count_of_nodup_mem",
+            "length_of_same_mem",
+            "nodup_map_pack",
+            "not_true_of_eq_false",
+            "filter_eq_nil",
+            "even_of_fixed",
+            "two_term_orbits_double",
+            "fixCount_formula",
+            "fix_as_choose",
+            "two_term_orbits_formula",
+            "two_term_orbits_past_bound",
+            "mod_two_sub_two",
+            "half_even_sub",
+            "two_term_pin_shift",
+            "round_at_most_two_pin",
+            "size_rename",
+            "wf_rename",
+            "rename_addTerm",
+            "rename_add",
+            "mapT_inj",
+            "del_map",
+            "rename_remove",
+            "rename_identify_fails",
+            "Atom.swapQ_swapQ",
+            "Atom.swapQ_inj",
+            "swapQ_addTerm",
+            "swapQ_add",
+            "swapQ_remove",
+            "mapT_swapQ",
+            "swapQ_identify",
+            "step_swapQ",
+            "reach_swapQ",
+            "wf_swapQ",
+            "exchange_symmetry",
+            "swapQ_addStep",
+            "leftover_swap_addition",
+            "leftover_swap_removal",
+            "clearable_ne_nothing",
+            "start_prefix",
+            "tagged_two_results",
+            "tagged_clearable_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9347",
+      "code": "H3-SEED-SEVENTEEN-FAMILY-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventeenth through twenty-first: refutation, letter supply, named round, listing, refusal",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedSeventeenFamily",
+          "source_file": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json",
+          "receipt_verified": true,
+          "theorems_count": 25,
+          "theorems": [
+            "seventeenth_attainment_as_worded_refuted",
+            "given_ne_bra",
+            "swapped_ne_given",
+            "swapped_ne_bra",
+            "letter_supply_one",
+            "letter_supply_ratio",
+            "letter_supply_grows",
+            "no_finite_supply_bounds_stabilizer_one",
+            "sample_letters_25",
+            "named_round_at_least_base_count",
+            "named_round_eq_base_count_of_attaining",
+            "named_round_attained_at_two_targets",
+            "orbit_mul_stabilizer",
+            "given_orbit_mul_stab_fact_two",
+            "reachAlong_imp_reach17",
+            "mem_waves_iff_reachAlong",
+            "least_round_independent_of_listing",
+            "refusal_changes_nothing",
+            "baseStep_iff_refusing_of_loopFree",
+            "no_step_to_illegal",
+            "identify_given_illegal",
+            "identify_given_refused",
+            "refusal_continues_by_a_term",
+            "refusal_continues_by_removal",
+            "reachRefusing_iff_reach17"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 5,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9348",
+      "code": "H3-SEED-SEVENTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventeenth seed: OWE-41 as worded stays refuted",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedSeventeenth",
+          "source_file": "lean4/WitnessedDifference/H3SeedSeventeenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "seventeenth_attainment_refuted"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9349",
+      "code": "H3-SEED-SEVENTH-EIGHTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventh and eighth seeds, on counted carriers",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedSeventhEighth",
+          "source_file": "lean4/WitnessedDifference/H3SeedSeventhEighth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json",
+          "receipt_verified": true,
+          "theorems_count": 31,
+          "theorems": [
+            "size_apply",
+            "size_le",
+            "run_append",
+            "termAdds_length",
+            "assertAdds_length",
+            "run_terms",
+            "run_asserts",
+            "fewest_changes7",
+            "apply_n_pos",
+            "n_pos_run",
+            "reach7_iff",
+            "sixth_cost_fails7",
+            "costA_eq_r_part",
+            "criterion_survives",
+            "state_home",
+            "costA_givenA",
+            "glue_merge",
+            "glue_keep",
+            "glue_zero",
+            "costA_rename8",
+            "apply8_b_zero",
+            "run8_b_zero",
+            "reach8_iff_names",
+            "merged_never_apart",
+            "s_step",
+            "s_le",
+            "fewest_changes8_lower",
+            "applyR_s",
+            "runR_s",
+            "reach8_iff_r",
+            "StepOn.r_or_stutter"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_seventh_eighth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_seventh_eighth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9350",
+      "code": "H3-SEED-SIXTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Sixteenth seed: aggregate totals of a feedback record, and a one-term carrying fragment",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedSixteenth",
+          "source_file": "lean4/WitnessedDifference/H3SeedSixteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 62,
+          "theorems": [
+            "countRel_cons",
+            "countRel_cons_r",
+            "countRel_cons_r_on_s",
+            "countRel_cons_s",
+            "countRel_cons_s_on_r",
+            "countRel_length",
+            "countRel_del_add",
+            "beq_false_of_ne",
+            "countRel_del_same",
+            "countRel_del_other",
+            "countRel_mapT",
+            "totals_empty",
+            "totals_potential",
+            "totals_mass",
+            "castStep",
+            "step16_totals_step",
+            "reach16_totals_run",
+            "totals_run_lower",
+            "sumIdx_zero",
+            "sumIdx_one",
+            "pushed_diag",
+            "carries_source_empty",
+            "carries_of_unit",
+            "not_carries_to_empty",
+            "not_carries_heavier",
+            "empty16_wf",
+            "oneTerm16_wf",
+            "asa16_wf",
+            "one_term_states_cover",
+            "reach_of_wf_from_empty",
+            "reach_self",
+            "not_reach_to_empty",
+            "reach_one_asa",
+            "reach_ara_asa",
+            "reach_asa_ara",
+            "not_reach_ara_one",
+            "not_reach_asa_one",
+            "iff_both",
+            "iff_neither",
+            "n_one_oneTerm",
+            "n_one_ara",
+            "n_one_asa",
+            "n_pos_oneTerm",
+            "n_pos_ara",
+            "n_pos_asa",
+            "pair_ee",
+            "pair_eo",
+            "pair_er",
+            "pair_ea",
+            "pair_oe",
+            "pair_oo",
+            "pair_or",
+            "pair_oa",
+            "pair_re",
+            "pair_ro",
+            "pair_rr",
+            "pair_ra",
+            "pair_ae",
+            "pair_ao",
+            "pair_ar",
+            "pair_aa",
+            "one_term_round_two_agrees"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9351",
+      "code": "H3-SEED-SIXTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Sixth seed: nothing forbidden, loops allowed, fifth cost fails on a merged loop",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedSixth",
+          "source_file": "lean4/WitnessedDifference/H3SeedSixth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json",
+          "receipt_verified": true,
+          "theorems_count": 26,
+          "theorems": [
+            "Reach.zero_eq",
+            "count_cons_self",
+            "count_rep",
+            "count_nil",
+            "count_cons",
+            "length_rep",
+            "givenA_only",
+            "identify_perform_eq",
+            "cost5_given",
+            "cost6_given",
+            "cost5_loop1",
+            "cost6_loop1",
+            "try5_iff_step6",
+            "step5_to_step6",
+            "loops_allowed",
+            "xrx_is_a_result",
+            "apart_loop_costs_agree",
+            "merged_without_loop_costs_agree",
+            "cost_loopState",
+            "cost5_loopState",
+            "loop_cost_gap",
+            "given_step_cost6_le",
+            "reach_merged",
+            "merged_loop_minimum",
+            "fifth_potential_fails",
+            "fifth_potential_not_lower_bound"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9352",
+      "code": "H3-SEED-TENTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Tenth seed: reading C-L2 on the one-term state",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedTenth",
+          "source_file": "lean4/WitnessedDifference/H3SeedTenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "Reach.zero_eq",
+            "tagged_one_nothing",
+            "tagged_clearable_route",
+            "tagged_extra",
+            "one_size",
+            "clearable_not_sooner",
+            "clearable_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9353",
+      "code": "H3-SEED-THIRD-FOURTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Third and fourth seeds: up to writing, and the two-term closed form",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedThirdFourth",
+          "source_file": "lean4/WitnessedDifference/H3SeedThirdFourth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json",
+          "receipt_verified": true,
+          "theorems_count": 150,
+          "theorems": [
+            "swapFun_left",
+            "swapFun_right",
+            "swapFun_other",
+            "swapFun_invol",
+            "Bij.fwd_inj",
+            "preserves_id",
+            "preserves_comp",
+            "swapFun_lt",
+            "preserves_swap",
+            "place_fwd_zero",
+            "place_fwd_one",
+            "place_preserves",
+            "rename_addTerm",
+            "rename_addAssertion",
+            "step_rename",
+            "reach_rename",
+            "rename_keeps_names_apart",
+            "step_bound",
+            "reach_bound",
+            "reach_wf",
+            "legal_rename",
+            "wf_rename",
+            "term01_zero",
+            "term01_one",
+            "term01_iff",
+            "givenA_legal",
+            "givenB_legal",
+            "givenA_wf",
+            "givenB_wf",
+            "cnt_zero",
+            "cnt2_zero",
+            "ind_term01",
+            "cnt_bits01",
+            "cnt_terms",
+            "ind_arb01",
+            "cnt2_cell",
+            "cells_apart",
+            "cnt2_two_cells",
+            "size_givenA",
+            "size_givenB",
+            "rename_term_iff",
+            "rename_arb_iff",
+            "rename_both_iff",
+            "ind_iff",
+            "ind_decide",
+            "cnt_or_two",
+            "size_rename_givenA",
+            "size_rename_givenB",
+            "rename_givenA_arb",
+            "rename_givenB_arb",
+            "rename_givenB_bra",
+            "rename_givenA_apart",
+            "contains_rename_givenA",
+            "contains_rename_givenB",
+            "reach_iff_some_writing",
+            "result_iff_A",
+            "result_iff_B",
+            "fewest_changes_every_writing_A",
+            "fewest_changes_every_writing_B",
+            "raise_at",
+            "twoA_M",
+            "twoB_M",
+            "twoA_T0",
+            "twoA_T1",
+            "twoA_arb",
+            "twoA_arb_pin",
+            "twoA_bra",
+            "twoB_arb",
+            "twoB_bra",
+            "raise_arb",
+            "raise_bra",
+            "step_arb",
+            "step_bra",
+            "reach_twoA",
+            "twoA_inj",
+            "twoA_twoTerm",
+            "chain_succ_split",
+            "twoTerm_prev",
+            "reach_twoTerm_classify",
+            "two_term_round_A",
+            "count_length",
+            "nodup_singleton",
+            "nodup_map_cons",
+            "nodup_append_of",
+            "ends_differ",
+            "enum_nodup",
+            "pascal_base",
+            "enum_length",
+            "enum_spec",
+            "enum_complete",
+            "apply_move_arb",
+            "apply_move_bra",
+            "apply_twoA",
+            "move_read",
+            "trace_len",
+            "trace_head_rest",
+            "trace_inj",
+            "reach_word_from",
+            "word_count_pascal",
+            "binomAcc_succ",
+            "pascal_gt",
+            "binomAcc_rec",
+            "row_double",
+            "sumPascal_pow",
+            "round_sequence_total",
+            "sumSucc_double",
+            "pin_results_100",
+            "sumPow_closed",
+            "pin_sequences_100",
+            "addBra_M",
+            "lowerBra_M",
+            "addBra_lower",
+            "lower_addBra",
+            "addBra_inj",
+            "addBra_twoA",
+            "lower_twoB",
+            "addBra_anchor",
+            "twoB_inj",
+            "addBra_comm_raise",
+            "addBra_comm_addTerm",
+            "step_addBra",
+            "reach_addBra",
+            "anchorB_bra",
+            "anchorB_T0",
+            "anchorB_T1",
+            "step_lower",
+            "reach_lowerBra",
+            "lower_twoTerm",
+            "addBra_twoTerm",
+            "twoB_twoTerm",
+            "two_term_round_B",
+            "bra_once_bijection",
+            "no_loop_step",
+            "loop_obstructed",
+            "bra_zero_outside",
+            "half_split",
+            "two_div_le",
+            "noBra_ge",
+            "swapped_pair",
+            "noBraCanon_spec",
+            "noBra_unique",
+            "noBra_index",
+            "noBra_from_canon",
+            "no_bra_count",
+            "free_no_bra_orbit",
+            "braCanon_le",
+            "braCanon_pair",
+            "bra_unique",
+            "bra_index",
+            "free_bra_orbit"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_third_fourth.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_third_fourth.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md",
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9354",
+      "code": "H3-SEED-TWENTYSECOND-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-second seed: merge, undo, record, and the seventh read-back",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedTwentysecond",
+          "source_file": "lean4/WitnessedDifference/H3SeedTwentysecond.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "glue_zero",
+            "glue_one",
+            "merge_loses",
+            "two_additions_return_iff",
+            "identify_takes",
+            "plain_loops_one",
+            "carried_additions_merge",
+            "s_of_none",
+            "length_ge_one",
+            "readBack_none_phi",
+            "ofR_same_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_twentysecond.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_twentysecond.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9355",
+      "code": "H3-SEED-TWENTYTHIRD-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-third seed: ordered-window cost and the map-back readings",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedTwentythird",
+          "source_file": "lean4/WitnessedDifference/H3SeedTwentythird.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json",
+          "receipt_verified": true,
+          "theorems_count": 22,
+          "theorems": [
+            "phi1Ordered_eq_shiftSum",
+            "shiftSum_three_ge_residual",
+            "cost_eq_n_plus_ordered_phi1",
+            "ordered_phi1_ne_cycle_phi1",
+            "raised_gauge",
+            "ReadBack3.functional",
+            "ReadBack3.congr",
+            "readBack3_raisedPair",
+            "readBack3_none",
+            "readBack3_arb",
+            "readBack3_some_of_cost_le_three",
+            "cost3_arbTwice",
+            "seventh_pair_apart",
+            "seventh_pair_merge",
+            "twentysecond_pair_apart",
+            "ninth_pair_apart",
+            "first_pair_states",
+            "first_pair_apart",
+            "first_pair_merge",
+            "carried_additions_merge3",
+            "ofR_same_iff",
+            "ofR_sameW_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md"
+          ],
+          "research_map_refs": [
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9356",
+      "code": "H3-SEED-FIFTH-MODULE",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fifth seed: the cost returns on the path that clears arb",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedFifth",
+          "source_file": "lean4/WitnessedDifference/H3SeedFifth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "Reach5.zero_eq",
+            "remove_arb",
+            "perform_remove",
+            "identify_bare",
+            "perform_identify",
+            "reach_cleared",
+            "identify_given_blocked",
+            "not_in_one",
+            "cleared_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md"
           ],
           "research_map_refs": [
             "N16"

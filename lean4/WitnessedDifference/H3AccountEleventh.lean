@@ -12,7 +12,7 @@ Comparison class: writings of the two terms, against identification, which drops
 Cost measure: the labeled size, which is the underlying size. The writing is not an extra assertion.
 A writing that sends both terms to one image collides on `r` when `0 r 1` is asserted
 and determines `s` when `s` asserts nothing.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

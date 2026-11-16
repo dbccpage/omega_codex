@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3AccountTwentyfifth.lean",
+  "source_sha256": "bae5c85c5db88f62dedc5006d4dccb63aed17037a68ac5e07b9d6a56aaab0663",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "binom_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairCount_eq_binom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gradient_hol_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hol_spike_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hol_spike_other": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spike_not_gradient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dropped_pair_misses_spike": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deciding_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_term_cost": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

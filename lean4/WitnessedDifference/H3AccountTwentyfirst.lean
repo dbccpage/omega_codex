@@ -11,7 +11,7 @@ only when the result is legal.
 Cost measure: the number of performed changes. The identification is not performed, so it has no cost.
 Adding a term and removing `arb` are performed, so refusal does not stop the other changes.
 The refusing closure against the base exploration is not this theorem.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false
