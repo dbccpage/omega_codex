@@ -11,7 +11,7 @@ Comparison class: removal of `(0, 1)` and then identification of the two terms, 
 Cost measure: the round, which counts changes. `addedCount` is a different measure.
 Deleting `arb` takes 1 change and adds `-1`. The one-term state takes 2 changes and adds `-2`.
 Fewer additions, and more changes. The order-invariance census is not this theorem.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

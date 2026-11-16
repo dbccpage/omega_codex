@@ -8,7 +8,7 @@ Sources: `paper/third/paper.md`, `lean4/Third/Step.lean`, `lean4/Third/Contain.l
 Task: a later writing reaches an earlier one only when the earlier marks sit inside it.
 Comparison class: lists of marks. A step appends on the left.
 Cost measure: the number of appended marks. One appended mark has length one more than the writing.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

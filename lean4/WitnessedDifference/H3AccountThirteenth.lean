@@ -11,7 +11,7 @@ Comparison class: finer two-relation writings of the same pairs, quotiented by t
 Cost measure: term count plus the coarser multiplicity. That cost agrees on the two writings.
 The two finer results differ, their coarser writings agree, and a collision on one pair
 does not force a collision on another pair.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

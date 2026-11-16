@@ -12,7 +12,7 @@ Cost measure: the number of changes.
 On a state that is empty or already has a term, the minimum is `n + m`.
 
 This carrier is the seventh. It does not call the ninth's `part_fewest_changes`.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

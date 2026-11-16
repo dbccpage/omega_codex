@@ -10,7 +10,7 @@ Comparison class: the three orbits `givenA`, `givenB`, and `looped` on one term.
 Cost measure: explored rounds. The two anchors cost 0 and are not one orbit.
 The loop costs 1, equal to its round count.
 The full orbit census of the pin is not this three-orbit table.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

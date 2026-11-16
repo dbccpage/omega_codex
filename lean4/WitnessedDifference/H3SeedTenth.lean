@@ -13,7 +13,7 @@ clearable tag of the same one-term state are different results.
 
 The comparison class is these tagged changes on at most two terms and at most
 one cross assertion. The 2-term 4-round census (42 against 36) is not this theorem.
-No Mathlib, no `sorry`, no declared axiom.
+No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

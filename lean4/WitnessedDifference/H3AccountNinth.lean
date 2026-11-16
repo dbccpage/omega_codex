@@ -10,7 +10,7 @@ Task: evaluate the two-term closed form at totals `7` and `8`, past that bound.
 Comparison class: two-term orbits of total `t`, with the swap-fixed term present.
 Cost measure: `(C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2`.
 At total `8` the fixed term changes the count: `3217` without it, `3235` with it.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

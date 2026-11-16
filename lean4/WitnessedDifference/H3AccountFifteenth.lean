@@ -1,5 +1,5 @@
 /-!
-# Fifteenth seed: reaching does not admit
+# Fifteenth seed: reaching leaves the result unadmitted
 
 Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`.
 Sources: `paper/fifteenth/paper.md` (D5, D6, C-A1), `lean4/Fifteenth/Compare.lean`
@@ -10,11 +10,11 @@ Task: reach the one-term result with admission recorded, starting from the empty
 Comparison class: the four fifteenth changes, each of which lands unadmitted, together with the
 separate act of recording admission.
 Cost measure: the number of those acts.
-The four changes do not admit. Recording admission is not one of them.
+The four changes leave the result unadmitted. Recording admission is not one of them.
 Admission is one field of the result, so it does not name `r` or `s`.
 The unadmitted one-term result has cost 1, equal to its size.
 The admitted one-term result has cost 2, which is not its size.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

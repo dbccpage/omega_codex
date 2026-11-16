@@ -12,7 +12,7 @@ one chosen assertion. None of them lowers the number of terms.
 Cost measure: the number of changes.
 No length attains the one-term state. On three terms and the assertion `0 r 2`,
 writing `1` for `0` in that pair yields `1 r 2` and still three terms.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

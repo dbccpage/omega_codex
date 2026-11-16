@@ -10,7 +10,7 @@ Comparison class: the four one-term states whose potential is at most 2.
 Cost measure: recorded pairs, and the one term identification drops.
 This fragment has 4 results and `4 * 4 = 16` pairs.
 The search of 27889 pairs stays the Rust census `carrying_census`.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

@@ -4997,8 +4997,308 @@
       "module": "WitnessedDifference.H3DischargeTwentyfifth",
       "source": "lean4/WitnessedDifference/H3DischargeTwentyfifth.lean",
       "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json",
-      "theorems_checked": 10,
+      "theorems_checked": 16,
       "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountBase",
+      "source": "lean4/WitnessedDifference/H3AccountBase.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountEighteenth",
+      "source": "lean4/WitnessedDifference/H3AccountEighteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountEleventh",
+      "source": "lean4/WitnessedDifference/H3AccountEleventh.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountFifteenth",
+      "source": "lean4/WitnessedDifference/H3AccountFifteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountFourteenth",
+      "source": "lean4/WitnessedDifference/H3AccountFourteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountFourth",
+      "source": "lean4/WitnessedDifference/H3AccountFourth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountNineteenth",
+      "source": "lean4/WitnessedDifference/H3AccountNineteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountNinth",
+      "source": "lean4/WitnessedDifference/H3AccountNinth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountSecond",
+      "source": "lean4/WitnessedDifference/H3AccountSecond.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountSeventh",
+      "source": "lean4/WitnessedDifference/H3AccountSeventh.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountSixteenth",
+      "source": "lean4/WitnessedDifference/H3AccountSixteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountThird",
+      "source": "lean4/WitnessedDifference/H3AccountThird.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountThirteenth",
+      "source": "lean4/WitnessedDifference/H3AccountThirteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwelfth",
+      "source": "lean4/WitnessedDifference/H3AccountTwelfth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentieth",
+      "source": "lean4/WitnessedDifference/H3AccountTwentieth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentyfifth",
+      "source": "lean4/WitnessedDifference/H3AccountTwentyfifth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentyfirst",
+      "source": "lean4/WitnessedDifference/H3AccountTwentyfirst.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3AccountTwentyfourth",
+      "source": "lean4/WitnessedDifference/H3AccountTwentyfourth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedBaseSecond",
+      "source": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json",
+      "theorems_checked": 32,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedNinthTenth",
+      "source": "lean4/WitnessedDifference/H3SeedNinthTenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json",
+      "theorems_checked": 87,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSeventeenFamily",
+      "source": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSeventeenth",
+      "source": "lean4/WitnessedDifference/H3SeedSeventeenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json",
+      "theorems_checked": 1,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSeventhEighth",
+      "source": "lean4/WitnessedDifference/H3SeedSeventhEighth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json",
+      "theorems_checked": 31,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSixteenth",
+      "source": "lean4/WitnessedDifference/H3SeedSixteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json",
+      "theorems_checked": 62,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedSixth",
+      "source": "lean4/WitnessedDifference/H3SeedSixth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTenth",
+      "source": "lean4/WitnessedDifference/H3SeedTenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedThirdFourth",
+      "source": "lean4/WitnessedDifference/H3SeedThirdFourth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json",
+      "theorems_checked": 150,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentysecond",
+      "source": "lean4/WitnessedDifference/H3SeedTwentysecond.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentythird",
+      "source": "lean4/WitnessedDifference/H3SeedTwentythird.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedFifth",
+      "source": "lean4/WitnessedDifference/H3SeedFifth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -106943,6 +107243,1398 @@
       }
     },
     {
+      "id": "DER-9327",
+      "code": "H3-ACCOUNT-BASE-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Base seed: two answers at cost zero, and one loop at cost one",
+      "statement": "Task: separate the two given anchors from each other and from a single loop. Comparison class: the three orbits givenA, givenB, and looped on one term. Cost measure: explored rounds. The two anchors cost 0 and are not one orbit. The loop costs 1, equal to its round count. The full orbit census of the pin is not this three-orbit table. Lean module WitnessedDifference.H3AccountBase at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountBase.lean",
+        "lean_module": "WitnessedDifference.H3AccountBase",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json",
+        "lean_theorems": [
+          "answer_table_zero",
+          "answer_table_one",
+          "anchors_same_cost_different_orbit",
+          "loop_cost_equals_rounds",
+          "cost_separates_loop"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9328",
+      "code": "H3-ACCOUNT-EIGHTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Eighteenth seed: a different writing is a different result",
+      "statement": "Task: separate the written forms of what is given, and separate the next-index letter from an unbounded supply of letters. Comparison class: written states with the same two terms, and injections of those two name-places into Nat. Cost measure: distinctness of writings. The three written states below are three results. The exploration's new letter is the next index. For every bound N there is an injection whose second letter lies past N, so the letter-supply reading is not that exploration. The order-free census of 137 and 69 writings is not this theorem. Lean module WitnessedDifference.H3AccountEighteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eighteenth seed (DER-9319; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountEighteenth.lean",
+        "lean_module": "WitnessedDifference.H3AccountEighteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json",
+        "lean_theorems": [
+          "writings_differ",
+          "exploration_uses_next_index",
+          "letter_supply_unbounded",
+          "letter_supply_outside_the_given_names"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9329",
+      "code": "H3-ACCOUNT-ELEVENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Eleventh seed: a writing can collide on one relation only",
+      "statement": "Task: decide whether one writing of two terms determines each relation. Comparison class: writings of the two terms, against identification, which drops a term. Cost measure: the labeled size, which is the underlying size. The writing is not an extra assertion. A writing that sends both terms to one image collides on r when 0 r 1 is asserted and determines s when s asserts nothing. Lean module WitnessedDifference.H3AccountEleventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eleventh seed (DER-9313; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountEleventh.lean",
+        "lean_module": "WitnessedDifference.H3AccountEleventh",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json",
+        "lean_theorems": [
+          "r_collision_not_s",
+          "labeled_cost_is_size",
+          "writing_not_identify"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9330",
+      "code": "H3-ACCOUNT-FIFTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fifteenth seed: reaching leaves the result unadmitted",
+      "statement": "Cost measure: the number of those acts. Recording admission is not one of them. Admission is one field of the result, so it does not name r or s. Lean module WitnessedDifference.H3AccountFifteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifteenth seed (DER-9317; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountFifteenth.lean",
+        "lean_module": "WitnessedDifference.H3AccountFifteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json",
+        "lean_theorems": [
+          "four_kinds_land_unadmitted",
+          "record_is_not_a_kind",
+          "admission_names_no_relation",
+          "path_plain",
+          "path_admitted",
+          "plain_minimum",
+          "admitted_minimum",
+          "admitted_cost_is_not_the_size"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9331",
+      "code": "H3-ACCOUNT-FOURTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fourteenth seed: a removal leftover is not the size",
+      "statement": "Task: reach the one-term state whose leftover records the removal of the loop (0, 0). Comparison class: fourteenth tagged changes on a term count and a loop count. Adding a term or a loop tags the result as an addition. Removing a loop tags the removal. Cost measure: the number of changes. The addition-tagged one-term state is reached in 1 change, and its size is 1. The removal-tagged one-term state is reached in 3, and every such sequence has length at least 3. The two tags are different results. The removal cost is not the size. Lean module WitnessedDifference.H3AccountFourteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourteenth seed (DER-9316; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountFourteenth.lean",
+        "lean_module": "WitnessedDifference.H3AccountFourteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json",
+        "lean_theorems": [
+          "tagged_extra",
+          "path_one_add",
+          "path_one_remove",
+          "not_in_zero",
+          "not_in_one",
+          "not_in_two",
+          "remove_minimum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9332",
+      "code": "H3-ACCOUNT-FOURTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fourth seed: two-term closed form and the bra-once image",
+      "statement": "Task: count the ordered two-term writings of round r, and the free writings after bra-once. Comparison class: indices i <= r, sent to (1 + i, r - i), and their canonical unordered pairs. Cost measure: the number of writings. Ordered count is r + 1. The two free counts sum to r + 2. Bra-once pairs both sit at least at 1. The sum of ordered counts through round 100 is 5151. Lean module WitnessedDifference.H3AccountFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourth seed (DER-9306; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountFourth.lean",
+        "lean_module": "WitnessedDifference.H3AccountFourth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json",
+        "lean_theorems": [
+          "ordered_index",
+          "closed_form_sum",
+          "bra_once_positive",
+          "free_touches_zero",
+          "sumSucc_double",
+          "fourth_results_through_100"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9333",
+      "code": "H3-ACCOUNT-NINETEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Nineteenth seed: one chosen assertion does not erase a term",
+      "statement": "Task: reach a one-term state from a state of at least two terms. Comparison class: add a term, add an assertion, remove an assertion, and rewrite one chosen assertion. None of them lowers the number of terms. Cost measure: the number of changes. No length attains the one-term state. On three terms and the assertion 0 r 2, writing 1 for 0 in that pair yields 1 r 2 and still three terms. Lean module WitnessedDifference.H3AccountNineteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the nineteenth seed (DER-9320; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountNineteenth.lean",
+        "lean_module": "WitnessedDifference.H3AccountNineteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json",
+        "lean_theorems": [
+          "apply_card",
+          "run_card",
+          "side_partial_eq",
+          "side_not_identify",
+          "one_term_unreachable"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9334",
+      "code": "H3-ACCOUNT-NINTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Ninth seed: two-term counts past the shipped total bound",
+      "statement": "Task: evaluate the two-term closed form at totals 7 and 8, past that bound. Comparison class: two-term orbits of total t, with the swap-fixed term present. Cost measure: (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. At total 8 the fixed term changes the count: 3217 without it, 3235 with it. Lean module WitnessedDifference.H3AccountNinth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountNinth.lean",
+        "lean_module": "WitnessedDifference.H3AccountNinth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json",
+        "lean_theorems": [
+          "past_total_bound",
+          "fixed_term_at_eight"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9335",
+      "code": "H3-ACCOUNT-SECOND-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Second seed: one rename moves the arb edge, and the second rename returns it",
+      "statement": "Task: the converse direction on a single directed edge. One swap does not fix the edge. The same swap, applied again, returns it. Comparison class: the names 0 and 1, and the arb edge (0, 1). Cost measure: the number of renames. One rename is not a return. Two renames are. The bound-3 pair search is not this one-edge converse. Lean module WitnessedDifference.H3AccountSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the second seed (DER-9304; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountSecond.lean",
+        "lean_module": "WitnessedDifference.H3AccountSecond",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json",
+        "lean_theorems": [
+          "swap_moves",
+          "one_rename_does_not_return",
+          "two_renames_return",
+          "carrying_converse"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9336",
+      "code": "H3-ACCOUNT-SEVENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventh seed: fewest changes from nothing is the size",
+      "statement": "Task: reach a counted state of n terms and m assertions from the empty state. Comparison class: the four seventh changes (add a term, add an assertion, remove an assertion, identify two terms). Cost measure: the number of changes. On a state that is empty or already has a term, the minimum is n + m. This carrier is the seventh. It does not call the ninth's part_fewest_changes. Lean module WitnessedDifference.H3AccountSeventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountSeventh.lean",
+        "lean_module": "WitnessedDifference.H3AccountSeventh",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json",
+        "lean_theorems": [
+          "size_apply",
+          "size_le",
+          "run_append",
+          "termAdds_length",
+          "assertAdds_length",
+          "run_terms",
+          "run_asserts",
+          "fewest_changes7"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9337",
+      "code": "H3-ACCOUNT-SIXTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Sixteenth seed: the totals map on the one-term fragment",
+      "statement": "Task: send a one-term record to its r count, s count, and recorded pairs, and show that identification keeps those three and loses one term. Comparison class: the four one-term states whose potential is at most 2. Cost measure: recorded pairs, and the one term identification drops. This fragment has 4 results and 4 * 4 = 16 pairs. The search of 27889 pairs stays the Rust census carrying_census. Lean module WitnessedDifference.H3AccountSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountSixteenth.lean",
+        "lean_module": "WitnessedDifference.H3AccountSixteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json",
+        "lean_theorems": [
+          "identify_keeps",
+          "one_term_bounds",
+          "one_term_four",
+          "one_term_pairs",
+          "totals_loop",
+          "totals_pair",
+          "identify_pair"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9338",
+      "code": "H3-ACCOUNT-THIRD-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Third seed: up to the writing",
+      "statement": "Task: a later writing reaches an earlier one only when the earlier marks sit inside it. Comparison class: lists of marks. A step appends on the left. Cost measure: the number of appended marks. One appended mark has length one more than the writing. Lean module WitnessedDifference.H3AccountThird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountThird.lean",
+        "lean_module": "WitnessedDifference.H3AccountThird",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json",
+        "lean_theorems": [
+          "up_to_writing",
+          "missing_mark_blocks",
+          "one_addition",
+          "up_to_writing_cost"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9339",
+      "code": "H3-ACCOUNT-THIRTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Thirteenth seed: under C-C2 the result is the coarser writing",
+      "statement": "Task: tell 0 r 1 from 0 s 1 after forgetting which relation was written. Comparison class: finer two-relation writings of the same pairs, quotiented by the sum of multiplicities. Cost measure: term count plus the coarser multiplicity. That cost agrees on the two writings. The two finer results differ, their coarser writings agree, and a collision on one pair does not force a collision on another pair. Lean module WitnessedDifference.H3AccountThirteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the thirteenth seed (DER-9315; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountThirteenth.lean",
+        "lean_module": "WitnessedDifference.H3AccountThirteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json",
+        "lean_theorems": [
+          "coarse_extra",
+          "coarse_cost_descends",
+          "coarse_keeps_a_positive_pair",
+          "collision_not_forced"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9340",
+      "code": "H3-ACCOUNT-TWELFTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twelfth seed: under C-M2 a record is part of the result",
+      "statement": "Task: return from a recorded one-term result to the same terms with an empty record. Comparison class: the four twelfth changes. Identification sets the record; the other three keep it. Cost measure: the number of changes. No length attains the return. The record is not an assertion, so the counted size stays the number of terms. The r record and the s record may differ. Lean module WitnessedDifference.H3AccountTwelfth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twelfth seed (DER-9314; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountTwelfth.lean",
+        "lean_module": "WitnessedDifference.H3AccountTwelfth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json",
+        "lean_theorems": [
+          "recorded_extra",
+          "recorded_cost_is_size",
+          "records_can_differ",
+          "tag_sticks",
+          "run_keeps_tag",
+          "recorded_not_restored",
+          "empty_record_survives_addition",
+          "identify_then_add_stays_recorded"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9341",
+      "code": "H3-ACCOUNT-TWENTIETH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twentieth seed: additions and the round diverge",
+      "statement": "Task: compare the number of terms and assertions added, against the number of changes, for the state reached by deleting arb and for the one-term state reached after that. Comparison class: removal of (0, 1) and then identification of the two terms, starting from arb. Cost measure: the round, which counts changes. addedCount is a different measure. Deleting arb takes 1 change and adds -1. The one-term state takes 2 changes and adds -2. Fewer additions, and more changes. The order-invariance census is not this theorem. Lean module WitnessedDifference.H3AccountTwentieth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentieth seed (DER-9321; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountTwentieth.lean",
+        "lean_module": "WitnessedDifference.H3AccountTwentieth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json",
+        "lean_theorems": [
+          "added_cleared",
+          "added_oneTerm",
+          "reach_cleared",
+          "reach_oneTerm",
+          "additions_diverge"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9342",
+      "code": "H3-ACCOUNT-TWENTYFIFTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-fifth seed: the deciding around-sums number C(n - 1, 2)",
+      "statement": "Task: decide whether an antisymmetric excess on n terms is an exact gradient, using around-sums of triples that contain the basepoint 0. Comparison class: triples (0, a, b) with 0 < a < b < n, one for each pair among the other n - 1 terms. Cost measure: the number of those triples. It equals C(n - 1, 2). A gradient has every around-sum equal to zero. The spike on the edge (a, b) has around-sum 1 on (0, a, b) and 0 on every other basepoint triple, so deleting that triple leaves the spike looking like a gradient. The full family is the least deciding set of this shape: its cost is the binomial count. Lean module WitnessedDifference.H3AccountTwentyfifth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfifth seed (DER-9326; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountTwentyfifth.lean",
+        "lean_module": "WitnessedDifference.H3AccountTwentyfifth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json",
+        "lean_theorems": [
+          "binom_one",
+          "pairCount_eq_binom",
+          "gradient_hol_zero",
+          "hol_spike_self",
+          "hol_spike_other",
+          "spike_not_gradient",
+          "dropped_pair_misses_spike",
+          "deciding_cost",
+          "four_term_cost"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9343",
+      "code": "H3-ACCOUNT-TWENTYFIRST-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-first seed: an obstructed identification is refused",
+      "statement": "Task: perform the identification of a with b in what is given (arb). Comparison class: addition of a term, removal of arb, and identification, the last only when the result is legal. Cost measure: the number of performed changes. The identification is not performed, so it has no cost. Adding a term and removing arb are performed, so refusal does not stop the other changes. The refusing closure against the base exploration is not this theorem. Lean module WitnessedDifference.H3AccountTwentyfirst at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfirst seed (DER-9322; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountTwentyfirst.lean",
+        "lean_module": "WitnessedDifference.H3AccountTwentyfirst",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json",
+        "lean_theorems": [
+          "identify_given_refused",
+          "refusal_continues_by_a_term",
+          "refusal_continues_by_removal"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9344",
+      "code": "H3-ACCOUNT-TWENTYFOURTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-fourth seed: reading C-I3, blind records, and the two-term series",
+      "statement": "Task: keep a bystander under identification, clear a filled merge, and show two states can share a record while their excess differs. The two-term series is the L1 recurrence, not the reading-note list. Comparison class: three terms with a bystander at 2, and two-term norms through 5. Cost measure: whether identification still sees a filled mark, and the orbit count (ways(4, t) + ways(2, t / 2) when t is even) / 2. Lean module WitnessedDifference.H3AccountTwentyfourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfourth seed (DER-9325; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3AccountTwentyfourth.lean",
+        "lean_module": "WitnessedDifference.H3AccountTwentyfourth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json",
+        "lean_theorems": [
+          "reading_c_i3",
+          "records_blind",
+          "series_splits_at_four",
+          "half_without_fixed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9345",
+      "code": "H3-SEED-BASE-SECOND-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Base and second seeds: census, cost, answers, carrying maps",
+      "statement": "Live modules cited and not edited: IdentificationObstruction (DER-87), ObstructionReadings, AdditiveReachContainment, CarryingMapObstruction (DER-147). Each theorem carries one layer in its docstring. A lower bound states its task, comparison class, and cost measure in the comment immediately above the theorem. The orbit census, the explored-round cost check, the answer totals, and the bound-3 pair search are performed witnessing in code/rust/checks/checks_g10/src/h3_close_base_second.rs, called from code/rust/checks/checks_g10/tests/h3_seed_base_second.rs. Lean module WitnessedDifference.H3SeedBaseSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial), the second seed (DER-9304; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+        "lean_module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json",
+        "lean_theorems": [
+          "given_distinct",
+          "bra_not_refuted",
+          "bra_not_derived",
+          "two_states_on_given_terms",
+          "two_states_differ",
+          "passing_on_refutes_bra",
+          "merge_of_ne",
+          "remove_answer_one_way",
+          "remove_answer_two_way",
+          "remove_obstruction_first_or_last",
+          "build_answer",
+          "build_answer_reverse",
+          "build_gives_back",
+          "build_gives_back_listed",
+          "build_reverse_gives_back",
+          "build_reverse_gives_back_listed",
+          "build_needs_term_and_assertion",
+          "fewest_changes_A",
+          "fewest_changes_B",
+          "fewest_changes3_A",
+          "fewest_changes3_B",
+          "one_term_unreachable_A",
+          "one_term_unreachable_B",
+          "givenB_never_givenA",
+          "result_iff_A",
+          "result_iff_B",
+          "fewest_changes3_every_writing_A",
+          "fewest_changes3_every_writing_B",
+          "carrying_only_if",
+          "carrying_map_converse",
+          "givenA_to_givenB",
+          "givenB_to_givenA"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9346",
+      "code": "H3-SEED-NINTH-TENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Ninth and tenth seeds: orbit counts past the census bound, and tagged cost C-L2",
+      "statement": "Ninth task: count two-relation renaming orbits at every total, including 7 and 8, with no n <= 3, total <= 6, or r <= 8 cap. Ninth comparison class: lex-least representatives of eight multiplicities under the swap of the two terms, and one-term states, which have a trivial renaming group. Ninth cost measure: this count is not a minimum. It is (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. Integer division is not linear: (C(15, 7) + C(7, 3)) / 2 = 3235 and C(15, 7) / 2 = 3217. The count at total 7 is 1716 and at total 8 is 3235. The twenty-fourth L1 4-tuple reversal is a different count (18 at total 2); this count at total 2 is 20. Tenth task: reach the one-term state tagged clearable from empty tagged nothing-left. Tenth comparison class: sequences of PairExcessCost.Step whose outgoing tag is Leftover.holds of that step (reading C-L2). The incoming tag is not an input. Lean module WitnessedDifference.H3SeedNinthTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial), the tenth seed (DER-9312; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedNinthTenth.lean",
+        "lean_module": "WitnessedDifference.H3SeedNinthTenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json",
+        "lean_theorems": [
+          "choose_pascal",
+          "choose_zero",
+          "choose_gt",
+          "choose_self",
+          "countBlocks_congr",
+          "countBlocks_tupleZero",
+          "tupleCount_one",
+          "countBlocks_one",
+          "countBlocks_hockey",
+          "tupleCount_choose",
+          "one_term_orbit_count",
+          "mem_tupleBlocks",
+          "mem_allTuples",
+          "nodup_map_cons",
+          "nodup_tupleBlocks",
+          "allTuples_nodup",
+          "length_tupleBlocks",
+          "length_allTuples",
+          "swap8_eight",
+          "lexLe_refl",
+          "lexLe_antisymm",
+          "lexLe_total",
+          "bool_eq_false",
+          "lex_exclusive",
+          "bit_split",
+          "isRep_swap",
+          "isFix_iff",
+          "repCount_cons",
+          "fixCount_cons",
+          "length_filter_del",
+          "mem_del_of_mem_ne",
+          "nodup_del",
+          "not_mem_del",
+          "natStrong",
+          "rep_fix_double",
+          "dest4",
+          "dest8",
+          "consEq8",
+          "fixed_spec",
+          "pack_spec",
+          "pack4_inj",
+          "swap8_invol_len",
+          "length_swap8",
+          "listSum_swap8",
+          "mem_filter_iff",
+          "nodup_filter",
+          "count_of_nodup_mem",
+          "length_of_same_mem",
+          "nodup_map_pack",
+          "not_true_of_eq_false",
+          "filter_eq_nil",
+          "even_of_fixed",
+          "two_term_orbits_double",
+          "fixCount_formula",
+          "fix_as_choose",
+          "two_term_orbits_formula",
+          "two_term_orbits_past_bound",
+          "mod_two_sub_two",
+          "half_even_sub",
+          "two_term_pin_shift",
+          "round_at_most_two_pin",
+          "size_rename",
+          "wf_rename",
+          "rename_addTerm",
+          "rename_add",
+          "mapT_inj",
+          "del_map",
+          "rename_remove",
+          "rename_identify_fails",
+          "Atom.swapQ_swapQ",
+          "Atom.swapQ_inj",
+          "swapQ_addTerm",
+          "swapQ_add",
+          "swapQ_remove",
+          "mapT_swapQ",
+          "swapQ_identify",
+          "step_swapQ",
+          "reach_swapQ",
+          "wf_swapQ",
+          "exchange_symmetry",
+          "swapQ_addStep",
+          "leftover_swap_addition",
+          "leftover_swap_removal",
+          "clearable_ne_nothing",
+          "start_prefix",
+          "tagged_two_results",
+          "tagged_clearable_minimum"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md"
+        ],
+        "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+      }
+    },
+    {
+      "id": "DER-9347",
+      "code": "H3-SEED-SEVENTEEN-FAMILY-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventeenth through twenty-first: refutation, letter supply, named round, listing, refusal",
+      "statement": "Omega carrier: WitnessedDifference.ObstructionReadings (DER-95) and WitnessedDifference.Owe41Counterexample (DER-503). Lists, not the pin's index mask. Reach17 is the base exploration on this carrier. Each public theorem carries one layer, named in its docstring. Lean module WitnessedDifference.H3SeedSeventeenFamily at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full), the eighteenth seed (DER-9319; row full), the nineteenth seed (DER-9320; row full), the twentieth seed (DER-9321; row full), the twentyfirst seed (DER-9322; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+        "lean_module": "WitnessedDifference.H3SeedSeventeenFamily",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json",
+        "lean_theorems": [
+          "seventeenth_attainment_as_worded_refuted",
+          "given_ne_bra",
+          "swapped_ne_given",
+          "swapped_ne_bra",
+          "letter_supply_one",
+          "letter_supply_ratio",
+          "letter_supply_grows",
+          "no_finite_supply_bounds_stabilizer_one",
+          "sample_letters_25",
+          "named_round_at_least_base_count",
+          "named_round_eq_base_count_of_attaining",
+          "named_round_attained_at_two_targets",
+          "orbit_mul_stabilizer",
+          "given_orbit_mul_stab_fact_two",
+          "reachAlong_imp_reach17",
+          "mem_waves_iff_reachAlong",
+          "least_round_independent_of_listing",
+          "refusal_changes_nothing",
+          "baseStep_iff_refusing_of_loopFree",
+          "no_step_to_illegal",
+          "identify_given_illegal",
+          "identify_given_refused",
+          "refusal_continues_by_a_term",
+          "refusal_continues_by_removal",
+          "reachRefusing_iff_reach17"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9348",
+      "code": "H3-SEED-SEVENTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventeenth seed: OWE-41 as worded stays refuted",
+      "statement": "Task: for every loop-free well-formed target g with g.a = 0 and g.b in {0, 1}, reach g from givenA in n changes with n + 3 = costA g. Comparison class: those targets, under Reach17. Cost measure: the number of changes n. The claimed equality fails at clearedRev: costA is 4, so the only candidate length is 1, and no such run exists (owe41_counterexample). Layer: structural obstruction. Lean module WitnessedDifference.H3SeedSeventeenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedSeventeenth.lean",
+        "lean_module": "WitnessedDifference.H3SeedSeventeenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json",
+        "lean_theorems": [
+          "seventeenth_attainment_refuted"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9349",
+      "code": "H3-SEED-SEVENTH-EIGHTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Seventh and eighth seeds, on counted carriers",
+      "statement": "Seventh sources: lean4/Seventh/State.lean, lean4/Seventh/Step.lean, lean4/Seventh/Cost.lean, lean4/Seventh/Reach.lean, lean4/Seventh/Compare.lean, lean4/Seventh/Rename.lean. Eighth sources: lean4/Eighth/State.lean, lean4/Eighth/Step.lean, lean4/Eighth/Cost.lean, lean4/Eighth/Reach.lean, lean4/Eighth/Compare.lean, lean4/Eighth/Rename.lean. The eighth cost, which reads the name bit and the r-atom counts, is not this seventh. Seventh task: reach n terms and m assertions from the empty state. Seventh comparison class: add a term, add an assertion, remove an assertion, identify two terms. Seventh cost measure: the number of changes. On an empty state, or a state that already has a term, the minimum is n + m. Eighth task: factor the named cost through the r-part, and block a zero name from reaching a positive name. Lean module WitnessedDifference.H3SeedSeventhEighth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial), the eighth seed (DER-9310; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedSeventhEighth.lean",
+        "lean_module": "WitnessedDifference.H3SeedSeventhEighth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json",
+        "lean_theorems": [
+          "size_apply",
+          "size_le",
+          "run_append",
+          "termAdds_length",
+          "assertAdds_length",
+          "run_terms",
+          "run_asserts",
+          "fewest_changes7",
+          "apply_n_pos",
+          "n_pos_run",
+          "reach7_iff",
+          "sixth_cost_fails7",
+          "costA_eq_r_part",
+          "criterion_survives",
+          "state_home",
+          "costA_givenA",
+          "glue_merge",
+          "glue_keep",
+          "glue_zero",
+          "costA_rename8",
+          "apply8_b_zero",
+          "run8_b_zero",
+          "reach8_iff_names",
+          "merged_never_apart",
+          "s_step",
+          "s_le",
+          "fewest_changes8_lower",
+          "applyR_s",
+          "runR_s",
+          "reach8_iff_r",
+          "StepOn.r_or_stutter"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g10/tests/h3_seed_seventh_eighth.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md"
+        ],
+        "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+      }
+    },
+    {
+      "id": "DER-9350",
+      "code": "H3-SEED-SIXTEENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Sixteenth seed: aggregate totals of a feedback record, and a one-term carrying fragment",
+      "statement": "Layer of every theorem in this file: operational specification. None is a formal distinction, a structural obstruction, or a performed witnessing. The performed check of the full carrying-criterion search is the Rust census carrying_census, not a theorem here. OWE-26, as worded, is sufficiency of the carrying criterion for every well-formed FeedbackRecordCost.RSt pair. The agreement on the one-term fragment is not that statement. The finite check carrying_census(3, 5, 2), with results 167 and ordered pairs 27889, is that bound's computed check, not the general statement. No theorem here says the general sufficiency holds. OWE-35, as worded, is a map from every leftover-record state to aggregate totals, compatible with every change step and with the potential. That wording is broader than a 4-state map. The four one-term states are only the carrying fragment. Lean module WitnessedDifference.H3SeedSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedSixteenth.lean",
+        "lean_module": "WitnessedDifference.H3SeedSixteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json",
+        "lean_theorems": [
+          "countRel_cons",
+          "countRel_cons_r",
+          "countRel_cons_r_on_s",
+          "countRel_cons_s",
+          "countRel_cons_s_on_r",
+          "countRel_length",
+          "countRel_del_add",
+          "beq_false_of_ne",
+          "countRel_del_same",
+          "countRel_del_other",
+          "countRel_mapT",
+          "totals_empty",
+          "totals_potential",
+          "totals_mass",
+          "castStep",
+          "step16_totals_step",
+          "reach16_totals_run",
+          "totals_run_lower",
+          "sumIdx_zero",
+          "sumIdx_one",
+          "pushed_diag",
+          "carries_source_empty",
+          "carries_of_unit",
+          "not_carries_to_empty",
+          "not_carries_heavier",
+          "empty16_wf",
+          "oneTerm16_wf",
+          "asa16_wf",
+          "one_term_states_cover",
+          "reach_of_wf_from_empty",
+          "reach_self",
+          "not_reach_to_empty",
+          "reach_one_asa",
+          "reach_ara_asa",
+          "reach_asa_ara",
+          "not_reach_ara_one",
+          "not_reach_asa_one",
+          "iff_both",
+          "iff_neither",
+          "n_one_oneTerm",
+          "n_one_ara",
+          "n_one_asa",
+          "n_pos_oneTerm",
+          "n_pos_ara",
+          "n_pos_asa",
+          "pair_ee",
+          "pair_eo",
+          "pair_er",
+          "pair_ea",
+          "pair_oe",
+          "pair_oo",
+          "pair_or",
+          "pair_oa",
+          "pair_re",
+          "pair_ro",
+          "pair_rr",
+          "pair_ra",
+          "pair_ae",
+          "pair_ao",
+          "pair_ar",
+          "pair_aa",
+          "one_term_round_two_agrees"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9351",
+      "code": "H3-SEED-SIXTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Sixth seed: nothing forbidden, loops allowed, fifth cost fails on a merged loop",
+      "statement": "Terms are written 0 ... n - 1. A new term is the next index. Identification is the ordered map of the pin (u < v, the survivor written u). An assertion list records multiplicity by repetition; cost reads the length and the counts, not the list order. Rewriting-sameness is not quotiented here. Each derived claim carries one layer, named in its docstring. The count and length equations are calculation steps. Lean module WitnessedDifference.H3SeedSixth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixth seed (DER-9308; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedSixth.lean",
+        "lean_module": "WitnessedDifference.H3SeedSixth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json",
+        "lean_theorems": [
+          "Reach.zero_eq",
+          "count_cons_self",
+          "count_rep",
+          "count_nil",
+          "count_cons",
+          "length_rep",
+          "givenA_only",
+          "identify_perform_eq",
+          "cost5_given",
+          "cost6_given",
+          "cost5_loop1",
+          "cost6_loop1",
+          "try5_iff_step6",
+          "step5_to_step6",
+          "loops_allowed",
+          "xrx_is_a_result",
+          "apart_loop_costs_agree",
+          "merged_without_loop_costs_agree",
+          "cost_loopState",
+          "cost5_loopState",
+          "loop_cost_gap",
+          "given_step_cost6_le",
+          "reach_merged",
+          "merged_loop_minimum",
+          "fifth_potential_fails",
+          "fifth_potential_not_lower_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9352",
+      "code": "H3-SEED-TENTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Tenth seed: reading C-L2 on the one-term state",
+      "statement": "The pin route to the clearable tag is add a term, add a second term, then identify the two empty terms. An addition leaves nothing. Identifying two terms with nothing asserted leaves clearable. The nothing-left tag and the clearable tag of the same one-term state are different results. The comparison class is these tagged changes on at most two terms and at most one cross assertion. The 2-term 4-round census (42 against 36) is not this theorem. Lean module WitnessedDifference.H3SeedTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the tenth seed (DER-9312; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedTenth.lean",
+        "lean_module": "WitnessedDifference.H3SeedTenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json",
+        "lean_theorems": [
+          "Reach.zero_eq",
+          "tagged_one_nothing",
+          "tagged_clearable_route",
+          "tagged_extra",
+          "one_size",
+          "clearable_not_sooner",
+          "clearable_minimum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9353",
+      "code": "H3-SEED-THIRD-FOURTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Third and fourth seeds: up to writing, and the two-term closed form",
+      "statement": "Carrier: WitnessedDifference.AdditiveReachContainment (DER-149), imported and not edited. A writing is a Bij with a supplied inverse, in place of Equiv.Perm. Size counts below the bound N. Step commutation, the every-writing cost, and result_iff_A / result_iff_B ask Preserves N. reach_iff_some_writing quantifies over every Bij, as the pin's two-line argument does. Task: reach a legal well-formed state from a bound-preserving writing of givenA or givenB, and count two-term rounds, binomial words, the bra-once image, and the free unordered pairs of the two multiplicities. Comparison class: chains of Step N from rename pi givenA or rename pi givenB for Preserves N pi, and the counted states twoA / twoB of round r. Cost measure: the number of steps, the size difference n + 3 or n + 4, and the number of states, words, and unordered pairs. Lean module WitnessedDifference.H3SeedThirdFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial), the fourth seed (DER-9306; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedThirdFourth.lean",
+        "lean_module": "WitnessedDifference.H3SeedThirdFourth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json",
+        "lean_theorems": [
+          "swapFun_left",
+          "swapFun_right",
+          "swapFun_other",
+          "swapFun_invol",
+          "Bij.fwd_inj",
+          "preserves_id",
+          "preserves_comp",
+          "swapFun_lt",
+          "preserves_swap",
+          "place_fwd_zero",
+          "place_fwd_one",
+          "place_preserves",
+          "rename_addTerm",
+          "rename_addAssertion",
+          "step_rename",
+          "reach_rename",
+          "rename_keeps_names_apart",
+          "step_bound",
+          "reach_bound",
+          "reach_wf",
+          "legal_rename",
+          "wf_rename",
+          "term01_zero",
+          "term01_one",
+          "term01_iff",
+          "givenA_legal",
+          "givenB_legal",
+          "givenA_wf",
+          "givenB_wf",
+          "cnt_zero",
+          "cnt2_zero",
+          "ind_term01",
+          "cnt_bits01",
+          "cnt_terms",
+          "ind_arb01",
+          "cnt2_cell",
+          "cells_apart",
+          "cnt2_two_cells",
+          "size_givenA",
+          "size_givenB",
+          "rename_term_iff",
+          "rename_arb_iff",
+          "rename_both_iff",
+          "ind_iff",
+          "ind_decide",
+          "cnt_or_two",
+          "size_rename_givenA",
+          "size_rename_givenB",
+          "rename_givenA_arb",
+          "rename_givenB_arb",
+          "rename_givenB_bra",
+          "rename_givenA_apart",
+          "contains_rename_givenA",
+          "contains_rename_givenB",
+          "reach_iff_some_writing",
+          "result_iff_A",
+          "result_iff_B",
+          "fewest_changes_every_writing_A",
+          "fewest_changes_every_writing_B",
+          "raise_at",
+          "twoA_M",
+          "twoB_M",
+          "twoA_T0",
+          "twoA_T1",
+          "twoA_arb",
+          "twoA_arb_pin",
+          "twoA_bra",
+          "twoB_arb",
+          "twoB_bra",
+          "raise_arb",
+          "raise_bra",
+          "step_arb",
+          "step_bra",
+          "reach_twoA",
+          "twoA_inj",
+          "twoA_twoTerm",
+          "chain_succ_split",
+          "twoTerm_prev",
+          "reach_twoTerm_classify",
+          "two_term_round_A",
+          "count_length",
+          "nodup_singleton",
+          "nodup_map_cons",
+          "nodup_append_of",
+          "ends_differ",
+          "enum_nodup",
+          "pascal_base",
+          "enum_length",
+          "enum_spec",
+          "enum_complete",
+          "apply_move_arb",
+          "apply_move_bra",
+          "apply_twoA",
+          "move_read",
+          "trace_len",
+          "trace_head_rest",
+          "trace_inj",
+          "reach_word_from",
+          "word_count_pascal",
+          "binomAcc_succ",
+          "pascal_gt",
+          "binomAcc_rec",
+          "row_double",
+          "sumPascal_pow",
+          "round_sequence_total",
+          "sumSucc_double",
+          "pin_results_100",
+          "sumPow_closed",
+          "pin_sequences_100",
+          "addBra_M",
+          "lowerBra_M",
+          "addBra_lower",
+          "lower_addBra",
+          "addBra_inj",
+          "addBra_twoA",
+          "lower_twoB",
+          "addBra_anchor",
+          "twoB_inj",
+          "addBra_comm_raise",
+          "addBra_comm_addTerm",
+          "step_addBra",
+          "reach_addBra",
+          "anchorB_bra",
+          "anchorB_T0",
+          "anchorB_T1",
+          "step_lower",
+          "reach_lowerBra",
+          "lower_twoTerm",
+          "addBra_twoTerm",
+          "twoB_twoTerm",
+          "two_term_round_B",
+          "bra_once_bijection",
+          "no_loop_step",
+          "loop_obstructed",
+          "bra_zero_outside",
+          "half_split",
+          "two_div_le",
+          "noBra_ge",
+          "swapped_pair",
+          "noBraCanon_spec",
+          "noBra_unique",
+          "noBra_index",
+          "noBra_from_canon",
+          "no_bra_count",
+          "free_no_bra_orbit",
+          "braCanon_le",
+          "braCanon_pair",
+          "bra_unique",
+          "bra_index",
+          "free_bra_orbit"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g10/tests/h3_seed_third_fourth.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md",
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md"
+        ],
+        "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+      }
+    },
+    {
+      "id": "DER-9354",
+      "code": "H3-SEED-TWENTYSECOND-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-second seed: merge, undo, record, and the seventh read-back",
+      "statement": "Task: a state whose plain part is not a seventh state, and a partner pair that leaves the plain part. Comparison class: atom lists on which a partner pair cancels, including the spread of width c before one identification, and states whose atoms lie strictly below n. Cost measure: phi = n + plain length. On that class, a missing seventh read-back costs at least 2. The grid-sum identity is not this gap. Lean module WitnessedDifference.H3SeedTwentysecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentysecond seed (DER-9323; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedTwentysecond.lean",
+        "lean_module": "WitnessedDifference.H3SeedTwentysecond",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json",
+        "lean_theorems": [
+          "glue_zero",
+          "glue_one",
+          "merge_loses",
+          "two_additions_return_iff",
+          "identify_takes",
+          "plain_loops_one",
+          "carried_additions_merge",
+          "s_of_none",
+          "length_ge_one",
+          "readBack_none_phi",
+          "ofR_same_iff"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g10/tests/h3_seed_twentysecond.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md"
+        ],
+        "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+      }
+    },
+    {
+      "id": "DER-9355",
+      "code": "H3-SEED-TWENTYTHIRD-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Twenty-third seed: ordered-window cost and the map-back readings",
+      "statement": "Task: compare the ordered-window shift sum on the forward triangle with the cycle holonomy, and record the map-back costs of the two-term images. Comparison class: the triangle claims (1, -1, 0), the images arb-twice, bra, raised, and once, and the gauge g(0) = 0, g(1) = 1 on the raised pair. Cost measure: n + the least ordered shift sum. Equality with Phi_1 is not stated. Lean module WitnessedDifference.H3SeedTwentythird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentythird seed (DER-9324; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedTwentythird.lean",
+        "lean_module": "WitnessedDifference.H3SeedTwentythird",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json",
+        "lean_theorems": [
+          "phi1Ordered_eq_shiftSum",
+          "shiftSum_three_ge_residual",
+          "cost_eq_n_plus_ordered_phi1",
+          "ordered_phi1_ne_cycle_phi1",
+          "raised_gauge",
+          "ReadBack3.functional",
+          "ReadBack3.congr",
+          "readBack3_raisedPair",
+          "readBack3_none",
+          "readBack3_arb",
+          "readBack3_some_of_cost_le_three",
+          "cost3_arbTwice",
+          "seventh_pair_apart",
+          "seventh_pair_merge",
+          "twentysecond_pair_apart",
+          "ninth_pair_apart",
+          "first_pair_states",
+          "first_pair_apart",
+          "first_pair_merge",
+          "carried_additions_merge3",
+          "ofR_same_iff",
+          "ofR_sameW_iff"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md"
+        ],
+        "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+      }
+    },
+    {
+      "id": "DER-9356",
+      "code": "H3-SEED-FIFTH-MODULE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Fifth seed: the cost returns on the path that clears arb",
+      "statement": "isStep5 and cost5 are the fifth rules already fixed in H3SeedSixth: no added loop, and no identification of a related pair. Destroyed givens are 2 once the names are one term (m0 = 1 at the beginning without bra). Lean module WitnessedDifference.H3SeedFifth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifth seed (DER-9307; row partial). It does not change any seed row.",
+      "research_map_refs": [
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedFifth.lean",
+        "lean_module": "WitnessedDifference.H3SeedFifth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json",
+        "lean_theorems": [
+          "Reach5.zero_eq",
+          "remove_arb",
+          "perform_remove",
+          "identify_bare",
+          "perform_identify",
+          "reach_cleared",
+          "identify_given_blocked",
+          "not_in_one",
+          "cleared_minimum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md"
+        ]
+      }
+    },
+    {
       "id": "OWE-5000",
       "code": "H3-BASE-OPEN-REMAINDER",
       "bucket": "OWED",
@@ -148856,6 +150548,456 @@
       "to": "OWE-5016",
       "kind": "motivates_bridge",
       "note": "The finite check DER-9301 leaves the open remainder OWE-5016."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9327",
+      "kind": "requires_admission",
+      "note": "Node DER-9327 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9327",
+      "to": "OWE-5000",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountBase bears on the base seed; its open remainder stays OWE-5000."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9328",
+      "kind": "requires_admission",
+      "note": "Node DER-9328 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9328",
+      "to": "OWE-5015",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountEighteenth bears on the eighteenth seed; its open remainder stays OWE-5015."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9329",
+      "kind": "requires_admission",
+      "note": "Node DER-9329 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9329",
+      "to": "OWE-5010",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountEleventh bears on the eleventh seed; its open remainder stays OWE-5010."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9330",
+      "kind": "requires_admission",
+      "note": "Node DER-9330 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9330",
+      "to": "OWE-5014",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountFifteenth bears on the fifteenth seed; its open remainder stays OWE-5014."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9331",
+      "kind": "requires_admission",
+      "note": "Node DER-9331 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9331",
+      "to": "OWE-5013",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountFourteenth bears on the fourteenth seed; its open remainder stays OWE-5013."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9332",
+      "kind": "requires_admission",
+      "note": "Node DER-9332 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9332",
+      "to": "OWE-5003",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountFourth bears on the fourth seed; its open remainder stays OWE-5003."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9333",
+      "kind": "requires_admission",
+      "note": "Node DER-9333 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9333",
+      "to": "OWE-5016",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountNineteenth bears on the nineteenth seed; its open remainder stays OWE-5016."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9334",
+      "kind": "requires_admission",
+      "note": "Node DER-9334 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9334",
+      "to": "OWE-5008",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountNinth bears on the ninth seed; its open remainder stays OWE-5008."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9335",
+      "kind": "requires_admission",
+      "note": "Node DER-9335 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9335",
+      "to": "OWE-5001",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountSecond bears on the second seed; its open remainder stays OWE-5001."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9336",
+      "kind": "requires_admission",
+      "note": "Node DER-9336 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9336",
+      "to": "OWE-5006",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountSeventh bears on the seventh seed; its open remainder stays OWE-5006."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9337",
+      "kind": "requires_admission",
+      "note": "Node DER-9337 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9338",
+      "kind": "requires_admission",
+      "note": "Node DER-9338 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9338",
+      "to": "OWE-5002",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountThird bears on the third seed; its open remainder stays OWE-5002."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9339",
+      "kind": "requires_admission",
+      "note": "Node DER-9339 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9339",
+      "to": "OWE-5012",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountThirteenth bears on the thirteenth seed; its open remainder stays OWE-5012."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9340",
+      "kind": "requires_admission",
+      "note": "Node DER-9340 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9340",
+      "to": "OWE-5011",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountTwelfth bears on the twelfth seed; its open remainder stays OWE-5011."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9341",
+      "kind": "requires_admission",
+      "note": "Node DER-9341 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9341",
+      "to": "OWE-5017",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountTwentieth bears on the twentieth seed; its open remainder stays OWE-5017."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9342",
+      "kind": "requires_admission",
+      "note": "Node DER-9342 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9342",
+      "to": "OWE-5022",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountTwentyfifth bears on the twentyfifth seed; its open remainder stays OWE-5022."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9343",
+      "kind": "requires_admission",
+      "note": "Node DER-9343 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9343",
+      "to": "OWE-5018",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountTwentyfirst bears on the twentyfirst seed; its open remainder stays OWE-5018."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9344",
+      "kind": "requires_admission",
+      "note": "Node DER-9344 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9344",
+      "to": "OWE-5021",
+      "kind": "motivates_bridge",
+      "note": "The module H3AccountTwentyfourth bears on the twentyfourth seed; its open remainder stays OWE-5021."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9345",
+      "kind": "requires_admission",
+      "note": "Node DER-9345 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-149",
+      "to": "DER-9345",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedBaseSecond imports WitnessedDifference.AdditiveReachContainment."
+    },
+    {
+      "from": "DER-87",
+      "to": "DER-9345",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedBaseSecond imports WitnessedDifference.IdentificationObstruction."
+    },
+    {
+      "from": "DER-165",
+      "to": "DER-9345",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedBaseSecond imports WitnessedDifference.ObstructionReadings."
+    },
+    {
+      "from": "DER-9345",
+      "to": "OWE-5000",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedBaseSecond bears on the base seed; its open remainder stays OWE-5000."
+    },
+    {
+      "from": "DER-9345",
+      "to": "OWE-5001",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedBaseSecond bears on the second seed; its open remainder stays OWE-5001."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9346",
+      "kind": "requires_admission",
+      "note": "Node DER-9346 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-172",
+      "to": "DER-9346",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedNinthTenth imports WitnessedDifference.IdentificationUndo."
+    },
+    {
+      "from": "DER-9346",
+      "to": "OWE-5008",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedNinthTenth bears on the ninth seed; its open remainder stays OWE-5008."
+    },
+    {
+      "from": "DER-9346",
+      "to": "OWE-5009",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedNinthTenth bears on the tenth seed; its open remainder stays OWE-5009."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9347",
+      "kind": "requires_admission",
+      "note": "Node DER-9347 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-503",
+      "to": "DER-9347",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedSeventeenFamily imports WitnessedDifference.Owe41Counterexample."
+    },
+    {
+      "from": "DER-9347",
+      "to": "OWE-5015",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSeventeenFamily bears on the eighteenth seed; its open remainder stays OWE-5015."
+    },
+    {
+      "from": "DER-9347",
+      "to": "OWE-5016",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSeventeenFamily bears on the nineteenth seed; its open remainder stays OWE-5016."
+    },
+    {
+      "from": "DER-9347",
+      "to": "OWE-5017",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSeventeenFamily bears on the twentieth seed; its open remainder stays OWE-5017."
+    },
+    {
+      "from": "DER-9347",
+      "to": "OWE-5018",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSeventeenFamily bears on the twentyfirst seed; its open remainder stays OWE-5018."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9348",
+      "kind": "requires_admission",
+      "note": "Node DER-9348 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-503",
+      "to": "DER-9348",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedSeventeenth imports WitnessedDifference.Owe41Counterexample."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9349",
+      "kind": "requires_admission",
+      "note": "Node DER-9349 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9349",
+      "to": "OWE-5006",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSeventhEighth bears on the seventh seed; its open remainder stays OWE-5006."
+    },
+    {
+      "from": "DER-9349",
+      "to": "OWE-5007",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSeventhEighth bears on the eighth seed; its open remainder stays OWE-5007."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9350",
+      "kind": "requires_admission",
+      "note": "Node DER-9350 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-144",
+      "to": "DER-9350",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedSixteenth imports WitnessedDifference.FeedbackRecordCost."
+    },
+    {
+      "from": "DER-145",
+      "to": "DER-9350",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedSixteenth imports WitnessedDifference.FeedbackRecordReach."
+    },
+    {
+      "from": "TFQ-0629",
+      "to": "DER-9350",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedSixteenth imports WitnessedDifference.AdmissionCount."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9351",
+      "kind": "requires_admission",
+      "note": "Node DER-9351 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9351",
+      "to": "OWE-5005",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedSixth bears on the sixth seed; its open remainder stays OWE-5005."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9352",
+      "kind": "requires_admission",
+      "note": "Node DER-9352 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9352",
+      "to": "OWE-5009",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedTenth bears on the tenth seed; its open remainder stays OWE-5009."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9353",
+      "kind": "requires_admission",
+      "note": "Node DER-9353 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-149",
+      "to": "DER-9353",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedThirdFourth imports WitnessedDifference.AdditiveReachContainment."
+    },
+    {
+      "from": "DER-9353",
+      "to": "OWE-5002",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedThirdFourth bears on the third seed; its open remainder stays OWE-5002."
+    },
+    {
+      "from": "DER-9353",
+      "to": "OWE-5003",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedThirdFourth bears on the fourth seed; its open remainder stays OWE-5003."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9354",
+      "kind": "requires_admission",
+      "note": "Node DER-9354 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9354",
+      "to": "OWE-5019",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedTwentysecond bears on the twentysecond seed; its open remainder stays OWE-5019."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9355",
+      "kind": "requires_admission",
+      "note": "Node DER-9355 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9355",
+      "to": "OWE-5020",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedTwentythird bears on the twentythird seed; its open remainder stays OWE-5020."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9356",
+      "kind": "requires_admission",
+      "note": "Node DER-9356 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9351",
+      "to": "DER-9356",
+      "kind": "derives",
+      "note": "WitnessedDifference.H3SeedFifth imports WitnessedDifference.H3SeedSixth."
+    },
+    {
+      "from": "DER-9356",
+      "to": "OWE-5004",
+      "kind": "motivates_bridge",
+      "note": "The module H3SeedFifth bears on the fifth seed; its open remainder stays OWE-5004."
     }
   ],
   "admissions_catalog": {
@@ -148957,11 +151099,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 566,
+      "count": 623,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2484,
+      "count": 2507,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -148970,9 +151112,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 566 derived results (checked by 11443 constructive Lean 4.33.0 theorems across 438 modules with 100% theorem coverage and Rust check programs), 2484 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2471 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3060-node derivation DAG is explicitly typed as DERIVED (566), OWED (2484), or IMAGINED (10), all 11443 theorems across 438 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 623 derived results (checked by 12588 constructive Lean 4.33.0 theorems across 495 modules with 100% theorem coverage and Rust check programs), 2507 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2494 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3140-node derivation DAG is explicitly typed as DERIVED (623), OWED (2507), or IMAGINED (10), all 12588 theorems across 495 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

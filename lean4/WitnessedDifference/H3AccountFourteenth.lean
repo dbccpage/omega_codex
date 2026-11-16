@@ -12,7 +12,7 @@ Cost measure: the number of changes.
 The addition-tagged one-term state is reached in 1 change, and its size is 1.
 The removal-tagged one-term state is reached in 3, and every such sequence has length at least 3.
 The two tags are different results. The removal cost is not the size.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false

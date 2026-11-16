@@ -38639,6 +38639,306 @@ On the twenty-fifth pin carrier, a rename sends one table entry to the renamed e
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md) · [Lean](../lean4/WitnessedDifference/H3DischargeTwentyfifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_discharge_twentyfifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs)
 
+<a id="der-9327"></a>
+
+## DER-9327 · Base seed: two answers at cost zero, and one loop at cost one
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: separate the two given anchors from each other and from a single loop. Comparison class: the three orbits givenA, givenB, and looped on one term. Cost measure: explored rounds. The two anchors cost 0 and are not one orbit. The loop costs 1, equal to its round count. The full orbit census of the pin is not this three-orbit table. Lean module WitnessedDifference.H3AccountBase at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountBase.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_base.json)
+
+<a id="der-9328"></a>
+
+## DER-9328 · Eighteenth seed: a different writing is a different result
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: separate the written forms of what is given, and separate the next-index letter from an unbounded supply of letters. Comparison class: written states with the same two terms, and injections of those two name-places into Nat. Cost measure: distinctness of writings. The three written states below are three results. The exploration's new letter is the next index. For every bound N there is an injection whose second letter lies past N, so the letter-supply reading is not that exploration. The order-free census of 137 and 69 writings is not this theorem. Lean module WitnessedDifference.H3AccountEighteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eighteenth seed (DER-9319; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountEighteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eighteenth.json)
+
+<a id="der-9329"></a>
+
+## DER-9329 · Eleventh seed: a writing can collide on one relation only
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: decide whether one writing of two terms determines each relation. Comparison class: writings of the two terms, against identification, which drops a term. Cost measure: the labeled size, which is the underlying size. The writing is not an extra assertion. A writing that sends both terms to one image collides on r when 0 r 1 is asserted and determines s when s asserts nothing. Lean module WitnessedDifference.H3AccountEleventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the eleventh seed (DER-9313; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountEleventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_eleventh.json)
+
+<a id="der-9330"></a>
+
+## DER-9330 · Fifteenth seed: reaching leaves the result unadmitted
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Cost measure: the number of those acts. Recording admission is not one of them. Admission is one field of the result, so it does not name r or s. Lean module WitnessedDifference.H3AccountFifteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifteenth seed (DER-9317; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountFifteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fifteenth.json)
+
+<a id="der-9331"></a>
+
+## DER-9331 · Fourteenth seed: a removal leftover is not the size
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: reach the one-term state whose leftover records the removal of the loop (0, 0). Comparison class: fourteenth tagged changes on a term count and a loop count. Adding a term or a loop tags the result as an addition. Removing a loop tags the removal. Cost measure: the number of changes. The addition-tagged one-term state is reached in 1 change, and its size is 1. The removal-tagged one-term state is reached in 3, and every such sequence has length at least 3. The two tags are different results. The removal cost is not the size. Lean module WitnessedDifference.H3AccountFourteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourteenth seed (DER-9316; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountFourteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourteenth.json)
+
+<a id="der-9332"></a>
+
+## DER-9332 · Fourth seed: two-term closed form and the bra-once image
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: count the ordered two-term writings of round r, and the free writings after bra-once. Comparison class: indices i <= r, sent to (1 + i, r - i), and their canonical unordered pairs. Cost measure: the number of writings. Ordered count is r + 1. The two free counts sum to r + 2. Bra-once pairs both sit at least at 1. The sum of ordered counts through round 100 is 5151. Lean module WitnessedDifference.H3AccountFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fourth seed (DER-9306; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_fourth.json)
+
+<a id="der-9333"></a>
+
+## DER-9333 · Nineteenth seed: one chosen assertion does not erase a term
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: reach a one-term state from a state of at least two terms. Comparison class: add a term, add an assertion, remove an assertion, and rewrite one chosen assertion. None of them lowers the number of terms. Cost measure: the number of changes. No length attains the one-term state. On three terms and the assertion 0 r 2, writing 1 for 0 in that pair yields 1 r 2 and still three terms. Lean module WitnessedDifference.H3AccountNineteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the nineteenth seed (DER-9320; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountNineteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_nineteenth.json)
+
+<a id="der-9334"></a>
+
+## DER-9334 · Ninth seed: two-term counts past the shipped total bound
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: evaluate the two-term closed form at totals 7 and 8, past that bound. Comparison class: two-term orbits of total t, with the swap-fixed term present. Cost measure: (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. At total 8 the fixed term changes the count: 3217 without it, 3235 with it. Lean module WitnessedDifference.H3AccountNinth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountNinth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_ninth.json)
+
+<a id="der-9335"></a>
+
+## DER-9335 · Second seed: one rename moves the arb edge, and the second rename returns it
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: the converse direction on a single directed edge. One swap does not fix the edge. The same swap, applied again, returns it. Comparison class: the names 0 and 1, and the arb edge (0, 1). Cost measure: the number of renames. One rename is not a return. Two renames are. The bound-3 pair search is not this one-edge converse. Lean module WitnessedDifference.H3AccountSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the second seed (DER-9304; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_second.json)
+
+<a id="der-9336"></a>
+
+## DER-9336 · Seventh seed: fewest changes from nothing is the size
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: reach a counted state of n terms and m assertions from the empty state. Comparison class: the four seventh changes (add a term, add an assertion, remove an assertion, identify two terms). Cost measure: the number of changes. On a state that is empty or already has a term, the minimum is n + m. This carrier is the seventh. It does not call the ninth's part_fewest_changes. Lean module WitnessedDifference.H3AccountSeventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountSeventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_seventh.json)
+
+<a id="der-9337"></a>
+
+## DER-9337 · Sixteenth seed: the totals map on the one-term fragment
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: send a one-term record to its r count, s count, and recorded pairs, and show that identification keeps those three and loses one term. Comparison class: the four one-term states whose potential is at most 2. Cost measure: recorded pairs, and the one term identification drops. This fragment has 4 results and 4 * 4 = 16 pairs. The search of 27889 pairs stays the Rust census carrying_census. Lean module WitnessedDifference.H3AccountSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_sixteenth.json)
+
+<a id="der-9338"></a>
+
+## DER-9338 · Third seed: up to the writing
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: a later writing reaches an earlier one only when the earlier marks sit inside it. Comparison class: lists of marks. A step appends on the left. Cost measure: the number of appended marks. One appended mark has length one more than the writing. Lean module WitnessedDifference.H3AccountThird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountThird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_third.json)
+
+<a id="der-9339"></a>
+
+## DER-9339 · Thirteenth seed: under C-C2 the result is the coarser writing
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: tell 0 r 1 from 0 s 1 after forgetting which relation was written. Comparison class: finer two-relation writings of the same pairs, quotiented by the sum of multiplicities. Cost measure: term count plus the coarser multiplicity. That cost agrees on the two writings. The two finer results differ, their coarser writings agree, and a collision on one pair does not force a collision on another pair. Lean module WitnessedDifference.H3AccountThirteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the thirteenth seed (DER-9315; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountThirteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_thirteenth.json)
+
+<a id="der-9340"></a>
+
+## DER-9340 · Twelfth seed: under C-M2 a record is part of the result
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: return from a recorded one-term result to the same terms with an empty record. Comparison class: the four twelfth changes. Identification sets the record; the other three keep it. Cost measure: the number of changes. No length attains the return. The record is not an assertion, so the counted size stays the number of terms. The r record and the s record may differ. Lean module WitnessedDifference.H3AccountTwelfth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twelfth seed (DER-9314; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwelfth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twelfth.json)
+
+<a id="der-9341"></a>
+
+## DER-9341 · Twentieth seed: additions and the round diverge
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: compare the number of terms and assertions added, against the number of changes, for the state reached by deleting arb and for the one-term state reached after that. Comparison class: removal of (0, 1) and then identification of the two terms, starting from arb. Cost measure: the round, which counts changes. addedCount is a different measure. Deleting arb takes 1 change and adds -1. The one-term state takes 2 changes and adds -2. Fewer additions, and more changes. The order-invariance census is not this theorem. Lean module WitnessedDifference.H3AccountTwentieth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentieth seed (DER-9321; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentieth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentieth.json)
+
+<a id="der-9342"></a>
+
+## DER-9342 · Twenty-fifth seed: the deciding around-sums number C(n - 1, 2)
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: decide whether an antisymmetric excess on n terms is an exact gradient, using around-sums of triples that contain the basepoint 0. Comparison class: triples (0, a, b) with 0 < a < b < n, one for each pair among the other n - 1 terms. Cost measure: the number of those triples. It equals C(n - 1, 2). A gradient has every around-sum equal to zero. The spike on the edge (a, b) has around-sum 1 on (0, a, b) and 0 on every other basepoint triple, so deleting that triple leaves the spike looking like a gradient. The full family is the least deciding set of this shape: its cost is the binomial count. Lean module WitnessedDifference.H3AccountTwentyfifth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfifth seed (DER-9326; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentyfifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfifth.json)
+
+<a id="der-9343"></a>
+
+## DER-9343 · Twenty-first seed: an obstructed identification is refused
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: perform the identification of a with b in what is given (arb). Comparison class: addition of a term, removal of arb, and identification, the last only when the result is legal. Cost measure: the number of performed changes. The identification is not performed, so it has no cost. Adding a term and removing arb are performed, so refusal does not stop the other changes. The refusing closure against the base exploration is not this theorem. Lean module WitnessedDifference.H3AccountTwentyfirst at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfirst seed (DER-9322; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentyfirst.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfirst.json)
+
+<a id="der-9344"></a>
+
+## DER-9344 · Twenty-fourth seed: reading C-I3, blind records, and the two-term series
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: keep a bystander under identification, clear a filled merge, and show two states can share a record while their excess differs. The two-term series is the L1 recurrence, not the reading-note list. Comparison class: three terms with a bystander at 2, and two-term norms through 5. Cost measure: whether identification still sees a filled mark, and the orbit count (ways(4, t) + ways(2, t / 2) when t is even) / 2. Lean module WitnessedDifference.H3AccountTwentyfourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentyfourth seed (DER-9325; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3AccountTwentyfourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_account_twentyfourth.json)
+
+<a id="der-9345"></a>
+
+## DER-9345 · Base and second seeds: census, cost, answers, carrying maps
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Live modules cited and not edited: IdentificationObstruction (DER-87), ObstructionReadings, AdditiveReachContainment, CarryingMapObstruction (DER-147). Each theorem carries one layer in its docstring. A lower bound states its task, comparison class, and cost measure in the comment immediately above the theorem. The orbit census, the explored-round cost check, the answer totals, and the bound-3 pair search are performed witnessing in code/rust/checks/checks_g10/src/h3_close_base_second.rs, called from code/rust/checks/checks_g10/tests/h3_seed_base_second.rs. Lean module WitnessedDifference.H3SeedBaseSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial), the second seed (DER-9304; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedBaseSecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_base_second.json)
+
+<a id="der-9346"></a>
+
+## DER-9346 · Ninth and tenth seeds: orbit counts past the census bound, and tagged cost C-L2
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Ninth task: count two-relation renaming orbits at every total, including 7 and 8, with no n <= 3, total <= 6, or r <= 8 cap. Ninth comparison class: lex-least representatives of eight multiplicities under the swap of the two terms, and one-term states, which have a trivial renaming group. Ninth cost measure: this count is not a minimum. It is (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. Integer division is not linear: (C(15, 7) + C(7, 3)) / 2 = 3235 and C(15, 7) / 2 = 3217. The count at total 7 is 1716 and at total 8 is 3235. The twenty-fourth L1 4-tuple reversal is a different count (18 at total 2); this count at total 2 is 20. Tenth task: reach the one-term state tagged clearable from empty tagged nothing-left. Tenth comparison class: sequences of PairExcessCost.Step whose outgoing tag is Leftover.holds of that step (reading C-L2). The incoming tag is not an input. Lean module WitnessedDifference.H3SeedNinthTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial), the tenth seed (DER-9312; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedNinthTenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_ninth_tenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs)
+
+<a id="der-9347"></a>
+
+## DER-9347 · Seventeenth through twenty-first: refutation, letter supply, named round, listing, refusal
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Omega carrier: WitnessedDifference.ObstructionReadings (DER-95) and WitnessedDifference.Owe41Counterexample (DER-503). Lists, not the pin's index mask. Reach17 is the base exploration on this carrier. Each public theorem carries one layer, named in its docstring. Lean module WitnessedDifference.H3SeedSeventeenFamily at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full), the eighteenth seed (DER-9319; row full), the nineteenth seed (DER-9320; row full), the twentieth seed (DER-9321; row full), the twentyfirst seed (DER-9322; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSeventeenFamily.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeen_family.json)
+
+<a id="der-9348"></a>
+
+## DER-9348 · Seventeenth seed: OWE-41 as worded stays refuted
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Task: for every loop-free well-formed target g with g.a = 0 and g.b in {0, 1}, reach g from givenA in n changes with n + 3 = costA g. Comparison class: those targets, under Reach17. Cost measure: the number of changes n. The claimed equality fails at clearedRev: costA is 4, so the only candidate length is 1, and no such run exists (owe41_counterexample). Layer: structural obstruction. Lean module WitnessedDifference.H3SeedSeventeenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventeenth seed (DER-503; row full). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSeventeenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventeenth.json)
+
+<a id="der-9349"></a>
+
+## DER-9349 · Seventh and eighth seeds, on counted carriers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Seventh sources: lean4/Seventh/State.lean, lean4/Seventh/Step.lean, lean4/Seventh/Cost.lean, lean4/Seventh/Reach.lean, lean4/Seventh/Compare.lean, lean4/Seventh/Rename.lean. Eighth sources: lean4/Eighth/State.lean, lean4/Eighth/Step.lean, lean4/Eighth/Cost.lean, lean4/Eighth/Reach.lean, lean4/Eighth/Compare.lean, lean4/Eighth/Rename.lean. The eighth cost, which reads the name bit and the r-atom counts, is not this seventh. Seventh task: reach n terms and m assertions from the empty state. Seventh comparison class: add a term, add an assertion, remove an assertion, identify two terms. Seventh cost measure: the number of changes. On an empty state, or a state that already has a term, the minimum is n + m. Eighth task: factor the named cost through the r-part, and block a zero name from reaching a positive name. Lean module WitnessedDifference.H3SeedSeventhEighth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial), the eighth seed (DER-9310; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSeventhEighth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_seventh_eighth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_seventh_eighth.rs)
+
+<a id="der-9350"></a>
+
+## DER-9350 · Sixteenth seed: aggregate totals of a feedback record, and a one-term carrying fragment
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Layer of every theorem in this file: operational specification. None is a formal distinction, a structural obstruction, or a performed witnessing. The performed check of the full carrying-criterion search is the Rust census carrying_census, not a theorem here. OWE-26, as worded, is sufficiency of the carrying criterion for every well-formed FeedbackRecordCost.RSt pair. The agreement on the one-term fragment is not that statement. The finite check carrying_census(3, 5, 2), with results 167 and ordered pairs 27889, is that bound's computed check, not the general statement. No theorem here says the general sufficiency holds. OWE-35, as worded, is a map from every leftover-record state to aggregate totals, compatible with every change step and with the potential. That wording is broader than a 4-state map. The four one-term states are only the carrying fragment. Lean module WitnessedDifference.H3SeedSixteenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixteenth seed (DER-9318; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSixteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixteenth.json)
+
+<a id="der-9351"></a>
+
+## DER-9351 · Sixth seed: nothing forbidden, loops allowed, fifth cost fails on a merged loop
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+Terms are written 0 ... n - 1. A new term is the next index. Identification is the ordered map of the pin (u < v, the survivor written u). An assertion list records multiplicity by repetition; cost reads the length and the counts, not the list order. Rewriting-sameness is not quotiented here. Each derived claim carries one layer, named in its docstring. The count and length equations are calculation steps. Lean module WitnessedDifference.H3SeedSixth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the sixth seed (DER-9308; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedSixth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_sixth.json)
+
+<a id="der-9352"></a>
+
+## DER-9352 · Tenth seed: reading C-L2 on the one-term state
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+The pin route to the clearable tag is add a term, add a second term, then identify the two empty terms. An addition leaves nothing. Identifying two terms with nothing asserted leaves clearable. The nothing-left tag and the clearable tag of the same one-term state are different results. The comparison class is these tagged changes on at most two terms and at most one cross assertion. The 2-term 4-round census (42 against 36) is not this theorem. Lean module WitnessedDifference.H3SeedTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the tenth seed (DER-9312; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedTenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_tenth.json)
+
+<a id="der-9353"></a>
+
+## DER-9353 · Third and fourth seeds: up to writing, and the two-term closed form
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Carrier: WitnessedDifference.AdditiveReachContainment (DER-149), imported and not edited. A writing is a Bij with a supplied inverse, in place of Equiv.Perm. Size counts below the bound N. Step commutation, the every-writing cost, and result_iff_A / result_iff_B ask Preserves N. reach_iff_some_writing quantifies over every Bij, as the pin's two-line argument does. Task: reach a legal well-formed state from a bound-preserving writing of givenA or givenB, and count two-term rounds, binomial words, the bra-once image, and the free unordered pairs of the two multiplicities. Comparison class: chains of Step N from rename pi givenA or rename pi givenB for Preserves N pi, and the counted states twoA / twoB of round r. Cost measure: the number of steps, the size difference n + 3 or n + 4, and the number of states, words, and unordered pairs. Lean module WitnessedDifference.H3SeedThirdFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial), the fourth seed (DER-9306; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedThirdFourth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_third_fourth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_third_fourth.rs)
+
+<a id="der-9354"></a>
+
+## DER-9354 · Twenty-second seed: merge, undo, record, and the seventh read-back
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Task: a state whose plain part is not a seventh state, and a partner pair that leaves the plain part. Comparison class: atom lists on which a partner pair cancels, including the spread of width c before one identification, and states whose atoms lie strictly below n. Cost measure: phi = n + plain length. On that class, a missing seventh read-back costs at least 2. The grid-sum identity is not this gap. Lean module WitnessedDifference.H3SeedTwentysecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentysecond seed (DER-9323; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedTwentysecond.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentysecond.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentysecond.rs)
+
+<a id="der-9355"></a>
+
+## DER-9355 · Twenty-third seed: ordered-window cost and the map-back readings
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+Task: compare the ordered-window shift sum on the forward triangle with the cycle holonomy, and record the map-back costs of the two-term images. Comparison class: the triangle claims (1, -1, 0), the images arb-twice, bra, raised, and once, and the gauge g(0) = 0, g(1) = 1 on the raised pair. Cost measure: n + the least ordered shift sum. Equality with Phi_1 is not stated. Lean module WitnessedDifference.H3SeedTwentythird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentythird seed (DER-9324; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedTwentythird.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentythird.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs)
+
+<a id="der-9356"></a>
+
+## DER-9356 · Fifth seed: the cost returns on the path that clears arb
+
+**DERIVED** · `LEAN4_VERIFIED` · Finite obstruction
+
+isStep5 and cost5 are the fifth rules already fixed in H3SeedSixth: no added loop, and no identification of a related pair. Destroyed givens are 2 once the names are one term (m0 = 1 at the beginning without bra). Lean module WitnessedDifference.H3SeedFifth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the fifth seed (DER-9307; row partial). It does not change any seed row.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/WitnessedDifference/H3SeedFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fifth.json)
+
 <a id="owe-5000"></a>
 
 ## OWE-5000 · Unrestated helpers of the base seed

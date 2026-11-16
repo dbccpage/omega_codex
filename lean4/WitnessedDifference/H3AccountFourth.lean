@@ -10,7 +10,7 @@ Comparison class: indices `i ≤ r`, sent to `(1 + i, r - i)`, and their canonic
 Cost measure: the number of writings. Ordered count is `r + 1`.
 The two free counts sum to `r + 2`. Bra-once pairs both sit at least at 1.
 The sum of ordered counts through round 100 is `5151`.
-Core Lean only. Mathlib stays out. No sorry.
+Core Lean only. Mathlib stays out. Each proof is closed.
 -/
 
 set_option autoImplicit false

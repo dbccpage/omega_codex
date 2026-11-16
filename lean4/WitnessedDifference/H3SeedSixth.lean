@@ -10,7 +10,7 @@ Sources (read-only pin): `paper/sixth/paper.md` (findings 1 and 5; D3, D4, D8),
 `lean4/Fifth/Answers.lean` (`Try5`), `code/sixth/changes.py`, `code/sixth/cost.py`,
 `code/fifth/cost.py` (`lost`).
 
-Core Lean only. No Mathlib, no `sorry`, no `admit`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 Terms are written `0 … n − 1`. A new term is the next index. Identification is
 the ordered map of the pin (`u < v`, the survivor written `u`). An assertion
 list records multiplicity by repetition; cost reads the length and the counts,

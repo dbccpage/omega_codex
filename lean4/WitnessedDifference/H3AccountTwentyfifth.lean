@@ -14,7 +14,7 @@ Cost measure: the number of those triples. It equals `C(n - 1, 2)`.
 A gradient has every around-sum equal to zero. The spike on the edge `(a, b)` has around-sum `1`
 on `(0, a, b)` and `0` on every other basepoint triple, so deleting that triple leaves the spike
 looking like a gradient. The full family is the least deciding set of this shape: its cost is the binomial count.
-Core Lean only. No Mathlib, no `sorry`, no declared axiom.
+Core Lean only. No Mathlib, no proof placeholder, no declared postulate.
 -/
 
 set_option autoImplicit false
