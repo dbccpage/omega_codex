@@ -44,6 +44,10 @@ In relativity, proper time is calculated along a worldline using a supplied spac
 
 This brief is the common problem statement for independently generated proposals. Model arguments are hypotheses until their proofs and computations are independently checked.
 
-## Debate receipt and current stopping point
+## Independent proposals and reciprocal critique
 
-GPT-6 Astra completed an independent proposal round: dynamical sufficiency of a report; an elliptic residual and harmonic reconstruction; cycle defects for phase potentials and parity contexts; and a conditional-product tree example as a negative control. Its complete [prompt](astra_proposals.prompt.md), [answer](astra_proposals.answer.md), and [response receipt](astra_proposals.json) are retained. These are unverified proposals, not new Atlas theorems. The Fable proposal and cross-examination rounds have not run. The pre-existing shared Anthropic campaign has spent $8.9524 of its $20 ceiling; its full-context, 128,000-output-token reservation for one Fable call is $13.12, exceeding the remaining $11.0476. No model was substituted, and no debate winner has been selected.
+Participant A, GPT-6 Astra at xhigh, proposed dynamical sufficiency of a report, an elliptic residual and harmonic reconstruction, cycle defects for phase potentials and parity contexts, and a conditional-product tree as a negative control. [Prompt](astra_proposals.prompt.md) · [Complete answer](astra_proposals.answer.md) · [API receipt](astra_proposals.json)
+
+At the user's direction, participant B used Codex GPT-6 Astra at max in place of Fable. It received the same prompt bytes in an independent context. It proposed dynamic sufficiency, cycle holonomy, a Laplacian reconstruction defect, and a negative control distinguishing signed reconstruction from positive feasibility. Some inline math delimiters in the sealed response render incorrectly. The answer is preserved byte for byte. [Prompt](debate-r1-b.prompt.md) · [Complete answer](debate-r1-b.answer.md) · [Codex run record](debate-r1-b.json)
+
+Both proposal sets are research arguments awaiting independent formal and executable checks. Reciprocal critique is underway. The first round yields no selected winner.
