@@ -2656,3 +2656,7 @@ The physics contract family does not pin an open obligation. Each of the twenty-
 ### Remaining contract families
 
 The remaining contract families record twenty-seven open obligations on the intake band [OWE-7300, OWE-7301, OWE-7302, OWE-7303, OWE-7304, OWE-7305, OWE-7306, OWE-7307, OWE-7308, OWE-7309, OWE-7310, OWE-7311, OWE-7312, OWE-7313, OWE-7314, OWE-7315, OWE-7316, OWE-7317, OWE-7318, OWE-7319, OWE-7320, OWE-7321, OWE-7322, OWE-7323, OWE-7324, OWE-7325, OWE-7326]. Rational-quotient files link to OWE-3540. Sign-switching files link to OWE-3541. This milestone leaves those two nodes as they stand. A contract with an empty proof_obligations list, and a contract whose yaml has no proof_obligations key, stays off the new id list. The AINF family token stays in the receipt path column. Each recorded obligation is a contract declaration and stays open. The cochain family contributes no obligation, and band B-GEO receives no assignment from this milestone. The reading note is [the remaining contract note](../dag/derivations/10_snf_retirement/m5_remaining_contracts.md).
+
+### Normal-form package tooling
+
+The package around the contract triples does not pin an open obligation that m1 through m5 left unrecorded. Ninety-six files are receipted as a schema, a diagram, a fixture, or an adapter. Python sources were not copied. The id block OWE-7600 through OWE-7649 stays empty. The reading note is [the package tooling note](../dag/derivations/10_snf_retirement/m6_package_tooling.md).
