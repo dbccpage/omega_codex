@@ -1,0 +1,4277 @@
+# Migration plan for cognitive_warfare
+
+This phase records the plan only. It adds no Lean module, no Rust check, and no DAG node.
+
+## Heads
+
+- Source repository: https://github.com/dbccpage/cognitive_warfare (read-only checkout `C:\Users\a343o\source\repos\cognitive_warfare`).
+- Source HEAD: `75e7487a7929ebeb6981f15624eef2b860ad0978` (2026-11-15 21:49:33 -0500). Subject: Record the observer-context editions and their checked replays. (#152).
+- Target worktree: `C:\Users\a343o\source\repos\omega_codex_cw_migration`, branch `cw-migration-into-omega`.
+- origin/main HEAD: `b5b912bc70c2239dc96226c8404f0730475d2ff4`. Subject: Register missed derivation claims, file receipts and the QM-020 completion (#256). This worktree HEAD matches origin/main.
+- Date read: 2026-11-16.
+- Inventory: `dag/derivations/cw_migration/inventory.jsonl` (3772 rows) and `dag/derivations/cw_migration/folders.txt`. The inventory commit column is per-file. Hashes rechecked against the source tree: 3772 files, 0 mismatches. Missing paths: 0.
+
+## Counts before
+
+Recomputed from `dag/derivation_dag.json` at origin/main, before any migration node:
+
+- Nodes: 3060 (DERIVED 566, OWED 2484, IMAGINED 10).
+- Edges: 6846, of which 3200 are `requires_admission`.
+- `claim_hygiene_scope` at this commit states 438 Lean modules and 11443 theorems. This phase did not re-sum theorem rows.
+- Inventory files: 3772. Carried: 40. Pending milestone files: 1663. Unmapped: 2069.
+- Allowed new ids, read and empty: DER-10500 through DER-10999, and OWE-8000 through OWE-8999. Smallest free ids are DER-10500 and OWE-8000. This phase allocates none. Each milestone says next free in range.
+
+## Rules for later milestones
+
+- Do not duplicate a carried node. Waves A through D and the accountability band B-GOV already hold the integrated claims. Link these anchors instead of copying them: DER-117 and TFQ-0626 (action sufficiency and the fibre criterion, band B-GOV), DER-349 and OWE-121 (accountability instances, band B-GOV), plus DER-152, DER-153, DER-154, DER-158, DER-159, DER-160, DER-164, DER-173, DER-200, DER-201, DER-209, DER-218, DER-219, and DER-51 where the carried table names them.
+- A statement that already has a node is not a new node. A Lean file, its Rust check, and its dag note share one id. Before allocating, read `dag/derivation_dag.json` and reuse that id. Otherwise take the smallest free id in the allowed range.
+- DERIVED only when a Lean theorem in that change proves the statement and the axioms are only propext and Quot.sound. No Classical.choice, no sorry, no new axiom, no Mathlib, and no core Rat lemma that pulls choice. Rewrite those proofs. A Rust check alone is not DERIVED. Prose is not a proof.
+- Social, political, fictional, or pedagogical claims that cannot be stated as finite mathematics stay OWED or IMAGINED, and the statement says why.
+- Register every new module in atlas prose, `atlas/atlas_claim_ledger.md`, `dag/derivation_dag.json` (node plus an anchor edge), a note under `dag/derivations/`, `lean_inventory`, a Lean receipt, `lakefile.toml`, and one Rust check under `code/rust`. Keep the node off `dag/codex_spine.json` unless a checker refuses the commit without it.
+- Do not copy Python into the target. Do not bump `lean-toolchain`. Do not edit review checkpoints, frozen archives, or existing SHA256SUMS.
+- Source Lean that still uses choice is evidence, not a port. `lean4/Finite.lean` is already carried by DER-117 and TFQ-0626 in choice-free form.
+
+## Already carried
+
+These inventory paths are not given a new node.
+
+| path | node |
+|---|---|
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py | DER-152 |
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_review_regressions.py | DER-159, DER-218 |
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean | DER-160, DER-153 |
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean | DER-154 |
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/rsi_review/ReviewCountermodels.lean | DER-154 |
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean | DER-154 |
+| atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean | DER-154 |
+| atlas/archive/001_contextual_prediction_and_self_certification/code/finite_limits.py | DER-219 |
+| atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_finite_limits.py | DER-219 |
+| atlas/archive/001_contextual_prediction_and_self_certification/lean4/ContextualDuality.lean | DER-201 |
+| atlas/archive/001_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean | DER-219, DER-153 |
+| atlas/archive/001_contextual_prediction_and_self_certification/lean4/MindContracts.lean | DER-153 |
+| atlas/archive/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean | DER-152 |
+| atlas/archive/001_contextual_prediction_and_self_certification/lean4/RationalCertificates.lean | DER-201 |
+| atlas/archive/002_institutions_that_can_know/code/institutional_reasoning.py | DER-209 |
+| atlas/archive/002_institutions_that_can_know/code/tests/test_institutional_reasoning.py | DER-209 |
+| atlas/archive/002_institutions_that_can_know/institutions_that_can_know_monograph.md | DER-209 |
+| atlas/archive/002_institutions_that_can_know/lean4/Core.lean | DER-209 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/bell_certificates.py | DER-200 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_bell_certificates.py | DER-200 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Averaging.lean | DER-200 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedComparison.lean | DER-201 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean | DER-200 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean | DER-164 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean | DER-201 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean | DER-200 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveComparison.lean | DER-201 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveData.lean | DER-201 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean | DER-153 |
+| atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SparseCertificates.lean | DER-201 |
+| atlas/archive/007_mathematics_without_a_human_container/lean/ObserverBridge.lean | DER-158 |
+| code/rust/src/whole_fiber.rs | DER-153 |
+| code/rust/tests/whole_fiber.rs | DER-153 |
+| dag/derivations/anomalon_pedagogy/aps/check_examples.py | DER-51, DER-173 |
+| dag/derivations/anomalon_pedagogy/aps/qm/supplement.md | DER-173 |
+| dag/derivations/integer_fiber_minimax/README.md | DER-153 |
+| dag/derivations/whole_fiber_acceptance/README.md | DER-153 |
+| documentation/programme/claims.md | DER-117, TFQ-0626 |
+| documentation/programme/research_core.md | DER-117, TFQ-0626 |
+| lean4/Finite.lean | DER-117, TFQ-0626 |
+
+`documentation/programme/research_core.md` and `claims.md` are carried for the fibre and action-sufficiency theorems (DER-117, TFQ-0626). Arithmetic anecdotes in those files are not given a second node.
+
+## Unmapped
+
+2069 files are not milestones. Each reason is repeated on the source receipt.
+
+### axiom policy already fixed: only propext and Quot.sound (1)
+
+- dag/derivations/lean_axiom_policy.json
+
+### campaign and operator prose; not a finite theorem (21)
+
+- documentation/campaigns/01_context_fork_and_epistemic_campaigns.md
+- documentation/campaigns/02_metabolic_starvation_and_code_campaigns.md
+- documentation/campaigns/03_institutional_memory_and_canon_campaigns.md
+- documentation/campaigns/04_pedagogical_and_micro_attention_campaigns.md
+- documentation/campaigns/campaign_gap_matrix.md
+- documentation/campaigns/campaigns_catalog.json
+- documentation/campaigns/README.md
+- documentation/codex_domains/01_presentations_and_disagreement_without_persons.md
+- documentation/codex_domains/02_higher_order_manipulation_calculus.md
+- documentation/codex_domains/03_starvation_drives_and_sf86_seams.md
+- documentation/codex_domains/04_flow_and_coupled_execution.md
+- documentation/codex_domains/05_addiction_and_proxy_capture_loops.md
+- documentation/codex_domains/06_religion_ritual_and_lineage_memory.md
+- documentation/codex_domains/07_pedagogy_micro_attention_and_voluntary_influence.md
+- documentation/codex_domains/08_embodied_code_and_council_governance_mirrors.md
+- documentation/codex_domains/09_knowers_residuals_and_pre_person_qualia.md
+- documentation/codex_domains/README.md
+- documentation/manipulation_taxonomy/basis_27_domains_crosswalk.md
+- documentation/manipulation_taxonomy/operator_calculus_3_levels.md
+- documentation/manipulation_taxonomy/README.md
+- documentation/manipulation_taxonomy/taxonomy_registry.json
+
+### deposit metadata; not a theorem (4)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/zenodo_metadata.json
+- atlas/archive/001_contextual_prediction_and_self_certification/zenodo_metadata.json
+- atlas/archive/002_institutions_that_can_know/zenodo_metadata.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/zenodo_metadata.json
+
+### essay or index prose; not a finite theorem (11)
+
+- documentation/cognitive_exploitation.md
+- documentation/cognitive_obstruction_modeling.md
+- documentation/cognitive_warfare_baseline.json
+- documentation/cognitive_warfare_defense_registry.json
+- documentation/cognitive_warfare_research_guide.md
+- documentation/cognitive_warfare.md
+- documentation/councils_fibration_projection.md
+- documentation/difference_and_experience_manifesto.md
+- documentation/literature_review_4e_manipulation_life_domains.md
+- documentation/README.md
+- documentation/test_results.md
+
+### fictional apparatus design; not a formal claim (39)
+
+- documentation/ccric_apparatus.yaml
+- documentation/intelligence_community/01_nkvd_ccric_apparatus_and_cognitive_warfare_architecture.md
+- documentation/intelligence_community/02_directorates_bureaus_and_exploit_taxonomy.md
+- documentation/intelligence_community/03_sf86_council_dossiers_and_cognitive_vulnerability_matrix.md
+- documentation/intelligence_community/04_autopoietic_reasoning_and_internal_immune_stress_testing.md
+- documentation/intelligence_community/05_containment_sandboxing_and_thanatos_nemesis_protocol.md
+- documentation/intelligence_community/bureaus/01_bureau_interrogation_and_infiltration.yaml
+- documentation/intelligence_community/bureaus/02_bureau_lamplighters_surveillance.yaml
+- documentation/intelligence_community/bureaus/03_bureau_dialectical_gauge_breaks.yaml
+- documentation/intelligence_community/bureaus/04_bureau_mole_hunting.yaml
+- documentation/intelligence_community/bureaus/b01_strategic_deception_analytical_center.yaml
+- documentation/intelligence_community/bureaus/b02_counter_manipulator_neutralization.yaml
+- documentation/intelligence_community/bureaus/b03_historical_revision_and_memory_control.yaml
+- documentation/intelligence_community/bureaus/b04_linguistic_and_symbolic_control.yaml
+- documentation/intelligence_community/bureaus/b05_economic_and_financial_influence.yaml
+- documentation/intelligence_community/bureaus/b06_social_media_and_network_manipulation.yaml
+- documentation/intelligence_community/bureaus/b07_religious_and_ideological_affairs.yaml
+- documentation/intelligence_community/bureaus/b08_scientific_and_technological_manipulation.yaml
+- documentation/intelligence_community/bureaus/b09_foreign_population_perception_management.yaml
+- documentation/intelligence_community/bureaus/b10_covert_action_and_sabotage.yaml
+- documentation/intelligence_community/bureaus/b11_secret_communications.yaml
+- documentation/intelligence_community/bureaus/b12_manipulator_training_academy.yaml
+- documentation/intelligence_community/directorates/01_directorate_epistemological.yaml
+- documentation/intelligence_community/directorates/02_directorate_circus.yaml
+- documentation/intelligence_community/directorates/d01_agent_recruitment.yaml
+- documentation/intelligence_community/directorates/d02_counterintelligence_and_spy_discovery.yaml
+- documentation/intelligence_community/directorates/d03_reality_manipulation.yaml
+- documentation/intelligence_community/directorates/d04_systems_manipulation.yaml
+- documentation/intelligence_community/directorates/d05_codes_and_ciphers_manipulation.yaml
+- documentation/intelligence_community/directorates/d06_epistemic_manipulation.yaml
+- documentation/intelligence_community/directorates/d07_counter_manipulation_and_internal_security.yaml
+- documentation/intelligence_community/directorates/d08_disinformation_and_active_measures.yaml
+- documentation/intelligence_community/directorates/d09_psychological_and_cultural_operations.yaml
+- documentation/intelligence_community/directorates/d10_technical_operations_and_surveillance.yaml
+- documentation/intelligence_community/README.md
+- documentation/sf86/cc_first_curator_v1.0.yaml
+- documentation/sf86/cc_procurator_v1.0.yaml
+- documentation/sf86/cc_second_curator_v1.0.yaml
+- documentation/sf86/cc_secretary_v1.0.yaml
+
+### fictional personnel dossier; not a formal claim (321)
+
+- documentation/special_access_programs/ana_000_forms_council_members/aegidion_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aegidion_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aegidion_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aegidion_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aisthesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aisthesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aisthesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aisthesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheuein_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheuein_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheuein_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/aletheuein_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/analusis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/analusis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/analusis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/analusis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/apodeixis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/apodeixis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/apodeixis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/apodeixis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/athanatoi_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/athanatoi_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/athanatoi_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/athanatoi_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/automaton_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/automaton_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/automaton_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/automaton_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/cc_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/cc_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/cc_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/cc_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/charis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/charis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/charis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/charis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/chrematismos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/chrematismos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/chrematismos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/chrematismos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/curious_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/curious_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/curious_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/curious_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dialogos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dialogos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dialogos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dialogos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dianoia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dianoia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dianoia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dianoia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/didaskalia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/didaskalia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/didaskalia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/didaskalia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dikaiosyne_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dikaiosyne_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dikaiosyne_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/dikaiosyne_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/drama_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/drama_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/drama_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/drama_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eikon_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eikon_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eikon_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eikon_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eilikrineia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eilikrineia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eilikrineia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eilikrineia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epignosis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epignosis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epignosis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epignosis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/episkope_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/episkope_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/episkope_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/episkope_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epistatai_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epistatai_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epistatai_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/epistatai_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/erc_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/erc_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/erc_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/erc_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergasterion_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergasterion_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergasterion_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergasterion_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergon_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergon_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergon_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/ergon_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eudaimonia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eudaimonia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eudaimonia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/eudaimonia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/euresis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/euresis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/euresis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/euresis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/exetasis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/exetasis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/exetasis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/exetasis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/glossa_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/glossa_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/glossa_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/glossa_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/gnosis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/gnosis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/gnosis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/gnosis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hermeneia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hermeneia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hermeneia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hermeneia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/homologia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/homologia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/homologia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/homologia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hoplomachia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hoplomachia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hoplomachia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/hoplomachia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kanon_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kanon_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kanon_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kanon_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/katalogos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/katalogos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/katalogos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/katalogos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kataskeue_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kataskeue_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kataskeue_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kataskeue_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kinesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kinesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kinesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kinesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/krisis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/krisis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/krisis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/krisis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kriterion_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kriterion_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kriterion_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kriterion_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kybernesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kybernesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kybernesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/kybernesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/lambda_omega_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logismos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logismos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logismos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logismos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/logos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/manteia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/manteia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/manteia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/manteia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mechane_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mechane_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mechane_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mechane_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/merismos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/merismos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/merismos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/merismos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metron_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metron_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metron_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metron_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metronomos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metronomos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metronomos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/metronomos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mimesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mimesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mimesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mimesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mneme_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mneme_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mneme_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mneme_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/morphopoios_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/morphopoios_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/morphopoios_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/morphopoios_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mythos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mythos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mythos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/mythos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nemesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nemesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nemesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nemesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/noesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/noesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/noesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/noesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nous_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nous_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nous_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/nous_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikologia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikologia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikologia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikologia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikonomia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikonomia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikonomia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/oikonomia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/orthotes_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/orthotes_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/orthotes_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/orthotes_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/panepistimion_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/panepistimion_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/panepistimion_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/panepistimion_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phaneron_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phaneron_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phaneron_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phaneron_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phantasia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phantasia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phantasia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phantasia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phobos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phobos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phobos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phobos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phone_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phone_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phone_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phone_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phylake_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phylake_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phylake_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/phylake_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/poiesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/poiesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/poiesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/poiesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhetra_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhetra_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhetra_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhetra_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhythmos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhythmos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhythmos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/rhythmos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sadc_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sadc_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sadc_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sadc_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/schema_team_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/schema_team_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/schema_team_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/schema_team_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/scholarchia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/scholarchia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/scholarchia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/scholarchia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/skia_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/skia_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/skia_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/skia_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sumboulion_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sumboulion_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sumboulion_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/sumboulion_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/syllogismos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/syllogismos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/syllogismos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/syllogismos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_d_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_d_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_d_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_d_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_t_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_t_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_t_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/synthesis_t_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technitai_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technitai_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technitai_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technitai_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technologos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technologos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technologos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/technologos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/thanatos_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/thanatos_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/thanatos_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/thanatos_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/time_econ_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/time_econ_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/time_econ_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/time_econ_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/zetesis_first_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/zetesis_procurator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/zetesis_second_curator_v1.0.yaml
+- documentation/special_access_programs/ana_000_forms_council_members/zetesis_secretary_v1.0.yaml
+- documentation/special_access_programs/ana_001_social_graph_v1.0.yaml
+- documentation/special_access_programs/ana_002_actor_skill_binding_v1.0.yaml
+- documentation/special_access_programs/ana_003_competence_ladder_v1.0.yaml
+- documentation/special_access_programs/ana_actor_model_v1.0.yaml
+
+### frozen publication evidence; do not edit or rehash (279)
+
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/comparison.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/demo.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/economics.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/import-validation.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/institution-demo.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/institution-lean.txt
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/intuition.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/lean.txt
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/lesson-validation.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/longitudinal-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/longitudinal-v1-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/python-tests.txt
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/ranking-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-20261102/verification.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/comparison.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/demo.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/economics.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/institution-demo.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/institution-lean.txt
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/intuition.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/lean.txt
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/longitudinal-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/longitudinal-v1-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/python-tests.txt
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/ranking-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-ci-20261102/verification.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/comparison.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/demo.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/economics.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/institution-demo.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/institution-lean.txt
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/intuition.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/lean.txt
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/longitudinal-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/longitudinal-v1-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/python-tests.txt
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/ranking-replay.json
+- dag/derivations/publication_records/evidence/checkout-publication-final-20261102/verification.json
+- dag/derivations/publication_records/evidence/demo.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/economics-publication-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/economics-review-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/economics-review-final-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/economics-v2-20261031/artifacts.jsonl
+- dag/derivations/publication_records/evidence/economics-v2-20261031/manifest.json
+- dag/derivations/publication_records/evidence/economics-v2-20261031/rows.jsonl
+- dag/derivations/publication_records/evidence/economics-v2-20261031/summary.json
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/comparison.json
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/demo.json
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/economics.json
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/institution-demo.json
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/institution-lean.txt
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/intuition.json
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/lean.txt
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/python-tests.txt
+- dag/derivations/publication_records/evidence/economics-v2-checks-20261031/verification.json
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/docs/economics_protocol.md
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/lean/Finite.lean
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/lean/Institution.lean
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/tests/test_economics_benchmark.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/tests/test_finite.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/tests/test_institution.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/__init__.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/checker.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/comparison.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/demo.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/economics_benchmark.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/economics.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/institution_checker.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/institution_cli.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/institution.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/intuition.py
+- dag/derivations/publication_records/evidence/economics-v2-source-20261101/witnessed_decisions/proofs.py
+- dag/derivations/publication_records/evidence/economics-v3-20261101/artifacts.jsonl
+- dag/derivations/publication_records/evidence/economics-v3-20261101/manifest.json
+- dag/derivations/publication_records/evidence/economics-v3-20261101/rows.jsonl
+- dag/derivations/publication_records/evidence/economics-v3-20261101/summary.json
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/docs/economics_protocol.md
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/lean/Finite.lean
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/lean/Institution.lean
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/tests/test_economics_benchmark.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/tests/test_finite.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/tests/test_institution.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/__init__.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/checker.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/comparison.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/demo.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/economics_benchmark.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/economics_validation.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/economics.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/institution_checker.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/institution_cli.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/institution.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/intuition.py
+- dag/derivations/publication_records/evidence/economics-v3-source-20261101/witnessed_decisions/proofs.py
+- dag/derivations/publication_records/evidence/institution-20261031-final/comparison.json
+- dag/derivations/publication_records/evidence/institution-20261031-final/demo.json
+- dag/derivations/publication_records/evidence/institution-20261031-final/economics.json
+- dag/derivations/publication_records/evidence/institution-20261031-final/institution-demo.json
+- dag/derivations/publication_records/evidence/institution-20261031-final/institution-lean.txt
+- dag/derivations/publication_records/evidence/institution-20261031-final/intuition.json
+- dag/derivations/publication_records/evidence/institution-20261031-final/lean.txt
+- dag/derivations/publication_records/evidence/institution-20261031-final/python-tests.txt
+- dag/derivations/publication_records/evidence/institution-20261031-final/verification.json
+- dag/derivations/publication_records/evidence/institution-20261031/comparison.json
+- dag/derivations/publication_records/evidence/institution-20261031/demo.json
+- dag/derivations/publication_records/evidence/institution-20261031/economics.json
+- dag/derivations/publication_records/evidence/institution-20261031/institution-demo.json
+- dag/derivations/publication_records/evidence/institution-20261031/institution-lean.txt
+- dag/derivations/publication_records/evidence/institution-20261031/intuition.json
+- dag/derivations/publication_records/evidence/institution-20261031/lean.txt
+- dag/derivations/publication_records/evidence/institution-20261031/python-tests.txt
+- dag/derivations/publication_records/evidence/institution-20261031/verification.json
+- dag/derivations/publication_records/evidence/intuition.json
+- dag/derivations/publication_records/evidence/lean.txt
+- dag/derivations/publication_records/evidence/longitudinal-20261101/episodes.json
+- dag/derivations/publication_records/evidence/longitudinal-20261101/manifest.json
+- dag/derivations/publication_records/evidence/longitudinal-20261101/rounds.jsonl
+- dag/derivations/publication_records/evidence/longitudinal-20261101/summary.json
+- dag/derivations/publication_records/evidence/longitudinal-20261101/truth.jsonl
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/longitudinal-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/ranking-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/longitudinal-publication-20261101/episodes.json
+- dag/derivations/publication_records/evidence/longitudinal-publication-20261101/manifest.json
+- dag/derivations/publication_records/evidence/longitudinal-publication-20261101/rounds.jsonl
+- dag/derivations/publication_records/evidence/longitudinal-publication-20261101/summary.json
+- dag/derivations/publication_records/evidence/longitudinal-publication-20261101/truth.jsonl
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/docs/longitudinal_protocol.md
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/docs/research_programme.md
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/tests/test_longitudinal.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/__init__.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/checker.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/institution_checker.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/institution.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/longitudinal_checker.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/longitudinal.py
+- dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101/witnessed_decisions/proofs.py
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/longitudinal-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/longitudinal-v1-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/ranking-replay.json
+- dag/derivations/publication_records/evidence/longitudinal-review-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/docs/longitudinal_protocol.md
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/docs/research_programme.md
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/tests/test_longitudinal.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/__init__.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/checker.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/institution_checker.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/institution.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/longitudinal_checker.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/longitudinal.py
+- dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101/witnessed_decisions/proofs.py
+- dag/derivations/publication_records/evidence/metadata-requested.json
+- dag/derivations/publication_records/evidence/metadata-result.json
+- dag/derivations/publication_records/evidence/python-tests.txt
+- dag/derivations/publication_records/evidence/ranking-20261101/adjudication.jsonl
+- dag/derivations/publication_records/evidence/ranking-20261101/diagnostics.jsonl
+- dag/derivations/publication_records/evidence/ranking-20261101/manifest.json
+- dag/derivations/publication_records/evidence/ranking-20261101/model.json
+- dag/derivations/publication_records/evidence/ranking-20261101/rows.jsonl
+- dag/derivations/publication_records/evidence/ranking-20261101/summary.json
+- dag/derivations/publication_records/evidence/ranking-20261101/tasks.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/ranking-replay.json
+- dag/derivations/publication_records/evidence/ranking-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/adjudication.jsonl
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/diagnostics.jsonl
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/manifest.json
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/model.json
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/rows.jsonl
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/summary.json
+- dag/derivations/publication_records/evidence/ranking-publication-20261101/tasks.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/comparison.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/demo.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/economics-v3-replay.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/economics.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/institution-demo.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/institution-lean.txt
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/intuition.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/lean.txt
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/python-tests.txt
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/ranking-replay.json
+- dag/derivations/publication_records/evidence/ranking-publication-checks-20261101/verification.json
+- dag/derivations/publication_records/evidence/ranking-publication-source-20261101/docs/ranking_protocol.md
+- dag/derivations/publication_records/evidence/ranking-publication-source-20261101/tests/test_ranking.py
+- dag/derivations/publication_records/evidence/ranking-publication-source-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/ranking-publication-source-20261101/witnessed_decisions/ranking_experiment.py
+- dag/derivations/publication_records/evidence/ranking-publication-source-20261101/witnessed_decisions/ranking_tasks.py
+- dag/derivations/publication_records/evidence/ranking-publication-source-20261101/witnessed_decisions/ranking_worker.py
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/adjudication.jsonl
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/diagnostics.jsonl
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/manifest.json
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/model.json
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/rows.jsonl
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/summary.json
+- dag/derivations/publication_records/evidence/ranking-reviewed-20261101/tasks.json
+- dag/derivations/publication_records/evidence/ranking-source-initial-20261101/docs/ranking_protocol.md
+- dag/derivations/publication_records/evidence/ranking-source-initial-20261101/tests/test_ranking.py
+- dag/derivations/publication_records/evidence/ranking-source-initial-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/ranking-source-initial-20261101/witnessed_decisions/ranking_experiment.py
+- dag/derivations/publication_records/evidence/ranking-source-initial-20261101/witnessed_decisions/ranking_tasks.py
+- dag/derivations/publication_records/evidence/ranking-source-initial-20261101/witnessed_decisions/ranking_worker.py
+- dag/derivations/publication_records/evidence/ranking-source-prereview-20261101/docs/ranking_protocol.md
+- dag/derivations/publication_records/evidence/ranking-source-prereview-20261101/tests/test_ranking.py
+- dag/derivations/publication_records/evidence/ranking-source-prereview-20261101/witnessed_decisions/core.py
+- dag/derivations/publication_records/evidence/ranking-source-prereview-20261101/witnessed_decisions/ranking_experiment.py
+- dag/derivations/publication_records/evidence/ranking-source-prereview-20261101/witnessed_decisions/ranking_tasks.py
+- dag/derivations/publication_records/evidence/ranking-source-prereview-20261101/witnessed_decisions/ranking_worker.py
+- dag/derivations/publication_records/evidence/review-20261031/comparison.json
+- dag/derivations/publication_records/evidence/review-20261031/demo.json
+- dag/derivations/publication_records/evidence/review-20261031/economics.json
+- dag/derivations/publication_records/evidence/review-20261031/institution-demo.json
+- dag/derivations/publication_records/evidence/review-20261031/institution-lean.txt
+- dag/derivations/publication_records/evidence/review-20261031/intuition.json
+- dag/derivations/publication_records/evidence/review-20261031/lean.txt
+- dag/derivations/publication_records/evidence/review-20261031/python-tests.txt
+- dag/derivations/publication_records/evidence/review-20261031/verification.json
+- dag/derivations/publication_records/evidence/verification.json
+- dag/derivations/publication_records/evidence/wiki-navigation.patch
+- dag/derivations/publication_records/evidence/wiki-result.json
+
+### generated build or package metadata; not a separate claim (29)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/communication_channels.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/deposit_paths.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/eis_verifier.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/exact_dual_witness_solver.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/finite_limits.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/higher_cell_async_hypergraph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/memory_cli.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/memory_machine.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/multi_agent_hypergraph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/residual_memory.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/rsi_eis_resources/__init__.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/rsi_eis_resources/eis_independence_vectors_v2.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/rsi_eis_resources/rust_eis_companion.rs
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/rsi_transition_harness.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/simplicial_complex.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/simplicial_rewiring.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/build/lib/single_agent_graph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/dependency_links.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/entry_points.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/PKG-INFO
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/requires.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/SOURCES.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/top_level.txt
+- atlas/archive/002_institutions_that_can_know/build/lib/institutional_reasoning.py
+- atlas/archive/002_institutions_that_can_know/code/institutions_that_can_know.egg-info/dependency_links.txt
+- atlas/archive/002_institutions_that_can_know/code/institutions_that_can_know.egg-info/PKG-INFO
+- atlas/archive/002_institutions_that_can_know/code/institutions_that_can_know.egg-info/requires.txt
+- atlas/archive/002_institutions_that_can_know/code/institutions_that_can_know.egg-info/SOURCES.txt
+- atlas/archive/002_institutions_that_can_know/code/institutions_that_can_know.egg-info/top_level.txt
+
+### generated or binary .aux; no formal sentence to register (3)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.aux
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_monograph.aux
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.aux
+
+### generated or binary .css; no formal sentence to register (1)
+
+- dag/derivations/anomalon_pedagogy/aps/site/dist/styles.css
+
+### generated or binary .docx; no formal sentence to register (2)
+
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_monograph.docx
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/institutions_that_can_know.docx
+
+### generated or binary .html; no formal sentence to register (1)
+
+- dag/derivations/anomalon_pedagogy/aps/site/dist/index.html
+
+### generated or binary .ipynb; no formal sentence to register (5)
+
+- atlas/archive/002_institutions_that_can_know/jupyter_notebooks/000_institutions_that_can_know_walkthrough.ipynb
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/jupyter_notebooks/001_exact_bell_certificates.ipynb
+- documentation/pedagogy/lesson_001/001_flashcards.ipynb
+- documentation/pedagogy/lesson_001/001_problems_clean.ipynb
+- documentation/pedagogy/lesson_001/001_problems.ipynb
+
+### generated or binary .js; no formal sentence to register (2)
+
+- dag/derivations/anomalon_pedagogy/aps/site/dist/app.js
+- dag/derivations/anomalon_pedagogy/aps/site/dist/content.js
+
+### generated or binary .log; no formal sentence to register (76)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_full_a_packaging.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_full_a.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_all.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_10.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_11.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_12.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_13.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_14.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_2.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_3.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_4.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_5.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_6.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_7.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_8.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build_9.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_build.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_two.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_named_a_packaging.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_quantum_integrations.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_quantum_library_inventory.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rop_check.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_integrations.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_libs_attempt_1.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_libs_attempt_2.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_libs.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_remaining.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_source_tests_a_before_packaging_fix.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_source_tests_a.log
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.log
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_monograph.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_full_b.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_all.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_10.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_11.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_12.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_13.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_14.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_2.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_3.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_4.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_5.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_6.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_7.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_8.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build_9.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_build.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_two.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_quantum_integrations.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_quantum_library_inventory.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rop_check.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_integrations.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_libs_attempt_1.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_libs_attempt_2.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_libs.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_remaining.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_simplex_replay.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_source_tests_b_before_packaging_fix.log
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_source_tests_b.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.10.0.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.11.0.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.12.0_interrupted.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.12.0.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.13.0_long_path_failure.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.13.0.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.9.0.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/source_python_checks_v0.13.0.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/pdf_build.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/audit_rnd2.log
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/cf2n_run.log
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/lean_build.log
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/pytest_final.log
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/review_countermodels.log
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/verify_deposit.log
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/wheel_build.log
+
+### generated or binary .mp4; no formal sentence to register (402)
+
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/DOFConcept.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/LawOfCosinesPractice.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/LessonIntro.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/LessonSummary.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00000.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00001.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00002.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00003.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00004.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00005.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00006.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00007.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/uncached_00008.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00000.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00001.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00002.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00003.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00004.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00005.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/uncached_00006.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00000.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00001.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00002.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00003.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00004.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00005.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00006.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00007.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00008.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00009.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/uncached_00010.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00000.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00001.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00002.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00003.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00004.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00005.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/uncached_00006.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/LessonIntro.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00000.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00001.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00002.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00003.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00004.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00005.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00006.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00007.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00008.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00009.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/uncached_00010.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/2040185254_2555234011_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1003310364_865590107.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1009363758_3905037458.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1038985050_4121589088.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_109010007_2332194102.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1147814529_2858159730.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1222233548_3713548349.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1367611091_3355767018.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1403829399_3272429288.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_1464249605.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_1489676939.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_2380050512.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_2390168063.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_3002395060.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_3149416147.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_3264969516.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_3488848123.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1432596116_3541316266.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1476452279_2493132807.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1500028097_2171445404.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1538092232_2752418180.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1550804100_2810326927.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1680878526_316659871.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1740546767_865590107.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1762161021_1621524670.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1765292148_268420375.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1861220603_2947996769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_1881825637_795385506.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_19005047_2548005484.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2067729099_641806348.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2089668836_690584945.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2138984630_4101177469.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2373739689_3427595021.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2467740547_2849035025.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2520777779_3452191324.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2536983142_2594559828.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2549090810_3452191324.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2574473371_1393494883.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2574473371_2250909888.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2574473371_3399591555.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2613907561_137623884.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2656182739_792737188.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2766987631_1645989301.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2869781093_2417149311.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2872842549_2139698728.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_2877870218_2484498046.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3002759077_294042704.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3002784153_2026024310.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3056107376_2288709461.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_310540274_1729704990.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3125430190_3977164797.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3184404502_574317038.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3187784060_1407854530.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3405010745_865590107.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3517564885_2737300936.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3624488342_2529224252.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_3763252954_752553322.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_401029910_2260295875.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_4149532760_2445067189.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_4151165317_2629346175.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_4162060514_1714398815.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_4213417749_3469991170.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_466976414_2747587540.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_636597402_2651484211.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_648188141_865590107.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_648462410_2849035025.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_764530702_3977178362.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_801695883_1274205317.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_827281418_1655260623.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_839029344_3452191324.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_867538919_1929338677.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_955668060_2922360132.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_958685678_2251074456.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_963466471_3104962513.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/3898890344_979068523_784826624.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/ThreadsTriangle.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/1747675567_2555234011_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_2119739685_1307087764.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_2138984630_1199549299.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_2252764013_4236292609.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_2405544704_1307087764.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_2538264169_1307087764.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_2574473371_2151198576.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_310540274_1729704990.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_3248934179_4110658836.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_3263173745_3366861239.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_3517564885_2961856900.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_4110650501_2697726511.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_636597402_2764328820.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p15/partial_movie_files/TriangleHook/548941570_933091915_363921938.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/2040185254_2555234011_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_1035887465_3478114733.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_1432596116_1236044879.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_1432596116_44319369.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_1432596116_604418790.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_1662366052_1247364159.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_1766350708_584925496.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2119739685_1307087764.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2138984630_1199549299.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2252764013_4236292609.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_232674658_2167395267.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2405544704_1307087764.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2448448317_3282659717.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2538264169_1307087764.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2546799477_3986392968.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2574473371_2151198576.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2748699444_2576989825.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_2872842549_1110981587.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_3055560583_986145688.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_310540274_1729704990.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_3248934179_4110658836.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_3263173745_3366861239.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_3517564885_2961856900.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_3646421162_691969773.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_3706574153_1173892548.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_4099723201_2566119707.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_4100450180_2318648218.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_4110650501_2697726511.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_41220960_1064680927.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_435062007_1299700784.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_491211885_2060231218.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_636597402_2764328820.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_850195764_685784857.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_933091915_363921938.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/3898890344_979068523_1814444762.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/TriangleHook.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/BridgeTruss.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/DOFExplanation.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/MinimalComplete.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/Outro.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_1375520100_982873637.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_1610091185_1303851400.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_1675527747_1410653530.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_1825856776_1521974905.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_1892658500_1126994839.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_2311622119_2589175322.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_2574473371_1350234558.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_2574473371_2972951071.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_2872842549_1806904464.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_2985457127_3259948357.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_3511644070_4044611965.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_4009234061_982873637.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2135761390_4152263039_1597331633.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/2257293077_2378469732_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_1432596116_2097266953.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_1432596116_2129491438.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_1432596116_342171154.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_172258852_658176415.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_1750408684_784382479.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_1961422180_4034197227.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_1962405425_23378702.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_2574473371_1552348592.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_2675916761_2083020625.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_2704949892_3987852527.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_2872842549_2233813303.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_2926592498_2581783050.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_3254151212_3870521555.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_3481661396_1166233150.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_3508730405_2451194520.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2135761390_4087319107_734090037.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/2257293077_3483117266_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_1627547830_1903723595.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_1845872596_3967758417.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2186948844_4160713481.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2574473371_223180744.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2574473371_2997599586.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2574473371_3687893674.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2574473371_4078402463.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2781689384_3221843747.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_2872842549_3625335293.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_3423593829_3931400324.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2135761390_781612531_2671417454.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/2257293077_1005105403_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_1432596116_1231002614.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_1432596116_2204386051.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_1851265794_2778407320.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_2215210375_771462848.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_2872842549_1028836799.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_2872842549_715935045.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_3441307913_2375220172.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2135761390_4288073991_1937265977.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/2257293077_1641171833_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_112278958_3523846948.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_1432596116_4027678915.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_1993003360_3810194939.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_2396161605_235292826.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_2872842549_1267912717.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_2873371930_2548636522.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_4079250704_2896463094.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_4079250704_3558131364.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2135761390_4079250704_981087364.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/2257293077_2818790727_3722177131.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_1432198725_3995916279.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_1557311046_1179207651.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_1640484996_1326346079.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_1793681884_485756428.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_2574473371_1220627621.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_2574473371_2655478989.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_2872842549_4138971158.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_4220294006_3789465492.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2135761390_439739566_4185589998.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/2257293077_2210642767_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_1056840977_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_1432596116_264343046.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_1434612778_3013636573.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_1884714686_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_1901940692_973448745.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2171996835_3309542540.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2366582475_3784466443.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2531243289_2496417274.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2574473371_3533042422.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2574473371_4223764498.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2729266112_1022450165.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_2872842549_51815934.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_3039389444_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_3200966538_3598738991.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_3235521912_2496417274.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_329752889_345237118.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_4039209024_153327270.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_824860761_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2135761390_83559389_2496417274.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/2257293077_937326749_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_1432596116_1792729878.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_1432596116_3969737330.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_1975673087_1645659869.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2059039715_1753750963.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2333012174_2951681524.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2490321682_3560807529.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2574473371_4134661027.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2574473371_4195162671.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2788610418_3033196718.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_2872842549_3986285505.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_4183751492_2247421988.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2135761390_4258656812_1908231113.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/2257293077_3998171639_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/PolygonDOF.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/SpacetimeTriangulation.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/SquareVsTriangle.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/ThreeEdgesLockAll.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/BridgeTruss.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/DOFExplanation.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/MinimalComplete.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/Outro.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/1584795214_2378469732_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_1375520100_982873637.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_1610091185_1303851400.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_1675527747_1410653530.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_1825856776_1521974905.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_1892658500_1126994839.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_2311622119_2589175322.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_2574473371_1350234558.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_2574473371_2972951071.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_2872842549_1806904464.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_2985457127_3259948357.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_3511644070_4044611965.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_4009234061_982873637.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/4072820271_4152263039_1597331633.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/1584795214_3483117266_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_1432596116_2097266953.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_1432596116_2129491438.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_1432596116_342171154.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_172258852_658176415.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_1750408684_784382479.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_1961422180_4034197227.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_1962405425_23378702.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_2574473371_1552348592.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_2675916761_2083020625.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_2704949892_3987852527.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_2872842549_2233813303.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_2926592498_2581783050.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_3254151212_3870521555.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_3481661396_1166233150.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_3508730405_2451194520.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/4072820271_4087319107_734090037.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/1584795214_1005105403_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_1627547830_1903723595.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_1845872596_3967758417.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2186948844_4160713481.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2574473371_223180744.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2574473371_2997599586.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2574473371_3687893674.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2574473371_4078402463.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2781689384_3221843747.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_2872842549_3625335293.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_3423593829_3931400324.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/4072820271_781612531_2671417454.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/1584795214_1641171833_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_1432596116_1231002614.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_1432596116_2204386051.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_1851265794_2778407320.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_2215210375_771462848.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_2872842549_1028836799.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_2872842549_715935045.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_3441307913_2375220172.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/4072820271_4288073991_1937265977.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/1584795214_2818790727_3722177131.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_112278958_3523846948.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_1432596116_4027678915.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_1993003360_3810194939.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_2396161605_235292826.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_2872842549_1267912717.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_2873371930_2548636522.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_4079250704_2896463094.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_4079250704_3558131364.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/4072820271_4079250704_981087364.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/1584795214_2210642767_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_1432198725_3995916279.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_1557311046_4020246379.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_1640484996_4242301569.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_1793681884_485756428.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_2574473371_2655478989.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_2574473371_3612638108.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_2872842549_2618529227.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_4220294006_3789465492.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/4072820271_439739566_4185589998.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/1584795214_937326749_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_1056840977_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_1432596116_264343046.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_1434612778_3013636573.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_1884714686_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_1901940692_973448745.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2171996835_3309542540.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2366582475_3784466443.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2531243289_2496417274.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2574473371_3533042422.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2574473371_4223764498.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2729266112_1022450165.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_2872842549_51815934.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_3039389444_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_3200966538_3598738991.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_3235521912_2496417274.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_329752889_345237118.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_4039209024_153327270.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_824860761_2472033769.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/4072820271_83559389_2496417274.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/1584795214_3998171639_223132457.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_1432596116_1792729878.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_1432596116_3969737330.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_1975673087_1645659869.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2059039715_1753750963.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2333012174_2951681524.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2490321682_3560807529.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2574473371_4134661027.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2574473371_4195162671.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2788610418_3033196718.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_2872842549_3986285505.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_4183751492_2247421988.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/4072820271_4258656812_1908231113.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/PolygonDOF.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/SpacetimeTriangulation.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/SquareVsTriangle.mp4
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/ThreeEdgesLockAll.mp4
+
+### generated or binary .pdf; no formal sentence to register (8)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.pdf
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_monograph.pdf
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/mind_expansion/minds_under_partial_observation.pdf
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_monograph.pdf
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.pdf
+- atlas/archive/008_carrier_relative_first_contact/sources/carrier_relative_first_contact_v0.1.0.pdf
+- atlas/archive/008_carrier_relative_first_contact/sources/first_contact_not_formula_transmission.pdf
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/institutions_that_can_know.pdf
+
+### generated or binary .png; no formal sentence to register (14)
+
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/pdf_page_1.png
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/pdf_page_15.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq01.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq02.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq03.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq04.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq05.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq06.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq07.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq08.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq09.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq10.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq11.png
+- documentation/pedagogy/lesson_001/eq_images/001.1_what_is_a_triangle_eq12.png
+
+### generated or binary .svg; no formal sentence to register (166)
+
+- documentation/pedagogy/lesson_001/manim/media/texts/01150588f1ab83d5.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/0129549eaca50db7.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/01ab0d9e5323c8ca.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/02b97a28b2217056.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/03e845f06109d9f7.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/04d10a6cc6ab9a3d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/0747d13a3a2554fd.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/07a0df16238654cb.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/093e61a6a1b21cf2.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/09732fdd8ed85f42.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/0b3ce4062cdb6f19.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/0ccb6516f0d6289d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/0f286efb49f86394.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/0fef4a40d84c8338.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/112841422e56cc31.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/13d131339e8a4318.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/1523a2a61daa580e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/188fe1dfefcd12a7.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/1d192d95dc8bb93f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/1f40eb7eaac613b3.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/22b46d7b6302f87f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/24d66fc90320f4af.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/253bc56b1ff01461.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/25721f8bc6b7ea73.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/25c46c2b0baefc94.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/25ceb713bf8caa6e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/28361d7d3cbac32d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/29aab48e868465ec.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/2a11689b960ee2b1.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/2c1c0bc4f9e20e8b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/2c31b5bab52b10f6.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/2c81d2a4e8c375d9.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/2d95acb45c736dbd.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/2eae3df74bb84880.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/31ede5af7aecfda6.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/32755eb9317cb62c.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/328f8d34d8a856b3.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/349d55fb3ea32c9a.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/36bda23b9ba63b52.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/36cc36d41bab4552.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/3881843b3b4edf00.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/390646c8c9178396.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/394bb15f4b2d9bff.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/3d94391043315657.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/418017cb61d69209.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/426b73f70bceb387.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4275185a576ae49c.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/43dd8983ace01c79.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4455491b9e43f158.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/445b917d905929f0.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/44f57739f58c3d78.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/45eade4dc87c05fa.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/482776f415630eca.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/48d95d5e8362acb1.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4b2179a7d7bdf26c.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4c7e7f12f380bacc.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4d84121743e8ce84.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4dc3306579373d35.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4fb29b2b0448b5f8.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/4ff4328447cf9443.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/50bff4f65a8d854d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/50c1221935ff26a8.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/536663dbadb7dabf.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/54ac8a1a6e306b0b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5685ed05d4bc691e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/57ccf8a446124de5.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/57ef62cbafbdc93c.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5907684bc286c372.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5920cad2964bb771.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5a901e35643bcd7e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5c17266f7f025d31.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5df0ebe67921a36e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/5f5930d612467110.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/63436f0dfb47b819.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/6853c065f8949355.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/6c3164d46c0f32bf.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/6ff9852c18513905.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/7464253d78f0af98.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/76c7aebba85c43fb.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/774cde74a1d49711.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/776620d0ba5a8ada.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/78290df9de72995f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/79919061efb09217.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/7a1a1ee647dadae3.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/7c540b1087bd3751.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/7c8046c040679a90.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/8084b0528d2fa7d1.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/81db82968942d93f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/853dbe96b5816905.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/8d8576563bfd906a.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/8f28972bdc41bd2d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/8f3f86ddf27ed05e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/8fcca0015c2cd0c6.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/91e52b29007c852f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/98d79d70182b75a5.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/994b125f99899e64.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/9a6c2b713a5a1595.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/9af0889afb9a3c4b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/9e5461da142f8e83.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/9edd718f7afdbf2b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/a1a019692bbb56a9.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/a55dbaee0972faa1.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/a66a9650c1baafc0.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/a79ec1619343bc83.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/a8b7fe49ff0378bc.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/af2282f0ba0face8.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b0dbad62e290c997.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b1bdeb98cb2628fb.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b204df3f6c9ef96e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b2cf78ea8ba9e191.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b4452b6521dcb916.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b51e65c0a548b0e5.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b55760ebf608fe42.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/b5910c07dcf41d45.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/bbc3efca45d5707d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/bd1d5bd5797fa13b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/bd36088cec90dc4a.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/bdff3b6f01830645.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/be0d9219964991a6.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/bee28dc541e7b192.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/c4159ac47cb6b87e.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/c66381fff52f8936.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/c8cd439a7f3003a7.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/cc071fc3a013ed78.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/cc73be08651fc32b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/cf1913ebd2e290b9.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/d160171cd7546cda.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/d19ced5f6daaa451.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/d1fd54dc72ca512c.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/d271d3e277eb77be.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/d7b59d5a1658396b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/d9b547364b1ff0f4.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/da01d750fbee98d5.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/db0659f7b28a484a.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/db808d9a2c71320b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/dc6885c9ad4c1eae.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/dcb821b56040308f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/dd484c9443ade6d8.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e03168014ba5b5e1.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e08fd74d71718fb1.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e33b9b1daed76da3.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e401b3f2537e3a0f.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e590144fc9fa25bd.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e66709e5c046c8ad.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/e7ee0f6680396b6d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/eaa9a8fa23021b1a.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/eac19e4255e26d5d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/ed222bff45829fcc.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f01ccba16d77ee92.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f0ac1d1e11b8fedd.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f16acaf3b166862b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f1cf643f399a4860.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f1fea47843159142.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f445b3b470e7a341.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f64b8f2e291c497c.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f667d86d62756e30.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f6bf669227e1e25b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f888026995e668bc.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f933cc5ca3ea3d97.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f9946260008f329b.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/f9ca8400cf5d59e0.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/fa5cc8c0579d09f9.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/fba067cff087862d.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/fc9a1a660bf66a13.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/ff7fb3d1dbe40b16.svg
+- documentation/pedagogy/lesson_001/manim/media/texts/ff8f2ba749ed8087.svg
+
+### generated or binary .xml; no formal sentence to register (14)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_all.xml
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_two.xml
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_source_tests_a_before_packaging_fix.xml
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_source_tests_a.xml
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/gateway.xml
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/package_tests.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/initial_worktree_pytest_v151.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_all.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_two.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_source_tests_b_before_packaging_fix.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_source_tests_b.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/gateway.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/package_tests.xml
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/pytest_results.xml
+
+### generated or binary .zip; no formal sentence to register (3)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip
+- atlas/archive/002_institutions_that_can_know/002_institutions_that_can_know_2026-10-23.zip
+- atlas/archive/research/2026_10_23_rsi_review/historical_release/v1.2.2_000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip
+
+### generation transcript, ranker output, or run-control artifact; not a checked theorem (81)
+
+- runs/observer_context_2026-11-15/astra_review/estimate.json
+- runs/observer_context_2026-11-15/astra_review/prompt.txt
+- runs/observer_context_2026-11-15/astra_review/response.json
+- runs/observer_context_2026-11-15/astra_review/review_output.txt
+- runs/observer_context_2026-11-15/astra_selection/estimate_rank.json
+- runs/observer_context_2026-11-15/astra_selection/rank_output.txt
+- runs/observer_context_2026-11-15/astra_selection/rank_prompt.txt
+- runs/observer_context_2026-11-15/astra_selection/response.json
+- runs/observer_context_2026-11-15/attempts/attempt-0.txt
+- runs/observer_context_2026-11-15/attempts/attempt-1.txt
+- runs/observer_context_2026-11-15/attempts/attempt-2.txt
+- runs/observer_context_2026-11-15/attempts/attempt-3.txt
+- runs/observer_context_2026-11-15/attempts/attempt-4.txt
+- runs/observer_context_2026-11-15/attempts/attempt-5.txt
+- runs/observer_context_2026-11-15/attempts/batch.json
+- runs/observer_context_2026-11-15/attempts/estimate.json
+- runs/observer_context_2026-11-15/attempts/prompt_0.txt
+- runs/observer_context_2026-11-15/attempts/prompt_1.txt
+- runs/observer_context_2026-11-15/attempts/prompt_2.txt
+- runs/observer_context_2026-11-15/attempts/prompt_3.txt
+- runs/observer_context_2026-11-15/attempts/prompt_4.txt
+- runs/observer_context_2026-11-15/attempts/prompt_5.txt
+- runs/observer_context_2026-11-15/attempts/reconcile.json
+- runs/observer_context_2026-11-15/attempts/results.jsonl
+- runs/observer_context_2026-11-15/briefs/five_briefs.md
+- runs/observer_context_2026-11-15/budget.json
+- runs/observer_context_2026-11-15/fable/blocked.json
+- runs/observer_context_2026-11-15/inventory/duplicate_groups.json
+- runs/observer_context_2026-11-15/inventory/extracts.jsonl
+- runs/observer_context_2026-11-15/inventory/image_reading.json
+- runs/observer_context_2026-11-15/outside_sources/abramsky_brandenburger_1102.0264.json
+- runs/observer_context_2026-11-15/proposals/all.jsonl
+- runs/observer_context_2026-11-15/proposals/batch.json
+- runs/observer_context_2026-11-15/proposals/estimate.json
+- runs/observer_context_2026-11-15/proposals/opus_prompt_DEC.txt
+- runs/observer_context_2026-11-15/proposals/opus_prompt_INS.txt
+- runs/observer_context_2026-11-15/proposals/opus_prompt_MAT.txt
+- runs/observer_context_2026-11-15/proposals/opus_prompt_OBS.txt
+- runs/observer_context_2026-11-15/proposals/opus_prompt_SIT.txt
+- runs/observer_context_2026-11-15/proposals/opus-DEC.txt
+- runs/observer_context_2026-11-15/proposals/opus-INS.txt
+- runs/observer_context_2026-11-15/proposals/opus-MAT.txt
+- runs/observer_context_2026-11-15/proposals/opus-OBS.txt
+- runs/observer_context_2026-11-15/proposals/opus-SIT.txt
+- runs/observer_context_2026-11-15/proposals/reconcile.json
+- runs/observer_context_2026-11-15/proposals/results.jsonl
+- runs/observer_context_2026-11-15/reading/batch_wave1.json
+- runs/observer_context_2026-11-15/reading/batch_wave2.json
+- runs/observer_context_2026-11-15/reading/batch.json
+- runs/observer_context_2026-11-15/reading/coverage.json
+- runs/observer_context_2026-11-15/reading/digest_repairs.json
+- runs/observer_context_2026-11-15/reading/estimate_wave2.json
+- runs/observer_context_2026-11-15/reading/estimate_wave3.json
+- runs/observer_context_2026-11-15/reading/estimate.json
+- runs/observer_context_2026-11-15/reading/notes.jsonl
+- runs/observer_context_2026-11-15/reading/pending_wave1.json
+- runs/observer_context_2026-11-15/reading/pending_wave2.json
+- runs/observer_context_2026-11-15/reading/pending.json
+- runs/observer_context_2026-11-15/reading/prompts/read_0.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_1.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_2.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_3.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_4.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_w2_0.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_w2_1.txt
+- runs/observer_context_2026-11-15/reading/prompts/read_w3_0.txt
+- runs/observer_context_2026-11-15/reading/read-0.jsonl
+- runs/observer_context_2026-11-15/reading/read-1.jsonl
+- runs/observer_context_2026-11-15/reading/read-2.jsonl
+- runs/observer_context_2026-11-15/reading/read-3.jsonl
+- runs/observer_context_2026-11-15/reading/read-4.jsonl
+- runs/observer_context_2026-11-15/reading/read-w2-0.jsonl
+- runs/observer_context_2026-11-15/reading/read-w2-1.jsonl
+- runs/observer_context_2026-11-15/reading/read-w3-0.jsonl
+- runs/observer_context_2026-11-15/reading/reconcile.json
+- runs/observer_context_2026-11-15/reading/results_wave1.jsonl
+- runs/observer_context_2026-11-15/reading/results_wave2.jsonl
+- runs/observer_context_2026-11-15/reading/results_wave3.jsonl
+- runs/observer_context_2026-11-15/reading/results.jsonl
+- runs/observer_context_2026-11-15/reading/stop.json
+- runs/observer_context_2026-11-15/STATUS.md
+
+### hash manifest; do not copy or rewrite (19)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/MANIFEST.sha256
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/SHA256SUMS
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/SHA256SUMS
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/SHA256SUMS
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/SHA256SUMS
+- atlas/archive/001_contextual_prediction_and_self_certification/MANIFEST.sha256
+- atlas/archive/001_contextual_prediction_and_self_certification/SHA256SUMS
+- atlas/archive/002_institutions_that_can_know/MANIFEST.sha256
+- atlas/archive/002_institutions_that_can_know/SHA256SUMS
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/bell_positive_extensions_v0.10.0.zip.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/bell_positive_extensions_v0.11.0.zip.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/bell_positive_extensions_v0.12.0.zip.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/bell_positive_extensions_v0.13.0.zip.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/bell_positive_extensions_v0.7.1.zip.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/bell_positive_extensions_v0.9.0.zip.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/MANIFEST.sha256
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/SHA256SUMS
+- atlas/archive/research/2026_10_23_contextual_review/supplied_packet/SHA256SUMS
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/manifest.sha256
+
+### historical Bell release logs and host scripts; finite certificates already sit on DER-164, DER-200, and DER-201 (121)
+
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/audit_v071.py
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/extract_v071.py
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/report_v071.py
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/repro_v071.py
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/run_live_v071.py
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_audit.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_audit.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_clean_verify_disk_failure.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_clean_verify_disk_failure.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_clean_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_clean_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_extract.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_extract.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_package.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_package.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_pdf.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_pdf.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_repro.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch_logs/v071_repro.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch.json
+- atlas/archive/bell_research_history/2026_10_23_bell_followup_review_patch.md
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/clean_release_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/clean_release_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/exact_tests.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/exact_tests.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/final_package_check.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/final_package_check.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/lean_record.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/lean_record.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/numerical_reproduction.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/numerical_reproduction.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/package_build.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/package_build.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/pdf_final.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_logs/pdf_final.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_release.json
+- atlas/archive/bell_research_history/2026_10_23_bell_integral_quantum_release.md
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_logs/clean_release_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_logs/lean_record.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_logs/numeric_reproduction.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_logs/package_build.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_logs/pdf_final.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_release.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lean_release.md
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/audit_v07.py
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/axiom_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/build_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/extract_v07.py
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/report_v07.py
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/run_live.py
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_audit.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_audit.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_clean_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_clean_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_extract.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_extract.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_final_package_check.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_final_package_check.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_package.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_package.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_pdf_final.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_pdf_final.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_root_lean.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release_logs/v07_root_lean.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release.json
+- atlas/archive/bell_research_history/2026_10_23_bell_lp_tangent_release.md
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/axiom_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/build_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_clean_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_clean_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_extract.json
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_extract.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_lean_record.json
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_lean_record.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_package.json
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_package.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_pdf.json
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release_logs/v04_pdf.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release.json
+- atlas/archive/bell_research_history/2026_10_23_bell_povm_density_release.md
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/audit_v06.py
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/axiom_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/build_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/extract_v06.py
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/run_live.py
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_audit.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_audit.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_clean_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_clean_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_extract.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_extract.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_final_package_check.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_final_package_check.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_lean_record.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_lean_record.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_package.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_package.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_pdf_final.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release_logs/v06_pdf_final.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release.json
+- atlas/archive/bell_research_history/2026_10_23_bell_separable_state_release.md
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/axiom_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/build_report.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_clean_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_clean_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_final_clean_verify.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_final_clean_verify.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_final_extract.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_final_extract.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_final_package.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_final_package.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_lean_record.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_lean_record.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_pdf.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_pdf.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_review_certificates.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_review_certificates.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_tests.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release_logs/v05_tests.txt
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release.json
+- atlas/archive/bell_research_history/2026_10_23_bell_trace_norm_dynamics_release.md
+
+### host script; do not copy Python. Restate any checked fixture in Lean and Rust (169)
+
+- runs/observer_context_2026-11-15/astra_rank.py
+- runs/observer_context_2026-11-15/astra_review.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-15/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-01/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-02/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-03/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-04/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-05/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-06/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-07/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-08/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-09/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-10/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-11/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-12/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-13/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-14/attempt.py
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-15/attempt.py
+- runs/observer_context_2026-11-15/coverage_report.py
+- runs/observer_context_2026-11-15/extract_obligations.py
+- runs/observer_context_2026-11-15/fable_rank.py
+- runs/observer_context_2026-11-15/inventory_archive.py
+- runs/observer_context_2026-11-15/opus_batch.py
+- runs/observer_context_2026-11-15/probe_anthropic_balance.py
+- runs/observer_context_2026-11-15/reading_batch.py
+- runs/observer_context_2026-11-15/reading_wave2.py
+- runs/observer_context_2026-11-15/reading_wave3.py
+- runs/observer_context_2026-11-15/reconcile_opus.py
+- runs/observer_context_2026-11-15/reconcile_reading.py
+- runs/observer_context_2026-11-15/repair_note_digests.py
+- runs/observer_context_2026-11-15/replay_attempts.py
+- runs/observer_context_2026-11-15/sonnet_attempts.py
+- runs/observer_context_2026-11-15/watch_astra_response.py
+- runs/observer_context_2026-11-15/watch_astra_review.py
+- runs/observer_context_2026-11-15/watch_reading_batch.py
+
+### imported catalogue rows; not a theorem (27)
+
+- documentation/basis_addiction.jsonl
+- documentation/basis_cognitive_exploits.jsonl
+- documentation/basis_cognitive_science.jsonl
+- documentation/basis_cognitive_warfare.jsonl
+- documentation/basis_complex_systems.jsonl
+- documentation/basis_countries.jsonl
+- documentation/basis_death_and_dying.jsonl
+- documentation/basis_epistemology.jsonl
+- documentation/basis_flow_state.jsonl
+- documentation/basis_government.jsonl
+- documentation/basis_large_language_models.jsonl
+- documentation/basis_manifest.json
+- documentation/basis_mathematics.jsonl
+- documentation/basis_mi_al.jsonl
+- documentation/basis_news.jsonl
+- documentation/basis_number_as_universe.jsonl
+- documentation/basis_pedagogy.jsonl
+- documentation/basis_philosophy.jsonl
+- documentation/basis_physics.jsonl
+- documentation/basis_registry.json
+- documentation/basis_registry.md
+- documentation/basis_registry.yaml
+- documentation/basis_religion.jsonl
+- documentation/basis_semiotics.jsonl
+- documentation/basis_software_architecture_and_development.jsonl
+- documentation/basis_unification_chain.jsonl
+- documentation/universal_morphisms.jsonl
+
+### index prose; the modules and nodes are the claims (3)
+
+- dag/derivations/README.md
+- dag/README.md
+- lean4/README.md
+
+### lesson and media bundle; pedagogical prose is not a finite theorem (183)
+
+- documentation/pedagogy/8_levels_of_message_optimization_for_dating_apps.md
+- documentation/pedagogy/lesson_001/en/001_problems_basic.md
+- documentation/pedagogy/lesson_001/en/001.0_handout.md
+- documentation/pedagogy/lesson_001/en/001.0_master_outline.md
+- documentation/pedagogy/lesson_001/en/001.0_social_hooks.md
+- documentation/pedagogy/lesson_001/en/001.00_conventions_and_reference.md
+- documentation/pedagogy/lesson_001/en/001.01_point_space_adjunction.md
+- documentation/pedagogy/lesson_001/en/001.02_solution_axiomatic.md
+- documentation/pedagogy/lesson_001/en/001.03_solution_relational.md
+- documentation/pedagogy/lesson_001/en/001.04_we_choose_relational.md
+- documentation/pedagogy/lesson_001/en/001.05_first_distinction.md
+- documentation/pedagogy/lesson_001/en/001.06_first_relationship.md
+- documentation/pedagogy/lesson_001/en/001.07_first_structure.md
+- documentation/pedagogy/lesson_001/en/001.08_why_three_special.md
+- documentation/pedagogy/lesson_001/en/001.09_triangle_inequality.md
+- documentation/pedagogy/lesson_001/en/001.10_constraint_story.md
+- documentation/pedagogy/lesson_001/en/001.11_path_vs_circuit.md
+- documentation/pedagogy/lesson_001/en/001.12_why_closure_matters.md
+- documentation/pedagogy/lesson_001/en/001.13_two_nodes_no_left_right.md
+- documentation/pedagogy/lesson_001/en/001.14_three_nodes_orientation.md
+- documentation/pedagogy/lesson_001/en/001.15_orientation_binary.md
+- documentation/pedagogy/lesson_001/en/001.16_orientation_hierarchy.md
+- documentation/pedagogy/lesson_001/en/001.17_nature_principle.md
+- documentation/pedagogy/lesson_001/en/001.18_triangle_vs_square.md
+- documentation/pedagogy/lesson_001/en/001.19_n_minus_3_formula.md
+- documentation/pedagogy/lesson_001/en/001.20_deriving_n_minus_3.md
+- documentation/pedagogy/lesson_001/en/001.21_triangle_zero_dof.md
+- documentation/pedagogy/lesson_001/en/001.22_applications_rigidity.md
+- documentation/pedagogy/lesson_001/en/001.23_square_wobble.md
+- documentation/pedagogy/lesson_001/en/001.24_fix_square_triangulate.md
+- documentation/pedagogy/lesson_001/en/001.25_the_gap.md
+- documentation/pedagogy/lesson_001/en/001.26_gap_continuous.md
+- documentation/pedagogy/lesson_001/en/001.27_gap_and_angles.md
+- documentation/pedagogy/lesson_001/en/001.28_gap_becomes_theta.md
+- documentation/pedagogy/lesson_001/en/001.29_law_of_cosines_formula.md
+- documentation/pedagogy/lesson_001/en/001.30_law_of_cosines_rearranged.md
+- documentation/pedagogy/lesson_001/en/001.31_angle_computed.md
+- documentation/pedagogy/lesson_001/en/001.32_relational_interpretation.md
+- documentation/pedagogy/lesson_001/en/001.33_example_345.md
+- documentation/pedagogy/lesson_001/en/001.34_all_three_angles.md
+- documentation/pedagogy/lesson_001/en/001.35_dot_product.md
+- documentation/pedagogy/lesson_001/en/001.36_cross_product.md
+- documentation/pedagogy/lesson_001/en/001.37_cross_product_area.md
+- documentation/pedagogy/lesson_001/en/001.38_triangle_area_cross.md
+- documentation/pedagogy/lesson_001/en/001.39_angle_sum_theorem.md
+- documentation/pedagogy/lesson_001/en/001.40_angle_sum_proof.md
+- documentation/pedagogy/lesson_001/en/001.41_fits_flat.md
+- documentation/pedagogy/lesson_001/en/001.42_exterior_angles.md
+- documentation/pedagogy/lesson_001/en/001.43_what_if_not_pi.md
+- documentation/pedagogy/lesson_001/en/001.44_angle_deficit_curvature.md
+- documentation/pedagogy/lesson_001/en/001.45_spherical_triangles.md
+- documentation/pedagogy/lesson_001/en/001.46_hyperbolic_triangles.md
+- documentation/pedagogy/lesson_001/en/001.47_beyond_polygons.md
+- documentation/pedagogy/lesson_001/en/001.48_maxwell_count.md
+- documentation/pedagogy/lesson_001/en/001.49_maxwell_examples.md
+- documentation/pedagogy/lesson_001/en/001.50_three_regimes.md
+- documentation/pedagogy/lesson_001/en/001.51_maxwell_necessary.md
+- documentation/pedagogy/lesson_001/en/001.52_laman_condition.md
+- documentation/pedagogy/lesson_001/en/001.53_informationally_closed.md
+- documentation/pedagogy/lesson_001/en/001.54_all_properties.md
+- documentation/pedagogy/lesson_001/en/001.55_herons_formula.md
+- documentation/pedagogy/lesson_001/en/001.56_no_external_reference.md
+- documentation/pedagogy/lesson_001/en/001.57_3d_formula.md
+- documentation/pedagogy/lesson_001/en/001.58_tetrahedron.md
+- documentation/pedagogy/lesson_001/en/001.59_three_points_plane.md
+- documentation/pedagogy/lesson_001/en/001.60_two_angles_one_side.md
+- documentation/pedagogy/lesson_001/en/001.61_bits_of_triangle.md
+- documentation/pedagogy/lesson_001/en/001.62_information_compression.md
+- documentation/pedagogy/lesson_001/en/001.63_intrinsic_properties.md
+- documentation/pedagogy/lesson_001/en/001.64_extrinsic_properties.md
+- documentation/pedagogy/lesson_001/en/001.65_intrinsic_list.md
+- documentation/pedagogy/lesson_001/en/001.66_extrinsic_list.md
+- documentation/pedagogy/lesson_001/en/001.67_simplex_hierarchy.md
+- documentation/pedagogy/lesson_001/en/001.68_triangle_2_simplex.md
+- documentation/pedagogy/lesson_001/en/001.69_bloch_sphere_intro.md
+- documentation/pedagogy/lesson_001/en/001.70_two_parameters.md
+- documentation/pedagogy/lesson_001/en/001.71_states_as_points.md
+- documentation/pedagogy/lesson_001/en/001.72_triangles_on_bloch.md
+- documentation/pedagogy/lesson_001/en/001.73_regge_calculus_intro.md
+- documentation/pedagogy/lesson_001/en/001.74_edge_lengths_fundamental.md
+- documentation/pedagogy/lesson_001/en/001.75_curvature_from_triangles.md
+- documentation/pedagogy/lesson_001/en/001.76_gravity_is_geometry.md
+- documentation/pedagogy/lesson_001/en/001.77_why_start_here.md
+- documentation/pedagogy/lesson_001/en/001.78_minimal_building_block.md
+- documentation/pedagogy/lesson_001/en/001.79_everything_builds.md
+- documentation/pedagogy/lesson_001/en/001.80_relational_philosophy.md
+- documentation/pedagogy/lesson_001/en/001.81_quantum_triangle_teaser.md
+- documentation/pedagogy/lesson_001/en/001.82_superposition_two_corners.md
+- documentation/pedagogy/lesson_001/en/001.83_phase_third_angle.md
+- documentation/pedagogy/lesson_001/en/001.84_journey_begins.md
+- documentation/pedagogy/lesson_001/en/alignment_map.md
+- documentation/pedagogy/lesson_001/en/audit_v4.py
+- documentation/pedagogy/lesson_001/en/content_atoms/atoms_001_01_to_04.md
+- documentation/pedagogy/lesson_001/en/learning_objectives.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.01_the_foundational_problem.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.02_the_act_of_distinction.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.03_the_triangle_as_primitive.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.04_closure_and_circuits.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.05_direction_and_orientation.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.06_why_triangles_are_rigid.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.07_the_square_cannot_hold.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.08_information_content_basics.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.09_the_gap.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.1_what_is_a_triangle.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.10_law_of_cosines.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.11_the_dot_product.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.12_the_cross_product.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.13_angle_sum_and_flatness.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.14_curvature_teaser.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.15_general_graph_rigidity.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.16_informational_closure.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.17_3D_rigidity.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.18_maxwell_laman.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.19_three_points_define_a_plane.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.2_three_points_three_relationships.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.20_bits_of_a_triangle.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.21_intrinsic_vs_extrinsic.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.22_the_bloch_sphere.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.23_regge_calculus.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.24_the_deep_why.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.25_the_quantum_triangle.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.3_why_triangles_are_rigid.md
+- documentation/pedagogy/lesson_001/en/v1_archive/001.4_information_content.md
+- documentation/pedagogy/lesson_001/manim/classwork_tutorial.py
+- documentation/pedagogy/lesson_001/manim/media/Tex/69955f584abcfb9d.tex
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/DOFConcept/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LawOfCosinesPractice/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonIntro/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/1080p60/partial_movie_files/LessonSummary/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/classwork_tutorial/480p15/partial_movie_files/LessonIntro/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/threads_video/1920p60/partial_movie_files/ThreadsTriangle/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/tiktok_hook/1920p60/partial_movie_files/TriangleHook/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/BridgeTruss/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/DOFExplanation/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/MinimalComplete/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/Outro/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/PolygonDOF/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SpacetimeTriangulation/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/SquareVsTriangle/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/1080p60/partial_movie_files/ThreeEdgesLockAll/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/BridgeTruss/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/DOFExplanation/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/MinimalComplete/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/Outro/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/PolygonDOF/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SpacetimeTriangulation/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/SquareVsTriangle/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/media/videos/triangle_rigidity/480p15/partial_movie_files/ThreeEdgesLockAll/partial_movie_file_list.txt
+- documentation/pedagogy/lesson_001/manim/scenes.md
+- documentation/pedagogy/lesson_001/manim/threads_video.py
+- documentation/pedagogy/lesson_001/manim/tiktok_hook.py
+- documentation/pedagogy/lesson_001/manim/triangle_atoms.py
+- documentation/pedagogy/lesson_001/manim/triangle_rigidity.py
+- documentation/pedagogy/lesson_001/media/cheatsheet_001_07_to_001_16.md
+- documentation/pedagogy/lesson_001/media/cheatsheet_001_17_to_001_24.md
+- documentation/pedagogy/lesson_001/media/PRODUCTION_TEMPLATE.md
+- documentation/pedagogy/lesson_001/media/tt_001_01.md
+- documentation/pedagogy/lesson_001/media/tt_001_02.md
+- documentation/pedagogy/lesson_001/media/tt_001_03.md
+- documentation/pedagogy/lesson_001/media/tt_001_04.md
+- documentation/pedagogy/lesson_001/media/tt_001_05.md
+- documentation/pedagogy/lesson_001/media/tt_001_06.md
+- documentation/pedagogy/lesson_001/media/tt_001_07.md
+- documentation/pedagogy/lesson_001/media/tt_001_08.md
+- documentation/pedagogy/lesson_001/media/tt_001_09.md
+- documentation/pedagogy/lesson_001/media/tt_001_10.md
+- documentation/pedagogy/lesson_001/media/tt_001_11.md
+- documentation/pedagogy/lesson_001/media/tt_001_12.md
+- documentation/pedagogy/lesson_001/media/tt_001_13.md
+- documentation/pedagogy/lesson_001/media/tt_001_14.md
+- documentation/pedagogy/lesson_001/media/tt_001_15.md
+- documentation/pedagogy/lesson_001/media/tt_001_16.md
+- documentation/pedagogy/lesson_001/media/tt_001_17.md
+- documentation/pedagogy/lesson_001/media/tt_001_19.md
+- documentation/pedagogy/lesson_001/media/tt_001_20.md
+- documentation/pedagogy/lesson_001/media/tt_001_21.md
+- documentation/pedagogy/lesson_001/media/tt_001_23.md
+- documentation/pedagogy/lesson_001/media/tt_001_24.md
+- documentation/pedagogy/lesson_001/media/tt_001_25.md
+- documentation/pedagogy/lesson_001/media/yt_001_01_to_001_06.md
+- documentation/pedagogy/lesson_001/media/yt_001_07_to_001_16.md
+- documentation/pedagogy/lesson_001/media/yt_001_17_to_001_24.md
+- documentation/pedagogy/thinkers.md
+
+### narrative statistics; the arena crate is a separate milestone and these notes are not theorems (21)
+
+- documentation/code_arena/fixtures/baseline_ruling.json
+- documentation/code_arena/fixtures/hardened_l2_ruling.json
+- documentation/code_arena/fixtures/manipulated_honeypot_ruling.json
+- documentation/code_arena/fixtures/slander_bout_ruling.json
+- documentation/code_arena/README.md
+- documentation/code_arena/sample_deliberation_transcripts.md
+- documentation/code_arena/starvation_love_triangle_experiment.md
+- documentation/councils_and_sf86_stats/council_actors_317_stats.csv
+- documentation/councils_and_sf86_stats/council_actors_317_stats.json
+- documentation/councils_and_sf86_stats/council_aggregates_79.json
+- documentation/councils_and_sf86_stats/council_llm_harness.py
+- documentation/councils_and_sf86_stats/dossier_custody_manifest.json
+- documentation/councils_and_sf86_stats/live_paraphrase_evaluation.md
+- documentation/councils_and_sf86_stats/live_paraphrase_runs.jsonl
+- documentation/councils_and_sf86_stats/live_paraphrase_summary.json
+- documentation/councils_and_sf86_stats/README.md
+- documentation/councils_and_sf86_stats/run_live_paraphrase_study.py
+- documentation/councils_and_sf86_stats/sf86_cross_substrate_exemplars.json
+- documentation/councils_and_sf86_stats/sf86_cross_substrate_schema.json
+- documentation/councils_and_sf86_stats/test_council_llm_harness.py
+- documentation/councils_and_sf86_stats/verify_cogwar_estate.py
+
+### package manifest or generated lock; not a claim (6)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/pyproject.toml
+- atlas/archive/001_contextual_prediction_and_self_certification/pyproject.toml
+- atlas/archive/002_institutions_that_can_know/pyproject.toml
+- code/code_manipulation/Cargo.lock
+- code/divergence/Cargo.lock
+- code/rust/Cargo.lock
+
+### pedagogy site or handoff; not a new theorem. Triangle repair and the weight-versus-mix pair are already DER-51 and DER-173 (19)
+
+- dag/derivations/anomalon_pedagogy/aps/claude_handoff.md
+- dag/derivations/anomalon_pedagogy/aps/content_contract.md
+- dag/derivations/anomalon_pedagogy/aps/qm/companion.md
+- dag/derivations/anomalon_pedagogy/aps/qm/threads.md
+- dag/derivations/anomalon_pedagogy/aps/README.md
+- dag/derivations/anomalon_pedagogy/aps/review/lesson_001.md
+- dag/derivations/anomalon_pedagogy/aps/review/media_receipt.json
+- dag/derivations/anomalon_pedagogy/aps/review/report.md
+- dag/derivations/anomalon_pedagogy/aps/review/restoration.json
+- dag/derivations/anomalon_pedagogy/aps/review/source_manifest.json
+- dag/derivations/anomalon_pedagogy/aps/review/upstream_receipt.json
+- dag/derivations/anomalon_pedagogy/aps/site/build_receipt.json
+- dag/derivations/anomalon_pedagogy/aps/site/build.py
+- dag/derivations/anomalon_pedagogy/aps/site/content.json
+- dag/derivations/anomalon_pedagogy/aps/site/dist/explanation.md
+- dag/derivations/anomalon_pedagogy/aps/site/dist/mathematics.md
+- dag/derivations/anomalon_pedagogy/aps/site/README.md
+- dag/derivations/anomalon_pedagogy/aps/strategy.md
+- dag/derivations/anomalon_pedagogy/aps/test_aps.py
+
+### replay object outside the five fixture families (1)
+
+- runs/observer_context_2026-11-15/attempts/replay/replay.jsonl
+
+### repository boilerplate; no mathematical claim (10)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/LICENSE-CODE
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/LICENSE
+- atlas/archive/001_contextual_prediction_and_self_certification/LICENSE-CODE
+- atlas/archive/001_contextual_prediction_and_self_certification/LICENSE
+- atlas/archive/002_institutions_that_can_know/LICENSE-CODE
+- atlas/archive/002_institutions_that_can_know/LICENSE
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/LICENSE-CODE
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/LICENSE
+- LICENSE
+- README.md
+
+### source claim graph; do not merge into omega derivation_dag.json (1)
+
+- dag/derivation_dag.json
+
+### toolchain pin; omega stays leanprover/lean4:v4.33.0 and must not be bumped (6)
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/lean-toolchain
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/lean-toolchain
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/lean-toolchain
+- atlas/archive/002_institutions_that_can_know/lean4/lean-toolchain
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/lean-toolchain
+- lean4/lean-toolchain
+
+## Milestones
+
+35 milestones. One theme each. None is done. Expected new node ids for every milestone: next free in range (DER-10500 through DER-10999 or OWE-8000 through OWE-8999), unless a sibling milestone already allocated the same statement. Status is DERIVED only if the Lean proof meets the axiom rule; otherwise OWED or IMAGINED, with the reason in the statement.
+
+### M01 paper 000 relational memory and embedded limits
+
+- Files: 158.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/Paper000Relational.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper000Relational`.
+- Expected Rust check: `code/rust/tests/cw_paper000.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper000`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/communication_channels.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/deposit_paths.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/eis_verifier.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/exact_dual_witness_solver.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/finite_limits.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/higher_cell_async_hypergraph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/memory_cli.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/memory_machine.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/multi_agent_hypergraph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/residual_memory.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/rsi_eis_resources/__init__.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/rsi_eis_resources/eis_independence_vectors_v2.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/rsi_eis_resources/rust_eis_companion.rs
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/rsi_transition_harness.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/simplicial_complex.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/simplicial_rewiring.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/single_agent_graph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_architecture_and_value_objects.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_census_proof_scan.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_higher_cell_async.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_lean_formalization.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_memory_machine.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_multi_agent_hypergraph.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_non_monotonic_rewiring.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_residual_memory.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_rsi_impossible_lean_verification.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/code/tests/test_single_agent_transitions.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/descriptions.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/embedded_integration.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/embedded_literature.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/embedded_research.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/embedded_verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/equation_locations.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/history/1.1.0_embedded_verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/history/1.2.0_live_memory_verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/history/live_memory_verification_v1_2_1.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_sources.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial1/baseline.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial1/result.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial1/specimen.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial1/synthetic_source.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial2/baseline.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial2/learn.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial2/recall.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial2/result.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial2/specimen.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial2/synthetic_source.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/baseline.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/learn.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/recall.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/result.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/reuse.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/specimen.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/trial3/synthetic_source.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/live_memory.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway_verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway_verification.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/concurrent_checkout.patch
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_full_a_packaging.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_all.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_gateway_two.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_host_identity.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_named_a_packaging.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_quantum_integrations.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_quantum_library_stopped.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rop_check.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_integrations.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_libs_attempt_1.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_libs_attempt_2.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_libs.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_rust_remaining.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_source_tests_a_before_packaging_fix.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/native_source_tests_a.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/repair.patch
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/run_native_remaining_binaries.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/test_llm_gateway_pfp.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway/test_residual_memory.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/baseline_three.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/baseline_three.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/completely_positive_map.patch
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/exact_solver_gate.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/exact_solver_gate.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/full_a.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/gateway_memory.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/gateway_memory.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/host_build.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/host_build.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/named_a.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/quantum_hamiltonian.patch
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/quantum_integrations.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/quantum_integrations.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/quantum_release.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/quantum_release.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/repair_check.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/repair_check.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/rust_sources/completely_positive_map.rs
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/rust_sources/quantum_hamiltonian.rs
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/rust_sources/unitary_operator.rs
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_completion/unitary_operator.patch
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/numerical_verification.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/pre_integration_claim_ledger.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/pre_integration_monograph.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/references.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/render_build/xelatex.aux.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/render_build/xelatex.log.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/render_receipt.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/rendered_text.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/runtime_snapshot/llm_gateway.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/runtime_snapshot/memory_cli.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/runtime_snapshot/residual_memory.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/runtime_snapshot/synthetic_memory_experiment.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/docs/runtime_snapshot/test_residual_memory.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/axiom_report.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/Census.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/Core.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/axiom_report.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/baseline_inventory.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/Census.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/EmbeddedLimits.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/extension_plan.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/finite_limits.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/README.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/research_note.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/sources.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/test_finite_limits.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/verification.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/verify.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/full_axiom_report.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/FullCensus.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/lake-manifest.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/lakefile.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/LiveMemory.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/PrefixBounds.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/lean4/source_hashes.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/reading_guide.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/README.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_change_log.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_claim_ledger.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_math_spine.json
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_math_spine.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.md
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.tex
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.txt
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/scripts/build_pdf.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/scripts/obstruction-preamble.tex
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/scripts/paper_spine.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/scripts/regen_sha256sums.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/tools/rebuild_release.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/tools/replay_full_axiom_census.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/tools/replay_lean_axiom_census.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/tools/replay_live_memory_evidence.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/tools/verify_installed_wheel.py
+- atlas/archive/000_relational_reasoning_and_rsi_impossibility/verify_deposit.py
+
+### M02 paper 001 contextual prediction and self-certification
+
+- Files: 247.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/Paper001Contextual.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper001Contextual`.
+- Expected Rust check: `code/rust/tests/cw_paper001.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper001`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/001_contextual_prediction_and_self_certification/code/contextuality_lp.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/deposit_paths.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/epistemic_kernel.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/future_observation.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/memory_cli.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/residual_memory.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_certified_outcomes.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_companion_bridge.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_contextuality_lp.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_epistemic_kernel.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_residual_memory.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_review_boundaries.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/tests/test_uncertain_observations.py
+- atlas/archive/001_contextual_prediction_and_self_certification/code/uncertain_observation_example.py
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_change_log.md
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_math_spine.json
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_math_spine.md
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_monograph.md
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_monograph.tex
+- atlas/archive/001_contextual_prediction_and_self_certification/contextual_prediction_monograph.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/correction_review_sources.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/descriptions.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/embedded_integration.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/embedded_literature.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/embedded_research.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/embedded_verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/equation_locations.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/history/1.7.0_embedded_verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/history/1.8.0_live_memory_verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/history/live_memory_verification_v1_8_1.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/keywords.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_sources.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial1/baseline.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial1/result.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial1/specimen.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial1/synthetic_source.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial2/baseline.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial2/learn.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial2/recall.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial2/result.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial2/specimen.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial2/synthetic_source.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/baseline.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/learn.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/recall.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/result.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/reuse.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/specimen.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial3/synthetic_source.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory_verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/live_memory.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/lp_certificates.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/mechanization_map.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/mind_expansion_integration.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/mind_expansion_replay.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/mind_expansion_sources.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway_verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway_verification.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/concurrent_checkout.patch
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_all.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_gateway_two.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_host_identity.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_quantum_integrations.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_quantum_library_stopped.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rop_check.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_integrations.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_libs_attempt_1.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_libs_attempt_2.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_libs.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_rust_remaining.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_source_tests_b_before_packaging_fix.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/native_source_tests_b.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/repair.patch
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/run_native_remaining_binaries.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/test_llm_gateway_pfp.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/native_gateway/test_residual_memory.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/baseline_three.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/baseline_three.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/completely_positive_map.patch
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/exact_solver_gate.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/exact_solver_gate.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/full_b.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/gateway_memory.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/gateway_memory.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/host_build.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/host_build.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/named_b.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/quantum_hamiltonian.patch
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/quantum_integrations.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/quantum_integrations.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/quantum_release.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/quantum_release.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/repair_check.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/repair_check.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/rust_sources/completely_positive_map.rs
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/rust_sources/quantum_hamiltonian.rs
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/rust_sources/unitary_operator.rs
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/simplex_replay.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_completion/unitary_operator.patch
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/numerical_verification.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/precursor_change_log.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/precursor_legacy_float_kernel_listings.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/precursor_mechanization_map.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/precursor_monograph.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/precursor_readme.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/precursor_references.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/provenance.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/quick_start.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/references.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/render_build/xelatex.aux.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/render_build/xelatex.log.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/render_receipt.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/rendered_text.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/baseline_results.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/pdf_build.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/pdf_build.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/repaired_results.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/repaired_review.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/repaired_review.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_execution_replay.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_execution_replay.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_full_census.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_full_census.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_named_verified.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_named_verified.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_tests_verified.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/source_tests_verified.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_2026_10_23_checks/unchanged_proofs.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_corrections_source_hashes.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_response_2026_10_23.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_response_v1_5.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/review_response_v1_6.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/runtime_snapshot/llm_gateway.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/runtime_snapshot/memory_cli.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/runtime_snapshot/residual_memory.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/runtime_snapshot/synthetic_memory_experiment.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/runtime_snapshot/test_residual_memory.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/simplex_execution_cases.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/solver_provenance.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_consolidation.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_consolidation.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/convex_hull_lp.rs
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/projection/033_certified_adaptive_quantum_dynamics.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/projection/034_higher_cell_cochain_projection_and_retraction_dynamics.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/projection/projection_obstruction.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/contextual_prediction_review.tex
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/contextuality_lp_validation.patch
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/quantitative_prediction.py.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/README.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/run_review_checks.py.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/source_manifest.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/review/verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/mind_expansion/mind_extension_results.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/mind_expansion/mind_extension_tests.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/mind_expansion/minds_under_partial_observation.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/mind_expansion/README.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/mind_expansion/SHA256SUMS.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/standard_form_lp.rs
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/attachment_mapping.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/code/contextuality_lp.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/code/epistemic_kernel.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/code/future_observation.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/code/tests/test_companion_bridge.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/code/tests/test_contextuality_lp.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/code/tests/test_epistemic_kernel.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/contextual_prediction_v1_5_review.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/deposit_paths.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/independent_results.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/independent_review.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Bridge.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Census.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ContextualDuality.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Core.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ErrorBudget.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/FullCensus.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/RationalCertificates.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultI.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultII.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultIII.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultIV.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Simplex.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/SimplexDriver.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/manuscript/contextual_prediction_change_log.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/manuscript/contextual_prediction_math_spine.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/manuscript/contextual_prediction_math_spine.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/manuscript/contextual_prediction_monograph.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/manuscript/contextual_prediction_monograph.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/pasted_review.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/pytest_output.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/README.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/review_results.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/source_manifest.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/independent_results.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/independent_review.py
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/REVIEW.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/source_inventory.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/verification.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_lineage.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/source_verification_v1_8_3.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/uncertain_observation_replay.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/v1_5_review_sources.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/verification_run_v151.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/verification_run_v160_lean435.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/verification_run_v160.json
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/verification_v1_5_0.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/verification_v1_5_1.md
+- atlas/archive/001_contextual_prediction_and_self_certification/docs/verification.md
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/axiom_report.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/Bridge.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/Census.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/CertifiedOutcomes.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/Core.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/EmbeddedLimits.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/ErrorBudget.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/full_axiom_report.txt
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/FullCensus.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/lake-manifest.json
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/lakefile.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/LiveMemory.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/ResultI.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/ResultII.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/ResultIII.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/ResultIV.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/Simplex.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/SimplexDriver.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/source_hashes.json
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/vendor/lakefile.lean
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/vendor/manifest.json
+- atlas/archive/001_contextual_prediction_and_self_certification/lean4/vendor/README.md
+- atlas/archive/001_contextual_prediction_and_self_certification/reading_guide.md
+- atlas/archive/001_contextual_prediction_and_self_certification/README.md
+- atlas/archive/001_contextual_prediction_and_self_certification/scripts/build_deposit_zip.py
+- atlas/archive/001_contextual_prediction_and_self_certification/scripts/build_pdf.py
+- atlas/archive/001_contextual_prediction_and_self_certification/scripts/obstruction-preamble.tex
+- atlas/archive/001_contextual_prediction_and_self_certification/scripts/paper_spine.py
+- atlas/archive/001_contextual_prediction_and_self_certification/scripts/regen_sha256sums.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/generate_lp_certificates.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/rebuild_release.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/replay_full_axiom_census.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/replay_lean_axiom_census.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/replay_live_memory_evidence.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/replay_mind_expansion.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/replay_review_corrections.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/replay_simplex_implementation.py
+- atlas/archive/001_contextual_prediction_and_self_certification/tools/vendor_evidence.py
+- atlas/archive/001_contextual_prediction_and_self_certification/verify_deposit.py
+
+### M03 paper 002 institutions that can know
+
+- Files: 48.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/Paper002Institutions.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper002Institutions`.
+- Expected Rust check: `code/rust/tests/cw_paper002.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper002`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/002_institutions_that_can_know/CITATION.cff
+- atlas/archive/002_institutions_that_can_know/code/__init__.py
+- atlas/archive/002_institutions_that_can_know/code/deposit_paths.py
+- atlas/archive/002_institutions_that_can_know/code/tests/__init__.py
+- atlas/archive/002_institutions_that_can_know/contracts/anomalon_institutional_reasoning.contract.yaml
+- atlas/archive/002_institutions_that_can_know/docs/000_quick_start.md
+- atlas/archive/002_institutions_that_can_know/docs/claim_code_map.yaml
+- atlas/archive/002_institutions_that_can_know/docs/descriptions.md
+- atlas/archive/002_institutions_that_can_know/docs/docx_receipt.json
+- atlas/archive/002_institutions_that_can_know/docs/equation_locations.json
+- atlas/archive/002_institutions_that_can_know/docs/inspection_register.json
+- atlas/archive/002_institutions_that_can_know/docs/keywords.md
+- atlas/archive/002_institutions_that_can_know/docs/lean_claim_map.md
+- atlas/archive/002_institutions_that_can_know/docs/python_execution.json
+- atlas/archive/002_institutions_that_can_know/docs/references.md
+- atlas/archive/002_institutions_that_can_know/docs/render_receipt.json
+- atlas/archive/002_institutions_that_can_know/docs/rendered_text.txt
+- atlas/archive/002_institutions_that_can_know/docs/source_custody.json
+- atlas/archive/002_institutions_that_can_know/docs/supplied_source_register.json
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_change_log.md
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_claim_ledger.md
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_math_spine.json
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_math_spine.md
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_monograph.tex
+- atlas/archive/002_institutions_that_can_know/institutions_that_can_know_monograph.txt
+- atlas/archive/002_institutions_that_can_know/lean4/axiom_report.txt
+- atlas/archive/002_institutions_that_can_know/lean4/Census.lean
+- atlas/archive/002_institutions_that_can_know/lean4/full_axiom_report.txt
+- atlas/archive/002_institutions_that_can_know/lean4/FullCensus.lean
+- atlas/archive/002_institutions_that_can_know/lean4/lake-manifest.json
+- atlas/archive/002_institutions_that_can_know/lean4/lakefile.lean
+- atlas/archive/002_institutions_that_can_know/lean4/source_hashes.json
+- atlas/archive/002_institutions_that_can_know/public_export/run_notebook.bat
+- atlas/archive/002_institutions_that_can_know/public_export/run_notebook.sh
+- atlas/archive/002_institutions_that_can_know/reading_guide.md
+- atlas/archive/002_institutions_that_can_know/README.md
+- atlas/archive/002_institutions_that_can_know/scripts/build_pdf.py
+- atlas/archive/002_institutions_that_can_know/scripts/obstruction-preamble.tex
+- atlas/archive/002_institutions_that_can_know/scripts/paper_spine.py
+- atlas/archive/002_institutions_that_can_know/tools/build_docx.py
+- atlas/archive/002_institutions_that_can_know/tools/check_contract.py
+- atlas/archive/002_institutions_that_can_know/tools/rebuild_release.py
+- atlas/archive/002_institutions_that_can_know/tools/replay_full_axiom_census.py
+- atlas/archive/002_institutions_that_can_know/tools/replay_lean_axiom_census.py
+- atlas/archive/002_institutions_that_can_know/tools/replay_notebook.py
+- atlas/archive/002_institutions_that_can_know/tools/run_checks.py
+- atlas/archive/002_institutions_that_can_know/tools/verify_package.py
+- atlas/archive/002_institutions_that_can_know/verify_deposit.py
+
+### M04 paper 003 Bell extensions and research history
+
+- Files: 124.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/Paper003Bell.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Paper003Bell`.
+- Expected Rust check: `code/rust/tests/cw_paper003.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_paper003`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.tex
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/axiom_census.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/CHANGELOG.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/claim_ledger.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/chain_comparisons.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/chained_quantum.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/contextual_fraction.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/generate_contextual_fraction_certificates.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/quantum_evolution.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/reproduce_examples.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/review_certificates.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/smoothed_gram.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/smoothed_quantum.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_chain_comparisons.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_chained_quantum.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_contextual_fraction.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_quantum_evolution.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_review_certificates.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/code/tests/test_smoothed_gram.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/data/contextual_fraction_certificates.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/data/five_setting_certificates.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.10.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.11.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.12.0_interrupted.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.12.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.13.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.9.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.10.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.11.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.12.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.13.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.9.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/full_copy_extraction_v0.9.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/release_verification_v0.9.0.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/claim_code_map.yaml
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/contextuality_side_note.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/continuum_shadow_note.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/formal_entrypoint_types.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/formalization.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/pdf_build_receipt.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/review_assimilation.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/smoothed_family_derivation.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_custody.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/bell_rsi_asi_projection_residuals.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/complete_v0_6_review.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/audit_rnd2.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/math_notes.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/verify_cf2n.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/projection_retraction_obstruction_notes.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/projection_retraction_obstruction_pasted.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/v0_6_followup_replay_review.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/verify_obstruction.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/wdp_continuum/coda_cs_q_bridge.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/wdp_continuum/coda_cs.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/wdp_continuum/cs_q_presentation_completion.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/verification.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/wdp_continuum_sources.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/axiom_report.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/BinaryScenarios.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAnalysis.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedData.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedQuantum.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainWitness.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Clifford.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CliffordObservables.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ComparisonData.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContinuumShadows.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ConvexDistance.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLifting.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLimits.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleParity.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CyclicProfile.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Dynamics.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveQuantum.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FullChainBounds.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/GHZEvolution.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/GramQuantum.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Integral.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/LinearProgramming.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/LocalGram.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/MaximallyEntangled.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/PlanarQuantum.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Polyhedral.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/PolyhedralProjection.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Quantum.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumComparisons.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumExample.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumMeasurement.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumState.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumTrace.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumWindows.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/RampSums.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Repair.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/RepairGeometry.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ScenarioRestriction.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Separable.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SignedDuality.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedComparison.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedFamily.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/TangentCone.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/build_report.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/Census.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/lake-manifest.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/lakefile.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/vendor/lakefile.lean
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/lean4/vendor/manifest.json
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/pytest.ini
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/reading_guide.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/README.md
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/requirements.txt
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/scripts/build_paper_artifacts.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/scripts/preamble.tex
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/tools/explore_complete_chains.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/tools/generate_comparison_fixture.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/tools/package.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/tools/replay_lean.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/tools/verify_five_fixture.py
+- atlas/archive/003_bell_positive_extensions_and_projection_residuals/verify_deposit.py
+
+### M05 papers 004-008 institutional, warfare, observer, and first-contact drafts
+
+- Files: 31.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/Papers004to008.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Papers004to008`.
+- Expected Rust check: `code/rust/tests/cw_papers004.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_papers004`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/004_institutional_knowledge_and_witnessed_difference/dating_message_optimization_8_levels.md
+- atlas/archive/004_institutional_knowledge_and_witnessed_difference/README.md
+- atlas/archive/004_institutional_knowledge_and_witnessed_difference/sources/00_supplied_synthesis.md
+- atlas/archive/004_institutional_knowledge_and_witnessed_difference/sources/cognitive_warfare_research_expansion_2026-10-31.md
+- atlas/archive/004_institutional_knowledge_and_witnessed_difference/sources/dating_message_optimization_8_levels.original.md
+- atlas/archive/004_institutional_knowledge_and_witnessed_difference/sources/proof_knowledge_obligations_mvp_implemented.md
+- atlas/archive/005_cognitive_warfare_and_optimization/case_contract.md
+- atlas/archive/005_cognitive_warfare_and_optimization/catalogue_audit.json
+- atlas/archive/005_cognitive_warfare_and_optimization/dag.json
+- atlas/archive/005_cognitive_warfare_and_optimization/dag.md
+- atlas/archive/005_cognitive_warfare_and_optimization/gemini_source.txt
+- atlas/archive/005_cognitive_warfare_and_optimization/native_source_pins.json
+- atlas/archive/005_cognitive_warfare_and_optimization/README.md
+- atlas/archive/005_cognitive_warfare_and_optimization/review.md
+- atlas/archive/005_cognitive_warfare_and_optimization/source_manifest.json
+- atlas/archive/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py
+- atlas/archive/006_uncertainty_abstraction_and_observer_limits/README.md
+- atlas/archive/007_mathematics_without_a_human_container/code/architectures.py
+- atlas/archive/007_mathematics_without_a_human_container/code/obs_factor.py
+- atlas/archive/007_mathematics_without_a_human_container/README.md
+- atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json
+- atlas/archive/007_mathematics_without_a_human_container/receipts/obs_factor_output.json
+- atlas/archive/007_mathematics_without_a_human_container/receipts/observer_bridge_axioms.txt
+- atlas/archive/007_mathematics_without_a_human_container/receipts/verification.json
+- atlas/archive/008_carrier_relative_first_contact/lean/CarrierBridge.lean
+- atlas/archive/008_carrier_relative_first_contact/lean/WTFATA.lean
+- atlas/archive/008_carrier_relative_first_contact/README.md
+- atlas/archive/008_carrier_relative_first_contact/receipts/carrier_bridge_axioms.txt
+- atlas/archive/008_carrier_relative_first_contact/receipts/verification.json
+- atlas/archive/008_carrier_relative_first_contact/receipts/wtfata_axioms.txt
+- atlas/archive/008_carrier_relative_first_contact/sources/WTFATA.lean
+
+### M06 papers 009-014 warrant, inquiry, correction, and evaluation drafts
+
+- Files: 65.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/Papers009to014.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.Papers009to014`.
+- Expected Rust check: `code/rust/tests/cw_papers009.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_papers009`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/code/__init__.py
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/code/assertion_audit.py
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/code/blind_source_experiment.py
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/code/epistemic_witnesses.py
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/code/__init__.py
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/code/process_witness_check.py
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures/negative.json
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures/positive.json
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/lean4/ProcessWitnessEdition.lean
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/README.md
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/receipts/process_witness_axioms.txt
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/editions/0.2/receipts/process_witness_receipt.json
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/lean/WarrantAndDeception.lean
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/README.md
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/receipts/blind_source_experiment.json
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/receipts/epistemic_witnesses.json
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/receipts/warrant_and_deception_axioms.txt
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/sources/README.md
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/sources/review_provenance.json
+- atlas/archive/009_compressed_assertions_and_epistemic_integrity/v0.2/process_witness_separation.md
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/anomalon_pedagogy_strategy.md
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/code/__init__.py
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/code/situated_inquiry_check.py
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/receipts/situated_inquiry_axioms.txt
+- atlas/archive/010_situated_inquiry_coupling_feedback_and_retained_distinctions/receipts/situated_inquiry_receipt.json
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/code/__init__.py
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/code/institutional_correction_check.py
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/code/__init__.py
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/code/suppression_check.py
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/fixtures/negative.json
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/fixtures/positive.json
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/README.md
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/receipts/suppression_axioms.txt
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/receipts/suppression_receipt.json
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/README.md
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/receipts/institutional_correction_axioms.txt
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/receipts/institutional_correction_receipt.json
+- atlas/archive/011_institutions_shared_warrant_and_suppression_of_correction/v0.2/suppression_detection.md
+- atlas/archive/012_witnessed_constraint_guided_repair/readme.md
+- atlas/archive/012_witnessed_constraint_guided_repair/sources/levin-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md
+- atlas/archive/012_witnessed_constraint_guided_repair/sources/levin-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md
+- atlas/archive/012_witnessed_constraint_guided_repair/sources/observer_relative_presentation_nonidentifiability_2026-10-30.md
+- atlas/archive/012_witnessed_constraint_guided_repair/sources/orpni-002_contextual_presentations_invariance_institutions_2026-10-30.md
+- atlas/archive/012_witnessed_constraint_guided_repair/sources/proof_knowledge_obligations_mvp.md
+- atlas/archive/013_same_assertion_benchmark/code/__init__.py
+- atlas/archive/013_same_assertion_benchmark/code/same_assertion_check.py
+- atlas/archive/013_same_assertion_benchmark/fixtures/negative.json
+- atlas/archive/013_same_assertion_benchmark/fixtures/positive.json
+- atlas/archive/013_same_assertion_benchmark/lean4/SameAssertion.lean
+- atlas/archive/013_same_assertion_benchmark/README.md
+- atlas/archive/013_same_assertion_benchmark/receipts/same_assertion_axioms.txt
+- atlas/archive/013_same_assertion_benchmark/receipts/same_assertion_receipt.json
+- atlas/archive/014_evaluation_authority_separation/code/__init__.py
+- atlas/archive/014_evaluation_authority_separation/code/evaluation_separation_check.py
+- atlas/archive/014_evaluation_authority_separation/fixtures/negative.json
+- atlas/archive/014_evaluation_authority_separation/fixtures/positive.json
+- atlas/archive/014_evaluation_authority_separation/lean4/EvaluationSeparation.lean
+- atlas/archive/014_evaluation_authority_separation/README.md
+- atlas/archive/014_evaluation_authority_separation/receipts/evaluation_separation_axioms.txt
+- atlas/archive/014_evaluation_authority_separation/receipts/evaluation_separation_receipt.json
+- lean4/WarrantManipulationResiduals.lean
+
+### M07 research dossiers, curriculum, and archive indexes
+
+- Files: 210.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ResearchDossiers.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ResearchDossiers`.
+- Expected Rust check: `code/rust/tests/cw_research_dossiers.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_research_dossiers`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/archive/documents/cognition_evidence_curriculum/Textbook-00-Index-and-Curriculum.md
+- atlas/archive/documents/cognition_evidence_curriculum/Textbook-01-Foundations-of-4E-and-5E-Cognition.md
+- atlas/archive/documents/cognition_evidence_curriculum/Textbook-02-Anatomy-of-Cognitive-Warfare-and-Exploits.md
+- atlas/archive/documents/cognition_evidence_curriculum/Textbook-03-Case-Studies-and-Scam-Architectures.md
+- atlas/archive/documents/cognition_evidence_curriculum/Textbook-04-Recognition-Detection-and-Counter-Operations.md
+- atlas/archive/documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md
+- atlas/archive/documents/README.md
+- atlas/archive/papers_009_011.md
+- atlas/archive/papers_013_014.md
+- atlas/archive/proposal_sources.md
+- atlas/archive/README.md
+- atlas/archive/research/2026_10_22_embedded_limits/README.md
+- atlas/archive/research/2026_10_23_contextual_review/supplied_packet/independent_results.json
+- atlas/archive/research/2026_10_23_contextual_review/supplied_packet/independent_review.py
+- atlas/archive/research/2026_10_23_contextual_review/supplied_packet/REVIEW.txt
+- atlas/archive/research/2026_10_23_contextual_review/supplied_packet/source_inventory.json
+- atlas/archive/research/2026_10_23_contextual_review/supplied_packet/verification.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/archive_build.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/archive_build.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/baseline_results.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/baseline_review.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/baseline_review.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/check_cold_seal.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/check_proof_identity.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_deposit_lean.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_deposit_lean.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_extract.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_extract.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_extraction.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_final_seal.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_future_reproduction.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_future_reproduction.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_independent_results.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_independent_review.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_independent_review.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_original_seal.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_reproduction.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_seal.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_seal.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_tests.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/cold_tests.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/execution_refresh.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/execution_refresh.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/extract_release.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/final_receipt.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/fixture_refresh.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/fixture_refresh.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/pdf_build.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/pdf_build.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/pdf_preview.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/pdf_preview.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/preview_pdf.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/proof_identity.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/proof_identity.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/record_source.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/repaired_results.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/repaired_review.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/repaired_review.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/reproduce_future.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/review_regressions.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/review_regressions.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/run_check.py
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_deposit.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_deposit.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_execution_replay.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_execution_replay.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_full_census.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_full_census.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_named_census.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_named_census.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_named_final.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_named_final.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_named_verified.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_named_verified.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_final.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_final.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_release.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_release.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_sealed.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_sealed.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_verified.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests_verified.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/source_tests.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/spine_sync.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/spine_sync.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/uncertainty_binding.json
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/uncertainty_binding.txt
+- atlas/archive/research/2026_10_23_contextual_review/verification_logs/unchanged_proofs.json
+- atlas/archive/research/2026_10_23_contextual_review/verification.json
+- atlas/archive/research/2026_10_23_contextual_review/verification.md
+- atlas/archive/research/2026_10_23_embedded_integration_release.json
+- atlas/archive/research/2026_10_23_institutions/format_and_wheel_checks.json
+- atlas/archive/research/2026_10_23_institutions/pinned_design_sources/council_model_reconciliation.md
+- atlas/archive/research/2026_10_23_institutions/pinned_design_sources/plan_anomalon_councils_engine_integration.md
+- atlas/archive/research/2026_10_23_institutions/README.md
+- atlas/archive/research/2026_10_23_institutions/source_custody.json
+- atlas/archive/research/2026_10_23_institutions/supplied_cover_note.txt
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/anomalon_institutional_reasoning.contract.yaml
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/execution_receipt.json
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/institutional_reasoning.py
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/institutions_that_can_know.md
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/README.md
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/source_register.json
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/test_institutional_reasoning.py
+- atlas/archive/research/2026_10_23_institutions/supplied_packet/test_run.txt
+- atlas/archive/research/2026_10_23_institutions/verification_logs/cold_mutation_rejected.txt
+- atlas/archive/research/2026_10_23_institutions/verification_logs/cold_rebuild.txt
+- atlas/archive/research/2026_10_23_institutions/verification_logs/cold_restored.txt
+- atlas/archive/research/2026_10_23_institutions/verification_logs/cold_unsealed_file_rejected.txt
+- atlas/archive/research/2026_10_23_institutions/verification_logs/cold_verification.txt
+- atlas/archive/research/2026_10_23_institutions/verification_logs/source_verification.txt
+- atlas/archive/research/2026_10_23_institutions/verification.json
+- atlas/archive/research/2026_10_23_institutions/verification.md
+- atlas/archive/research/2026_10_23_live_memory_release.json
+- atlas/archive/research/2026_10_23_native_gateway_release.json
+- atlas/archive/research/2026_10_23_numerical_completion_and_projection_release.json
+- atlas/archive/research/2026_10_23_numerical_completion_and_projection_release.md
+- atlas/archive/research/2026_10_23_rsi_review/baseline_review.json
+- atlas/archive/research/2026_10_23_rsi_review/baseline_review.txt
+- atlas/archive/research/2026_10_23_rsi_review/before_hashes.json
+- atlas/archive/research/2026_10_23_rsi_review/eis_independence_vectors_v1.json
+- atlas/archive/research/2026_10_23_rsi_review/pasted_review.txt
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/proc_path_shim.c
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/reproduce_findings.py
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/review_probes.json
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/REVIEW_README.txt
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt
+- atlas/archive/research/2026_10_23_rsi_review/supplied_packet/source_receipt.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/apply_repairs.py
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/baseline_review.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/baseline_review.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/canonical_rebuild.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/canonical_rebuild.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_deposit.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_deposit.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_full.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_full.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_named.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_named.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_replay_result.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_replay.py
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_tests.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_tests.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_wheel_result.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_wheel.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_wheel.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_zip.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/clean_zip.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/final_archive.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/final_archive.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/final_named_census.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/final_named_census.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/full_census.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/full_census.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/full_source_tests.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/full_source_tests.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/inspect_render.py
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/installed_wheel_result.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/installed_wheel_retry.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/installed_wheel_retry.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/installed_wheel.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/installed_wheel.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/lean_initial.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/lean_initial.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/lean_prefix.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/lean_prefix.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/record_verification.py
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/review_regressions.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/review_regressions.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/run_check.py
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/spine_sync.json
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/spine_sync.txt
+- atlas/archive/research/2026_10_23_rsi_review/verification_logs/update_documents.py
+- atlas/archive/research/2026_10_23_rsi_review/verification.json
+- atlas/archive/research/2026_10_23_rsi_review/verification.md
+- atlas/archive/research/2026_11_12_container_review/php_case_note.md
+- atlas/archive/research/2026_11_12_container_review/README.md
+- atlas/archive/research/2026_11_12_container_review/receipts/final_verification.json
+- atlas/archive/research/2026_11_12_container_review/receipts/inquiry_boundary.json
+- atlas/archive/research/2026_11_12_container_review/receipts/paper002_lean.json
+- atlas/archive/research/2026_11_12_container_review/receipts/paper002_package.json
+- atlas/archive/research/2026_11_12_container_review/receipts/paper002_python.json
+- atlas/archive/research/2026_11_12_container_review/receipts/paper006.json
+- atlas/archive/research/2026_11_12_container_review/receipts/papers007_008.json
+- atlas/archive/research/2026_11_12_container_review/receipts/repository.json
+- atlas/archive/research/2026_11_12_container_review/return_to_chatgpt.md
+- atlas/archive/research/2026_11_12_container_review/sources/remote_snapshot.json
+- atlas/archive/research/2026_11_12_container_review/sources/source_manifest.json
+- atlas/archive/research/2026_11_12_container_review/test_matrix.md
+- atlas/archive/research/rsi_minimum_example_v0_1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/goal_dag.jsonl
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_000730_round_1_quantum_relational_axioms_and_povm_finitude_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_003918_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_005325_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_005630_round_4_round_4_synthesis_and_executable_verification_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_010713_round_5_round_5_implementation_and_proof_discharge_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_010917_round_5_round_5_implementation_and_proof_discharge_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/outputs/20261017_011703_round_5_round_5_implementation_and_proof_discharge_claude-fable-5-1.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/REVIEW_CORRECTIONS_2026_10_24.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/round_1_quantum_relational_axioms_and_povm_finitude.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/round_2_purity_dissipation_and_baker_transcendence.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/round_3_contextuality_simplicial_coboundary_defect.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/round_4_synthesis_and_executable_verification.md
+- atlas/archive/research/source_repo_support/quantum_relational_rsi/round_5_implementation_and_proof_discharge.md
+- atlas/archive/rsi_and_bell_packages.md
+- atlas/archive/rsi_and_bell_reading.md
+- atlas/archive/rsi_large_archives.md
+
+### M08 atlas spine manuscript and claim ledger
+
+- Files: 3.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/AtlasSpineLinks.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.AtlasSpineLinks`.
+- Expected Rust check: `code/rust/tests/cw_atlas_spine.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_atlas_spine`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- atlas/atlas_change_log.md
+- atlas/atlas_claim_ledger.md
+- atlas/atlas.md
+
+### M09 code manipulation arena
+
+- Files: 8.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/CodeArena.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.CodeArena`.
+- Expected Rust check: `code/rust/tests/cw_code_arena.rs`.
+- Done test: `cargo test --offline --manifest-path code/code_manipulation/Cargo.toml && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_code_arena`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/code_manipulation/Cargo.toml
+- code/code_manipulation/src/bin/code_manipulation_arena.rs
+- code/code_manipulation/src/council_mirror.rs
+- code/code_manipulation/src/fast_honeypot.rs
+- code/code_manipulation/src/lib.rs
+- code/code_manipulation/src/matrix.rs
+- code/code_manipulation/src/test_suite.rs
+- code/code_manipulation/tests/arena_integration.rs
+
+### M10 perception divergence cascades
+
+- Files: 7.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/PerceptionDivergence.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.PerceptionDivergence`.
+- Expected Rust check: `code/rust/tests/cw_divergence.rs`.
+- Done test: `cargo test --offline --manifest-path code/divergence/Cargo.toml && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_divergence`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/divergence/Cargo.toml
+- code/divergence/src/bhw.rs
+- code/divergence/src/bin/divergence.rs
+- code/divergence/src/challenger.rs
+- code/divergence/src/kuran.rs
+- code/divergence/src/lib.rs
+- code/divergence/tests/challenger.rs
+
+### M11 deficiency LP and bounded loss
+
+- Files: 17.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/DeficiencyLp.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.DeficiencyLp`.
+- Expected Rust check: `code/rust/tests/cw_deficiency_lp.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_deficiency_lp`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/rust/src/bounded_loss.rs
+- code/rust/src/deficiency_lp.rs
+- code/rust/src/deficiency_lp/compression.rs
+- code/rust/src/deficiency_lp/decision.rs
+- code/rust/src/deficiency_lp/least_favorable.rs
+- code/rust/src/deficiency_lp/simplex.rs
+- code/rust/src/deficiency_lp/support_erasure.rs
+- code/rust/tests/bounded_loss.rs
+- code/rust/tests/deficiency_composition.rs
+- code/rust/tests/deficiency_decision.rs
+- code/rust/tests/deficiency_lp.rs
+- code/rust/tests/deficiency_simplex.rs
+- code/rust/tests/deficiency.rs
+- code/rust/tests/least_favorable.rs
+- code/rust/tests/primal_slacks.rs
+- code/rust/tests/prior_deficiency.rs
+- code/rust/tests/task_compression.rs
+
+### M12 probabilistic gluing and cycle repair
+
+- Files: 22.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ProbabilisticGluing.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ProbabilisticGluing`.
+- Expected Rust check: `code/rust/tests/cw_probabilistic_gluing.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_probabilistic_gluing`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/rust/src/archived_born_support.rs
+- code/rust/src/binary_cycle_feasibility.rs
+- code/rust/src/constraint_triangle.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/biased_cycle.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/common_separator.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/componentwise.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/elimination.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/forest_repair.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/running_intersection.rs
+- code/rust/src/deficiency_lp/probabilistic_gluing/separator_packing.rs
+- code/rust/src/odd_cycle_repair.rs
+- code/rust/src/one_click_gluing.rs
+- code/rust/src/rational_chsh_gluing.rs
+- code/rust/tests/archived_born_support.rs
+- code/rust/tests/biased_cycle.rs
+- code/rust/tests/binary_cycle_feasibility.rs
+- code/rust/tests/constraint_triangle.rs
+- code/rust/tests/odd_cycle_repair.rs
+- code/rust/tests/one_click_gluing.rs
+- code/rust/tests/probabilistic_gluing.rs
+- code/rust/tests/rational_chsh_gluing.rs
+
+### M13 cochain and context boundaries
+
+- Files: 6.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/CochainBoundary.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.CochainBoundary`.
+- Expected Rust check: `code/rust/tests/cw_cochain_boundary.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_cochain_boundary`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/rust/src/cochain_exactness.rs
+- code/rust/src/context_graph_boundary.rs
+- code/rust/src/finite_support_gluing.rs
+- code/rust/tests/cochain_exactness.rs
+- code/rust/tests/context_graph_boundary.rs
+- code/rust/tests/finite_support_gluing.rs
+
+### M14 guarded query and latency planning
+
+- Files: 17.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/GuardedQuery.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.GuardedQuery`.
+- Expected Rust check: `code/rust/tests/cw_guarded_query.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_guarded_query`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/rust/src/adaptive_queries.rs
+- code/rust/src/bin/replay_inquiry_boundary.rs
+- code/rust/src/certified_guarded_transition_planner.rs
+- code/rust/src/guarded_updates.rs
+- code/rust/src/intervention_planning.rs
+- code/rust/src/latency_endpoints.rs
+- code/rust/src/prefix_budget.rs
+- code/rust/src/process_clock.rs
+- code/rust/tests/adaptive_queries.rs
+- code/rust/tests/certified_guarded_transition_planner.rs
+- code/rust/tests/future_equivalence_partition.rs
+- code/rust/tests/future_memory.rs
+- code/rust/tests/guarded_updates.rs
+- code/rust/tests/inquiry_boundary.rs
+- code/rust/tests/intervention_planning.rs
+- code/rust/tests/latency_endpoints.rs
+- code/rust/tests/prefix_budget.rs
+
+### M15 report fibers, memory, and ranking
+
+- Files: 15.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReportFibers.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReportFibers`.
+- Expected Rust check: `code/rust/tests/cw_report_fibers.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_report_fibers`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/rust/src/checked_archive.rs
+- code/rust/src/fiber_minimax.rs
+- code/rust/src/joint_report_stopping.rs
+- code/rust/src/memory_updates.rs
+- code/rust/src/report_fibers.rs
+- code/rust/src/report_grounded_ranking.rs
+- code/rust/src/shared_report_ranking.rs
+- code/rust/tests/checked_archive.rs
+- code/rust/tests/distinguishing_update_words.rs
+- code/rust/tests/fiber_minimax.rs
+- code/rust/tests/joint_report_stopping.rs
+- code/rust/tests/memory_updates.rs
+- code/rust/tests/report_fibers.rs
+- code/rust/tests/report_grounded_ranking.rs
+- code/rust/tests/shared_report_ranking.rs
+
+### M16 synthetic trials and repository audit
+
+- Files: 61.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/SyntheticTrials.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.SyntheticTrials`.
+- Expected Rust check: `code/rust/tests/cw_synthetic_trials.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_synthetic_trials`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- code/rust/Cargo.toml
+- code/rust/src/bin/audit_cogwar/catalogue.rs
+- code/rust/src/bin/audit_cogwar/main.rs
+- code/rust/src/bin/audit_cogwar/planning.rs
+- code/rust/src/bin/audit_cogwar/strict_json.rs
+- code/rust/src/bin/classify_derivation_units/main.rs
+- code/rust/src/bin/economics_benchmark.rs
+- code/rust/src/bin/finite_decisions_demo.rs
+- code/rust/src/bin/longitudinal.rs
+- code/rust/src/bin/proof_knowledge_obligations.rs
+- code/rust/src/bin/ranking_experiment.rs
+- code/rust/src/bin/ranking_worker.rs
+- code/rust/src/bin/replay_observer_context.rs
+- code/rust/src/bin/replay_papers_007_008/censuses.rs
+- code/rust/src/bin/replay_papers_007_008/lean_replay.rs
+- code/rust/src/bin/replay_papers_007_008/main.rs
+- code/rust/src/bin/replay_reserve_obligations.rs
+- code/rust/src/bin/taxonomy/mod.rs
+- code/rust/src/bin/verify_atlas/archive.rs
+- code/rust/src/bin/verify_atlas/graph.rs
+- code/rust/src/bin/verify_atlas/main.rs
+- code/rust/src/bin/verify_atlas/markdown.rs
+- code/rust/src/bin/verify_atlas/reading_log.rs
+- code/rust/src/bin/verify_atlas/schema.rs
+- code/rust/src/bin/verify_repository/axioms.rs
+- code/rust/src/bin/verify_repository/commands.json
+- code/rust/src/bin/verify_repository/main.rs
+- code/rust/src/bin/verify_repository/receipts.rs
+- code/rust/src/economics_benchmark.rs
+- code/rust/src/economics_benchmark/accounts.rs
+- code/rust/src/economics_benchmark/evidence.rs
+- code/rust/src/economics_benchmark/files.rs
+- code/rust/src/economics_benchmark/schedule.rs
+- code/rust/src/economics_benchmark/validation.rs
+- code/rust/src/finite_decisions.rs
+- code/rust/src/finite_decisions/canonical_json.rs
+- code/rust/src/finite_decisions/oracle.rs
+- code/rust/src/finite_decisions/replay.rs
+- code/rust/src/lib.rs
+- code/rust/src/longitudinal.rs
+- code/rust/src/longitudinal/archive.rs
+- code/rust/src/longitudinal/checker.rs
+- code/rust/src/longitudinal/design.rs
+- code/rust/src/longitudinal/producer.rs
+- code/rust/src/minimum_rsi.rs
+- code/rust/src/proof_obligations.rs
+- code/rust/src/ranking_campaign.rs
+- code/rust/src/ranking_campaign/accounts.rs
+- code/rust/src/ranking_campaign/archive.rs
+- code/rust/src/ranking_campaign/replay.rs
+- code/rust/src/ranking_campaign/worker.rs
+- code/rust/src/ranking_tasks.rs
+- code/rust/src/ranking_trial.rs
+- code/rust/src/ranking_worker.rs
+- code/rust/src/recorded_random.rs
+- code/rust/tests/economics_benchmark.rs
+- code/rust/tests/finite_decisions.rs
+- code/rust/tests/longitudinal.rs
+- code/rust/tests/minimum_rsi.rs
+- code/rust/tests/proof_obligations.rs
+- code/rust/tests/ranking_public_features.rs
+
+### M17 claim graph, catalogue, and axiom census
+
+- Files: 1.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/UnitCatalogue.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.UnitCatalogue`.
+- Expected Rust check: `code/rust/tests/cw_unit_catalogue.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_unit_catalogue`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- dag/derivation_unit_catalogue.json
+
+### M18 observer editions, Bell replay, and obligation fixtures
+
+- Files: 21.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ObserverEditions.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ObserverEditions`.
+- Expected Rust check: `code/rust/tests/cw_observer_editions.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_observer_editions`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- dag/derivations/bell_neg_mass_next20/receipt.json
+- dag/derivations/bell_neg_mass_next20/replay_next20.py
+- dag/derivations/declared_coverage_audit/README.md
+- dag/derivations/institutional_decisions/fixtures/institution_cases.json
+- dag/derivations/institutional_decisions/fixtures/institution.json
+- dag/derivations/observer_context_2026_11_15/change_set.json
+- dag/derivations/observer_context_2026_11_15/README.md
+- dag/derivations/observer_context_2026_11_15/replay_observer_context.py
+- dag/derivations/observer_context_2026_11_15/tickets/N-OBS-02.json
+- dag/derivations/observer_context_2026_11_15/tickets/N-OBS-10.json
+- dag/derivations/observer_context_2026_11_15/tickets/U-DEC-01.json
+- dag/derivations/observer_context_2026_11_15/tickets/U-DEC-10.json
+- dag/derivations/papers_009_011/replay_papers_009_011.py
+- dag/derivations/papers_009_011/test_papers_009_011.py
+- dag/derivations/presentation_evaluation/fixtures/presentations.json
+- dag/derivations/proof_knowledge_obligations/fixtures/cases.json
+- dag/derivations/proof_knowledge_obligations/fixtures/results.json
+- dag/derivations/proof_knowledge_obligations/fixtures/sample_receipt.json
+- dag/derivations/proof_knowledge_obligations/fixtures/total_only.json
+- dag/derivations/proof_knowledge_obligations/README.md
+- dag/derivations/research_restoration/receipts/pr51_research_restoration.json
+
+### M19 report memory, admission, and comparison horizons
+
+- Files: 26.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReportHorizons.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReportHorizons`.
+- Expected Rust check: `code/rust/tests/cw_report_horizons.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_report_horizons`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- dag/derivations/binary_comparison_parity/README.md
+- dag/derivations/checked_archive_memory/README.md
+- dag/derivations/combined_admission_horizon/README.md
+- dag/derivations/comparison_evidence/README.md
+- dag/derivations/correction_window_enclosure/README.md
+- dag/derivations/declared_comparison_entailment/README.md
+- dag/derivations/distinguishing_update_words/README.md
+- dag/derivations/finite_comparison_alphabet/README.md
+- dag/derivations/finite_stream_seed_product/README.md
+- dag/derivations/first_covered_change/README.md
+- dag/derivations/future_equivalence_partition/README.md
+- dag/derivations/future_memory_capacity/README.md
+- dag/derivations/hold_sync_horizon/README.md
+- dag/derivations/intervention_distinguishing_certificates/README.md
+- dag/derivations/joint_comparison_defect/README.md
+- dag/derivations/joint_report_stopping/README.md
+- dag/derivations/latency_comparison_coverage/README.md
+- dag/derivations/memory_update_correspondence/README.md
+- dag/derivations/minimum_rsi/README.md
+- dag/derivations/mixed_admission_budget/README.md
+- dag/derivations/report_fibers_update_words/README.md
+- dag/derivations/report_grounded_ranking/README.md
+- dag/derivations/report_order_descent/README.md
+- dag/derivations/report_sufficiency/README.md
+- dag/derivations/shared_report_ranking/README.md
+- dag/derivations/uniform_sync_horizon/README.md
+
+### M20 query and intervention planning
+
+- Files: 19.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/QueryPlanning.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.QueryPlanning`.
+- Expected Rust check: `code/rust/tests/cw_query_planning.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_query_planning`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- dag/derivations/action_dependent_query_planning/README.md
+- dag/derivations/adaptive_query_depth/README.md
+- dag/derivations/certified_guarded_transition_planner/README.md
+- dag/derivations/certified_guarded_transition_planner/results.json
+- dag/derivations/coarsest_intervention_quotient/README.md
+- dag/derivations/exact_intervention_quotient/README.md
+- dag/derivations/finite_prefix_budget/README.md
+- dag/derivations/guarded_update_invariant/README.md
+- dag/derivations/intervention_abstraction/README.md
+- dag/derivations/intervention_correction_window/README.md
+- dag/derivations/intervention_cost_certificate/README.md
+- dag/derivations/intervention_enclosure_deadline/README.md
+- dag/derivations/intervention_enclosure_threshold/README.md
+- dag/derivations/intervention_enclosure_updates/README.md
+- dag/derivations/intervention_refusal_certificate/README.md
+- dag/derivations/intervention_transition_support/README.md
+- dag/derivations/latency_detection_deadline/README.md
+- dag/derivations/latency_endpoints/README.md
+- dag/derivations/query_obstruction_witness/README.md
+
+### M21 deficiency and recovery certificates
+
+- Files: 35.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/RecoveryCertificates.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.RecoveryCertificates`.
+- Expected Rust check: `code/rust/tests/cw_recovery_certificates.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_recovery_certificates`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- dag/derivations/balanced_erasure_recovery/README.md
+- dag/derivations/binary_report_deficiency/README.md
+- dag/derivations/bounded_loss_variation/README.md
+- dag/derivations/cross_fiber_dual_bound/README.md
+- dag/derivations/deficiency_composition/README.md
+- dag/derivations/deficiency_decision/README.md
+- dag/derivations/deficiency_event_certificates/README.md
+- dag/derivations/deficiency_lp_certificates/README.md
+- dag/derivations/deficiency_primal_certificate/README.md
+- dag/derivations/deficiency_simplex/README.md
+- dag/derivations/least_favorable_erasure/README.md
+- dag/derivations/least_favorable_prior/README.md
+- dag/derivations/minimax_erasure_layers/README.md
+- dag/derivations/minimax_fiber_recovery/README.md
+- dag/derivations/point_fiber_deficiency/README.md
+- dag/derivations/priced_recovery_certificate/README.md
+- dag/derivations/priced_recovery_columns/README.md
+- dag/derivations/prior_erasure_marginals/README.md
+- dag/derivations/prior_fiber_recovery/README.md
+- dag/derivations/prior_point_fiber_deficiency/README.md
+- dag/derivations/prior_support_erasure/README.md
+- dag/derivations/prior_weighted_deficiency/README.md
+- dag/derivations/recovery_directional_perturbation/README.md
+- dag/derivations/recovery_optimal_segment/README.md
+- dag/derivations/recovery_optimality_conditions/README.md
+- dag/derivations/recovery_perturbation_bounds/README.md
+- dag/derivations/recovery_prior_certificate/README.md
+- dag/derivations/report_classification_deficiency/README.md
+- dag/derivations/report_recovery_lower_bound/README.md
+- dag/derivations/report_recovery_upper_bound/README.md
+- dag/derivations/stochastic_risk_transfer/README.md
+- dag/derivations/strongest_pair_recovery_bound/README.md
+- dag/derivations/task_compression_deficiency/README.md
+- dag/derivations/uniform_support_erasure/README.md
+- dag/derivations/weighted_profile_defect/README.md
+
+### M22 gluing, cycles, and cochain repair
+
+- Files: 28.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/GluingRepair.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.GluingRepair`.
+- Expected Rust check: `code/rust/tests/cw_gluing_repair.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_gluing_repair`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- dag/derivations/archived_born_support/README.md
+- dag/derivations/archived_ray_parity/README.md
+- dag/derivations/bag_decomposed_probabilistic_repair/README.md
+- dag/derivations/biased_cycle_feasibility/README.md
+- dag/derivations/biased_cycle_parity_reduction/README.md
+- dag/derivations/binary_cycle_feasibility/README.md
+- dag/derivations/cap_bounded_elimination/README.md
+- dag/derivations/cochain_exactness/README.md
+- dag/derivations/cochain_rewiring/README.md
+- dag/derivations/common_separator_probabilistic_repair/README.md
+- dag/derivations/complete_cycle_repair/README.md
+- dag/derivations/componentwise_probabilistic_repair/README.md
+- dag/derivations/context_graph_boundary/README.md
+- dag/derivations/cycle_contextual_fraction/README.md
+- dag/derivations/delayed_cochain_defect/README.md
+- dag/derivations/elimination_bags_probabilistic_repair/README.md
+- dag/derivations/fill_free_elimination/README.md
+- dag/derivations/finite_support_gluing/README.md
+- dag/derivations/fractional_separator_packing/README.md
+- dag/derivations/odd_cycle_repair/README.md
+- dag/derivations/one_click_matching/README.md
+- dag/derivations/pairwise_global_obstruction/README.md
+- dag/derivations/probabilistic_gluing/README.md
+- dag/derivations/probabilistic_running_intersection/README.md
+- dag/derivations/rational_chsh_gluing/README.md
+- dag/derivations/running_intersection_gluing/README.md
+- dag/derivations/running_intersection_local_repair/README.md
+- dag/derivations/two_context_probabilistic_repair/README.md
+
+### M23 programme claim ledger and experiments
+
+- Files: 12.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ProgrammeLedger.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ProgrammeLedger`.
+- Expected Rust check: `code/rust/tests/cw_programme_ledger.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_programme_ledger`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- documentation/experiments/economics.md
+- documentation/experiments/longitudinal.md
+- documentation/experiments/protocols/economics_protocol.md
+- documentation/experiments/protocols/longitudinal_protocol.md
+- documentation/experiments/protocols/ranking_protocol.md
+- documentation/experiments/ranking.md
+- documentation/programme/crosswalk_19l57g1.md
+- documentation/programme/derivation_unit_taxonomy.md
+- documentation/programme/institution.md
+- documentation/programme/perception_divergence.md
+- documentation/programme/README.md
+- documentation/programme/sources.md
+
+### M24 plans, budgets, and self-step
+
+- Files: 7.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/PlansBudgets.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.PlansBudgets`.
+- Expected Rust check: `code/rust/tests/cw_plans_budgets.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_plans_budgets`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- lean4/AdaptiveQueries.lean
+- lean4/CapBoundedElimination.lean
+- lean4/CertifiedGuardedTransitionPlanner.lean
+- lean4/CheckedArchive.lean
+- lean4/FinitePrefixBudget.lean
+- lean4/InterventionPlanning.lean
+- lean4/MinimumRSI.lean
+
+### M25 integer loss and rational profile defect
+
+- Files: 2.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/IntegerLoss.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.IntegerLoss`.
+- Expected Rust check: `code/rust/tests/cw_integer_loss.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_integer_loss`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- lean4/BoundedLoss.lean
+- lean4/WeightedProfileDefect.lean
+
+### M26 cycle, CHSH, click, and pairwise obstruction
+
+- Files: 4.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/CycleObstruction.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.CycleObstruction`.
+- Expected Rust check: `code/rust/tests/cw_cycle_obstruction.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_cycle_obstruction`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- lean4/BinaryCycleFeasibility.lean
+- lean4/OneClickGluing.lean
+- lean4/PairwiseGlobalObstruction.lean
+- lean4/RationalChshGluing.lean
+
+### M27 cochain exactness and section gluing
+
+- Files: 3.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/SectionGluing.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.SectionGluing`.
+- Expected Rust check: `code/rust/tests/cw_section_gluing.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_section_gluing`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- lean4/CochainExactness.lean
+- lean4/ContextGraphBoundary.lean
+- lean4/FiniteSupportGluing.lean
+
+### M28 report words, ranking, stopping, and latency
+
+- Files: 6.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReportWords.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReportWords`.
+- Expected Rust check: `code/rust/tests/cw_report_words.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_report_words`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- lean4/JointReportStopping.lean
+- lean4/LatencyEndpoints.lean
+- lean4/ReportFibers.lean
+- lean4/ReportGroundedRanking.lean
+- lean4/SharedReportRanking.lean
+- lean4/WholeFiberAcceptance.lean
+
+### M29 institution, inquiry, and perception divergence
+
+- Files: 5.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/InstitutionInquiry.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.InstitutionInquiry`.
+- Expected Rust check: `code/rust/tests/cw_institution_inquiry.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_institution_inquiry`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- lean4/Divergence.lean
+- lean4/FiberMinimax.lean
+- lean4/InquiryBoundary.lean
+- lean4/Institution.lean
+- lean4/ProofKnowledgeObligations.lean
+
+### M30 observer-context replay fixtures
+
+- Files: 90.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReplayObserver.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReplayObserver`.
+- Expected Rust check: `code/rust/tests/cw_replay_observer.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_replay_observer`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-OBS-15/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-OBS-15/positive.json
+
+### M31 institution replay fixtures
+
+- Files: 90.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReplayInstitution.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReplayInstitution`.
+- Expected Rust check: `code/rust/tests/cw_replay_institution.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_replay_institution`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-INS-15/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-INS-15/positive.json
+
+### M32 deception-correction replay fixtures
+
+- Files: 90.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReplayDeception.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReplayDeception`.
+- Expected Rust check: `code/rust/tests/cw_replay_deception.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_replay_deception`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/positive.json
+
+### M33 situated-practice replay fixtures
+
+- Files: 90.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReplaySituated.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReplaySituated`.
+- Expected Rust check: `code/rust/tests/cw_replay_situated.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_replay_situated`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-SIT-15/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-SIT-15/positive.json
+
+### M34 finite-cover replay fixtures
+
+- Files: 90.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/ReplayFiniteCover.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.ReplayFiniteCover`.
+- Expected Rust check: `code/rust/tests/cw_replay_finite_cover.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_replay_finite_cover`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/N-MAT-15/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-09/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-09/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-09/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-10/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-10/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-10/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-12/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-12/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-12/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/positive.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-15/manuscript.md
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-15/negative.json
+- runs/observer_context_2026-11-15/attempts/replay/U-MAT-15/positive.json
+
+### M35 archive reading and owed-node census
+
+- Files: 5.
+- Expected new node ids: next free in range.
+- Expected Lean module: `lean4/CognitiveWarfare/OwedCensus.lean`.
+- Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.OwedCensus`.
+- Expected Rust check: `code/rust/tests/cw_owed_census.rs`.
+- Done test: `lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_owed_census`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+
+- runs/observer_context_2026-11-15/inventory/coverage_ledger.jsonl
+- runs/observer_context_2026-11-15/inventory/gaps.json
+- runs/observer_context_2026-11-15/inventory/summary.json
+- runs/observer_context_2026-11-15/obligations/open_obligations.jsonl
+- runs/observer_context_2026-11-15/obligations/summary.json
+
