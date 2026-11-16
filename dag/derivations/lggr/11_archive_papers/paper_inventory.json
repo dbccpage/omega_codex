@@ -28,37 +28,37 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
             "status": "DIFFERENT"
           }
         ]
@@ -167,7 +167,7 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
             "status": "DIFFERENT"
           }
         ]
@@ -302,12 +302,12 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
             "status": "DIFFERENT"
           }
         ]
@@ -368,7 +368,7 @@
         "status": "PACKAGE_CANDIDATE_FOUND",
         "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
         "omega_directory": "atlas/archive/lggr/papers/lggr_v_local_green_global_red",
-        "manuscript": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "manuscript": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
         "manuscript_sha256": "0c3058f65686c2077b8cabda3c80cb7a0bd43bb205c9413f2096bbc6a6edac7d",
         "manuscript_identical": false,
         "identical": 51,
@@ -377,27 +377,27 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
             "status": "DIFFERENT"
           },
           {
             "source": "atlas/archive/papers/lggr_v_local_green_global_red/manifest.json",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_v_local_green_global_red/manifest.json",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/manifest.json",
             "status": "DIFFERENT"
           }
         ]
@@ -459,7 +459,7 @@
         "nonidentical_files": [
           {
             "source": "atlas/archive/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
-            "target": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
+            "target": "atlas/archive/lggr_local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
             "status": "DIFFERENT"
           }
         ]

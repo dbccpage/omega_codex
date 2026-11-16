@@ -23,27 +23,27 @@
       "sha256": "499af69cc96c68d24c22568598a9bdf5944573dce0edcceda2e2eee5b50d27c8"
     },
     {
-      "path": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
       "bytes": 19922,
       "sha256": "c2339432c14d82cea49ad161325143c6917319a8df6246fa6eb0f64ad87ff78f"
     },
     {
-      "path": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
       "bytes": 19461,
       "sha256": "f0c00888b6c4ba841bcc08b001b33363a1e379e287d605345ae10322eca7333f"
     },
     {
-      "path": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
       "bytes": 21078,
       "sha256": "8abbca22c45159c213d0554cbe5885a1e0e6e019c27f808a294aee6fd8fdabd3"
     },
     {
-      "path": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
       "bytes": 20212,
       "sha256": "456495a7b97f491646767a65c814a79c909a982e50125ccf2840906a93119023"
     },
     {
-      "path": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+      "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
       "bytes": 18785,
       "sha256": "5c778627850c29fce7e7052c19b59eb696c85d45d7f887088829ac38d476a3ed"
     },

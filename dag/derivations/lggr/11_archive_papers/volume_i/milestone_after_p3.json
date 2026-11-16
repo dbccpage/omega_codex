@@ -1991,7 +1991,7 @@
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
         "blob": "8a4d98887146c7805e30ff3fd5a839f77b0862e6",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
         "destination_blob": "1124aa4f6b7985a6e0690616c88685d09a9619d0",
         "status": "DIFFERENT"
       },
@@ -2061,35 +2061,35 @@
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
         "blob": "f1b3f6a99c453f385fe3ca5558dcce1742caea26",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
         "destination_blob": "d884106d93670f46696bdf0e2ed6faf3a4215ca5",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
         "blob": "4441952edccfa6ee9d15d055439d1e2b76a619ad",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
         "destination_blob": "d91113c5c5990a048f3c259e0a2ae13253ec874b",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
         "blob": "3afc5d3ab525354b64bc8e5c98d34c422f9a38b2",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
         "destination_blob": "bd6b8686cee326df5ede9be1e857f1ab12548cf2",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
         "blob": "a9ebb2aea42d6cff6a40afe223d84bfb88961ba3",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
         "destination_blob": "8f5d650d5ee78c1f83b039bc68b5134313a498d4",
         "status": "DIFFERENT"
       },
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
         "blob": "d903c4924aca1d7fdbe0034c5d55b6a20f697134",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
         "destination_blob": "83ab845a4e71ed43d7fe8c150c36fe61e24976f8",
         "status": "DIFFERENT"
       },
@@ -2327,7 +2327,7 @@
       {
         "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
         "blob": "9d7129c7c4ee11a69d105e62d074265b6538da60",
-        "destination": "atlas/archive/lggr/papers/local_green_global_red_variants/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "destination": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
         "destination_blob": "29854ddc9867bbec202141aabdf6ecee78c7f7a7",
         "status": "DIFFERENT"
       },

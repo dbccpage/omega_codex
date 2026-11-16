@@ -8538,7 +8538,7 @@ Exactly two distinct report values are needed on a fixed feasible pair.
 - [DAG JSON, node DER-338](../dag/derivation_dag.json) and [written derivation](../dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md).
 - Lean [`HiddenChordSquare`](../lean4/WitnessedDifference/HiddenChordSquare.lean) proves `equal_finite_cost_iff`, `no_common_edit`, `observation_resolves_iff`, and `one_bit_observations`. The [receipt](../dag/derivations/03_finite_obstruction/lean_receipts/HiddenChordSquare.verification.json) records per-theorem axioms within `propext` and `Quot.sound`.
 - Rust [`test_editable_chord_square`](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) compares the parity calculation and the [Lean census](../lean4/HiddenChordSquareCensus.lean) with direct vertex-label search on both completions of all 512 visible-record and mask pairs. Both completions are feasible in 392 pairs, including 144 equal-minimum pairs.
-- [Archived Atlas source](archive/lggr/papers/hidden_chord_square.md).
+- [Archived Atlas source](archive/lggr_local_green_global_red/hidden_chord_square.md).
 
 <a id="der-339"></a>
 
@@ -8576,7 +8576,7 @@ The optimum agrees with the generic adaptive optimum of [DER-340](#der-340).
 - [DAG JSON, node DER-339](../dag/derivation_dag.json) and [written derivation](../dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md).
 - Lean [`PricedHiddenChordSquare`](../lean4/WitnessedDifference/PricedHiddenChordSquare.lean) proves `cheapest_adaptive_policy`, `adaptiveOpt_eq_cheapest`, and `equal_unit_total_optimum`. Its [receipt](../dag/derivations/03_finite_obstruction/lean_receipts/PricedHiddenChordSquare.verification.json) records `propext` and `Quot.sound` for all nine theorems.
 - Rust [`test_editable_chord_square`](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) compares the optimum and all tied cheapest first reads to direct vertex-label and policy search in 10,584 cases, covering 392 feasible pairs at 27 positive price triples. The [Lean census](../lean4/PricedHiddenChordSquareCensus.lean) is compared with the Rust search on one equal-minimum fixture at all 27 triples.
-- [Archived Atlas source](archive/lggr/papers/priced_hidden_chord_square.md).
+- [Archived Atlas source](archive/lggr_local_green_global_red/priced_hidden_chord_square.md).
 
 <a id="der-340"></a>
 
@@ -8697,7 +8697,7 @@ initially flat second face.
 - [DAG JSON, node DER-342](../dag/derivation_dag.json) and [written derivation](../dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md).
 - Lean [`EditableChordSquare`](../lean4/WitnessedDifference/EditableChordSquare.lean) proves `assembles_iff_vertex_labels`, `minimumCost_spec`, `local_false_green_iff`, and `repair_requires_breaking_flat_face`. The [receipt](../dag/derivations/03_finite_obstruction/lean_receipts/EditableChordSquare.verification.json) records per-theorem axioms within `propext` and `Quot.sound`.
 - Rust [`test_editable_chord_square`](../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) checks all 1,024 assignment–mask pairs against direct vertex-label search. It also compares the [Lean census](../lean4/EditableChordSquareCensus.lean) to that baseline.
-- [Archived Atlas source](archive/lggr/papers/editable_chord_square.md).
+- [Archived Atlas source](archive/lggr_local_green_global_red/editable_chord_square.md).
 
 <a id="der-343"></a>
 
