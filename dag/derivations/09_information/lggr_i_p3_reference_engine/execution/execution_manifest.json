@@ -39,7 +39,7 @@
     {
       "path": "capture_driver.py.txt",
       "bytes": 7188,
-      "sha256": "919f8f471a27104fe0f20b49ee211efae233a8698f608a8373b6eaa4bb0a21e3"
+      "sha256": "5b736a54f453d6088297d8aef3cb434ca7f09aec65a2e3dcbfbd60fcba3f3c60"
     },
     {
       "path": "compile-first.txt",
@@ -184,7 +184,7 @@
     {
       "path": "inventory_driver.py.txt",
       "bytes": 1970,
-      "sha256": "2c40e92dd8d165eea4554934a930d95e835adbf543b504f8580e807540905897"
+      "sha256": "f1c5c6650a8269d089e9f2f196029d18b8a3f523da8d0f219618cc199e8e82e0"
     },
     {
       "path": "lean-first.txt",

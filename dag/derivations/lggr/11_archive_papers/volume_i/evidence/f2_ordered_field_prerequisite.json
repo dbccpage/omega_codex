@@ -250,13 +250,13 @@
       },
       {
         "path": "dag/derivations/09_information/der_9123/evidence/source_custody.json",
-        "local_sha256": "9a98f0bea0d3faa19c0165b1323bd8d88544e346c71c7bb0fff5b61996bc2c21",
-        "remote_sha256": "9a98f0bea0d3faa19c0165b1323bd8d88544e346c71c7bb0fff5b61996bc2c21"
+        "local_sha256": "c747e931b058c6f8b6c0b1b14a93f93acd804dde2df50161d49aebbccf03a944",
+        "remote_sha256": "c747e931b058c6f8b6c0b1b14a93f93acd804dde2df50161d49aebbccf03a944"
       },
       {
         "path": "dag/derivations/09_information/der_9123/evidence/validation.json",
-        "local_sha256": "2750f762bef485d13aee2903d95beccb0145db0c1c314869243e3a235208df3d",
-        "remote_sha256": "2750f762bef485d13aee2903d95beccb0145db0c1c314869243e3a235208df3d"
+        "local_sha256": "0b22ff588f4c65a643b5c37c6fb635144bc4fe356f3fd279791ac9aa5e86972c",
+        "remote_sha256": "0b22ff588f4c65a643b5c37c6fb635144bc4fe356f3fd279791ac9aa5e86972c"
       },
       {
         "path": "docs/gated_execution_receipts/test_constructive_ordered_field.json",

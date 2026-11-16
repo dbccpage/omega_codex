@@ -7,7 +7,7 @@
   "requested_model": "gpt-6-astra",
   "response_id": "resp_007fd58fd17c0c75016afa770e18bc87d1a4b6ef54371dcce1",
   "response_model": "gpt-6-astra",
-  "scenario_sha256": "944b2e318e33e8c25d2e86c0a32ec9f8ef1d06b0afb94aed2239c0fbb7e6ab6e",
+  "scenario_sha256": "8057a64c1332db07f1a46d60f5b8d1738a72e96b2a2b2162d5c6828870487e37",
   "schema": "omega-codex.first-things-review/1",
   "usage": {
     "input_tokens": 24366,
@@ -27,7 +27,7 @@
   },
   "transport": "openai-responses",
   "prompt_file": "debate-r3-a.prompt.md",
-  "prompt_sha256": "944b2e318e33e8c25d2e86c0a32ec9f8ef1d06b0afb94aed2239c0fbb7e6ab6e",
+  "prompt_sha256": "8057a64c1332db07f1a46d60f5b8d1738a72e96b2a2b2162d5c6828870487e37",
   "answer_file": "debate-r3-a.answer.md",
   "answer_sha256": "5f999dc735fb2541e9045e385963f8e8da5c009f61c54586b103ae50af8f7feb"
 }

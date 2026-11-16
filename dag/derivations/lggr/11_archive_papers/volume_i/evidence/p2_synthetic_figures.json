@@ -170,7 +170,7 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/cell_correspondence.json",
       "bytes": 13246,
-      "sha256": "e2ede85992f14444395d40d1f06a76edd127aebefb22e40d0f8c857d975594d1",
+      "sha256": "3af1de838ddd18565930315c10a2e8a120804e1a68946278312c7673ceaf332b",
       "git_blob_sha1": "7f5b258d1f7c4944ffb733220200ad05b1eba8c9"
     },
     {
@@ -476,7 +476,7 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/producer_inventory.json",
       "bytes": 12996,
-      "sha256": "3a20c1756ed6b87d7c4583380f32a2107dadd28dc9e8276d4fae80d63e3864b8",
+      "sha256": "6d3eb64ed2a4635c1869ec811ab14f2ff2b24cee7f14adb23d45d3a7107c300f",
       "git_blob_sha1": "50bf6b2023d2f593fcb9308e86dc32ff4faeab61"
     },
     {
@@ -566,7 +566,7 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/source_custody.json",
       "bytes": 9425,
-      "sha256": "e0865a5d4638ceb79668dad7dbeade09a5124a5230f62784ad659120396a2a33",
+      "sha256": "003529d8cbfa0c67fae473c74a176ad6b0962d2aa069137383cb605d6c744762",
       "git_blob_sha1": "c93d8219ccf33f7ef232cbaa360c257e4d678df5"
     },
     {
@@ -682,7 +682,7 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/source_custody.json",
       "bytes": 9425,
-      "sha256": "e0865a5d4638ceb79668dad7dbeade09a5124a5230f62784ad659120396a2a33",
+      "sha256": "003529d8cbfa0c67fae473c74a176ad6b0962d2aa069137383cb605d6c744762",
       "matches": true
     },
     {
@@ -706,7 +706,7 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/cell_correspondence.json",
       "bytes": 13246,
-      "sha256": "e2ede85992f14444395d40d1f06a76edd127aebefb22e40d0f8c857d975594d1",
+      "sha256": "3af1de838ddd18565930315c10a2e8a120804e1a68946278312c7673ceaf332b",
       "matches": true
     },
     {

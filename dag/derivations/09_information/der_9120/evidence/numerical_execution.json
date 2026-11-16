@@ -63,7 +63,7 @@
     "dag/derivations/09_information/der_9120/evidence/theorem_types.txt": "e9383dcb7fcdfa067c2e8327e5fccf2232f4c53b11af5285481bf6a27b21244e",
     "dag/derivations/09_information/der_9120/evidence/LegacyProofAudit.lean": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c",
     "dag/derivations/09_information/der_9120/evidence/legacy_proof_audit.txt": "8300a185f95e7ddd04acc0a8d63df586360206b16e819c057f9a91c9fe8fa937",
-    "dag/derivations/09_information/der_9120/evidence/claim_correction.json": "83ec84ca7a9810a05c1486a12640b1e1b40aea4dcdbb252205b77b005ee5d18c",
+    "dag/derivations/09_information/der_9120/evidence/claim_correction.json": "73d1ab1a2a0eea1bc438e24eca61c04919c0169229d70a08422b67e4b9e56675",
     "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
     "code/rust/src/spine/information/lggr_cancellation.rs": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",

@@ -4,7 +4,7 @@
 
 The source identifiers are preserved throughout: A1 is A's dynamical-sufficiency proposal, A2 its elliptic-residual proposal, A3 its cycle-defect proposal, and A4 its conditional-product negative control. References to B1–B4 below mean the original proposals in the supplied **B (Codex Astra max)** record, without renumbering.
 
-I read the complete supplied prompt: 1,816 lines, SHA-256 289191bcab772ea77fe89ac1d0922c43cafe0eb8f9d6e8f50e79b77f46908304. The mathematical assessment uses that record and the calculations below. I did not inspect the cited paper, repository implementations, review artifacts, or archived sources; their reported provenance and theorem descriptions remain supplied evidence. I made no network calls or repository edits.
+I read the complete supplied prompt: 1,816 lines, SHA-256 0a4668f77e348a917c234e0a1189d430b99701d28aae6c4d0a934734e062ff66. The mathematical assessment uses that record and the calculations below. I did not inspect the cited paper, repository implementations, review artifacts, or archived sources; their reported provenance and theorem descriptions remain supplied evidence. I made no network calls or repository edits.
 
 I performed finite integer-numerator checks in PowerShell, reported below. These are supplementary bounded calculations, not the proposed Rust tests, Lean proofs, a repository build, or a fresh audit of the supplied review. All formal and analytic obligations not discharged by the displayed arguments remain pending.
 

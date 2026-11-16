@@ -201,12 +201,12 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json",
       "bytes": 1146039,
-      "sha256": "3c31612296f24903f5808d399a285f3fedbc2df41149c0f74d7399cc12d635d1"
+      "sha256": "77baa93a87b8a10dbf99549a57efc889f9a11215b1523f9111242861bb715208"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json",
       "bytes": 179544,
-      "sha256": "3070a9152a2e83c05985a071a90f07cc325fd3352db374ee2f59d2069d75694d"
+      "sha256": "53ab0e3f821951dfc082d14c8f2ee65bcf0db73d3cfad40144f29244c9bcc2e8"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json",
@@ -221,12 +221,12 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/execution/capture_driver.py.txt",
       "bytes": 7188,
-      "sha256": "919f8f471a27104fe0f20b49ee211efae233a8698f608a8373b6eaa4bb0a21e3"
+      "sha256": "5b736a54f453d6088297d8aef3cb434ca7f09aec65a2e3dcbfbd60fcba3f3c60"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/execution/inventory_driver.py.txt",
       "bytes": 1970,
-      "sha256": "2c40e92dd8d165eea4554934a930d95e835adbf543b504f8580e807540905897"
+      "sha256": "f1c5c6650a8269d089e9f2f196029d18b8a3f523da8d0f219618cc199e8e82e0"
     }
   ],
   "original_lggr_comparison": [

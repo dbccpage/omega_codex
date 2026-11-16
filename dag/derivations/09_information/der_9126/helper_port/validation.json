@@ -138,7 +138,7 @@
     }
   ],
   "source_custody": "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
-  "source_custody_sha256": "2bd7acde6ecaf6e7a5d6617a44758269c8ef437b3e948f83f4de0c1fe6f5f6f7",
+  "source_custody_sha256": "10bbc0c516efb5b6d1f12e750240ba4799400a5960295f1bf07722304badb94b",
   "helper_test": {
     "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_activation_foc -- --test-threads=1",
     "exit_code": 0,

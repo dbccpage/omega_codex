@@ -53,7 +53,7 @@
     "unconditional_lean": true
   },
   "source_custody": "dag/derivations/09_information/der_9129/evidence/source_custody.json",
-  "source_custody_sha256": "ce5663ca013dbcca1deafd2261dcf9aa64fa9e1098b0dec36ac83cae7baf2dcb",
+  "source_custody_sha256": "27284bc78ca05aad1aef72f42d95fac27d2a3164f49f228e2c8d7806dcc7d30e",
   "required_gates": [
     {
       "name": "lake",

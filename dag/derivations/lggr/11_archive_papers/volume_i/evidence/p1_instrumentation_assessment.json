@@ -62,7 +62,7 @@
     {
       "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.json",
       "git_blob_sha1": "2198e955c66f035c5c0cf637d921dec12c7f34d9",
-      "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2",
+      "sha256": "5c22e23302c93345a683f008f8c73cffcffe51bd4458afffbc43b567cc4429c1",
       "bytes": 16864
     },
     {
@@ -98,7 +98,7 @@
     {
       "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/validation.json",
       "git_blob_sha1": "5bf65edb0b362d47bfe2b55c761fa1ae3a0b2448",
-      "sha256": "bdb70e3fe86d107c4103be080a1e1e7be2b363541c3ddd86202124a6e0345639",
+      "sha256": "35bea6b6f1687446db0bdf9694382094aa9ad57e27e53597ac51a0ffa38e3122",
       "bytes": 4589
     }
   ],
@@ -110,12 +110,12 @@
     },
     {
       "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.json",
-      "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2",
+      "sha256": "5c22e23302c93345a683f008f8c73cffcffe51bd4458afffbc43b567cc4429c1",
       "bytes": 16864
     },
     {
       "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/validation.json",
-      "sha256": "bdb70e3fe86d107c4103be080a1e1e7be2b363541c3ddd86202124a6e0345639",
+      "sha256": "35bea6b6f1687446db0bdf9694382094aa9ad57e27e53597ac51a0ffa38e3122",
       "bytes": 4589
     }
   ],
@@ -164,7 +164,7 @@
     "existing_assessment": {
       "claim": "LGGR-PI-F1",
       "path": "dag/derivations/11_archive_papers/lggr_volume_i_f1/assessment.json",
-      "sha256": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1",
+      "sha256": "116454679b2ed88a094283c5b361d13d7486046b9141096160675f30db7a942f",
       "scope": "Reuse the existing eight protocol requirements and evidence ceiling, not an experiment or proof of benchmark adequacy."
     },
     "current_remote_search": {
@@ -493,7 +493,7 @@
       },
       {
         "path": "dag/derivations/11_archive_papers/lggr_volume_i_p1/assessment.json",
-        "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2"
+        "sha256": "5c22e23302c93345a683f008f8c73cffcffe51bd4458afffbc43b567cc4429c1"
       }
     ],
     "checks": [

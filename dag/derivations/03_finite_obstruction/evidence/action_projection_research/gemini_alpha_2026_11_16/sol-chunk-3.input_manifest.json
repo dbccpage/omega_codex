@@ -117,8 +117,8 @@
     "image260",
     "image261"
   ],
-  "prompt_sha256": "8850e2db3e6c673d77c9043a7af52a31f0d3e34f212b081e0d824ecb4fd00773",
-  "request_sha256": "2cbb63a9672ccb471ce238746df442d17bd68aa5d8166bce6a96be04be38100b",
+  "prompt_sha256": "b7d5112852a6a5172f07e7f08a94d2a31882c3022cf9939b77597f1386b27acd",
+  "request_sha256": "383185130de42417965a870ce8515afb8e58f4197fb8840db552296f9eb4ba50",
   "model": "gpt-6.1-sol",
   "reasoning_effort": "high",
   "output_token_limit": 128000

@@ -317,7 +317,7 @@
   "inputs_sha256_lf": {
     "dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
     "dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean": "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604",
-    "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs": "cbd24151c9d45199b297436702797698e1ad68e137986aa9076d1638f9901ebe",
+    "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs": "3faa01fd83e3cfb185138a577b89000055b81d902b2829252d494ecfb0c0a2c8",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
     "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
@@ -344,7 +344,7 @@
     "execution_sha256": "adf21e4a07988b9e6519f8aa89c753f704f441e5192b23e422cfc71ec32e049f",
     "prior_result": "Original detailed output preserved at execution/recovery.txt; final pinned-input replay recorded in the standard receipt.",
     "standard_receipt": "docs/gated_execution_receipts/test_lggr_carrier_recovery.json",
-    "standard_receipt_sha256": "f667bdfaf66cf4e0fa834131b8bed9252da761282698040099fd2f0814dc2a4e",
+    "standard_receipt_sha256": "ace851fbb3ab90570806d0e6cd4530c35a615cf09906ab14c6572a7c4344e16f",
     "pinned_execution": "dag/derivations/09_information/lggr_carrier_recovery/execution/gated-pinned.txt",
     "pinned_execution_sha256": "9b2ddf70c4bd441c39ba688e5eb75dd6ed5fc70d1dec41d7cd7c723ce6036cc8",
     "tested_commit": "ae7d1cf309bd45957ee571206771ca725ace934a",

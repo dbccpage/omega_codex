@@ -7,7 +7,7 @@
   "requested_model": "gpt-6-astra",
   "response_id": "resp_02dd17f3890886d9016afa5f855f6487d189c653303377e90a",
   "response_model": "gpt-6-astra",
-  "scenario_sha256": "2384259e6edb38c4c377334befcd3392d48ffde095b95a40e7152a1e851b9c91",
+  "scenario_sha256": "6115e2668ebb2e18e157fe38a243a1a0c03077d1e5d21928b2047cdb745ea651",
   "schema": "omega-codex.first-things-review/1",
   "usage": {
     "input_tokens": 2027,

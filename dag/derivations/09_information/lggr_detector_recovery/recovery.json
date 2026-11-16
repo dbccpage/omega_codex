@@ -276,7 +276,7 @@
       "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"
     ]
   ],
-  "test_sha256_lf": "627a0000286ddd0dc5042c29e68bf4d27c67c75a3c83eef23487a64936229b1a",
+  "test_sha256_lf": "21c69a9a4b3851126d0c677cd9c4b214ae93c930d9da8e38676ed7b9eafdee3b",
   "checks": {
     "status": "PASS",
     "rows": 4681,
@@ -292,7 +292,7 @@
     "execution_sha256": "885065ba04682781ea4db5545d5e650c087e9aae5a61248cf4275b5944f46c63",
     "receipt": {
       "path": "docs/gated_execution_receipts/test_lggr_detector_recovery.json",
-      "sha256": "3bd4ad30662abc2e1bbc0eb8320a740daca67906c7627e3588f95bc302d326bb",
+      "sha256": "7a0891e953c0dc069cea5dac7b900da21610dcb7731edbc001ebd1b96113a20c",
       "commit": "4c424691b33e13a65bf9831438072739858edfa1"
     },
     "proof": {
