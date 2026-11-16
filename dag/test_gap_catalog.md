@@ -22633,7 +22633,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 #### `TFQ-0600` — PGW-PO-000-MASTER-ANCHOR: Po000 Projection Obstruction For Factorized States
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs']`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs', 'code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor with zero sorry and zero Classical.choice. Formalizes Po000 Projection...

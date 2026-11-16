@@ -34,6 +34,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # [TFQ-0600] po000-projection-obstruction-for-factorized-states
 
+**Scope correction.** The linked Lean declarations establish the idempotence of a Boolean retraction `State → State` and exhibit a Boolean leftover invisible after projecting an ambient step. They do not formalize a density-operator product retraction, a derivative, normal velocity, or Hamiltonian flow. The broader physical statements and legacy port metadata below describe the archived source and are not consequences of this Lean module. The direct [Rust truth table](../../../code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs) checks all four Boolean states. The separate [action and projection research brief](evidence/action_projection_research/research_brief.md) records proposed connections as open questions.
+
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `fe3dd9fd-544b-50d3-9ce9-1bb8703fc783`  
 > **Parent Derivation(s)**: TFQ-0003, TFQ-0326  

@@ -3151,15 +3151,15 @@ The quotient space Q^1 = C^1 / im(d_0) inherits an exact seminorm Phi_1([H]) = m
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
 
-The factorized retraction Pi satisfies Pi(Pi(rho)) = Pi(rho). Projected stillness and normal velocity residuals n_e = Q_e d/dt rho_e(0) are structurally distinct.
+For the supplied Boolean two-field state, retraction clears the leftover and is idempotent. From a state without leftover, the supplied ambient step creates a leftover while its retraction returns the original state. This finite model does not establish a product-state derivative or normal velocity.
 
 - Admissions: `S0_lean_core_host`
 - Derivation: [dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md](../dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md)
 - Lean: [lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean](../lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean) · `ProjectionObstruction.Factorization.ProjectionFactor`
 - Lean declarations: `retract_idempotent`, `retract_lands_on_slice`, `orbit_leaves`, `projected_identity`, `leftover_with_still_picture`, `residual_does_not_entail_authorization`, `collapse_disagrees_with_legal_engine`, `residual_not_coboundary_without_adapter`
 - Verification receipt: [dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_projection_factor_verification.json](../dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_projection_factor_verification.json)
-- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)
-- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md](../dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md)
+- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs](../code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs)
+- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md](../dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md), [dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md)
 
 <a id="tfq-0601"></a>
 

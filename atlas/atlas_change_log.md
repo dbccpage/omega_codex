@@ -578,3 +578,7 @@ Attached [source recovery and executable evidence](../dag/derivations/08_success
 ## 2026-11-15 · LGGR C19/C20 transport recovery
 
 Reused DER-38 and DER-208 with zero new nodes or edges. The [package](../dag/derivations/06_wdp/lggr_transport_recovery/README.md) preserves all three cited source theorem statements and the exact JSON fixtures. Corrected DER-38 descriptions that named absent declarations, and separated noninjectivity from the stronger failure of exactness reflection. Published LGGR sources and historical receipts remain unchanged. [Claim](atlas_claim_ledger.md#der-38); [evidence](../dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json).
+
+## 2026-11-15 · Projection and action research boundary
+
+Narrowed [TFQ-0600](atlas_claim_ledger.md#tfq-0600) to its actual Boolean Lean model and added a direct four-state Rust check. The linked [research brief](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md) records the action, phase, Bell and relativity questions without claiming a physical derivation. Its independent Astra proposals are preserved as unverified arguments; the requested Fable debate remains pending within the existing Anthropic budget ceiling.

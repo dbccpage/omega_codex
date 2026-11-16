@@ -46,10 +46,10 @@
     },
     "lean_formalized_total_theorems": 10413,
     "lean_formalized_total_modules": 405,
-    "unique_rust_checks": 341,
+    "unique_rust_checks": 342,
     "nodes_with_rust_checks_count": 519,
     "rust_verified": true,
-    "rust_files_present": 851,
+    "rust_files_present": 852,
     "rust_mechanized_nodes_count": 257
   },
   "perfected_nodes": [
@@ -17848,10 +17848,11 @@
         "mechanization": {
           "status": "PRESENT",
           "language": "rust",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -17861,7 +17862,8 @@
           "gated_checks": [],
           "ungated_checks": [
             "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+            "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+            "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -17878,10 +17880,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-            "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md"
+            "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
+            "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md"
           ],
           "research_map_refs": [
             "N08",

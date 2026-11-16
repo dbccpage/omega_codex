@@ -15801,7 +15801,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Po000 Projection Obstruction For Factorized States",
-      "statement": "The factorized retraction Pi satisfies Pi(Pi(rho)) = Pi(rho). Projected stillness and normal velocity residuals n_e = Q_e d/dt rho_e(0) are structurally distinct.",
+      "statement": "For the supplied Boolean two-field state, retraction clears the leftover and is idempotent. From a state without leftover, the supplied ambient step creates a leftover while its retraction returns the original state. This finite model does not establish a product-state derivative or normal velocity.",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -15821,7 +15821,7 @@
         "collapse_disagrees_with_legal_engine",
         "residual_not_coboundary_without_adapter"
       ],
-      "rust_module": "code/rust/src/po/core_types.rs",
+      "rust_module": "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs",
       "artifacts": {
         "lean_file": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
         "lean_module": "ProjectionObstruction.Factorization.ProjectionFactor",
@@ -15838,11 +15838,13 @@
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs"
+          "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+        "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md"
+          "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
+        "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md"
         ]
       }
     },
