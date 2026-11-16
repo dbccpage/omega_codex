@@ -33,7 +33,7 @@ Open clauses:
 
 Axioms: none. Each of the three theorems depends on no axioms. No declared axiom. No `sorry`.
 
-No new lower bound is stated. The rank lower bound remains DER-9302, which already names its task, its comparison class, and its cost measure.
+One new lower bound is stated: for every integer gauge, the cost on this table is at least 5 (task: fewest changes with nothing filled; comparison class: every integer gauge on the three terms; cost measure: 3 plus the shifted absolute sum over all nine entries). The rank lower bound remains DER-9302, which already names its task, its comparison class, and its cost measure.
 
 Checks: Lean 4.33.0 exit 0 on the module. The integration test calls `checks_g10::h3_accounts` and `checks_g10::h3_close_twentyfifth`, and its harness exited 0 (2 passed). `code/rust/checks/checks_g10/src/h3_discharge_twentyfifth.rs` uses `crate::h3_close_twentyfifth` and `crate::h3_accounts`. It is not mounted in `lib.rs`, and `rustc` was not run on that file. `cargo`, `lake`, and `git` were not run.
 
@@ -44,4 +44,4 @@ Rust:
 
 ## Close
 
-The seed row is recovery=partial. On this table the filled count is 0 and the cost is the assertion-side count plus that filled count. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.
+The seed row is recovery=partial. On this table nothing is filled, so the pinned cost is the twenty-third cost `3 + min_g Σ |e(x, y) + g x - g y|` over all nine ordered pairs (`cost25_embed_iff`, `cost3_iff_min`). It is 5: `witness_cost` gives 5 at the gauge (0, 0, 1), `raw_cost` gives 7 at gauge zero, and `cost_lower_bound` uses the gauge-invariant pair sums `e(0,1) + e(1,0) = 1` and `e(1,2) + e(2,1) = -1`. The earlier 6 is `recordProjection`, 3 plus the absolute record triple; it is not the pinned cost. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.

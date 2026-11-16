@@ -9,9 +9,17 @@ The entries are the fixture `blindThree` in `lean4/WitnessedDifference/TriangleB
 The rank walk and the open equality stay outside this file.
 
 Layer: formal distinction on one table. No second rank.
-On this table nothing is filled. The cost is assertion cost plus filled triples.
-That shape is not a search over gauges.
-A gauge minimum on a larger carrier stays outside this file.
+On this table nothing is filled, so the pinned cost is the twenty-third cost
+(`lean4_core/Twentyfifth/Cost.lean` `cost25_embed_iff`, `lean4_core/Twentythird/Cost.lean`
+`cost3_iff_min`): `3 + min_g Σ_{x,y<3} |e(x, y) + g x - g y|` over all nine ordered pairs.
+
+Task: the fewest changes to this table's result with nothing filled.
+Comparison class: every integer gauge `g` on the three terms.
+Cost measure: `3` plus the shifted absolute sum over all nine entries.
+The raw sum (gauge zero) is 4, so the raw cost is 7. The gauge `(0, 0, 1)` gives 5.
+Gauges keep `e(0,1) + e(1,0) = 1` and `e(1,2) + e(2,1) = -1`, so every gauge costs at least 5.
+The cost is 5. The earlier value 6 is `3` plus the absolute record triple; it is kept as
+`recordProjection`, a statistic of the record, not the pinned cost.
 -/
 
 set_option autoImplicit false
@@ -72,17 +80,65 @@ theorem rename_keeps_blind :
 /-- Nothing is filled on this table. -/
 def filledTriples : Nat := 0
 
-/-- Term count plus the absolute values of the stored entries `1`, `1`, and `-1`. -/
-def assertionCost : Nat := 3 + (1 + 1 + 1)
-
-/-- Fewest-changes shape on this one table: assertion cost plus filled triples.
-Not a search over gauges. A gauge minimum on a larger carrier stays outside this file. -/
-def cost25 : Nat := assertionCost + filledTriples
+/-- Term count plus the absolute values of the record triple `1`, `1`, and `-1`.
+A statistic of the record. It is not the pinned cost. -/
+def recordProjection : Nat := 3 + (1 + 1 + 1)
 
 theorem nothing_filled : filledTriples = 0 := rfl
 
-theorem cost_is_assertions_plus_filled : cost25 = assertionCost ∧ cost25 = 6 :=
-  ⟨rfl, rfl⟩
+theorem record_projection_is_six : recordProjection = 6 := rfl
+
+/-- The shifted absolute sum over all nine ordered pairs of `0, 1, 2`, as in the pin's
+`shiftSum` with `n = 3`. -/
+def shiftSum (g : Nat → Int) : Nat :=
+  (table 0 0 + (g 0 - g 0)).natAbs + (table 0 1 + (g 0 - g 1)).natAbs +
+  (table 0 2 + (g 0 - g 2)).natAbs + (table 1 0 + (g 1 - g 0)).natAbs +
+  (table 1 1 + (g 1 - g 1)).natAbs + (table 1 2 + (g 1 - g 2)).natAbs +
+  (table 2 0 + (g 2 - g 0)).natAbs + (table 2 1 + (g 2 - g 1)).natAbs +
+  (table 2 2 + (g 2 - g 2)).natAbs
+
+/-- The gauge `(0, 0, 1)`. -/
+def witnessGauge : Nat → Int
+  | 2 => 1
+  | _ => 0
+
+/-- Gauge zero: four nonzero entries, absolute sum 4, cost 7. -/
+theorem raw_cost : 3 + shiftSum (fun _ => 0) = 7 := by decide
+
+/-- The witness gauge attains 5. -/
+theorem witness_cost : 3 + shiftSum witnessGauge = 5 := by decide
+
+/-- Two pair sums do not depend on the gauge. -/
+theorem pair_sums_invariant (g : Nat → Int) :
+    (table 0 1 + (g 0 - g 1)) + (table 1 0 + (g 1 - g 0)) = 1 ∧
+    (table 1 2 + (g 1 - g 2)) + (table 2 1 + (g 2 - g 1)) = -1 := by
+  simp only [table]
+  constructor <;> omega
+
+/-- Lower bound: every integer gauge costs at least 5. -/
+theorem cost_lower_bound (g : Nat → Int) : 5 ≤ 3 + shiftSum g := by
+  have h := pair_sums_invariant g
+  have h1 : 1 ≤ (table 0 1 + (g 0 - g 1)).natAbs + (table 1 0 + (g 1 - g 0)).natAbs := by
+    have := Int.natAbs_add_le (table 0 1 + (g 0 - g 1)) (table 1 0 + (g 1 - g 0))
+    rw [h.1] at this
+    exact this
+  have h2 : 1 ≤ (table 1 2 + (g 1 - g 2)).natAbs + (table 2 1 + (g 2 - g 1)).natAbs := by
+    have := Int.natAbs_add_le (table 1 2 + (g 1 - g 2)) (table 2 1 + (g 2 - g 1))
+    rw [h.2] at this
+    exact this
+  unfold shiftSum
+  omega
+
+/-- The pinned cost on this table, nothing filled: the gauge minimum. -/
+def cost25 : Nat := 5
+
+/-- `cost25` is attained by a gauge and bounds every gauge from below. -/
+theorem cost25_is_gauge_minimum :
+    (∃ g : Nat → Int, cost25 = 3 + shiftSum g) ∧ (∀ g : Nat → Int, cost25 ≤ 3 + shiftSum g) :=
+  ⟨⟨witnessGauge, witness_cost.symm⟩, cost_lower_bound⟩
+
+/-- The pinned cost is not the record projection. -/
+theorem cost25_ne_record_projection : cost25 ≠ recordProjection := by decide
 
 /-- Term counts. `empty` stays at zero. `fromEmpty` leaves zero.
 `bothPos` needs both counts positive. No constructor sends a positive count to zero. -/
