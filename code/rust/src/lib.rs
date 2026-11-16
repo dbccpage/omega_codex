@@ -508,3 +508,5 @@ pub mod spine;
 pub mod presentation;
 
 pub mod lggr_recovery;
+
+pub mod reconstruction_certificate;

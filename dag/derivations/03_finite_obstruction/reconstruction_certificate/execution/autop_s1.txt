@@ -1,0 +1,54 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_autop_s1 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\autop_s1)
+    Finished `test` profile [unoptimized] target(s) in 0.78s
+     Running unittests src\lib.rs (code\rust\target\debug\deps\omega_autop_s1-64a707341d5b0bc1.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (code\rust\target\debug\deps\autop_s1-714e81245e83113c.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\cli.rs (code\rust\target\debug\deps\cli-e7f8e12f14541882.exe)
+
+running 2 tests
+test executable_rejects_invalid_options_and_oversize_input ... ok
+test executable_exhibits_different_repairs_and_refuses_wrong_fixture_replay ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.11s
+
+     Running tests\product_evidence.rs (code\rust\target\debug\deps\product_evidence-0487f14af5410588.exe)
+
+running 1 test
+test committed_netlist_reproduces_all_512_input_cases_and_design_counts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\s1.rs (code\rust\target\debug\deps\s1-49aed75663b05ddd.exe)
+
+running 11 tests
+test serialized_contract_matches_the_executable_carrier_and_instruments ... ok
+test authority_checks_context_offer_origin_and_single_issue ... ok
+test missing_instruments_read_stops_and_edit_stops ... ok
+test grammar_rejects_unsupported_and_ambiguous_input ... ok
+test wire_schema_rejects_unknown_duplicate_and_out_of_range_fields ... ok
+test zero_price_zero_budget_and_u64_boundaries ... ok
+test forged_and_stale_records_fail_even_after_resealing ... ok
+test all_1024_carriers_match_vertex_oracle ... ok
+test unresolved_pairs_do_not_observe_or_leak_actual_chord ... ok
+test lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices ... ok
+test all_feasible_pairs_and_zero_through_three_prices_execute_and_verify ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.25s
+
+   Doc-tests omega_autop_s1
+
+running 1 test
+test autop_s1\src\lib.rs - (line 6) - compile fail ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+

@@ -1,0 +1,111 @@
+{
+  "id": "DER-9162",
+  "date": "2026-11-16",
+  "status": "VERIFIED_SCOPED_SLICE",
+  "authority_effect": "None",
+  "base_commit": "aefd4bfea77e0e7b5dd3c19e97f1ab5d34e2162d",
+  "environment": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "root_override": "OMEGA_CODEX_ROOT set to this checkout for repository-aware checks"
+  },
+  "lean": {
+    "theorems": 38,
+    "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "receipt": "lean.json",
+    "full_build_jobs": 475
+  },
+  "rust": {
+    "tests": 14,
+    "direct_matrices": 52870,
+    "distinct_matrix_rotations": 12,
+    "relative_overlap_cases": 972,
+    "readout_generators": 52,
+    "ordered_readout_comparisons": 2704,
+    "overflow": "checked rational operations; debug test profile",
+    "output": "execution/rust.txt"
+  },
+  "catalogue_regressions": {
+    "tests": 275,
+    "failed": 0,
+    "ignored": 0
+  },
+  "derivation_audit": {
+    "papers": 284,
+    "with_rust_oracle": 256,
+    "existing_missing_oracle_gaps": 28
+  },
+  "obligations": {
+    "OWE-05": {
+      "unchanged": true,
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION"
+    },
+    "IMG-03": {
+      "unchanged": true,
+      "bucket": "IMAGINED",
+      "status_detail": "PLANNED_STAGE"
+    }
+  },
+  "historical_derivation_receipts_unchanged": true,
+  "active_operational_receipt_changes": [
+    "operations/cicd/receipts/u0_relocation/s3_regression_lean_receipt.json",
+    "operations/cicd/receipts/u0_relocation/circuit_lean_receipt.json"
+  ],
+  "checks": "execution/checks.json",
+  "corrections": [
+    "Replaced the proposed Mathlib statements with constructive core proofs; explicit diamond destructuring removed an unnecessary Classical.choice dependency.",
+    "Added the new spine assignment; refreshed DAG prose counts and exact census fixtures.",
+    "One cached checker initially used a former worktree root; reruns explicitly bind OMEGA_CODEX_ROOT.",
+    "The paper audit entry needed its four exact required headings.",
+    "The gap catalogue was regenerated after the correspondence audit so the new node does not retain UNKNOWN status."
+  ],
+  "scope_limits": [
+    "No full Rust workspace test run is claimed; the workspace build and listed relevant tests/gates passed.",
+    "No old repository build or physical experiment.",
+    "The supplied 1,005-assertion reference receipt is not the native Rust replay.",
+    "Carrier, composition, label-to-operation association and calibration remain supplied.",
+    "No Bell preparation, probability law, detector law or physical phase selection is derived."
+  ],
+  "source_hashes": {
+    "lean4/WitnessedDifference/TransportIdentifiability.lean": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57",
+    "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs": "bca6b16e6ed72e6269afb1af2a1a7faa4169ef652f036e5c94d39d1d91a0b2dc",
+    "dag/derivation_dag.json": "2bb07e1ee56ea4a6196a16e6b9b01b8065742002fc2d5e15941f2b1c0c272b8f",
+    "atlas/atlas.md": "7c9a8fbfe50a3c43c4a04c903eb977974707dd6be8f9ca8b7f7cabe1727fb99c",
+    "atlas/atlas_claim_ledger.md": "6a74acd357da33684799361504a4895038e18dc93480f7f6304f73f6d0759bd7",
+    "dag/derivations/03_finite_obstruction/transport_identifiability/README.md": "7eb5fb0bbbae6aa393dc5dfb1f472ec964fa5c9aa00ffb1326ac393ac6dd2a7a",
+    "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md": "deeb11faa4b12b4e27383a183cd85136e5fc5c81283bc49c51a3e06aab362a36",
+    "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json": "a85e480378c7c78c3f5ba13b76cfe9d867498eaa9f0a5f87bb31ff4bd0989fad",
+    "dag/derivations/03_finite_obstruction/transport_identifiability/sources/manifest.json": "81cb5c8134729a7a9344b656361aab496aaa9fbba1483d81be8391e590f24f02"
+  },
+  "execution_hashes": {
+    "execution/atlas_initial_missing_assignment.txt": "9617758da06c5959a7d3335638836d7efefb345130f321d319128736651ef8c4",
+    "execution/atlas_validation.txt": "818998cc0a59ef5623e316b7dbdcffd9251df0cd9cb8f7fa219c6fff5af063c1",
+    "execution/atpu_s4.txt": "faaa5726efb97c39626b461664dc17e3fe9042fa918f683421b49057c8b8fde9",
+    "execution/autop_s1.txt": "ba4b848dff669b992cf5cb2255f330e21a84f1184faea52419ed551fd41ba4d0",
+    "execution/autop_s3.txt": "7bc6b8433600af29620594ce5cffc4b8317a7b1558dd20506d577f563f3bdeef",
+    "execution/catalogue_checks.txt": "a8323d537c9b315acc61a83fd942006608192523a31b3cbac6485bb9164830e5",
+    "execution/catalogue_expanded_count_failures.txt": "3624fe10b23c4697f5d9e70ea47a7e6e29be90b64635f3e246b17dd909476af3",
+    "execution/catalogue_generation.txt": "ea5b87c36ba2f9b0c55f19d95f35ecd34b2f6c31c8a6323f8566d25e1a730f76",
+    "execution/catalogue_generation_before_correspondence.txt": "bda6a08282d84ad7aa68813e30439b6fede32a7855483be367d892043a28980d",
+    "execution/catalogue_initial_count_failure.txt": "378b646fed77d15654c0ec832369b32746ba018483095328d24844aee327eec8",
+    "execution/checks.json": "ef52d4b724caff0ed896d85227d105c607fb771fda541931b9b6728f6ed9dff4",
+    "execution/correspondence_audit.txt": "646a62d7c044e9644c50cd9cfdd979214beb31095e3ab42713eeb03b404bb0a3",
+    "execution/dag_validation.txt": "cb2001e5e0bb0e9deddfbf8910a2d0c3fbadef38fa868df0c1dd4aacea3158c2",
+    "execution/dag_validation_initial_root_failure.txt": "a55463036e6e15abc1f40ccd53433bada308b1c5754664eee0f4b6cf08976ef7",
+    "execution/derivation_audit.txt": "346f0af286b21b42249ca436aaaeec642de0d8c0b47b6deb881edabb820d2058",
+    "execution/derivation_audit_initial_headers_failure.txt": "8f96835346cc6343e1bbe321960ce8193717af5508704e13b52219a499cd4baf",
+    "execution/fisher_compile.txt": "ab164e455367216979a2aaa22c506f64a5179a0b3ee02cbb4c77d3de8007e124",
+    "execution/initial_pipeline.json": "6111e7cb4330eb0d045b0674e73dce5ef68ca849e47777b22dfc67a5b26ff86c",
+    "execution/lake_build.txt": "fa7e7feb05c382e00faa76ad67700a8f0384eae261de3c4b0debc84b420400fa",
+    "execution/lean_census.txt": "67b12276aa4f4977edd60eb923016dcc0f58abae27faa56278db9b7c853c4f20",
+    "execution/lean_verify.txt": "1ba1073ed9d48ab719330676cb56e2c4cecd05782ce3e040a5cb9eb21de8124f",
+    "execution/rust.txt": "bf07f38d7521525f33d4b07f4760d7cbd6858f450f48a3504cd0fd1cadfa3a61",
+    "execution/rust_build.txt": "0a0a1e52360819b5b6e5a34865ebee226cfb351f669b78a53ec8dd567e681d76"
+  },
+  "source_hashes_lf_sha256": {
+    "dag/codex_spine.json": "43e036be9d6b281a810aa6d19bb5c830c983ea1e9ec411aa1b28369bfb75dd22"
+  }
+}

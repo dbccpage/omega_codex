@@ -1,0 +1,28 @@
+Atlas and claim ledger match all 629 DAG nodes. Change log links verified.
+Atlas and claim ledger match all 629 DAG nodes. Change log links verified.
+{
+  "valid": true,
+  "schema_version": "1.0.0",
+  "total_nodes": 629,
+  "bucket_counts": {
+    "DERIVED": 536,
+    "OWED": 83,
+    "IMAGINED": 10
+  },
+  "total_edges": 2046,
+  "requires_admission_edges": 770,
+  "lean_modules_verified": 408,
+  "total_lean_theorems": 10429,
+  "rust_checks_executed": 0,
+  "rust_checks_with_skipped_tests": {},
+  "rust_checks_executed_without_skips": 0
+}
+wrote dag/derivations/08_spine/codex_spine.md
+Snapshot counts 629 / 2046 / 770 / 408 / 10429
+
+C:\Users\a343o\.codex\visualizations\2026\11\13\01a1d2e6-b563-7702-a46c-de8f0374a41c\route-9161-rust.log:19:test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+C:\Users\a343o\.codex\visualizations\2026\11\13\01a1d2e6-b563-7702-a46c-de8f0374a41c\route-9161-snapshot-tests.log:155:test result: ok. 126 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.25s
+C:\Users\a343o\.codex\visualizations\2026\11\13\01a1d2e6-b563-7702-a46c-de8f0374a41c\route-9161-snapshot-tests.log:185:test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.22s
+C:\Users\a343o\.codex\visualizations\2026\11\13\01a1d2e6-b563-7702-a46c-de8f0374a41c\route-9161-snapshot-tests.log:204:test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.46s
+C:\Users\a343o\.codex\visualizations\2026\11\13\01a1d2e6-b563-7702-a46c-de8f0374a41c\route-9161-snapshot-tests.log:216:test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

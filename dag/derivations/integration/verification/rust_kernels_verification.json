@@ -6,7 +6,7 @@
   "release_tests_passed": true,
   "file_sha256": {
     "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
-    "code/rust/src/lib.rs": "c5a9032319996374134e87a324b1b917b1ea9ee5b147b387bb2f0937fd6b10fc",
+    "code/rust/src/lib.rs": "cc30b24613c45cf6543a446a6ef1e8c2ec7c1856b0c26c82e1eef7ed7afe218a",
     "code/rust/tests/unit/test_kernels_unit.rs": "4dbfc6490f632ee847b456f139616931adacc9696c2f9f2547db9b45b67f3d2b",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
     "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e",
@@ -22,14 +22,14 @@
   ],
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
-    "date": "2026-11-15",
-    "on_top_of_commit": "5a07bfc38da31056efd5886d172de8897aa6fe40",
+    "date": "2026-11-16",
+    "on_top_of_commit": "04acbc3a28c8f5ea7fc9d683a93d277bd1fa0952",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
       "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
     ],
-    "environment": "Windows review of PR 240 integrated with main, pinned workspace lockfile and offline dependencies.",
+    "environment": "Windows DER-9163 certificate soundness slice; offline locked dependencies.",
     "exit_status": {
       "debug": 0,
       "release": 0
@@ -38,11 +38,15 @@
       "debug": 9,
       "release": 9
     },
-    "note": "LGGR batch 01 adds a module export to the Rust library root. All four named kernel test targets were replayed in debug and release with nine passing tests in each profile. The Rust library root is the only changed input among the six bound files."
+    "execution": {
+      "debug": "dag/derivations/03_finite_obstruction/reconstruction_certificate/execution/kernels_debug_final.txt",
+      "release": "dag/derivations/03_finite_obstruction/reconstruction_certificate/execution/kernels_release_final.txt"
+    },
+    "note": "The library export changed; the workspace manifest is byte-for-byte unchanged. Both original four-tier suites passed again on the final inputs. DER-9163 has separate source-bound proof and executable evidence; this receipt retains its original kernel scope."
   },
   "supersedes": {
-    "path": "dag/derivations/integration/verification/rust_kernels_verification_history/pre_lggr_batch_01.json",
-    "sha256": "338889feb6228659d48b5375ac12ee6f9c485ba70c387f212c6e3c4ff7002505",
-    "why": "Keep the earlier receipt byte for byte and bind the active receipt to the current library root."
+    "path": "dag/derivations/03_finite_obstruction/reconstruction_certificate/sources/active_receipts_before/rust_kernels_verification.json",
+    "sha256": "47c31d792a2dd205afc0abebb39e18e4e11d4840e708303c982082c8fae8d534",
+    "why": "Preserve the prior active receipt byte for byte and bind the replay to the current library root and Cargo manifest."
   }
 }

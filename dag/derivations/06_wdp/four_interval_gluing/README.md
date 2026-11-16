@@ -1,0 +1,19 @@
+# DER-9155 · Pairwise overlap for supplied repair charts
+
+DER-9152 associates each supplied split cycle with a minimizing set of relative values. That set is either all integers or a closed integer interval, including the zero-price case. Two separately attainable minima can be attained together precisely when their minimizing sets intersect.
+
+For three such minimizing sets, Lean constructs a common value from one witness for each pair. The construction takes the median of those witnesses. Each interval contains the median of any three integers when it contains two of them. The result covers unrestricted sets and does not require an ordering of the three cycles. Combining it with DER-9152 gives one overlap value and two boundary potentials per cycle whose costs equal all three independent minima. The supplied charts share the declared root and overlap value. Connecting those local potentials to a global potential on a separately represented vertex carrier requires a chart-gluing map and proof that it preserves every boundary value and cost.
+
+For four supplied nonempty closed integer intervals, the twelve directed cross-inequalities give a common point. Lean also constructs a counterexample to each omitted inequality within that fixed grammar. The theorem does not assert a minimum across all logical presentations.
+
+The Rust tests examine all 4,096 subsets of those twelve conditions on the 50,625 configurations obtained from integer endpoints between −2 and 2. A condition survives this finite falsification search only if it contains every cross-inequality. An independent direct construction checks that each condition is needed. A separate finite example supplies three binary equality-or-opposition links. Each pair is satisfiable, while four of the eight triples are globally inconsistent. It is an incidence-link obstruction and illustrates the added work needed when local constraints share more than one coordinate.
+
+The temporary Python search generated the candidate table independently. It found the same unique surviving mask. The Rust search is the reproducible repository check.
+
+## Adversarial model reviews
+
+The preserved [Opus review](evidence/model_reviews/route-interval-opus.answer.md) stopped at its output limit; its visible argument and proposed interfaces are incomplete and were not compiled. The later [Fable review](evidence/model_reviews/route-interval-fable.answer.md) completed and supplied additional uncompiled Lean and Rust proposals. It independently identified the need for a shared carrier, chart separation, locality, gauge normalization, and cost re-evaluation before claiming global gluing. Its speculation that the finite endpoint box was `{0,1,2,3,4}` is incorrect: the actual box was `{-2,-1,0,1,2}`. Both have 15 nonempty integer intervals, but the recorded search and repository test use the latter. Neither model review is proof evidence for any claim beyond the checked declarations here. The [search record](evidence/model_reviews/finite-search.json) identifies the temporary generator by hash and points to the reproducible Rust test.
+
+Lean's checked declarations include `median_mem`, `triple_helly`, `pairwise_joint_attainment_gives_three`, `four_closed_helly`, `each_cross_inequality_is_needed`, and `three_binary_links_can_conflict`. The binary link counterexample is axiom-free. The receipt records the exact dependencies of every declaration. The inputs do not settle OWE-05 or the scalar and phase requirements of IMG-03.
+
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9155) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs) · [DER-9152](../repair_mass_bridge/README.md).

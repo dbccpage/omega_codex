@@ -10206,6 +10206,46 @@ For a supplied scalar field, nonzero total, roots of the normalized weights, and
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/conditional_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs).
 
+<a id="der-9155"></a>
+
+## DER-9155 · Pairwise overlap for supplied repair charts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md) · [Lean](../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/four_interval_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
+
+<a id="der-9156"></a>
+
+## DER-9156 · Common repair on a carrier with two shared vertices
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied finite family of split cycles whose carrier identifies only the common root and common overlap and keeps all strict interiors private to each arc, pairwise joint attainment is equivalent to one rooted carrier potential attaining every independent chart minimum. Lean constructs the potential and checks the original costs. Identifying a third vertex can raise the joint minimum from zero to two in the two unit-price triangle example. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md) · [Lean](../lean4/WitnessedDifference/SharedCarrierGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/shared_carrier_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs).
+
+<a id="der-9157"></a>
+
+## DER-9157 · Coordinate masses from jointly attained carrier costs
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied finite split-cycle carrier sharing only the root and overlap, pairwise joint attainment supplies one rooted potential attaining every independent chart minimum. Over the declared rational field, if the sum of the minima is nonzero and square roots of the normalized minima and unit-mass pairs are supplied for every chart, the squared coordinate masses equal the actual attained repair costs divided by their total, and sum to one. The readout equality holds for every attaining potential. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs).
+
+<a id="der-9158"></a>
+
+## DER-9158 · Formal replay of the interval candidate search
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For four nonempty closed integer intervals, the grammar of subsets of the twelve ordered cross inequalities has 4096 masks. The Lean result equates the Boolean acceptance test with soundness for all integer endpoint assignments. Mask 4095 selects all twelve inequalities and is the sole sound mask in this grammar. The independent Rust search reproduces that survivor on the 50625 bounded configurations. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md) · [Lean](../lean4/WitnessedDifference/IntervalCandidateSearch.lean) · [Lean receipt](../dag/derivations/06_wdp/interval_candidate_search/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
+
 <a id="der-9159"></a>
 
 ## DER-9159 · Signed reconstruction and positive joint feasibility
@@ -10225,3 +10265,36 @@ For a supplied binary two-setting report, a signed section reproduces all report
 For three supplied binary edge tables with uniform single marginals and disagreement probabilities p/d, q/d and r/d, with d positive, one nonnegative joint exists exactly when the three triangle inequalities hold and p+q+r is at most 2d. The common scale is 4d. The full-support report p=q=r=3 and d=4 is infeasible. Rust compares the criterion with direct complementary-assignment enumeration on 783 bounded triples.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md) · [Lean](../lean4/WitnessedDifference/NoisyTriangleMarginals.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs).
+
+<a id="der-9161"></a>
+
+## DER-9161 · Shared-boundary feasibility for isotropic Bell fragments
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For supplied isotropic binary Bell reports of visibility p/d, with d positive and 0 &lt;= p &lt;= d, the two uniform-single triple reconstructions have shared-correlation intervals [2p-d,d] and [-d,d-2p] at numerator t. A common boundary exists exactly when 2p &lt;= d, equivalently some nonnegative four-bit joint realizes the original reports. At p/d=3/5 each fragment is separately feasible with full-support pair tables, but the intervals are disjoint. Rust checks 502 fragment comparisons and 27 exact primal/dual LP baselines.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md) · [Lean](../lean4/WitnessedDifference/BellFragmentBoundary.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs) · [Rust check 2](../code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs).
+
+- Rust LP module: [cf_negative_mass](../code/rust/checks/checks_g03/src/cf_negative_mass.rs).
+
+<a id="der-9162"></a>
+
+## DER-9162 · Generator freedom and calibrated transport identifiability
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md) · [Lean](../lean4/WitnessedDifference/TransportIdentifiability.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/transport_identifiability/lean.json) · [Rust checks](../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
+
+
+<a id="der-9163"></a>
+
+## DER-9163 · Finite reconstruction certificate soundness
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md) · [Lean](../lean4/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json) · [Rust kernel](../code/rust/src/reconstruction_certificate.rs) · [Rust checks](../code/rust/tests/port/reconstruction_certificate.rs).

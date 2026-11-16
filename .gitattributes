@@ -274,6 +274,18 @@ dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statem
 dag/derivations/03_finite_obstruction/evidence/action_projection_research/*.md -text -whitespace
 dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/*.md -text -whitespace
 
+# Preserve the exact user source, API requests/replies and DER-9161 replay bytes.
+dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/** -text -whitespace
+dag/derivations/03_finite_obstruction/bell_fragment_boundary/** -text -whitespace
+
+# Preserve exact transport audit sources, native receipts and execution logs.
+dag/derivations/03_finite_obstruction/transport_identifiability/** -text -whitespace
+dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md -text
+
+# Preserve certificate source proposals, native receipts and execution bytes.
+dag/derivations/03_finite_obstruction/reconstruction_certificate/** -text -whitespace
+dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md -text
+
 # LGGR import: keep source bytes (mixed line endings) and hashed evidence exact.
 lean4/LGGR/** -text
 dag/derivations/lggr/** -text

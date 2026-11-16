@@ -1,0 +1,83 @@
+import Mathlib
+
+/-!
+Lean-compatible statements for the audit, plus short proof scripts.
+This file has NOT been compiled in this environment: Lean/Mathlib are absent.
+Declarations ending in `Statement` define propositions; they do not assert proofs.
+There are no `sorry` placeholders or new axioms.
+-/
+
+namespace FiniteTransportAudit
+
+abbrev M2 := Matrix (Fin 2) (Fin 2) ℚ
+
+def rot (a b : ℚ) : M2 := !![a, -b; b, a]
+
+def IsSO2 (A : M2) : Prop := A.transpose * A = 1 ∧ A.det = 1
+
+structure SuppliedTransport where
+  map : ℤ → M2
+  proper : ∀ n, IsSO2 (map n)
+  zero : map 0 = 1
+  add : ∀ n m, map (n + m) = map n * map m
+  reverse : ∀ n, map (-n) = (map n).transpose
+
+theorem relative_transport (F : SuppliedTransport) (r s : ℤ) :
+    (F.map r).transpose * F.map s = F.map (s - r) := by
+  rw [← F.reverse r, ← F.add (-r) s]
+  congr 1
+  omega
+
+theorem relative_two_three (F : SuppliedTransport) :
+    (F.map 2).transpose * F.map 3 = F.map 1 := by
+  simpa using relative_transport F 2 3
+
+def RotationClassificationStatement : Prop :=
+  ∀ A : M2, IsSO2 A ↔ ∃ a b : ℚ, a * a + b * b = 1 ∧ A = rot a b
+
+def GeneratorExistenceStatement : Prop :=
+  ∀ A : M2, IsSO2 A → ∃ F : SuppliedTransport, F.map 1 = A
+
+def GeneratorUniquenessStatement : Prop :=
+  ∀ F G : SuppliedTransport, F.map 1 = G.map 1 → ∀ n, F.map n = G.map n
+
+def TotalCalibrationStatement : Prop :=
+  ∀ F G : SuppliedTransport,
+    (F.map 1) 0 0 = (G.map 1) 0 0 →
+    (F.map 1) 1 0 = (G.map 1) 1 0 →
+    ∀ n, F.map n = G.map n
+
+theorem calibrated_branches (b : ℚ)
+    (h : (3 / 5 : ℚ) * (3 / 5) + b * b = 1) :
+    b = 4 / 5 ∨ b = -(4 / 5) := by
+  have hz : (b - 4 / 5) * (b + 4 / 5) = 0 := by nlinarith
+  rcases mul_eq_zero.mp hz with hp | hm
+  · left; linarith
+  · right; linarith
+
+-- Four edge equations on the diamond. Shared s,t are essential.
+theorem no_diamond_potential :
+    ¬ ∃ s u v t : ℚ,
+      u - s = 1 ∧ t - u = 1 ∧ v - s = 1 ∧ t - v = 2 := by
+  rintro ⟨s, u, v, t, h1, h2, h3, h4⟩
+  linarith
+
+example : (3 / 5 : ℚ) ^ 2 + (4 / 5 : ℚ) ^ 2 = 1 := by norm_num
+example : (5 / 13 : ℚ) ^ 2 + (12 / 13 : ℚ) ^ 2 = 1 := by norm_num
+example : (3 / 5 : ℚ) ^ 2 - (4 / 5 : ℚ) ^ 2 = -7 / 25 := by norm_num
+
+def ProperFrameEquiv (A B : M2) : Prop :=
+  ∃ Q : M2, IsSO2 Q ∧ B = Q * A * Q.transpose
+
+def OrthogonalFrameEquiv (A B : M2) : Prop :=
+  ∃ Q : M2, Q.transpose * Q = 1 ∧ B = Q * A * Q.transpose
+
+def ProperConjugacyStatement : Prop :=
+  ∀ a b c d : ℚ, a*a + b*b = 1 → c*c + d*d = 1 →
+    (ProperFrameEquiv (rot a b) (rot c d) ↔ a = c ∧ b = d)
+
+def OrthogonalConjugacyStatement : Prop :=
+  ∀ a b c d : ℚ, a*a + b*b = 1 → c*c + d*d = 1 →
+    (OrthogonalFrameEquiv (rot a b) (rot c d) ↔ a = c ∧ (d = b ∨ d = -b))
+
+end FiniteTransportAudit

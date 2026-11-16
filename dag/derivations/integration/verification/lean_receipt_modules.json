@@ -4335,6 +4335,66 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/lean_receipt.json"
+    },
+    {
+      "module": "WitnessedDifference.BellFragmentBoundary",
+      "namespace": "WitnessedDifference.BellFragmentBoundary.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.NoisyTriangleMarginals",
+        "WitnessedDifference.SignedBellReconstruction"
+      ],
+      "receipt": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.TransportIdentifiability",
+      "namespace": "WitnessedDifference.TransportIdentifiability.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ReconstructionCertificate",
+      "namespace": "WitnessedDifference.ReconstructionCertificate.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.FourIntervalGluing",
+      "namespace": "WitnessedDifference.FourIntervalGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.RepairMassBridge"],
+      "receipt": "dag/derivations/06_wdp/four_interval_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.SharedCarrierGluing",
+      "namespace": "WitnessedDifference.SharedCarrierGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "receipt": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+      "namespace": "WitnessedDifference.AttainedCarrierCoordinateLift.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.SharedCarrierGluing", "WitnessedDifference.ConditionalCoordinateLift"],
+      "receipt": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.IntervalCandidateSearch",
+      "namespace": "WitnessedDifference.IntervalCandidateSearch.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "receipt": "dag/derivations/06_wdp/interval_candidate_search/lean.json"
     }
   ]
 }

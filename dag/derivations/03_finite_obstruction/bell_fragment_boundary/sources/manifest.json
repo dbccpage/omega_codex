@@ -1,0 +1,12 @@
+{
+  "schema": "omega-codex.source-excerpt/1",
+  "source_path": "C:/Users/a343o/source/repos/alpha_codex.md",
+  "source_sha256": "102f5c79bf5bf81fbcdff067104c7e8dc8a86c9d4db2768ffe2a88090c706cc3",
+  "source_bytes": 192110,
+  "source_revision": null,
+  "note": "Unversioned user-supplied notebook. Excerpt selected from current Result 002; historical code is not imported.",
+  "excerpt": "alpha_codex_result_002.md",
+  "excerpt_sha256": "784650b1a91847cd265cc6f445eae3a21c56ebf89a76d7fd4283084972a36c38",
+  "selection": "From heading ### RESULT 002 to the next level-three heading",
+  "source_role": "Proposal, independently verified for the Bell fragment claim only."
+}
