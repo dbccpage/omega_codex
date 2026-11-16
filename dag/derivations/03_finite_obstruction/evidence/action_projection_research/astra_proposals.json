@@ -1,0 +1,31 @@
+{
+  "finish": "completed",
+  "output_token_limit": 128000,
+  "provider": "openai",
+  "reasoning_effort": "xhigh",
+  "request_sha256": "38869b62beb747f171fac9f5926cd10c78755ce1a499ee41f55a0d4debb9d198",
+  "requested_model": "gpt-6-astra",
+  "response_id": "resp_02dd17f3890886d9016afa5f855f6487d189c653303377e90a",
+  "response_model": "gpt-6-astra",
+  "scenario_sha256": "2384259e6edb38c4c377334befcd3392d48ffde095b95a40e7152a1e851b9c91",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "input_tokens": 2027,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 25444,
+    "output_tokens_details": {
+      "reasoning_tokens": 15209
+    },
+    "total_tokens": 27471
+  },
+  "scenario_file": "astra_proposals.prompt.md",
+  "answer_file": "astra_proposals.answer.md",
+  "answer_sha256": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873"
+}

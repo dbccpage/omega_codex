@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+  "source_sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631",
+  "direct_imports": {
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pvii_c14": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

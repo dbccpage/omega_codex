@@ -1,5 +1,13 @@
 # Atlas change log
 
+## Positive joint feasibility for noisy triangle marginals
+
+[DER-9160](atlas_claim_ledger.md#der-9160) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
+
+## Signed reconstruction and positive joint feasibility
+
+[DER-9159](atlas_claim_ledger.md#der-9159) · [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md).
+
 ## Conditional finite lift of attained repair weights
 
 [DER-9154](atlas_claim_ledger.md#der-9154) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
@@ -27,6 +35,10 @@
 ## Boundary receipt
 
 [DER-9148](atlas_claim_ledger.md#der-9148) records exact framed receipt and replay preservation on the existing admission route. [OWE-05](atlas_claim_ledger.md#owe-05) remains open.
+
+## LGGR recovery batch 01
+
+Eight modules under `lean4/WitnessedDifference/LggrRecovery/Batch01/` are checked on `leanprover/lean4:v4.33.0`. Theorem axioms in the family receipts are `propext` and `Quot.sound`. Fixture theorems discharge the fixture types only. `dag/derivation_dag.json` is unchanged, so those fixtures are not new DAG nodes. The family records are under `dag/derivations/integration/lggr_recovery_batch_01/`.
 
 ## Derivation evidence relocation
 
@@ -245,7 +257,7 @@ Scope: files tracked under the Atlas collections at the source revision. Figures
 | [projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/.zenodo.json](archive/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/.zenodo.json) | Higher-Cell Product Retractions, Simplicial Cochains, and Finite Retraction Dynamics | 0.3.0 | — | — | — |
 | [projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/zenodo_metadata.json](archive/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/zenodo_metadata.json) | Higher-Cell Product Retractions, Simplicial Cochains, and Finite Retraction Dynamics | 0.3.0 | — | — | — |
 | [projection_obstruction/m_compatible_gauge_classification/zenodo_metadata.json](archive/projection_obstruction/m_compatible_gauge_classification/zenodo_metadata.json) | M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The ℓ¹ Maximal-Symmetry Endpoint | 4.7.0 | — | — | [10.5281/zenodo.18897080](https://doi.org/10.5281/zenodo.18897080), [10.5281/zenodo.21763610](https://doi.org/10.5281/zenodo.21763610), [10.5281/zenodo.20564214](https://doi.org/10.5281/zenodo.20564214) |
-| [projection_obstruction/projection_obstruction_paper/zenodo_metadata.json](archive/projection_obstruction/projection_obstruction_paper/zenodo_metadata.json) | Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional ℓ1 Diagnostics, and Exact Short-Time Defect Bounds | 6.9.20 | — | — | — |
+| [projection_obstruction/projection_obstruction_paper/zenodo_metadata.json](archive/projection_obstruction/projection_obstruction_paper/zenodo_metadata.json) | Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional ℓ1 Diagnostics, and Exact Short-Time Defect Bounds | 6.9.26 | — | — | — |
 | [projection_obstruction/so_k_invariant_gauge_classification/zenodo_metadata.json](archive/projection_obstruction/so_k_invariant_gauge_classification/zenodo_metadata.json) | SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local ℓ² Selection and Outer ℓ¹ Aggregation (GS-002) | 2.0.0 | — | — | — |
 | [projection_obstruction/vector_and_quantum_observer_geometries/zenodo_metadata.json](archive/projection_obstruction/vector_and_quantum_observer_geometries/zenodo_metadata.json) | Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds (GS-003) | 0.4.0 | — | — | [10.5281/zenodo.20651283](https://doi.org/10.5281/zenodo.20651283), [10.5281/zenodo.20651284](https://doi.org/10.5281/zenodo.20651284), [10.5281/zenodo.20550459](https://doi.org/10.5281/zenodo.20550459) |
 
@@ -321,7 +333,9 @@ These labels come from READMEs next to publication metadata. A DOI may describe 
 | [projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent.pdf](archive/projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent.pdf) | `cded9b544f455cb3542065b22c9ee53f6e4e6fc2a5d2801dc27cc620c11072fe` |
 | [projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics.pdf](archive/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics.pdf) | `79b5aa413fb08d744350c3e306cff0e4df86d5aef959276097e34535019bfc6f` |
 | [projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification.pdf](archive/projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification.pdf) | `89dc1bb191a1aa36a22df713eacd771c402ce2e04a69642b5e362bbbfba45cab` |
-| [projection_obstruction/projection_obstruction_paper/projection_obstruction.pdf](archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.pdf) | `7f3f3c125f1da210970a157fed07d9fd92fa4dc94a0d643071bd4fbc60b1ca01` |
+| [projection_obstruction/projection_obstruction_paper/docs/physical_review_a/cycle_comparison.pdf](archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/cycle_comparison.pdf) | `6c40c40d2c1134a6865ec8c72773a91bdc37f1e77e7d7ea8f35b5de21fe0f9e9` |
+| [projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.pdf](archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.pdf) | `1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682` |
+| [projection_obstruction/projection_obstruction_paper/projection_obstruction.pdf](archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.pdf) | `cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac` |
 | [projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.pdf](archive/projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.pdf) | `9e19911d8497b1e0ff0256bf2c0ea305c7c7b69189e722f7f0338d99503860af` |
 | [projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.pdf](archive/projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.pdf) | `61b0f68894ccaec924145300586a52fba0a780638f7846d98f167219ee552065` |
 
@@ -370,6 +384,7 @@ These labels come from READMEs next to publication metadata. A DOI may describe 
 - [projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics.tex](archive/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics.tex)
 - [projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/scripts/obstruction-preamble.tex](archive/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/scripts/obstruction-preamble.tex)
 - [projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification.tex](archive/projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification.tex)
+- [projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.tex](archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.tex)
 - [projection_obstruction/projection_obstruction_paper/projection_obstruction.tex](archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.tex)
 - [projection_obstruction/projection_obstruction_paper/scripts/obstruction-preamble.tex](archive/projection_obstruction/projection_obstruction_paper/scripts/obstruction-preamble.tex)
 - [projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex](archive/projection_obstruction/so_k_invariant_gauge_classification/scripts/paper_template.tex)
@@ -578,6 +593,23 @@ Attached [source recovery and executable evidence](../dag/derivations/08_success
 ## 2026-11-15 · LGGR C19/C20 transport recovery
 
 Reused DER-38 and DER-208 with zero new nodes or edges. The [package](../dag/derivations/06_wdp/lggr_transport_recovery/README.md) preserves all three cited source theorem statements and the exact JSON fixtures. Corrected DER-38 descriptions that named absent declarations, and separated noninjectivity from the stronger failure of exactness reflection. Published LGGR sources and historical receipts remain unchanged. [Claim](atlas_claim_ledger.md#der-38); [evidence](../dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json).
+
+## 2026-11-15 · Projection and action research boundary
+
+Narrowed [TFQ-0600](atlas_claim_ledger.md#tfq-0600) to its actual Boolean Lean model and added a direct four-state Rust check. The linked [research brief](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md) records the action, phase, Bell and relativity questions without claiming a physical derivation. Its independent Astra proposals are preserved as unverified arguments; the later Astra debate and selection are recorded in the action/projection entries above.
+
+## 2026-11-15 · Projection Obstruction paper reconstruction (v6.9.26)
+
+Reconstructed [projection_obstruction/projection_obstruction_paper](archive/projection_obstruction/projection_obstruction_paper/README.md) (`release_version: 6.9.26`, `code_version: 6.9.7`) from `theory_of_finite_quantum_mechanics/main@8a8c0e14e` (merged in PR #648) plus the unique 117-circuit IBM Open Plan QPU design pilot from the former `projection_obstruction_taylor_review` folder, after discarding stale duplicates and removing the local TFQM staging folders.
+
+- **Layout consolidation under `code/`:** Moved the Rust numerical sweeps into [code/rust/](archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md) (`entropy_taylor.rs`, `graph_state_timing.rs`) and consolidated the 15 republication, PRA companion, and QPU Python scripts into `code/republication/` (`qpu_experiment.py`, `verify_evidence.py`, `bond_sign_swap.py`, `critical_window.py`, etc.), retaining [qpu_protocol.md](archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md) and `qpu_plan.json` under `docs/republication_evidence/`.
+- **Checksums and TeX/PDF regeneration:** Updated `projection_obstruction.md` (`b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68`) and `docs/physical_review_a/manuscript.md` (`f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d`), regenerated `projection_obstruction.tex` (`02d45fcd9a12b63cb99684e91a6d076d06b7c6c83cf5d99c1da0396644aefdca`) and `docs/physical_review_a/manuscript.tex` (`08904780aca198cf77bc4fd3f83400bbff74b40de58fe9be29a492856d9778c0`) with Pandoc `3.7.0.2`, rebuilt `projection_obstruction.pdf` (`500,919` bytes, 84 pages, SHA-256 `cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac`) and `docs/physical_review_a/manuscript.pdf` (`69,656` bytes, 6 pages, SHA-256 `1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682`) locally using Tectonic `0.17.0` (`--only-cached`, pinned `SOURCE_DATE_EPOCH=1794700800`; `audit_log()` 0 missing chars / 0 overfull > 10pt), regenerated manifests (`244` payload files in `regen_sha256sums.py --check`, `245` pinned in `SHA256SUMS`), and built the deterministic ZIP [projection_obstruction_v6.9.26.zip](archive/projection_obstruction/projection_obstruction_paper/dist/projection_obstruction_v6.9.26.zip) (`6,519,862` bytes, `246` members, SHA-256 `35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9`).
+- **Verification and boundaries:** Standalone verification (`verify_deposit.py --profile standalone --lean-source-scan --require-archive`) passed (`1,157` passed, `11` native tests deselected, including `verify_evidence.py`, `code/rust/` CSV checks, and exact 117-circuit `qpu_plan.json` unitary verification, plus `20` supplemental Mathlib theorems compiled under Lean `4.35.0` and `25` historical Lean files source-scanned), `Lean 4.35.0` compiled `SignedCutCycle.lean` with `[propext]`, `code/republication/verify_evidence.py` passed in standard and `-O` modes, `-O code/signed_cut_purity.py --check` passed, live Qiskit `2.6.2` `prepare` replay checked all 117 QPU circuits (`max_prob_diff=0.0`), and both Rust sweeps compiled offline against `anomalon`'s `linear_algebra` crate matching `entropy_sweep.csv` and `graph_state_timing.csv` byte-for-byte after LF normalization (recorded in [verification receipt](archive/projection_obstruction/projection_obstruction_paper/dist/projection_obstruction_v6.9.26.verification.json)). `docs/physical_review_a/cycle_comparison.pdf` retains the upstream `8a8c0e14e` ReportLab vector figure (`reportlab` absent on host; `cycle_comparison.csv` tested by pytest), `coverage==7.17.3` was absent offline (upstream `signed_cut_coverage.json` binds unchanged `code/signed_cut_purity.py`), and core DAG bucket counts (`474` DERIVED / `80` OWED / `10` IMAGINED in [the Atlas](atlas.md) and [claim ledger](atlas_claim_ledger.md#po000-v6926-archive-sync)) remain unchanged.
+
+
+## PR #245 reproduction repair — 2026-11-15
+
+Added [corrected Rust reproduction instructions](archive/projection_obstruction/REPRODUCTION.md) for the truncated entropy-source SHA-256 and quoted library wildcard. The paper payload, manifests, ZIP and historical receipts remain byte-identical. Local review passed 299 scoped tests, package integrity, Atlas reference checks and DAG validation. See [the checkpoint](atlas_claim_ledger.md#po000-v6926-archive-sync).
 
 ## 2026-11-15 · Genesis-Ongoing archive gate
 

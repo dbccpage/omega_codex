@@ -132,3 +132,22 @@ def test_scaling_is_exactly_linear_so_the_gap_is_unbounded():
 # generator. The arithmetic guards above are the part that mattered: they
 # check the paper's numbers, not a PNG.
 # ---------------------------------------------------------------------------
+
+
+def test_pra_curve_matches_independent_ring_endpoints_and_shape():
+    import csv
+    from pathlib import Path
+    import math
+    from signed_cut_purity import ring_purity_at_pi_over_8
+    path = Path(__file__).resolve().parents[2] / "docs/physical_review_a/cycle_comparison.csv"
+    rows = list(csv.DictReader(path.open(encoding="utf8")))
+    assert len(rows) == 802
+    for n in (4, 6):
+        curve = [(float(r['theta']), float(r['purity_gap'])) for r in rows if int(r['ring_size']) == n]
+        exact = float(ring_purity_at_pi_over_8(n) - ring_purity_at_pi_over_8(n, (0,)))
+        assert len(curve) == 401 and curve[200][0] == pytest.approx(math.pi / 8)
+        assert curve[200][1] == pytest.approx(exact)
+        assert abs(curve[0][1]) < 1e-14 and abs(curve[-1][1]) < 1e-14
+        for (t, g), (_, reflected) in zip(curve, reversed(curve)):
+            assert g == pytest.approx(exact * math.sin(4*t)**n, abs=1e-14)
+            assert g == pytest.approx(reflected, abs=1e-14)

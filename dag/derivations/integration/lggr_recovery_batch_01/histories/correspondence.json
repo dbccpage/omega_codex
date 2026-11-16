@@ -1,0 +1,162 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "histories",
+  "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
+  "rows": [
+    {
+      "source_id": "LGGR-PVII-C-05",
+      "source_statement": "Two-step and three-step signed state increments telescope to $x_n - x_0$.",
+      "omega_theorems": [
+        "two_step_telescope",
+        "three_step_telescope"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Two-step and three-step signed increments telescope."
+    },
+    {
+      "source_id": "LGGR-PVII-C-06",
+      "source_statement": "Local step bounds ($|\\Delta x_i| \\le 1$) do not imply cumulative endpoint bound ($|x_2 - x_0| \\le 1$) on $(0, 1, 2)$.",
+      "omega_theorems": [
+        "local_steps_do_not_imply_endpoint_bound"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Unit steps on (0,1,2) miss the endpoint bound."
+    },
+    {
+      "source_id": "LGGR-PVII-C-07",
+      "source_statement": "`EveryPrefixBounded3` implies `EndpointBounded`, and the excursion history $(0, 1, 2, 1)$ separates the converse.",
+      "omega_theorems": [
+        "every_prefix_strictly_stronger_than_endpoint",
+        "prefix_strictly_stronger_than_endpoint"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Every-prefix admissibility implies the endpoint bound. The excursion separates the converse."
+    },
+    {
+      "source_id": "LGGR-PVII-C-08",
+      "source_statement": "Good history $(0, 1, 0)$ and bad history $(0, 1, 2)$ collide under unsigned step-magnitude reports $(1, 1)$.",
+      "omega_theorems": [
+        "unsigned_report_collision_archive"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Unsigned magnitudes collide on (0,1,0) and (0,1,2)."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-05",
+      "source_statement": "Exact telescoping of signed step differences over arbitrary-length streaming chains: $\\sum_{i=1}^n (x_i - x_{i-1}) = x_n - x_0$.",
+      "omega_theorems": [
+        "streaming_chain_telescoping"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Signed steps telescope on an arbitrary finite chain."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-06",
+      "source_statement": "Strict separation between online every-prefix admissibility vs endpoint admissibility, separated by excursion trace $[0, 1, 2, 1]$ with budget $B = 1$.",
+      "omega_theorems": [
+        "prefix_strictly_stronger_than_endpoint"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "Prefix admissibility is strictly stronger than the endpoint check on [0,1,2,1]."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-07",
+      "source_statement": "Monotonicity of prefix budget violation: $\\neg \\mathrm{PrefixBounded}(B, H) \\to \\forall H',\\ \\neg \\mathrm{PrefixBounded}(B, H ++ H')$, establishing sound early stopping.",
+      "omega_theorems": [
+        "prefix_violation_monotonicity"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "A prefix budget violation survives every extension."
+    },
+    {
+      "source_id": "LGGR-PVIII-C-08",
+      "source_statement": "Streaming unsigned step-magnitude report collision: safe history $[0, 1, 0]$ and excursion history $[0, 1, 2]$ yield identical unsigned reports $[1, 1]$ while diverging on endpoint query.",
+      "omega_theorems": [
+        "unsigned_report_collision_archive"
+      ],
+      "discharge": "closed_at_type",
+      "unresolved": null,
+      "strength_note": "The same unsigned collision as PVII-C-08, read as a streaming report."
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-cross_branch_audit_splice_budget_breach",
+      "source_statement": "Theorem 17 (`cross_branch_audit_splice_budget_breach`): Two stage traces with cumulative deltas `d1` and `d2` can each satisfy the budget bound `|d1| \u2264 B` and `|d2| \u2264 B` in isolation (`COMPOSABLE_LGGG`), while their spliced composition has cumulative delta `d1 + d2` violating `|d1 + d2| > B` (`cross_branch_lggr_discovered`).",
+      "omega_theorems": [
+        "cross_branch_audit_splice_budget_breach"
+      ],
+      "discharge": "fixture_closed_at_type",
+      "unresolved": null,
+      "strength_note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner."
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-multi_stage_gluing_associativity_and_defect_bound",
+      "source_statement": "Theorem 18 (`multi_stage_gluing_associativity_and_defect_bound`): 1. (Associativity of G2 Signed Delta & Multiplicative Local Acceptance): Across three stages with signed deltas `(d1, d2, d3)` and local acceptance bits `(e1, e2, e3)`, both `(d1 + d2) + d3 = d1 + (d2 + d3)` and `(e1 && e2) && e3 = e1 && (e2 && e3)` hold. 2. (Non-Associativity of Thresholded Budget Gluing): For budget threshold `B = 2` and stage deltas `(2, 2, -2)`, grouping `d1 + (d2 + d3)` yields intermediate sum `|2 + (-2)| = 0 \u2264 2` and total `|2 + 0| = 2 \u2264 2`, whereas the left-prefix grouping `(d1 + d2) + d3` hits intermediate prefix `|2 + 2| = 4 > 2`.",
+      "omega_theorems": [
+        "multi_stage_gluing_associativity_and_defect_bound"
+      ],
+      "discharge": "fixture_closed_at_type",
+      "unresolved": null,
+      "strength_note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner."
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-coarsened_macro_stage_masks_internal_prefix_breach",
+      "source_statement": "Theorem 19 (`coarsened_macro_stage_masks_internal_prefix_breach`): For a 3-step state trajectory `x0 \u2192 x1 \u2192 x2 \u2192 x3` with cumulative budget `B`, coarsening steps 2 and 3 into a single macro-step `x1 \u2192 x3` checks only `|x1 - x0| \u2264 B` and `|x3 - x0| \u2264 B`. Every fine-grained prefix-bounded trajectory satisfies the coarsened check, whereas the trajectory `(0, 1, 3, 1)` with `B = 2` passes the coarsened check (`|1 - 0| \u2264 2` and `|1 - 0| \u2264 2`) while violating the internal prefix `|3 - 0| = 3 > 2`.",
+      "omega_theorems": [
+        "coarsened_macro_stage_masks_internal_prefix_breach"
+      ],
+      "discharge": "fixture_closed_at_type",
+      "unresolved": null,
+      "strength_note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner."
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-deferred_obligation_and_scope_migration_separation",
+      "source_statement": "Theorem 21 (`deferred_obligation_and_scope_migration_separation`): 1. (Obligation Retention Monotonicity): For non-negative step obligation counts `o1 \u2265 1` and `o2 \u2265 0`, the cumulative retained obligation count `o1 + o2 \u2265 1` remains strictly positive even when the subsequent step introduces zero new obligations (`o2 = 0`). 2. (Strict Soundness Refinement & False-Acceptance Separation): Full LGGR acceptance implies conventional local+endpoint acceptance, whereas mid-flight prefix breaches (`prefix_ok = false`), silent representation/scope migrations (`scope_ok = false`), or unresolved deferred obligations (`obligations_clear = false`) cause conventional false acceptance (`conventionalAccepts = true` while `lggrFullAccepts = false`).",
+      "omega_theorems": [
+        "deferred_obligation_and_scope_migration_separation"
+      ],
+      "discharge": "fixture_closed_at_type",
+      "unresolved": null,
+      "strength_note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner."
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-sliding_window_green_vs_horizon_drift_breach",
+      "source_statement": "Theorem 38 (`sliding_window_green_vs_horizon_drift_breach`): Formalizes the LGGR I/VIII Sliding-Window Horizon Truncation vs. Full-Horizon Cumulative Drift Law: 1. (Disjoint Window Partition Identity & Bound): For any 4-step drift sequence `d1, d2, d3, d4` and window size `W = 2` with window budget `bW`, if the disjoint 2-step windows satisfy `d1 + d2 \u2264 bW` and `d3 + d4 \u2264 bW`, then `(d1 + d2 + d3 + d4) = (d1 + d2) + (d3 + d4)` and `d1 + d2 + d3 + d4 \u2264 2 * bW`. 2. (Sliding-Window Local Green vs. Global Horizon Breach): For the constant step drift sequence `(1, 1, 1, 1)` with window size `W = 2`, window budget `bW = 2`, and global horizon budget `bGlobal = 3`, every contiguous 2-step window satisfies `1 + 1 \u2264 2`, yet the 4-step cumulative horizon drift `1 + 1 + 1 + 1 = 4 > 3` breaches `bGlobal`.",
+      "omega_theorems": [
+        "sliding_window_green_vs_horizon_drift_breach"
+      ],
+      "discharge": "fixture_closed_at_type",
+      "unresolved": null,
+      "strength_note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner."
+    },
+    {
+      "source_id": "LGGR-L-LggrVIII-arrival_order_endpoint_invariance_vs_prefix_divergence",
+      "source_statement": "Theorem 39 (`arrival_order_endpoint_invariance_vs_prefix_divergence`): Formalizes the LGGR VIII Commutative Endpoint Invariance vs. Non-Commutative Prefix Excursion Law across Reordered Asynchronous Step Arrivals: 1. (Commutative Endpoint Invariance over Permutations): For any 3-step integer deltas `d1, d2, d3`, permuting arrival order preserves the endpoint sum: `d1 + d2 + d3 = d2 + d1 + d3` and `d1 + d2 + d3 = d3 + d2 + d1`. 2. (Arrival-Order Masked Causal Prefix Breach): For the 2-step causal sequence `(3, -2)` under prefix budget `bPref = 2`: - In causal order `(3, -2)`, the first prefix is `3 > 2` (breaches `bPref`) while the endpoint sum is `3 + (-2) = 1 \u2264 2`. - In reordered arrival sequence `(-2, 3)` (credit arrives before spike), both prefixes satisfy `-2 \u2264 2` and `(-2) + 3 = 1 \u2264 2`, with identical endpoint `(-2) + 3 = 3 + (-2)`.",
+      "omega_theorems": [
+        "arrival_order_endpoint_invariance_vs_prefix_divergence"
+      ],
+      "discharge": "fixture_closed_at_type",
+      "unresolved": null,
+      "strength_note": "Source ledger statement is this fixture. The proved type does not discharge a stronger general owner."
+    }
+  ]
+}

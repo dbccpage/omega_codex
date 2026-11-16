@@ -1,0 +1,33 @@
+{
+  "finish": "completed",
+  "output_token_limit": 128000,
+  "provider": "openai",
+  "reasoning_effort": "xhigh",
+  "request_sha256": "63ad9863897c874c774460c3a26708bfc4b2dd7c8e2490b89faa7e312c9a7e42",
+  "requested_model": "gpt-6-astra",
+  "response_id": "resp_007fd58fd17c0c75016afa770e18bc87d1a4b6ef54371dcce1",
+  "response_model": "gpt-6-astra",
+  "scenario_sha256": "944b2e318e33e8c25d2e86c0a32ec9f8ef1d06b0afb94aed2239c0fbb7e6ab6e",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "input_tokens": 24366,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 12033,
+    "output_tokens_details": {
+      "reasoning_tokens": 6405
+    },
+    "total_tokens": 36399
+  },
+  "transport": "openai-responses",
+  "prompt_file": "debate-r3-a.prompt.md",
+  "prompt_sha256": "944b2e318e33e8c25d2e86c0a32ec9f8ef1d06b0afb94aed2239c0fbb7e6ab6e",
+  "answer_file": "debate-r3-a.answer.md",
+  "answer_sha256": "5f999dc735fb2541e9045e385963f8e8da5c009f61c54586b103ae50af8f7feb"
+}

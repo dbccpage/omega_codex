@@ -1,0 +1,39 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SignedBellReconstruction.lean",
+  "source_sha256": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "deterministic_chsh": [],
+    "binary_cell_from_moments": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_section": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_from_report": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isotropic_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isotropic_positive_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "section_negativity_need_not_be_minimal": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

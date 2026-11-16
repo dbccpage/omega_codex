@@ -169,5 +169,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/tools/replay_projection_bounds.scoring.yaml": "f13fb3f77699c0c5f3879eef57edbe993bb29f283454f310787b3a98895d961a"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "tools/replay_projection_bounds.py",
+    "source_sha256": "49e7af59aae14a146124ad92cc3738885b29f797c1ffc7adebc45743720b7597",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

@@ -102,5 +102,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/lean4/ProjectionCensus.scoring.yaml": "db28d89cff41d9d07cb0ef7db85f0caff89f67a02135e753b9bd009d5785f5af"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "lean4/ProjectionCensus.lean",
+    "source_sha256": "fc22af900d3e43a905cd75b1e264b7b49521b88edf2a35cec0895efe27b0a081",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

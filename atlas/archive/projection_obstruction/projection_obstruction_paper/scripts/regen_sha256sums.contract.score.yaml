@@ -102,5 +102,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/scripts/regen_sha256sums.scoring.yaml": "58a7de047b8b913c6390eeaea9b5320f9d7f6615bda30766606fbf70b0281ced"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "scripts/regen_sha256sums.py",
+    "source_sha256": "e4d9b17ddc1712ed38b2fd09b7ab3f1836f52ebcd86d400f98ecc5daf830cd24",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

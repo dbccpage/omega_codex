@@ -102,5 +102,13 @@
     "atlas/projection_obstruction/projection_obstruction_paper/code/residual_error_budget.scoring.yaml": "a711ea9dc9d428d4db456df23892c9ef5ef766e32ac57ff095720c17d2fac9f6"
   },
   "history_order": "Import/append order; no missing assessment dates are invented.",
-  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score."
+  "assurance": "Scoped atlas review; no capability promotion beyond the recorded artifact score.",
+  "release_revalidation": {
+    "date": "2026-11-15",
+    "release": "6.9.26",
+    "source": "code/residual_error_budget.py",
+    "source_sha256": "7ec53ffda9622ec8329c894caae923a77e9c1ca1083de9d10cbdb4ad9e2444b0",
+    "scope": "Source binding for the current release review. Historical contract, score, current_contract pointer and raw history are preserved; no new governed grade or authority promotion.",
+    "authority_effect": "None"
+  }
 }

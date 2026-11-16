@@ -1,0 +1,64 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
+  "source_sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumInt_replicate_zero": [
+      "propext"
+    ],
+    "sum_coboundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_walk_coboundary_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absInt_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zip_zero_pad": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_tolerances_admit_nonzero_field": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absInt_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abs_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abs_sum_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tolerance_sum_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumInt_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tolerance_bound_sharp": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

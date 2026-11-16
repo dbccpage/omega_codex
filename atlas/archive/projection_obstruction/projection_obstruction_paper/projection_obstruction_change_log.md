@@ -1,11 +1,52 @@
 # Change Log — PO-000: Projection Obstruction Anchor
 
 **Paper:** `PO-000`
-**Canonical manuscript/release version:** `v6.9.20`
-**Python code version:** `6.9.6`
+**Canonical manuscript/release version:** `v6.9.26`
+**Python code version:** `6.9.7`
 **Legacy filename:** `000_projection_obstruction_v5_6.md`
 **Status:** Canonical repository changelog
-**Date:** 2026-10-14
+**Date:** 2026-11-15
+
+## v6.9.26 signed cycles and reader guide (2026-11-15)
+
+- Prove the shortest changed cycle theorem and the all-time alternating-ring formula in §6.6.1. The square and hexagon split at fourth and sixth order with signed endpoint gaps of 1/8 and -1/32.
+- Add exact local Python moment and density-matrix receipts, unit and mutation tests, and a Lean 4 sign-product bookkeeping lemma (`SignedCutCycle.lean`) with an axiom census.
+- Place the Taylor example and the Local Green / Global Red result in the abstract and reading guide. Include the square and hexagon side by side in the PRA companion with the historical Aer square receipt.
+- Correct the Martinazzo–Burghardt title, the Zoufal–Sutter–Woerner article identifier, and the Tran et al. article and erratum links. Add the signed-graph and two-copy measurement references.
+- Synchronize Data and Code Availability to release `6.9.26` / Python `6.9.7` and the 25-file `lean4/` census, add `--check` receipt verification to `code/signed_cut_purity.py`, and withdraw the unused `REF-PO-022` registry entry for omitted Appendix D.
+
+### Final release review, Omega Codex consolidation, and repairs (2026-11-15)
+
+- Reconstruct canonical `omega_codex/atlas/archive/projection_obstruction/projection_obstruction_paper` from `TFQM/main@8a8c0e14e` (`v6.9.26` repaired release) plus the `projection_obstruction_taylor_review` two-qubit QPU hardware protocol (`docs/republication_evidence/qpu_protocol.md`, `qpu_plan.json`, `code/republication/qpu_experiment.py`) with zero duplicate scripts.
+- Consolidate both Python (`code/` + `code/republication/`) and Rust (`code/rust/entropy_taylor.rs`, `code/rust/graph_state_timing.rs`, `code/rust/README.md`) verification sources under `code/`; cross-check offline Rust builds against `anomalon`'s `linear_algebra` (`hermitian_eigen.rs`) reproducing `entropy_sweep.csv` and `graph_state_timing.csv` byte-for-byte.
+- Align `PO-RIP-08` Claim Hygiene phrasing in §6.4–§6.5 (`projection_obstruction.md`), fix the Markdown table breaks in `projection_obstruction_claim_ledger.md`, add `verify_evidence.py` / `code/rust/` / `qpu_plan.json` regression checks in `code/tests/test_republication_review_regressions.py`, update path bindings across `verify_deposit.py`, `code/republication/`, `code/tests/test_signed_cut_purity.py`, `docs/claim_dependencies.json`, ledgers, `README.md`, `code/README.md`, and PRA manuscript, regenerate `projection_obstruction.tex` and `docs/physical_review_a/manuscript.tex` with Pandoc 3.7.0.2, and rebuild `projection_obstruction.pdf` and `docs/physical_review_a/manuscript.pdf` with Tectonic 0.17.0 (retaining upstream `8a8c0e14e` ReportLab `cycle_comparison.pdf` as documented in `docs/pdf_build_receipt.md`).
+- Register all five recent claim rows in Markdown, YAML, dependency inventory and both independent disposition maps; retain general written proofs as non-executable claims.
+- Correct the cancellation-window initial state and horizon; independently derive its coefficients through eighth order from Hamiltonian amplitudes.
+- Reject malformed covering-edge witness values, including NaN, infinite bounds and substring forgeries; add eight negative controls.
+- Add generic attainment of the shortest-cycle order off a proper algebraic exceptional set. State the sufficient two-copy shot budget and its exponential dependence on ring length.
+- Build a focused journal companion PDF with a reproducible ring figure and curve data. Move the sibling inventory away from the main introduction, correct stale cross-references, and disclose substantive AI assistance and current engine scope.
+- Verify the current source, rendered PDFs, complete file inventory, exact receipts and freshly extracted archive. Final counts and archive identity are recorded in the external standalone verification receipt; older receipts retain their original scope.
+
+## v6.9.25 entropy and cut topology (2026-11-15)
+
+- Sharpen the §6.4 continuous 1% bound with a cosine expansion and rational error enclosures.
+- Derive the cut-entropy moment formula and quartic four-cycle coefficient in §6.6. Verify the matched 12-spin examples and their finite-time separation with exact arithmetic.
+
+## v6.9.24 noisy Clifford scale-up (2026-11-15)
+
+- Add exact local Aer reduction, one million sites, raw counts, simultaneous bounds and the four-matching precision comparison in §7.8.3.
+- Prove that three-site marginals match the maximally mixed product while a four-site witness detects the discrepancy. Extend Theorem 7.12 to equal attenuated stars.
+- Synchronize both claim ledgers, the proof dependency inventory, deposit metadata, generated documents and checksum manifests.
+
+## v6.9.21–v6.9.23 republication drafts (2026-11-15)
+
+- Add the certified two-qubit Taylor window and four- and eight-qubit cubic trace-norm comparisons in §§6.4–6.5.
+- Add the timing-offset bounds, finite-shot eight-qubit Aer controls and ideal Clifford tests through 10,000 sites in §§7.8.1–7.8.2. The evidence index binds the computations to their receipts.
+
+## v6.9.19–v6.9.20 formal uncertainty and correction bounds (2026-10-23)
+
+- Added residual uncertainty, explicit correction allowances and exact scalar budget witnesses. The new analytic statements retain their stated physical and enclosure assumptions. See `docs/residual_error_budget/claim.md` for the claim-to-evidence boundary.
+- Added 20 real/normed Lean theorems, a clean supplemental census replay, offline pinned Mathlib dependencies, and explicit physical-premise mappings. Updated manuscript, claim ledger and standalone verification. Existing proof roots and historical censuses remain separately identified.
 
 ## v6.9.18 modular monograph streamlining (2026-10-14)
 
@@ -1465,11 +1506,3 @@ compliance §5a under which claim-ID ownership was discharged by an in-paper ind
 ## v5.6 (June 2026)
 
 - Pre-print revision consolidating $C^2$ retraction non-degeneracy and short-time density lower bounds.
-
-## 6.9.19 — 2026-10-23
-
-Added residual uncertainty, explicit correction allowances and exact scalar budget witnesses. The new analytic statements retain their stated physical and enclosure assumptions. See `docs/residual_error_budget/claim.md` for the claim-to-evidence boundary.
-
-## 23 October 2026 — formal uncertainty and correction bounds
-
-Added 20 real/normed Lean theorems, a clean supplemental census replay, offline pinned Mathlib dependencies, and explicit physical-premise mappings. Updated manuscript, claim ledger and standalone verification. Existing proof roots and historical censuses remain separately identified.

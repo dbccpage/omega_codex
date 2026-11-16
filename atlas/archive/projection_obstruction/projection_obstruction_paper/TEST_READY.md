@@ -1,5 +1,20 @@
 # TEST_READY: Paper PO-000 Extension E2E Test Suite Readiness & Verification Manifest
 
+## Current release v6.9.26
+
+The [standalone profile](README.md) runs the full portable Python suite.
+Run the focused cycle, receipt and mutation tests with:
+
+~~~sh
+python -m pytest -q code/tests/test_signed_cut_purity.py
+~~~
+
+The test replays both exact calculations, checks the shipped receipt and
+exercises six injected defects. Historical run totals refer to the older
+package specified in the next section.
+
+## Historical v6.9.18 baseline
+
 **AuthorityEffect**: None.  
 **Project**: Paper PO-000 Extension (*Projection Obstruction Anchor: Certified Predictive Power, Open-System Robustness, Boundary Geometry, and Calibration Quotients*)  
 **Status**: READY_FOR_VERIFICATION  
