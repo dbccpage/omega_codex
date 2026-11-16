@@ -888,3 +888,201 @@ def test_republic_review_r10_scaffolding_and_formatting() -> None:
 
 
 
+def test_cancellation_coefficients_from_tilted_state_amplitudes():
+    """Derive §6.4 coefficients from H and the state, without its cosine formula."""
+    import sympy as s
+
+    X = s.Matrix([[0, 1], [1, 0]])
+    Z = s.diag(1, -1)
+    H = s.kronecker_product(Z, Z) + (
+        s.kronecker_product(X, s.eye(2)) + s.kronecker_product(s.eye(2), X)
+    ) / s.sqrt(2)
+    # Tensor square of cos(pi/12)|0> + sin(pi/12)|1>.
+    psi = s.Matrix([(2+s.sqrt(3))/4, s.Rational(1,4), s.Rational(1,4), (2-s.sqrt(3))/4])
+    amplitudes = [psi]
+    for degree in range(1, 9):
+        amplitudes.append((-s.I * H * amplitudes[-1] / degree).applyfunc(s.expand))
+    determinant = [s.expand(sum(amplitudes[j][0]*amplitudes[k-j][3]
+                               - amplitudes[j][1]*amplitudes[k-j][2]
+                               for j in range(k+1))) for k in range(9)]
+    entropy = [s.simplify(2*sum(determinant[j]*s.conjugate(determinant[k-j])
+                              for j in range(k+1))) for k in range(9)]
+    assert entropy[:6] == [0, 0, s.Rational(1,8), 0, 0, 0]
+    assert s.expand(entropy[6] - (s.Rational(7,10)-s.sqrt(2)/2)) == 0
+    assert entropy[7] == 0
+    assert s.expand(entropy[8] - (-s.Rational(911,840)+23*s.sqrt(2)/30)) == 0
+
+
+def test_republication_evidence_verifier_passes() -> None:
+    """Replay all v6.9.21--v6.9.26 republication scripts and receipts in isolated Python."""
+    import pathlib
+    import subprocess
+    import sys
+
+    package_root = pathlib.Path(__file__).resolve().parents[2]
+    verifier = package_root / "code" / "republication" / "verify_evidence.py"
+    proc = subprocess.run(
+        [sys.executable, "-I", "-B", str(verifier)],
+        capture_output=True,
+        text=True,
+        timeout=120,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stdout + proc.stderr
+    assert "PASS: Taylor custody" in proc.stdout
+
+
+def test_rust_pilot_sources_match_documentation_and_csvs() -> None:
+    """Verify code/rust pilot sources, pinned linear_algebra SHA, and CSV sweep bounds."""
+    import csv
+    import pathlib
+
+    package_root = pathlib.Path(__file__).resolve().parents[2]
+    rust_dir = package_root / "code" / "rust"
+    evidence_dir = package_root / "docs" / "republication_evidence"
+
+    readme_text = (rust_dir / "README.md").read_text(encoding="utf-8")
+    pinned_sha = "b5a6ee9d3c125eeac4780294020d6e5808eae0f64355f238f0064cc329b05b6b"
+    assert pinned_sha in readme_text
+    assert "entropy_taylor.rs" in readme_text
+    assert "graph_state_timing.rs" in readme_text
+
+    for filename in ("README.md", "entropy_taylor.rs", "graph_state_timing.rs"):
+        raw = (rust_dir / filename).read_bytes()
+        assert b"\r\n" not in raw, f"CRLF found in code/rust/{filename}"
+        if filename.endswith(".rs"):
+            text = raw.decode("utf-8")
+            assert "fn main()" in text
+            assert "hermitian_eigen" in text
+            assert "unsafe" not in text
+
+    with (evidence_dir / "entropy_sweep.csv").open(newline="", encoding="utf-8") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == 24
+    detunings = [float(row["relative_detuning"]) for row in rows]
+    assert len(set(detunings)) == 24 and 0.0 in detunings
+    for row in rows:
+        delta = float(row["relative_detuning"])
+        assert abs(float(row["c2"]) - 0.125) < 1e-15
+        assert float(row["max_entropy_disagreement"]) < 1e-13
+        assert float(row["max_norm_defect"]) < 1e-14
+        if delta == 0.0:
+            assert float(row["c4"]) == 0.0
+            assert row["quadratic_quartic_balance"] == ""
+            assert int(row["first_grid_index_2"]) == int(row["first_grid_index_4"]) == 2659
+        else:
+            assert float(row["c4"]) != 0.0
+            assert float(row["quadratic_quartic_balance"]) > 0.0
+
+    with (evidence_dir / "graph_state_timing.csv").open(newline="", encoding="utf-8") as stream:
+        timing_rows = list(csv.DictReader(stream))
+    assert len(timing_rows) == 71
+    assert sum(1 for row in timing_rows if row["method"] == "direct" and row["graph"] != "triangle_control") == 42
+    assert sum(1 for row in timing_rows if row["method"] == "formula") == 28
+    assert sum(1 for row in timing_rows if row["graph"] == "triangle_control") == 1
+
+
+def test_qpu_plan_and_closed_form_helper_without_qiskit() -> None:
+    """Verify all 117 QPU plan circuits against exact unitary evolution without requiring Qiskit."""
+    import ast
+    import json
+    import pathlib
+    import random
+
+    package_root = pathlib.Path(__file__).resolve().parents[2]
+    plan = json.loads((package_root / "docs" / "republication_evidence" / "qpu_plan.json").read_text(encoding="utf-8"))
+    runner_src = (package_root / "code" / "republication" / "qpu_experiment.py").read_text(encoding="utf-8")
+    tree = ast.parse(runner_src)
+    fn_node = next(
+        node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name == "closed_entropy"
+    )
+    ns: dict[str, Any] = {"math": math}
+    exec(compile(ast.Module(body=[fn_node], type_ignores=[]), "<qpu_ast>", "exec"), ns)
+    closed_entropy = ns["closed_entropy"]
+
+    circuits = plan["circuits"]
+    assert plan["status"] == "validated_ideal_design"
+    assert plan["circuit_count"] == len(circuits) == 117
+    assert plan["randomization_seed"] == 673
+    assert plan["maximum_generic_cx_count"] <= 2
+
+    # Independent statevector evolution and basis rotation (q1 x q0 matching c1c0 bitstrings).
+    c_pi12, s_pi12 = math.cos(math.pi / 12), math.sin(math.pi / 12)
+    psi0_1 = np.array([c_pi12, s_pi12], dtype=complex)
+    psi0 = np.kron(psi0_1, psi0_1)
+    h_gate = np.array([[1.0, 1.0], [1.0, -1.0]], dtype=complex) / math.sqrt(2.0)
+    sdg_gate = np.array([[1.0, 0.0], [0.0, -1j]], dtype=complex)
+    i2 = np.eye(2, dtype=complex)
+
+    def _rot(axes: str) -> np.ndarray:
+        mats = []
+        for axis in axes:
+            op = i2
+            if axis == "Y":
+                op = sdg_gate @ op
+            if axis != "Z":
+                op = h_gate @ op
+            mats.append(op)
+        return np.kron(mats[1], mats[0])
+
+    max_prob_err = 0.0
+    max_entropy_err = 0.0
+    seen_ids = set()
+    for circuit in circuits:
+        cid = circuit["id"]
+        assert cid not in seen_ids
+        seen_ids.add(cid)
+        h_val = float(circuit["h"])
+        tau = float(circuit["tau"])
+        if tau:
+            ham = np.array(
+                [[1.0, h_val, h_val, 0.0], [h_val, -1.0, 0.0, h_val], [h_val, 0.0, -1.0, h_val], [0.0, h_val, h_val, 1.0]],
+                dtype=float,
+            )
+            evals, evecs = np.linalg.eigh(ham)
+            state = evecs @ (np.exp(-1j * tau * evals) * (evecs.conj().T @ psi0))
+        else:
+            state = psi0.copy()
+        det = abs(state[0] * state[3] - state[1] * state[2])
+        exact_s = 2.0 * det * det
+        closed_s = closed_entropy(h_val, tau)
+        max_entropy_err = max(max_entropy_err, abs(exact_s - closed_s), abs(float(circuit["ideal_entropy"]) - closed_s))
+
+        rot_state = _rot(circuit["axes_q0_q1"]) @ state
+        probs = {format(idx, "02b"): float(abs(amp) ** 2) for idx, amp in enumerate(rot_state)}
+        recorded = circuit["ideal_probabilities_c1c0"]
+        assert abs(sum(recorded.values()) - 1.0) < 1e-12
+        for bit in ("00", "01", "10", "11"):
+            val = float(recorded.get(bit, 0.0))
+            assert val >= 0.0
+            max_prob_err = max(max_prob_err, abs(probs[bit] - val))
+
+    assert max_entropy_err < 1e-12
+    assert max_prob_err < 1e-12
+
+    # Check deterministic shuffle order against the declared seed and drives/times grid.
+    expected_ids = []
+    conditions = [("initial", 0.0, 0.0)] + [
+        (name, h_val, t_val)
+        for name, h_val in {
+            "zero_drive": 0.0,
+            "minus_detuning": (1.0 - 1.0 / 16.0) / math.sqrt(2.0),
+            "cancellation": 1.0 / math.sqrt(2.0),
+            "plus_detuning": (1.0 + 1.0 / 16.0) / math.sqrt(2.0),
+        }.items()
+        for t_val in (0.25, 0.45, 0.65, 0.85, 1.05)
+    ]
+    for cond, _h, t_val in conditions:
+        bases = tuple(a + b for a in "XYZ" for b in "XYZ") if t_val in (0.0, 0.65, 1.05) else ("XX", "YY", "ZZ")
+        for axes in bases:
+            expected_ids.append(f"{cond}_{round(100 * t_val):03d}_{axes}")
+    order = list(range(len(expected_ids)))
+    random.Random(plan["randomization_seed"]).shuffle(order)
+    assert [c["id"] for c in circuits] == [expected_ids[i] for i in order]
+
+    # Negative control: shifting h away from 1/sqrt(2) strictly increases early entropy at tau=0.25.
+    s_cancel = closed_entropy(1.0 / math.sqrt(2.0), 0.25)
+    s_detuned = closed_entropy((1.0 + 1.0 / 16.0) / math.sqrt(2.0), 0.25)
+    assert s_detuned > s_cancel
+
+

@@ -1,0 +1,149 @@
+{
+  "schema": "po000.v6.9.26.local-release-verification.v2",
+  "release_version": "6.9.26",
+  "reviewed_utc": "2026-11-15",
+  "archive_name": "projection_obstruction_v6.9.26.zip",
+  "archive_sha256": "35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9",
+  "archive_bytes": 6519862,
+  "fresh_extraction": true,
+  "reconstructed_from": "theory_of_finite_quantum_mechanics/main@8a8c0e14e + projection_obstruction_taylor_review QPU design pilot",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "python_version": "3.14.7",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "sympy": "1.14.0",
+    "pytest": "9.1.1",
+    "PyYAML": "6.0.3"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "steps": [
+    {
+      "step": "standalone",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "verify_deposit.py",
+        "--profile",
+        "standalone",
+        "--lean-source-scan",
+        "--require-archive",
+        "--archive",
+        "dist/projection_obstruction_v6.9.26.zip"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 209.0,
+      "stdout": "PASS 20 supplemental theorems (fresh compilation); standard axioms only\nintegrity: 245 pinned payload files; exact selected archive and sidecar verified\nLean SOURCE SCAN ONLY: 25 files; no lexical sorry/admit tokens. No compilation or axiom audit.\ntests (standalone): 1157 passed, 11 deselected in 107.49s (0:01:47)\nmeasurement records: separable_correlated=refused, three_factor=refused, ising_five_cycle=refused\nPASS (standalone profile): selected archive, Python tests and scoped replay verified.\nNative measurement integration NOT VERIFIED; native tests deliberately deselected.\nSupplemental 20-theorem real/normed Lean census verified. Historical PO-000 modules and publication approval are not freshly established.\n",
+      "stderr": ""
+    },
+    {
+      "step": "republication evidence",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "code/republication/verify_evidence.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1.188,
+      "stdout": "PASS: Brev digests, exact witness contractions and interval margins, 3,848 grid comparisons\nPASS: 180 Aer count tables, 378 joint confidence intervals, 15 resolved gaps, 10,000-qubit control, size-uniform rational bounds\nPASS: 180 Aer and 20 precision count tables, confidence replay, million-site schedules, four-site witness\nPASS: sharper 1% entropy window, four-cycle coefficients, and matched-cut separation\nPASS: exact square and hexagon coefficients, purities and gauge controls\nPASS: Taylor custody, 24 Brev brackets, exact entropy and trace-norm windows, trace-norm coefficient checks, graph checks, K8,8 inequalities\n",
+      "stderr": ""
+    },
+    {
+      "step": "optimized republication evidence",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "code/republication/verify_evidence.py"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1.293,
+      "stdout": "PASS: Brev digests, exact witness contractions and interval margins, 3,848 grid comparisons\nPASS: 180 Aer count tables, 378 joint confidence intervals, 15 resolved gaps, 10,000-qubit control, size-uniform rational bounds\nPASS: 180 Aer and 20 precision count tables, confidence replay, million-site schedules, four-site witness\nPASS: sharper 1% entropy window, four-cycle coefficients, and matched-cut separation\nPASS: exact square and hexagon coefficients, purities and gauge controls\nPASS: Taylor custody, 24 Brev brackets, exact entropy and trace-norm windows, trace-norm coefficient checks, graph checks, K8,8 inequalities\n",
+      "stderr": ""
+    },
+    {
+      "step": "optimized signed-cut output",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "code/signed_cut_purity.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.1,
+      "stdout": "PASS: optimized Python reproduces the exact signed-cut receipt\n",
+      "stderr": ""
+    },
+    {
+      "step": "fresh cycle Lean",
+      "command": [
+        "C:\\Users\\a343o\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+        "lean4/SignedCutCycle.lean"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 7.156,
+      "stdout": "'SignedCutCycle.signProduct_append' depends on axioms: [propext]\n'SignedCutCycle.sameProductOfAgreeingCycles' depends on axioms: [propext]\n'SignedCutCycle.agreementBelowShortestChangedCycle' depends on axioms: [propext]\n",
+      "stderr": ""
+    },
+    {
+      "step": "tex artifact check",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "scripts/build_paper_artifacts.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1.633,
+      "stdout": "build_paper_artifacts   AuthorityEffect: None\n  source : projection_obstruction.md (3760 lines)\n  toolchain: pandoc.EXE 3.7.0.2 | xelatex (version unavailable)\n  tex reproducible against pandoc.EXE 3.7.0.2: True\n",
+      "stderr": ""
+    },
+    {
+      "step": "final manifest check",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "scripts/regen_sha256sums.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.485,
+      "stdout": "OK: both manifests match the tree (244 payload files)\n",
+      "stderr": ""
+    },
+    {
+      "step": "final selected archive integrity",
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "verify_deposit.py",
+        "--integrity-only",
+        "--require-archive",
+        "--archive",
+        "dist/projection_obstruction_v6.9.26.zip"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1.291,
+      "stdout": "integrity: 245 pinned payload files; exact selected archive and sidecar verified\nPARTIAL: integrity only; Python tests, replay, native integration and Lean compilation not executed.\n",
+      "stderr": ""
+    }
+  ],
+  "member_count": 246,
+  "max_member_name_length": 97,
+  "total_elapsed_seconds": 222.146,
+  "notes": {
+    "coverage": "Not re-run offline because coverage==7.17.3 is absent from the offline uv cache; upstream 8a8c0e14e signed_cut_coverage.json binds unchanged code/signed_cut_purity.py (SHA-256 42dd892cbdbda3834e2ede86145baf486a56a0366044bca6614d2a88bd3b8b9e).",
+    "pdfs": "projection_obstruction.pdf (84 pages, 500919 bytes, sha256 cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac) and docs/physical_review_a/manuscript.pdf (6 pages, 69656 bytes, sha256 1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682) were rebuilt locally on 2026-11-15 with Tectonic 0.17.0 (--untrusted --only-cached --keep-logs, SOURCE_DATE_EPOCH=1794700800, FORCE_SOURCE_DATE=1), passing audit_log() with 0 missing characters and 0 overfull boxes over 10pt; docs/physical_review_a/cycle_comparison.pdf retains upstream 8a8c0e14e ReportLab vector output because reportlab is absent on this host (cycle_comparison.csv checked by pytest).",
+    "rust_pilots": "code/rust/entropy_taylor.rs and code/rust/graph_state_timing.rs compiled cleanly offline against sibling anomalon linear_algebra (hermitian_eigen.rs SHA-256 b5a6ee9d3c125eeac4780294020d6e5808eae0f64355f238f0064cc329b05b6b) and matched docs/republication_evidence/{entropy_sweep.csv,graph_state_timing.csv} byte-for-byte after LF normalization.",
+    "qpu_pilot": "docs/republication_evidence/qpu_plan.json (117 circuits) passes both exact NumPy unitary checks in code/tests/test_republication_review_regressions.py (max diff < 1e-12) and live Qiskit 2.6.2 prepare replay under Python 3.12 (max_prob_diff 0.0); hardware submission remains unexecuted."
+  },
+  "verdict": "PASS"
+}

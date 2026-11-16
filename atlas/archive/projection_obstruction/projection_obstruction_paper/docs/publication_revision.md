@@ -1,6 +1,33 @@
-# PO-000 research revision, 2026-10-13
+# PO-000 v6.9.26 revision, 2026-11-15
 
-Manuscript/release 6.9.15; Python code 6.9.5. AuthorityEffect: None.
+Section 6.6.1 proves the shortest changed cycle result and the all-time
+alternating-ring gap. The exact Python receipt verifies the Taylor and
+endpoint values for the square and hexagon by independent calculations.
+The Lean module checks the sign-product implication under a supplied
+cycle decomposition. The §6.4 Taylor bound and §7.8 Local Green / Global
+Red example appear in the abstract and reading guide. The bibliography
+corrects the Martinazzo–Burghardt title, the Zoufal–Sutter–Woerner
+article identifier and Tran et al. citation, and supplies related primary
+sources for the new section.
+
+The final editorial pass registers all five recent claim groups in both
+independent disposition maps, corrects the Taylor ledger premise and endpoint,
+and adds an independent amplitude-series regression through order eight.
+The fixed covering-edge witness now rejects malformed and nonfinite values
+rather than accepting a substring or floating comparison. The shorter companion
+has a typeset PDF, source-generated ring figure and CSV, generic-attainment
+corollary, measurement-cost analysis and explicit AI-use disclosure.
+The final ZIP and sidecar are tracked release artifacts. A fresh verification
+receipt is distributed beside them, outside the hashed payload. Historical
+contract/score records remain intact and carry a separate current-source binding;
+they are not a new L4 assessment.
+
+See the [claim ledger](../projection_obstruction_claim_ledger.md) and
+[local evidence index](republication_evidence/README.md).
+
+## Historical research revision, 2026-10-13
+
+Manuscript/release 6.9.15; Python code 6.9.5. Authority status: none.
 
 Written proofs of the Edge-Decomposed TDVP Duhamel Master Theorem (Theorem 5.10.A / §5.10.2)
 and the Cut-Edge Pythagorean Cluster Rate Law (Theorem 5.10.B / §5.10.3), the Quantum Partial-Trace
@@ -17,7 +44,7 @@ Earlier historical receipts remain bound to their original source bytes.
 
 ## Previous research revision, 2026-10-11
 
-Manuscript/release 6.9.14; Python code 6.9.5. AuthorityEffect: None.
+Manuscript/release 6.9.14; Python code 6.9.5. Authority status: none.
 
 Proposition E.6 constructs the positive invariant trace form under explicit
 real spectral and Jordan--Lie premises. Proposition E.7 quantifies the central
@@ -46,7 +73,7 @@ The following section retains the preceding revision's execution scope.
 
 ## Previous publication revision, 2026-10-10
 
-Manuscript/release 6.9.13; Python code 6.9.4. AuthorityEffect: None.
+Manuscript/release 6.9.13; Python code 6.9.4. Authority status: none.
 
 The two supplied reviews assessed commit
 `79fd9db728055deb001b7618e321f86e9ed4f97c`. This repair starts from remote main
@@ -65,7 +92,7 @@ and fails on unavailable measurement coverage. The renamed Lean source scan
 cannot establish elaboration or an axiom census. Release identity is explicit
 and independent of the Python package's older code version.
 
-## Execution scope
+## Historical execution scope (v6.9.13)
 
 Focused Python checks, fresh replay/certificate verification, deterministic
 archive rebuilding, exact extracted-archive integrity, and rendered PDF

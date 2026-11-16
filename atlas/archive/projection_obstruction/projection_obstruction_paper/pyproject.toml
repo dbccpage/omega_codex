@@ -12,7 +12,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "po000-projection-obstruction"
-version = "6.9.6"
+version = "6.9.7"
 description = "Projection Obstruction Anchor: Product Projections and Exact Short-Time Defect Bounds"
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -43,7 +43,11 @@ markers = ["native_integration: requires explicit repository Rust host integrati
 
 [tool.coverage.run]
 source = ["code"]
-omit = ["*/tests/*", "*/__pycache__/*"]
+omit = [
+    "*/tests/*",
+    "*/__pycache__/*",
+    "code/republication/*",
+]
 
 [tool.coverage.report]
 fail_under = 95

@@ -1,7 +1,12 @@
-# `code/` — production Python source for PO-000
+# `code/` — Python and Rust verification source for PO-000
 
-`code/` **is** the production source of this deposit. Tests live in
-`code/tests/`. There is no other Python layout.
+Top-level `code/` modules **are** the production Python source of this deposit,
+with pytest tests under `code/tests/`. Standalone Rust numerical checks live
+under [`code/rust/`](rust/README.md) (`entropy_taylor.rs`,
+`graph_state_timing.rs`), and §§6.4–6.6 / 7.8.1–7.8.3 republication scripts,
+Brev simulation drivers, PRA Aer driver (`bond_sign_swap.py`), QPU runner
+(`qpu_experiment.py`), and evidence checks (`verify_evidence.py`) live under
+`code/republication/`. There is no `src/po000/` layout.
 
 *Historical note (2026-08-31, v6.3 Zenodo republication):* an earlier
 revision of this file described `code/` as a "flat compatibility mirror" of a
@@ -40,9 +45,13 @@ equivalent.)
 To replay the claim ledger and verify the receipt independently:
 
 ```bash
-PYTHONPATH=code python code/replay.py --output evidence/000_mechanization_run.json
-python code/verify_certificate.py evidence/000_mechanization_run.json
+PYTHONPATH=code python code/replay.py --output build/verification/current_run.json
+python code/verify_certificate.py build/verification/current_run.json
+python -I -B code/republication/verify_evidence.py
 ```
+
+See [`rust/README.md`](rust/README.md) to rebuild `code/rust/entropy_taylor.rs` and
+`code/rust/graph_state_timing.rs` against Anomalon's `linear_algebra` crate.
 
 Notebooks add the flat directory to their path and use bare imports:
 

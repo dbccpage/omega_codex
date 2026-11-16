@@ -1,6 +1,6 @@
 {
   "schema_version": "po000.claim_dependencies.v1",
-  "paper_version": "6.9.15",
+  "paper_version": "6.9.26",
   "scope": "Active addressable theorem inventory; historical execution receipts remain immutable. Finite examples do not discharge general claims.",
   "axioms": {
     "B1": "Positive unital real Jordan-Lie observables with displayed identities E1/E2 and all positive normalized states/effects.",
@@ -447,7 +447,7 @@
       "id": "PO-7.12",
       "title": "Regular graph-state quantum product minimax",
       "hypotheses": [
-        "finite simple d-regular graph with d>=2 and girth>=4; all-pair blindness requires girth>=5",
+        "finite simple d-regular graph with d>=2 and girth>=4; girth>=5 is sufficient for the general all-pair conclusion",
         "specified Ising evolution and |+> product preparation at graph-state time",
         "declared star and one-site observables; Bloch-disk positivity for the quantum minimax"
       ],
@@ -475,6 +475,98 @@
       "formalization": "Written coordinatewise homeomorphism and range proof; not an executable finite witness or a general Lean theorem.",
       "disposition": "omitted",
       "proof_file": "code/retraction_geometry.py",
+      "authority_effect": "None"
+    },
+    {
+      "id": "V6924-SCALED-CLIFFORD-LGGR",
+      "title": "Noisy Clifford observation order and product minimax",
+      "hypotheses": [
+        "connected degree-four bipartite circulant family with more than twelve vertices on each side",
+        "Clifford preparation with the specified depolarization and independent symmetric readout",
+        "equal star means for the exact scalar minimax"
+      ],
+      "dependencies": [
+        "PO-7.12"
+      ],
+      "proof_anchor": "#### 7.8.3 Noisy Clifford scaling and the order of observation",
+      "examples": [
+        "docs/republication_evidence/large_clifford_brev.json",
+        "code/republication/verify_large_clifford.py"
+      ],
+      "formalization": "Written support, measurement and minimax proofs. The Brev records concern finite sampled outcomes under the stated stochastic model.",
+      "proof_file": "projection_obstruction.md",
+      "authority_effect": "None",
+      "legacy_id": "PO-7.8.3"
+    },
+    {
+      "id": "V6925-CUT-ENTROPY",
+      "title": "Four-cycles in short-time cut entropy",
+      "hypotheses": [
+        "uniform commuting Ising couplings on a finite simple graph",
+        "X-polarized product preparation and a fixed bipartition"
+      ],
+      "dependencies": [],
+      "proof_anchor": "### 6.6 Four-cycles in the short-time entropy of an Ising cut",
+      "examples": [
+        "docs/republication_evidence/entropy_taylor_extensions.json"
+      ],
+      "formalization": "Written sign-moment derivation. Exact rational replay verifies coefficients and interval bounds on the two named examples.",
+      "proof_file": "projection_obstruction.md",
+      "authority_effect": "None",
+      "legacy_id": "PO-6.6"
+    },
+    {
+      "id": "V6926-SIGNED-CYCLE-ONSET",
+      "title": "Onset of bond-sign dependence",
+      "hypotheses": [
+        "Finite simple cut graph and initially X-polarized product",
+        "Commuting ZZ bonds with fixed positive magnitudes under the two signings"
+      ],
+      "dependencies": [
+        "V6925-CUT-ENTROPY"
+      ],
+      "proof_anchor": "**Theorem (onset of bond-sign dependence).**",
+      "examples": [
+        "code/tests/test_signed_cut_purity.py"
+      ],
+      "formalization": "Written general proof. Lean SignedCutCycle proves sign-product equality for a supplied decomposition. The generic-attainment corollary is a written polynomial argument for independently varying positive magnitudes; equal-magnitude cancellation remains possible.",
+      "proof_file": "projection_obstruction.md",
+      "authority_effect": "None"
+    },
+    {
+      "id": "V6926-EXACT-RING-CONTROLS",
+      "title": "Exact signed purity gap on an alternating ring",
+      "hypotheses": [
+        "Single even ring with unit bond magnitudes and alternating cut",
+        "Positive ring compared with a ring with exactly one negative bond"
+      ],
+      "dependencies": [
+        "V6926-SIGNED-CYCLE-ONSET"
+      ],
+      "proof_anchor": "For an isolated even ring",
+      "examples": [
+        "code/signed_cut_purity.py",
+        "docs/republication_evidence/signed_cut_receipt.json"
+      ],
+      "formalization": "Written all-time formula. Exact finite Python moment and Gaussian-integer calculations.",
+      "proof_file": "projection_obstruction.md",
+      "authority_effect": "None"
+    },
+    {
+      "id": "V6925-COSINE-TAYLOR-WINDOW",
+      "title": "Continuous one-percent cosine window",
+      "hypotheses": [
+        "Tilted product state and Hamiltonian specified in section 6.4",
+        "Ideal unitary dynamics; linear entropy"
+      ],
+      "dependencies": [],
+      "proof_anchor": "**A sharper window from the cosine expansion.**",
+      "examples": [
+        "code/republication/entropy_taylor_extensions.py",
+        "docs/republication_evidence/entropy_taylor_extensions.json"
+      ],
+      "formalization": "Written cosine-remainder proof with exact rational enclosure replay; no general Lean theorem.",
+      "proof_file": "projection_obstruction.md",
       "authority_effect": "None"
     }
   ],
