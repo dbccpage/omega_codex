@@ -1,0 +1,30 @@
+{
+  "schema": "lggr.python_retirement_verification.v1",
+  "baseline_commit": "c3d1ee80c5f902dfe55d0f20a9ea5190bdabf035",
+  "preserved_git_trees": [
+    {
+      "path": "atlas/archive",
+      "tree": "bb799c86d575e5b7dcdba6fe68b1f1ace1cd455d"
+    },
+    {
+      "path": "lean4",
+      "tree": "882c22c3fc6fca4f53b17cd90d266235a26e5f21"
+    },
+    {
+      "path": "workflows",
+      "tree": "659443a92d8effa374b3f49604b4d65be4b93f30"
+    }
+  ],
+  "source_inventory_files": 12,
+  "source_hash_mismatches": 0,
+  "source_oracle": {
+    "graph_cases": 31,
+    "hodge_cases": 7,
+    "soundness_cases": 5
+  },
+  "local_rust_tests": 93,
+  "dag_nodes": 662,
+  "dag_statuses_edges_and_lean_bindings": "unchanged",
+  "remaining": "LGGR-O05 remains OPEN; full historical workflow/runtime and generalized monitor mathematics are not ported",
+  "authority_effect": "None"
+}

@@ -1,0 +1,29 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 0.10s
+     Running `code\rust\target\debug\validate_derivation_dag.exe`
+{
+  "valid": true,
+  "schema_version": "1.0.0",
+  "total_nodes": 630,
+  "bucket_counts": {
+    "DERIVED": 537,
+    "OWED": 83,
+    "IMAGINED": 10
+  },
+  "total_edges": 2048,
+  "requires_admission_edges": 771,
+  "lean_modules_verified": 409,
+  "total_lean_theorems": 10467,
+  "rust_checks_executed": 0,
+  "rust_checks_with_skipped_tests": {},
+  "rust_checks_executed_without_skips": 0
+}

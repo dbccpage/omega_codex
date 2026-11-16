@@ -1,0 +1,908 @@
+{
+  "schema": "lggr.omega_e17_remote_import/1",
+  "date": "2026-11-14",
+  "state": "REMOTE_BRANCH_VERIFIED_PENDING_MERGE",
+  "evidence": "dag/derivations/11_archive_papers/volume_i/evidence/e17_import.json",
+  "pr": "https://github.com/dbccpage/omega_codex/pull/155",
+  "omega_commit": "5dcc0314ce8c46d7d2c73382cb40ea80226dd051",
+  "omega_base_commit": "ebe4d9d5aab1e299f72753921dfb80a0da710e3d",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "depends_on_pr": "https://github.com/dbccpage/omega_codex/pull/154",
+  "dag_nodes": [
+    "DER-9121"
+  ],
+  "deletion_eligible": false,
+  "scope": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "remote": {
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "checked_file_count": 41,
+    "checked_files": [
+      {
+        "path": "CONTRIBUTING.md",
+        "status": "modified",
+        "blob": "9242ca04f77482c875564ed92bb9d359caa4fb29",
+        "tree_blob": "9242ca04f77482c875564ed92bb9d359caa4fb29",
+        "local_blob": "9242ca04f77482c875564ed92bb9d359caa4fb29",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas.md",
+        "status": "modified",
+        "blob": "316b48848cefab222d9be8db524b9dc88d19ca29",
+        "tree_blob": "316b48848cefab222d9be8db524b9dc88d19ca29",
+        "local_blob": "316b48848cefab222d9be8db524b9dc88d19ca29",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_change_log.md",
+        "status": "modified",
+        "blob": "c8aecc0121af0f04737512505b8b7351f42a8411",
+        "tree_blob": "c8aecc0121af0f04737512505b8b7351f42a8411",
+        "local_blob": "c8aecc0121af0f04737512505b8b7351f42a8411",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "status": "modified",
+        "blob": "0372c4552d5fc59fb24b33dd7d9611b92e4bad67",
+        "tree_blob": "0372c4552d5fc59fb24b33dd7d9611b92e4bad67",
+        "local_blob": "0372c4552d5fc59fb24b33dd7d9611b92e4bad67",
+        "matches": true
+      },
+      {
+        "path": "code/rust/atpu_c5/tests/lean.rs",
+        "status": "modified",
+        "blob": "8023a06f8c7d7b594d445a99a825747c9157b6ec",
+        "tree_blob": "8023a06f8c7d7b594d445a99a825747c9157b6ec",
+        "local_blob": "8023a06f8c7d7b594d445a99a825747c9157b6ec",
+        "matches": true
+      },
+      {
+        "path": "code/rust/autop_s2/tests/s3_support/mod.rs",
+        "status": "modified",
+        "blob": "f628abb724a65d177a6b5ef8f54be7055bd63f14",
+        "tree_blob": "f628abb724a65d177a6b5ef8f54be7055bd63f14",
+        "local_blob": "f628abb724a65d177a6b5ef8f54be7055bd63f14",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g05/tests/test_derivation_dag.rs",
+        "status": "modified",
+        "blob": "4ca29bb613655f59dde9de5bf915bdfa71341767",
+        "tree_blob": "4ca29bb613655f59dde9de5bf915bdfa71341767",
+        "local_blob": "4ca29bb613655f59dde9de5bf915bdfa71341767",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs",
+        "status": "modified",
+        "blob": "8f6a16fbafd1144c464769b3652ddadec160a3ab",
+        "tree_blob": "8f6a16fbafd1144c464769b3652ddadec160a3ab",
+        "local_blob": "8f6a16fbafd1144c464769b3652ddadec160a3ab",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+        "status": "added",
+        "blob": "2a9af4969b9d9361331c419c0ea700e6a60f0f84",
+        "tree_blob": "2a9af4969b9d9361331c419c0ea700e6a60f0f84",
+        "local_blob": "2a9af4969b9d9361331c419c0ea700e6a60f0f84",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+        "status": "modified",
+        "blob": "bc653fa748724e24a8d5b706dba121c3452802a3",
+        "tree_blob": "bc653fa748724e24a8d5b706dba121c3452802a3",
+        "local_blob": "bc653fa748724e24a8d5b706dba121c3452802a3",
+        "matches": true
+      },
+      {
+        "path": "code/rust/src/spine/information.rs",
+        "status": "modified",
+        "blob": "e287270095a594fef4a820ab7b0a3c37f9491eed",
+        "tree_blob": "e287270095a594fef4a820ab7b0a3c37f9491eed",
+        "local_blob": "e287270095a594fef4a820ab7b0a3c37f9491eed",
+        "matches": true
+      },
+      {
+        "path": "code/rust/src/spine/information/lggr_carrier_kernel.rs",
+        "status": "added",
+        "blob": "a69db9baa0389c0f7f1ccd4580091030f1647513",
+        "tree_blob": "a69db9baa0389c0f7f1ccd4580091030f1647513",
+        "local_blob": "a69db9baa0389c0f7f1ccd4580091030f1647513",
+        "matches": true
+      },
+      {
+        "path": "code/rust/tests/spine/information.rs",
+        "status": "modified",
+        "blob": "d1d9fa600b846df96a3e94538b28e6a5757151a7",
+        "tree_blob": "d1d9fa600b846df96a3e94538b28e6a5757151a7",
+        "local_blob": "d1d9fa600b846df96a3e94538b28e6a5757151a7",
+        "matches": true
+      },
+      {
+        "path": "dag/README.md",
+        "status": "modified",
+        "blob": "4d3134d7f01e0301f144c7183b104e7aa21224ef",
+        "tree_blob": "4d3134d7f01e0301f144c7183b104e7aa21224ef",
+        "local_blob": "4d3134d7f01e0301f144c7183b104e7aa21224ef",
+        "matches": true
+      },
+      {
+        "path": "dag/codex_spine.json",
+        "status": "modified",
+        "blob": "95556af1d70e139ec59782ac401d5ee8621df426",
+        "tree_blob": "95556af1d70e139ec59782ac401d5ee8621df426",
+        "local_blob": "95556af1d70e139ec59782ac401d5ee8621df426",
+        "matches": true
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "status": "modified",
+        "blob": "5d90d741428e87d0a447b662067d12a20662d3ed",
+        "tree_blob": "5d90d741428e87d0a447b662067d12a20662d3ed",
+        "local_blob": "5d90d741428e87d0a447b662067d12a20662d3ed",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/E17Oracle.lean",
+        "status": "added",
+        "blob": "a9af901252bec9ec182ba3aea2bb8a07a6499538",
+        "tree_blob": "a9af901252bec9ec182ba3aea2bb8a07a6499538",
+        "local_blob": "a9af901252bec9ec182ba3aea2bb8a07a6499538",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/LegacyProofAudit.lean",
+        "status": "added",
+        "blob": "19133fb898cf71fac81cccead3a5c9b20569dd1b",
+        "tree_blob": "19133fb898cf71fac81cccead3a5c9b20569dd1b",
+        "local_blob": "19133fb898cf71fac81cccead3a5c9b20569dd1b",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/author_review.md",
+        "status": "added",
+        "blob": "da572f5456c8c84f4b77dc2b263a7087b05d544a",
+        "tree_blob": "da572f5456c8c84f4b77dc2b263a7087b05d544a",
+        "local_blob": "da572f5456c8c84f4b77dc2b263a7087b05d544a",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/comparison.tsv",
+        "status": "added",
+        "blob": "847d5c5af011e9304da98ce3a9b96da05b904b5e",
+        "tree_blob": "847d5c5af011e9304da98ce3a9b96da05b904b5e",
+        "local_blob": "847d5c5af011e9304da98ce3a9b96da05b904b5e",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/lean.json",
+        "status": "added",
+        "blob": "019a48a9c7d5f7119843a96f5c8d4766cfca7718",
+        "tree_blob": "019a48a9c7d5f7119843a96f5c8d4766cfca7718",
+        "local_blob": "019a48a9c7d5f7119843a96f5c8d4766cfca7718",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
+        "status": "added",
+        "blob": "3d17a6c2ed743c9423c2368ba84edefab5865547",
+        "tree_blob": "3d17a6c2ed743c9423c2368ba84edefab5865547",
+        "local_blob": "3d17a6c2ed743c9423c2368ba84edefab5865547",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+        "status": "added",
+        "blob": "e189697ab117cd3715eb84250fb7e0eb1c39b7bd",
+        "tree_blob": "e189697ab117cd3715eb84250fb7e0eb1c39b7bd",
+        "local_blob": "e189697ab117cd3715eb84250fb7e0eb1c39b7bd",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/numerical_execution.json",
+        "status": "added",
+        "blob": "7bba35fada62a235c337bb5caffbfaad35014b5f",
+        "tree_blob": "7bba35fada62a235c337bb5caffbfaad35014b5f",
+        "local_blob": "7bba35fada62a235c337bb5caffbfaad35014b5f",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/numerical_execution.txt",
+        "status": "added",
+        "blob": "417a96cd569322edba89b46d0f2f90bc324baf53",
+        "tree_blob": "417a96cd569322edba89b46d0f2f90bc324baf53",
+        "local_blob": "417a96cd569322edba89b46d0f2f90bc324baf53",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/source_custody.json",
+        "status": "added",
+        "blob": "f2c11af531763bcf0acbaa75df359ff10d6eac97",
+        "tree_blob": "f2c11af531763bcf0acbaa75df359ff10d6eac97",
+        "local_blob": "f2c11af531763bcf0acbaa75df359ff10d6eac97",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/theorem_types.txt",
+        "status": "added",
+        "blob": "939b61f99993baec3f2ad01d3639bd787dcad23e",
+        "tree_blob": "939b61f99993baec3f2ad01d3639bd787dcad23e",
+        "local_blob": "939b61f99993baec3f2ad01d3639bd787dcad23e",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/validation.json",
+        "status": "added",
+        "blob": "feee26bbb3024d193ba402f5c2aa6302f9a4dfe0",
+        "tree_blob": "feee26bbb3024d193ba402f5c2aa6302f9a4dfe0",
+        "local_blob": "feee26bbb3024d193ba402f5c2aa6302f9a4dfe0",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md",
+        "status": "added",
+        "blob": "dda23e6e7963be5501ad2df14196eab1d0bc6140",
+        "tree_blob": "dda23e6e7963be5501ad2df14196eab1d0bc6140",
+        "local_blob": "dda23e6e7963be5501ad2df14196eab1d0bc6140",
+        "matches": true
+      },
+      {
+        "path": "dag/test_gap_catalog.json",
+        "status": "modified",
+        "blob": "0cb6459434e4deca4fde5fc033b806b9b53e1ab2",
+        "tree_blob": "0cb6459434e4deca4fde5fc033b806b9b53e1ab2",
+        "local_blob": "0cb6459434e4deca4fde5fc033b806b9b53e1ab2",
+        "matches": true
+      },
+      {
+        "path": "dag/test_gap_catalog.md",
+        "status": "modified",
+        "blob": "db1cd4536458e3ef163237d057239dd622042245",
+        "tree_blob": "db1cd4536458e3ef163237d057239dd622042245",
+        "local_blob": "db1cd4536458e3ef163237d057239dd622042245",
+        "matches": true
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.json",
+        "status": "modified",
+        "blob": "58f97402d088ddc0bf2bea428a3ac5ef2ef83769",
+        "tree_blob": "58f97402d088ddc0bf2bea428a3ac5ef2ef83769",
+        "local_blob": "58f97402d088ddc0bf2bea428a3ac5ef2ef83769",
+        "matches": true
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.md",
+        "status": "modified",
+        "blob": "a7867e3537a83826731d29cd9b8d8b198ad9a145",
+        "tree_blob": "a7867e3537a83826731d29cd9b8d8b198ad9a145",
+        "local_blob": "a7867e3537a83826731d29cd9b8d8b198ad9a145",
+        "matches": true
+      },
+      {
+        "path": "dag/wdp_adversarial_critiques.json",
+        "status": "modified",
+        "blob": "eb50f01ad2536899d91af830d9480f0d2ba5d746",
+        "tree_blob": "eb50f01ad2536899d91af830d9480f0d2ba5d746",
+        "local_blob": "eb50f01ad2536899d91af830d9480f0d2ba5d746",
+        "matches": true
+      },
+      {
+        "path": "docs/gated_execution_receipts/test_lggr_carrier_kernel.json",
+        "status": "added",
+        "blob": "16109cdb0a6c972f488d17b5d4f548334b0ff414",
+        "tree_blob": "16109cdb0a6c972f488d17b5d4f548334b0ff414",
+        "local_blob": "16109cdb0a6c972f488d17b5d4f548334b0ff414",
+        "matches": true
+      },
+      {
+        "path": "docs/lean_receipt_modules.json",
+        "status": "modified",
+        "blob": "3090722929b0c7212f96363a4d1d657d6582e85f",
+        "tree_blob": "3090722929b0c7212f96363a4d1d657d6582e85f",
+        "local_blob": "3090722929b0c7212f96363a4d1d657d6582e85f",
+        "matches": true
+      },
+      {
+        "path": "lakefile.toml",
+        "status": "modified",
+        "blob": "d353af35ac5c41de98c64b4a0315aec04403187d",
+        "tree_blob": "d353af35ac5c41de98c64b4a0315aec04403187d",
+        "local_blob": "d353af35ac5c41de98c64b4a0315aec04403187d",
+        "matches": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+        "status": "added",
+        "blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
+        "tree_blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
+        "local_blob": "990406df4f248e53b423d7821d1c1c3ac799b988",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/e17_integration/README.md",
+        "status": "added",
+        "blob": "0bcaf9583bd18ccaae1702e7566563cfa24384ea",
+        "tree_blob": "0bcaf9583bd18ccaae1702e7566563cfa24384ea",
+        "local_blob": "0bcaf9583bd18ccaae1702e7566563cfa24384ea",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/e17_integration/circuit_lean_receipt.json",
+        "status": "added",
+        "blob": "4451007b4f0ff554603477bf3cf007c7e1f71018",
+        "tree_blob": "4451007b4f0ff554603477bf3cf007c7e1f71018",
+        "local_blob": "4451007b4f0ff554603477bf3cf007c7e1f71018",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/e17_integration/s3_regression_lean_receipt.json",
+        "status": "added",
+        "blob": "05f35a86c35996bfbd0f728c8fc6ce2cc5919820",
+        "tree_blob": "05f35a86c35996bfbd0f728c8fc6ce2cc5919820",
+        "local_blob": "05f35a86c35996bfbd0f728c8fc6ce2cc5919820",
+        "matches": true
+      }
+    ],
+    "source_blob_count": 25,
+    "source_blob_checks": [
+      {
+        "path": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+        "mode": "raw",
+        "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+        "git_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
+        "remote_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "mode": "raw",
+        "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+        "git_blob": "ea62f3b28bad79680abd36982928c6f51260a01f",
+        "remote_blob": "ea62f3b28bad79680abd36982928c6f51260a01f",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "mode": "raw",
+        "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+        "git_blob": "bdfb01be230816d7d5fd635868c67646e4ced123",
+        "remote_blob": "bdfb01be230816d7d5fd635868c67646e4ced123",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "mode": "raw",
+        "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+        "git_blob": "37cbb4dece3f463619d2422abbc32b9114c49a54",
+        "remote_blob": "37cbb4dece3f463619d2422abbc32b9114c49a54",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+        "mode": "raw",
+        "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+        "git_blob": "9d7129c7c4ee11a69d105e62d074265b6538da60",
+        "remote_blob": "9d7129c7c4ee11a69d105e62d074265b6538da60",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+        "mode": "raw",
+        "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+        "git_blob": "ac7a393ddfb5b10bed1a6eb065ca32577abb048b",
+        "remote_blob": "ac7a393ddfb5b10bed1a6eb065ca32577abb048b",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "mode": "raw",
+        "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+        "git_blob": "6b0615871b2a645c3e1fb6acad56feacac2a7fac",
+        "remote_blob": "6b0615871b2a645c3e1fb6acad56feacac2a7fac",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+        "mode": "raw",
+        "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+        "git_blob": "e8790d25a1ab08c7d8fefa17131d526e9f9a3976",
+        "remote_blob": "e8790d25a1ab08c7d8fefa17131d526e9f9a3976",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+        "mode": "raw",
+        "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+        "git_blob": "69f2f7e09fdc22713a4c147f4d72282330d4ea2a",
+        "remote_blob": "69f2f7e09fdc22713a4c147f4d72282330d4ea2a",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+        "mode": "raw",
+        "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+        "git_blob": "b1a6e3368c7c04d9c1f50f9a81914f48856b46a2",
+        "remote_blob": "b1a6e3368c7c04d9c1f50f9a81914f48856b46a2",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+        "mode": "raw",
+        "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
+        "git_blob": "7919e58ff4b069e766254a5300e7afbcd4dd6be6",
+        "remote_blob": "7919e58ff4b069e766254a5300e7afbcd4dd6be6",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+        "mode": "raw",
+        "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
+        "git_blob": "c89be940893ee0d824bed472bf702fddff9d0894",
+        "remote_blob": "c89be940893ee0d824bed472bf702fddff9d0894",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+        "mode": "raw",
+        "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
+        "git_blob": "150a4e03eb5d7e3f230bea53fb6e355fa6895234",
+        "remote_blob": "150a4e03eb5d7e3f230bea53fb6e355fa6895234",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+        "mode": "raw",
+        "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
+        "git_blob": "54fcd193ebaeeee467879877c1271ba04a5c4989",
+        "remote_blob": "54fcd193ebaeeee467879877c1271ba04a5c4989",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+        "mode": "raw",
+        "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
+        "git_blob": "04ffc2aeb3bbbd1e93fad37377d5b38aae904e5f",
+        "remote_blob": "04ffc2aeb3bbbd1e93fad37377d5b38aae904e5f",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+        "mode": "raw",
+        "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
+        "git_blob": "762d6a29454e0a147163aa3d7d4b8cd6bef0d5b8",
+        "remote_blob": "762d6a29454e0a147163aa3d7d4b8cd6bef0d5b8",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+        "mode": "raw",
+        "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
+        "git_blob": "02454e36c539253f72330d1c5615b5d5ed7daf48",
+        "remote_blob": "02454e36c539253f72330d1c5615b5d5ed7daf48",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+        "mode": "raw",
+        "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
+        "git_blob": "2ae93b76074415aaec7a41cba9d77191e22b7733",
+        "remote_blob": "2ae93b76074415aaec7a41cba9d77191e22b7733",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+        "mode": "raw",
+        "sha256": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3",
+        "git_blob": "0bc400a61929bc064c47ef6d6c2d90723954b5e7",
+        "remote_blob": "0bc400a61929bc064c47ef6d6c2d90723954b5e7",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+        "mode": "raw",
+        "sha256": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9",
+        "git_blob": "64f430f1e41c586757fc647c7e4e598553c6b1d0",
+        "remote_blob": "64f430f1e41c586757fc647c7e4e598553c6b1d0",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+        "mode": "raw",
+        "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
+        "git_blob": "42b6f76a34e46d6e0dcde1a924f604dd658d31b6",
+        "remote_blob": "42b6f76a34e46d6e0dcde1a924f604dd658d31b6",
+        "matches": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+        "mode": "lf",
+        "sha256": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
+        "git_blob": "1d88ac1955643f4a584c5ae0c7d6edc53aee90e6",
+        "remote_blob": "1d88ac1955643f4a584c5ae0c7d6edc53aee90e6",
+        "matches": true
+      },
+      {
+        "path": "code/rust/src/spine/distinction.rs",
+        "mode": "lf",
+        "sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+        "git_blob": "4facebc8093e700ad9b7ba22cb74e510872b4d63",
+        "remote_blob": "4facebc8093e700ad9b7ba22cb74e510872b4d63",
+        "matches": true
+      },
+      {
+        "path": "lean4/ZeroEquivalence.lean",
+        "mode": "lf",
+        "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+        "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+        "remote_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+        "matches": true
+      },
+      {
+        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "mode": "raw",
+        "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+        "git_blob": "29854ddc9867bbec202141aabdf6ecee78c7f7a7",
+        "remote_blob": "29854ddc9867bbec202141aabdf6ecee78c7f7a7",
+        "matches": true
+      }
+    ],
+    "source_verification_method": "Local raw/LF source SHA256 checks plus immutable remote tree Git blob equality; all changed PR blobs also match local HEAD.",
+    "pinned_lggr_source_count": 23,
+    "pinned_lggr_source_matches": [
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/carrier_kernel_census.py",
+        "match": true
+      },
+      {
+        "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+        "match": true
+      }
+    ],
+    "comparison_fixture": {
+      "path": "dag/derivations/09_information/der_9121/evidence/comparison.tsv",
+      "sha256_raw": "6add53f6154f879754c605043c809b8a0961cbf5d2c45d50ee5bd8c1f15702e5",
+      "bytes": 716827,
+      "rows": 13752,
+      "matches": true
+    },
+    "raw_evidence_checks": [
+      {
+        "path": "docs/gated_execution_receipts/test_lggr_carrier_kernel.json",
+        "sha256_raw": "fb40ba4b1977d6cdbed447f953467751651819abd1e3df02f951f8f40d65d8ca",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/numerical_execution.txt",
+        "sha256_raw": "4fa157f8de8eaf83002047ef626984a10495ec71a841027f7052074cac5be61c",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+        "sha256_raw": "bf17d72b057076b821c072234d08d1980c74868526860a16671b2bc9b8d0071e",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
+        "sha256_raw": "5222030820959763d70357632ce31bf20ad5afe037af2c6df8623a04b130a976",
+        "matches": true
+      }
+    ],
+    "tree_truncated": false,
+    "mismatches": [],
+    "hosted_workflow_runs": [],
+    "hosted_ci_note": "No hosted workflow runs returned for this head; repository uses local gates."
+  },
+  "execution_receipt": {
+    "path": "docs/gated_execution_receipts/test_lggr_carrier_kernel.json",
+    "commit": "2a98133fca19e096072fa17f5410627d53a38c37",
+    "ancestor_of_remote_head": true,
+    "remote_matches_local": true,
+    "bound_files_match": true,
+    "bound_files": 13,
+    "tests_run": 4,
+    "false_lean_variants_rejected": 28
+  },
+  "numerical_log": {
+    "path": "dag/derivations/09_information/der_9121/evidence/numerical_execution.txt",
+    "sha256_raw": "4fa157f8de8eaf83002047ef626984a10495ec71a841027f7052074cac5be61c",
+    "remote_matches_local": true
+  },
+  "historical_log": {
+    "path": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+    "sha256_raw": "bf17d72b057076b821c072234d08d1980c74868526860a16671b2bc9b8d0071e",
+    "remote_matches_local": true
+  },
+  "source_proof_reuse": {
+    "leaf_proofs": 2,
+    "leaf_proof_terms_reused_verbatim": 2,
+    "source_carrier_and_evaluator_definitions_retained": true,
+    "root_delegation_retained": true,
+    "compatibility_alias_retained": true,
+    "active_leaf_proof_terms_replaced": 0,
+    "statements_unchanged": true
+  },
+  "validation": {
+    "lean_census": {
+      "theorems": 26,
+      "axiom_free_theorems": 13,
+      "quot_sound_only": 8,
+      "propext_and_quot_sound": 5,
+      "actual_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "receipt_verified": true
+    },
+    "source_proof_reuse": {
+      "leaf_proofs": 2,
+      "leaf_proof_terms_reused_verbatim": 2,
+      "source_carrier_and_evaluator_definitions_retained": true,
+      "root_delegation_retained": true,
+      "compatibility_alias_retained": true,
+      "active_leaf_proof_terms_replaced": 0,
+      "statements_unchanged": true
+    },
+    "historical_proof_audit": {
+      "exit_code": 0,
+      "theorems": 4,
+      "axiom_free": 4,
+      "axioms": [],
+      "record": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+      "active_registry": false
+    },
+    "numerical_comparison": {
+      "projection_maps": 499,
+      "ordered_pairs": 6694,
+      "evaluator_maps": 6559,
+      "empty_carrier_projections": 5,
+      "singleton_carrier_projections": 10,
+      "rust_additional_eight_point_maps": 3,
+      "rust_additional_boundary_pairs": 192,
+      "rust_additional_evaluators": 768,
+      "corrupted_tables_rejected": 32,
+      "actual_lean_execution": true,
+      "actual_quotient_equality_decisions": true,
+      "actual_source_and_omega_quotient_maps_keys_and_readouts": true,
+      "exact_legacy_checker_fixture": true,
+      "tests_passed": 3,
+      "record": "dag/derivations/09_information/der_9121/evidence/numerical_execution.json"
+    },
+    "mutations": {
+      "tests_passed": 4,
+      "false_variants_rejected": 28,
+      "original_compiles": true,
+      "receipt": "docs/gated_execution_receipts/test_lggr_carrier_kernel.json",
+      "commit": "2a98133fca19e096072fa17f5410627d53a38c37",
+      "bound_files": 13
+    },
+    "lake_build": {
+      "exit_code": 0,
+      "jobs": 426
+    },
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 558,
+      "bucket_counts": {
+        "DERIVED": 468,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "total_edges": 1786,
+      "requires_admission_edges": 682,
+      "lean_modules_verified": 351,
+      "total_lean_theorems": 9833,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    },
+    "atlas_validation": {
+      "exit_code": 0,
+      "nodes": 558,
+      "check_mode_passed": true
+    },
+    "lggr_preservation": {
+      "archive_review_tests": 5,
+      "volume_i_review_tests": 2,
+      "all_archive_bytes_and_paths_unchanged": true
+    },
+    "tripartite_audit": {
+      "exit_code": 0,
+      "total_nodes": 558,
+      "perfected_count": 451,
+      "conditionally_perfected_count": 6,
+      "non_perfected_count": 101,
+      "bucket_counts": {
+        "DERIVED": 468,
+        "OWED": 80,
+        "IMAGINED": 10
+      },
+      "facet_counts": {
+        "lean_verified": 466,
+        "lean_partial": 3,
+        "lean_missing": 89,
+        "checks_present": 469,
+        "checks_missing": 89,
+        "gated_nodes": 181,
+        "gated_execution_verified": 37,
+        "gated_recorded_under_python": 144,
+        "rust_mechanized": 242,
+        "prose_documented": 558,
+        "prose_missing": 0,
+        "nodes_with_ungated_checks": 468
+      },
+      "lean_formalized_total_theorems": 9833,
+      "lean_formalized_total_modules": 351,
+      "unique_rust_checks": 290,
+      "nodes_with_rust_checks_count": 469,
+      "rust_verified": true,
+      "rust_files_present": 760,
+      "rust_mechanized_nodes_count": 242
+    },
+    "gap_catalog": {
+      "exit_code": 0,
+      "node": "DER-9121",
+      "gated_execution": "VERIFIED"
+    },
+    "required_gates": [
+      {
+        "log": ".lake/e17-gate-rust_workspace_build.log",
+        "exit_code": 0,
+        "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+        "name": "rust_workspace_build"
+      },
+      {
+        "log": ".lake/e17-gate-fisher_compile.log",
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+        "name": "fisher_compile"
+      },
+      {
+        "log": ".lake/e17-gate-autop_s1.log",
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+        "name": "autop_s1"
+      },
+      {
+        "log": ".lake/e17-gate-autop_s2.log",
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+        "name": "autop_s2"
+      },
+      {
+        "log": ".lake/e17-gate-autop_s3.log",
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+        "name": "autop_s3"
+      },
+      {
+        "log": ".lake/e17-gate-atpu_s4.log",
+        "exit_code": 0,
+        "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+        "name": "atpu_s4"
+      }
+    ],
+    "graph_regressions": {
+      "exit_code": 0,
+      "tests_passed": 46,
+      "suites": [
+        "test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.40s",
+        "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.84s",
+        "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s",
+        "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s"
+      ]
+    },
+    "gated_receipt_check": {
+      "exit_code": 0,
+      "without_current_clean_receipt": 0,
+      "historical_python_suites": 137
+    }
+  },
+  "not_run": [
+    "Full Rust workspace test suite",
+    "Hosted GitHub Actions (repository uses local gates)",
+    "Physical hardware"
+  ],
+  "lggr_deleted_files": [],
+  "complete_publication_migration": false,
+  "post_import_preservation": {
+    "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test archive_review --test volume_i_review",
+    "exit_code": 0,
+    "tests_passed": 7,
+    "log": ".lake/e17-lggr-preservation.log",
+    "log_sha256_raw": "14ff25d47aa82afe50ffb07cdec5d1c4190bf742073ebae929070c28419d511d",
+    "archived_file_changes": [],
+    "deleted_files": []
+  }
+}

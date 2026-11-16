@@ -253,7 +253,7 @@ fn campaign_run(args: &[std::ffi::OsString]) -> Result<(), String> {
             }
             let ledger = campaign::Ledger::open(Path::new(ledger))?;
             let provider = match model {
-                campaign::Model::Fable => Provider::Anthropic,
+                campaign::Model::Fable | campaign::Model::Opus => Provider::Anthropic,
                 campaign::Model::Sol | campaign::Model::Astra => Provider::OpenAi,
             };
             let output = new_output(output)?;
@@ -362,8 +362,8 @@ fn budget_args(budget: &[std::ffi::OsString]) -> Result<(u64, &str), String> {
         ),
         _ => return Err("provide an output token limit and effort together".into()),
     };
-    if !matches!(effort, "low" | "medium" | "high") {
-        return Err("effort must be low, medium, or high".into());
+    if !matches!(effort, "low" | "medium" | "high" | "xhigh") {
+        return Err("effort must be low, medium, high, or xhigh".into());
     }
     Ok((limit, effort))
 }

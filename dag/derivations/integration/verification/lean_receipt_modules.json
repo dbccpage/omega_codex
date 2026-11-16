@@ -4426,6 +4426,87 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": [],
       "receipt": "dag/derivations/11_registered_modules/post_merge_review_checks/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.BellFragmentBoundary",
+      "namespace": "WitnessedDifference.BellFragmentBoundary.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.NoisyTriangleMarginals",
+        "WitnessedDifference.SignedBellReconstruction"
+      ],
+      "receipt": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.TransportIdentifiability",
+      "namespace": "WitnessedDifference.TransportIdentifiability.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ReconstructionCertificate",
+      "namespace": "WitnessedDifference.ReconstructionCertificate.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.FourIntervalGluing",
+      "namespace": "WitnessedDifference.FourIntervalGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.RepairMassBridge"],
+      "receipt": "dag/derivations/06_wdp/four_interval_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.SharedCarrierGluing",
+      "namespace": "WitnessedDifference.SharedCarrierGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "receipt": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+      "namespace": "WitnessedDifference.AttainedCarrierCoordinateLift.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.SharedCarrierGluing", "WitnessedDifference.ConditionalCoordinateLift"],
+      "receipt": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.IntervalCandidateSearch",
+      "namespace": "WitnessedDifference.IntervalCandidateSearch.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FourIntervalGluing"],
+      "receipt": "dag/derivations/06_wdp/interval_candidate_search/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.RationalFormTransport",
+      "namespace": "WitnessedDifference.RationalFormTransport.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization", "WitnessedDifference.ComponentQuantum"],
+      "receipt": "dag/derivations/03_finite_obstruction/rational_form_transport/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.BellFragmentGluing",
+      "namespace": "WitnessedDifference.BellFragmentGluing.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.BellFragmentBoundary"],
+      "receipt": "dag/derivations/03_finite_obstruction/bell_fragment_gluing/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.TriangleNegativeMass",
+      "namespace": "WitnessedDifference.TriangleNegativeMass.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.NoisyTriangleMarginals"],
+      "receipt": "dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json"
     }
   ]
 }

@@ -1,0 +1,140 @@
+{
+  "schema": "omega-codex.derivation-verification/1",
+  "date": "2026-11-16",
+  "derivation": "DER-9161",
+  "base_revision": "00bf1c089ed52576bce8cdb9d73acad1b8951fc0",
+  "source_sha256": {
+    "lean4/WitnessedDifference/BellFragmentBoundary.lean": "ece58c4dcf81d44656a291e7cea864adec62aae01d48a6041204378e812c84b0",
+    "lean4/WitnessedDifference/NoisyTriangleMarginals.lean": "11a25756c9fd23a239b8e16a2fb6e72222e39e4875e99df3d07a91b5cf241e84",
+    "lean4/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826",
+    "code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs": "2123242635864b075632b24ce02f11284e240008cbcce2e35048eef9bf7b3633",
+    "code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs": "cc6c5792a0aee342e77ba7dcee50b8b59bfd56841d0cf4fc6852b82e0393b409",
+    "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
+    "lakefile.toml": "7f2bd0cb07ca5ae9feaa65f96f1a3144d2365ab02d569be8aa532be07b62afed",
+    "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json": "77a0d083990f2d16cc4a322ae2831f8867db40ccc12a4b04713c53ffbeb591ab"
+  },
+  "formal": {
+    "theorems": 5,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "receipt": "lean.json"
+  },
+  "finite": {
+    "fragment_comparisons": 502,
+    "parameter_pairs": 27,
+    "lp_primal_and_dual_certificates": 27,
+    "tests_passed": 3,
+    "tests_failed": 0,
+    "tests_ignored": 0,
+    "log": "execution/rust.txt"
+  },
+  "catalogue": {
+    "regression_tests_passed": 169,
+    "nodes": 629,
+    "edges": 2046,
+    "lean_modules": 408,
+    "theorems": 10429,
+    "log": "execution/catalogue_checks.txt"
+  },
+  "paper_audit": {
+    "papers": 283,
+    "rust_oracles": 255,
+    "known_oracle_gaps": 28,
+    "log": "execution/derivation_audit.txt",
+    "scope": "Existing audited paper corpus; the separate correspondence audit validates the new DER-9161 chain."
+  },
+  "checks": [
+    {
+      "command": "lake build",
+      "result": "passed",
+      "log_sha256": "2853e1ebf4767f3fe25dc31f0866655c09dcbdac101a6d9608a424092c009887",
+      "observed_summaries": [
+        "Build completed successfully (474 jobs)."
+      ]
+    },
+    {
+      "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace --jobs 3",
+      "result": "passed",
+      "log_sha256": "7cd945a4823fa9f4e58fd6ed3c626cb8b57e838fe63a024c8a263a197e3780af",
+      "observed_summaries": [
+        "    Finished `dev` profile [unoptimized] target(s) in 17.57s"
+      ]
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+      "result": "passed",
+      "log_sha256": "be0aa5165758e4ce8d90e2dfa4c3923fd514bc00b87c16966d42cb194f912c86",
+      "observed_summaries": [
+        "    Finished `test` profile [unoptimized] target(s) in 1.49s"
+      ]
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+      "result": "passed",
+      "log_sha256": "4762dd755558f7b2b5cb704afdc568ee3315ea923e0dc5e4b047aa0a7f2896c5",
+      "observed_summaries": [
+        "    Finished `test` profile [unoptimized] target(s) in 0.96s",
+        "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+        "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+        "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.25s",
+        "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+        "test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.25s",
+        "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s"
+      ]
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+      "result": "passed",
+      "log_sha256": "f94920370facebcd1fb0454a77d9e790762f6e82a6a32088aec1602203811038",
+      "observed_summaries": [
+        "    Finished `test` profile [unoptimized] target(s) in 0.83s",
+        "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 46.12s"
+      ]
+    },
+    {
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+      "result": "passed",
+      "log_sha256": "1ded625de8fe1b6c7ad2573ba596631f6b6e1f3a66a1559da6b09e097239dde9",
+      "observed_summaries": [
+        "    Finished `test` profile [unoptimized] target(s) in 0.87s",
+        "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+        "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+        "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s",
+        "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s",
+        "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s",
+        "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.90s",
+        "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+        "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+      ]
+    },
+    {
+      "command": "check_primitive_difference --module WitnessedDifference.BellFragmentBoundary --verify-receipt",
+      "result": "passed",
+      "log_sha256": "66fefebf96482b3a8dbc87ed9c2b1dcfbfe61e499af85254ba3229971ce8435a",
+      "observed_summaries": [
+        "Verified reviewed receipt: C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex\\dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json"
+      ]
+    },
+    {
+      "command": "catalogue regression suite (four test targets; see catalogue_checks.txt)",
+      "result": "passed",
+      "log_sha256": "cf560b00d8a6196b60f85742f78c7b6fa2b01de216a3668f48a8bc46430a3f44",
+      "observed_summaries": [
+        "    Finished `test` profile [unoptimized] target(s) in 19.01s",
+        "test result: ok. 126 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.25s",
+        "test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.22s",
+        "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.46s",
+        "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s"
+      ]
+    }
+  ],
+  "open_nodes_unchanged": [
+    "OWE-05",
+    "IMG-03"
+  ],
+  "receipt_policy": "Only the two active operations/cicd/receipts/u0_relocation Lakefile bindings were updated for the new default module; their active gates passed. Historical receipt files were not edited.",
+  "review": "Checked scale correspondence (8d triple versus 16d joint), full pair cells, common versus separate feasibility, and existence equivalence versus arbitrary-boundary-preserving construction. Corrected ledger HTML escaping and added explicit shared LP module link before successful Atlas validation.",
+  "limits": "No full Rust workspace test execution or legacy TFQM build; required Rust workspace build and path-scoped gates passed. Finite replay is not a physical or continuum result."
+}

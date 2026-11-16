@@ -1,0 +1,377 @@
+// Exact rational certificate checker for the finite reconstruction theorem.
+// std only, no floats.  Run: rustc toeplitz_reconstruction_certificate.rs -o cert && ./cert
+use std::fmt;
+use std::ops::{Add, Div, Mul, Sub};
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+struct Q {
+    n: i128,
+    d: i128, // invariant: d > 0, gcd(n, d) = 1
+}
+
+fn gcd(a: i128, b: i128) -> i128 {
+    let (mut a, mut b) = (a.abs(), b.abs());
+    while b != 0 {
+        let t = a % b;
+        a = b;
+        b = t;
+    }
+    a
+}
+
+impl Q {
+    fn new(n: i128, d: i128) -> Q {
+        assert!(d != 0);
+        let s = if d < 0 { -1 } else { 1 };
+        let g = gcd(n, d).max(1);
+        Q { n: s * n / g, d: s * d / g }
+    }
+    fn int(n: i128) -> Q {
+        Q { n, d: 1 }
+    }
+    fn is_zero(self) -> bool {
+        self.n == 0
+    }
+}
+impl Add for Q {
+    type Output = Q;
+    fn add(self, o: Q) -> Q {
+        Q::new(self.n * o.d + o.n * self.d, self.d * o.d)
+    }
+}
+impl Sub for Q {
+    type Output = Q;
+    fn sub(self, o: Q) -> Q {
+        Q::new(self.n * o.d - o.n * self.d, self.d * o.d)
+    }
+}
+impl Mul for Q {
+    type Output = Q;
+    fn mul(self, o: Q) -> Q {
+        Q::new(self.n * o.n, self.d * o.d)
+    }
+}
+impl Div for Q {
+    type Output = Q;
+    fn div(self, o: Q) -> Q {
+        assert!(o.n != 0);
+        Q::new(self.n * o.d, self.d * o.n)
+    }
+}
+impl fmt::Display for Q {
+    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+        if self.d == 1 {
+            write!(f, "{}", self.n)
+        } else {
+            write!(f, "{}/{}", self.n, self.d)
+        }
+    }
+}
+
+type V = Vec<Q>;
+type M = Vec<Vec<Q>>;
+
+fn zero() -> Q {
+    Q::int(0)
+}
+fn ints(rows: Vec<Vec<i128>>) -> M {
+    rows.iter().map(|r| r.iter().map(|&x| Q::int(x)).collect()).collect()
+}
+fn toeplitz(g: &[Q]) -> M {
+    let n = g.len();
+    (0..n)
+        .map(|i| (0..n).map(|j| g[if i > j { i - j } else { j - i }]).collect())
+        .collect()
+}
+fn block(a: &M, k: usize) -> M {
+    (0..k).map(|i| a[i][..k].to_vec()).collect()
+}
+fn transpose(a: &M) -> M {
+    (0..a[0].len()).map(|j| (0..a.len()).map(|i| a[i][j]).collect()).collect()
+}
+fn mul(a: &M, b: &M) -> M {
+    (0..a.len())
+        .map(|i| {
+            (0..b[0].len())
+                .map(|j| (0..b.len()).fold(zero(), |s, k| s + a[i][k] * b[k][j]))
+                .collect()
+        })
+        .collect()
+}
+fn mv(a: &M, x: &V) -> V {
+    a.iter()
+        .map(|row| row.iter().zip(x).fold(zero(), |s, (&p, &q)| s + p * q))
+        .collect()
+}
+fn form(h: &M, x: &V, y: &V) -> Q {
+    let hy = mv(h, y);
+    x.iter().zip(&hy).fold(zero(), |s, (&p, &q)| s + p * q)
+}
+fn is_symmetric(a: &M) -> bool {
+    (0..a.len()).all(|i| (0..a.len()).all(|j| a[i][j] == a[j][i]))
+}
+// Condition 2: G(i+1, j+1) = G(i, j).
+fn is_shift_invariant(a: &M) -> bool {
+    (0..a.len() - 1).all(|i| (0..a.len() - 1).all(|j| a[i + 1][j + 1] == a[i][j]))
+}
+// Rank by rational Gaussian elimination (any matrix).
+fn rank(a: &M) -> usize {
+    let mut s = a.clone();
+    let (rows, cols) = (s.len(), s[0].len());
+    let mut r = 0;
+    for c in 0..cols {
+        if let Some(piv) = (r..rows).find(|&i| !s[i][c].is_zero()) {
+            s.swap(r, piv);
+            for i in r + 1..rows {
+                let f = s[i][c] / s[r][c];
+                for j in c..cols {
+                    s[i][j] = s[i][j] - f * s[r][j];
+                }
+            }
+            r += 1;
+        }
+    }
+    r
+}
+// Condition 1: Some(rank) iff the symmetric matrix is positive semidefinite.
+// Unpivoted symmetric elimination: a negative pivot, or a zero pivot with a
+// nonzero entry in its row of the Schur complement, refutes PSD.
+fn psd_rank(a: &M) -> Option<usize> {
+    let n = a.len();
+    let mut s = a.clone();
+    let mut r = 0;
+    for k in 0..n {
+        let p = s[k][k];
+        if p.n < 0 {
+            return None;
+        }
+        if p.is_zero() {
+            if (k..n).any(|j| !s[k][j].is_zero()) {
+                return None;
+            }
+            continue;
+        }
+        r += 1;
+        for i in k + 1..n {
+            let f = s[i][k] / p;
+            for j in k..n {
+                s[i][j] = s[i][j] - f * s[k][j];
+            }
+        }
+    }
+    Some(r)
+}
+// Solve H p = b for nonsingular H.
+fn solve(h: &M, b: &V) -> V {
+    let n = h.len();
+    let mut s: M = (0..n)
+        .map(|i| {
+            let mut row = h[i].clone();
+            row.push(b[i]);
+            row
+        })
+        .collect();
+    for c in 0..n {
+        let piv = (c..n).find(|&i| !s[i][c].is_zero()).expect("singular H");
+        s.swap(c, piv);
+        let p = s[c][c];
+        for j in c..=n {
+            s[c][j] = s[c][j] / p;
+        }
+        for i in 0..n {
+            if i != c {
+                let f = s[i][c];
+                for j in c..=n {
+                    s[i][j] = s[i][j] - f * s[c][j];
+                }
+            }
+        }
+    }
+    (0..n).map(|i| s[i][n]).collect()
+}
+
+// The certificate is (r, p).  Everything else is recomputed from G.
+struct Cert {
+    r: usize,
+    p: V,
+}
+
+struct Model {
+    h: M,          // metric: leading r x r block of G
+    t: M,          // companion matrix of p
+    orbit: Vec<V>, // v_0 .. v_{m+1}, v_i = T^i e_0
+    prediction: Q, // model value of G(0, m+1)
+}
+
+fn hypotheses(g: &M) -> Result<usize, String> {
+    if !is_symmetric(g) {
+        return Err("not symmetric".into());
+    }
+    let r = psd_rank(g).ok_or("condition 1 fails: not PSD")?;
+    if !is_shift_invariant(g) {
+        return Err("condition 2 fails: not shift invariant".into());
+    }
+    let lead = psd_rank(&block(g, g.len() - 1)).unwrap();
+    if r == 0 || r != lead {
+        return Err(format!("condition 3 fails: rank {} vs leading rank {}", r, lead));
+    }
+    Ok(r)
+}
+
+fn find_certificate(g: &M) -> Result<Cert, String> {
+    let r = hypotheses(g)?;
+    let h = block(g, r);
+    let b: V = (0..r).map(|i| g[i][r]).collect();
+    Ok(Cert { r, p: solve(&h, &b) })
+}
+
+// Independent check: uses only G and (r, p); never calls find_certificate.
+fn check_certificate(g: &M, c: &Cert) -> Model {
+    let (r, m) = (c.r, g.len() - 1);
+    assert!(r >= 1 && r <= m, "need 1 <= r <= m");
+    let h = block(g, r);
+    // Nonsingular is what the construction needs; H is positive definite
+    // exactly when G is PSD, which `hypotheses` checks separately.
+    assert_eq!(rank(&h), r, "H must be nonsingular");
+    let mut t = vec![vec![zero(); r]; r];
+    for i in 0..r - 1 {
+        t[i + 1][i] = Q::int(1);
+    }
+    for i in 0..r {
+        t[i][r - 1] = c.p[i];
+    }
+    // T^T H T = H
+    assert_eq!(mul(&transpose(&t), &mul(&h, &t)), h, "T must preserve H");
+    // det T = (-1)^(r-1) p_0, so an isometry forces p_0 = +-1
+    assert!(c.p[0] == Q::int(1) || c.p[0] == Q::int(-1), "det T = +-1");
+    let mut orbit: Vec<V> = vec![(0..r).map(|i| Q::int((i == 0) as i128)).collect()];
+    for i in 0..=m {
+        let next = mv(&t, &orbit[i]);
+        orbit.push(next);
+    }
+    // v_0 .. v_{r-1} are the coordinate basis, so the v_i span
+    for i in 0..r {
+        for j in 0..r {
+            assert_eq!(orbit[i][j], Q::int((i == j) as i128));
+        }
+    }
+    // every receipt is reproduced: G(i,j) = v_i^T H v_j
+    for i in 0..=m {
+        for j in 0..=m {
+            assert_eq!(form(&h, &orbit[i], &orbit[j]), g[i][j], "receipt ({},{})", i, j);
+        }
+    }
+    let prediction = form(&h, &orbit[0], &orbit[m + 1]);
+    // same value from the receipts alone: sum_i p_i G(0, m+1-r+i)
+    let by_recurrence = (0..r).fold(zero(), |s, i| s + c.p[i] * g[0][m + 1 - r + i]);
+    assert_eq!(prediction, by_recurrence);
+    Model { h, t, orbit, prediction }
+}
+
+fn show(v: &V) -> String {
+    let parts: Vec<String> = v.iter().map(|q| q.to_string()).collect();
+    format!("({})", parts.join(", "))
+}
+
+fn accept(name: &str, g: &M, want_r: usize, want_pred: Q) -> Model {
+    let cert = find_certificate(g).expect("hypotheses hold");
+    let model = check_certificate(g, &cert);
+    assert_eq!(cert.r, want_r);
+    assert_eq!(model.prediction, want_pred);
+    println!("{}: r={} p={} predicted G(0,m+1)={}", name, cert.r, show(&cert.p), model.prediction);
+    model
+}
+
+fn main() {
+    // A. integer receipts; the unit-normalized version (divide by 2) has overlap 1/2
+    let ga = ints(vec![vec![2, 1, -1], vec![1, 2, 1], vec![-1, 1, 2]]);
+    let ma = accept("A lag-(2,1,-1)", &ga, 2, Q::int(-2));
+
+    // B. overlap 3/5, G(0,2) = -7/25
+    let gb = toeplitz(&[Q::int(1), Q::new(3, 5), Q::new(-7, 25)]);
+    accept("B overlap 3/5", &gb, 2, Q::new(-117, 125));
+
+    // C. period three, r = 3, m = 3
+    let gc = toeplitz(&[Q::int(1), Q::int(0), Q::int(0), Q::int(1)]);
+    accept("C period 3", &gc, 3, Q::int(0));
+
+    // D. rank one
+    let gd = toeplitz(&[Q::int(1), Q::int(1)]);
+    accept("D rank 1", &gd, 1, Q::int(1));
+
+    // Continuation countermodel on example A: one fixed but non-linear map F
+    // that agrees with T on v_0, v_1 and sends v_2 back to v_0.
+    let (v0, v2) = (ma.orbit[0].clone(), ma.orbit[2].clone());
+    let f = |x: &V| if *x == v2 { v0.clone() } else { mv(&ma.t, x) };
+    let mut alt: Vec<V> = vec![v0.clone()];
+    for i in 0..3 {
+        let next = f(&alt[i]);
+        alt.push(next);
+    }
+    for i in 0..3 {
+        for j in 0..3 {
+            assert_eq!(form(&ma.h, &alt[i], &alt[j]), ga[i][j]);
+        }
+    }
+    let alt_pred = form(&ma.h, &alt[0], &alt[3]);
+    assert_eq!(alt_pred, Q::int(2));
+    // it breaks shift invariance only at a receipt that was never supplied
+    assert_eq!(form(&ma.h, &alt[2], &alt[3]), Q::int(-1));
+    assert_eq!(ga[1][2], Q::int(1));
+    println!("countermodel: same receipts as A, G(0,3)={} instead of {}", alt_pred, ma.prediction);
+
+    // Drop condition 1: shift invariant, rank 2 = leading rank 2, not PSD.
+    let n1 = ints(vec![vec![1, 2, 1], vec![2, 1, 2], vec![1, 2, 1]]);
+    assert!(is_shift_invariant(&n1) && psd_rank(&n1).is_none());
+    assert_eq!((rank(&n1), rank(&block(&n1, 2))), (2, 2));
+    // Cauchy-Schwarz fails, so no positive-definite H can reproduce it
+    assert!((n1[0][1] * n1[0][1] - n1[0][0] * n1[1][1]).n > 0);
+    println!("no-1: {}", find_certificate(&n1).err().unwrap());
+
+    // Drop condition 2: PSD, rank 2 = leading rank 2, not shift invariant.
+    let n2 = ints(vec![vec![1, 0, 1, 1], vec![0, 1, 0, 0], vec![1, 0, 1, 1], vec![1, 0, 1, 1]]);
+    assert_eq!((psd_rank(&n2), psd_rank(&block(&n2, 3))), (Some(2), Some(2)));
+    assert!(!is_shift_invariant(&n2));
+    // columns 0 and 2 agree, so v_2 = v_0 in every positive-definite realization;
+    // columns 1 and 3 differ, so v_3 != v_1: no map at all sends v_0->v_1 and v_2->v_3
+    let cols = transpose(&n2);
+    assert!(cols[0] == cols[2] && cols[1] != cols[3]);
+    println!("no-2: {}", find_certificate(&n2).err().unwrap());
+
+    // Drop condition 3: PSD, shift invariant, rank 2 but leading rank 1.
+    let n3 = ints(vec![vec![1, 0], vec![0, 1]]);
+    assert!(is_shift_invariant(&n3));
+    assert_eq!((psd_rank(&n3), psd_rank(&block(&n3, 1))), (Some(2), Some(1)));
+    let e0: V = vec![Q::int(1), Q::int(0)];
+    let e1: V = vec![Q::int(0), Q::int(1)];
+    for sign in [1i128, -1] {
+        let t = ints(vec![vec![0, sign], vec![1, 0]]);
+        assert_eq!(mul(&transpose(&t), &t), n3); // isometry of H = I
+        assert_eq!(mv(&t, &e0), e1); // carries v_0 to v_1
+        let pred = form(&n3, &e0, &mv(&t, &mv(&t, &e0)));
+        assert_eq!(pred, Q::int(sign));
+        println!("no-3: isometry with T e1 = {} e0 predicts G(0,2)={}", sign, pred);
+    }
+    println!("no-3: {}", find_certificate(&n3).err().unwrap());
+
+    // Condition 1 dropped, conditions 2 and 3 kept: the same certificate
+    // works with a nonsingular indefinite H.
+    let indefinite: Vec<(&str, M, Q)> = vec![
+        ("I1 swap", n1.clone(), Q::int(2)),
+        ("I2 boost", toeplitz(&[Q::int(1), Q::new(5, 4), Q::new(17, 8)]), Q::new(65, 16)),
+        ("I3 null states", toeplitz(&[Q::int(0), Q::int(1), Q::int(0)]), Q::int(1)),
+    ];
+    for (name, g, want) in &indefinite {
+        let r = rank(g);
+        assert!(is_symmetric(g) && is_shift_invariant(g) && psd_rank(g).is_none());
+        assert_eq!((r, rank(&block(g, g.len() - 1))), (2, 2));
+        let h = block(g, r);
+        assert!((h[0][0] * h[1][1] - h[0][1] * h[1][0]).n < 0); // signature (1,1)
+        let b: V = (0..r).map(|i| g[i][r]).collect();
+        let cert = Cert { r, p: solve(&h, &b) };
+        let model = check_certificate(g, &cert);
+        assert_eq!(model.prediction, *want);
+        println!("{}: indefinite H, p={} predicted G(0,m+1)={}", name, show(&cert.p), model.prediction);
+    }
+    println!("all checks passed");
+}

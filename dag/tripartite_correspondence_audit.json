@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3050 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 515 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2527 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3060 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 525 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2527 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 515 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 525 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2471 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3050,
-    "perfected_count": 515,
+    "total_nodes": 3060,
+    "perfected_count": 525,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 2527,
     "bucket_counts": {
-      "DERIVED": 556,
+      "DERIVED": 566,
       "OWED": 2484,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 552,
+      "lean_verified": 562,
       "lean_partial": 3,
       "lean_missing": 2495,
-      "checks_present": 538,
+      "checks_present": 548,
       "checks_missing": 2512,
       "gated_nodes": 211,
       "gated_execution_verified": 66,
       "gated_recorded_under_python": 144,
-      "rust_mechanized": 257,
-      "prose_documented": 3050,
+      "rust_mechanized": 258,
+      "prose_documented": 3060,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 523
+      "nodes_with_ungated_checks": 533
     },
-    "lean_formalized_total_theorems": 11310,
-    "lean_formalized_total_modules": 428,
-    "unique_rust_checks": 359,
-    "nodes_with_rust_checks_count": 538,
+    "lean_formalized_total_theorems": 11443,
+    "lean_formalized_total_modules": 438,
+    "unique_rust_checks": 371,
+    "nodes_with_rust_checks_count": 548,
     "rust_verified": true,
-    "rust_files_present": 876,
-    "rust_mechanized_nodes_count": 257
+    "rust_files_present": 925,
+    "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [
     "DER-52",
@@ -550,8 +550,18 @@
     "DER-9152",
     "DER-9153",
     "DER-9154",
+    "DER-9155",
+    "DER-9156",
+    "DER-9157",
+    "DER-9158",
     "DER-9159",
     "DER-9160",
+    "DER-9161",
+    "DER-9162",
+    "DER-9163",
+    "DER-9164",
+    "DER-9165",
+    "DER-9166",
     "DER-9700",
     "DER-9701",
     "DER-9703",
@@ -66753,6 +66763,304 @@
       }
     },
     {
+      "id": "DER-9155",
+      "code": "PAIRWISE-INTERVAL-REPAIR-GLUING",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Pairwise overlap for supplied repair charts",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FourIntervalGluing",
+          "source_file": "lean4/WitnessedDifference/FourIntervalGluing.lean",
+          "receipt_file": "dag/derivations/06_wdp/four_interval_gluing/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "median_mem",
+            "median_swap",
+            "median_rotate",
+            "triple_helly",
+            "pairwise_joint_attainment_gives_three",
+            "four_closed_helly",
+            "each_cross_inequality_is_needed",
+            "three_binary_links_can_conflict"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/four_interval_gluing/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9156",
+      "code": "SHARED-CARRIER-JOINT-ATTAINMENT",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Common repair on a carrier with two shared vertices",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SharedCarrierGluing",
+          "source_file": "lean4/WitnessedDifference/SharedCarrierGluing.lean",
+          "receipt_file": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "common_interval_witness",
+            "finite_interval_helly",
+            "assembled_at_position",
+            "assembled_cost",
+            "carrier_minimum_implies_contains",
+            "shared_carrier_joint_attainment",
+            "third_shared_vertex_positive_gap"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/shared_carrier_gluing/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9157",
+      "code": "ATTAINED-CARRIER-COORDINATE-READOUT",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Coordinate masses from jointly attained carrier costs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+          "source_file": "lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean",
+          "receipt_file": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "attaining_potential_readout",
+            "joint_attainment_readout"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9158",
+      "code": "INTERVAL-CANDIDATE-SEARCH-REPLAY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Formal replay of the interval candidate search",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.IntervalCandidateSearch",
+          "source_file": "lean4/WitnessedDifference/IntervalCandidateSearch.lean",
+          "receipt_file": "dag/derivations/06_wdp/interval_candidate_search/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "sound_iff_all_cross",
+            "ordered_cross_encoding",
+            "passes_iff_sound",
+            "unique_survivor",
+            "bounded_sound_iff_unique"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/interval_candidate_search/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
       "id": "DER-9159",
       "code": "SIGNED-MARGINAL-RECONSTRUCTION-POSITIVITY",
       "bucket": "DERIVED",
@@ -66889,6 +67197,549 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9161",
+      "code": "BELL-FRAGMENT-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Shared-boundary feasibility for isotropic Bell fragments",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.BellFragmentBoundary",
+          "source_file": "lean4/WitnessedDifference/BellFragmentBoundary.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "first_fragment_interval",
+            "second_fragment_interval",
+            "common_boundary_iff",
+            "common_boundary_iff_positive_joint",
+            "separate_feasibility_loses_compatibility"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs",
+            "code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs",
+            "code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/checks/checks_g03/src/cf_negative_mass.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9162",
+      "code": "TRANSPORT-IDENTIFIABILITY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Generator freedom and calibrated transport identifiability",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TransportIdentifiability",
+          "source_file": "lean4/WitnessedDifference/TransportIdentifiability.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 38,
+          "theorems": [
+            "rotation_ext",
+            "multiply_assoc",
+            "multiply_comm",
+            "identity_multiply",
+            "multiply_identity",
+            "inverse_inverse",
+            "inverse_multiply",
+            "inverse_identity",
+            "multiply_inverse",
+            "inverse_left",
+            "multiply_right_cancel",
+            "power_zero",
+            "power_one",
+            "power_step",
+            "recurrence_unique",
+            "power_add",
+            "generator_freedom",
+            "generator_determines_transport",
+            "same_generator_same_transport",
+            "transport_reverse",
+            "relative_transport",
+            "relative_two_three",
+            "calibrated_branches",
+            "signed_component_resolves",
+            "both_components_determine_transport",
+            "power_inverse",
+            "all_first_readings_equal",
+            "second_readings_differ",
+            "no_first_history_decoder",
+            "fixed_records_different_overlap",
+            "diamond_obstruction",
+            "so2_classification",
+            "equality_comparison_iff_identity",
+            "calibrated_readouts",
+            "overlap_is_relative_first",
+            "proper_frame_preserves_generator",
+            "passive_reflection_preserves_readout",
+            "calibration_predicts_square_cube"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/transport_identifiability/README.md",
+            "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9163",
+      "code": "RECONSTRUCTION-CERTIFICATE-SOUNDNESS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite reconstruction certificate soundness",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ReconstructionCertificate",
+          "source_file": "lean4/WitnessedDifference/ReconstructionCertificate.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 29,
+          "theorems": [
+            "sum_congr",
+            "sum_zero",
+            "sum_add",
+            "sum_mul",
+            "mul_sum",
+            "sum_swap",
+            "sum_delta",
+            "dot_congr",
+            "dot_basis",
+            "mv_ident",
+            "mv_add",
+            "mv_smul",
+            "mv_mm",
+            "dot_transpose",
+            "form_symm",
+            "form_isometry",
+            "form_nondegenerate",
+            "check_iff",
+            "certificate_sound",
+            "accepted_shift_invariant",
+            "form_add_left",
+            "form_smul_left",
+            "form_add_right",
+            "form_smul_right",
+            "nonsymmetric_rejected",
+            "nonsymmetric_negative_control",
+            "positive_example_accepted",
+            "indefinite_example_accepted",
+            "example_next_values"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 3,
+          "scripts": [
+            "code/rust/src/reconstruction_certificate.rs",
+            "code/rust/tests/port/reconstruction_certificate.rs",
+            "code/rust/tests/reconstruction_certificate.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/reconstruction_certificate.rs",
+            "code/rust/tests/port/reconstruction_certificate.rs",
+            "code/rust/tests/reconstruction_certificate.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md",
+            "dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9164",
+      "code": "RATIONAL-FORM-TRANSPORT",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Rational form transport and the coordinate square criterion",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RationalFormTransport",
+          "source_file": "lean4/WitnessedDifference/RationalFormTransport.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/rational_form_transport/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 21,
+          "theorems": [
+            "mat_ext",
+            "sq_nonneg",
+            "sq_pos",
+            "pos_add_nonneg",
+            "le_of_lt",
+            "gap_pos",
+            "quad_split",
+            "form_positive_definite",
+            "transport_preserves_form",
+            "transport_square",
+            "transport_det",
+            "det_sq_gram",
+            "triangular_realizes",
+            "realization_iff_square",
+            "triangular_intertwines",
+            "orthogonal_shape_forces_square",
+            "no_rational_root_three_quarters",
+            "half_has_no_realization",
+            "half_transport_cube",
+            "transport_recurrence",
+            "three_fifths_square_case"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_rational_form_transport.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_rational_form_transport.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/rational_form_transport/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9165",
+      "code": "BELL-FRAGMENT-GLUING",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Boundary-preserving gluing of the Bell fragments",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.BellFragmentGluing",
+          "source_file": "lean4/WitnessedDifference/BellFragmentGluing.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/bell_fragment_gluing/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "glued_report",
+            "glued_boundary",
+            "glued_nonneg_iff",
+            "boundary_bounds",
+            "boundary_preserving_joint",
+            "fragments_iff_boundary_preserving_joint",
+            "frag_first_reports",
+            "frag_second_reports",
+            "glued_marginals"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9166",
+      "code": "TRIANGLE-NEGATIVE-MASS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Exact negative mass of a triangle",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TriangleNegativeMass",
+          "source_file": "lean4/WitnessedDifference/TriangleNegativeMass.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "class_counts",
+            "class_lower_bound",
+            "canonical_full_reports",
+            "canonical_cost",
+            "lower_bound",
+            "triangle_negative_mass_minimum",
+            "bound_closed_form",
+            "bound_zero_iff",
+            "three_quarters_triangle"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md"
           ],
           "research_map_refs": [
             "N08",

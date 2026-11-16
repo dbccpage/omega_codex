@@ -1,0 +1,1338 @@
+V1_BEGIN OmegaCodex.ZeroEquivalence.zeroRel_equivalence
+@OmegaCodex.ZeroEquivalence.zeroRel_equivalence : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β), Equivalence (OmegaCodex.ZeroEquivalence.ZeroRel K)
+'OmegaCodex.ZeroEquivalence.zeroRel_equivalence' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.zeroRel_equivalence
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonzero_irrefl
+@OmegaCodex.ZeroEquivalence.nonzero_irrefl : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β),
+  OmegaCodex.PrimitiveDifference.Irrefl (OmegaCodex.ZeroEquivalence.Nonzero K)
+'OmegaCodex.ZeroEquivalence.nonzero_irrefl' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.nonzero_irrefl
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonzero_symm
+@OmegaCodex.ZeroEquivalence.nonzero_symm : ∀ {α : Type u_1} {β : Type u_2} (K : OmegaCodex.ZeroEquivalence.Kernel α β)
+  {x y : α}, OmegaCodex.ZeroEquivalence.Nonzero K x y → OmegaCodex.ZeroEquivalence.Nonzero K y x
+'OmegaCodex.ZeroEquivalence.nonzero_symm' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.nonzero_symm
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonzero_implies_ne
+@OmegaCodex.ZeroEquivalence.nonzero_implies_ne : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) {x y : α}, OmegaCodex.ZeroEquivalence.Nonzero K x y → x ≠ y
+'OmegaCodex.ZeroEquivalence.nonzero_implies_ne' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.nonzero_implies_ne
+V1_BEGIN OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel
+@OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α),
+  OmegaCodex.ZeroEquivalence.classOf K x = OmegaCodex.ZeroEquivalence.classOf K y ↔
+    OmegaCodex.ZeroEquivalence.ZeroRel K x y
+'OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne
+@OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α),
+  OmegaCodex.ZeroEquivalence.Nonzero K x y ↔
+    OmegaCodex.ZeroEquivalence.classOf K x ≠ OmegaCodex.ZeroEquivalence.classOf K y
+'OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.nonzero_iff_classes_ne
+V1_BEGIN OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes
+@OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β), (∃ x y, OmegaCodex.ZeroEquivalence.Nonzero K x y) ↔ ∃ q r, q ≠ r
+'OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.exists_nonzero_iff_distinct_classes
+V1_BEGIN OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff
+@OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β),
+  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient K) ↔ ∀ (x y : α), OmegaCodex.ZeroEquivalence.ZeroRel K x y
+'OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff
+V1_BEGIN OmegaCodex.ZeroEquivalence.unaryFactor_mk
+@OmegaCodex.ZeroEquivalence.unaryFactor_mk : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ)
+  (h : OmegaCodex.ZeroEquivalence.UnaryCongruent S φ) (x : α),
+  OmegaCodex.ZeroEquivalence.unaryFactor S φ h (Quotient.mk S x) = φ x
+'OmegaCodex.ZeroEquivalence.unaryFactor_mk' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.unaryFactor_mk
+V1_BEGIN OmegaCodex.ZeroEquivalence.unary_descends_iff
+@OmegaCodex.ZeroEquivalence.unary_descends_iff : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ),
+  OmegaCodex.ZeroEquivalence.UnaryDescends S φ ↔ OmegaCodex.ZeroEquivalence.UnaryCongruent S φ
+'OmegaCodex.ZeroEquivalence.unary_descends_iff' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.unary_descends_iff
+V1_BEGIN OmegaCodex.ZeroEquivalence.unaryFactor_unique
+@OmegaCodex.ZeroEquivalence.unaryFactor_unique : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ)
+  (h : OmegaCodex.ZeroEquivalence.UnaryCongruent S φ) (F : Quotient S → γ),
+  (∀ (x : α), F (Quotient.mk S x) = φ x) → F = OmegaCodex.ZeroEquivalence.unaryFactor S φ h
+'OmegaCodex.ZeroEquivalence.unaryFactor_unique' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.unaryFactor_unique
+V1_BEGIN OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness
+@OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness : ∀ {α : Type u_1} {γ : Type u_2} (S : Setoid α) (φ : α → γ)
+  {x y : α}, Setoid.r x y → φ x ≠ φ y → ¬OmegaCodex.ZeroEquivalence.UnaryDescends S φ
+'OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness
+V1_BEGIN OmegaCodex.ZeroEquivalence.binaryFactor_mk
+@OmegaCodex.ZeroEquivalence.binaryFactor_mk : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β)
+  (h : OmegaCodex.ZeroEquivalence.BinaryCongruent S d) (x y : α),
+  OmegaCodex.ZeroEquivalence.binaryFactor S d h (Quotient.mk S x) (Quotient.mk S y) = d x y
+'OmegaCodex.ZeroEquivalence.binaryFactor_mk' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.binaryFactor_mk
+V1_BEGIN OmegaCodex.ZeroEquivalence.binary_descends_iff
+@OmegaCodex.ZeroEquivalence.binary_descends_iff : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β),
+  OmegaCodex.ZeroEquivalence.BinaryDescends S d ↔ OmegaCodex.ZeroEquivalence.BinaryCongruent S d
+'OmegaCodex.ZeroEquivalence.binary_descends_iff' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.binary_descends_iff
+V1_BEGIN OmegaCodex.ZeroEquivalence.binaryFactor_unique
+@OmegaCodex.ZeroEquivalence.binaryFactor_unique : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β)
+  (h : OmegaCodex.ZeroEquivalence.BinaryCongruent S d) (F : Quotient S → Quotient S → β),
+  (∀ (x y : α), F (Quotient.mk S x) (Quotient.mk S y) = d x y) → F = OmegaCodex.ZeroEquivalence.binaryFactor S d h
+'OmegaCodex.ZeroEquivalence.binaryFactor_unique' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.binaryFactor_unique
+V1_BEGIN OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness
+@OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness : ∀ {α : Type u_1} {β : Type u_2} (S : Setoid α) (d : α → α → β)
+  {x x' y y' : α}, Setoid.r x x' → Setoid.r y y' → d x y ≠ d x' y' → ¬OmegaCodex.ZeroEquivalence.BinaryDescends S d
+'OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.binary_no_factor_of_witness
+V1_BEGIN OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines
+@OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (S : Setoid α),
+  OmegaCodex.ZeroEquivalence.ZeroStatusDescends K S ↔ OmegaCodex.ZeroEquivalence.RefinesZero K S
+'OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.zero_status_descends_iff_refines
+V1_BEGIN OmegaCodex.ZeroEquivalence.zero_status_descends_own
+@OmegaCodex.ZeroEquivalence.zero_status_descends_own : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β),
+  OmegaCodex.ZeroEquivalence.ZeroStatusDescends K (OmegaCodex.ZeroEquivalence.zeroSetoid K)
+'OmegaCodex.ZeroEquivalence.zero_status_descends_own' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.zero_status_descends_own
+V1_BEGIN OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent
+@OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β),
+  OmegaCodex.ZeroEquivalence.BinaryDescends (OmegaCodex.ZeroEquivalence.zeroSetoid K) K.δ ↔
+    OmegaCodex.ZeroEquivalence.DeltaCongruent K
+'OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.deltaFactor_exists_iff_deltaCongruent
+V1_BEGIN OmegaCodex.ZeroEquivalence.pair_descends_iff
+@OmegaCodex.ZeroEquivalence.pair_descends_iff : ∀ {α : Type u_1} {γ : Type u_2} {η : Type u_3} (S : Setoid α)
+  (φ : α → γ) (ψ : α → η),
+  (OmegaCodex.ZeroEquivalence.UnaryDescends S fun x => (φ x, ψ x)) ↔
+    OmegaCodex.ZeroEquivalence.UnaryDescends S φ ∧ OmegaCodex.ZeroEquivalence.UnaryDescends S ψ
+'OmegaCodex.ZeroEquivalence.pair_descends_iff' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.pair_descends_iff
+V1_BEGIN OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction
+@OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction : ∀ {α : Type u_1} {γ : Type u_2} {η : Type u_3}
+  (S : Setoid α) (φ : α → γ) (ψ : α → η),
+  OmegaCodex.ZeroEquivalence.UnaryCongruent S φ →
+    ∀ {x y : α},
+      Setoid.r x y →
+        ψ x ≠ ψ y →
+          OmegaCodex.ZeroEquivalence.UnaryDescends S φ ∧ ¬OmegaCodex.ZeroEquivalence.UnaryDescends S fun x => (φ x, ψ x)
+'OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction
+V1_BEGIN OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel
+@OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel : ∀ {α : Type u_1} (S : Setoid α) (x y : α),
+  OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.ZeroEquivalence.fromSetoid S) x y ↔ Setoid.r x y
+'OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.fromSetoid_zeroRel
+V1_BEGIN OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel
+@OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α),
+  OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.ZeroEquivalence.fromSetoid (OmegaCodex.ZeroEquivalence.zeroSetoid K)) x
+      y ↔
+    OmegaCodex.ZeroEquivalence.ZeroRel K x y
+'OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.forget_reconstruct_zeroRel
+V1_BEGIN OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends
+@OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends : ∀ {α : Type u_1} (S : Setoid α),
+  OmegaCodex.ZeroEquivalence.BinaryDescends S (OmegaCodex.ZeroEquivalence.fromSetoid S).δ
+'OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.fromSetoid_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status
+@OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (S : Setoid α),
+  OmegaCodex.ZeroEquivalence.BinaryDescends S K.δ → OmegaCodex.ZeroEquivalence.ZeroStatusDescends K S
+'OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.exact_descends_implies_zero_status
+V1_BEGIN OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends
+OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends : OmegaCodex.ZeroEquivalence.ZeroStatusDescends
+    OmegaCodex.ZeroEquivalence.constantAllZero
+    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero) ∧
+  OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.nonconstantAllZero
+      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero) ∧
+    OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.binary
+        (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.binary) ∧
+      OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.rich
+        (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.rich)
+'OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.four_fixtures_zero_status_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.constantAllZero_one_class
+OmegaCodex.ZeroEquivalence.constantAllZero_one_class : Nonempty
+    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.constantAllZero) ∧
+  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.constantAllZero)
+'OmegaCodex.ZeroEquivalence.constantAllZero_one_class' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.constantAllZero_one_class
+V1_BEGIN OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends
+OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends
+  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero)
+  OmegaCodex.ZeroEquivalence.constantAllZero.δ
+'OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.constantAllZero_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class
+OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class : Nonempty
+    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.nonconstantAllZero) ∧
+  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.nonconstantAllZero)
+'OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.nonconstantAllZero_one_class
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness
+OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness : OmegaCodex.ZeroEquivalence.ZeroRel
+    OmegaCodex.ZeroEquivalence.nonconstantAllZero false true ∧
+  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.nonconstantAllZero false false ∧
+    OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ false false ≠
+      OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ true false
+'OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.nonconstantAllZero_failure_witness
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends
+OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends : ¬OmegaCodex.ZeroEquivalence.BinaryDescends
+    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero)
+    OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ
+'OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.nonconstantAllZero_not_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq
+OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq : ∀ (x y : Bool),
+  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.binary x y ↔ x = y
+'OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.binary_zeroRel_iff_eq
+V1_BEGIN OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2
+OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2 : ∀ (x y : Bool),
+  OmegaCodex.ZeroEquivalence.Nonzero OmegaCodex.ZeroEquivalence.binary x y ↔ OmegaCodex.PrimitiveDifference.S2 x y
+'OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.binary_nonzero_iff_S2
+V1_BEGIN OmegaCodex.ZeroEquivalence.binary_two_classes
+OmegaCodex.ZeroEquivalence.binary_two_classes : OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary
+      false ≠
+    OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary true ∧
+  ∀ (q : OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.binary),
+    q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary false ∨
+      q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.binary true
+'OmegaCodex.ZeroEquivalence.binary_two_classes' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.binary_two_classes
+V1_BEGIN OmegaCodex.ZeroEquivalence.binary_exact_descends
+OmegaCodex.ZeroEquivalence.binary_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends
+  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.binary) OmegaCodex.ZeroEquivalence.binary.δ
+'OmegaCodex.ZeroEquivalence.binary_exact_descends' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.binary_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.rich_zeroRel_classes
+OmegaCodex.ZeroEquivalence.rich_zeroRel_classes : ∀ (x y : OmegaCodex.ZeroEquivalence.Three),
+  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.rich x y ↔
+    x ≠ OmegaCodex.ZeroEquivalence.Three.two ∧ y ≠ OmegaCodex.ZeroEquivalence.Three.two ∨
+      x = OmegaCodex.ZeroEquivalence.Three.two ∧ y = OmegaCodex.ZeroEquivalence.Three.two
+'OmegaCodex.ZeroEquivalence.rich_zeroRel_classes' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.rich_zeroRel_classes
+V1_BEGIN OmegaCodex.ZeroEquivalence.rich_two_classes
+OmegaCodex.ZeroEquivalence.rich_two_classes : OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich
+      OmegaCodex.ZeroEquivalence.Three.zero ≠
+    OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.two ∧
+  ∀ (q : OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.rich),
+    q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.zero ∨
+      q = OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.two
+'OmegaCodex.ZeroEquivalence.rich_two_classes' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.rich_two_classes
+V1_BEGIN OmegaCodex.ZeroEquivalence.rich_failure_witness
+OmegaCodex.ZeroEquivalence.rich_failure_witness : OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.rich
+    OmegaCodex.ZeroEquivalence.Three.zero OmegaCodex.ZeroEquivalence.Three.one ∧
+  OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.rich OmegaCodex.ZeroEquivalence.Three.zero
+      OmegaCodex.ZeroEquivalence.Three.zero ∧
+    OmegaCodex.ZeroEquivalence.rich.δ OmegaCodex.ZeroEquivalence.Three.zero OmegaCodex.ZeroEquivalence.Three.zero ≠
+      OmegaCodex.ZeroEquivalence.rich.δ OmegaCodex.ZeroEquivalence.Three.one OmegaCodex.ZeroEquivalence.Three.zero
+'OmegaCodex.ZeroEquivalence.rich_failure_witness' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.rich_failure_witness
+V1_BEGIN OmegaCodex.ZeroEquivalence.rich_not_exact_descends
+OmegaCodex.ZeroEquivalence.rich_not_exact_descends : ¬OmegaCodex.ZeroEquivalence.BinaryDescends
+    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.rich) OmegaCodex.ZeroEquivalence.rich.δ
+'OmegaCodex.ZeroEquivalence.rich_not_exact_descends' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.rich_not_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality
+OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality : ∃ x y,
+  x ≠ y ∧
+    OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.nonconstantAllZero x =
+      OmegaCodex.ZeroEquivalence.classOf OmegaCodex.ZeroEquivalence.nonconstantAllZero y
+'OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.presentation_inequality_without_class_inequality
+V1_BEGIN OmegaCodex.ZeroEquivalence.same_zeroRel_different_values
+OmegaCodex.ZeroEquivalence.same_zeroRel_different_values : (∀ (x y : Bool),
+    OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.constantAllZero x y ↔
+      OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.nonconstantAllZero x y) ∧
+  ∃ x y, OmegaCodex.ZeroEquivalence.constantAllZero.δ x y ≠ OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ x y
+'OmegaCodex.ZeroEquivalence.same_zeroRel_different_values' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.same_zeroRel_different_values
+V1_BEGIN OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent
+OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent : (∀ (x y : Bool),
+    OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.constantAllZero x y ↔
+      OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.ZeroEquivalence.nonconstantAllZero x y) ∧
+  OmegaCodex.ZeroEquivalence.BinaryDescends
+      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero)
+      OmegaCodex.ZeroEquivalence.constantAllZero.δ ∧
+    ¬OmegaCodex.ZeroEquivalence.BinaryDescends
+        (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero)
+        OmegaCodex.ZeroEquivalence.nonconstantAllZero.δ
+'OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent
+V1_BEGIN OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed
+OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed : (OmegaCodex.ZeroEquivalence.UnaryDescends
+    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero) fun x => false) ∧
+  ¬OmegaCodex.ZeroEquivalence.UnaryDescends
+      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.nonconstantAllZero) fun x => (false, x)
+'OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.finite_localGreenGlobalRed
+V1_BEGIN OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl
+OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl : OmegaCodex.PrimitiveDifference.Irrefl
+  OmegaCodex.ZeroEquivalence.isolatedEdge
+'OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl
+V1_BEGIN OmegaCodex.ZeroEquivalence.isolatedEdge_symm
+OmegaCodex.ZeroEquivalence.isolatedEdge_symm : ∀ (x y : OmegaCodex.ZeroEquivalence.Three),
+  OmegaCodex.ZeroEquivalence.isolatedEdge x y → OmegaCodex.ZeroEquivalence.isolatedEdge y x
+'OmegaCodex.ZeroEquivalence.isolatedEdge_symm' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.isolatedEdge_symm
+V1_BEGIN OmegaCodex.ZeroEquivalence.isolatedEdge_witness
+OmegaCodex.ZeroEquivalence.isolatedEdge_witness : OmegaCodex.ZeroEquivalence.isolatedEdge
+  OmegaCodex.ZeroEquivalence.Three.zero OmegaCodex.ZeroEquivalence.Three.one
+'OmegaCodex.ZeroEquivalence.isolatedEdge_witness' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.isolatedEdge_witness
+V1_BEGIN OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement
+@OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement : ∀ {β : Type u_1}
+  (K : OmegaCodex.ZeroEquivalence.Kernel OmegaCodex.ZeroEquivalence.Three β),
+  ¬∀ (x y : OmegaCodex.ZeroEquivalence.Three),
+      OmegaCodex.ZeroEquivalence.isolatedEdge x y ↔ OmegaCodex.ZeroEquivalence.Nonzero K x y
+'OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.isolatedEdge_not_zero_complement
+V1_BEGIN OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement
+OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement : ¬∃ S,
+    ∀ (x y : OmegaCodex.ZeroEquivalence.Three), OmegaCodex.ZeroEquivalence.isolatedEdge x y ↔ ¬Setoid.r x y
+'OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement' depends on axioms: [propext]
+V1_END OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement
+V1_BEGIN OmegaCodex.ZeroEquivalence.empty_quotient
+OmegaCodex.ZeroEquivalence.empty_quotient : Subsingleton
+    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.emptyKernel) ∧
+  ¬Nonempty (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.emptyKernel)
+'OmegaCodex.ZeroEquivalence.empty_quotient' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.empty_quotient
+V1_BEGIN OmegaCodex.ZeroEquivalence.singleton_quotient
+OmegaCodex.ZeroEquivalence.singleton_quotient : Nonempty
+    (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.singletonKernel) ∧
+  Subsingleton (OmegaCodex.ZeroEquivalence.ResidualQuotient OmegaCodex.ZeroEquivalence.singletonKernel)
+'OmegaCodex.ZeroEquivalence.singleton_quotient' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.singleton_quotient
+V1_BEGIN OmegaCodex.ZeroEquivalence.empty_exact_descends
+OmegaCodex.ZeroEquivalence.empty_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends
+  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.emptyKernel)
+  OmegaCodex.ZeroEquivalence.emptyKernel.δ
+'OmegaCodex.ZeroEquivalence.empty_exact_descends' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.empty_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.singleton_exact_descends
+OmegaCodex.ZeroEquivalence.singleton_exact_descends : OmegaCodex.ZeroEquivalence.BinaryDescends
+  (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.singletonKernel)
+  OmegaCodex.ZeroEquivalence.singletonKernel.δ
+'OmegaCodex.ZeroEquivalence.singleton_exact_descends' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.singleton_exact_descends
+V1_BEGIN OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status
+OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status : OmegaCodex.ZeroEquivalence.ZeroStatusDescends
+    OmegaCodex.ZeroEquivalence.emptyKernel
+    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.emptyKernel) ∧
+  OmegaCodex.ZeroEquivalence.ZeroStatusDescends OmegaCodex.ZeroEquivalence.singletonKernel
+    (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.singletonKernel)
+'OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.empty_and_singleton_zero_status
+V1_BEGIN OmegaCodex.ZeroEquivalence.relabel_zeroRel
+@OmegaCodex.ZeroEquivalence.relabel_zeroRel : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (x y : γ),
+  OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.ZeroEquivalence.relabel K f) x y ↔
+    OmegaCodex.ZeroEquivalence.ZeroRel K (f x) (f y)
+'OmegaCodex.ZeroEquivalence.relabel_zeroRel' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.relabel_zeroRel
+V1_BEGIN OmegaCodex.ZeroEquivalence.relabel_nonzero
+@OmegaCodex.ZeroEquivalence.relabel_nonzero : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (x y : γ),
+  OmegaCodex.ZeroEquivalence.Nonzero (OmegaCodex.ZeroEquivalence.relabel K f) x y ↔
+    OmegaCodex.ZeroEquivalence.Nonzero K (f x) (f y)
+'OmegaCodex.ZeroEquivalence.relabel_nonzero' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.relabel_nonzero
+V1_BEGIN OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse
+@OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ) (hfg : ∀ (x : α), f (g x) = x),
+  (∀ (x : γ), g (f x) = x) →
+    ∀ (q : OmegaCodex.ZeroEquivalence.ResidualQuotient (OmegaCodex.ZeroEquivalence.relabel K f)),
+      OmegaCodex.ZeroEquivalence.relabelQuotientInverse K f g hfg
+          (OmegaCodex.ZeroEquivalence.relabelQuotientMap K f q) =
+        q
+'OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.relabel_quotient_left_inverse
+V1_BEGIN OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse
+@OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ) (hfg : ∀ (x : α), f (g x) = x)
+  (q : OmegaCodex.ZeroEquivalence.ResidualQuotient K),
+  OmegaCodex.ZeroEquivalence.relabelQuotientMap K f (OmegaCodex.ZeroEquivalence.relabelQuotientInverse K f g hfg q) = q
+'OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse' depends on axioms: [Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.relabel_quotient_right_inverse
+V1_BEGIN OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff
+@OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ),
+  (∀ (x : α), f (g x) = x) →
+    (OmegaCodex.ZeroEquivalence.BinaryDescends
+        (OmegaCodex.ZeroEquivalence.zeroSetoid (OmegaCodex.ZeroEquivalence.relabel K f))
+        (OmegaCodex.ZeroEquivalence.relabel K f).δ ↔
+      OmegaCodex.ZeroEquivalence.BinaryDescends (OmegaCodex.ZeroEquivalence.zeroSetoid K) K.δ)
+'OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.relabel_exact_descends_iff
+V1_BEGIN OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff
+@OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3} {η : Type u_4}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (f : γ → α) (g : α → γ),
+  (∀ (x : α), f (g x) = x) →
+    ∀ (φ : α → η),
+      (OmegaCodex.ZeroEquivalence.UnaryDescends
+          (OmegaCodex.ZeroEquivalence.zeroSetoid (OmegaCodex.ZeroEquivalence.relabel K f)) fun x => φ (f x)) ↔
+        OmegaCodex.ZeroEquivalence.UnaryDescends (OmegaCodex.ZeroEquivalence.zeroSetoid K) φ
+'OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.relabel_unary_descends_iff
+V1_BEGIN OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification
+@OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (S : Setoid α) {x y : α},
+  Setoid.r x y → OmegaCodex.ZeroEquivalence.Nonzero K x y → ¬OmegaCodex.ZeroEquivalence.ZeroStatusDescends K S
+'OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification' depends on axioms: [propext, Quot.sound]
+V1_END OmegaCodex.ZeroEquivalence.zero_status_refuses_nonzero_identification
+V1_BEGIN OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl
+@OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl : ∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (c : α → γ) {x y : α},
+  OmegaCodex.ZeroEquivalence.Nonzero K x y →
+    c x = c y →
+      ¬OmegaCodex.PrimitiveDifference.Irrefl
+          (OmegaCodex.PrimitiveDifference.Push (OmegaCodex.ZeroEquivalence.Nonzero K) c)
+'OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.nonzero_collision_violates_irrefl
+V1_BEGIN OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal
+@OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal : ∀ {α : Type u_1} {β : Type u_2}
+  (K : OmegaCodex.ZeroEquivalence.Kernel α β) (q : OmegaCodex.ZeroEquivalence.ResidualQuotient K),
+  OmegaCodex.ZeroEquivalence.NoSuccessor OmegaCodex.ZeroEquivalence.halted q ∧
+    OmegaCodex.ZeroEquivalence.identityStep q q ∧
+      ¬OmegaCodex.ZeroEquivalence.NoSuccessor OmegaCodex.ZeroEquivalence.identityStep q
+'OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal' does not depend on any axioms
+V1_END OmegaCodex.ZeroEquivalence.static_kernel_does_not_determine_terminal
+V1_BEGIN OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const
+@OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const : ∀ {Hist V S : Type} (H : List Hist) (report : Hist → V)
+  (state : Hist → S),
+  (∃ decode, ∀ (h : Hist), h ∈ H → decode (report h) = state h) →
+    ∀ (h1 : Hist), h1 ∈ H → ∀ (h2 : Hist), h2 ∈ H → report h1 = report h2 → state h1 = state h2
+'OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const
+V1_BEGIN OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact
+@OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact : ∀ {Hist V S : Type} [inst : DecidableEq V]
+  (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S),
+  (∀ (h1 : Hist), h1 ∈ H → ∀ (h2 : Hist), h2 ∈ H → report h1 = report h2 → state h1 = state h2) →
+    ∀ (h : Hist), h ∈ H → OmegaCodex.RetentionAndRefusal.decodeFin H report state defaultS (report h) = state h
+'OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact
+V1_BEGIN OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin
+@OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin : ∀ {Hist V S : Type} [DecidableEq V] (H : List Hist)
+  (report : Hist → V) (state : Hist → S) (defaultS : S),
+  (∃ decode, ∀ (h : Hist), h ∈ H → decode (report h) = state h) ↔
+    ∀ (h1 : Hist), h1 ∈ H → ∀ (h2 : Hist), h2 ∈ H → report h1 = report h2 → state h1 = state h2
+'OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin
+V1_BEGIN OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image
+@OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image : ∀ {Hist V S : Type}
+  [inst : DecidableEq V] (H1 H2 : List Hist) (report : Hist → V) (state : Hist → S) (d1 d2 : S),
+  (∀ (h : Hist), h ∈ H1 ↔ h ∈ H2) →
+    (∀ (h1 : Hist), h1 ∈ H1 → ∀ (h2 : Hist), h2 ∈ H1 → report h1 = report h2 → state h1 = state h2) →
+      ∀ {h0 : Hist},
+        h0 ∈ H1 →
+          OmegaCodex.RetentionAndRefusal.decodeFin H1 report state d1 (report h0) =
+            OmegaCodex.RetentionAndRefusal.decodeFin H2 report state d2 (report h0)
+'OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.rt10_decodeFin_order_and_default_invariant_on_image
+V1_BEGIN OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default
+@OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default : ∀ {Hist V S : Type} [inst : DecidableEq V]
+  (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S) (v : V),
+  (∀ (h : Hist), h ∈ H → report h ≠ v) → OmegaCodex.RetentionAndRefusal.decodeFin H report state defaultS v = defaultS
+'OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.rt10_decodeFin_off_image_eq_default
+V1_BEGIN OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all
+@OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all : ∀ {α γ : Type} (S : Setoid α) (φ : α → γ),
+  OmegaCodex.ZeroEquivalence.UnaryCongruent S φ ↔
+    ∀ (D : List α) (x : α), x ∈ D → ∀ (y : α), y ∈ D → Setoid.r x y → φ x = φ y
+'OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.rt05_unaryCongruent_iff_fiberConstant_all
+V1_BEGIN OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent
+OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent : (∀ (x : Bool),
+    x ∈ [false] → ∀ (y : Bool), y ∈ [false] → Setoid.r x y → x = y) ∧
+  ¬OmegaCodex.ZeroEquivalence.UnaryCongruent
+      (OmegaCodex.ZeroEquivalence.zeroSetoid OmegaCodex.ZeroEquivalence.constantAllZero) fun x => x
+'OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent' does not depend on any axioms
+V1_END OmegaCodex.RetentionAndRefusal.rt05_fiberConstant_fixed_D_not_unaryCongruent
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound
+@WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)
+  (Corr : X → Prop),
+  WitnessedDifference.FiberMinimaxAcceptor.Sound p Corr (WitnessedDifference.FiberMinimaxAcceptor.WholeFiber p Corr)
+'WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.wholeFiber_sound
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber
+@WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)
+  (Corr : X → Prop) (S : A → Prop),
+  WitnessedDifference.FiberMinimaxAcceptor.Sound p Corr S →
+    ∀ (y : A), S y → WitnessedDifference.FiberMinimaxAcceptor.WholeFiber p Corr y
+'WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.sound_le_wholeFiber
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber
+@WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)
+  (Corr : X → Prop) (S : A → Prop),
+  WitnessedDifference.FiberMinimaxAcceptor.Sound p Corr S ↔
+    ∀ (y : A), S y → WitnessedDifference.FiberMinimaxAcceptor.WholeFiber p Corr y
+'WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.sound_iff_le_wholeFiber
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger
+WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger : (fun b => b = true) true ∧
+  ∀ (S : Unit → Prop),
+    WitnessedDifference.FiberMinimaxAcceptor.Sound (fun x => ()) (fun b => b = true) S →
+      ¬S ((fun x => ()) true) ∧
+        ¬WitnessedDifference.FiberMinimaxAcceptor.WholeFiber (fun x => ()) (fun b => b = true) ()
+'WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.pointwise_correct_strictly_larger
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling
+@WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  [DecidableEq B] (p : X → A) (q ev : X → B),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+    ∀ (x y : X), p x = p y → q x ≠ q y → ev x ≠ q x ∨ ev y ≠ q y
+'WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp
+@WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  [DecidableEq B] (p : X → A) (q : X → B) (E : A → B) (x y : X), p x = p y → q x ≠ q y → E (p x) ≠ q x ∨ E (p y) ≠ q y
+'WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed
+@WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  {A' : Type u_4} [DecidableEq B] (p : X → A) (q : X → B) (f : A → A') (E' : A' → B) (x y : X),
+  p x = p y → q x ≠ q y → E' (f (p x)) ≠ q x ∨ E' (f (p y)) ≠ q y
+'WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_postprocessed
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision
+@WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision : ∀ {X : Type u_1} {A : Type u_2}
+  {B : Type u_3} (p : X → A) (q ev : X → B),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+    WitnessedDifference.ComponentReports.Collision p q → ¬∀ (x : X), ev x = q x
+'WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant
+@WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant : ∀ {X : Type u_1} {A : Type u_2}
+  {B : Type u_3} (p : X → A) (q ev : X → B),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+    (∀ (x : X), ev x = q x) → WitnessedDifference.ComponentReports.FiberConstant p q
+'WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.exact_evaluator_fiber_constant
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant
+@WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant : ∀ {X : Type u_1} {A : Type u_2}
+  {B : Type u_3} [DecidableEq B] (p : X → A) (q : X → B)
+  [Decidable (WitnessedDifference.ComponentReports.Collision p q)],
+  ¬WitnessedDifference.ComponentReports.FiberConstant p q → WitnessedDifference.ComponentReports.Collision p q
+'WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.collision_of_not_fiber_constant
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length
+@WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  [inst : DecidableEq B] (p : X → A) (q ev : X → B),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+    ∀ (ps : List (X × X)),
+      WitnessedDifference.FiberMinimaxAcceptor.AllColliding p q ps →
+        WitnessedDifference.FiberMinimaxAcceptor.hitCount q ev ps = ps.length
+'WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.hitCount_eq_length
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed
+@WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  {A' : Type u_4} [inst : DecidableEq B] (p : X → A) (q : X → B) (f : A → A') (E' : A' → B) (ps : List (X × X)),
+  WitnessedDifference.FiberMinimaxAcceptor.AllColliding p q ps →
+    WitnessedDifference.FiberMinimaxAcceptor.hitCount q (fun z => E' (f (p z))) ps = ps.length
+'WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.hitCount_postprocessed
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states
+@WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  [DecidableEq B] (p : X → A) (q ev : X → B),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+    ∀ (ps : List (X × X)),
+      WitnessedDifference.FiberMinimaxAcceptor.AllColliding p q ps →
+        List.Pairwise WitnessedDifference.FiberMinimaxAcceptor.Disj ps →
+          ∃ ws,
+            ws.Nodup ∧
+              ws.length = ps.length ∧
+                (∀ (w : X), w ∈ ws → ev w ≠ q w) ∧ ∀ (w : X), w ∈ ws → ∃ pr, pr ∈ ps ∧ (w = pr.fst ∨ w = pr.snd)
+'WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.distinct_error_states
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff
+WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff : ∀ (n : Nat),
+  WitnessedDifference.FiberMinimaxAcceptor.cmEv n ≠ WitnessedDifference.FiberMinimaxAcceptor.cmQ n ↔ n = 1
+'WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.cm_error_iff
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel
+WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel : WitnessedDifference.FiberMinimaxAcceptor.AllColliding
+    WitnessedDifference.FiberMinimaxAcceptor.cmP WitnessedDifference.FiberMinimaxAcceptor.cmQ
+    WitnessedDifference.FiberMinimaxAcceptor.cmPairs ∧
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly WitnessedDifference.FiberMinimaxAcceptor.cmP
+      WitnessedDifference.FiberMinimaxAcceptor.cmEv ∧
+    WitnessedDifference.FiberMinimaxAcceptor.hitCount WitnessedDifference.FiberMinimaxAcceptor.cmQ
+          WitnessedDifference.FiberMinimaxAcceptor.cmEv WitnessedDifference.FiberMinimaxAcceptor.cmPairs =
+        2 ∧
+      ¬List.Pairwise WitnessedDifference.FiberMinimaxAcceptor.Disj WitnessedDifference.FiberMinimaxAcceptor.cmPairs ∧
+        ∀ (ws : List Nat),
+          ws.Nodup →
+            (∀ (w : Nat),
+                w ∈ ws →
+                  WitnessedDifference.FiberMinimaxAcceptor.cmEv w ≠ WitnessedDifference.FiberMinimaxAcceptor.cmQ w) →
+              ws.length ≤ 1
+'WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.shared_state_countermodel
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.midpoint_error
+WitnessedDifference.FiberMinimaxAcceptor.midpoint_error : ∀ (lo hi t : Int),
+  lo ≤ t → t ≤ hi → WitnessedDifference.ComponentReports.qabs (2 * t - (lo + hi)) ≤ hi - lo
+'WitnessedDifference.FiberMinimaxAcceptor.midpoint_error' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.midpoint_error
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber
+@WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)
+  (f : X → Int) (lo hi : A → Int),
+  (∀ (x : X), lo (p x) ≤ f x ∧ f x ≤ hi (p x)) →
+    ∀ (x : X), WitnessedDifference.ComponentReports.qabs (2 * f x - (lo (p x) + hi (p x))) ≤ hi (p x) - lo (p x)
+'WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.midpoint_error_fiber
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.pair_floor
+@WitnessedDifference.FiberMinimaxAcceptor.pair_floor : ∀ {Y : Type u_1} (f ev : Y → Int) (x y : Y),
+  ev x = ev y →
+    WitnessedDifference.ComponentReports.qabs (f x - f y) ≤
+      max (WitnessedDifference.ComponentReports.qabs (2 * f x - ev x))
+        (WitnessedDifference.ComponentReports.qabs (2 * f y - ev y))
+'WitnessedDifference.FiberMinimaxAcceptor.pair_floor' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.pair_floor
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax
+@WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax : ∀ {X : Type u_1} {A : Type u_2} (p : X → A)
+  (f : X → Int) (lo hi : A → Int),
+  (∀ (x : X), lo (p x) ≤ f x ∧ f x ≤ hi (p x)) →
+    ∀ (a : A) (x0 y0 : X),
+      p x0 = a →
+        p y0 = a →
+          f x0 = lo a →
+            f y0 = hi a →
+              (∀ (x : X), p x = a → WitnessedDifference.ComponentReports.qabs (2 * f x - (lo a + hi a)) ≤ hi a - lo a) ∧
+                WitnessedDifference.ComponentReports.qabs (2 * f x0 - (lo a + hi a)) = hi a - lo a ∧
+                  ∀ (ev : X → Int),
+                    WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+                      hi a - lo a ≤
+                        max (WitnessedDifference.ComponentReports.qabs (2 * f x0 - ev x0))
+                          (WitnessedDifference.ComponentReports.qabs (2 * f y0 - ev y0))
+'WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.attained_fiber_minimax
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture
+WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture : WitnessedDifference.ComponentReports.qabs
+      (2 * 0 - (0 + 3)) =
+    3 ∧
+  WitnessedDifference.ComponentReports.qabs (2 * 3 - (0 + 3)) = 3 ∧
+    WitnessedDifference.ComponentReports.qabs (2 * 3 - 0) = 6 ∧ WitnessedDifference.ComponentReports.qabs (0 - 3) = 3
+'WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.midpoint_floor_fixture
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer
+@WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer : ∀ {X : Type u_1} {A : Type u_2} {A' : Type u_3}
+  (r : X → A) (r' : X → A') (h : A' → A),
+  (∀ (x : X), r x = h (r' x)) →
+    ∀ (f : X → Int) (D : A → Int),
+      ∃ D',
+        ∀ (x : X),
+          WitnessedDifference.ComponentReports.qabs (2 * f x - D' (r' x)) =
+            WitnessedDifference.ComponentReports.qabs (2 * f x - D (r x))
+'WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.refinement_decoder_transfer
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps
+WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps : (∀ (b : Bool),
+    WitnessedDifference.ComponentReports.qabs
+        ((2 * if b = true then 2 else 0) - (fun c => 2 * if c = true then 2 else 0) b) =
+      0) ∧
+  ∀ (D : Unit → Int),
+    2 ≤
+      max (WitnessedDifference.ComponentReports.qabs ((2 * if true = true then 2 else 0) - D ()))
+        (WitnessedDifference.ComponentReports.qabs ((2 * if false = true then 2 else 0) - D ()))
+'WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.refinement_strictly_helps
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr
+@WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr : ∀ {X : Type u_1} {A : Type u_2} {S : Type u_3}
+  (upd : S → A → S) (p : X → A) (xs ys : List X),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportAgree p xs ys →
+    ∀ (s : S),
+      WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s xs =
+        WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s ys
+'WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.iterFrom_congr
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling
+@WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling : ∀ {X : Type u_1} {A : Type u_2} {S : Type u_3}
+  {B : Type u_4} [DecidableEq B] (upd : S → A → S) (p : X → A) (s0 : S) (out : S → B) (Q : List X → B) (xs ys : List X),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportAgree p xs ys →
+    Q xs ≠ Q ys →
+      out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 xs) ≠ Q xs ∨
+        out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 ys) ≠ Q ys
+'WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.recursion_verdict_ceiling
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor
+@WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor : ∀ {X : Type u_1} {A : Type u_2} {S : Type u_3}
+  (upd : S → A → S) (p : X → A) (s0 : S) (out : S → Int) (g : List X → Int) (xs ys : List X),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportAgree p xs ys →
+    WitnessedDifference.ComponentReports.qabs (g xs - g ys) ≤
+      max
+        (WitnessedDifference.ComponentReports.qabs
+          (2 * g xs - out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 xs)))
+        (WitnessedDifference.ComponentReports.qabs
+          (2 * g ys - out (WitnessedDifference.FiberMinimaxAcceptor.iterFrom upd p s0 ys)))
+'WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.recursion_pair_floor
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono
+WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono : ∀ (b : Int × Int) (t : Int),
+  WitnessedDifference.FiberMinimaxAcceptor.spread b ≤
+    WitnessedDifference.FiberMinimaxAcceptor.spread (WitnessedDifference.FiberMinimaxAcceptor.addObs b t)
+'WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.addObs_spread_mono
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.addObs_widens
+WitnessedDifference.FiberMinimaxAcceptor.addObs_widens : ∀ (b : Int × Int) (t : Int),
+  (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).fst ≤ b.fst ∧
+    b.snd ≤ (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).snd
+'WitnessedDifference.FiberMinimaxAcceptor.addObs_widens' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.addObs_widens
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.addObs_contains
+WitnessedDifference.FiberMinimaxAcceptor.addObs_contains : ∀ (b : Int × Int) (t : Int),
+  (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).fst ≤ t ∧
+    t ≤ (WitnessedDifference.FiberMinimaxAcceptor.addObs b t).snd
+'WitnessedDifference.FiberMinimaxAcceptor.addObs_contains' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.addObs_contains
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono
+WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono : ∀ (ts : List Int) (b : Int × Int),
+  WitnessedDifference.FiberMinimaxAcceptor.spread b ≤
+    WitnessedDifference.FiberMinimaxAcceptor.spread (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts)
+'WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.foldObs_spread_mono
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains
+WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains : ∀ (ts : List Int) (b : Int × Int),
+  (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst ≤ b.fst ∧
+    b.snd ≤ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd ∧
+      ∀ (t : Int),
+        t ∈ ts →
+          (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst ≤ t ∧
+            t ≤ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd
+'WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.foldObs_contains
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained
+WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained : ∀ (ts : List Int) (b : Int × Int),
+  (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst = b.fst ∨
+    ∃ t, t ∈ ts ∧ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).fst = t
+'WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.foldObs_lo_attained
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained
+WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained : ∀ (ts : List Int) (b : Int × Int),
+  (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd = b.snd ∨
+    ∃ t, t ∈ ts ∧ (List.foldl WitnessedDifference.FiberMinimaxAcceptor.addObs b ts).snd = t
+'WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.FiberMinimaxAcceptor.foldObs_hi_attained
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono
+@WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  (p : X → A) (q : X → B) (T T' : List X),
+  (∀ (z : X), z ∈ T → z ∈ T') →
+    WitnessedDifference.FiberMinimaxAcceptor.TraceCollision p q T →
+      WitnessedDifference.FiberMinimaxAcceptor.TraceCollision p q T'
+'WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.trace_collision_mono
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling
+@WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling : ∀ {X : Type u_1} {A : Type u_2} {B : Type u_3}
+  [DecidableEq B] (p : X → A) (q ev : X → B),
+  WitnessedDifference.FiberMinimaxAcceptor.ReportOnly p ev →
+    ∀ (T : List X), WitnessedDifference.FiberMinimaxAcceptor.TraceCollision p q T → ∃ x, x ∈ T ∧ ev x ≠ q x
+'WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.streaming_verdict_ceiling
+V1_BEGIN WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward
+WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward : WitnessedDifference.FiberMinimaxAcceptor.TraceCollision
+    WitnessedDifference.FiberMinimaxAcceptor.cmP WitnessedDifference.FiberMinimaxAcceptor.cmQ [0, 1] ∧
+  ¬WitnessedDifference.FiberMinimaxAcceptor.TraceCollision WitnessedDifference.FiberMinimaxAcceptor.cmP
+      WitnessedDifference.FiberMinimaxAcceptor.cmQ [0]
+'WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward' does not depend on any axioms
+V1_END WitnessedDifference.FiberMinimaxAcceptor.trace_collision_not_downward
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy
+WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.delta t = -1 ∨
+    WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ∨ WitnessedDifference.EvaluatorGluingDefect.delta t = 1
+'WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_trichotomy
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class
+WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.ngd t = true ∧
+      WitnessedDifference.EvaluatorGluingDefect.zdr t = false ∧
+        WitnessedDifference.EvaluatorGluingDefect.pgd t = false ∧
+          WitnessedDifference.EvaluatorGluingDefect.delta t = -1 ∨
+    WitnessedDifference.EvaluatorGluingDefect.ngd t = false ∧
+        WitnessedDifference.EvaluatorGluingDefect.zdr t = true ∧
+          WitnessedDifference.EvaluatorGluingDefect.pgd t = false ∧
+            WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ∨
+      WitnessedDifference.EvaluatorGluingDefect.ngd t = false ∧
+        WitnessedDifference.EvaluatorGluingDefect.zdr t = false ∧
+          WitnessedDifference.EvaluatorGluingDefect.pgd t = true ∧ WitnessedDifference.EvaluatorGluingDefect.delta t = 1
+'WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta
+WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta : WitnessedDifference.EvaluatorGluingDefect.delta
+    { e1 := true, e2 := true, eg := false } =
+  -1
+'WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local
+WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.delta t =
+    ↑(WitnessedDifference.EvaluatorGluingDefect.b2n t.eg) -
+      ↑(WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.loc t))
+'WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_eq_global_minus_local
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd
+WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.delta t =
+    ↑(WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.pgd t)) -
+      ↑(WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t))
+'WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_eq_pgd_minus_ngd
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple
+WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.zdr t) +
+        WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) +
+      WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.pgd t) =
+    1
+'WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.kinds_partition_triple
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd
+WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.nz t) =
+    WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) +
+      WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.pgd t)
+'WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.nz_eq_ngd_add_pgd
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple
+WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) ≤
+    WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.loc t)
+'WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.ngd_le_loc_triple
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple
+WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.gfail t) =
+    WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.ngd t) +
+      WitnessedDifference.EvaluatorGluingDefect.b2n (WitnessedDifference.EvaluatorGluingDefect.lrgr t)
+'WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.fail_eq_ngd_add_lrgr_triple
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr
+WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ↔ WitnessedDifference.EvaluatorGluingDefect.zdr t = true
+'WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta
+WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass l) -
+      ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc l) =
+    WitnessedDifference.EvaluatorGluingDefect.sumDelta l
+'WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd
+WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.sumDelta l =
+    ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l) -
+      ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l)
+'WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance
+WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.sumDelta l = 0 ↔
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l =
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l
+'WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.sumDelta_zero_iff_balance
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length
+WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr l +
+        WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l =
+    l.length
+'WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd
+WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.egd l =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l
+'WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr
+WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.egd l =
+    l.length - WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr l
+'WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.egd_eq_length_sub_zdr
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr
+WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.egd l = 0 ↔
+    ∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      t ∈ l → WitnessedDifference.EvaluatorGluingDefect.zdr t = true
+'WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta
+WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  ↑(WitnessedDifference.EvaluatorGluingDefect.egd l) + WitnessedDifference.EvaluatorGluingDefect.sumDelta l =
+    2 * ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd l)
+'WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.egd_add_sumDelta
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta
+WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  ↑(WitnessedDifference.EvaluatorGluingDefect.egd l) - WitnessedDifference.EvaluatorGluingDefect.sumDelta l =
+    2 * ↑(WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l)
+'WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel
+WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel : WitnessedDifference.EvaluatorGluingDefect.sumDelta
+      WitnessedDifference.EvaluatorGluingDefect.cancelSample =
+    0 ∧
+  (∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      t ∈ WitnessedDifference.EvaluatorGluingDefect.cancelSample →
+        WitnessedDifference.EvaluatorGluingDefect.delta t ≠ 0) ∧
+    WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.cancelSample = 2
+'WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes
+WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l ≤
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc l
+'WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr
+WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gfail l =
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l +
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.lrgr l
+'WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff
+WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff : ∀
+  (p : WitnessedDifference.EvaluatorGluingDefect.EvalTriple → Bool)
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  0 < WitnessedDifference.EvaluatorGluingDefect.cnt p l ↔ ∃ t, t ∈ l ∧ p t = true
+'WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.cnt_pos_iff
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr
+WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd l <
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gfail l ↔
+    ∃ t, t ∈ l ∧ WitnessedDifference.EvaluatorGluingDefect.lrgr t = true
+'WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel
+WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel : WitnessedDifference.EvaluatorGluingDefect.sampleA.length =
+    WitnessedDifference.EvaluatorGluingDefect.sampleB.length ∧
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+        WitnessedDifference.EvaluatorGluingDefect.sampleA =
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+        WitnessedDifference.EvaluatorGluingDefect.sampleB ∧
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+        WitnessedDifference.EvaluatorGluingDefect.sampleA ≠
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+        WitnessedDifference.EvaluatorGluingDefect.sampleB
+'WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel
+WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel : WitnessedDifference.EvaluatorGluingDefect.sampleC.length =
+    WitnessedDifference.EvaluatorGluingDefect.sampleD.length ∧
+  WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+        WitnessedDifference.EvaluatorGluingDefect.sampleC =
+      WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.loc
+        WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+    WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+          WitnessedDifference.EvaluatorGluingDefect.sampleC =
+        WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.gpass
+          WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+      WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.EvaluatorGluingDefect.sampleC =
+          WitnessedDifference.EvaluatorGluingDefect.sumDelta WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+        WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+            WitnessedDifference.EvaluatorGluingDefect.egd WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+          WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.ngd
+                WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+            WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd
+                  WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+                WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.pgd
+                  WitnessedDifference.EvaluatorGluingDefect.sampleD ∧
+              WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr
+                  WitnessedDifference.EvaluatorGluingDefect.sampleC ≠
+                WitnessedDifference.EvaluatorGluingDefect.cnt WitnessedDifference.EvaluatorGluingDefect.zdr
+                  WitnessedDifference.EvaluatorGluingDefect.sampleD
+'WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class
+@WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class : ∀
+  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple},
+  WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y →
+    WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y
+'WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_determined_by_diag_class
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq
+WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq : ∀
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.kindOf x = WitnessedDifference.EvaluatorGluingDefect.kindOf y ↔
+    WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y
+'WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class
+WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class : ∀
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.kindOf x = WitnessedDifference.EvaluatorGluingDefect.kindOf y ∧
+      WitnessedDifference.EvaluatorGluingDefect.loc x = WitnessedDifference.EvaluatorGluingDefect.loc y ↔
+    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.packet_with_local_iff_diag_class
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class
+WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class : ∀
+  (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.kindOf x = WitnessedDifference.EvaluatorGluingDefect.kindOf y ∧
+      x.eg = y.eg ↔
+    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.packet_with_global_iff_diag_class
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local
+WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local : ∃ x y,
+  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y ∧
+    WitnessedDifference.EvaluatorGluingDefect.loc x ≠ WitnessedDifference.EvaluatorGluingDefect.loc y
+'WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_local
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global
+WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global : ∃ x y,
+  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y ∧ x.eg ≠ y.eg
+'WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_not_determine_global
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global
+@WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global : ∀
+  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple},
+  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y →
+    WitnessedDifference.EvaluatorGluingDefect.loc x = WitnessedDifference.EvaluatorGluingDefect.loc y → x.eg = y.eg
+'WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local
+@WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local : ∀
+  {x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple},
+  WitnessedDifference.EvaluatorGluingDefect.delta x = WitnessedDifference.EvaluatorGluingDefect.delta y →
+    x.eg = y.eg → WitnessedDifference.EvaluatorGluingDefect.loc x = WitnessedDifference.EvaluatorGluingDefect.loc y
+'WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes
+WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes : WitnessedDifference.EvaluatorGluingDefect.diagClass
+      WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠
+    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ∧
+  WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠
+      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ∧
+    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ≠
+      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed
+'WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.three_distinct_diag_classes
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.pigeon_three
+WitnessedDifference.EvaluatorGluingDefect.pigeon_three : ∀ (x y z : Bool), x = y ∨ x = z ∨ y = z
+'WitnessedDifference.EvaluatorGluingDefect.pigeon_three' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.pigeon_three
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact
+WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact : ¬∃ f,
+    ∀ (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      f x = f y ↔
+        WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.pigeon_four
+WitnessedDifference.EvaluatorGluingDefect.pigeon_four : ∀ (a b c d : Fin 3),
+  a = b ∨ a = c ∨ a = d ∨ b = c ∨ b = d ∨ c = d
+'WitnessedDifference.EvaluatorGluingDefect.pigeon_four' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.pigeon_four
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes
+WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes : WitnessedDifference.EvaluatorGluingDefect.diagClass
+      WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠
+    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ∧
+  WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠
+      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ∧
+    WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tAllGreen ≠
+        WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tPgd ∧
+      WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ≠
+          WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ∧
+        WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tLggr ≠
+            WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tPgd ∧
+          WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tRed ≠
+            WitnessedDifference.EvaluatorGluingDefect.diagClass WitnessedDifference.EvaluatorGluingDefect.tPgd
+'WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.four_distinct_diag_classes
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact
+WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact : ¬∃ f,
+    ∀ (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      f x = f y ↔
+        WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.key4_exact
+WitnessedDifference.EvaluatorGluingDefect.key4_exact : ∀ (x y : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.key4 x = WitnessedDifference.EvaluatorGluingDefect.key4 y ↔
+    WitnessedDifference.EvaluatorGluingDefect.diagClass x = WitnessedDifference.EvaluatorGluingDefect.diagClass y
+'WitnessedDifference.EvaluatorGluingDefect.key4_exact' depends on axioms: [propext]
+V1_END WitnessedDifference.EvaluatorGluingDefect.key4_exact
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range
+WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range : ∃ d1 d2 d3,
+  (d1 = -1 ∨ d1 = 0 ∨ d1 = 1) ∧
+    (d2 = -1 ∨ d2 = 0 ∨ d2 = 1) ∧
+      (d3 = -1 ∨ d3 = 0 ∨ d3 = 1) ∧ ¬(d1 + d2 + d3 = -1 ∨ d1 + d2 + d3 = 0 ∨ d1 + d2 + d3 = 1)
+'WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.three_legal_defects_leave_range
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range
+WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range : WitnessedDifference.EvaluatorGluingDefect.sumDelta
+    [WitnessedDifference.EvaluatorGluingDefect.tLggr, WitnessedDifference.EvaluatorGluingDefect.tLggr,
+      WitnessedDifference.EvaluatorGluingDefect.tLggr] =
+  -3
+'WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.three_ngd_sum_leaves_range
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass
+WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass : ∃ t,
+  WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ∧
+    ¬(t.eg = true ∧ WitnessedDifference.EvaluatorGluingDefect.loc t = true)
+'WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.zero_defect_not_all_pass
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned
+WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned : ∀
+  (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  WitnessedDifference.EvaluatorGluingDefect.delta t = 0 ↔ WitnessedDifference.EvaluatorGluingDefect.loc t = t.eg
+'WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_zero_iff_aligned
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects
+WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects : ∀
+  (l : List WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+  (∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+      t ∈ l → WitnessedDifference.EvaluatorGluingDefect.loc t = t.eg) →
+    (∀ (t : WitnessedDifference.EvaluatorGluingDefect.EvalTriple),
+        t ∈ l → WitnessedDifference.EvaluatorGluingDefect.delta t = 0) ∧
+      WitnessedDifference.EvaluatorGluingDefect.sumDelta l = 0
+'WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.aligned_forces_zero_defects
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer
+WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer : ∀ (v : Bool),
+  WitnessedDifference.EvaluatorGluingDefect.delta { e1 := v, e2 := true, eg := v } = 0
+'WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.copied_validator_collapses_with_passing_peer
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer
+WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer : WitnessedDifference.EvaluatorGluingDefect.delta
+    { e1 := true, e2 := false, eg := true } =
+  1
+'WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.copied_validator_failing_peer
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport
+@WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}
+  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},
+  WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =
+      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →
+    WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →
+      WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c'
+'WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.delta_green_red
+@WitnessedDifference.EvaluatorGluingDefect.delta_green_red : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2} {P₁ : Type u_3}
+  {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)
+  {c : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},
+  WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →
+    Eg c = false → WitnessedDifference.EvaluatorGluingDefect.deltaC π₁ π₂ e₁ e₂ Eg c = -1
+'WitnessedDifference.EvaluatorGluingDefect.delta_green_red' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.delta_green_red
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect
+@WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}
+  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)
+  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},
+  WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =
+      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →
+    WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →
+      Eg c ≠ Eg c' →
+        ∃ d,
+          (d = c ∨ d = c') ∧
+            WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ d =
+                WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c ∧
+              WitnessedDifference.EvaluatorGluingDefect.deltaC π₁ π₂ e₁ e₂ Eg d = -1
+'WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap
+@WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}
+  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)
+  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},
+  WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =
+      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →
+    WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →
+      Eg c ≠ Eg c' →
+        WitnessedDifference.EvaluatorGluingDefect.b2i (Eg c) + WitnessedDifference.EvaluatorGluingDefect.b2i (Eg c') <
+          WitnessedDifference.EvaluatorGluingDefect.localC π₁ π₂ e₁ e₂ c +
+            WitnessedDifference.EvaluatorGluingDefect.localC π₁ π₂ e₁ e₂ c'
+'WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd
+@WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd : ∀ {Ω₁ : Type u_1} {Ω₂ : Type u_2}
+  {P₁ : Type u_3} {P₂ : Type u_4} (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)
+  (Eg : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂ → Bool)
+  (sample : List (WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂))
+  {c c' : WitnessedDifference.EvaluatorGluingDefect.Composed Ω₁ Ω₂},
+  c ∈ sample →
+    c' ∈ sample →
+      WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c =
+          WitnessedDifference.EvaluatorGluingDefect.jointCarrier π₁ π₂ c' →
+        WitnessedDifference.EvaluatorGluingDefect.LocallyGreen π₁ π₂ e₁ e₂ c →
+          Eg c ≠ Eg c' → ∃ d, d ∈ sample ∧ WitnessedDifference.EvaluatorGluingDefect.deltaC π₁ π₂ e₁ e₂ Eg d = -1
+'WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.sample_green_mixed_forces_ngd
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class
+WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class : have c := { g1 := true, g2 := true };
+have c' := { g1 := false, g2 := false };
+have Eg := fun x => x.g1;
+WitnessedDifference.EvaluatorGluingDefect.LocallyGreen (fun b => b) (fun b => b) (fun b => b) (fun b => b) c ∧
+  Eg c ≠ Eg c' ∧
+    WitnessedDifference.EvaluatorGluingDefect.jointCarrier (fun b => b) (fun b => b) c ≠
+        WitnessedDifference.EvaluatorGluingDefect.jointCarrier (fun b => b) (fun b => b) c' ∧
+      ∀ (d : WitnessedDifference.EvaluatorGluingDefect.Composed Bool Bool),
+        d = c ∨ d = c' →
+          WitnessedDifference.EvaluatorGluingDefect.deltaC (fun b => b) (fun b => b) (fun b => b) (fun b => b) Eg d ≠ -1
+'WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.mixed_needs_class
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing
+WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing : ∀
+  (d : WitnessedDifference.EvaluatorGluingDefect.Composed Bool Bool),
+  WitnessedDifference.EvaluatorGluingDefect.deltaC WitnessedDifference.EvaluatorGluingDefect.pt
+      WitnessedDifference.EvaluatorGluingDefect.pt WitnessedDifference.EvaluatorGluingDefect.allPass
+      WitnessedDifference.EvaluatorGluingDefect.allPass (fun x => true) d ≠
+    -1
+'WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.mixed_needs_mixing
+V1_BEGIN WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed
+WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed : ∃ d,
+  WitnessedDifference.EvaluatorGluingDefect.deltaC WitnessedDifference.EvaluatorGluingDefect.pt
+      WitnessedDifference.EvaluatorGluingDefect.pt WitnessedDifference.EvaluatorGluingDefect.allPass
+      WitnessedDifference.EvaluatorGluingDefect.allPass (fun x => x.g1) d =
+    -1
+'WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed' does not depend on any axioms
+V1_END WitnessedDifference.EvaluatorGluingDefect.demo_green_mixed
+V1_BEGIN WitnessedDifference.PathSum.sum_congr
+@WitnessedDifference.PathSum.sum_congr : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  (xs : List X) (f h : X → A),
+  (∀ (x : X), f x = h x) → WitnessedDifference.PathSum.sum C xs f = WitnessedDifference.PathSum.sum C xs h
+'WitnessedDifference.PathSum.sum_congr' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_congr
+V1_BEGIN WitnessedDifference.PathSum.sum_append
+@WitnessedDifference.PathSum.sum_append : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  (xs ys : List X) (f : X → A),
+  WitnessedDifference.PathSum.sum C (xs ++ ys) f =
+    C.add (WitnessedDifference.PathSum.sum C xs f) (WitnessedDifference.PathSum.sum C ys f)
+'WitnessedDifference.PathSum.sum_append' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_append
+V1_BEGIN WitnessedDifference.PathSum.sum_map
+@WitnessedDifference.PathSum.sum_map : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  {Y : Type u_3} (xs : List X) (m : X → Y) (f : Y → A),
+  WitnessedDifference.PathSum.sum C (List.map m xs) f = WitnessedDifference.PathSum.sum C xs fun x => f (m x)
+'WitnessedDifference.PathSum.sum_map' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_map
+V1_BEGIN WitnessedDifference.PathSum.mul_sum
+@WitnessedDifference.PathSum.mul_sum : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  (xs : List X) (c : A) (f : X → A),
+  C.mul c (WitnessedDifference.PathSum.sum C xs f) = WitnessedDifference.PathSum.sum C xs fun x => C.mul c (f x)
+'WitnessedDifference.PathSum.mul_sum' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.mul_sum
+V1_BEGIN WitnessedDifference.PathSum.sum_mul
+@WitnessedDifference.PathSum.sum_mul : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  (xs : List X) (c : A) (f : X → A),
+  C.mul (WitnessedDifference.PathSum.sum C xs f) c = WitnessedDifference.PathSum.sum C xs fun x => C.mul (f x) c
+'WitnessedDifference.PathSum.sum_mul' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_mul
+V1_BEGIN WitnessedDifference.PathSum.sum_add
+@WitnessedDifference.PathSum.sum_add : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  (xs : List X) (f h : X → A),
+  (WitnessedDifference.PathSum.sum C xs fun x => C.add (f x) (h x)) =
+    C.add (WitnessedDifference.PathSum.sum C xs f) (WitnessedDifference.PathSum.sum C xs h)
+'WitnessedDifference.PathSum.sum_add' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_add
+V1_BEGIN WitnessedDifference.PathSum.sum_zero
+@WitnessedDifference.PathSum.sum_zero : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  (xs : List X), (WitnessedDifference.PathSum.sum C xs fun x => C.zero) = C.zero
+'WitnessedDifference.PathSum.sum_zero' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_zero
+V1_BEGIN WitnessedDifference.PathSum.sum_swap
+@WitnessedDifference.PathSum.sum_swap : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A) {X : Type u_2}
+  {Y : Type u_3} (xs : List X) (ys : List Y) (f : X → Y → A),
+  (WitnessedDifference.PathSum.sum C xs fun x => WitnessedDifference.PathSum.sum C ys fun y => f x y) =
+    WitnessedDifference.PathSum.sum C ys fun y => WitnessedDifference.PathSum.sum C xs fun x => f x y
+'WitnessedDifference.PathSum.sum_swap' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.sum_swap
+V1_BEGIN WitnessedDifference.PathSum.amp_compose
+@WitnessedDifference.PathSum.amp_compose : ∀ {V : Type u_1} {A : Type u_2}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (K : V → V → A) (cfg : List V) (m n : Nat) (a b : V),
+  WitnessedDifference.PathSum.amp C K cfg (m + n + 1) a b =
+    WitnessedDifference.PathSum.sum C cfg fun x =>
+      C.mul (WitnessedDifference.PathSum.amp C K cfg m a x) (WitnessedDifference.PathSum.amp C K cfg n x b)
+'WitnessedDifference.PathSum.amp_compose' depends on axioms: [propext, Quot.sound]
+V1_END WitnessedDifference.PathSum.amp_compose
+V1_BEGIN WitnessedDifference.PathSum.sum_flatMap
+@WitnessedDifference.PathSum.sum_flatMap : ∀ {A : Type u_1} (C : WitnessedDifference.PathSum.AmpCarrier A)
+  {X : Type u_2} {Y : Type u_3} (xs : List X) (m : X → List Y) (f : Y → A),
+  WitnessedDifference.PathSum.sum C (List.flatMap m xs) f =
+    WitnessedDifference.PathSum.sum C xs fun x => WitnessedDifference.PathSum.sum C (m x) f
+'WitnessedDifference.PathSum.sum_flatMap' depends on axioms: [propext]
+V1_END WitnessedDifference.PathSum.sum_flatMap
+V1_BEGIN WitnessedDifference.PathSum.amp_eq_sum_over_paths
+@WitnessedDifference.PathSum.amp_eq_sum_over_paths : ∀ {V : Type u_1} {A : Type u_2}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (K : V → V → A) (cfg : List V) (n : Nat) (a b : V),
+  WitnessedDifference.PathSum.amp C K cfg n a b =
+    WitnessedDifference.PathSum.sum C (WitnessedDifference.PathSum.words cfg n) fun w =>
+      WitnessedDifference.PathSum.pathWeight C K (WitnessedDifference.PathSum.through a w b)
+'WitnessedDifference.PathSum.amp_eq_sum_over_paths' depends on axioms: [propext]
+V1_END WitnessedDifference.PathSum.amp_eq_sum_over_paths
+V1_BEGIN WitnessedDifference.PathSum.pathWeight_is_phase
+@WitnessedDifference.PathSum.pathWeight_is_phase : ∀ {V : Type u_1} {A : Type u_2}
+  (C : WitnessedDifference.PathSum.AmpCarrier A) (z : A) (cost : V → V → Nat) {a b : V}
+  (p : WitnessedDifference.FinitePath (WitnessedDifference.PathSum.Full V) a b),
+  WitnessedDifference.PathSum.pathWeight C (fun x y => C.pow z (cost x y)) p =
+    WitnessedDifference.PathAction.pathPhase C.toPhaseCarrier z (fun {x y} x_1 => cost x y) p
+'WitnessedDifference.PathSum.pathWeight_is_phase' does not depend on any axioms
+V1_END WitnessedDifference.PathSum.pathWeight_is_phase
+V1_BEGIN WitnessedDifference.PathSum.sign_two_step
+WitnessedDifference.PathSum.sign_two_step : ∀ (a : Nat),
+  a ∈ [0, 1] →
+    ∀ (b : Nat),
+      b ∈ [0, 1] →
+        WitnessedDifference.PathSum.amp WitnessedDifference.PathSum.intAmps WitnessedDifference.PathSum.signK [0, 1] 1 a
+            b =
+          2 * WitnessedDifference.PathSum.signK a b
+'WitnessedDifference.PathSum.sign_two_step' depends on axioms: [propext]
+V1_END WitnessedDifference.PathSum.sign_two_step
+V1_BEGIN WitnessedDifference.PathSum.sign_single_sum_zero
+WitnessedDifference.PathSum.sign_single_sum_zero : (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+    [0, 1] fun y => WitnessedDifference.PathAction.intPhases.pow (-1) (y * y)) =
+  0
+'WitnessedDifference.PathSum.sign_single_sum_zero' depends on axioms: [propext]
+V1_END WitnessedDifference.PathSum.sign_single_sum_zero
+V1_BEGIN WitnessedDifference.PathSum.sign_linear_cancels
+WitnessedDifference.PathSum.sign_linear_cancels : (WitnessedDifference.PathSum.sum WitnessedDifference.PathSum.intAmps
+    [0, 1] fun y => WitnessedDifference.PathAction.intPhases.pow (-1) y) =
+  0
+'WitnessedDifference.PathSum.sign_linear_cancels' depends on axioms: [propext]
+V1_END WitnessedDifference.PathSum.sign_linear_cancels

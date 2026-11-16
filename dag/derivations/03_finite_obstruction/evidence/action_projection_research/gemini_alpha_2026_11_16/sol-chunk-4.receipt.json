@@ -1,0 +1,34 @@
+{
+  "schema": "omega-codex.multimodal-review/1",
+  "started_utc": "2026-11-16T05:17:12.3534288Z",
+  "finished_utc": "2026-11-16T05:19:04.5969060Z",
+  "request_file": "sol-chunk-4.request.json",
+  "response_file": "sol-chunk-4.response.json",
+  "answer_file": "sol-chunk-4.answer.md",
+  "request_sha256": "1957b86d6f078ccb88a52e9c6de22cc9fda61e747ff0fa8111bb602a50fa3381",
+  "response_sha256": "215d6abf1d4fd74a66cdd11038cf64f676e723435d47edc9a33a8421d5db4750",
+  "answer_sha256": "504802c0d805b6722705b7b550d00d2f6101be5d3898a7d8f7966954880d9703",
+  "requested_model": "gpt-6.1-sol",
+  "response_model": "gpt-6.1-sol",
+  "response_id": "resp_0a3ea07066ac2480016afa91d8d4e087d18a6e426ae873c6d5",
+  "reasoning_effort": "high",
+  "output_token_limit": 128000,
+  "finish": "completed",
+  "usage": {
+    "input_tokens": 52964,
+    "input_tokens_details": {
+      "cache_write_tokens": 52961,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 52961
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 4715,
+    "output_tokens_details": {
+      "reasoning_tokens": 2070
+    },
+    "total_tokens": 57679
+  },
+  "cost_status": "Token usage retained; dollar cost not independently settled."
+}

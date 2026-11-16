@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-14T02:31:26.657Z",
+  "replayed_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
+  "current_remote_main": "88d430a326dbea354d28c69294b2ff144a3ec5df",
+  "remote_tree_complete": true,
+  "remote_tree_entries": 11816,
+  "remote_dag_git_blob": "a3670d3801ac5f17a520cdb8609afd83887932a2",
+  "relevance_conclusion": "Volume I correspondence unchanged. The two added DAG nodes concern fixed-basis tensor-fit fixtures and an open presentation-search question, not the missing Volume I obligations. Candidate theorem and Rust sources are byte-identical. The five candidate DAG nodes change only receipt paths; receipt bytes are identical. Derivation prose changes only receipt references.",
+  "proof_source_bindings": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "replayed_git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+      "current_git_blob": "a612efe5fb9f423d639cfdef57da96ff2e238238",
+      "identical": true
+    },
+    {
+      "path": "lean4/PrimitiveDifference.lean",
+      "replayed_git_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+      "current_git_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+      "identical": true
+    },
+    {
+      "path": "lean4/ZeroEquivalence.lean",
+      "replayed_git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "current_git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "identical": true
+    },
+    {
+      "path": "lean4/MirrorNonIdentification.lean",
+      "replayed_git_blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
+      "current_git_blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
+      "identical": true
+    },
+    {
+      "path": "lean4/TorsorAndOperations.lean",
+      "replayed_git_blob": "e030d59cceb34e5a6fb669d50e005318e537ada3",
+      "current_git_blob": "e030d59cceb34e5a6fb669d50e005318e537ada3",
+      "identical": true
+    },
+    {
+      "path": "lean4/RetentionAndRefusal.lean",
+      "replayed_git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
+      "current_git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
+      "identical": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "replayed_git_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+      "current_git_blob": "27eacfa7c034e2130427985bdfddab6c128ac377",
+      "identical": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "replayed_git_blob": "cf0aefa621ee69870662f6961bce7c0f7ef73804",
+      "current_git_blob": "cf0aefa621ee69870662f6961bce7c0f7ef73804",
+      "identical": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/Core.lean",
+      "replayed_git_blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
+      "current_git_blob": "5ded33da6fa0340f04df055e8e0ef429368ad9ac",
+      "identical": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/Succession.lean",
+      "replayed_git_blob": "df19901677ad8a09a222401ced844ab87bb0bfb1",
+      "current_git_blob": "df19901677ad8a09a222401ced844ab87bb0bfb1",
+      "identical": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/PathAction.lean",
+      "replayed_git_blob": "03a78199a4f9c910b83ba2424f476781b7b3c9d6",
+      "current_git_blob": "03a78199a4f9c910b83ba2424f476781b7b3c9d6",
+      "identical": true
+    },
+    {
+      "path": "lean4/WitnessedDifference/PathSum.lean",
+      "replayed_git_blob": "75ffd71cccc2617ed97a8eccd7a99afb5e666e7e",
+      "current_git_blob": "75ffd71cccc2617ed97a8eccd7a99afb5e666e7e",
+      "identical": true
+    }
+  ],
+  "rust_source_bindings": [
+    {
+      "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "replayed_git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
+      "current_git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
+      "identical": true
+    },
+    {
+      "path": "code/rust/tests/spine/distinction.rs",
+      "replayed_git_blob": "5533926dc1547ef5a3dbfc7c29b40709f6f66634",
+      "current_git_blob": "5533926dc1547ef5a3dbfc7c29b40709f6f66634",
+      "identical": true
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
+      "replayed_git_blob": "23e0c429db33436e40bb27fa5da08c2521d676d6",
+      "current_git_blob": "23e0c429db33436e40bb27fa5da08c2521d676d6",
+      "identical": true
+    },
+    {
+      "path": "code/rust/tests/spine/information.rs",
+      "replayed_git_blob": "6b0164104582cba3de7513e12f43514da207a08b",
+      "current_git_blob": "6b0164104582cba3de7513e12f43514da207a08b",
+      "identical": true
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs",
+      "replayed_git_blob": "e4143bb162aa0081e0646cb2881b63689ddc9c57",
+      "current_git_blob": "e4143bb162aa0081e0646cb2881b63689ddc9c57",
+      "identical": true
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
+      "replayed_git_blob": "6b47823f98f35d3cebfa88a2e974e25b4880db18",
+      "current_git_blob": "6b47823f98f35d3cebfa88a2e974e25b4880db18",
+      "identical": true
+    },
+    {
+      "path": "code/rust/tests/spine/succession.rs",
+      "replayed_git_blob": "4e8b4936dcf2541b0851a4d1bbf1b37a8b536c44",
+      "current_git_blob": "4e8b4936dcf2541b0851a4d1bbf1b37a8b536c44",
+      "identical": true
+    },
+    {
+      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "replayed_git_blob": "2e7e137eb41d890840c226210b03946d5b111ae9",
+      "current_git_blob": "2e7e137eb41d890840c226210b03946d5b111ae9",
+      "identical": true
+    },
+    {
+      "path": "lean-toolchain",
+      "replayed_git_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "current_git_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "identical": true
+    }
+  ],
+  "publication_package": {
+    "prefix": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/",
+    "file_count": 87,
+    "path_set_and_bytes_identical": true
+  },
+  "candidate_node_updates": [
+    {
+      "id": "DER-05",
+      "mathematical_and_nonreceipt_fields_identical": true,
+      "old_receipt": "docs/zero_equivalence_verification.json",
+      "current_receipt": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
+      "receipt_git_blob": "4967b0a8253a9273a0f5e7aa4d0bc2aa9ad79653",
+      "receipt_bytes_identical": true
+    },
+    {
+      "id": "DER-11",
+      "mathematical_and_nonreceipt_fields_identical": true,
+      "old_receipt": "docs/retention_and_refusal_verification.json",
+      "current_receipt": "dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json",
+      "receipt_git_blob": "64649a0f19e686e0eabb687af9a6b446de96bec4",
+      "receipt_bytes_identical": true
+    },
+    {
+      "id": "DER-153",
+      "mathematical_and_nonreceipt_fields_identical": true,
+      "old_receipt": "docs/wdp_fiber_minimax_acceptor_verification.json",
+      "current_receipt": "dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json",
+      "receipt_git_blob": "54e5014f81fca55b70ef6f0db067ee32f7ffcc45",
+      "receipt_bytes_identical": true
+    },
+    {
+      "id": "DER-162",
+      "mathematical_and_nonreceipt_fields_identical": true,
+      "old_receipt": "docs/wdp_evaluator_gluing_defect_verification.json",
+      "current_receipt": "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json",
+      "receipt_git_blob": "2a3899d0df20551ca46713cc737b77799fed2ef5",
+      "receipt_bytes_identical": true
+    },
+    {
+      "id": "DER-344",
+      "mathematical_and_nonreceipt_fields_identical": true,
+      "old_receipt": "docs/wdp_path_sum_verification.json",
+      "current_receipt": "dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json",
+      "receipt_git_blob": "147766c28a8e83f82e2bd46810dc348ccbb5044b",
+      "receipt_bytes_identical": true
+    }
+  ],
+  "added_nodes": [
+    {
+      "id": "DER-363",
+      "code": "COMP-FIXED-BASIS-FIT-EXACT-FIXTURE",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Fixed-Basis Fit, Exact Fixture: the Model Is Linear in G = w w^T on Two Rational Instances, the True G Has Zero Residual, and the Zero-Residual Set Need Not Be a Single Point",
+      "statement": "FINITE_COMPUTATION, Rust only, no Lean. In code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs (new, from the worked example dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md, entered 2026-11-13 from the proposal of that date; no legacy source; layer formal distinction on finite instances, no complexity or physical reading): for unit vectors u_b in Q^n with P_b = u_b u_b^T and weights w of shape B x C, the model is sum_c X_c (x) X_c with X_c = sum_b w[b][c] P_b, and M(G) = sum over b, d of G[b][d] P_b (x) P_d. Checked in exact rational arithmetic on two synthetic instances, A (n = 4, B = 5, C = 2, two blocks, unit vectors from products of rational Givens rotations, integer weights from a fixed generator with seed 20261113) and B (n = 2, B = 4, C = 2, with P_0 + P_1 = P_2 + P_3): every basis vector has norm exactly 1; the model equals M(w w^T) on every block of A and on B; M(a G1 + b G2) = a M(G1) + b M(G2) for three coefficient pairs and symmetric integer G1, G2 that need not be positive semidefinite; in the weights the model is quadratic (doubling w multiplies it by 4) and not additive; with K[b][d] = (u_b . u_d)^2 the matrix A of inner products of the tensors P_b (x) P_d equals K (x) K, is symmetric, and half the gradient of the squared residual read off the residual tensor equals A g - c at every tried G, with c the vector of inner products of the tensors P_b (x) P_d with the target, so the normal equations are A g = c with A independent of G; t f(G1) + (1 - t) f(G2) - f(t G1 + (1 - t) G2) = t (1 - t) |M(G1 - G2)|^2 and is nonnegative for the five tried t in [0, 1]; the true G = w w^T of each block of A is symmetric, positive semidefinite by exact elimination, of rank C, has zero residual and solves the normal equations; on A, rank K = 5 and rank A = 25, and exact elimination returns the true G as the only solution; a target built on A from weights with C + 1 columns has its only zero-residual G at rank C + 1, so no B x C weights have zero residual on that target; w and w R, for the rotation R with cosine 3/5 and sine 4/5 of the two columns, differ and give the same G and the same tensor; on B, rank K = 3, k = (1, 1, -1, -1) has sum_b k[b] P_b = 0, N = k k^T is positive semidefinite with M(N) = 0, and for t in {1/2, 1, 7} the matrix G + t N is positive semidefinite, has zero residual, differs from G and has rank C + 1 while G has rank C. Three refusal controls: a true G with one diagonal entry raised by 1 is refused, a Gram matrix missing the last column of the weights fails the expansion, and the semidefiniteness test refuses an indefinite matrix, a zero pivot with a nonzero row and an unsymmetric matrix while accepting two singular semidefinite ones. The tests (code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs) add values worked by hand and broken helpers that the checks must refuse. Scope: two instances, not a statement for all n, B, C; the general identities (linearity of M, convexity of the squared residual over the semidefinite cone, non-convexity of the rank bound) are written arguments in the atlas entry and are not checked in Lean; no semidefinite program is solved; no minimum or lower bound is claimed for any task; nothing is stated about the cost of searching for a basis; the cited hardness of general tensor rank and low-rank approximation (Hastad 1990; Hillar and Lim 2013) is not used and not re-derived, and no reduction to this structured family is given; the float64 measurements copied into the atlas entry are not reproduced by this node; no competition data or factorisation derived from it is in the fixture. Fixing the basis changes the problem, so no instance of the free-basis problem is solved, and the node has no bearing on the question of OWE-51. Admissions: the Lean core host is listed because the DAG requires it of every derived node, though no Lean is used; the Rust toolchain and the num-bigint and num-rational crates are trusted as the exact-arithmetic host. OPEN: the question of OWE-119.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs",
+          "code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_363_fixed_basis_fit_fixture.md",
+          "dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-119",
+      "code": "COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Hardness of the search over an admitted family of presentations against the unpresented problem: open",
+      "statement": "OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements show a loss of fit quality after one quantisation of U, without measuring its search cost. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "presentation_family_search_hardness_open_question"
+      ],
+      "defines_admissions": [
+        "presentation_family_search_hardness_open_question"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md"
+        ]
+      }
+    }
+  ],
+  "deletion_eligible": false
+}

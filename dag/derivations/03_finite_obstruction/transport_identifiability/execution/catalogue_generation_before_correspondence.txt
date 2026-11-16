@@ -1,0 +1,29 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g05)
+    Finished `dev` profile [unoptimized] target(s) in 0.70s
+     Running `code\rust\target\debug\generate_test_gap_catalog.exe`
+Synthesizing test gap catalog from Adversary 1 and Adversary 2...
+Validating JSON claim hygiene...
+Writing C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\dag\test_gap_catalog.json...
+Generating markdown summary...
+Validating Markdown claim hygiene...
+Writing C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\dag\test_gap_catalog.md...
+Synthesis complete:
+  Total nodes: 630
+  Perfected: 500
+  Conditionally Perfected: 8
+  Non-Perfected: 121
+  Total test prescriptions: 8302
+    Unit: 2394
+    Integration: 1967
+    End-to-End: 1939
+    Mutation: 2002
