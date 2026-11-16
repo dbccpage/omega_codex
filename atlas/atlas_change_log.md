@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Papers 009-014 warrant, inquiry, correction, and evaluation drafts
+
+[DER-10525](atlas_claim_ledger.md#der-10525) through [DER-10530](atlas_claim_ledger.md#der-10530), with [OWE-8015](atlas_claim_ledger.md#owe-8015), [OWE-8016](atlas_claim_ledger.md#owe-8016), and [OWE-8017](atlas_claim_ledger.md#owe-8017). [Derivation](../dag/derivations/cw_migration/der_10525_papers009to014.md).
+
+Added the split-fibre checks, the process classes, the inquiry fixtures, the correction classes, the mask control, and the evaluation gates. Repair prose, host logs, and the all-step linear bound stay owed. The fibre criterion remains at DER-117.
+
 ## Papers 004-008 institutional, warfare, observer, and first-contact drafts
 
 [DER-10521](atlas_claim_ledger.md#der-10521) through [DER-10524](atlas_claim_ledger.md#der-10524), with [OWE-8012](atlas_claim_ledger.md#owe-8012), [OWE-8013](atlas_claim_ledger.md#owe-8013), and [OWE-8014](atlas_claim_ledger.md#owe-8014). [Derivation](../dag/derivations/cw_migration/der_10521_papers004to008.md).

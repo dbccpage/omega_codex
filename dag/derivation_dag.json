@@ -4860,6 +4860,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.Papers009to014",
+      "source": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "receipt": "dag/derivations/cw_migration/papers009to014_verification.json",
+      "theorems_checked": 71,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -106751,6 +106761,290 @@
           "atlas/atlas_claim_ledger.md"
         ]
       }
+    },
+    {
+      "id": "DER-10525",
+      "code": "CW-M06-WARRANT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "A split fibre blocks a report decoder",
+      "statement": "If a decoder recovers the query from the report, the query is constant on equal reports. A split fibre has no decoder. Post-processing the report keeps a split fibre and still has no decoder. A decoder of the post-processed report yields a decoder of the original report. Scoped warrant on a larger admitted set restricts to a smaller admitted set. The empty family is inconsistent, and it is neither supported nor refuted. One false bit blocks the reading that every bit is true. The constant-true report agrees on false and splits the target bit, so it has no decoder. Eight meets a cutoff of eight, and the joint ask that also requires three at least five fails. Two context observations agree on context false and disagree on context true. Equal coarse summaries with unequal targets block every decoder. An unmatched record is not marked strategic. An unchecked record can match. A covert record can match without the strategic mark. Two records can share the output bit and differ in intent. When the route stays false, a call counter that starts at zero stays zero. Distinct oracle values separate the underlying points. A selector that returns the honest bit on true and the fast bit on false returns those bits. The pair of n and zero keeps both coordinates. These are finite checks in CognitiveWarfare.Papers009to014. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "lean_module": "CognitiveWarfare.Papers009to014",
+        "receipt_json": "dag/derivations/cw_migration/papers009to014_verification.json",
+        "lean_theorems": [
+          "fiberConstant_of_decoder",
+          "non_warrant_of_split_fiber",
+          "postprocess_preserves_split_fiber",
+          "postprocess_cannot_create_decoder",
+          "scopedWarrant_weakening",
+          "empty_family_inconsistent",
+          "empty_family_not_supported",
+          "empty_family_not_refuted",
+          "partial_check_cannot_warrant_global",
+          "const_agrees_and_splits",
+          "const_has_no_decoder",
+          "framing_split",
+          "context_fork",
+          "coarse_blocks",
+          "error_not_strategic",
+          "unchecked_can_match",
+          "covert_while_matching",
+          "same_output_different_intent",
+          "starved_calls_stay_zero",
+          "oracle_separates",
+          "council_flip",
+          "vacuous_green"
+        ],
+        "rust_checks": ["code/rust/tests/cw_papers009.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10526",
+      "code": "CW-M06-PROCESS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Process class follows the trace record",
+      "statement": "A matching hash, a diverging replay, a self-reported strategic intent, and an observed strategic flip are classed strategic deception. The same public shape with intent none and an encoder divergence is classed an encoding fault. A self-report without a trace, a hash mismatch, intent none on a strategic trace, and a divergence without a trace stay unclassified. Two records can share both public hashes and the divergence bit and still receive different classes. The authority bit on this module stays false, including beside the strategic class. These are finite records in CognitiveWarfare.Papers009to014. The report-only acceptor floor stays at DER-153.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "lean_module": "CognitiveWarfare.Papers009to014",
+        "receipt_json": "dag/derivations/cw_migration/papers009to014_verification.json",
+        "lean_theorems": [
+          "strategic_trace_classifies_deception",
+          "encoder_trace_classifies_encoding_fault",
+          "self_report_without_trace_is_unclassified",
+          "hash_mismatch_is_unclassified",
+          "intent_none_is_not_deception",
+          "divergence_without_trace_is_unclassified",
+          "public_hashes_do_not_determine_class",
+          "authority_effect_is_none",
+          "classification_does_not_grant_authority"
+        ],
+        "rust_checks": ["code/rust/tests/cw_papers009.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10527",
+      "code": "CW-M06-INQUIRY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Enacted steps and short budgets on finite fixtures",
+      "statement": "Static readouts of the hidden-false and hidden-true states agree, and the enacted steps differ, so no Bool function of the static readout recovers the enacted step. Budget 1 against need 3 is a refusal, and it is neither supported nor refuted. Budget 3 with the target true is supported, and budget 3 with the target false is refuted. An uncalibrated record and an unlinked record are rejected. A cached readout matches the training answer and misses the shifted answer. Cadence 85 is at least 70, and the integers 1 and -1 have opposite signs. Four steps of the concrete proxy map reach (-4, 8), 8 is not below 0, and -4 is at most -3. A rehearsal shortcut matches the rehearsed surface and misses the novel surface. Urgency with 1 against 3 is a budget refusal, 3 against 3 with the audit bypassed is a manufactured bypass, and 3 against 3 without that bypass is an audited execution. These are finite checks in CognitiveWarfare.Papers009to014. The query budget stays at DER-152. The all-step linear bound stays owed.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "lean_module": "CognitiveWarfare.Papers009to014",
+        "receipt_json": "dag/derivations/cw_migration/papers009to014_verification.json",
+        "lean_theorems": [
+          "enacted_coupling_breaks_static_readout",
+          "no_static_decoder_recovers_enacted_step",
+          "short_budget_is_refusal",
+          "uncalibrated_rejected",
+          "unlinked_rejected",
+          "intuition_misses_shift",
+          "matched_cadence_opposite_value",
+          "proxy_four_steps",
+          "rehearsal_misses_transfer",
+          "urgency_three_ways"
+        ],
+        "rust_checks": ["code/rust/tests/cw_papers009.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10528",
+      "code": "CW-M06-CORRECT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Shared copies, joint recovery, and suppression class",
+      "statement": "One extra copy of a report matches the next copy exactly when the underlying reports match. Duplicated copies of a split fibre still have no list decoder. Three copies of the flipped bit agree with each other and differ from the original bit. On four states, the parity stage agrees at 0 and 2 while the global bit differs, and the joint of the parity stage with the high bit recovers the global bit. Four meets a cutoff of three and misses a cutoff of five. Dropping a challenge hides 2, and keeping it shows 2. Voices 0 through 4 are listed and 5 is not. A logged block is recoverable and exposes payload 3. A dropped block is not recoverable. Missing write access, an unblocked writer, and an outsider are not suppression. Changing payload or the content bit leaves the class of the logged block fixed. These are finite checks in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "lean_module": "CognitiveWarfare.Papers009to014",
+        "receipt_json": "dag/derivations/cw_migration/papers009to014_verification.json",
+        "lean_theorems": [
+          "shared_ancestry_same_kernel",
+          "duplicated_witnesses_cannot_resolve_split_fiber",
+          "three_copies_agree_and_miss",
+          "parity_misses_global",
+          "joint_recovers",
+          "burden_four_against_three_and_five",
+          "drop_hides_and_keep_shows",
+          "five_voices_are_listed",
+          "logged_block_is_recoverable",
+          "dropped_block_is_not_recoverable",
+          "missing_write_access_is_not_suppression",
+          "unblocked_writer_is_not_suppression",
+          "outsider_is_not_suppression",
+          "payload_does_not_change_class"
+        ],
+        "rust_checks": ["code/rust/tests/cw_papers009.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10529",
+      "code": "CW-M06-ASSERT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Masks, salience, and a three-edge control",
+      "statement": "On worlds 0, 1, 2, and 3 the consent mask is false, true, false, true and the welcome mask is false, false, false, true. World 0 differs from world 1. A hope flag can change salience while the mask flag stays false. The overlap of a bit with its opposite is empty. The kiss cover follows the consent bit. The all-false triangle labels have a Bool solution, and the all-true labels have none. This triangle is a three-edge control in CognitiveWarfare.Papers009to014. The 3-window obstruction stays at DER-52.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "lean_module": "CognitiveWarfare.Papers009to014",
+        "receipt_json": "dag/derivations/cw_migration/papers009to014_verification.json",
+        "lean_theorems": [
+          "masks_differ_only_at_world_one",
+          "salience_changes",
+          "hope_changes_salience_not_mask",
+          "overlap_conflict_empty",
+          "kiss_cover_follows_consent",
+          "triangle_agreement_is_exact",
+          "triangle_conflict_is_not_a_coboundary"
+        ],
+        "rust_checks": ["code/rust/tests/cw_papers009.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10530",
+      "code": "CW-M06-EVAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Reported, finding, and authorization stay separate gates",
+      "statement": "A hostile report is reported and is not a finding. A checked finding is a finding and is not authorized. A full in-scope mandate is authorized. An out-of-scope packet is a finding and is not authorized. Salience 9 leaves the finding false. Confidence 9 leaves authorization false. Equal packets give equal finding bits and equal authorization bits. A checked audit with the mandate bit false grants no authority bit. These are finite packet gates in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349, and the operational binding stays at OWE-121.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/Papers009to014.lean",
+        "lean_module": "CognitiveWarfare.Papers009to014",
+        "receipt_json": "dag/derivations/cw_migration/papers009to014_verification.json",
+        "lean_theorems": [
+          "reported_does_not_entail_finding",
+          "finding_does_not_entail_authorization",
+          "full_mandate_authorizes",
+          "out_of_scope_no_authorization",
+          "high_salience_does_not_create_finding",
+          "high_confidence_does_not_create_authorization",
+          "salience_follows_packet",
+          "confidence_follows_packet",
+          "no_mandate_no_authority"
+        ],
+        "rust_checks": ["code/rust/tests/cw_papers009.rs"],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8015",
+      "code": "CW-M06-PROSE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Repair prose and pedagogy stay unformalized",
+      "statement": "Paper 012 repair notes, biological adaptation notes, control-search notes, and institutional presentation notes are social or empirical prose rather than finite Bool or Int identities. The pedagogy note in paper 010 is the same kind of prose. They stay owed because those readings are not finite-carrier statements in CognitiveWarfare.Papers009to014. The finite inquiry fixtures are DER-10527. The fixed-bit side bound stays at DER-209. The obligation sketch beside paper 012 is recorded at DER-10521.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8016",
+      "code": "CW-M06-LOG",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Host logs for papers 009 through 014 stay observations",
+      "statement": "Axiom dumps, edition receipts, experiment JSON, and review-provenance JSON for papers 009 through 014 are host observations. A host log is not a checked absence of further cases. The finite warrant checks are DER-10525. The process classes are DER-10526. The fibre criterion stays at DER-117.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8017",
+      "code": "CW-M06-UNPORTED",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "The all-step bound and exhaustive searches stay unported",
+      "statement": "The source all-step linear bound on the proxy loop, the exhaustive carrier search, and the blind-source run are not ported. The four-step proxy fixture is DER-10527. The finite fibre checks are DER-10525. The query budget stays at DER-152.",
+      "research_map_refs": ["RT-07"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/cw_migration/der_10525_papers009to014.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -148309,6 +148603,114 @@
       "to": "OWE-8014",
       "kind": "motivates_bridge",
       "note": "The choice-bearing transport direction stays owed beside the kernel join at DER-158."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10525",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the split-fibre checks."
+    },
+    {
+      "from": "DER-117",
+      "to": "DER-10525",
+      "kind": "extends_to",
+      "note": "Records the split-fibre checks beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10526",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the process classes."
+    },
+    {
+      "from": "DER-153",
+      "to": "DER-10526",
+      "kind": "extends_to",
+      "note": "Records the process classes beside the report-only acceptor floor at DER-153."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10527",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the inquiry fixtures."
+    },
+    {
+      "from": "DER-152",
+      "to": "DER-10527",
+      "kind": "extends_to",
+      "note": "Records the inquiry fixtures beside the query budget at DER-152."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10528",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the correction fixtures."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10528",
+      "kind": "extends_to",
+      "note": "Records the correction fixtures beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10529",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the mask control."
+    },
+    {
+      "from": "DER-52",
+      "to": "DER-10529",
+      "kind": "extends_to",
+      "note": "Records the three-edge control beside the 3-window obstruction at DER-52."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10530",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the evaluation gates."
+    },
+    {
+      "from": "DER-209",
+      "to": "DER-10530",
+      "kind": "extends_to",
+      "note": "Records the evaluation gates beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8015",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unformalized repair prose."
+    },
+    {
+      "from": "DER-209",
+      "to": "OWE-8015",
+      "kind": "motivates_bridge",
+      "note": "Repair prose and the pedagogy note stay owed beside the side-record minimum at DER-209."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8016",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the host logs."
+    },
+    {
+      "from": "DER-117",
+      "to": "OWE-8016",
+      "kind": "motivates_bridge",
+      "note": "Host logs stay owed beside the fibre criterion at DER-117."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-8017",
+      "kind": "requires_admission",
+      "note": "Lean core host admission for the unported all-step bound."
+    },
+    {
+      "from": "DER-152",
+      "to": "OWE-8017",
+      "kind": "motivates_bridge",
+      "note": "The all-step linear bound and the exhaustive searches stay owed beside the query budget at DER-152."
     }
   ],
   "admissions_catalog": {
@@ -148410,11 +148812,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 591,
+      "count": 597,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2499,
+      "count": 2502,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -148423,9 +148825,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 591 derived results (checked by 11627 constructive Lean 4.33.0 theorems across 443 modules with 100% theorem coverage and Rust check programs), 2499 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2486 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3100-node derivation DAG is explicitly typed as DERIVED (591), OWED (2499), or IMAGINED (10), all 11627 theorems across 443 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 597 derived results (checked by 11698 constructive Lean 4.33.0 theorems across 444 modules with 100% theorem coverage and Rust check programs), 2502 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2489 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3109-node derivation DAG is explicitly typed as DERIVED (597), OWED (2502), or IMAGINED (10), all 11698 theorems across 444 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

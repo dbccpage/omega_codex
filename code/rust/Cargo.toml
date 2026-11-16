@@ -115,3 +115,7 @@ path = "tests/cw_paper003.rs"
 [[test]]
 name = "cw_papers004"
 path = "tests/cw_papers004.rs"
+
+[[test]]
+name = "cw_papers009"
+path = "tests/cw_papers009.rs"
