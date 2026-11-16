@@ -142,6 +142,7 @@ srcDir = "lean4"
 roots = [
   "WitnessedDifference.FirstThings",
   "WitnessedDifference.BoundaryReceipt",
+  "WitnessedDifference.ReceiptAdmission",
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
   "WitnessedDifference.FiniteDistinction",

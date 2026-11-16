@@ -6,11 +6,11 @@ The spine is the order in which the theory is meant to be built: from the floor 
 
 Basis of the sort: First sort, 2026-11-12. Each node was placed by reading its title, layer and bucket. No theorem was re-reviewed for this sort. A node has one place. The U0 registration updates R1 and records its comparisons and side branches.
 
-The DAG has 620 nodes: 374 on the seven rungs, 241 in bands off the ladder, 5 unsorted.
+The DAG has 621 nodes: 375 on the seven rungs, 241 in bands off the ladder, 5 unsorted.
 
 | Rung | Name | Exit test | Status | Derived | Owed |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 21 | 6 |
+| 1 | Floor | State the floor as one object and account for the carrier, orbit and any orientation or readout used in a comparison. | met, with two-ness borrowed from the host | 22 | 6 |
 | 2 | Distinction | Boolean logic recovered from the difference, with the price of excluded middle stated. | met, with the price of excluded middle stated | 29 | 6 |
 | 3 | Succession | Counting and the naturals recovered from succession of occurrences, with the composition law priced. | partly met | 61 | 16 |
 | 4 | Information | Shannon's source coding bound recovered in the Codex's terms. | partly met | 78 | 9 |
@@ -36,7 +36,7 @@ U0 is a supplied free single orbit with no chosen end. Selecting an end gives th
 - Forced, given the admissions: U0 gives a unique occurrence modulo exchange, and freeness and coverage force the involution law (DER-800, DER-801). With the stated equality decisions, the pair quotient and full-support symmetric relation recover the orbit, and equivariant maps are unique modulo post-swap. The raw swap obstructs invariant pointing (DER-800, DER-801). After selection, the oriented comparison recovers the local bill and pointed initiality with decidable carrier equality (DER-802, DER-102, DER-331, DER-333, DER-335). Per-object existence in Prop costs UniqueChoiceBool (DER-803). The uniform unordered extraction schema costs BinarySelection (DER-800, OWE-202), alongside DER-402’s ordered UniqueChoice price. DER-401 gives the supply equivalence and the limits of its three comparison classes.
 - Admitted: Lean’s host logic (OWE-01), a carrier and free single orbit with propositional coverage (OWE-203). The original oriented route supplies an off-diagonal witness (OWE-02). An end and equality decisions are extra inputs wherever the oriented or presentation theorem uses them.
 - Missing: Host-wide supply of two beyond the classes in DER-401 remains open (OWE-201). The common bill grammar and any grammar-wide minimum remain open (DER-804). A choice-free set model separates UniqueChoice from BinarySelection. The Lean 4 soundness transfer for this model remains open (OWE-200).
-- Derived nodes (21): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402, DER-800, DER-801, DER-802, DER-803, DER-9143, DER-9148
+- Derived nodes (22): DER-01, DER-03, DER-45, TFQ-0537, TFQ-0453, TFQ-0320, TFQ-0630, DER-86, DER-87, DER-102, DER-331, DER-335, DER-333, DER-401, DER-402, DER-800, DER-801, DER-802, DER-803, DER-9143, DER-9148, DER-9149
 - Owed nodes (6): OWE-01, OWE-02, OWE-05, OWE-201, OWE-202, OWE-203
 
 ## Rung 2. Distinction

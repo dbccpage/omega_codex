@@ -1,20 +1,20 @@
-# Two-Person Adversarial Test Gap Catalog across 620 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 621 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 620 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 621 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 620 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 621 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 620 | 100.0% |
-| Unconditionally Perfected Nodes | 491 | 79.2% |
+| Total Derivation DAG Nodes Audited | 621 | 100.0% |
+| Unconditionally Perfected Nodes | 492 | 79.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 1.3% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 121 | 19.5% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 1.1% |
@@ -1595,7 +1595,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 70 Lean theorems in WitnessedDifference.DiscreteHodgeSplit under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 5, "{Quot.sound, propext}": 37, "{propext}": 28}). Main statements: twoHole_d0_const, twoHole_d0_rank_certificate, twoHole_d1_onto, twoHole_harmonic_basis, twoHole_betti, twoHole_split_unique, twoHole_unbalanced_split, twoHole_shifted_split. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 70 Lean theorems in WitnessedDifference.DiscreteHodgeSplit under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 5, "{Quot.sound, propext}": 37, "{propext}": 28}). Main statements: twoHole_d0_const, twoHole_d0_rank_certificate, twoHole_d1_onto, twoHole_harmonic_basis, twoHole_betti, twoHole_split_unique, twoHole_unbalanced_split, twoHole_shifted_split. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host, M1_carrier_multiplicity. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1645,7 +1645,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 70 Lean theorems in WitnessedDifference.ChshRepairFloor under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 5, "{}": 7, "{Quot.sound, propext}": 58}). Main statements: mixture_bound, score_lipschitz, repair_floor, uncertain_floor, uncertainty_excludes, signed_negativity_floor, fine_forward, local_iff_stochastic. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 70 Lean theorems in WitnessedDifference.ChshRepairFloor under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 5, "{}": 7, "{Quot.sound, propext}": 58}). Main statements: mixture_bound, score_lipschitz, repair_floor, uncertain_floor, uncertainty_excludes, signed_negativity_floor, fine_forward, local_iff_stochastic. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1695,7 +1695,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 85 Lean theorems in WitnessedDifference.ContextualFractionCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 20, "{Quot.sound, propext}": 57, "{}": 8}). Main statements: l1_needs_normalisation, l1_needs_dual_bound, l1_needs_dual_columns, forged_five_packing_infeasible, forged_five_dual_fails_range, forged_five_cover_fails, forged_pr_offset_fails, pr_box_signed_exact. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 85 Lean theorems in WitnessedDifference.ContextualFractionCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 20, "{Quot.sound, propext}": 57, "{}": 8}). Main statements: l1_needs_normalisation, l1_needs_dual_bound, l1_needs_dual_columns, forged_five_packing_infeasible, forged_five_dual_fails_range, forged_five_cover_fails, forged_pr_offset_fails, pr_box_signed_exact. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1745,7 +1745,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 31 Lean theorems in WitnessedDifference.PrefixEndpointAdmissibility under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 22, "{Quot.sound, propext}": 9}). Main statements: prefix_implies_endpoint, endpoint_not_implies_prefix, prefixBounded_iff_every_prefix_endpoint, prefix_breach_persists, steps_endpoint_bound, steps_endpoint_bound_attained, unsigned_report_not_fiber_constant, signed_report_fiber_constant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 31 Lean theorems in WitnessedDifference.PrefixEndpointAdmissibility under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 22, "{Quot.sound, propext}": 9}). Main statements: prefix_implies_endpoint, endpoint_not_implies_prefix, prefixBounded_iff_every_prefix_endpoint, prefix_breach_persists, steps_endpoint_bound, steps_endpoint_bound_attained, unsigned_report_not_fiber_constant, signed_report_fiber_constant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1797,7 +1797,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.MinkowskiRepair under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 37, "{propext}": 1, "{}": 3}). Main statements: diag_l1_ge, diag_l1_iff, diag_l2_ge, diag_l2_iff, diag_linf_ge, diag_linf_iff, diag_attained, diag_zero_l1_iff. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.MinkowskiRepair under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 37, "{propext}": 1, "{}": 3}). Main statements: diag_l1_ge, diag_l1_iff, diag_l2_ge, diag_l2_iff, diag_linf_ge, diag_linf_iff, diag_attained, diag_zero_l1_iff. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1847,7 +1847,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.ZeroObstructionWithoutFidelity under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 14, "{}": 13}). Main statements: fidelity_not_function_of_phi1, admission_needs_same_completeness, admission_needs_same_phi1, zero_fill_loses_fidelity, refusal_needs_incomplete, keeps_phi1_needs_fidelity, all_shared_keeps_phi1, all_shared_no_zero_repair. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.ZeroObstructionWithoutFidelity under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 14, "{}": 13}). Main statements: fidelity_not_function_of_phi1, admission_needs_same_completeness, admission_needs_same_phi1, zero_fill_loses_fidelity, refusal_needs_incomplete, keeps_phi1_needs_fidelity, all_shared_keeps_phi1, all_shared_no_zero_repair. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1897,7 +1897,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 45 Lean theorems in WitnessedDifference.ForcedSignSlackness under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 34, "{}": 11}). Main statements: slack_eq, term_nonneg, slack_nonneg, term_zero_of_slack_zero, forced_sign_term, forced_sign, support_le_l1, dual_mass_at_least_one. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 45 Lean theorems in WitnessedDifference.ForcedSignSlackness under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 34, "{}": 11}). Main statements: slack_eq, term_nonneg, slack_nonneg, term_zero_of_slack_zero, forced_sign_term, forced_sign, support_le_l1, dual_mass_at_least_one. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -1947,7 +1947,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.HollowSphereDualities under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 34, "{}": 6, "{propext}": 1}). Main statements: hollow_pent_closed_iff_multiple_W, hollow_pent_l1_weak_duality, hollow_pent_l1_strong_duality, hollow_pent_lp_weak_duality, hollow_pent_dual_attained, hollow_pent_phi3_duality, hollow_pent_W_fixture, s4_d3_comp_d2_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.HollowSphereDualities under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 34, "{}": 6, "{propext}": 1}). Main statements: hollow_pent_closed_iff_multiple_W, hollow_pent_l1_weak_duality, hollow_pent_l1_strong_duality, hollow_pent_lp_weak_duality, hollow_pent_dual_attained, hollow_pent_phi3_duality, hollow_pent_W_fixture, s4_d3_comp_d2_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -4537,7 +4537,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 532.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 533.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -5390,7 +5390,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allowed set of the module is propext and Quot.sound. The support, re-housing and step statements quantify over every quiver, every injective map and every step relation with a strictly raised count; the object and bill statements are about the fixed objects oneOcc, twoOcc, d2, s2 and one three-point object. Checked before registration: 45 statement mutants fail to compile, every statement has at least one, and each mutated statement is refuted inside the mutant by a named counterexample. No independent review of this module has been run.
-- *Prose vs Code*: Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md is a note and is not a statement of this node.
+- *Prose vs Code*: Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in research/cosmos_beginning/FIRST_50_STEPS.md is a note and is not a statement of this node.
 - *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host with Bool, Unit, Prod, Option, Quot, Nat and Fin; an occurrence sort with one term; the unglued-ends representation of DER-331; injectivity of a re-housing map, a step relation and a strictly raised count as hypotheses. Not carried or left open: any minimum; two-ness as derived; an occurrence from inside; that a step exists; initiality under a class of maps other than that of DER-102; the bill statements over quivers.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -5482,12 +5482,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into ...
-- Prose vs code gap: Node statement follows the module docstring. Section A of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint stateme...
+- Prose vs code gap: Node statement follows the module docstring. Section A of research/involution_primitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint stateme...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.LocatedCellPrices (27 with no axiom, 10 with propext; no Classical.choice). Each of the four cells into Bl, quantified over every Setting, is stated as equivalent to BoolComp, and BoolComp as EM together with UniqueChoiceBool. These are prices. No cell is derived free, none is refuted, and priced is not independent: no statement that the principles lack a derivation in the host is carried (OWE-200).
-- *Prose vs Code*: Node statement follows the module docstring. Section A of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint statement, the decided-proposition readout and the block on the schema of DER-90 are added. The phrase 'closed as priced' in prose means reduced to a named principle and nothing more.
+- *Prose vs Code*: Node statement follows the module docstring. Section A of research/involution_primitive/WirPrimitiveChecks.lean is taken over with its proofs; the joint statement, the decided-proposition readout and the block on the schema of DER-90 are added. The phrase 'closed as priced' in prose means reduced to a named principle and nothing more.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host with Bool. EM, BoolComp, UniqueChoiceBool and NegBoolComp are definitions that occur as one side of an equivalence, as a conclusion, or as a named hypothesis. Not carried: the host status of any of them (OWE-200); a price for one fixed non-decidable setting beyond bl_iff_located_of_a.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -6569,7 +6569,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 9, Outgoing edges: 3.
+- *Integration Seams*: Incoming edges: 9, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Missing Unit Tests**:
@@ -7883,7 +7883,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 38 Lean theorems in SideRecordMinimum under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": 26}). Main statements: side_record_iff, side_record_lower_bound, side_record_attained, side_bits_iff, side_record_min, clog2_le_iff, code_count_le_of_decoder, code_count_le_of_fibreConstant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 38 Lean theorems in SideRecordMinimum under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": 26}). Main statements: side_record_iff, side_record_lower_bound, side_record_attained, side_bits_iff, side_record_min, clog2_le_iff, code_count_le_of_decoder, code_count_le_of_fibreConstant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -8066,7 +8066,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['pg_r_gap_diamond_to_root_admission'].
 
 **Missing Unit Tests**:
@@ -14610,7 +14610,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 53 Lean theorems in WitnessedDifference.ForwardDifferenceCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 53}). Main statements: nonneg_from_needs_const, nonneg_from_needs_start, pos_from_needs_strict_start, rated_limit_needs_positive_start, rated_limit_needs_positive_den, eval_reverse_needs_nonzero, halving_identity, halving_identity_fails_at_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 53 Lean theorems in WitnessedDifference.ForwardDifferenceCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 53}). Main statements: nonneg_from_needs_const, nonneg_from_needs_start, pos_from_needs_strict_start, rated_limit_needs_positive_start, rated_limit_needs_positive_den, eval_reverse_needs_nonzero, halving_identity, halving_identity_fails_at_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -14660,7 +14660,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 50 Lean theorems in WitnessedDifference.AdjointProbing under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": 37, "{}": 1}). Main statements: fixture_probe_value, fixture_recovers, zero_step_probe_fails, fixture_queries_repeat, zero_oracle_recovers_zero, negative_entry_sum, mod_two_gram_kernel_fails, diagonal_subsample_fails. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 50 Lean theorems in WitnessedDifference.AdjointProbing under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": 37, "{}": 1}). Main statements: fixture_probe_value, fixture_recovers, zero_step_probe_fails, fixture_queries_repeat, zero_oracle_recovers_zero, negative_entry_sum, mod_two_gram_kernel_fails, diagonal_subsample_fails. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24612,7 +24612,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 75 Lean theorems in ProjectionObstruction.Curvature.GroupPlaquetteHolonomy under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 26, "{propext}": 42, "{Quot.sound, propext}": 7}). Main statements: prod_revLinks, prod_rotate, pathHol_gauge, closed_gauge_conj, pathHol_reverse, plaq_gauge, gauge_flat_iff, skip_verdict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 75 Lean theorems in ProjectionObstruction.Curvature.GroupPlaquetteHolonomy under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 26, "{propext}": 42, "{Quot.sound, propext}": 7}). Main statements: prod_revLinks, prod_rotate, pathHol_gauge, closed_gauge_conj, pathHol_reverse, plaq_gauge, gauge_flat_iff, skip_verdict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24662,7 +24662,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 21 Lean theorems in WitnessedDifference.WalkTransportCovariance under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 10, "{propext}": 11}). Main statements: tri_moved, tri_recomposite, oneEnd_open_walk_agrees, tri_loop_composite, tri_loop_fixed_point_free, oneEnd_loop_involution, oneEnd_not_regauge, oneEnd_realized_without_inverse. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 21 Lean theorems in WitnessedDifference.WalkTransportCovariance under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 10, "{propext}": 11}). Main statements: tri_moved, tri_recomposite, oneEnd_open_walk_agrees, tri_loop_composite, tri_loop_fixed_point_free, oneEnd_loop_involution, oneEnd_not_regauge, oneEnd_realized_without_inverse. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24712,7 +24712,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 61 Lean theorems in ProjectionObstruction.DualWitness.LinearCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 37, "{propext}": 24}). Main statements: ray_feasible_needs_x_nonneg, ray_feasible_needs_primal, ray_feasible_needs_d_nonneg, ray_feasible_needs_Ad_nonpos, ray_unbounded_needs_x_nonneg, ray_unbounded_needs_primal, farkas_free_needs_negative_value, farkas_free_needs_annihilation. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 61 Lean theorems in ProjectionObstruction.DualWitness.LinearCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 37, "{propext}": 24}). Main statements: ray_feasible_needs_x_nonneg, ray_feasible_needs_primal, ray_feasible_needs_d_nonneg, ray_feasible_needs_Ad_nonpos, ray_unbounded_needs_x_nonneg, ray_unbounded_needs_primal, farkas_free_needs_negative_value, farkas_free_needs_annihilation. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24762,7 +24762,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 50 Lean theorems in ProjectionObstruction.DualWitness.CombinatorialCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 24, "{propext}": 25, "{}": 1}). Main statements: flow_le_cut_needs_source_node, potentials_needs_dual, potentials_needs_range, potentials_needs_allowed, potentials_needs_injective, hall_needs_nodup, hall_needs_rows_in_range, hall_needs_strict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 50 Lean theorems in ProjectionObstruction.DualWitness.CombinatorialCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 24, "{propext}": 25, "{}": 1}). Main statements: flow_le_cut_needs_source_node, potentials_needs_dual, potentials_needs_range, potentials_needs_allowed, potentials_needs_injective, hall_needs_nodup, hall_needs_rows_in_range, hall_needs_strict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24812,7 +24812,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 29 Lean theorems in WitnessedDifference.TorsionPairingCertificate under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 3, "{Quot.sound, propext}": 15, "{propext}": 11}). Main statements: not_int_coboundary_of_mod_certificate, pairing_coboundary_eq, pairing_mod_invariant, not_int_boundary_of_mod_certificate, rp2_odd_total_not_int_coboundary, rp2_int_coboundary_iff_even. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 29 Lean theorems in WitnessedDifference.TorsionPairingCertificate under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 3, "{Quot.sound, propext}": 15, "{propext}": 11}). Main statements: not_int_coboundary_of_mod_certificate, pairing_coboundary_eq, pairing_mod_invariant, not_int_boundary_of_mod_certificate, rp2_odd_total_not_int_coboundary, rp2_int_coboundary_iff_even. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24862,7 +24862,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 35 Lean theorems in WitnessedDifference.ToricCodeSmallSurfaces under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 8, "{propext}": 22, "{}": 5}). Main statements: star_column_xor_false, flux_sector_empty_of_odd, gauss_sector_empty_of_odd_charge, rp2_six_vertex_ranks, klein_ranks, rp2_six_vertex_logicals, rp2_single_flux_obstruction, sector_formula_k4. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 35 Lean theorems in WitnessedDifference.ToricCodeSmallSurfaces under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 8, "{propext}": 22, "{}": 5}). Main statements: star_column_xor_false, flux_sector_empty_of_odd, gauss_sector_empty_of_odd_charge, rp2_six_vertex_ranks, klein_ranks, rp2_six_vertex_logicals, rp2_single_flux_obstruction, sector_formula_k4. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24912,7 +24912,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.Z2Associator under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 13, "{}": 14}). Main statements: xyz_shift_not_coboundary, own_neg_not_coherent, mut_not_coherent, own_neg_not_coboundary, own_neg_dichotomy_fails, xor_five_needs_hyps, coherent_add_needs_hyps, zero_is_coboundary. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.Z2Associator under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 13, "{}": 14}). Main statements: xyz_shift_not_coboundary, own_neg_not_coherent, mut_not_coherent, own_neg_not_coboundary, own_neg_dichotomy_fails, xor_five_needs_hyps, coherent_add_needs_hyps, zero_is_coboundary. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -24962,7 +24962,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 55 Lean theorems in WitnessedDifference.DetectorCarrierCollapse under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 41, "{propext}": 7, "{}": 7}). Main statements: peel_exact, forest_exact, e0_tree_exact, in_star_sink_exact, cyc_exact_iff, cyc_cancel_exact, cyc_single_not_exact, gtri_exact_iff_kernel. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 55 Lean theorems in WitnessedDifference.DetectorCarrierCollapse under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 41, "{propext}": 7, "{}": 7}). Main statements: peel_exact, forest_exact, e0_tree_exact, in_star_sink_exact, cyc_exact_iff, cyc_cancel_exact, cyc_single_not_exact, gtri_exact_iff_kernel. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -25013,7 +25013,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 43 Lean theorems in WitnessedDifference.RationalRepairMinima under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 29, "{propext}": 10, "{Quot.sound}": 2, "{}": 2}). Main statements: scaled_lower_bound, scaled_rescale, annulus_rational_minimum, half_primal_attains, scaled_weak_duality, sys_scaled_rescale, rational_optimum_of_certificate, rational_optimum_unique. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 43 Lean theorems in WitnessedDifference.RationalRepairMinima under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 29, "{propext}": 10, "{Quot.sound}": 2, "{}": 2}). Main statements: scaled_lower_bound, scaled_rescale, annulus_rational_minimum, half_primal_attains, scaled_weak_duality, sys_scaled_rescale, rational_optimum_of_certificate, rational_optimum_unique. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -25063,7 +25063,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.DecoderMinimax under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 9, "{}": 9, "{Quot.sound, propext}": 19}). Main statements: bounds_attained, pair_le_maxWidth, maxWidth_witness, scaled_pair_floor, scaled_floor, decoder_floor, midpoint_worst, decoder_minimax. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.DecoderMinimax under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 9, "{}": 9, "{Quot.sound, propext}": 19}). Main statements: bounds_attained, pair_le_maxWidth, maxWidth_witness, scaled_pair_floor, scaled_floor, decoder_floor, midpoint_worst, decoder_minimax. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -25804,7 +25804,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 1_MINIMAL_CHAIN_CORE (11 Nodes)
+### Layer: 1_MINIMAL_CHAIN_CORE (12 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
 
@@ -26210,7 +26210,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_boundary_receipt.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-9149` — SCOPED-RECEIPT-OCCURRENCE: Scoped receipt and a two-ended occurrence
+
+- **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_receipt_admission.rs']`
+
+**Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -26878,7 +26887,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 38 Lean theorems in Computation.SeparatedWordsStateBound under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 2, "{propext}": 28, "{Quot.sound, propext}": 8}). Main statements: third_separators, third_pairwise, third_minimum, third_no_seven_state, state_bound_needs_recognition, state_bound_needs_separation, state_bound_needs_code_injective, residual_needs_recognition. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 38 Lean theorems in Computation.SeparatedWordsStateBound under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 2, "{propext}": 28, "{Quot.sound, propext}": 8}). Main statements: third_separators, third_pairwise, third_minimum, third_no_seven_state, state_bound_needs_recognition, state_bound_needs_separation, state_bound_needs_code_injective, residual_needs_recognition. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -26928,7 +26937,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 48 Lean theorems in Computation.SortingNetworkObstructions under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 2, "{}": 8, "{Quot.sound, propext}": 37, "{propext}": 1}). Main statements: adjacent_necessary, adjInput_fixed, mirror_sorts, mirror_oriented, mirror_mirror, checkOn_sound, checkOn_complete, none_of_length_four. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Soundness*: Verified across 48 Lean theorems in Computation.SortingNetworkObstructions under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 2, "{}": 8, "{Quot.sound, propext}": 37, "{propext}": 1}). Main statements: adjacent_necessary, adjInput_fixed, mirror_sorts, mirror_oriented, mirror_mirror, checkOn_sound, checkOn_complete, none_of_length_four. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
 - *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
 - *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
 
@@ -27809,6 +27818,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9146` | `BINARY-RETURN-CENTRAL-LIFT-CLASSIFICATION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9147` | `FOUR-STEP-RETURN-FROM-TWO-EVEN-ARRIVALS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9148` | `EXACT-BOUNDARY-RECEIPT` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9149` | `SCOPED-RECEIPT-OCCURRENCE` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -4196,6 +4196,13 @@
       "allowed_axioms": ["propext"],
       "imports": ["AdmissionReplay"],
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/boundary_receipt_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.ReceiptAdmission",
+      "namespace": "WitnessedDifference.ReceiptAdmission.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.BoundaryReceipt", "WitnessedDifference.FirstThings"],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/receipt_admission_verification.json"
     }
   ]
 }

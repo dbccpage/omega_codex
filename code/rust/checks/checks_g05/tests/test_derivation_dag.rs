@@ -54,24 +54,24 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 620);
-    assert_eq!(summary.total_edges, 2005);
-    assert_eq!(summary.requires_admission_edges, 761);
+    assert_eq!(summary.total_nodes, 621);
+    assert_eq!(summary.total_edges, 2009);
+    assert_eq!(summary.requires_admission_edges, 762);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 527), ("IMAGINED", 10), ("OWED", 83)]);
-    assert_eq!(summary.lean_modules_verified, 399);
-    assert_eq!(summary.total_lean_theorems, 10342);
+    assert_eq!(counts, vec![("DERIVED", 528), ("IMAGINED", 10), ("OWED", 83)]);
+    assert_eq!(summary.lean_modules_verified, 400);
+    assert_eq!(summary.total_lean_theorems, 10346);
 }
 
 #[test]
-fn conditional_inscription_and_boundary_receipt_leave_the_bridge_owed() {
+fn conditional_admission_results_leave_the_bridge_owed() {
     let mut dag = canonical();
     let obligation = node(&mut dag, "OWE-05");
     assert_eq!(obligation.g("bucket").as_str(), Some("OWED"));
     assert_eq!(obligation.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"));
     assert!(obligation.g("artifacts").g("lean_file").as_str().is_none());
 
-    let results = ["DER-9143", "DER-9148"];
+    let results = ["DER-9143", "DER-9148", "DER-9149"];
     for id in results {
         let conditional = node(&mut dag, id);
         assert_eq!(conditional.g("bucket").as_str(), Some("DERIVED"));

@@ -204,6 +204,11 @@ path = "tests/test_boundary_receipt.rs"
 required-features = ["grp_c"]
 
 [[test]]
+name = "test_receipt_admission"
+path = "tests/test_receipt_admission.rs"
+required-features = ["grp_c"]
+
+[[test]]
 name = "test_beginning_mutations"
 path = "tests/test_beginning_mutations.rs"
 required-features = ["grp_d"]

@@ -143,6 +143,9 @@ dag/derivations/09_information/der_9127/evidence/** -text
 dag/derivations/09_information/der_9127/evidence/*execution.txt -whitespace
 
 dag/derivations/integration/omega_products_2026-11-13/s4/review/f3_single_crossing/** -text
+dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv -text
+dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg -text
+dag/derivations/integration/omega_products_2026-11-13/s4/firmware/review/firmware-identity.json -text
 
 # Preserve source-bound F3 numerical fixtures and raw execution logs.
 dag/derivations/09_information/der_9127/numerical_port/** -text
