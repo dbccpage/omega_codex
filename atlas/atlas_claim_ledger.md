@@ -10300,3 +10300,263 @@ For a supplied rational plane and proper orthogonal integer transport, every uni
 An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md) · [Lean](../lean4/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json) · [Rust kernel](../code/rust/src/reconstruction_certificate.rs) · [Rust checks](../code/rust/tests/port/reconstruction_certificate.rs).
+
+<a id="der-9300"></a>
+
+## DER-9300 · Finite readings on the eleventh, twelfth, and thirteenth carriers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the eleventh, twelfth, and thirteenth pin carriers, an injective reading determines the source record, a relation collision is not the second relation, and a tagged step costs more than a one-element carrier. Source paths are the eleventh, twelfth, and thirteenth Lean and code files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Rename files and the ninth-state quotient stay on OWE-5010, OWE-5011, and OWE-5012.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md) · [Lean](../lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs)
+
+<a id="der-9301"></a>
+
+## DER-9301 · Finite minima on the fourteenth, fifteenth, and nineteenth carriers
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the fourteenth, fifteenth, and nineteenth pin carriers, a tagged removal reaches a one-term leftover in three changes at size 1, an admitted tag reaches its one-term result in two acts, and the one-term state is unreachable from the given start. Source paths are the fourteenth, fifteenth, and nineteenth files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. The two-relation census, Rename, and a closed form for the bounded walks stay on OWE-5013, OWE-5014, and OWE-5016.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md) · [Lean](../lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs)
+
+<a id="der-9302"></a>
+
+## DER-9302 · Reading C-I3 and the zero-loop rank
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Finite obstruction
+
+On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 stays OWE-37.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md) · [Lean](../lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json) · [Rust checks](../code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs)
+
+<a id="owe-5000"></a>
+
+## OWE-5000 · Open remainder of the base seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the base seed. Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5001"></a>
+
+## OWE-5001 · Open remainder of the second seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the second seed. Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5002"></a>
+
+## OWE-5002 · Open remainder of the third seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the third seed. Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5003"></a>
+
+## OWE-5003 · Open remainder of the fourth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the fourth seed. Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5004"></a>
+
+## OWE-5004 · Open remainder of the fifth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the fifth seed. H3SeedFifth.cleared_minimum reaches the one-term state in two changes, equal to the cost5 gap. The rest of Fifth has no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5005"></a>
+
+## OWE-5005 · Open remainder of the sixth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the sixth seed. H3SeedSixth.merged_loop_minimum reaches loopState 1 in one change. The fifth potential is not that bound. The rest of Sixth has no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5006"></a>
+
+## OWE-5006 · Open remainder of the seventh seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the seventh seed. H3AccountSeventh.fewest_changes7 is n plus m on an empty state or a state that already has a term. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5007"></a>
+
+## OWE-5007 · Open remainder of the eighth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. The named cost and reach remain OWE-42. This node does not discharge the eighth seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5008"></a>
+
+## OWE-5008 · Open remainder of the ninth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the ninth seed. Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5009"></a>
+
+## OWE-5009 · Open remainder of the tenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the tenth seed. One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5010"></a>
+
+## OWE-5010 · Open remainder of the eleventh seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the eleventh seed. H3AccountEleventh separates an r collision from s. Rename.lean and the ninth-state quotient have no live home. TFQ-0593 Descent.lean does not name this seed. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5011"></a>
+
+## OWE-5011 · Open remainder of the twelfth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the twelfth seed. Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5012"></a>
+
+## OWE-5012 · Open remainder of the thirteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the thirteenth seed. H3AccountThirteenth separates 0 r 1 from 0 s 1 after the coarser sum. The ninth-state quotient has no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5013"></a>
+
+## OWE-5013 · Open remainder of the fourteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the fourteenth seed. H3AccountFourteenth.remove_minimum reaches the one-term leftover in three changes, and the size is 1. The two-relation census has no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5014"></a>
+
+## OWE-5014 · Open remainder of the fifteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the fifteenth seed. H3AccountFifteenth.admitted_minimum reaches the admitted one-term result in two acts. Rename.lean has no live home. AdmissionCount is the sixteenth aggregate, not this admission bit. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5015"></a>
+
+## OWE-5015 · Open remainder of the eighteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the eighteenth seed. Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5016"></a>
+
+## OWE-5016 · Open remainder of the nineteenth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the nineteenth seed. H3AccountNineteenth keeps three terms under the one-pair rewrite. The 68-result census has no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5017"></a>
+
+## OWE-5017 · Open remainder of the twentieth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the twentieth seed. addedCount and additions_diverge. The order-invariance census is not carried. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5018"></a>
+
+## OWE-5018 · Open remainder of the twentyfirst seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the twentyfirst seed. refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5019"></a>
+
+## OWE-5019 · Open remainder of the twentysecond seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Open remainder of the twentysecond seed. Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home. This node does not discharge the seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5020"></a>
+
+## OWE-5020 · Open remainder of the twentythird seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Map.lean has no live home. Equality with Phi_1 remains OWE-37 and is not restated. This node does not discharge the twenty-third seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5021"></a>
+
+## OWE-5021 · Open remainder of the twentyfourth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Map.lean, Record.lean, Rename.lean, and Swap.lean have no declaration-level home. Reading C-I3 on the counted identification is DER-9302. This node does not discharge the twenty-fourth seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+
+<a id="owe-5022"></a>
+
+## OWE-5022 · Open remainder of the twentyfifth seed
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Finite obstruction
+
+Map.lean, Record.lean, and Rename.lean have no declaration-level home. The zero-loop rank comparison is DER-9302. Equality with Phi_1 remains OWE-37. This node does not discharge the twenty-fifth seed.
+
+- [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)

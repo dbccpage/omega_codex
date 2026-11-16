@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Finite H3 pin accounts
+
+[DER-9300](atlas_claim_ledger.md#der-9300), [DER-9301](atlas_claim_ledger.md#der-9301), and [DER-9302](atlas_claim_ledger.md#der-9302) record finite readings, minima, and the zero-loop rank for the named pin carriers at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. [OWE-5000](atlas_claim_ledger.md#owe-5000) through [OWE-5022](atlas_claim_ledger.md#owe-5022) record the open remainder of each partial seed. The sixteenth seed stays [OWE-26](atlas_claim_ledger.md#owe-26). The seventeenth seed stays the refutation [DER-503](atlas_claim_ledger.md#der-503). File receipts for every pin path are in `dag/derivations/integration/h3_completion_2026-11-15/file_receipts.tsv`.
+
 ## Finite reconstruction certificate soundness
 
 [DER-9163](atlas_claim_ledger.md#der-9163) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).

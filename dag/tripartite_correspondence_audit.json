@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 635 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 506 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 661 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 509 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 144 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 506 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 509 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 258 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 93 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,33 +21,33 @@
     ]
   },
   "summary": {
-    "total_nodes": 635,
-    "perfected_count": 506,
+    "total_nodes": 661,
+    "perfected_count": 509,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 121,
+    "non_perfected_count": 144,
     "bucket_counts": {
-      "DERIVED": 542,
-      "OWED": 83,
+      "DERIVED": 545,
+      "OWED": 106,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 538,
+      "lean_verified": 541,
       "lean_partial": 3,
-      "lean_missing": 94,
-      "checks_present": 528,
-      "checks_missing": 107,
+      "lean_missing": 117,
+      "checks_present": 531,
+      "checks_missing": 130,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 258,
-      "prose_documented": 635,
+      "prose_documented": 661,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 524
+      "nodes_with_ungated_checks": 527
     },
-    "lean_formalized_total_theorems": 10518,
-    "lean_formalized_total_modules": 414,
-    "unique_rust_checks": 353,
-    "nodes_with_rust_checks_count": 528,
+    "lean_formalized_total_theorems": 10759,
+    "lean_formalized_total_modules": 417,
+    "unique_rust_checks": 356,
+    "nodes_with_rust_checks_count": 531,
     "rust_verified": true,
     "rust_files_present": 880,
     "rust_mechanized_nodes_count": 258
@@ -558,7 +558,10 @@
     "DER-9160",
     "DER-9161",
     "DER-9162",
-    "DER-9163"
+    "DER-9163",
+    "DER-9300",
+    "DER-9301",
+    "DER-9302"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -691,7 +694,30 @@
     "DER-9131",
     "DER-9141",
     "DER-9142",
-    "DER-9143"
+    "DER-9143",
+    "OWE-5000",
+    "OWE-5001",
+    "OWE-5002",
+    "OWE-5003",
+    "OWE-5004",
+    "OWE-5005",
+    "OWE-5006",
+    "OWE-5007",
+    "OWE-5008",
+    "OWE-5009",
+    "OWE-5010",
+    "OWE-5011",
+    "OWE-5012",
+    "OWE-5013",
+    "OWE-5014",
+    "OWE-5015",
+    "OWE-5016",
+    "OWE-5017",
+    "OWE-5018",
+    "OWE-5019",
+    "OWE-5020",
+    "OWE-5021",
+    "OWE-5022"
   ],
   "nodes": [
     {
@@ -65081,6 +65107,921 @@
         "defines_admissions": [],
         "open_bridge_dependencies": []
       }
+    },
+    {
+      "id": "DER-9300",
+      "code": "H3-ELEVENTH-THIRTEENTH-FINITE-READINGS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite readings on the eleventh, twelfth, and thirteenth carriers",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedEleventhThirteenth",
+          "source_file": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json",
+          "receipt_verified": true,
+          "theorems_count": 97,
+          "theorems": [
+            "Rel.other_other",
+            "Rel.r_ne_s",
+            "Rel.s_ne_r",
+            "Rel.other_ne",
+            "mapRel_mapT",
+            "Atom.mapRel_inj",
+            "count_nil",
+            "mem_of_count_pos",
+            "length_pos_of_mem",
+            "length_del",
+            "glue_lt",
+            "empty_size",
+            "empty_wf",
+            "Reach.trans",
+            "Step.size_step",
+            "Reach.size_le",
+            "mem_of_mem_del",
+            "Step.wf",
+            "Reach.wf",
+            "reach_terms",
+            "reach_atoms",
+            "fewest_changes",
+            "result_iff",
+            "first_change_adds_term",
+            "inj_determines",
+            "coarser_of_not_determines",
+            "no_third_rel",
+            "writing_not_assertion",
+            "twoBetween_M_r_01",
+            "twoBetween_M_r_00",
+            "twoBetween_M_s",
+            "twoBetween_wf",
+            "twoBetween_not_determines_r",
+            "twoBetween_determines_s",
+            "r_collision_not_s",
+            "apart_injOn_twoBetween",
+            "apart_determines_twoBetween",
+            "collide_keeps_terms",
+            "identify_drops_a_term",
+            "writing_not_identify",
+            "collision_forbids_coarser",
+            "count_mapRel",
+            "mult_swap",
+            "determinesRel_swap",
+            "determines_swap",
+            "map_mapRel_mapT",
+            "swap_identify",
+            "del_mapRel",
+            "swap_remove",
+            "mem_mapRel",
+            "Step.swap",
+            "labeled_extra",
+            "labeled_cost_is_size",
+            "twoTerms_wf",
+            "twoTerms_size",
+            "labeled_two_empty_minimum",
+            "count_dropRel",
+            "record_determined_by_rel",
+            "r_record_not_s",
+            "record_not_assertion",
+            "recordRel_swap",
+            "recordOf_swap",
+            "twoTerms_record_empty",
+            "recorded_extra",
+            "recorded_size_is_state_size",
+            "untagged_n_le",
+            "tagged_cost_ge",
+            "oneTerm_size",
+            "identify_twoTerms",
+            "oneIdent_reached",
+            "tagged_cost_exceeds_size",
+            "coarse_cons",
+            "coarse_relocate",
+            "count_relocate_origin",
+            "determines_iff_nothing",
+            "coarse_eq_sum",
+            "twoBetween_coarse_01",
+            "twoBetween_ne_swap",
+            "coarse_extra",
+            "no_cross_constraint",
+            "not_determines_twoBetween",
+            "empty_determines",
+            "rowSum_congr",
+            "rectSum_congr",
+            "rowSum_zero",
+            "rectSum_zero",
+            "rowSum_add_at",
+            "rectSum_add_cell",
+            "rectSum_counts",
+            "size_coarse",
+            "coarse_swap",
+            "coarse_add_r_eq_add_s",
+            "coarse_has_term",
+            "size_ge_of_pos_count",
+            "size_ge_of_coarse",
+            "twoBetween_size",
+            "coarse_twoBetween_minimum"
+          ],
+          "allowed_axioms": ["Quot.sound", "propext"],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": ["code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": ["code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md"],
+          "research_map_refs": ["N16"],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9301",
+      "code": "H3-FOURTEEN-FIFTEEN-NINETEEN-FINITE-MINIMA",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite minima on the fourteenth, fifteenth, and nineteenth carriers",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+          "source_file": "lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json",
+          "receipt_verified": true,
+          "theorems_count": 55,
+          "theorems": [
+            "leftover_split",
+            "leftover_not_assertion",
+            "leftover_not_answer",
+            "r_leftover_is_s",
+            "leftover_remove_ne_nothing",
+            "clearing_not_a_kind",
+            "rel_two",
+            "leftover_identify_merge",
+            "reachNothing",
+            "reachLoop",
+            "reachPair",
+            "reachTwo",
+            "reachMerge",
+            "three_one_term_results",
+            "atoms_need_two",
+            "pair_tag_lower",
+            "pair_tag_minimum",
+            "tagged_cost_fails14",
+            "admission_split",
+            "admission_not_assertion",
+            "reaching_does_not_admit",
+            "reaching_ne_admitted",
+            "admission_names_no_relation",
+            "step_reaches_not_or_record",
+            "every_reached_can_be_admitted",
+            "admOneNot",
+            "admOneYes",
+            "one_not_lower",
+            "admitted_tag_lower",
+            "two_one_term_results",
+            "admitted_tag_minimum",
+            "tagged_cost_fails15",
+            "performPartial_terms",
+            "subTerm_left",
+            "subTerm_right",
+            "cooccur_is_loop",
+            "side_partial_eq",
+            "side_partial_legal",
+            "side_not_identify",
+            "identify_smaller",
+            "length_insert_ge",
+            "PStep.card_ge",
+            "PReach.card_ge",
+            "givenA_card",
+            "oneTerm_card",
+            "oneTerm_unreachable",
+            "global_identification_not_recovered",
+            "addTerm_preserves_legal",
+            "no_last_result",
+            "maxTerm_mem_le",
+            "fresh_not_mem",
+            "length_insert_new",
+            "card_can_rise",
+            "four_does_not_return",
+            "reachable_inside_three"
+          ],
+          "allowed_axioms": ["Quot.sound", "propext"],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": ["code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": ["code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md"],
+          "research_map_refs": ["N16"],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9302",
+      "code": "H3-TWENTYFOURTH-FIFTH-RANK-AND-READING",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Reading C-I3 and the zero-loop rank",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
+          "source_file": "lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean",
+          "receipt_file": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json",
+          "receipt_verified": true,
+          "theorems_count": 89,
+          "theorems": [
+            "choose2_double",
+            "belowCount_pos",
+            "pairCount_eq",
+            "sumThrough_ways0",
+            "ways1",
+            "sumThrough_ways1",
+            "ways2_succ",
+            "ways2_of_pos",
+            "sumThrough_ways2",
+            "ways3_succ",
+            "square_coeff",
+            "four_mul_square",
+            "key_sum3",
+            "sum3_step",
+            "sum3_triple",
+            "three_split",
+            "square3",
+            "three_times_square",
+            "three_times_square2",
+            "three_dvd_poly",
+            "inside_square",
+            "ways4_key",
+            "ways4_succ",
+            "ways4_of_pos",
+            "even_double",
+            "fixedSwap_pos",
+            "four_poly_dvd",
+            "main_cancels",
+            "twoTermOrbits_eq_noteFormula",
+            "twoTermOrbits_prefix",
+            "reading_note_series_disagrees",
+            "excess_nil",
+            "excess_cons_match_r",
+            "excess_cons_match_s",
+            "excess_cons_miss",
+            "excess_swap",
+            "balances_swap",
+            "toldPattern_swap",
+            "IsRw.inj",
+            "excess_rename",
+            "renameFill_apply",
+            "belowOr_iff",
+            "anyFilled_false",
+            "readBack24_embed",
+            "readBack24_none_iff",
+            "forget24_merges",
+            "readBack25_embed",
+            "forget25_loses",
+            "swap12_rw",
+            "orientations_one_writing",
+            "forall_lt",
+            "of_lt2",
+            "of_lt3",
+            "record24_does_not_show_which",
+            "record24_does_not_show_which_three",
+            "record25_does_not_show_which_terms",
+            "glue_ne",
+            "glue_v",
+            "glue_last",
+            "glue_lt",
+            "glue_both",
+            "glue_preimage",
+            "belowAnd_iff",
+            "and4_true",
+            "idNever_iff",
+            "idEither_iff",
+            "idBoth_iff",
+            "cI3_merged_unfilled",
+            "cI1_merge_iff",
+            "cI2_merge_iff",
+            "cI3_keeps_bystander",
+            "cI3_differs_on_two_terms",
+            "entry_zero",
+            "entry_swap",
+            "twoWay_zero",
+            "around_as_cone",
+            "isGradient_iff_cone",
+            "realize_star",
+            "entry_realize_from0",
+            "entry_realize_to0",
+            "entry_realize_pair",
+            "around_realize",
+            "rankTarget_binom",
+            "rankTarget_eq_pairCount",
+            "decides_iff_fullRank",
+            "cone_fullRank",
+            "cone_decides",
+            "cone_drop_not_fullRank",
+            "rank_is_minimum"
+          ],
+          "allowed_axioms": ["Quot.sound", "propext"],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": ["code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": ["code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md"],
+          "research_map_refs": ["N16"],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-5000",
+      "code": "H3-BASE-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the base seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5000). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5001",
+      "code": "H3-SECOND-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the second seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5001). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5002",
+      "code": "H3-THIRD-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the third seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5002). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5003",
+      "code": "H3-FOURTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fourth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5003). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5004",
+      "code": "H3-FIFTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fifth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5004). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5005",
+      "code": "H3-SIXTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the sixth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5005). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5006",
+      "code": "H3-SEVENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the seventh seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5006). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5007",
+      "code": "H3-EIGHTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the eighth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5007). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5008",
+      "code": "H3-NINTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the ninth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5008). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5009",
+      "code": "H3-TENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the tenth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5009). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5010",
+      "code": "H3-ELEVENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the eleventh seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5010). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5011",
+      "code": "H3-TWELFTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twelfth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5011). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5012",
+      "code": "H3-THIRTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the thirteenth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5012). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5013",
+      "code": "H3-FOURTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fourteenth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5013). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5014",
+      "code": "H3-FIFTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fifteenth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5014). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5015",
+      "code": "H3-EIGHTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the eighteenth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5015). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5016",
+      "code": "H3-NINETEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the nineteenth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5016). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5017",
+      "code": "H3-TWENTIETH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentieth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5017). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5018",
+      "code": "H3-TWENTYFIRST-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentyfirst seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5018). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5019",
+      "code": "H3-TWENTYSECOND-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentysecond seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5019). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5020",
+      "code": "H3-TWENTYTHIRD-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentythird seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5020). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5021",
+      "code": "H3-TWENTYFOURTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentyfourth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5021). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
+    },
+    {
+      "id": "OWE-5022",
+      "code": "H3-TWENTYFIFTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentyfifth seed",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-5022). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {"status": "MISSING", "theorems_count": 0, "receipt_verified": false, "zero_sorry": false, "zero_classical_choice": false},
+        "mechanization": {"status": "MISSING", "scripts_count": 0, "scripts": [], "all_scripts_exist": false, "gated_checks": [], "ungated_checks": []},
+        "prose": {"status": "DOCUMENTED", "doc_files_count": 1, "doc_files": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"], "research_map_refs": ["N16"], "all_docs_exist": true}
+      },
+      "admissions_and_bridges": {"unpriced_inputs_or_admissions": ["S0_lean_core_host"], "defines_admissions": [], "open_bridge_dependencies": []}
     }
   ]
 }

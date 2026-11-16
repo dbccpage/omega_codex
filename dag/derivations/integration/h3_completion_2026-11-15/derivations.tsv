@@ -1,29 +1,29 @@
 derivation	kind	files	archive_match	pin_delta	recovery	omega_nodes	blocks_archive	gap
-base	seed	57	55	2	partial	DER-87	yes	Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial.
-second	seed	69	66	3	partial	DER-147	yes	Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home.
-third	seed	67	65	2	partial	DER-149	yes	Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried.
-fourth	seed	111	109	2	partial	DER-149	yes	Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried.
-fifth	seed	111	109	2	partial		yes	H3SeedFifth.cleared_minimum reaches the one-term state in two changes, equal to the cost5 gap. The rest of Fifth has no live home.
-sixth	seed	110	108	2	partial		yes	H3SeedSixth.merged_loop_minimum reaches loopState 1 in one change. The fifth potential is not that bound. The rest of Sixth has no live home.
-seventh	seed	59	57	2	partial		yes	H3AccountSeventh.fewest_changes7 is n plus m on an empty state or a state that already has a term. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home.
-eighth	seed	110	108	2	partial	DER-99; OWE-42	yes	Additivity shape only. The named cost and reach are OWE-42. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home.
-ninth	seed	59	56	3	partial	DER-99	yes	Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed.
-tenth	seed	47	45	2	partial	DER-146; DER-172	yes	One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home.
-eleventh	seed	47	45	2	partial		yes	H3AccountEleventh separates an r collision from s. Rename.lean and the ninth-state quotient have no live home. TFQ-0593 Descent.lean does not name this seed.
-twelfth	seed	47	45	2	partial	DER-146	yes	Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home.
-thirteenth	seed	47	45	2	partial		yes	H3AccountThirteenth separates 0 r 1 from 0 s 1 after the coarser sum. The ninth-state quotient has no live home.
-fourteenth	seed	47	45	2	partial		yes	H3AccountFourteenth.remove_minimum reaches the one-term leftover in three changes, and the size is 1. The two-relation census has no live home.
-fifteenth	seed	47	45	2	partial		yes	H3AccountFifteenth.admitted_minimum reaches the admitted one-term result in two acts. Rename.lean has no live home. AdmissionCount is the sixteenth aggregate, not this admission bit.
+base	seed	57	55	2	partial	DER-87; OWE-5000	yes	Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial.
+second	seed	69	66	3	partial	DER-147; OWE-5001	yes	Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home.
+third	seed	67	65	2	partial	DER-149; OWE-5002	yes	Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried.
+fourth	seed	111	109	2	partial	DER-149; OWE-5003	yes	Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried.
+fifth	seed	111	109	2	partial	OWE-5004	yes	H3SeedFifth.cleared_minimum reaches the one-term state in two changes, equal to the cost5 gap. The rest of Fifth has no live home.
+sixth	seed	110	108	2	partial	OWE-5005	yes	H3SeedSixth.merged_loop_minimum reaches loopState 1 in one change. The fifth potential is not that bound. The rest of Sixth has no live home.
+seventh	seed	59	57	2	partial	OWE-5006	yes	H3AccountSeventh.fewest_changes7 is n plus m on an empty state or a state that already has a term. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home.
+eighth	seed	110	108	2	partial	DER-99; OWE-42; OWE-5007	yes	Additivity shape only. The named cost and reach are OWE-42. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home.
+ninth	seed	59	56	3	partial	DER-99; OWE-5008	yes	Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed.
+tenth	seed	47	45	2	partial	DER-146; DER-172; OWE-5009	yes	One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home.
+eleventh	seed	47	45	2	partial	DER-9300; OWE-5010	yes	H3AccountEleventh separates an r collision from s. Rename.lean and the ninth-state quotient have no live home. TFQ-0593 Descent.lean does not name this seed.
+twelfth	seed	47	45	2	partial	DER-146; DER-9300; OWE-5011	yes	Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home.
+thirteenth	seed	47	45	2	partial	DER-9300; OWE-5012	yes	H3AccountThirteenth separates 0 r 1 from 0 s 1 after the coarser sum. The ninth-state quotient has no live home.
+fourteenth	seed	47	45	2	partial	DER-9301; OWE-5013	yes	H3AccountFourteenth.remove_minimum reaches the one-term leftover in three changes, and the size is 1. The two-relation census has no live home.
+fifteenth	seed	47	45	2	partial	DER-9301; OWE-5014	yes	H3AccountFifteenth.admitted_minimum reaches the admitted one-term result in two acts. Rename.lean has no live home. AdmissionCount is the sixteenth aggregate, not this admission bit.
 sixteenth	seed	57	55	2	partial	DER-144; DER-145; OWE-26; OWE-35	yes	Potential minimum and reach facts. The carrying-criterion search of 27889 pairs is OWE-26.
 seventeenth	seed	30	28	2	full	DER-95; DER-165; DER-503	yes	Attainment for every listed target is the false statement OWE-41. DER-503 records the refutation owe41_as_worded_false. H3SeedSeventeenth.seventeenth_attainment_refuted names that refutation. The false attainment statement is not a theorem. Answers.lean and Rename.lean stay the carried pin files.
-eighteenth	seed	21	19	2	partial	DER-95	yes	Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems.
-nineteenth	seed	21	19	2	partial		yes	H3AccountNineteenth keeps three terms under the one-pair rewrite. The 68-result census has no live home.
-twentieth	seed	20	18	2	partial	DER-95	yes	addedCount and additions_diverge. The order-invariance census is not carried.
-twentyfirst	seed	20	18	2	partial	DER-95	yes	refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed.
-twentysecond	seed	69	65	4	partial	DER-88	yes	Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home.
-twentythird	seed	63	59	4	partial	DER-97; OWE-37	yes	Cost is n plus the least shift sum. Map.lean has no live home. Equality with Phi_1 is not stated.
-twentyfourth	seed	67	63	4	partial	DER-148	yes	Filled-mark cost and told-iff. Map.lean, Record.lean, Rename.lean, and Swap.lean have no live home. Reading C-I3 is not carried.
-twentyfifth	seed	74	70	4	partial	DER-98; DER-148	yes	Blindness and cone deciding sets on integer tables, and the triple cost. Map.lean, Record.lean, and Rename.lean have no live home. The rank C(n-1, 2) is not a theorem.
+eighteenth	seed	21	19	2	partial	DER-95; OWE-5015	yes	Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems.
+nineteenth	seed	21	19	2	partial	DER-9301; OWE-5016	yes	H3AccountNineteenth keeps three terms under the one-pair rewrite. The 68-result census has no live home.
+twentieth	seed	20	18	2	partial	DER-95; OWE-5017	yes	addedCount and additions_diverge. The order-invariance census is not carried.
+twentyfirst	seed	20	18	2	partial	DER-95; OWE-5018	yes	refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed.
+twentysecond	seed	69	65	4	partial	DER-88; OWE-5019	yes	Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home.
+twentythird	seed	63	59	4	partial	DER-97; OWE-37; OWE-5020	yes	Cost is n plus the least shift sum. Map.lean has no live home. Equality with Phi_1 is not stated.
+twentyfourth	seed	67	63	4	partial	DER-148; DER-9302; OWE-5021	yes	Filled-mark cost and told-iff. Map.lean, Record.lean, Rename.lean, and Swap.lean have no live home. Reading C-I3 is the finite account on DER-9302.
+twentyfifth	seed	74	70	4	partial	DER-98; DER-148; DER-9302; OWE-5022	yes	Blindness and cone deciding sets on integer tables, and the triple cost. Map.lean, Record.lean, and Rename.lean have no live home. The zero-loop rank C(n-1, 2) is the finite account on DER-9302. Equality with Phi_1 stays OWE-37.
 next_ten	fenced	13	10	3	fenced		no	Toolkit around the ten packages. The pin fences meta. Bytes are held. Not an inherited derivation.
 next_ten/01-remove-bare-term	fenced	20	19	1	fenced		no	No live module. The pin fence says a claim here is not an inherited theorem. Bytes are held.
 next_ten/02-relation-cross-guard	fenced	21	11	10	partial	DER-96	no	Partial reconstruction on another carrier. The pin fence keeps it from being required as an inherited derivation. Bytes are held, including the pin-delta prose.

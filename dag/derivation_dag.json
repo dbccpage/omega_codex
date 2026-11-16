@@ -4570,6 +4570,27 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedEleventhThirteenth",
+      "source": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json",
+      "theorems_checked": 97,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+      "source": "lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json",
+      "theorems_checked": 55,
+      "allowed_axioms": ["Quot.sound", "propext"]
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
+      "source": "lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean",
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json",
+      "theorems_checked": 89,
+      "allowed_axioms": ["Quot.sound", "propext"]
     }
   ],
   "nodes": [
@@ -43646,6 +43667,659 @@
         ],
         "rust_correspondence": "Arbitrary-precision independent checker; seven source fixtures; 3,125 direct scalar-equation comparisons with 24 accepted certificates; 22 cell/coefficient mutations; malformed and noncanonical scalar boundaries; a regression that the nonsymmetric input passes arithmetic checks but is rejected by the symmetry guard. Separate implementations, not verified extraction."
       }
+    },
+
+    {
+      "id": "DER-9300",
+      "code": "H3-ELEVENTH-THIRTEENTH-FINITE-READINGS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite readings on the eleventh, twelfth, and thirteenth carriers",
+      "statement": "On the eleventh, twelfth, and thirteenth pin carriers, an injective reading determines the source record, a relation collision is not the second relation, and a tagged step costs more than a one-element carrier. Source paths are the eleventh, twelfth, and thirteenth Lean and code files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Rename files and the ninth-state quotient stay on OWE-5010, OWE-5011, and OWE-5012.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+        "lean_module": "WitnessedDifference.H3SeedEleventhThirteenth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json",
+        "lean_theorems": [
+          "Rel.other_other",
+          "Rel.r_ne_s",
+          "Rel.s_ne_r",
+          "Rel.other_ne",
+          "mapRel_mapT",
+          "Atom.mapRel_inj",
+          "count_nil",
+          "mem_of_count_pos",
+          "length_pos_of_mem",
+          "length_del",
+          "glue_lt",
+          "empty_size",
+          "empty_wf",
+          "Reach.trans",
+          "Step.size_step",
+          "Reach.size_le",
+          "mem_of_mem_del",
+          "Step.wf",
+          "Reach.wf",
+          "reach_terms",
+          "reach_atoms",
+          "fewest_changes",
+          "result_iff",
+          "first_change_adds_term",
+          "inj_determines",
+          "coarser_of_not_determines",
+          "no_third_rel",
+          "writing_not_assertion",
+          "twoBetween_M_r_01",
+          "twoBetween_M_r_00",
+          "twoBetween_M_s",
+          "twoBetween_wf",
+          "twoBetween_not_determines_r",
+          "twoBetween_determines_s",
+          "r_collision_not_s",
+          "apart_injOn_twoBetween",
+          "apart_determines_twoBetween",
+          "collide_keeps_terms",
+          "identify_drops_a_term",
+          "writing_not_identify",
+          "collision_forbids_coarser",
+          "count_mapRel",
+          "mult_swap",
+          "determinesRel_swap",
+          "determines_swap",
+          "map_mapRel_mapT",
+          "swap_identify",
+          "del_mapRel",
+          "swap_remove",
+          "mem_mapRel",
+          "Step.swap",
+          "labeled_extra",
+          "labeled_cost_is_size",
+          "twoTerms_wf",
+          "twoTerms_size",
+          "labeled_two_empty_minimum",
+          "count_dropRel",
+          "record_determined_by_rel",
+          "r_record_not_s",
+          "record_not_assertion",
+          "recordRel_swap",
+          "recordOf_swap",
+          "twoTerms_record_empty",
+          "recorded_extra",
+          "recorded_size_is_state_size",
+          "untagged_n_le",
+          "tagged_cost_ge",
+          "oneTerm_size",
+          "identify_twoTerms",
+          "oneIdent_reached",
+          "tagged_cost_exceeds_size",
+          "coarse_cons",
+          "coarse_relocate",
+          "count_relocate_origin",
+          "determines_iff_nothing",
+          "coarse_eq_sum",
+          "twoBetween_coarse_01",
+          "twoBetween_ne_swap",
+          "coarse_extra",
+          "no_cross_constraint",
+          "not_determines_twoBetween",
+          "empty_determines",
+          "rowSum_congr",
+          "rectSum_congr",
+          "rowSum_zero",
+          "rectSum_zero",
+          "rowSum_add_at",
+          "rectSum_add_cell",
+          "rectSum_counts",
+          "size_coarse",
+          "coarse_swap",
+          "coarse_add_r_eq_add_s",
+          "coarse_has_term",
+          "size_ge_of_pos_count",
+          "size_ge_of_coarse",
+          "twoBetween_size",
+          "coarse_twoBetween_minimum"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_seed_eleventh_thirteenth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md"],
+        "rust_correspondence": "Runs the shipped eleventh, twelfth, and thirteenth search at a bounded term and round count."
+      }
+    },
+    {
+      "id": "DER-9301",
+      "code": "H3-FOURTEEN-FIFTEEN-NINETEEN-FINITE-MINIMA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite minima on the fourteenth, fifteenth, and nineteenth carriers",
+      "statement": "On the fourteenth, fifteenth, and nineteenth pin carriers, a tagged removal reaches a one-term leftover in three changes at size 1, an admitted tag reaches its one-term result in two acts, and the one-term state is unreachable from the given start. Source paths are the fourteenth, fifteenth, and nineteenth files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. The two-relation census, Rename, and a closed form for the bounded walks stay on OWE-5013, OWE-5014, and OWE-5016.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
+        "lean_module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json",
+        "lean_theorems": [
+          "leftover_split",
+          "leftover_not_assertion",
+          "leftover_not_answer",
+          "r_leftover_is_s",
+          "leftover_remove_ne_nothing",
+          "clearing_not_a_kind",
+          "rel_two",
+          "leftover_identify_merge",
+          "reachNothing",
+          "reachLoop",
+          "reachPair",
+          "reachTwo",
+          "reachMerge",
+          "three_one_term_results",
+          "atoms_need_two",
+          "pair_tag_lower",
+          "pair_tag_minimum",
+          "tagged_cost_fails14",
+          "admission_split",
+          "admission_not_assertion",
+          "reaching_does_not_admit",
+          "reaching_ne_admitted",
+          "admission_names_no_relation",
+          "step_reaches_not_or_record",
+          "every_reached_can_be_admitted",
+          "admOneNot",
+          "admOneYes",
+          "one_not_lower",
+          "admitted_tag_lower",
+          "two_one_term_results",
+          "admitted_tag_minimum",
+          "tagged_cost_fails15",
+          "performPartial_terms",
+          "subTerm_left",
+          "subTerm_right",
+          "cooccur_is_loop",
+          "side_partial_eq",
+          "side_partial_legal",
+          "side_not_identify",
+          "identify_smaller",
+          "length_insert_ge",
+          "PStep.card_ge",
+          "PReach.card_ge",
+          "givenA_card",
+          "oneTerm_card",
+          "oneTerm_unreachable",
+          "global_identification_not_recovered",
+          "addTerm_preserves_legal",
+          "no_last_result",
+          "maxTerm_mem_le",
+          "fresh_not_mem",
+          "length_insert_new",
+          "card_can_rise",
+          "four_does_not_return",
+          "reachable_inside_three"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_seed_fourteen_fifteen_nineteen.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md"],
+        "rust_correspondence": "Runs the shipped fourteenth, fifteenth, and nineteenth census at a bounded term and round count."
+      }
+    },
+    {
+      "id": "DER-9302",
+      "code": "H3-TWENTYFOURTH-FIFTH-RANK-AND-READING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Reading C-I3 and the zero-loop rank",
+      "statement": "On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 stays OWE-37.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean",
+        "lean_module": "WitnessedDifference.H3SeedTwentyfourthFifth",
+        "receipt_json": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json",
+        "lean_theorems": [
+          "choose2_double",
+          "belowCount_pos",
+          "pairCount_eq",
+          "sumThrough_ways0",
+          "ways1",
+          "sumThrough_ways1",
+          "ways2_succ",
+          "ways2_of_pos",
+          "sumThrough_ways2",
+          "ways3_succ",
+          "square_coeff",
+          "four_mul_square",
+          "key_sum3",
+          "sum3_step",
+          "sum3_triple",
+          "three_split",
+          "square3",
+          "three_times_square",
+          "three_times_square2",
+          "three_dvd_poly",
+          "inside_square",
+          "ways4_key",
+          "ways4_succ",
+          "ways4_of_pos",
+          "even_double",
+          "fixedSwap_pos",
+          "four_poly_dvd",
+          "main_cancels",
+          "twoTermOrbits_eq_noteFormula",
+          "twoTermOrbits_prefix",
+          "reading_note_series_disagrees",
+          "excess_nil",
+          "excess_cons_match_r",
+          "excess_cons_match_s",
+          "excess_cons_miss",
+          "excess_swap",
+          "balances_swap",
+          "toldPattern_swap",
+          "IsRw.inj",
+          "excess_rename",
+          "renameFill_apply",
+          "belowOr_iff",
+          "anyFilled_false",
+          "readBack24_embed",
+          "readBack24_none_iff",
+          "forget24_merges",
+          "readBack25_embed",
+          "forget25_loses",
+          "swap12_rw",
+          "orientations_one_writing",
+          "forall_lt",
+          "of_lt2",
+          "of_lt3",
+          "record24_does_not_show_which",
+          "record24_does_not_show_which_three",
+          "record25_does_not_show_which_terms",
+          "glue_ne",
+          "glue_v",
+          "glue_last",
+          "glue_lt",
+          "glue_both",
+          "glue_preimage",
+          "belowAnd_iff",
+          "and4_true",
+          "idNever_iff",
+          "idEither_iff",
+          "idBoth_iff",
+          "cI3_merged_unfilled",
+          "cI1_merge_iff",
+          "cI2_merge_iff",
+          "cI3_keeps_bystander",
+          "cI3_differs_on_two_terms",
+          "entry_zero",
+          "entry_swap",
+          "twoWay_zero",
+          "around_as_cone",
+          "isGradient_iff_cone",
+          "realize_star",
+          "entry_realize_from0",
+          "entry_realize_to0",
+          "entry_realize_pair",
+          "around_realize",
+          "rankTarget_binom",
+          "rankTarget_eq_pairCount",
+          "decides_iff_fullRank",
+          "cone_fullRank",
+          "cone_decides",
+          "cone_drop_not_fullRank",
+          "rank_is_minimum"
+        ],
+        "rust_checks": ["code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs"],
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md"],
+        "rust_correspondence": "Runs the shipped two-term count and the cone rank against the pair count of n-1."
+      }
+    },
+    {
+      "id": "OWE-5000",
+      "code": "H3-BASE-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the base seed",
+      "statement": "Open remainder of the base seed. Loop criterion only. The orbit census, the cost equality against explored rounds, and the answer tables have no witness. Basic.lean and Cost.lean are partial. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5001",
+      "code": "H3-SECOND-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the second seed",
+      "statement": "Open remainder of the second seed. Only-if carrying map and split monotonicity. The converse, the pair search, Second/Cost.lean, and Second/Rename.lean have no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5002",
+      "code": "H3-THIRD-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the third seed",
+      "statement": "Open remainder of the third seed. Containment, unique length, and no return. Answers.lean, Contain.lean, and Step.lean have no live home. The up-to-writing clause is uncarried. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5003",
+      "code": "H3-FOURTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fourth seed",
+      "statement": "Open remainder of the fourth seed. Counted containment. Answers.lean, Rename.lean, State.lean, and Step.lean have no live home. The two-term closed form and the bra-once bijection are uncarried. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5004",
+      "code": "H3-FIFTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fifth seed",
+      "statement": "Open remainder of the fifth seed. H3SeedFifth.cleared_minimum reaches the one-term state in two changes, equal to the cost5 gap. The rest of Fifth has no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5005",
+      "code": "H3-SIXTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the sixth seed",
+      "statement": "Open remainder of the sixth seed. H3SeedSixth.merged_loop_minimum reaches loopState 1 in one change. The fifth potential is not that bound. The rest of Sixth has no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5006",
+      "code": "H3-SEVENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the seventh seed",
+      "statement": "Open remainder of the seventh seed. H3AccountSeventh.fewest_changes7 is n plus m on an empty state or a state that already has a term. Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5007",
+      "code": "H3-EIGHTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the eighth seed",
+      "statement": "Compare.lean, Rename.lean, State.lean, and Step.lean have no live home. The named cost and reach remain OWE-42. This node does not discharge the eighth seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5008",
+      "code": "H3-NINTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the ninth seed",
+      "statement": "Open remainder of the ninth seed. Fewest changes equals size. Compare.lean and Rename.lean have no live home. Counts past the bound in two_relation_counts.rs are unwitnessed. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5009",
+      "code": "H3-TENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the tenth seed",
+      "statement": "Open remainder of the tenth seed. One-step bare criterion. The tagged-cost reading C-L2 is unstated. Rename.lean has no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5010",
+      "code": "H3-ELEVENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the eleventh seed",
+      "statement": "Open remainder of the eleventh seed. H3AccountEleventh separates an r collision from s. Rename.lean and the ninth-state quotient have no live home. TFQ-0593 Descent.lean does not name this seed. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5011",
+      "code": "H3-TWELFTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twelfth seed",
+      "statement": "Open remainder of the twelfth seed. Two undo fixtures. C-M2 is unstated. Rename.lean and State.lean have no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5012",
+      "code": "H3-THIRTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the thirteenth seed",
+      "statement": "Open remainder of the thirteenth seed. H3AccountThirteenth separates 0 r 1 from 0 s 1 after the coarser sum. The ninth-state quotient has no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5013",
+      "code": "H3-FOURTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fourteenth seed",
+      "statement": "Open remainder of the fourteenth seed. H3AccountFourteenth.remove_minimum reaches the one-term leftover in three changes, and the size is 1. The two-relation census has no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5014",
+      "code": "H3-FIFTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the fifteenth seed",
+      "statement": "Open remainder of the fifteenth seed. H3AccountFifteenth.admitted_minimum reaches the admitted one-term result in two acts. Rename.lean has no live home. AdmissionCount is the sixteenth aggregate, not this admission bit. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5015",
+      "code": "H3-EIGHTEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the eighteenth seed",
+      "statement": "Open remainder of the eighteenth seed. Orbit times stabilizer is a Rust census at one bound. Letter supply and named-round-equals-cost are not theorems. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5016",
+      "code": "H3-NINETEENTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the nineteenth seed",
+      "statement": "Open remainder of the nineteenth seed. H3AccountNineteenth keeps three terms under the one-pair rewrite. The 68-result census has no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5017",
+      "code": "H3-TWENTIETH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentieth seed",
+      "statement": "Open remainder of the twentieth seed. addedCount and additions_diverge. The order-invariance census is not carried. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5018",
+      "code": "H3-TWENTYFIRST-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentyfirst seed",
+      "statement": "Open remainder of the twentyfirst seed. refusal_does_not_enter on Reach17. Refusal.lean has no live home. The refusing closure against the base exploration is unwitnessed. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5019",
+      "code": "H3-TWENTYSECOND-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentysecond seed",
+      "statement": "Open remainder of the twentysecond seed. Cost is n plus the sum of absolute excess. Merge.lean, Undo.lean, Record.lean, and Seventh.lean have no live home. This node does not discharge the seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5020",
+      "code": "H3-TWENTYTHIRD-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentythird seed",
+      "statement": "Map.lean has no live home. Equality with Phi_1 remains OWE-37 and is not restated. This node does not discharge the twenty-third seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5021",
+      "code": "H3-TWENTYFOURTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentyfourth seed",
+      "statement": "Map.lean, Record.lean, Rename.lean, and Swap.lean have no declaration-level home. Reading C-I3 on the counted identification is DER-9302. This node does not discharge the twenty-fourth seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
+    },
+    {
+      "id": "OWE-5022",
+      "code": "H3-TWENTYFIFTH-OPEN-REMAINDER",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Open remainder of the twentyfifth seed",
+      "statement": "Map.lean, Record.lean, and Rename.lean have no declaration-level home. The zero-loop rank comparison is DER-9302. Equality with Phi_1 remains OWE-37. This node does not discharge the twenty-fifth seed.",
+      "research_map_refs": ["N16"],
+      "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+      "defines_admissions": [],
+      "artifacts": {
+        "doc_refs": ["dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md"]
+      }
     }
   ],
   "edges": [
@@ -56026,6 +56700,210 @@
       "to": "DER-9158",
       "kind": "derives",
       "note": "Uses the four-interval sufficiency theorem, omission witnesses, and original search record."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9300",
+      "kind": "requires_admission",
+      "note": "Node DER-9300 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9301",
+      "kind": "requires_admission",
+      "note": "Node DER-9301 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9302",
+      "kind": "requires_admission",
+      "note": "Node DER-9302 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5000",
+      "kind": "requires_admission",
+      "note": "Node OWE-5000 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5001",
+      "kind": "requires_admission",
+      "note": "Node OWE-5001 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5002",
+      "kind": "requires_admission",
+      "note": "Node OWE-5002 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5003",
+      "kind": "requires_admission",
+      "note": "Node OWE-5003 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5004",
+      "kind": "requires_admission",
+      "note": "Node OWE-5004 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5005",
+      "kind": "requires_admission",
+      "note": "Node OWE-5005 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5006",
+      "kind": "requires_admission",
+      "note": "Node OWE-5006 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5007",
+      "kind": "requires_admission",
+      "note": "Node OWE-5007 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5008",
+      "kind": "requires_admission",
+      "note": "Node OWE-5008 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5009",
+      "kind": "requires_admission",
+      "note": "Node OWE-5009 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5010",
+      "kind": "requires_admission",
+      "note": "Node OWE-5010 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5011",
+      "kind": "requires_admission",
+      "note": "Node OWE-5011 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5012",
+      "kind": "requires_admission",
+      "note": "Node OWE-5012 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5013",
+      "kind": "requires_admission",
+      "note": "Node OWE-5013 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5014",
+      "kind": "requires_admission",
+      "note": "Node OWE-5014 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5015",
+      "kind": "requires_admission",
+      "note": "Node OWE-5015 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5016",
+      "kind": "requires_admission",
+      "note": "Node OWE-5016 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5017",
+      "kind": "requires_admission",
+      "note": "Node OWE-5017 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5018",
+      "kind": "requires_admission",
+      "note": "Node OWE-5018 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5019",
+      "kind": "requires_admission",
+      "note": "Node OWE-5019 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5020",
+      "kind": "requires_admission",
+      "note": "Node OWE-5020 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5021",
+      "kind": "requires_admission",
+      "note": "Node OWE-5021 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-5022",
+      "kind": "requires_admission",
+      "note": "Node OWE-5022 requires the constructive host admitted by OWE-01."
+    },
+    {
+      "from": "DER-9300",
+      "to": "OWE-5010",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9300 leaves the open remainder OWE-5010."
+    },
+    {
+      "from": "DER-9300",
+      "to": "OWE-5011",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9300 leaves the open remainder OWE-5011."
+    },
+    {
+      "from": "DER-9300",
+      "to": "OWE-5012",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9300 leaves the open remainder OWE-5012."
+    },
+    {
+      "from": "DER-9302",
+      "to": "OWE-5021",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9302 leaves the open remainder OWE-5021."
+    },
+    {
+      "from": "DER-9302",
+      "to": "OWE-5022",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9302 leaves the open remainder OWE-5022."
+    },
+    {
+      "from": "DER-9301",
+      "to": "OWE-5013",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9301 leaves the open remainder OWE-5013."
+    },
+    {
+      "from": "DER-9301",
+      "to": "OWE-5014",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9301 leaves the open remainder OWE-5014."
+    },
+    {
+      "from": "DER-9301",
+      "to": "OWE-5016",
+      "kind": "motivates_bridge",
+      "note": "The finite check DER-9301 leaves the open remainder OWE-5016."
     }
   ],
   "admissions_catalog": {
@@ -56126,11 +57004,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 542,
+      "count": 545,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 83,
+      "count": 106,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -56139,9 +57017,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 542 derived results (checked by 10518 constructive Lean 4.33.0 theorems across 414 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 635-node derivation DAG is explicitly typed as DERIVED (542), OWED (83), or IMAGINED (10), all 10518 theorems across 414 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 545 derived results (checked by 10759 constructive Lean 4.33.0 theorems across 417 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 93 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 661-node derivation DAG is explicitly typed as DERIVED (545), OWED (106), or IMAGINED (10), all 10759 theorems across 417 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

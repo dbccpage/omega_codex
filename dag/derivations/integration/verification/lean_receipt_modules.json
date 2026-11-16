@@ -4395,6 +4395,30 @@
       "allowed_axioms": ["propext", "Quot.sound"],
       "imports": ["WitnessedDifference.FourIntervalGluing"],
       "receipt": "dag/derivations/06_wdp/interval_candidate_search/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedEleventhThirteenth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3SeedEleventhThirteenth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_eleventh_thirteenth.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
+      "standalone": true,
+      "namespace": "H3SeedFourteenFifteenNineteen.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_fourteen_fifteen_nineteen.json"
+    },
+    {
+      "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
+      "standalone": true,
+      "namespace": "WitnessedDifference.H3SeedTwentyfourthFifth.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/h3_completion_2026-11-15/receipts/h3_seed_twentyfourth_fifth.json"
     }
   ]
 }

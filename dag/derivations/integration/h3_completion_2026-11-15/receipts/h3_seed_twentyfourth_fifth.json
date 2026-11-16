@@ -1,0 +1,294 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/H3SeedTwentyfourthFifth.lean",
+  "source_sha256": "1c080ce6c2ab1e030a0be04219f84b7bcd32f4c3c337a8294532e59c10d3b899",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 89,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "choose2_double": [
+      "propext"
+    ],
+    "belowCount_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairCount_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumThrough_ways0": [],
+    "ways1": [
+      "propext"
+    ],
+    "sumThrough_ways1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ways2_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ways2_of_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumThrough_ways2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ways3_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_coeff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_mul_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "key_sum3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum3_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum3_triple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_split": [
+      "propext"
+    ],
+    "square3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_times_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_times_square2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_dvd_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inside_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ways4_key": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ways4_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ways4_of_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_double": [
+      "propext"
+    ],
+    "fixedSwap_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_poly_dvd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "main_cancels": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoTermOrbits_eq_noteFormula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoTermOrbits_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reading_note_series_disagrees": [],
+    "excess_nil": [],
+    "excess_cons_match_r": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_cons_match_s": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_cons_miss": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balances_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toldPattern_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "IsRw.inj": [],
+    "excess_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "renameFill_apply": [
+      "propext"
+    ],
+    "belowOr_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "anyFilled_false": [],
+    "readBack24_embed": [
+      "propext"
+    ],
+    "readBack24_none_iff": [],
+    "forget24_merges": [],
+    "readBack25_embed": [],
+    "forget25_loses": [],
+    "swap12_rw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orientations_one_writing": [],
+    "forall_lt": [],
+    "of_lt2": [],
+    "of_lt3": [],
+    "record24_does_not_show_which": [],
+    "record24_does_not_show_which_three": [],
+    "record25_does_not_show_which_terms": [],
+    "glue_ne": [],
+    "glue_v": [],
+    "glue_last": [],
+    "glue_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glue_both": [],
+    "glue_preimage": [],
+    "belowAnd_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "and4_true": [
+      "propext"
+    ],
+    "idNever_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idEither_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idBoth_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cI3_merged_unfilled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cI1_merge_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cI2_merge_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cI3_keeps_bystander": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cI3_differs_on_two_terms": [],
+    "entry_zero": [],
+    "entry_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoWay_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "around_as_cone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isGradient_iff_cone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realize_star": [],
+    "entry_realize_from0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entry_realize_to0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entry_realize_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "around_realize": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rankTarget_binom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rankTarget_eq_pairCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decides_iff_fullRank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cone_fullRank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cone_decides": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cone_drop_not_fullRank": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rank_is_minimum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
