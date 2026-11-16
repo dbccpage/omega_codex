@@ -273,3 +273,7 @@ dag/derivations/08_finite_to_continuum/cf_negative_mass_fixture.json -text
 dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json -text
 dag/derivations/03_finite_obstruction/evidence/action_projection_research/*.md -text -whitespace
 dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/*.md -text -whitespace
+
+# LGGR import: keep source bytes (mixed line endings) and hashed evidence exact.
+lean4/LGGR/** -text
+dag/derivations/lggr/** -text

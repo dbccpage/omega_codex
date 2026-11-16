@@ -20,6 +20,18 @@ Three habits run through every chapter, and they are the point of the exercise.
 2. A minimum or a lower bound is stated with its task, its comparison class and its cost measure, as the node states it.
 3. Where the story needs a gloss that no node states, the text marks it as a reading.
 
+## LGGR: Local Green, Global Red (imported sub-DAG)
+
+LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.
+
+| Path | Contents |
+|---|---|
+| [`atlas/lggr/`](lggr/README.md) | LGGR atlas, claim ledger, change log and custody files |
+| [`atlas/archive/lggr/`](archive/lggr/papers/) | The 19 published paper packages and the original source (941 files, byte-locked) |
+| [`dag/derivations/lggr/`](../dag/derivations/lggr/derivation_dag.json) | The LGGR DAG and its layer fixtures, receipts and Volume I review evidence |
+| [`lean4/LGGR/`](../lean4/LGGR/README.md) | Standalone Lake package: 235 theorems under Lean core |
+| [`code/rust/lggr/`](../code/rust/lggr/README.md) | Standalone crate `lggr_derivations`: 93 exact tests plus a path-map test |
+
 ## Architecture review checkpoint
 
 Start with the [short architecture review](../dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md).

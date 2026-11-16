@@ -1,0 +1,353 @@
+{
+  "schema": "lggr.p3_remote_import/1",
+  "observed_date": "2026-11-15",
+  "source_claim": "LGGR-PI-P3",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_commit": "cf7518990996e22d556997f8f269307085471e4f",
+  "omega_tree": "93ab4dc8a7b7283ea5d43a92a7fe4f4595fd96ef",
+  "pr": {
+    "number": 185,
+    "head": "c396628d0943fb182ec366c3230042eeea1e112f",
+    "base": "main",
+    "merged": true,
+    "merge_commit": "cf7518990996e22d556997f8f269307085471e4f",
+    "url": "https://github.com/dbccpage/omega_codex/pull/185",
+    "head_is_ancestor": true,
+    "merge_is_ancestor": true
+  },
+  "prerequisites": [
+    {
+      "number": 174,
+      "head": "da899015cf9f984d1128b2856d30aa6797b6abc0",
+      "base": "main",
+      "merged": true,
+      "merge_commit": "0de37892dd09d70472475ded5ed134c96b9f806b",
+      "url": "https://github.com/dbccpage/omega_codex/pull/174",
+      "head_is_ancestor": true,
+      "merge_is_ancestor": true
+    },
+    {
+      "number": 175,
+      "head": "1bf76bdaa4b6268504f7e9b7a90c27c9c3ac0b51",
+      "base": "main",
+      "merged": true,
+      "merge_commit": "763ced20af01ada5e7c3a9604e3a8d52e731e46f",
+      "url": "https://github.com/dbccpage/omega_codex/pull/175",
+      "head_is_ancestor": true,
+      "merge_is_ancestor": true
+    },
+    {
+      "number": 177,
+      "head": "e8e00c2741706b96e5bcd578b8f52362e2ee026f",
+      "base": "main",
+      "merged": true,
+      "merge_commit": "f3d2d824b8aec9f198fd3af956597ac9ea1a6807",
+      "url": "https://github.com/dbccpage/omega_codex/pull/177",
+      "head_is_ancestor": true,
+      "merge_is_ancestor": true
+    },
+    {
+      "number": 178,
+      "head": "36af8af7e9fbb68027ecce933f8bc52984b2e098",
+      "base": "main",
+      "merged": true,
+      "merge_commit": "eeeec42f0ffa3c315616db933eb135bede197b14",
+      "url": "https://github.com/dbccpage/omega_codex/pull/178",
+      "head_is_ancestor": true,
+      "merge_is_ancestor": true
+    },
+    {
+      "number": 179,
+      "head": "5b8d8aa60502dec6d72fc557ebfca9e47e5f66c7",
+      "base": "main",
+      "merged": true,
+      "merge_commit": "694b4d6bf6d38a8070a1581516cd5e14bab96a5f",
+      "url": "https://github.com/dbccpage/omega_codex/pull/179",
+      "head_is_ancestor": true,
+      "merge_is_ancestor": true
+    },
+    {
+      "number": 183,
+      "head": "8b7c3f98b45a06e725a93071e37849384f75cdbc",
+      "base": "main",
+      "merged": true,
+      "merge_commit": "7bb228fbb2c67d7afb2903bfebc16611065d5f74",
+      "url": "https://github.com/dbccpage/omega_codex/pull/183",
+      "head_is_ancestor": true,
+      "merge_is_ancestor": true
+    }
+  ],
+  "state": "SCOPED_IMPLEMENTATION_IMPORT_VERIFIED_ON_MAIN",
+  "dag_node": "DER-9131",
+  "scope": "Typed Rust implementation and source-bound finite checks for the reference engine. No theorem of all-input Python/Rust equivalence, evaluator adequacy or real analysis.",
+  "source_custody": {
+    "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody.json",
+    "sha256": "7b871df157159fcb87bb96bfbe786199ea2190240c284fbc07fd75dd85902b35",
+    "files": 45,
+    "all_bindings_verified": true,
+    "original_receipt_preserved": true
+  },
+  "proof_reuse": {
+    "declarations": 21,
+    "modules": 13,
+    "bindings": [
+      {
+        "theorem": "WitnessedDifference.LggrIFiveTrace.B2_exact_rates",
+        "module": "WitnessedDifference.LggrIFiveTrace",
+        "path": "lean4/WitnessedDifference/LggrIFiveTrace.lean",
+        "sha256": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIKernelComposition.C1_evaluated_kernel_composition",
+        "module": "WitnessedDifference.LggrIKernelComposition",
+        "path": "lean4/WitnessedDifference/LggrIKernelComposition.lean",
+        "sha256": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIEvaluatorResidual.D2_weighted_residual_over_carrier",
+        "module": "WitnessedDifference.LggrIEvaluatorResidual",
+        "path": "lean4/WitnessedDifference/LggrIEvaluatorResidual.lean",
+        "sha256": "7a31e714b03803b9a88d433e7abdcc10340221c994a9cbf6a80752f43db33ca3",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIFullResidual.pointwise_four_term",
+        "module": "WitnessedDifference.LggrIFullResidual",
+        "path": "lean4/WitnessedDifference/LggrIFullResidual.lean",
+        "sha256": "c8ae7eb0c61405c6ca4f96d316e356c134ace3632b67115c44e058e7ad0f3820",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrICancellation.D4_cancellation_not_pointwise_zero",
+        "module": "WitnessedDifference.LggrICancellation",
+        "path": "lean4/WitnessedDifference/LggrICancellation.lean",
+        "sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIMetricDefinitions.E1_ngd_pgd_zdr_partition",
+        "module": "WitnessedDifference.LggrIMetricDefinitions",
+        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIMetricDefinitions.E1_rate_definitions",
+        "module": "WitnessedDifference.LggrIMetricDefinitions",
+        "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+        "sha256": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrICountGap.E2_count_gap_eq_delta_sum",
+        "module": "WitnessedDifference.LggrICountGap",
+        "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+        "sha256": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrILocalDashboard.E3_local_pass_count_does_not_determine_global",
+        "module": "WitnessedDifference.LggrILocalDashboard",
+        "path": "lean4/WitnessedDifference/LggrILocalDashboard.lean",
+        "sha256": "930a24cf46ee3622a7467dd650467301c5101510c17cb4768601f70aa8261c92",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel",
+        "module": "WitnessedDifference.EvaluatorGluingDefect",
+        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd",
+        "module": "WitnessedDifference.EvaluatorGluingDefect",
+        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd",
+        "module": "WitnessedDifference.EvaluatorGluingDefect",
+        "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+        "sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.ProductOfExperts.normalized_total",
+        "module": "WitnessedDifference.ProductOfExperts",
+        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.ProductOfExperts.normalized_hard_veto",
+        "module": "WitnessedDifference.ProductOfExperts",
+        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.ProductOfExperts.disjoint_support_refused",
+        "module": "WitnessedDifference.ProductOfExperts",
+        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrINgdExposure.E11_ngd_bounded_by_local_pass_count",
+        "module": "WitnessedDifference.LggrINgdExposure",
+        "path": "lean4/WitnessedDifference/LggrINgdExposure.lean",
+        "sha256": "7fcc1552e4e8b855364e3e5c6493cdfb3adbd45f6fdfb9085443c797699a6c67",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIGlobalFailure.E18_global_failure_decomposition",
+        "module": "WitnessedDifference.LggrIGlobalFailure",
+        "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.LggrIGlobalFailure.source_guarded_strict_gap",
+        "module": "WitnessedDifference.LggrIGlobalFailure",
+        "path": "lean4/WitnessedDifference/LggrIGlobalFailure.lean",
+        "sha256": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.ExpertAggregation.hard_iff_all",
+        "module": "WitnessedDifference.ExpertAggregation",
+        "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.ExpertAggregation.hard_accept_implies_vote",
+        "module": "WitnessedDifference.ExpertAggregation",
+        "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+        "source_matches": true,
+        "registered": true
+      },
+      {
+        "theorem": "WitnessedDifference.ExpertAggregation.score_scaled",
+        "module": "WitnessedDifference.ExpertAggregation",
+        "path": "lean4/WitnessedDifference/ExpertAggregation.lean",
+        "sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+        "source_matches": true,
+        "registered": true
+      }
+    ],
+    "new_general_theorems": 0
+  },
+  "api_inventory": {
+    "items": 139,
+    "source_tests": 130,
+    "semantic_tests": 90,
+    "existing_separate_derivation": 6,
+    "notebook_package": 22,
+    "preserved_release": 12,
+    "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json"
+  },
+  "scoped_tests": {
+    "passed": 12,
+    "failed": 0,
+    "ignored": 0,
+    "ordered_samples": 4680,
+    "boundary_cases": 1377,
+    "detector_cases": 657,
+    "kernel_residual_pairs": 480,
+    "report_feasibility_cases": 754,
+    "two_boundary_compositions": 48,
+    "malformed_report_controls": 43,
+    "invalid_scalar_controls": 17,
+    "source_file_controls": 45,
+    "altered_lean_rows_rejected": 4680,
+    "missing_duplicate_controls": 2,
+    "observed_rate_weight_bit_differences": 0
+  },
+  "source_inputs": "dag/derivations/11_archive_papers/volume_i/evidence/final_omega_main/source_inputs.json",
+  "execution": {
+    "name": "final-remote-main-p3.log",
+    "sha256": "baf6c9c642ba037c4e91a458e2f0d8326b0469cebe6e0957480ffeeb54b9945b",
+    "results": [
+      {
+        "status": "ok",
+        "passed": 12,
+        "failed": 0,
+        "ignored": 0
+      }
+    ],
+    "path": "dag/derivations/11_archive_papers/volume_i/evidence/final_omega_main/final-remote-main-p3.txt",
+    "encoding": "UTF-16LE",
+    "exit_code": 0
+  },
+  "destination_artifacts": [
+    {
+      "path": "dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md",
+      "sha256": "d33eb6f9a83fbbf6fb14b34c1ab59192e36acfa48d50c23705089f24c4b0c553",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json",
+      "sha256": "3070a9152a2e83c05985a071a90f07cc325fd3352db374ee2f59d2069d75694d",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json",
+      "sha256": "0c37024a3b0da0e687cead20c74a2c99b0d35c410da8c6609c0705334d54f61b",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/host_adaptations.md",
+      "sha256": "6223c35df4e92a782caa6df3620fab74e578f27ba8a2bda3ffb6d68ca71bfa5f",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/host_adaptations.md"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/validation.json",
+      "sha256": "97bd2e8356970931bd402e3eb0b067afe2c4f7b349ced829dd348607d63bd977",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/validation.json"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json",
+      "sha256": "3c31612296f24903f5808d399a285f3fedbc2df41149c0f74d7399cc12d635d1",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/P3Oracle.lean",
+      "sha256": "d429923b4e7eb764e89ba1dca2adec36f31d04d4d8509d4d378b58171ccf798b",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/P3Oracle.lean"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_epk.rs",
+      "sha256": "e7dfe9bf0e27ea442a974a64465fc16e05bee8b0976107039e4f8f0f4d86aeb0",
+      "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/code/rust/checks/checks_g09/tests/test_lggr_epk.rs"
+    }
+  ],
+  "historical_metadata_note": "The original validation and DAG statement preserve pre-merge stack wording. This dated checkpoint and the integration derivation document establish main integration; historical receipts are not rewritten.",
+  "complete_scoped_import": true,
+  "full_volume_i_import": false,
+  "lggr_deletion_eligible": false
+}

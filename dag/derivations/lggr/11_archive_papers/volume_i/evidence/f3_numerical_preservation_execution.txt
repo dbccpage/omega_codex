@@ -1,0 +1,20 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running tests\archive_review.rs (code\rust\target\debug\deps\archive_review-99161847e0760e37.exe)
+
+running 5 tests
+test comparisons_resolve_to_pinned_evidence_without_promoting_proofs ... ok
+test every_numbered_source_ledger_row_is_registered ... ok
+test each_paper_and_source_assertion_is_indexed_once ... ok
+test source_passages_match_lines_and_have_complete_display_formulas ... ok
+test every_archived_file_retains_its_bytes_and_path ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.22s
+
+     Running tests\volume_i_review.rs (code\rust\target\debug\deps\volume_i_review-fcc8fe592a134635.exe)
+
+running 2 tests
+test volume_i_replay_receipt_binds_inputs_types_axioms_and_independent_outputs ... ok
+test volume_i_claims_resolve_to_checked_declarations_and_closed_migration_gate ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+

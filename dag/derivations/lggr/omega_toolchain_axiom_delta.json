@@ -1,0 +1,12 @@
+{
+  "schema": "lggr.omega_toolchain_axiom_delta.v1",
+  "authority_effect": "None",
+  "source_toolchain": "leanprover/lean4:v4.35.0",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "scope": "Measured on 2026-11-16: these theorems depend on Classical.choice under 4.35.0 (as the DAG records) and only on propext and Quot.sound under 4.33.0. Statements are unchanged (lean_census check-types: 160 of 160 match). No other axiom differences.",
+  "no_longer_uses_classical_choice": [
+    "LggrVIII.disjoint_colliding_pairs_additive_error_lower_bound",
+    "LggrVIII.online_prefix_strictly_stronger_than_endpoint",
+    "LggrVIII.single_colliding_pair_error_lower_bound"
+  ]
+}

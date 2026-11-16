@@ -1,0 +1,310 @@
+{
+  "schema": "lggr.final_stopping_verification/1",
+  "observed_at": "2026-11-15T15:46:01.880Z",
+  "goal_status": "paused",
+  "omega_main": "3df0a73d657a7cfbae50f872dc90929fbb214fe8",
+  "tree": "26f63dfcc382f2a15164e95705be86c3f66dd5bb",
+  "reviewed_head": "40e49af47e27dd9bba99c342d3e4dd52cbfff5ad",
+  "merge_tree_matches_reviewed_head": true,
+  "merged_prs": [
+    {
+      "number": 222,
+      "sha": "4be88e5f7f4beb38c2b5242d09039f7bbedc7c9f",
+      "reviewed_head": "3f8a66a2e049f2de56f6673697b34d2a17f21d2a",
+      "remote_files_verified": 97
+    },
+    {
+      "number": 220,
+      "sha": "3df0a73d657a7cfbae50f872dc90929fbb214fe8",
+      "reviewed_head": "40e49af47e27dd9bba99c342d3e4dd52cbfff5ad",
+      "remote_files_verified": 56
+    }
+  ],
+  "both_heads_are_ancestors": true,
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "lggr_tracked_changes": [],
+  "lggr_files_deleted": 0,
+  "verification": {
+    "native_tests": 4,
+    "native_rows": 3302,
+    "regressions": 51,
+    "workspace_build": "PASS",
+    "fisher_compile": "PASS",
+    "atlas": "PASS",
+    "dag": "PASS",
+    "source_bound_input_checks": [
+      {
+        "package": "dag/derivations/06_wdp/lggr_transport_recovery",
+        "files": 24,
+        "mismatches": 0
+      },
+      {
+        "package": "dag/derivations/06_wdp/lggr_cochain_recovery",
+        "files": 51,
+        "mismatches": 0
+      }
+    ]
+  },
+  "remaining_dag": {
+    "schema": "omega.lggr_stopping_inventory/1",
+    "source_repository": "dbccpage/local_green_global_red_lggr",
+    "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+    "source_records": 662,
+    "published_papers": 19,
+    "raw_source_statuses": {
+      "EMPIRICAL": 7,
+      "OPEN": 5,
+      "PROVED_LEAN": 148,
+      "TESTED_RUST": 11,
+      "ARCHIVED_UNREPLAYED": 491
+    },
+    "source_modified": false,
+    "goal_status": "PAUSED_BY_USER",
+    "canonical_main_before_transport_integration": "4be88e5f7f4beb38c2b5242d09039f7bbedc7c9f",
+    "counting_rule": "Source occurrences and scoped migration checkpoints, not independent theorems. Core and archive claims overlap. Mapping-only does not mean canonical mathematics is absent.",
+    "volume_i": {
+      "records": 62,
+      "complete_scoped": [
+        "B2",
+        "C1",
+        "C2",
+        "D2",
+        "D3",
+        "D4",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "P2",
+        "P3",
+        "M-THEOREM-1",
+        "B1",
+        "D1",
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5",
+        "I6",
+        "I7a",
+        "I7b",
+        "H1",
+        "H2a",
+        "H2b",
+        "H2c"
+      ],
+      "partial_or_assessment": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "P1",
+        "P5"
+      ],
+      "initial_mapping_only": [
+        "B3",
+        "B4",
+        "P4",
+        "P6",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "OPEN-1",
+        "OPEN-2",
+        "OPEN-3",
+        "OPEN-4",
+        "S01"
+      ],
+      "complete_scoped_count": 41,
+      "partial_count": 7,
+      "initial_mapping_count": 14
+    },
+    "all_archives": {
+      "records": 491,
+      "complete_scoped": 41,
+      "partial_or_assessment": 7,
+      "without_dedicated_completion_checkpoint": 443,
+      "other_papers_records": 429
+    },
+    "core": {
+      "records": 171,
+      "c_claims_with_explicit_scoped_recovery": [
+        "LGGR-C01",
+        "LGGR-C02",
+        "LGGR-C03",
+        "LGGR-C04",
+        "LGGR-C06",
+        "LGGR-C07",
+        "LGGR-C08",
+        "LGGR-C09",
+        "LGGR-C10",
+        "LGGR-C11",
+        "LGGR-C14",
+        "LGGR-C15",
+        "LGGR-C16",
+        "LGGR-C17",
+        "LGGR-C18",
+        "LGGR-C19",
+        "LGGR-C20",
+        "LGGR-C21",
+        "LGGR-C22",
+        "LGGR-C37"
+      ],
+      "c_claim_count": 20,
+      "goal_components_recovered": [
+        "O02 finite rational weak duality and multipoint minimax through DER-115/219"
+      ],
+      "remaining_unique_derivation_count": null,
+      "reason": "Remaining records have not been exhaustively grouped by semantic equivalence to the current canonical DAG; some already follow from existing proofs."
+    },
+    "baseline_evidence": "LGGR dag/derivations/11_archive_papers/volume_i/milestone_after_p3.json",
+    "later_archive_recoveries": [
+      {
+        "pr": 195,
+        "claims": [
+          "B1",
+          "D1"
+        ]
+      },
+      {
+        "pr": 199,
+        "claims": [
+          "I1",
+          "I2",
+          "I3",
+          "I4",
+          "I5",
+          "I6",
+          "I7a",
+          "I7b"
+        ]
+      },
+      {
+        "pr": 201,
+        "claims": [
+          "H1",
+          "H2a",
+          "H2b",
+          "H2c"
+        ]
+      },
+      {
+        "pr": 202,
+        "claims": [
+          "P5"
+        ],
+        "classification": "PARTIAL: exact integer/finite-corpus recovery; real-exponential specialization remains open"
+      }
+    ],
+    "current_recovery_paths": [
+      "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
+      "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+      "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_semantic_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_rational_duality/recovery.json",
+      "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_minimax_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_detector_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
+      "dag/derivations/09_information/lggr_collision_recovery/recovery.json"
+    ],
+    "priority_remaining": [
+      {
+        "area": "C18 graph-only forest extension",
+        "state": "Nine Lean draft result checks compile; no completed Rust/native comparison, source-bound supplement or canonical integration.",
+        "next": "Finish the preserved forest_draft, reuse DER-192/214/219 and add no new node unless necessary."
+      },
+      {
+        "area": "Unreconciled core and archive occurrences",
+        "state": "122 raw core proof-correspondence fields remain DOCSTRING_ONLY; review exact theorem types and compound conjuncts. Many canonical overlaps are likely.",
+        "next": "Work by mathematical families and prove minimal typed correspondences before adding derivations."
+      },
+      {
+        "area": "F2 / P5 / S01 real statements",
+        "state": "Rational/finite conditional results and F2 quantitative work exist; full original real-host and exponential specialization are not certified by this checkpoint.",
+        "next": "Inspect current DER-9127 and other Omega work before extending it."
+      },
+      {
+        "area": "O04 contextual fraction and negative-mass LP certificates",
+        "state": "Canonical candidate results DER-164/201 exist; exact source tables, normalization, optimization classes and certificates still need full reconciliation.",
+        "next": "Reuse existing exact kernels; verify all source assumptions."
+      },
+      {
+        "area": "O05 runtime and audit interfaces",
+        "state": "Finite kernels are recovered; full streaming/audit/CLI/parser/refusal and consumer behavior is not migrated.",
+        "next": "Complete C12/C13 policy/audit APIs and remaining monitors using existing Rust machinery."
+      },
+      {
+        "area": "Publication custody and retirement",
+        "state": "The historical Volume I custody gate reported seven differing files. All 19 editions and all consumers still need final exact verification.",
+        "next": "Preserve editions and differences; do not shrink manifests or delete LGGR."
+      }
+    ],
+    "deletion_eligible": false,
+    "lggr_deletion_enabled": false,
+    "prior_source_scope_findings": [
+      {
+        "source": "LggrVIII.mayer_vietoris_local_exactness_gluing_obstruction",
+        "established_scope": "Four-integer identities and one fixed arithmetic example; not a general exact sequence."
+      },
+      {
+        "source": "LggrVIII.discrete_hodge_harmonic_orthogonality_and_decomposition",
+        "established_scope": "A single triangle vector; not an arbitrary-vector decomposition theorem."
+      },
+      {
+        "source": "LggrVIII.discrete_regge_hinge_deficit_and_gauss_bonnet",
+        "established_scope": "Counting identity from a supplied edge-count equation and a fixed cone."
+      },
+      {
+        "source": "LggrVIII.optional_stopping_expectation_conservation_vs_skew",
+        "established_scope": "Two finite fair-tree sum identities."
+      },
+      {
+        "source": "LggrVIII.derived_limit_projective_tower_lifting_obstruction",
+        "established_scope": "Three residues and nonexistence of an integer solution of 3*x+1=0; not general completion theory."
+      }
+    ],
+    "publication_custody_checkpoint": {
+      "historical_volume_i_gate": "dag/derivations/11_archive_papers/volume_i/migration_gate.json",
+      "historical_gate_eligible": false,
+      "historical_source_files": 87,
+      "historical_matching_files": 80,
+      "historical_differing_files": 7,
+      "fresh_comparison_required": true,
+      "original_manifest_must_not_be_shrunk": true
+    },
+    "retirement_requirements": [
+      "Complete per-edition publication byte custody and source/destination mapping",
+      "Every assertion in each removal unit classified with actual theorem correspondence and unresolved gaps kept explicit",
+      "Destination native Lean execution with types and actual axiom audit",
+      "Required source-compatible runtime behavior and meaningful Rust checks",
+      "Canonical Atlas, ledger, DAG, derivation and execution-evidence links",
+      "Reverse dependencies and all live interfaces/workflows accounted for",
+      "Verified merged remote destination independent of source checkout and this chat",
+      "Separate reviewed exact retirement plan; deletion remains disabled in this pass"
+    ]
+  },
+  "handoff_url": "https://github.com/dbccpage/omega_codex/blob/main/research/handoffs/2026-11-15_lggr_claude/README.md",
+  "separate_open_prs": [
+    223,
+    224
+  ]
+}

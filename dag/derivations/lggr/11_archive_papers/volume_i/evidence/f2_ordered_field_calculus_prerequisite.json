@@ -1,0 +1,1027 @@
+{
+  "schema": "lggr.omega_f2_ordered_field_calculus_prerequisite/1",
+  "date": "2026-11-14",
+  "state": "REMOTE_PREREQUISITE_VERIFIED_F2_INCOMPLETE",
+  "evidence": "dag/derivations/11_archive_papers/volume_i/evidence/f2_ordered_field_calculus_prerequisite.json",
+  "pr": "https://github.com/dbccpage/omega_codex/pull/167",
+  "omega_commit": "b0299257406b1a79e4cfeceafcab248b47611588",
+  "omega_base_commit": "dd695718a5c3a7323b4d7e0705e6c3ba151ad706",
+  "omega_remote_main_commit": "dd695718a5c3a7323b4d7e0705e6c3ba151ad706",
+  "depends_on_nodes": [
+    "DER-9123",
+    "DER-9124"
+  ],
+  "nodes": [
+    "DER-9125"
+  ],
+  "source_claim_derived": false,
+  "complete_remote_import": false,
+  "deletion_eligible": false,
+  "scope": "Constructive epsilon-delta calculus over an explicitly supplied decidably ordered field: product differentiation, necessary interior stationarity and polynomial derivatives. Forty-five Lean theorems reuse the unchanged ordered-field and rational-host proofs; exact Rust checks and actual Lean comparison cover 2169 records. The final F2 activation-score derivation, real completion and F3 remain separate.",
+  "pr_open_unmerged": true,
+  "mergeable": true,
+  "changed_remote_blobs_verified": 74,
+  "critical_remote_raw_files_verified": 7,
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "remote": {
+    "pr": {
+      "number": 167,
+      "url": "https://github.com/dbccpage/omega_codex/pull/167",
+      "head": "b0299257406b1a79e4cfeceafcab248b47611588",
+      "base": "dd695718a5c3a7323b4d7e0705e6c3ba151ad706",
+      "state": "open",
+      "merged": false,
+      "mergeable": true,
+      "mergeable_state": "clean"
+    },
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "status": "modified",
+        "pr_blob": "2b1521c58c55d4810f7abae892c7a13fb3a0d660",
+        "tree_blob": "2b1521c58c55d4810f7abae892c7a13fb3a0d660",
+        "local_blob": "2b1521c58c55d4810f7abae892c7a13fb3a0d660",
+        "matches": true
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "status": "modified",
+        "pr_blob": "2a101d7636e1db12e8aec72d00aa27ba4c0a22f7",
+        "tree_blob": "2a101d7636e1db12e8aec72d00aa27ba4c0a22f7",
+        "local_blob": "2a101d7636e1db12e8aec72d00aa27ba4c0a22f7",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas.md",
+        "status": "modified",
+        "pr_blob": "7721a6ff6c7bb11b1026010f76cb21b8de51de80",
+        "tree_blob": "7721a6ff6c7bb11b1026010f76cb21b8de51de80",
+        "local_blob": "7721a6ff6c7bb11b1026010f76cb21b8de51de80",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_change_log.md",
+        "status": "modified",
+        "pr_blob": "c6262e3d0840857562c89226be001797a968997f",
+        "tree_blob": "c6262e3d0840857562c89226be001797a968997f",
+        "local_blob": "c6262e3d0840857562c89226be001797a968997f",
+        "matches": true
+      },
+      {
+        "path": "atlas/atlas_claim_ledger.md",
+        "status": "modified",
+        "pr_blob": "76ca0c79ceda9daa271ef728f6241a9e3e6ce53c",
+        "tree_blob": "76ca0c79ceda9daa271ef728f6241a9e3e6ce53c",
+        "local_blob": "76ca0c79ceda9daa271ef728f6241a9e3e6ce53c",
+        "matches": true
+      },
+      {
+        "path": "code/rust/atpu_c5/tests/lean.rs",
+        "status": "modified",
+        "pr_blob": "4f802b47c2235727c829d0f089dd287eec18ac7c",
+        "tree_blob": "4f802b47c2235727c829d0f089dd287eec18ac7c",
+        "local_blob": "4f802b47c2235727c829d0f089dd287eec18ac7c",
+        "matches": true
+      },
+      {
+        "path": "code/rust/autop_s2/tests/s3_support/mod.rs",
+        "status": "modified",
+        "pr_blob": "2f81ee9c21d565a871d8ddae885c9d5510d80f57",
+        "tree_blob": "2f81ee9c21d565a871d8ddae885c9d5510d80f57",
+        "local_blob": "2f81ee9c21d565a871d8ddae885c9d5510d80f57",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+        "status": "modified",
+        "pr_blob": "12770c4c59d6ced450f98808e6d165586eb5806e",
+        "tree_blob": "12770c4c59d6ced450f98808e6d165586eb5806e",
+        "local_blob": "12770c4c59d6ced450f98808e6d165586eb5806e",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g03/tests/common/mod.rs",
+        "status": "modified",
+        "pr_blob": "46a63ab41aa2e5364899fc6fa30a49d747da0fef",
+        "tree_blob": "46a63ab41aa2e5364899fc6fa30a49d747da0fef",
+        "local_blob": "46a63ab41aa2e5364899fc6fa30a49d747da0fef",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g03/tests/test_build_dag.rs",
+        "status": "modified",
+        "pr_blob": "dfdc6fa6847a150ced72d5a7541f350fe12601f3",
+        "tree_blob": "dfdc6fa6847a150ced72d5a7541f350fe12601f3",
+        "local_blob": "dfdc6fa6847a150ced72d5a7541f350fe12601f3",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g03/tests/test_dag_mutations.rs",
+        "status": "modified",
+        "pr_blob": "f991d5a1784711ae3a8308caf64003f2e6631bd8",
+        "tree_blob": "f991d5a1784711ae3a8308caf64003f2e6631bd8",
+        "local_blob": "f991d5a1784711ae3a8308caf64003f2e6631bd8",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g03/tests/test_e2e_wdp_suite.rs",
+        "status": "modified",
+        "pr_blob": "6cd86623d7678a8802881fb3f822e2c12f2c2738",
+        "tree_blob": "6cd86623d7678a8802881fb3f822e2c12f2c2738",
+        "local_blob": "6cd86623d7678a8802881fb3f822e2c12f2c2738",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g05/tests/test_derivation_dag.rs",
+        "status": "modified",
+        "pr_blob": "fd8957d1b44e4b578a8f862260871f707c84e6c6",
+        "tree_blob": "fd8957d1b44e4b578a8f862260871f707c84e6c6",
+        "local_blob": "fd8957d1b44e4b578a8f862260871f707c84e6c6",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs",
+        "status": "modified",
+        "pr_blob": "fdde1c185dc79e489330678c95e73b8a33a24f7f",
+        "tree_blob": "fdde1c185dc79e489330678c95e73b8a33a24f7f",
+        "local_blob": "fdde1c185dc79e489330678c95e73b8a33a24f7f",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+        "status": "added",
+        "pr_blob": "5fb8cbbaa351a543a72fd18c59ce50ce6102b7bd",
+        "tree_blob": "5fb8cbbaa351a543a72fd18c59ce50ce6102b7bd",
+        "local_blob": "5fb8cbbaa351a543a72fd18c59ce50ce6102b7bd",
+        "matches": true
+      },
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs",
+        "status": "modified",
+        "pr_blob": "74cfe1f1a12fba69601128ce7460a9cb0d6eada3",
+        "tree_blob": "74cfe1f1a12fba69601128ce7460a9cb0d6eada3",
+        "local_blob": "74cfe1f1a12fba69601128ce7460a9cb0d6eada3",
+        "matches": true
+      },
+      {
+        "path": "code/rust/src/spine/information.rs",
+        "status": "modified",
+        "pr_blob": "62faaa2fc13064fb36962260ad7a7e4b7d1f9445",
+        "tree_blob": "62faaa2fc13064fb36962260ad7a7e4b7d1f9445",
+        "local_blob": "62faaa2fc13064fb36962260ad7a7e4b7d1f9445",
+        "matches": true
+      },
+      {
+        "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+        "status": "added",
+        "pr_blob": "3a8134ccfdc474fbf9b116e0102b0d89d8ee4689",
+        "tree_blob": "3a8134ccfdc474fbf9b116e0102b0d89d8ee4689",
+        "local_blob": "3a8134ccfdc474fbf9b116e0102b0d89d8ee4689",
+        "matches": true
+      },
+      {
+        "path": "code/rust/tests/spine/information.rs",
+        "status": "modified",
+        "pr_blob": "e7c26ff81b1a669dff559274269d4fae685ac210",
+        "tree_blob": "e7c26ff81b1a669dff559274269d4fae685ac210",
+        "local_blob": "e7c26ff81b1a669dff559274269d4fae685ac210",
+        "matches": true
+      },
+      {
+        "path": "dag/README.md",
+        "status": "modified",
+        "pr_blob": "2856df28b080de9603edb630a04c46bf525fc9cd",
+        "tree_blob": "2856df28b080de9603edb630a04c46bf525fc9cd",
+        "local_blob": "2856df28b080de9603edb630a04c46bf525fc9cd",
+        "matches": true
+      },
+      {
+        "path": "dag/codex_spine.json",
+        "status": "modified",
+        "pr_blob": "0205b8b6f341add4875e31de260491cc516fc554",
+        "tree_blob": "0205b8b6f341add4875e31de260491cc516fc554",
+        "local_blob": "0205b8b6f341add4875e31de260491cc516fc554",
+        "matches": true
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "status": "modified",
+        "pr_blob": "10ae8f111ad17b375819c0a8fe6bbe139bb31de5",
+        "tree_blob": "10ae8f111ad17b375819c0a8fe6bbe139bb31de5",
+        "local_blob": "10ae8f111ad17b375819c0a8fe6bbe139bb31de5",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean",
+        "status": "added",
+        "pr_blob": "abbeb972337ac8a389eae94280953676c2581f06",
+        "tree_blob": "abbeb972337ac8a389eae94280953676c2581f06",
+        "local_blob": "abbeb972337ac8a389eae94280953676c2581f06",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/DeclarationAudit.lean",
+        "status": "added",
+        "pr_blob": "203d0f0061a2485d628d576b962992e760ba4f87",
+        "tree_blob": "203d0f0061a2485d628d576b962992e760ba4f87",
+        "local_blob": "203d0f0061a2485d628d576b962992e760ba4f87",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/author_review.md",
+        "status": "added",
+        "pr_blob": "b7bbcb7b0f8774c835171b984db39e7866424eac",
+        "tree_blob": "b7bbcb7b0f8774c835171b984db39e7866424eac",
+        "local_blob": "b7bbcb7b0f8774c835171b984db39e7866424eac",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+        "status": "added",
+        "pr_blob": "a464840cfba99357cf1f7e2649352f0e7b50bc0f",
+        "tree_blob": "a464840cfba99357cf1f7e2649352f0e7b50bc0f",
+        "local_blob": "a464840cfba99357cf1f7e2649352f0e7b50bc0f",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/graph_before_gate_repair_execution.txt",
+        "status": "added",
+        "pr_blob": "a6cd9ae8c8aec1a99cfdb63a89a23f9c3ef68671",
+        "tree_blob": "a6cd9ae8c8aec1a99cfdb63a89a23f9c3ef68671",
+        "local_blob": "a6cd9ae8c8aec1a99cfdb63a89a23f9c3ef68671",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/initial_numerical_execution.json",
+        "status": "added",
+        "pr_blob": "a23ac9f05ea90127b733eb881f26a7f74985025d",
+        "tree_blob": "a23ac9f05ea90127b733eb881f26a7f74985025d",
+        "local_blob": "a23ac9f05ea90127b733eb881f26a7f74985025d",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "status": "added",
+        "pr_blob": "0f4b4e8686e5f35baae7b43d4629b80648826972",
+        "tree_blob": "0f4b4e8686e5f35baae7b43d4629b80648826972",
+        "local_blob": "0f4b4e8686e5f35baae7b43d4629b80648826972",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_atpu_s4_execution.txt",
+        "status": "added",
+        "pr_blob": "c86b6adce237cb168744f6b8981d3e376719a97d",
+        "tree_blob": "c86b6adce237cb168744f6b8981d3e376719a97d",
+        "local_blob": "c86b6adce237cb168744f6b8981d3e376719a97d",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_audit_execution.txt",
+        "status": "added",
+        "pr_blob": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "tree_blob": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "local_blob": "712d80cd2ed2bcf130f274f7f103648df68e4bab",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_autop_s1_execution.txt",
+        "status": "added",
+        "pr_blob": "8c661c54da76d4bfe87ca0b4e96254647f867768",
+        "tree_blob": "8c661c54da76d4bfe87ca0b4e96254647f867768",
+        "local_blob": "8c661c54da76d4bfe87ca0b4e96254647f867768",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_autop_s2_execution.txt",
+        "status": "added",
+        "pr_blob": "73d8ad1c616920666051d1518281fcdb15ed1017",
+        "tree_blob": "73d8ad1c616920666051d1518281fcdb15ed1017",
+        "local_blob": "73d8ad1c616920666051d1518281fcdb15ed1017",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_autop_s3_execution.txt",
+        "status": "added",
+        "pr_blob": "0644e01344bce2d035d86ee155f7cb6c45d24137",
+        "tree_blob": "0644e01344bce2d035d86ee155f7cb6c45d24137",
+        "local_blob": "0644e01344bce2d035d86ee155f7cb6c45d24137",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_catalog_execution.txt",
+        "status": "added",
+        "pr_blob": "f4fcab85d2d94eb6ad9c6078812953a4b799ba80",
+        "tree_blob": "f4fcab85d2d94eb6ad9c6078812953a4b799ba80",
+        "local_blob": "f4fcab85d2d94eb6ad9c6078812953a4b799ba80",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_final_graph_execution.txt",
+        "status": "added",
+        "pr_blob": "31768d3bafe6f23a6522ea0dcb55c6274d3758eb",
+        "tree_blob": "31768d3bafe6f23a6522ea0dcb55c6274d3758eb",
+        "local_blob": "31768d3bafe6f23a6522ea0dcb55c6274d3758eb",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_fisher_compile_execution.txt",
+        "status": "added",
+        "pr_blob": "4e50e1979422072edf899a07a4fae169680c15ed",
+        "tree_blob": "4e50e1979422072edf899a07a4fae169680c15ed",
+        "local_blob": "4e50e1979422072edf899a07a4fae169680c15ed",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_integration.json",
+        "status": "added",
+        "pr_blob": "29ebe041b3e51a8e392fde97584ef160ecf17909",
+        "tree_blob": "29ebe041b3e51a8e392fde97584ef160ecf17909",
+        "local_blob": "29ebe041b3e51a8e392fde97584ef160ecf17909",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_lake_execution.txt",
+        "status": "added",
+        "pr_blob": "988e1b425d270504ee6d00588ae1b574d737a774",
+        "tree_blob": "988e1b425d270504ee6d00588ae1b574d737a774",
+        "local_blob": "988e1b425d270504ee6d00588ae1b574d737a774",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_lean_receipt_execution.txt",
+        "status": "added",
+        "pr_blob": "ffb3dbe7a783bee464d02bea69c51384b6aa689e",
+        "tree_blob": "ffb3dbe7a783bee464d02bea69c51384b6aa689e",
+        "local_blob": "ffb3dbe7a783bee464d02bea69c51384b6aa689e",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_regressions_before_count_repair_execution.txt",
+        "status": "added",
+        "pr_blob": "16124ca12edfa0056882c4e9d08a1b088c8b6ed3",
+        "tree_blob": "16124ca12edfa0056882c4e9d08a1b088c8b6ed3",
+        "local_blob": "16124ca12edfa0056882c4e9d08a1b088c8b6ed3",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_regressions_before_readme_repair_execution.txt",
+        "status": "added",
+        "pr_blob": "c6ddf9a95098ea11546530b92c30e05f584a93fb",
+        "tree_blob": "c6ddf9a95098ea11546530b92c30e05f584a93fb",
+        "local_blob": "c6ddf9a95098ea11546530b92c30e05f584a93fb",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_rust_workspace_build_execution.txt",
+        "status": "added",
+        "pr_blob": "0c35985fc42295588258d6bf7211f4fdaddfa8fc",
+        "tree_blob": "0c35985fc42295588258d6bf7211f4fdaddfa8fc",
+        "local_blob": "0c35985fc42295588258d6bf7211f4fdaddfa8fc",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/numerical_before_unconditional_execution.json",
+        "status": "added",
+        "pr_blob": "38287ab66589457d536898f2477e3268d0c793a6",
+        "tree_blob": "38287ab66589457d536898f2477e3268d0c793a6",
+        "local_blob": "38287ab66589457d536898f2477e3268d0c793a6",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/numerical_before_unconditional_execution.txt",
+        "status": "added",
+        "pr_blob": "cffff9d8fb987162387626b7c3270b36d510084c",
+        "tree_blob": "cffff9d8fb987162387626b7c3270b36d510084c",
+        "local_blob": "cffff9d8fb987162387626b7c3270b36d510084c",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/numerical_execution.json",
+        "status": "added",
+        "pr_blob": "d48d6bce5505b823915196fae73f60c6c2d51e66",
+        "tree_blob": "d48d6bce5505b823915196fae73f60c6c2d51e66",
+        "local_blob": "d48d6bce5505b823915196fae73f60c6c2d51e66",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/numerical_final_execution.txt",
+        "status": "added",
+        "pr_blob": "1a62834a630db88779ac2301f10067e54adc16b9",
+        "tree_blob": "1a62834a630db88779ac2301f10067e54adc16b9",
+        "local_blob": "1a62834a630db88779ac2301f10067e54adc16b9",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/numerical_initial_execution.txt",
+        "status": "added",
+        "pr_blob": "888811eeebbad80464ee8eaefe6bdbba62d2a7bc",
+        "tree_blob": "888811eeebbad80464ee8eaefe6bdbba62d2a7bc",
+        "local_blob": "888811eeebbad80464ee8eaefe6bdbba62d2a7bc",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/oracle_execution.txt",
+        "status": "added",
+        "pr_blob": "0feede8b7e2021c88ce4a3948a0238a359294b3c",
+        "tree_blob": "0feede8b7e2021c88ce4a3948a0238a359294b3c",
+        "local_blob": "0feede8b7e2021c88ce4a3948a0238a359294b3c",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/proof_initial_execution.txt",
+        "status": "added",
+        "pr_blob": "71226ad44d13254c009b4259c4b6ccae188c4df1",
+        "tree_blob": "71226ad44d13254c009b4259c4b6ccae188c4df1",
+        "local_blob": "71226ad44d13254c009b4259c4b6ccae188c4df1",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/shared_kernel_gate_repair.json",
+        "status": "added",
+        "pr_blob": "de45ac1075b8ad8e4ea95702b927e5f18239a123",
+        "tree_blob": "de45ac1075b8ad8e4ea95702b927e5f18239a123",
+        "local_blob": "de45ac1075b8ad8e4ea95702b927e5f18239a123",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/source_custody.json",
+        "status": "added",
+        "pr_blob": "833064621ebabb2cbe1b9d044a41482dd6e34ddf",
+        "tree_blob": "833064621ebabb2cbe1b9d044a41482dd6e34ddf",
+        "local_blob": "833064621ebabb2cbe1b9d044a41482dd6e34ddf",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/source_custody_before_unconditional.json",
+        "status": "added",
+        "pr_blob": "a44a7f6f3e1da5b534466bbe817bdda52e7f2147",
+        "tree_blob": "a44a7f6f3e1da5b534466bbe817bdda52e7f2147",
+        "local_blob": "a44a7f6f3e1da5b534466bbe817bdda52e7f2147",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/theorem_types.txt",
+        "status": "added",
+        "pr_blob": "1d64a7547eefffa159cbeb012633cdad89c231cd",
+        "tree_blob": "1d64a7547eefffa159cbeb012633cdad89c231cd",
+        "local_blob": "1d64a7547eefffa159cbeb012633cdad89c231cd",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/validation.json",
+        "status": "added",
+        "pr_blob": "bf69be1bfb5c19511517f97d9a22c74db5f716f1",
+        "tree_blob": "bf69be1bfb5c19511517f97d9a22c74db5f716f1",
+        "local_blob": "bf69be1bfb5c19511517f97d9a22c74db5f716f1",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/validation_before_latest_main.json",
+        "status": "added",
+        "pr_blob": "e8468461e29964c3054411272edc734598fcd850",
+        "tree_blob": "e8468461e29964c3054411272edc734598fcd850",
+        "local_blob": "e8468461e29964c3054411272edc734598fcd850",
+        "matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125_ordered_field_calculus.md",
+        "status": "added",
+        "pr_blob": "858d2742e58724d19cc51662c46558cbbb8bbf7f",
+        "tree_blob": "858d2742e58724d19cc51662c46558cbbb8bbf7f",
+        "local_blob": "858d2742e58724d19cc51662c46558cbbb8bbf7f",
+        "matches": true
+      },
+      {
+        "path": "dag/test_gap_catalog.json",
+        "status": "modified",
+        "pr_blob": "c8d6622671f856cecd38711e7682fba0693e664e",
+        "tree_blob": "c8d6622671f856cecd38711e7682fba0693e664e",
+        "local_blob": "c8d6622671f856cecd38711e7682fba0693e664e",
+        "matches": true
+      },
+      {
+        "path": "dag/test_gap_catalog.md",
+        "status": "modified",
+        "pr_blob": "633778aa9b6450e48ddd71034cad03306f0a3e28",
+        "tree_blob": "633778aa9b6450e48ddd71034cad03306f0a3e28",
+        "local_blob": "633778aa9b6450e48ddd71034cad03306f0a3e28",
+        "matches": true
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.json",
+        "status": "modified",
+        "pr_blob": "7d02f327469e27cb7912cff856b538e6731e62e0",
+        "tree_blob": "7d02f327469e27cb7912cff856b538e6731e62e0",
+        "local_blob": "7d02f327469e27cb7912cff856b538e6731e62e0",
+        "matches": true
+      },
+      {
+        "path": "dag/tripartite_correspondence_audit.md",
+        "status": "modified",
+        "pr_blob": "733c2cabe3dcbb04b64db3202cbddaf18c3e91a5",
+        "tree_blob": "733c2cabe3dcbb04b64db3202cbddaf18c3e91a5",
+        "local_blob": "733c2cabe3dcbb04b64db3202cbddaf18c3e91a5",
+        "matches": true
+      },
+      {
+        "path": "dag/wdp_adversarial_critiques.json",
+        "status": "modified",
+        "pr_blob": "a6f678c1640a5f7a442a9a597d1cd4144e6d3e7b",
+        "tree_blob": "a6f678c1640a5f7a442a9a597d1cd4144e6d3e7b",
+        "local_blob": "a6f678c1640a5f7a442a9a597d1cd4144e6d3e7b",
+        "matches": true
+      },
+      {
+        "path": "docs/codex_spine.md",
+        "status": "modified",
+        "pr_blob": "b7d9e583e94bcdb46d582a20b1c5b7800dbf4e68",
+        "tree_blob": "b7d9e583e94bcdb46d582a20b1c5b7800dbf4e68",
+        "local_blob": "b7d9e583e94bcdb46d582a20b1c5b7800dbf4e68",
+        "matches": true
+      },
+      {
+        "path": "docs/gated_execution_receipts/test_ordered_field_calculus.json",
+        "status": "added",
+        "pr_blob": "b7c7d8c2e52fbbab02877062dd509b8966c38d6b",
+        "tree_blob": "b7c7d8c2e52fbbab02877062dd509b8966c38d6b",
+        "local_blob": "b7c7d8c2e52fbbab02877062dd509b8966c38d6b",
+        "matches": true
+      },
+      {
+        "path": "docs/lean_receipt_modules.json",
+        "status": "modified",
+        "pr_blob": "8aa04d65dc2e695f0cc5500de8d91600e4a5c55f",
+        "tree_blob": "8aa04d65dc2e695f0cc5500de8d91600e4a5c55f",
+        "local_blob": "8aa04d65dc2e695f0cc5500de8d91600e4a5c55f",
+        "matches": true
+      },
+      {
+        "path": "lakefile.toml",
+        "status": "modified",
+        "pr_blob": "1ed11d37afdae4cdfc773cbd2908f762fe753283",
+        "tree_blob": "1ed11d37afdae4cdfc773cbd2908f762fe753283",
+        "local_blob": "1ed11d37afdae4cdfc773cbd2908f762fe753283",
+        "matches": true
+      },
+      {
+        "path": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+        "status": "added",
+        "pr_blob": "109507e66b67aeb473dcc8a02ebc6fe3e61c387b",
+        "tree_blob": "109507e66b67aeb473dcc8a02ebc6fe3e61c387b",
+        "local_blob": "109507e66b67aeb473dcc8a02ebc6fe3e61c387b",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_integration/circuit_lean_receipt.json",
+        "status": "added",
+        "pr_blob": "83d1defc2f7374137f8a7b018a546d6cc984b9b4",
+        "tree_blob": "83d1defc2f7374137f8a7b018a546d6cc984b9b4",
+        "local_blob": "83d1defc2f7374137f8a7b018a546d6cc984b9b4",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_integration/s3_regression_lean_receipt.json",
+        "status": "added",
+        "pr_blob": "039daf3dbeef02ffd640bd37e2d3b2e465e7840c",
+        "tree_blob": "039daf3dbeef02ffd640bd37e2d3b2e465e7840c",
+        "local_blob": "039daf3dbeef02ffd640bd37e2d3b2e465e7840c",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_main_integration/circuit_lean_receipt.json",
+        "status": "added",
+        "pr_blob": "85352ee57ffa418405b884e6c99af5228ba616f4",
+        "tree_blob": "85352ee57ffa418405b884e6c99af5228ba616f4",
+        "local_blob": "85352ee57ffa418405b884e6c99af5228ba616f4",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_main_integration/s3_regression_lean_receipt.json",
+        "status": "added",
+        "pr_blob": "83aaf0cb5703575f0865a65590fb653408c53cea",
+        "tree_blob": "83aaf0cb5703575f0865a65590fb653408c53cea",
+        "local_blob": "83aaf0cb5703575f0865a65590fb653408c53cea",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_merged_host_integration/README.md",
+        "status": "added",
+        "pr_blob": "288cf98e460179534ed9ca505ac4a9d306d23307",
+        "tree_blob": "288cf98e460179534ed9ca505ac4a9d306d23307",
+        "local_blob": "288cf98e460179534ed9ca505ac4a9d306d23307",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_merged_host_integration/circuit_lean_receipt.json",
+        "status": "added",
+        "pr_blob": "03c9edd1037becb8a770b06035c6180242f7e565",
+        "tree_blob": "03c9edd1037becb8a770b06035c6180242f7e565",
+        "local_blob": "03c9edd1037becb8a770b06035c6180242f7e565",
+        "matches": true
+      },
+      {
+        "path": "research/products/2026-11-13_omega_products/s4/review/f2_calculus_merged_host_integration/s3_regression_lean_receipt.json",
+        "status": "added",
+        "pr_blob": "5926aeb67af21ce04171bc452ff5aac8e39d5df3",
+        "tree_blob": "5926aeb67af21ce04171bc452ff5aac8e39d5df3",
+        "local_blob": "5926aeb67af21ce04171bc452ff5aac8e39d5df3",
+        "matches": true
+      }
+    ],
+    "raw_artifacts": [
+      {
+        "path": "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+        "sha256": "ad0576a77cd0e304862f27a21023ae9257c1f5d670868fa8b6001b44e47001ff",
+        "remote_matches": true
+      },
+      {
+        "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+        "sha256": "5e4c5033b47e516bc451072a4d2a920010d9230834c6a185c6af7c1c8105594d",
+        "remote_matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/lean.json",
+        "sha256": "47dd3ed8e8ded2173e7ed0a2788cbc42d8da323ed3d5befd966d1dd9db6ca1d5",
+        "remote_matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/source_custody.json",
+        "sha256": "c422dad55aa283fb970da50460f802e3cb22aefb3fbec9e6e6e6420ec299db98",
+        "remote_matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+        "sha256": "6e9456bae73e45f29176506ac5ae07e126152c960ee531604a54ac86134d84e7",
+        "remote_matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/validation.json",
+        "sha256": "165df8d1a71072d1116885f2ae04623474b9f77503db08073950ed34d8904ed8",
+        "remote_matches": true
+      },
+      {
+        "path": "dag/derivations/09_information/der_9125/evidence/merged_host_integration.json",
+        "sha256": "d8069f3c62a7d9f21ad5e5a55dd5005cc55091d9ed9d1bc9a3f39291fa8d5f5d",
+        "remote_matches": true
+      }
+    ],
+    "hosted_workflow_runs": [],
+    "review_threads": []
+  },
+  "validation": {
+    "schema": "omega_codex.ordered_field_calculus_validation/1",
+    "status": "LOCAL_VERIFIED",
+    "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+    "omega_remote_main_commit": "dd695718a5c3a7323b4d7e0705e6c3ba151ad706",
+    "latest_main_reviewed": "dd695718a5c3a7323b4d7e0705e6c3ba151ad706",
+    "omega_parent_pr_commit": "13d55ad4a13893247e691fe51dd1f5ab07065344",
+    "scope": "In an explicitly supplied linearly ordered field with decidable comparison, strict punctured two-sided epsilon-delta limits give the constant, identity, sum, negation, difference and product derivative rules and differentiability implies continuity. A differentiable two-sided local maximum or minimum has derivative zero; relative derivatives and extrema on [0,1] lift to these results only at strict interior points. The identity at endpoint 1 has a relative maximum and derivative 1, preserving the boundary. Horner polynomials have their recursively computed derivative at every host point, with the existing rational quotient supplying an inhabited example. Forty-five Lean theorems use only propext and Quot.sound (two use no axioms), without Classical.choice or sorryAx. Exact Rust checks cover 4356 polynomial differences, 13068 epsilon-radius samples, 6561 product-rule values and 26244 product differences. Actual Lean agrees on 2169 ordered rational records; thirteen corrupted tables and thirty-two altered Lean statements are rejected. Finite execution covers the specified inputs; limit claims rely on Lean, and existence of an optimum remains unasserted. No real completion, mean-value theorem, sufficient optimum condition, final F2 import or LGGR deletion is asserted.",
+    "results": {
+      "lean": {
+        "theorems": 45,
+        "axiom_free": 2,
+        "propext_only": 23,
+        "propext_and_quot_sound": 20,
+        "classical_choice": false,
+        "sorry_ax": false,
+        "receipt_verified": true,
+        "types": "dag/derivations/09_information/der_9125/evidence/theorem_types.txt",
+        "audit": "dag/derivations/09_information/der_9125/evidence/DeclarationAudit.lean",
+        "latest_receipt_verification": {
+          "exit_code": 0,
+          "log": {
+            "path": "dag/derivations/09_information/der_9125/evidence/merged_host_lean_receipt_execution.txt",
+            "sha256": "01a6821101b8667cb829e7db20de8561307950532fd495b57b396a30d5d26e12",
+            "bytes": 4249
+          }
+        }
+      },
+      "rust": {
+        "proof_and_custody_tests": 4,
+        "numerical_tests": 4,
+        "skipped": 0,
+        "lean_mutations_rejected": 32,
+        "corrupted_tables_rejected": 13,
+        "comparison_rows": 2169,
+        "polynomial_difference_checks": 4356,
+        "epsilon_radius_samples": 13068,
+        "product_values": 6561,
+        "product_difference_checks": 26244,
+        "numerical_comparison_unconditional": true,
+        "numerical_receipt": "dag/derivations/09_information/der_9125/evidence/numerical_execution.json",
+        "gated_receipt": "docs/gated_execution_receipts/test_ordered_field_calculus.json",
+        "binding_commit": "db449e0f6f9a3fc724e8dc599bc2ce8e6df723db",
+        "bound_files": [
+          "code/rust/checks/checks_g09/tests/test_ordered_field_calculus.rs",
+          "dag/derivations/09_information/der_9125/evidence/lean.json",
+          "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+          "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+          "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+          "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+          "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "lean4/WitnessedDifference/OrderedFieldCalculus.lean"
+        ],
+        "numerical_input_files": [
+          "code/rust/src/spine/information/ordered_field_calculus.rs",
+          "lean4/WitnessedDifference/OrderedFieldCalculus.lean",
+          "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+          "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+          "lean-toolchain",
+          "dag/derivations/09_information/der_9125/evidence/CalculusOracle.lean",
+          "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "dag/derivations/09_information/der_9125/evidence/comparison.tsv",
+          "dag/derivations/09_information/der_9125/evidence/source_custody.json",
+          "dag/derivations/09_information/der_9125/evidence/lean.json",
+          "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+          "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+          "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "code/rust/Cargo.toml",
+          "code/rust/Cargo.lock"
+        ]
+      },
+      "lake_build": {
+        "exit_code": 0,
+        "jobs": 433,
+        "log": {
+          "path": "dag/derivations/09_information/der_9125/evidence/merged_host_lake_execution.txt",
+          "sha256": "e0187d5b8b6a1eeea45573859951cfe531fed55109f27e052acc86fc8069ea89",
+          "bytes": 234464
+        }
+      },
+      "required_gates": [
+        {
+          "log": "dag/derivations/09_information/der_9125/evidence/merged_host_rust_workspace_build_execution.txt",
+          "command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml --workspace",
+          "name": "rust_workspace_build",
+          "exit_code": 0,
+          "log_sha256": "f2582fdb9ef8d1a066f4b9cd893af36cafc62cd9440fc222a183bd532efa385a",
+          "tests": []
+        },
+        {
+          "log": "dag/derivations/09_information/der_9125/evidence/merged_host_fisher_compile_execution.txt",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 -p checks_g09 --test test_check_discrete_fisher --test test_discrete_fisher_mutations --no-run",
+          "name": "fisher_compile",
+          "exit_code": 0,
+          "log_sha256": "74917631d447d96ad49cd6ee116ffbb75691c83a3f780fdbff8c305a858cf410",
+          "tests": []
+        },
+        {
+          "log": "dag/derivations/09_information/der_9125/evidence/merged_host_autop_s1_execution.txt",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored",
+          "name": "autop_s1",
+          "exit_code": 0,
+          "log_sha256": "c49e8ad50ad5b9f5c6a881eaee409830f77c2ceada2b02f1dedd517ed4f26e8a",
+          "tests": [
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+            "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s",
+            "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+            "test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.33s",
+            "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s"
+          ]
+        },
+        {
+          "log": "dag/derivations/09_information/der_9125/evidence/merged_host_autop_s2_execution.txt",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2",
+          "name": "autop_s2",
+          "exit_code": 0,
+          "log_sha256": "abf72214ad09038f39cff68dcd0df675e4dcd82e207ed62605ed259fc9334281",
+          "tests": [
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+            "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 55.01s",
+            "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s",
+            "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s",
+            "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s",
+            "test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.16s",
+            "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s",
+            "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s"
+          ]
+        },
+        {
+          "log": "dag/derivations/09_information/der_9125/evidence/merged_host_autop_s3_execution.txt",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1",
+          "name": "autop_s3",
+          "exit_code": 0,
+          "log_sha256": "265e3164dd15789578824c11a97495e0d02bdf5cbd22891774a91cf5faf2c92c",
+          "tests": [
+            "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 49.76s"
+          ]
+        },
+        {
+          "log": "dag/derivations/09_information/der_9125/evidence/merged_host_atpu_s4_execution.txt",
+          "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1",
+          "name": "atpu_s4",
+          "exit_code": 0,
+          "log_sha256": "48a0aa0132f35877a4c63939d2453ba6ef170c2fc19e4af92cf1138d4d8e6138",
+          "tests": [
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+            "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s",
+            "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+            "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s",
+            "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.34s",
+            "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s",
+            "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+          ]
+        }
+      ],
+      "tripartite_audit": {
+        "exit_code": 0,
+        "summary": {
+          "total_nodes": 565,
+          "perfected_count": 458,
+          "conditionally_perfected_count": 6,
+          "non_perfected_count": 101,
+          "bucket_counts": {
+            "DERIVED": 475,
+            "OWED": 80,
+            "IMAGINED": 10
+          },
+          "facet_counts": {
+            "lean_verified": 473,
+            "lean_partial": 3,
+            "lean_missing": 89,
+            "checks_present": 476,
+            "checks_missing": 89,
+            "gated_nodes": 185,
+            "gated_execution_verified": 41,
+            "gated_recorded_under_python": 144,
+            "rust_mechanized": 244,
+            "prose_documented": 565,
+            "prose_missing": 0,
+            "nodes_with_ungated_checks": 475
+          },
+          "lean_formalized_total_theorems": 9945,
+          "lean_formalized_total_modules": 358,
+          "unique_rust_checks": 297,
+          "nodes_with_rust_checks_count": 476,
+          "rust_verified": true,
+          "rust_files_present": 769,
+          "rust_mechanized_nodes_count": 244
+        },
+        "log": {
+          "path": "dag/derivations/09_information/der_9125/evidence/merged_host_audit_execution.txt",
+          "sha256": "770be3384acf32aa13f6635a53d02daa5c95df77b13fd119f17f58d5fb8b2dbc",
+          "bytes": 313
+        }
+      },
+      "gap_catalog": {
+        "exit_code": 0,
+        "log": {
+          "path": "dag/derivations/09_information/der_9125/evidence/merged_host_catalog_execution.txt",
+          "sha256": "66e8a97a20ac2b633baba44d5a4739d2a6b54d915360ed26b0720a53fd7dec8a",
+          "bytes": 581
+        },
+        "gated_execution": "VERIFIED"
+      },
+      "graph_regressions": {
+        "tests_passed": 246,
+        "targets": [
+          {
+            "crate": "checks_g01",
+            "target": "wdp_adversarial_critiques"
+          },
+          {
+            "crate": "checks_g03",
+            "target": "test_build_dag"
+          },
+          {
+            "crate": "checks_g03",
+            "target": "test_dag_mutations"
+          },
+          {
+            "crate": "checks_g03",
+            "target": "test_adversarial_dag_stress"
+          },
+          {
+            "crate": "checks_g03",
+            "target": "test_e2e_wdp_suite"
+          },
+          {
+            "crate": "checks_g05",
+            "target": "test_derivation_dag"
+          },
+          {
+            "crate": "checks_g07",
+            "target": "test_test_gap_catalog"
+          },
+          {
+            "crate": "checks_g08",
+            "target": "test_codex_spine"
+          },
+          {
+            "crate": "checks_g09",
+            "target": "test_dag_scope_counts"
+          },
+          {
+            "crate": "checks_g09",
+            "target": "test_tripartite_correspondence_audit"
+          }
+        ],
+        "results": [
+          "test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s",
+          "test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.59s",
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.71s",
+          "test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 61.27s",
+          "test result: ok. 126 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s",
+          "test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.50s",
+          "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.97s",
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s",
+          "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s",
+          "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s"
+        ],
+        "coverage": "Eight complete targets (235 tests) passed in the broad run. After its README census failure was repaired, the two remaining targets passed (11 tests). All ten targets have successful final results; both failed attempts remain below.",
+        "broad_run_log": {
+          "path": "dag/derivations/09_information/der_9125/evidence/merged_host_regressions_before_readme_repair_execution.txt",
+          "sha256": "f7601efdc8735b0de305598067cecc31982b02f5d85dfd7c790c18f7f17aa6ca",
+          "bytes": 16903
+        },
+        "final_two_targets_log": {
+          "path": "dag/derivations/09_information/der_9125/evidence/merged_host_final_graph_execution.txt",
+          "sha256": "a6f83d7816cfd92573907f0979002822801a30ed06da2a06b55909eb420c0436",
+          "bytes": 1021
+        }
+      },
+      "atlas": {
+        "nodes": 565,
+        "check_passed": true
+      },
+      "dag_validation": {
+        "valid": true,
+        "nodes": 565,
+        "edges": 1803,
+        "admission_edges": 689,
+        "modules": 358,
+        "theorems": 9945
+      }
+    },
+    "base_integration": {
+      "original_implementation_commit": "e69b6a7cebd4ca5cb739bbc8a2056e76f0d0f081",
+      "initial_parent": "85b203f6da877533763fafde222fbedf36db8d28",
+      "repaired_host_head": "98bca733c0332e3a0674f9427ba6a7a4fb8ec7c4",
+      "source_proof_and_fixture_unchanged": true,
+      "initial_custody": "dag/derivations/09_information/der_9125/evidence/source_custody_before_unconditional.json",
+      "current_custody": "dag/derivations/09_information/der_9125/evidence/source_custody.json"
+    },
+    "repaired_attempts": [
+      {
+        "issue": "Initial numerical test layout used dependencies absent from checks_g09.",
+        "repair": "Moved numerical tests into the existing root kernel suite; Cargo manifests and dependencies were unchanged."
+      },
+      {
+        "issue": "Claim-hygiene scanners reject prove/ proved even in a boundary or review sentence.",
+        "repair": "Used direct scope wording and checked in the review metadata; validation rules unchanged."
+      },
+      {
+        "issue": "Optional Lean comparison inside the shared kernel was propagated by module-closure gate detection.",
+        "repair": "Comparison now always runs, with no optional skip. Original receipts and custody retained; new gated and numerical replay passed.",
+        "evidence": "dag/derivations/09_information/der_9125/evidence/shared_kernel_gate_repair.json"
+      },
+      {
+        "name": "Current-main census reconciliation",
+        "evidence": "dag/derivations/09_information/der_9125/evidence/merged_host_integration.json"
+      }
+    ],
+    "complete_f2_import": false,
+    "lggr_deletion_eligible": false,
+    "remote_main_import_verified": false,
+    "pr_merged": false,
+    "review": "Same-author review. No independent review asserted.",
+    "limits": [
+      "The ordered field and its decidable order are supplied. Q provides an inhabited host, without real completeness.",
+      "Finite Rust checks and executable Lean comparisons cover the specified domains; quantified epsilon-delta and extremum claims come from the Lean proofs.",
+      "The final activation-score claim F2 and the F3 mean-value/sign-crossing work remain separate.",
+      "The full Rust workspace test suite and hosted Actions were not run; required local gates and scoped tests passed."
+    ],
+    "latest_main_integration": "dag/derivations/09_information/der_9125/evidence/merged_host_integration.json",
+    "prior_validation": "dag/derivations/09_information/der_9125/evidence/validation_before_latest_main.json",
+    "final_format_repair": {
+      "reason": "Retained the destination main line endings for the two generated gap-catalog files to avoid an unrelated whole-file diff.",
+      "files": [
+        {
+          "path": "dag/test_gap_catalog.json",
+          "main_line_ending": "LF",
+          "logical_sha256": "c4c9ee1c3c11783b902bd3a78a0c78cb84babea6ce3f422cbf6a1b67d2aa3b1d",
+          "logical_text_unchanged": true
+        },
+        {
+          "path": "dag/test_gap_catalog.md",
+          "main_line_ending": "LF",
+          "logical_sha256": "f3b5f8ce4cdf07f1fe770491817252ecb21c527b098a8b798f3bab3b905e2edf",
+          "logical_text_unchanged": true
+        }
+      ]
+    }
+  },
+  "same_author_review": true,
+  "independent_review": false,
+  "post_update_preservation_tests_pending": false,
+  "post_update_preservation": {
+    "tests_passed": 7,
+    "archive_bytes_and_paths_unchanged": true,
+    "deleted_files": [],
+    "log_sha256": "1a7baba53afcecf2a8fffe65561f8e148ff861ce6b4d6b5760ba2de7954cba39"
+  }
+}

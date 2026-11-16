@@ -1,0 +1,1319 @@
+{
+  "schema_version": "1.0.0",
+  "review_date": "2026-11-13",
+  "lggr_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_commit": "53b5e882f67eac35121c11d5d64a1ed52d9f3694",
+  "preservation": "All atlas/archive bytes preserved; no package moved or deleted.",
+  "claim_unit": "One source ledger row, named manuscript statement, inherited claim, explicit supplemental assertion, definition or obligation. Overlapping manuscript/ledger records are retained as provenance, not independent theorems.",
+  "semantic_exhaustiveness": "NOT_CERTIFIED: every numbered row of each current standalone ledger is covered; named and additional manuscript claims are registered. This is not a claim that every sentence or conjunction has been atomized, or that each archived source assertion is true.",
+  "papers": [
+    {
+      "key": "lggr_i_evaluated_path_kernels",
+      "dir": "atlas/archive/papers/lggr_i_evaluated_path_kernels",
+      "ledger": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "short_key": "I",
+      "file_count": 87,
+      "manuscript_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "manuscript_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+        "manuscript_identical": true,
+        "identical": 80,
+        "different": 7,
+        "missing": 0,
+        "nonidentical_files": [
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/01_the_five_trace_phone_test.ipynb",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/02_the_evaluator_defect_trichotomy.ipynb",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/03_boundary_slices_and_composition.ipynb",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/04_why_green_evaluators_can_lie.ipynb",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/jupyter_notebooks/05_cancellation_and_poe_vs_moe.ipynb",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+            "status": "DIFFERENT"
+          }
+        ]
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: information/descent and finite succession; retain empirical protocol as research",
+      "verdict": "PARTIAL",
+      "summary": "This is central LGGR. Omega already reconstructs the Boolean/count/fiber calculus; it can own the mathematical development, but the evaluated-kernel hypotheses and empirical programme are not discharged wholesale.",
+      "candidates": [
+        "DER-162",
+        "DER-05",
+        "DER-11",
+        "DER-153",
+        "DER-344"
+      ],
+      "gaps": [
+        "G1-G4 evaluator/proposal-weighted composition needs an explicit translation to the finite path-sum development; real exponential weights and differentiation remain separate.",
+        "Do not equate the three-valued defect packet with the four-valued (local,global) verdict pair in DER-162.",
+        "F1 needs held-out prediction against the local-pass baseline with features frozen before the outcome. VIII all-green rates do not resolve it."
+      ],
+      "claim_ids": [
+        "LGGR-PI-B1",
+        "LGGR-PI-B2",
+        "LGGR-PI-B3",
+        "LGGR-PI-B4",
+        "LGGR-PI-C1",
+        "LGGR-PI-C2",
+        "LGGR-PI-D1",
+        "LGGR-PI-D2",
+        "LGGR-PI-D3",
+        "LGGR-PI-D4",
+        "LGGR-PI-E1",
+        "LGGR-PI-E2",
+        "LGGR-PI-E3",
+        "LGGR-PI-E4",
+        "LGGR-PI-E5",
+        "LGGR-PI-E6",
+        "LGGR-PI-E7",
+        "LGGR-PI-E8",
+        "LGGR-PI-E9",
+        "LGGR-PI-E10",
+        "LGGR-PI-E11",
+        "LGGR-PI-E12",
+        "LGGR-PI-E13",
+        "LGGR-PI-E14",
+        "LGGR-PI-E15",
+        "LGGR-PI-E16",
+        "LGGR-PI-E17",
+        "LGGR-PI-E18",
+        "LGGR-PI-F1",
+        "LGGR-PI-F2",
+        "LGGR-PI-F3",
+        "LGGR-PI-F4",
+        "LGGR-PI-F5",
+        "LGGR-PI-P1",
+        "LGGR-PI-P2",
+        "LGGR-PI-P3",
+        "LGGR-PI-P4",
+        "LGGR-PI-P5",
+        "LGGR-PI-P6",
+        "LGGR-PI-H1",
+        "LGGR-PI-H2a",
+        "LGGR-PI-H2b",
+        "LGGR-PI-H2c",
+        "LGGR-PI-H3",
+        "LGGR-PI-H4",
+        "LGGR-PI-H5",
+        "LGGR-PI-H6",
+        "LGGR-PI-H7",
+        "LGGR-PI-I1",
+        "LGGR-PI-I2",
+        "LGGR-PI-I3",
+        "LGGR-PI-I4",
+        "LGGR-PI-I5",
+        "LGGR-PI-I6",
+        "LGGR-PI-I7a",
+        "LGGR-PI-I7b",
+        "LGGR-PI-M-THEOREM-1",
+        "LGGR-PI-OPEN-1",
+        "LGGR-PI-OPEN-2",
+        "LGGR-PI-OPEN-3",
+        "LGGR-PI-OPEN-4",
+        "LGGR-PI-S01"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/I.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_ii_organizational_gluing",
+      "dir": "atlas/archive/papers/lggr_ii_organizational_gluing",
+      "ledger": "atlas/archive/papers/lggr_ii_organizational_gluing/lggr_ii_organizational_gluing_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+      "short_key": "II",
+      "file_count": 50,
+      "manuscript_sha256": "6456511a833d665dd6b33fa775400f3cb321301f51cd0bb693b0ba4b7de9f476",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+        "manuscript_sha256": "6456511a833d665dd6b33fa775400f3cb321301f51cd0bb693b0ba4b7de9f476",
+        "manuscript_identical": true,
+        "identical": 49,
+        "different": 1,
+        "missing": 0,
+        "nonidentical_files": [
+          {
+            "source": "atlas/archive/papers/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing/jupyter_notebooks/lggr_ii_organizational_gluing.ipynb",
+            "status": "DIFFERENT"
+          }
+        ]
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: evaluator gluing; governance fields remain an application specification",
+      "verdict": "PARTIAL",
+      "summary": "Core LGGR plus a declared organizational interpretation. The shared mathematical core belongs with Omega; organization, ownership and timing flags are additional inputs.",
+      "candidates": [
+        "DER-162",
+        "DER-05",
+        "DER-118"
+      ],
+      "gaps": [
+        "Weak recovery is not product factorization. Carry M3-M4 and their exact premises, not a generic claim that boundary sufficiency is enough.",
+        "Shapley attribution, callback validation and notebook execution are implementation contracts, not consequences of the algebra.",
+        "Governance readiness does not establish actual jurisdiction or deployment permission."
+      ],
+      "claim_ids": [
+        "LGGR-PII-M1",
+        "LGGR-PII-M2",
+        "LGGR-PII-M3",
+        "LGGR-PII-M4",
+        "LGGR-PII-M5",
+        "LGGR-PII-M6",
+        "LGGR-PII-M7",
+        "LGGR-PII-M8",
+        "LGGR-PII-M9",
+        "LGGR-PII-D1",
+        "LGGR-PII-D2",
+        "LGGR-PII-D3",
+        "LGGR-PII-I1",
+        "LGGR-PII-I2",
+        "LGGR-PII-R1",
+        "LGGR-PII-R2",
+        "LGGR-PII-M-PROPOSITION-1",
+        "LGGR-PII-M-PROPOSITION-2",
+        "LGGR-PII-M-THEOREM-3"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/II.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_iii_epk_gtla_overlay",
+      "dir": "atlas/archive/papers/lggr_iii_epk_gtla_overlay",
+      "ledger": "atlas/archive/papers/lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+      "short_key": "III",
+      "file_count": 53,
+      "manuscript_sha256": "b2efb882b72141d286b4b518a2ce37cda978ca3ccf99ddf78620cc9fbec0b008",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+        "manuscript_sha256": "b2efb882b72141d286b4b518a2ce37cda978ca3ccf99ddf78620cc9fbec0b008",
+        "manuscript_identical": true,
+        "identical": 53,
+        "different": 0,
+        "missing": 0,
+        "nonidentical_files": []
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: evaluator/fiber calculus; six-role overlay retained as a synthesis/application",
+      "verdict": "PARTIAL",
+      "summary": "The thin synthesis largely reuses I-II mathematics. It need not have an independent mathematical home in LGGR.",
+      "candidates": [
+        "DER-162",
+        "DER-05",
+        "DER-344"
+      ],
+      "gaps": [
+        "Integer reindexing is not the real exponential kernel. PL-025-6 through PL-025-9 must retain their open status.",
+        "Role labels and fixed-observation assumptions are declared, not semantic attachment or detector-adequacy proofs."
+      ],
+      "claim_ids": [
+        "LGGR-PIII-LGGR3-C01",
+        "LGGR-PIII-LGGR3-C02",
+        "LGGR-PIII-LGGR3-C03",
+        "LGGR-PIII-LGGR3-C04",
+        "LGGR-PIII-LGGR3-C05",
+        "LGGR-PIII-LGGR3-C06",
+        "LGGR-PIII-LGGR3-C07",
+        "LGGR-PIII-LGGR3-C08",
+        "LGGR-PIII-LGGR3-C09",
+        "LGGR-PIII-LGGR3-C10",
+        "LGGR-PIII-LGGR3-C11",
+        "LGGR-PIII-LGGR3-C12",
+        "LGGR-PIII-LGGR3-C13",
+        "LGGR-PIII-LGGR3-C14",
+        "LGGR-PIII-LGGR3-C15",
+        "LGGR-PIII-PL-025-6",
+        "LGGR-PIII-PL-025-7",
+        "LGGR-PIII-PL-025-8",
+        "LGGR-PIII-PL-025-9",
+        "LGGR-PIII-PL-025-1",
+        "LGGR-PIII-PL-025-2",
+        "LGGR-PIII-PL-025-3",
+        "LGGR-PIII-PL-025-4",
+        "LGGR-PIII-PL-025-5",
+        "LGGR-PIII-M-PROPOSITION-1",
+        "LGGR-PIII-M-PROPOSITION-2",
+        "LGGR-PIII-M-THEOREM-1",
+        "LGGR-PIII-M-PROPOSITION-3",
+        "LGGR-PIII-M-THEOREM-2",
+        "LGGR-PIII-M-THEOREM-3",
+        "LGGR-PIII-M-COROLLARY-3-1",
+        "LGGR-PIII-M-PROPOSITION-4",
+        "LGGR-PIII-M-PROPOSITION-5"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/III.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_iv_finite_presentations_completion_relative",
+      "dir": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative",
+      "ledger": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+      "short_key": "IV",
+      "file_count": 40,
+      "manuscript_sha256": "969c464fc11a0a25eaf3187acfbcf4e7b7ace9828eb0b8824bd9ca937c90c85d",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+        "manuscript_sha256": "969c464fc11a0a25eaf3187acfbcf4e7b7ace9828eb0b8824bd9ca937c90c85d",
+        "manuscript_identical": true,
+        "identical": 38,
+        "different": 2,
+        "missing": 0,
+        "nonidentical_files": [
+          {
+            "source": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_change_log.md",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_iv_finite_presentations_completion_relative/zenodo_metadata.json",
+            "status": "DIFFERENT"
+          }
+        ]
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: completion-relative descent and obstruction",
+      "verdict": "PARTIAL",
+      "summary": "The finite-stage versus original-carrier distinction is core LGGR and already has a direct Omega reconstruction.",
+      "candidates": [
+        "DER-163",
+        "DER-05"
+      ],
+      "gaps": [
+        "DER-163 reconstructs the integer 3x+1 tower and finite-list moving-witness criterion.",
+        "The 2-adic limit, general cofiltered compactness, Mittag-Leffler theorem and completion/reflection bridge are not supplied by that finite reconstruction.",
+        "M2 finite chains and M8 overlap identity need their own comparison; an archived copy is not an active derivation."
+      ],
+      "claim_ids": [
+        "LGGR-PIV-M1",
+        "LGGR-PIV-M2",
+        "LGGR-PIV-M3",
+        "LGGR-PIV-M4",
+        "LGGR-PIV-M5",
+        "LGGR-PIV-M6",
+        "LGGR-PIV-M7",
+        "LGGR-PIV-M8",
+        "LGGR-PIV-D1",
+        "LGGR-PIV-D2",
+        "LGGR-PIV-D3",
+        "LGGR-PIV-D4",
+        "LGGR-PIV-P1",
+        "LGGR-PIV-S1",
+        "LGGR-PIV-S2",
+        "LGGR-PIV-S3",
+        "LGGR-PIV-M-DEFINITION-2-1",
+        "LGGR-PIV-M-THEOREM-2-1",
+        "LGGR-PIV-M-THEOREM-3-1",
+        "LGGR-PIV-M-COROLLARY-3-1",
+        "LGGR-PIV-M-PROPOSITION-4-1",
+        "LGGR-PIV-M-PROPOSITION-4-2",
+        "LGGR-PIV-M-THEOREM-4-1",
+        "LGGR-PIV-M-DEFINITION-A-1",
+        "LGGR-PIV-M-THEOREM-A-1",
+        "LGGR-PIV-M-COROLLARY-A-1"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/IV.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_v_local_green_global_red",
+      "dir": "atlas/archive/papers/lggr_v_local_green_global_red",
+      "ledger": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+      "short_key": "V",
+      "file_count": 56,
+      "manuscript_sha256": "61662ba05369ffbe35bf17fd2bc017800a9cb6a65aa2e4c22c25e3f8aaf18772",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "manuscript_sha256": "0c3058f65686c2077b8cabda3c80cb7a0bd43bb205c9413f2096bbc6a6edac7d",
+        "manuscript_identical": false,
+        "identical": 51,
+        "different": 5,
+        "missing": 0,
+        "nonidentical_files": [
+          {
+            "source": "atlas/archive/papers/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/PROVENANCE.md",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/lggr_v_local_green_global_red/manifest.json",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/manifest.json",
+            "status": "DIFFERENT"
+          }
+        ]
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: observer information and repair geometry",
+      "verdict": "PARTIAL",
+      "summary": "This is directly about false-green observation. Omega has narrower active reconstructions and an archive copy, but the package is not byte-identical.",
+      "candidates": [
+        "DER-110",
+        "DER-212"
+      ],
+      "gaps": [
+        "DER-110 uses a pointed Nat-valued gauge and an integer family; it does not cover the full real seminormed system, arbitrary realizable-image soundness iff, coupled-system necessity result, or compactness recovery constant.",
+        "DER-212 covers cleared integer forms of rational diagonal/skew repair minima. The rational-to-integer bridge and real infima/square roots remain separate.",
+        "Retain the archived Mathlib proof and provenance until an exact scope-preserving reuse is demonstrated."
+      ],
+      "claim_ids": [
+        "LGGR-PV-LGR-T1",
+        "LGGR-PV-LGR-T2",
+        "LGGR-PV-LGR-MSC",
+        "LGGR-PV-LGR-T3",
+        "LGGR-PV-LGR-T4",
+        "LGGR-PV-LGR-T5",
+        "LGGR-PV-LGR-T5B",
+        "LGGR-PV-LGR-T6",
+        "LGGR-PV-LGR-R1",
+        "LGGR-PV-LGR-R2",
+        "LGGR-PV-LGR-R3",
+        "LGGR-PV-LGR-R4",
+        "LGGR-PV-M-THEOREM-1",
+        "LGGR-PV-M-THEOREM-2",
+        "LGGR-PV-M-THEOREM-3",
+        "LGGR-PV-M-THEOREM-4",
+        "LGGR-PV-M-THEOREM-5",
+        "LGGR-PV-M-THEOREM-6"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/V.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+      "dir": "atlas/archive/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+      "ledger": "atlas/archive/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+      "short_key": "VI",
+      "file_count": 45,
+      "manuscript_sha256": "70d940f17d301bfaf818a9a895bbe714f038f6211a78c72af48dea64a39a7563",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+        "manuscript_sha256": "70d940f17d301bfaf818a9a895bbe714f038f6211a78c72af48dea64a39a7563",
+        "manuscript_identical": true,
+        "identical": 44,
+        "different": 1,
+        "missing": 0,
+        "nonidentical_files": [
+          {
+            "source": "atlas/archive/papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
+            "target": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md",
+            "status": "DIFFERENT"
+          }
+        ]
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: observation kernels and adjoint probing",
+      "verdict": "PARTIAL",
+      "summary": "Direct LGGR blindness and information recovery; DER-213 supplies a substantial reconstruction.",
+      "candidates": [
+        "DER-05",
+        "DER-213"
+      ],
+      "gaps": [
+        "The paper states real results and mechanizes rational ones; DER-213 is integer with cleared denominators and a changed energy normalization.",
+        "Formalize the rescaling before declaring equivalence; preserve the real SVD cylinder bound and range/orthogonal-complement claim as separate obligations.",
+        "Full sign-cube recovery is not a theorem about random subsamples or discovering hidden kernel directions."
+      ],
+      "claim_ids": [
+        "LGGR-PVI-LGGRVI-C01",
+        "LGGR-PVI-LGGRVI-C02",
+        "LGGR-PVI-LGGRVI-C03",
+        "LGGR-PVI-LGGRVI-C04",
+        "LGGR-PVI-LGGRVI-C05",
+        "LGGR-PVI-LGGRVI-C06",
+        "LGGR-PVI-LGGRVI-C07",
+        "LGGR-PVI-M-THEOREM-1",
+        "LGGR-PVI-M-COROLLARY-1",
+        "LGGR-PVI-M-THEOREM-2",
+        "LGGR-PVI-M-THEOREM-3",
+        "LGGR-PVI-M-THEOREM-4",
+        "LGGR-PVI-M-THEOREM-5",
+        "LGGR-PVI-M-THEOREM-3-267"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/VI.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_vii_projection_residuals_and_witness_composition",
+      "dir": "atlas/archive/papers/lggr_vii_projection_residuals_and_witness_composition",
+      "ledger": "atlas/archive/papers/lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+      "short_key": "VII",
+      "file_count": 14,
+      "manuscript_sha256": "d50022822587e77a7aa80dd2e4766cc497fc5ac6cf0f24fc7c13b463e08b3f24",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "LGGR_CORE",
+      "owner": "Omega Codex: descent, histories, cochains and contextual certificates",
+      "verdict": "PARTIAL_WITH_STRONG_REUSE",
+      "summary": "A consolidation of LGGR and positive-extension results. Omega already goes beyond the local arithmetic-only CF evidence by checking rational optimality certificates.",
+      "candidates": [
+        "DER-05",
+        "DER-153",
+        "DER-208",
+        "DER-51",
+        "DER-164",
+        "DER-201",
+        "DER-219",
+        "DER-162",
+        "DER-54",
+        "DER-178"
+      ],
+      "gaps": [
+        "C12 midpoint attainment for integer predictors requires a+b=2m; rational minimax in DER-219 is a different carrier.",
+        "DER-164 derives rational packing and negative-mass optima; the local arithmetic theorem assumes them. Reuse the certificate derivation, then check the table/scale adapter.",
+        "DER-201 gives constructive packing, not an unrestricted real supremum theorem. Randomized recursion and quantum realizability remain open.",
+        "Generic left-inverse chain retraction still needs exact source-to-Omega correspondence, not just a forward preservation theorem."
+      ],
+      "claim_ids": [
+        "LGGR-PVII-C-01",
+        "LGGR-PVII-C-02",
+        "LGGR-PVII-C-03",
+        "LGGR-PVII-C-04",
+        "LGGR-PVII-C-05",
+        "LGGR-PVII-C-06",
+        "LGGR-PVII-C-07",
+        "LGGR-PVII-C-08",
+        "LGGR-PVII-C-09",
+        "LGGR-PVII-C-10",
+        "LGGR-PVII-C-11",
+        "LGGR-PVII-C-12",
+        "LGGR-PVII-C-13",
+        "LGGR-PVII-C-14",
+        "LGGR-PVII-M-DEFINITION-2-1",
+        "LGGR-PVII-M-THEOREM-2-2",
+        "LGGR-PVII-M-THEOREM-2-3",
+        "LGGR-PVII-M-THEOREM-2-4",
+        "LGGR-PVII-M-THEOREM-2-5",
+        "LGGR-PVII-M-THEOREM-3-1",
+        "LGGR-PVII-M-THEOREM-3-2",
+        "LGGR-PVII-M-THEOREM-3-3",
+        "LGGR-PVII-M-THEOREM-3-4",
+        "LGGR-PVII-M-THEOREM-4-1",
+        "LGGR-PVII-M-THEOREM-4-2",
+        "LGGR-PVII-M-THEOREM-4-3",
+        "LGGR-PVII-M-THEOREM-5-1",
+        "LGGR-PVII-M-THEOREM-5-2",
+        "LGGR-PVII-M-THEOREM-5-3",
+        "LGGR-PVII-S01",
+        "LGGR-PVII-S02"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/VII.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "lggr_viii_online_streaming_discovery_and_runtime_gluing",
+      "dir": "atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing",
+      "ledger": "atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+      "short_key": "VIII",
+      "file_count": 20,
+      "manuscript_sha256": "9ba2214cc08ef8535cb67469c850b6cd1bbda74cf20325f8bd3e2de35d50ad35",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "LGGR_CORE_WITH_EMPIRICAL_APPLICATION",
+      "owner": "Omega Codex: streaming mathematics; immutable benchmark archive with a separate runtime owner",
+      "verdict": "PARTIAL",
+      "summary": "Streaming collision/prefix mathematics is core LGGR. Live benchmark receipts and the practitioner architecture cannot be derived from mathematics.",
+      "candidates": [
+        "DER-153",
+        "DER-208",
+        "DER-162",
+        "DER-214",
+        "DER-51"
+      ],
+      "gaps": [
+        "C09 paper language mentions trees; its cited local theorem is the two-edge chain. DER-214 takes a supplied peeling order; forest-to-order existence is separate.",
+        "The G1-G4 label is abbreviated to evaluator equality in the local gluing theorem; it does not prove the full path decomposition, weight and proposal hypotheses.",
+        "The eight tasks establish recorded counts only, not unseen-state sufficiency or Volume I F1 predictive advantage.",
+        "Record the orientation adapter: the theorem uses (1,1,-1) with a forward chord; the live cyclic example uses (1,1,1)."
+      ],
+      "claim_ids": [
+        "LGGR-PVIII-C-01",
+        "LGGR-PVIII-C-02",
+        "LGGR-PVIII-C-03",
+        "LGGR-PVIII-C-04",
+        "LGGR-PVIII-C-05",
+        "LGGR-PVIII-C-06",
+        "LGGR-PVIII-C-07",
+        "LGGR-PVIII-C-08",
+        "LGGR-PVIII-C-09",
+        "LGGR-PVIII-C-10",
+        "LGGR-PVIII-C-11",
+        "LGGR-PVIII-C-12",
+        "LGGR-PVIII-C-13",
+        "LGGR-PVIII-C-14",
+        "LGGR-PVIII-M-DEFINITION-2-1",
+        "LGGR-PVIII-M-THEOREM-2-1",
+        "LGGR-PVIII-M-THEOREM-2-1-49",
+        "LGGR-PVIII-M-THEOREM-2-2",
+        "LGGR-PVIII-M-THEOREM-2-2-55",
+        "LGGR-PVIII-M-THEOREM-2-3",
+        "LGGR-PVIII-M-DEFINITION-3-1",
+        "LGGR-PVIII-M-THEOREM-3-1",
+        "LGGR-PVIII-M-THEOREM-3-2",
+        "LGGR-PVIII-M-THEOREM-3-3",
+        "LGGR-PVIII-M-THEOREM-3-4",
+        "LGGR-PVIII-M-THEOREM-3-4-99",
+        "LGGR-PVIII-M-THEOREM-3-5",
+        "LGGR-PVIII-M-THEOREM-4-1",
+        "LGGR-PVIII-M-THEOREM-4-2",
+        "LGGR-PVIII-M-THEOREM-5-1",
+        "LGGR-PVIII-M-THEOREM-5-2",
+        "LGGR-PVIII-S01",
+        "LGGR-PVIII-S02",
+        "LGGR-PVIII-S03",
+        "LGGR-PVIII-S04"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/VIII.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "003_representation_abundance_is_not_physical_authority",
+      "dir": "atlas/archive/papers/003_representation_abundance_is_not_physical_authority",
+      "ledger": "atlas/archive/papers/003_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/003_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md",
+      "short_key": "003",
+      "file_count": 46,
+      "manuscript_sha256": "d3975d23c23aaf3adbadd702eb85459a04b3b0b0e22bbe92cb90ce8a4ea202b6",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "BROADER_MATHEMATICS_WITH_LGGR_SUBRESULT",
+      "owner": "Omega Codex: report fibers, representation limits and holonomy",
+      "verdict": "PARTIAL",
+      "summary": "Observer blindness and false-green cycle witnesses fit LGGR, but family selection and physical-authority language are broader representation/epistemic questions.",
+      "candidates": [
+        "DER-05",
+        "DER-11",
+        "DER-121"
+      ],
+      "gaps": [
+        "DER-121 reconstructs signed integer-list holonomy, not the complete rational graph/closed edge-simple-cycle bridge.",
+        "Plenitude ratios, immutable family extension and unique-survivor selection are not supplied by a generic fiber theorem.",
+        "A finite selector or toy vacuum family supplies no empirical physical authority."
+      ],
+      "claim_ids": [
+        "LGGR-P003-C1",
+        "LGGR-P003-C2",
+        "LGGR-P003-C3",
+        "LGGR-P003-C14",
+        "LGGR-P003-C4",
+        "LGGR-P003-C5",
+        "LGGR-P003-C6",
+        "LGGR-P003-C7",
+        "LGGR-P003-C8",
+        "LGGR-P003-C9",
+        "LGGR-P003-C10",
+        "LGGR-P003-C11",
+        "LGGR-P003-C12",
+        "LGGR-P003-C13",
+        "LGGR-P003-M-PROPOSITION-2-1",
+        "LGGR-P003-M-THEOREM-2-2",
+        "LGGR-P003-M-PROPOSITION-2-3",
+        "LGGR-P003-M-THEOREM-3-1",
+        "LGGR-P003-M-THEOREM-3-2",
+        "LGGR-P003-M-COROLLARY-3-3"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/003.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "004_role_non_impersonation_and_authority_preservation",
+      "dir": "atlas/archive/papers/004_role_non_impersonation_and_authority_preservation",
+      "ledger": "atlas/archive/papers/004_role_non_impersonation_and_authority_preservation/role_non_impersonation_and_authority_preservation_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/004_role_non_impersonation_and_authority_preservation/role_non_impersonation_and_authority_preservation.md",
+      "short_key": "004",
+      "file_count": 62,
+      "manuscript_sha256": "4958c0cf55c9408e182ff2530d221b641a86bb06eae59b00b9735f2623dc1275",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "GENERAL_FOUNDATIONS_AND_AUTHORITY",
+      "owner": "Omega Codex: predicate descent and typed refusal; application authority contracts separately",
+      "verdict": "PARTIAL",
+      "summary": "Not primarily LGGR. The central reusable mathematics is predicate descent, constructor separation and exception composition.",
+      "candidates": [
+        "DER-118",
+        "DER-05",
+        "DER-189",
+        "TFQ-0592"
+      ],
+      "gaps": [
+        "DER-118 covers the predicate adjunction/exactness/conjunction in Iff form; function-equality composition and the operational authority reading are not carried.",
+        "A six-role/six-failure constructor bijection does not prove architectural necessity.",
+        "The five-stage capability premise, F2 fixture and Python refusal contracts need their own artifacts; do not replace them with an authorization analogy."
+      ],
+      "claim_ids": [
+        "LGGR-P004-C1",
+        "LGGR-P004-C2",
+        "LGGR-P004-C3",
+        "LGGR-P004-C4",
+        "LGGR-P004-C5",
+        "LGGR-P004-C6",
+        "LGGR-P004-C7",
+        "LGGR-P004-C8",
+        "LGGR-P004-C9",
+        "LGGR-P004-C10",
+        "LGGR-P004-C11",
+        "LGGR-P004-C12",
+        "LGGR-P004-C13",
+        "LGGR-P004-C14",
+        "LGGR-P004-M-THEOREM-1",
+        "LGGR-P004-M-PROPOSITION-1",
+        "LGGR-P004-M-THEOREM-2"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/004.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "009_conditional_density_lift_and_dual_witness_xi_functional",
+      "dir": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional",
+      "ledger": null,
+      "manuscript": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md",
+      "short_key": "009",
+      "file_count": 79,
+      "manuscript_sha256": "39b240b2592290928123eb7f457c8e0ceacfb513a59042eba77418841a6bdb37",
+      "archive_comparison": {
+        "status": "PACKAGE_CANDIDATE_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
+        "omega_directory": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional",
+        "manuscript": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/density_lift.md",
+        "manuscript_sha256": "39b240b2592290928123eb7f457c8e0ceacfb513a59042eba77418841a6bdb37",
+        "manuscript_identical": true,
+        "identical": 64,
+        "different": 8,
+        "missing": 7,
+        "nonidentical_files": [
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/.gitattributes",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/.gitattributes",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/code/deposit_paths.py",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/code/deposit_paths.py",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/code/tests/__init__.py",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/code/tests/__init__.py",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/density_lift.aux",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/density_lift.aux",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/lean4/lean-toolchain",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/LICENSE",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/LICENSE",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/LICENSE-TOOLS",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/LICENSE-TOOLS",
+            "status": "MISSING"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json",
+            "status": "DIFFERENT"
+          },
+          {
+            "source": "atlas/archive/papers/009_conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json",
+            "target": "atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json",
+            "status": "DIFFERENT"
+          }
+        ]
+      },
+      "fit": "BROADER_REPRESENTATION_MATHEMATICS",
+      "owner": "Omega Codex: obstruction duality and representation geometry",
+      "verdict": "PARTIAL",
+      "summary": "A general primal-dual alignment construction, not intrinsically local-green/global-red. Omega already holds an archive copy and reconstructs the discrete algebra.",
+      "candidates": [
+        "DER-216",
+        "DER-51"
+      ],
+      "gaps": [
+        "The rank-one real projector, trace-distance formula, compact optimal-set selector, Xi upper bound and equality case are not proved by DER-216.",
+        "The Xi=0 convention and lexicographic gate must be preserved as definitions/policies.",
+        "The current Omega package differs and lacks seven source files in the matched directory; archive copying is not complete."
+      ],
+      "claim_ids": [
+        "LGGR-P009-M-PROPOSITION-2-1",
+        "LGGR-P009-M-THEOREM-4-1",
+        "LGGR-P009-M-COROLLARY-4-2",
+        "LGGR-P009-S01",
+        "LGGR-P009-S02",
+        "LGGR-P009-S03",
+        "LGGR-P009-S04",
+        "LGGR-P009-S05",
+        "LGGR-P009-S06",
+        "LGGR-P009-S07",
+        "LGGR-P009-S08",
+        "LGGR-P009-S09",
+        "LGGR-P009-S10",
+        "LGGR-P009-S11",
+        "LGGR-P009-S12"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/009.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "013_operator_lifts_trace_metrics_and_representation_limits",
+      "dir": "atlas/archive/papers/013_operator_lifts_trace_metrics_and_representation_limits",
+      "ledger": "atlas/archive/papers/013_operator_lifts_trace_metrics_and_representation_limits/operator_lifts_trace_metrics_and_representation_limits_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/013_operator_lifts_trace_metrics_and_representation_limits/operator_lifts_trace_metrics_and_representation_limits_monograph.md",
+      "short_key": "013",
+      "file_count": 45,
+      "manuscript_sha256": "3523680c105e3b1c958fa854371f33fccae76ce254dda5c0e034c6d9a2cb0357",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "BROADER_REPRESENTATION_MATHEMATICS",
+      "owner": "Omega Codex: representation fibers and operator/trace geometry",
+      "verdict": "PARTIAL",
+      "summary": "A representation-loss paper with obstruction examples. It belongs in a broader Omega Atlas rather than requiring LGGR as its mathematical owner.",
+      "candidates": [
+        "DER-216",
+        "DER-05",
+        "DER-51"
+      ],
+      "gaps": [
+        "Integer absolute-weight and trace-gap identities do not establish the real punctured-line fiber, real trace metric, local charts or topological no-global-sign-selection theorem.",
+        "The real norm/quotient bounds and priority policy need separate records; factorization alone does not construct the density lift."
+      ],
+      "claim_ids": [
+        "LGGR-P013-C01",
+        "LGGR-P013-C02",
+        "LGGR-P013-C03",
+        "LGGR-P013-C04",
+        "LGGR-P013-C05",
+        "LGGR-P013-C06",
+        "LGGR-P013-C07",
+        "LGGR-P013-M-SPECIFICATION-2-1",
+        "LGGR-P013-M-PROPOSITION-2-2",
+        "LGGR-P013-M-DEFINITION-3-1",
+        "LGGR-P013-M-PROPOSITION-3-1",
+        "LGGR-P013-M-DEFINITION-4-1",
+        "LGGR-P013-M-THEOREM-4-1",
+        "LGGR-P013-M-PROPOSITION-4-2",
+        "LGGR-P013-M-THEOREM-4-3",
+        "LGGR-P013-S01",
+        "LGGR-P013-S02"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/013.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+      "dir": "atlas/archive/papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics",
+      "ledger": null,
+      "manuscript": "atlas/archive/papers/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/constraint_regulation.md",
+      "short_key": "018",
+      "file_count": 49,
+      "manuscript_sha256": "e68bf550e9a6da50d05af1fd9cf82ea2ef4b9550aa5eaba3bd0b987a798ecf74",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "APPLICATION_POLICY_WITH_MATHEMATICAL_CORE",
+      "owner": "Omega Codex: cochain residual inequality; candidate-selection policy as application specification",
+      "verdict": "PARTIAL",
+      "summary": "The residual inequality is reusable general mathematics. The ranking weights, tolerance bands and dimension penalty are policy choices.",
+      "candidates": [
+        "DER-51",
+        "DER-54"
+      ],
+      "gaps": [
+        "Carry the real operator-norm bridge separately from integer/cleared bounds.",
+        "No active equivalent of the complete ranking/ratio/expansion policy was established.",
+        "The deletion counterexample and nontermination boundary must survive migration; a low ratio is not preservation of constraints."
+      ],
+      "claim_ids": [
+        "LGGR-P018-M-PROPOSITION-2-1",
+        "LGGR-P018-M-COUNTEREXAMPLE-3-1",
+        "LGGR-P018-M-PROPOSITION-4-1",
+        "LGGR-P018-S01",
+        "LGGR-P018-S02",
+        "LGGR-P018-S03",
+        "LGGR-P018-S04",
+        "LGGR-P018-S05",
+        "LGGR-P018-S06",
+        "LGGR-P018-S07",
+        "LGGR-P018-S08"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/018.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "019_observer_robust_control_of_obstruction_diagnostics",
+      "dir": "atlas/archive/papers/019_observer_robust_control_of_obstruction_diagnostics",
+      "ledger": null,
+      "manuscript": "atlas/archive/papers/019_observer_robust_control_of_obstruction_diagnostics/observer_control.md",
+      "short_key": "019",
+      "file_count": 78,
+      "manuscript_sha256": "8240b49b7e9dbb5f6287244437d91de9c1ee5731189b922f3fbf47d29889891a",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "APPLICATION_POLICY_WITH_LGGR_CORE",
+      "owner": "Omega Codex: observer coverage; finite controller policy separately",
+      "verdict": "PARTIAL",
+      "summary": "The coverage/blindness distinction is relevant LGGR; the controller itself is an application on supplied observers.",
+      "candidates": [
+        "DER-151",
+        "DER-51"
+      ],
+      "gaps": [
+        "DER-151 covers raw integer weighted norms and a supplied-potential counterexample, not residual minimization over arbitrary real quotient LPs.",
+        "Coverage does not stop transfer; per-step tolerance may accumulate without bound.",
+        "The numerical LP, shape-only DB validation and ceiling margins remain implementation obligations."
+      ],
+      "claim_ids": [
+        "LGGR-P019-M-PROPOSITION-4-1",
+        "LGGR-P019-M-COUNTEREXAMPLE-4-2",
+        "LGGR-P019-M-PROPOSITION-4-3",
+        "LGGR-P019-S01",
+        "LGGR-P019-S02",
+        "LGGR-P019-S03",
+        "LGGR-P019-S04",
+        "LGGR-P019-S05",
+        "LGGR-P019-S06",
+        "LGGR-P019-S07",
+        "LGGR-P019-S08",
+        "LGGR-P019-S09",
+        "LGGR-P019-S10"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/019.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "026_operator_proposal_layer_for_finite_l1_obstruction_systems",
+      "dir": "atlas/archive/papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems",
+      "ledger": null,
+      "manuscript": "atlas/archive/papers/026_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md",
+      "short_key": "026",
+      "file_count": 78,
+      "manuscript_sha256": "f255ebb9d3c1e3b026d626e573e07912ebf7bb82e7dcd92cd78f5bc72314bab1",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "LGGR_AND_GENERAL_TRANSFORMATION_THEORY",
+      "owner": "Omega Codex: behavioral quotient, graph obstruction and composable histories",
+      "verdict": "PARTIAL",
+      "summary": "Continuation-stable equivalence is general transition/observation mathematics; its graph examples are central LGGR. Prefer Omega as the common mathematical owner.",
+      "candidates": [
+        "DER-39",
+        "DER-31",
+        "DER-51",
+        "DER-214"
+      ],
+      "gaps": [
+        "DER-39 provides the greatest invariant relation/observable quotient route; attach an explicit adapter from the paper transformation family.",
+        "General real graph exactness/minimum existence, scalar solver correctness, vector-valued norms and skew-matrix closure remain separate claims.",
+        "Diagnostic equality does not establish executable endpoint matching, constraint preservation or termination."
+      ],
+      "claim_ids": [
+        "LGGR-P026-M-THEOREM-2-1",
+        "LGGR-P026-M-PROPOSITION-4-1",
+        "LGGR-P026-M-THEOREM-6-1",
+        "LGGR-P026-S01",
+        "LGGR-P026-S02",
+        "LGGR-P026-S03",
+        "LGGR-P026-S04",
+        "LGGR-P026-S05",
+        "LGGR-P026-S06",
+        "LGGR-P026-S07",
+        "LGGR-P026-S08",
+        "LGGR-P026-S09",
+        "LGGR-P026-S10",
+        "LGGR-P026-S11",
+        "LGGR-P026-S12",
+        "LGGR-P026-S13",
+        "LGGR-P026-S14"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/026.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
+      "dir": "atlas/archive/papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems",
+      "ledger": "atlas/archive/papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_monograph.md",
+      "short_key": "027",
+      "file_count": 36,
+      "manuscript_sha256": "39dc21a60264b525296d1ff3485205524d6fc3b556451b424ad2b15d0042d59f",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "GENERAL_FOUNDATIONS_AND_AUTHORITY",
+      "owner": "Omega Codex: typed evidence/authority separation; archival application audit",
+      "verdict": "NOT_A_WHOLE_PAPER_DERIVATION",
+      "summary": "This is an authority-interface paper with a cochain bridge, not an LGGR core paper.",
+      "candidates": [
+        "TFQ-0592",
+        "TFQ-0570",
+        "TFQ-0684",
+        "DER-189",
+        "DER-51"
+      ],
+      "gaps": [
+        "Coproduct separation is a property of the declared type; Boolean guards do not produce real detector, replay or exhaustion certificates.",
+        "AF-03 explicitly records an unsatisfiable no-evidence premise; the historical vacuity cannot become a firewall proof by moving files.",
+        "Categorical federation/coherence, external trust-root adequacy and missing Kaggle evidence are independent open or artifact-dependent claims.",
+        "The Definition 2.1 parenthetical restricting non-repairability certificates to nonzero H^1 is too narrow: a nonzero Q^1 class also certifies non-repairability when d1 is nonzero."
+      ],
+      "claim_ids": [
+        "LGGR-P027-AF-01",
+        "LGGR-P027-AF-02",
+        "LGGR-P027-AF-03",
+        "LGGR-P027-AF-04",
+        "LGGR-P027-AF-05",
+        "LGGR-P027-AF-06",
+        "LGGR-P027-AF-07",
+        "LGGR-P027-AF-08",
+        "LGGR-P027-AF-09",
+        "LGGR-P027-AF-20",
+        "LGGR-P027-AF-21",
+        "LGGR-P027-AF-22",
+        "LGGR-P027-AF-23",
+        "LGGR-P027-AF-24",
+        "LGGR-P027-AF-10",
+        "LGGR-P027-AF-11",
+        "LGGR-P027-AF-12",
+        "LGGR-P027-AF-13",
+        "LGGR-P027-AF-14",
+        "LGGR-P027-AF-15",
+        "LGGR-P027-AF-16",
+        "LGGR-P027-AF-17",
+        "LGGR-P027-AF-18",
+        "LGGR-P027-AF-19",
+        "LGGR-P027-M-DEFINITION-2-1",
+        "LGGR-P027-M-THEOREM-0-1",
+        "LGGR-P027-M-DEFINITION-2-2",
+        "LGGR-P027-M-THEOREM-3-1",
+        "LGGR-P027-M-THEOREM-3-2",
+        "LGGR-P027-O-80",
+        "LGGR-P027-O-81",
+        "LGGR-P027-O-82",
+        "LGGR-P027-O-83",
+        "LGGR-P027-O-84",
+        "LGGR-P027-PL-024-1",
+        "LGGR-P027-PL-024-2",
+        "LGGR-P027-PL-024-3",
+        "LGGR-P027-PL-024-4",
+        "LGGR-P027-PL-024-5",
+        "LGGR-P027-PL-024-6",
+        "LGGR-P027-PL-024-7",
+        "LGGR-P027-PL-024-8",
+        "LGGR-P027-PL-024-9"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/027.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "028_finite_authority_and_non_terminal_computation",
+      "dir": "atlas/archive/papers/028_finite_authority_and_non_terminal_computation",
+      "ledger": "atlas/archive/papers/028_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/028_finite_authority_and_non_terminal_computation/finite_authority_and_non_terminal_computation_monograph.md",
+      "short_key": "028",
+      "file_count": 36,
+      "manuscript_sha256": "a7af57ec39e56b87c1a9c4a8b4a44d52219931055bb0874c67947e92d6c9bd2b",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "GENERAL_FOUNDATIONS_AND_AUTHORITY",
+      "owner": "Omega Codex: computation and authorization boundaries; imported LLM programme as scoped research",
+      "verdict": "NOT_A_WHOLE_PAPER_DERIVATION",
+      "summary": "A broad synthesis. Its finite flag/fiber results can be reused, but this paper is not a theorem that computation or halting creates authority.",
+      "candidates": [
+        "DER-189",
+        "DER-190",
+        "DER-05",
+        "DER-162"
+      ],
+      "gaps": [
+        "Retain FA-D3A eight-gate mismatch, FA-D3B declared necessity, FA-D3C refused Boolean sufficiency and FA-D4 open minimality.",
+        "The fifteen inherited LLM claims require their own homes/evidence; no general dominance, scaling, benchmark-transfer or retry-probability result follows from the finite flags.",
+        "HaltStatus.authority is an enumeration constructor, not the dependent Authority_D object."
+      ],
+      "claim_ids": [
+        "LGGR-P028-FA-A1",
+        "LGGR-P028-FA-A2",
+        "LGGR-P028-FA-A3",
+        "LGGR-P028-FA-A4",
+        "LGGR-P028-FA-B1",
+        "LGGR-P028-FA-B1A",
+        "LGGR-P028-FA-B2",
+        "LGGR-P028-FA-B3",
+        "LGGR-P028-FA-B4",
+        "LGGR-P028-FA-C1",
+        "LGGR-P028-FA-C1A",
+        "LGGR-P028-FA-C2",
+        "LGGR-P028-FA-C3",
+        "LGGR-P028-FA-D1",
+        "LGGR-P028-FA-D2",
+        "LGGR-P028-FA-D3",
+        "LGGR-P028-FA-D3A",
+        "LGGR-P028-FA-D3B",
+        "LGGR-P028-FA-D3C",
+        "LGGR-P028-FA-D4",
+        "LGGR-P028-FA-D5",
+        "LGGR-P028-FA-D6",
+        "LGGR-P028-FA-D7",
+        "LGGR-P028-FA-D8",
+        "LGGR-P028-FA-D9",
+        "LGGR-P028-FA-D10",
+        "LGGR-P028-FA-D11",
+        "LGGR-P028-FA-D12",
+        "LGGR-P028-FA-D13",
+        "LGGR-P028-FA-D14",
+        "LGGR-P028-FA-D16",
+        "LGGR-P028-FA-D15",
+        "LGGR-P028-Layered-Authority-Framework-T15",
+        "LGGR-P028-S01",
+        "LGGR-P028-M-T1",
+        "LGGR-P028-M-T2",
+        "LGGR-P028-M-T3",
+        "LGGR-P028-M-T4",
+        "LGGR-P028-M-T5",
+        "LGGR-P028-M-T6",
+        "LGGR-P028-M-T7",
+        "LGGR-P028-M-T8",
+        "LGGR-P028-M-T9",
+        "LGGR-P028-M-T10",
+        "LGGR-P028-M-T11",
+        "LGGR-P028-M-T12",
+        "LGGR-P028-M-T13",
+        "LGGR-P028-M-T14",
+        "LGGR-P028-M-T15",
+        "LGGR-P028-O-86",
+        "LGGR-P028-O-87",
+        "LGGR-P028-O-93",
+        "LGGR-P028-O-94",
+        "LGGR-P028-O-95",
+        "LGGR-P028-O-96",
+        "LGGR-P028-O-97",
+        "LGGR-P028-O-98"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/028.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "029_the_anomalon_boundary",
+      "dir": "atlas/archive/papers/029_the_anomalon_boundary",
+      "ledger": "atlas/archive/papers/029_the_anomalon_boundary/the_anomalon_boundary_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/029_the_anomalon_boundary/the_anomalon_boundary_monograph.md",
+      "short_key": "029",
+      "file_count": 37,
+      "manuscript_sha256": "671290551d67c60338b10d2c4df58b0a821b38c7be0798ff39564473ff7b81f4",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "FOUNDATIONAL_PROPOSAL_NOT_LGGR_CORE",
+      "owner": "Omega Codex: historical foundations/hypotheses with explicit admissions",
+      "verdict": "NOT_A_WHOLE_PAPER_DERIVATION",
+      "summary": "This belongs in the foundational research archive. Its posited Real0 channels and ontological priority conjecture are not derived by the LGGR mathematics.",
+      "candidates": [
+        "DER-54",
+        "DER-51",
+        "TFQ-0592"
+      ],
+      "gaps": [
+        "Real0 and the five axioms are supplied data; HasAuthority implies descent by definition.",
+        "The ten-role completeness result is a conjunction of flags, not metaphysical necessity.",
+        "Only the concrete cycle/filled-triangle and finite continuation cases have a direct mathematical reuse route; primitive-difference priority, carrier origin and lift preservation remain open."
+      ],
+      "claim_ids": [
+        "LGGR-P029-C1",
+        "LGGR-P029-C2",
+        "LGGR-P029-C3",
+        "LGGR-P029-C4",
+        "LGGR-P029-C5",
+        "LGGR-P029-C6",
+        "LGGR-P029-C7",
+        "LGGR-P029-C8",
+        "LGGR-P029-C9",
+        "LGGR-P029-C10",
+        "LGGR-P029-C11",
+        "LGGR-P029-C12",
+        "LGGR-P029-C13",
+        "LGGR-P029-C14",
+        "LGGR-P029-C15",
+        "LGGR-P029-C16",
+        "LGGR-P029-C17",
+        "LGGR-P029-COSMO-002",
+        "LGGR-P029-S01",
+        "LGGR-P029-SL-1",
+        "LGGR-P029-SL-2",
+        "LGGR-P029-SL-3",
+        "LGGR-P029-SL-4",
+        "LGGR-P029-SL-5",
+        "LGGR-P029-SL-6",
+        "LGGR-P029-SL-7",
+        "LGGR-P029-SL-8"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/029.md",
+      "full_subsumption_established": false
+    },
+    {
+      "key": "030_authority_firewall_and_verification_limits",
+      "dir": "atlas/archive/papers/030_authority_firewall_and_verification_limits",
+      "ledger": "atlas/archive/papers/030_authority_firewall_and_verification_limits/authority_firewall_and_verification_limits_claim_ledger.md",
+      "manuscript": "atlas/archive/papers/030_authority_firewall_and_verification_limits/authority_firewall_and_verification_limits_monograph.md",
+      "short_key": "030",
+      "file_count": 26,
+      "manuscript_sha256": "1cdbddea79817d427e561cb6079d85266c400bbb04865b4f4cdd12bf9291c2f8",
+      "archive_comparison": {
+        "status": "NO_SAME_NAMED_MANUSCRIPT_FOUND",
+        "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content."
+      },
+      "fit": "GENERAL_FOUNDATIONS_AND_VERIFICATION",
+      "owner": "Omega Codex: finite calibration mathematics; capability/security implementation separately",
+      "verdict": "PARTIAL",
+      "summary": "Finite representative calibration is a strong reusable theorem already reconstructed in Omega. Most other claims are security and runtime implementation contracts.",
+      "candidates": [
+        "DER-119",
+        "DER-189",
+        "TFQ-0592"
+      ],
+      "gaps": [
+        "DER-119 assumes a declared finite partition and class-constant spec/detector. Its minimum-count statement needs position-wise disjointness, not merely different class values.",
+        "HMAC/witness encapsulation and hostile-runtime guarantees require an implementation/threat-model review; constructor disjointness cannot supply them.",
+        "Ed25519 and PFP host-proxy integration remain explicit open obligations."
+      ],
+      "claim_ids": [
+        "LGGR-P030-AVF-030-C01",
+        "LGGR-P030-AVF-030-C02",
+        "LGGR-P030-AVF-030-C03",
+        "LGGR-P030-AVF-030-C04",
+        "LGGR-P030-AVF-030-C05",
+        "LGGR-P030-AVF-030-C06",
+        "LGGR-P030-AVF-030-C07",
+        "LGGR-P030-AVF-030-C08",
+        "LGGR-P030-AVF-030-C09",
+        "LGGR-P030-AVF-030-C10",
+        "LGGR-P030-AVF-030-C11",
+        "LGGR-P030-AVF-030-C12",
+        "LGGR-P030-AVF-030-C13",
+        "LGGR-P030-OBL-AVF-01",
+        "LGGR-P030-OBL-AVF-02",
+        "LGGR-P030-OBL-AVF-03"
+      ],
+      "derivation_review": "dag/derivations/11_archive_papers/papers/030.md",
+      "full_subsumption_established": false
+    }
+  ]
+}
