@@ -1,142 +1,181 @@
-import Std
-import Init.Grind.Ordered.Rat
+import WitnessedDifference.FiniteHermitianization
 
 /-!
-Exact comparison propagation, over core `Rat`. Finite combinations are lists
-of coefficient/label pairs: repetitions and zero coefficients are permitted.
-No completion or physical state-space premise is used.
+Exact comparison propagation, over the constructive rational quotient `Q` of
+`FiniteHermitianization` (core `Rat` lemmas depend on `Classical.choice`).
+Finite combinations are lists of coefficient/label pairs: repetitions and zero
+coefficients are permitted. No completion or physical state-space premise is
+used. Lean core only; the axioms are `propext` and `Quot.sound`.
 -/
 namespace ComparisonPropagation
-attribute [local simp] Rat.zero_add Rat.add_zero Rat.zero_mul Rat.mul_zero Rat.one_mul Rat.mul_one
+open WitnessedDifference.FiniteHermitianization
 
-theorem affine_nonnegative_forall_forces_zero (beta gamma : Rat)
-    (h : ∀ t : Rat, 0 ≤ gamma + 2 * t * beta) : beta = 0 := by
+theorem affine_nonnegative_forall_forces_zero (beta gamma : Q)
+    (h : ∀ t : Q, 0 ≤ gamma + 2 * t * beta) : beta = 0 := by
   by_cases hn : beta = 0
   · exact hn
   apply False.elim
+  have h2 : (2 : Q) * beta ≠ 0 := Q.mul_ne_zero (by decide) hn
   have hh := h (-(gamma + 1) / (2 * beta))
   have he : gamma + 2 * (-(gamma + 1) / (2 * beta)) * beta = -1 := by
-    grind
+    rw [Q.mul_comm 2, Q.mul_assoc, Q.div_mul_cancel h2]
+    rat_ring
   rw [he] at hh
-  contradiction
+  exact absurd hh (by decide)
 
-abbrev Combo (X : Type u) := List (Rat × X)
+abbrev Combo (X : Type u) := List (Q × X)
 
-def pair (K : X → X → Rat) : Combo X → Combo X → Rat
+def pair (K : X → X → Q) : Combo X → Combo X → Q
   | [], _ => 0
   | (a,x) :: xs, ys => a * ys.foldr (fun ay s => ay.1 * K x ay.2 + s) 0 + pair K xs ys
 
-def scale (t : Rat) (xs : Combo X) : Combo X := xs.map (fun ax => (t * ax.1, ax.2))
+def scale (t : Q) (xs : Combo X) : Combo X := xs.map (fun ax => (t * ax.1, ax.2))
 def push (S : X → X) (xs : Combo X) : Combo X := xs.map (fun ax => (ax.1, S ax.2))
-def KernelPSD (K : X → X → Rat) : Prop := ∀ xs : Combo X, 0 ≤ pair K xs xs
-def Symmetric (K : X → X → Rat) : Prop := ∀ x y, K x y = K y x
+def KernelPSD (K : X → X → Q) : Prop := ∀ xs : Combo X, 0 ≤ pair K xs xs
+def Symmetric (K : X → X → Q) : Prop := ∀ x y, K x y = K y x
 
-@[simp] theorem pair_nil_right (K : X → X → Rat) (xs : Combo X) : pair K xs [] = 0 := by
+/-- The fold that `pair` applies to its right argument. -/
+abbrev row (K : X → X → Q) (x : X) (ys : Combo X) : Q :=
+  ys.foldr (fun ay s => ay.1 * K x ay.2 + s) 0
+
+theorem pair_cons (K : X → X → Q) (a : Q) (x : X) (xs ys : Combo X) :
+    pair K ((a,x) :: xs) ys = a * row K x ys + pair K xs ys := rfl
+
+theorem row_cons (K : X → X → Q) (x : X) (b : Q) (y : X) (ys : Combo X) :
+    row K x ((b,y) :: ys) = b * K x y + row K x ys := rfl
+
+@[simp] theorem pair_nil_right (K : X → X → Q) (xs : Combo X) : pair K xs [] = 0 := by
   induction xs with
   | nil => rfl
-  | cons ax xs ih => simp [pair, ih]
+  | cons ax xs ih =>
+    obtain ⟨a, x⟩ := ax
+    rw [pair_cons, ih]
+    show a * 0 + 0 = 0
+    rat_ring
 
-theorem pair_append_left (K : X → X → Rat) (xs ys zs : Combo X) :
+theorem pair_append_left (K : X → X → Q) (xs ys zs : Combo X) :
     pair K (xs ++ ys) zs = pair K xs zs + pair K ys zs := by
   induction xs with
-  | nil => simp [pair]
-  | cons ax xs ih => simp [pair, ih, Rat.add_assoc]
+  | nil => exact (Q.zero_add _).symm
+  | cons ax xs ih =>
+    obtain ⟨a, x⟩ := ax
+    rw [List.cons_append, pair_cons, pair_cons, ih, Q.add_assoc]
 
-theorem fold_append (K : X → X → Rat) (x : X) (ys zs : Combo X) :
-    (ys ++ zs).foldr (fun ay s => ay.1 * K x ay.2 + s) 0 =
-    ys.foldr (fun ay s => ay.1 * K x ay.2 + s) 0 +
-    zs.foldr (fun ay s => ay.1 * K x ay.2 + s) 0 := by
+theorem fold_append (K : X → X → Q) (x : X) (ys zs : Combo X) :
+    row K x (ys ++ zs) = row K x ys + row K x zs := by
   induction ys with
-  | nil => simp
-  | cons ay ys ih => simp [ih, Rat.add_assoc]
+  | nil => exact (Q.zero_add _).symm
+  | cons ay ys ih =>
+    obtain ⟨b, y⟩ := ay
+    rw [List.cons_append, row_cons, row_cons, ih, Q.add_assoc]
 
-theorem pair_append_right (K : X → X → Rat) (xs ys zs : Combo X) :
+theorem pair_append_right (K : X → X → Q) (xs ys zs : Combo X) :
     pair K xs (ys ++ zs) = pair K xs ys + pair K xs zs := by
   induction xs with
-  | nil => simp [pair]
-  | cons ax xs ih => simp only [pair, fold_append, ih]; grind
+  | nil => exact (Q.add_zero _).symm
+  | cons ax xs ih =>
+    obtain ⟨a, x⟩ := ax
+    rw [pair_cons, pair_cons, pair_cons, fold_append, ih]
+    rat_ring
 
-theorem pair_scale_left (K : X → X → Rat) (t : Rat) (xs ys : Combo X) :
+theorem pair_scale_left (K : X → X → Q) (t : Q) (xs ys : Combo X) :
     pair K (scale t xs) ys = t * pair K xs ys := by
   induction xs with
-  | nil => simp [scale, pair]
-  | cons ax xs ih => simp only [scale, List.map_cons, pair] at *; grind
+  | nil => exact (Q.mul_zero t).symm
+  | cons ax xs ih =>
+    obtain ⟨a, x⟩ := ax
+    change pair K ((t * a, x) :: scale t xs) ys = _
+    rw [pair_cons, pair_cons, ih]
+    rat_ring
 
-theorem fold_scale (K : X → X → Rat) (x : X) (t : Rat) (ys : Combo X) :
-    (scale t ys).foldr (fun ay s => ay.1 * K x ay.2 + s) 0 =
-    t * ys.foldr (fun ay s => ay.1 * K x ay.2 + s) 0 := by
+theorem fold_scale (K : X → X → Q) (x : X) (t : Q) (ys : Combo X) :
+    row K x (scale t ys) = t * row K x ys := by
   induction ys with
-  | nil => simp [scale]
-  | cons ay ys ih => simp only [scale, List.map_cons, List.foldr_cons] at *; grind
+  | nil => exact (Q.mul_zero t).symm
+  | cons ay ys ih =>
+    obtain ⟨b, y⟩ := ay
+    change row K x ((t * b, y) :: scale t ys) = _
+    rw [row_cons, row_cons, ih]
+    rat_ring
 
-theorem pair_scale_right (K : X → X → Rat) (t : Rat) (xs ys : Combo X) :
+theorem pair_scale_right (K : X → X → Q) (t : Q) (xs ys : Combo X) :
     pair K xs (scale t ys) = t * pair K xs ys := by
   induction xs with
-  | nil => simp [pair]
-  | cons ax xs ih => simp only [pair, fold_scale, ih]; grind
+  | nil => exact (Q.mul_zero t).symm
+  | cons ax xs ih =>
+    obtain ⟨a, x⟩ := ax
+    rw [pair_cons, pair_cons, fold_scale, ih]
+    rat_ring
 
-theorem pair_single_left (K : X → X → Rat) (a : Rat) (x : X) (ys : Combo X) :
-    pair K [(a,x)] ys = a * ys.foldr (fun ay s => ay.1 * K x ay.2 + s) 0 := by
-  simp [pair]
+theorem pair_single_left (K : X → X → Q) (a : Q) (x : X) (ys : Combo X) :
+    pair K [(a,x)] ys = a * row K x ys := Q.add_zero _
 
-theorem pair_single_symm (K : X → X → Rat) (hs : Symmetric K)
-    (a : Rat) (x : X) (ys : Combo X) : pair K [(a,x)] ys = pair K ys [(a,x)] := by
+theorem pair_single_symm (K : X → X → Q) (hs : Symmetric K)
+    (a : Q) (x : X) (ys : Combo X) : pair K [(a,x)] ys = pair K ys [(a,x)] := by
   induction ys with
-  | nil => simp [pair]
+  | nil => rw [pair_nil_right]; rfl
   | cons ay ys ih =>
-    simp only [List.foldr_cons, pair, List.foldr_nil, Rat.add_zero] at *
-    have hh := hs x ay.2
-    grind
+    obtain ⟨b, y⟩ := ay
+    rw [pair_single_left] at ih ⊢
+    rw [row_cons, pair_cons, ← ih, hs x y]
+    show a * (b * K y x + row K x ys) = b * (a * K y x + 0) + a * row K x ys
+    rat_ring
 
-theorem pair_symm (K : X → X → Rat) (hs : Symmetric K) (xs ys : Combo X) :
+theorem pair_symm (K : X → X → Q) (hs : Symmetric K) (xs ys : Combo X) :
     pair K xs ys = pair K ys xs := by
   induction xs with
-  | nil => simp [pair]
+  | nil => exact (pair_nil_right K ys).symm
   | cons ax xs ih =>
-    have h := pair_append_right K ys [ax] xs
-    have hh := pair_single_symm K hs ax.1 ax.2 ys
-    simp only [List.singleton_append, pair_single_left] at h hh
-    simp only [pair]
-    rw [h, ← hh, ← ih]
+    obtain ⟨a, x⟩ := ax
+    have h := pair_append_right K ys [(a,x)] xs
+    rw [List.singleton_append] at h
+    rw [h, ← pair_single_symm K hs a x ys, pair_single_left, pair_cons, ih]
 
-theorem null_pairing (K : X → X → Rat) (hs : Symmetric K) (hp : KernelPSD K)
+theorem null_pairing (K : X → X → Q) (hs : Symmetric K) (hp : KernelPSD K)
     (xs ys : Combo X) (hz : pair K xs xs = 0) : pair K xs ys = 0 := by
   apply affine_nonnegative_forall_forces_zero (pair K xs ys) (pair K ys ys)
   intro t
   have h := hp (scale t xs ++ ys)
-  simp only [pair_append_left, pair_append_right, pair_scale_left, pair_scale_right] at h
-  rw [hz, pair_symm K hs ys xs] at h
-  grind
+  rw [pair_append_left, pair_append_right, pair_append_right, pair_scale_left,
+    pair_scale_left, pair_scale_right, pair_scale_right, hz,
+    pair_symm K hs ys xs] at h
+  have he : t * (t * 0) + t * pair K xs ys + (t * pair K xs ys + pair K ys ys) =
+      pair K ys ys + 2 * t * pair K xs ys := by rat_ring
+  rw [he] at h
+  exact h
 
-theorem fold_push (K : X → X → Rat) (S : X → X)
+theorem fold_push (K : X → X → Q) (S : X → X)
     (hc : ∀ x y, K (S x) (S y) = K x y) (x : X) (ys : Combo X) :
-    (push S ys).foldr (fun ay s => ay.1 * K (S x) ay.2 + s) 0 =
-    ys.foldr (fun ay s => ay.1 * K x ay.2 + s) 0 := by
+    row K (S x) (push S ys) = row K x ys := by
   induction ys with
   | nil => rfl
-  | cons ay ys ih => simp only [push, List.map_cons, List.foldr_cons] at *; rw [hc, ih]
+  | cons ay ys ih =>
+    obtain ⟨b, y⟩ := ay
+    change row K (S x) ((b, S y) :: push S ys) = _
+    rw [row_cons, row_cons, hc, ih]
 
-theorem pair_push (K : X → X → Rat) (S : X → X)
+theorem pair_push (K : X → X → Q) (S : X → X)
     (hc : ∀ x y, K (S x) (S y) = K x y) (xs ys : Combo X) :
     pair K (push S xs) (push S ys) = pair K xs ys := by
   induction xs with
   | nil => rfl
   | cons ax xs ih =>
-    change ax.1 * _ + pair K (push S xs) (push S ys) = ax.1 * _ + pair K xs ys
-    rw [fold_push K S hc, ih]
+    obtain ⟨a, x⟩ := ax
+    change pair K ((a, S x) :: push S xs) (push S ys) = _
+    rw [pair_cons, pair_cons, fold_push K S hc, ih]
 
 def iterate (S : X → X) : Nat → X → X
   | 0, x => x
   | n+1, x => S (iterate S n x)
 
-theorem iterate_invariant (K : X → X → Rat) (S : X → X)
+theorem iterate_invariant (K : X → X → Q) (S : X → X)
     (hc : ∀ x y, K (S x) (S y) = K x y) (n : Nat) :
     ∀ x y, K (iterate S n x) (iterate S n y) = K x y := by
   induction n with
   | zero => intro x y; rfl
-  | succ n ih => intro x y; simp [iterate, hc, ih]
+  | succ n ih => intro x y; rw [iterate, iterate, hc, ih]
 
-theorem propagation_all_iterates (K : X → X → Rat) (S : X → X)
+theorem propagation_all_iterates (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K)
     (hc : ∀ x y, K (S x) (S y) = K x y)
     (xs : Combo X) (hz : pair K xs xs = 0) (n : Nat) (ys : Combo X) :
@@ -145,51 +184,49 @@ theorem propagation_all_iterates (K : X → X → Rat) (S : X → X)
   rw [pair_push K (iterate S n) (iterate_invariant K S hc n), hz]
 
 /-- Explicit enlarged reference, not an assumed inequality about beta. -/
-theorem finite_sum_reference (K : X → X → Rat) (hs : Symmetric K) (hp : KernelPSD K)
+theorem finite_sum_reference (K : X → X → Q) (hs : Symmetric K) (hp : KernelPSD K)
     (xs : Combo X) (hz : pair K xs xs = 0) (y : X) :
     pair K xs [(1,y)] = 0 := null_pairing K hs hp xs [(1,y)] hz
 
-def Radical (K : X → X → Rat) (xs : Combo X) : Prop := ∀ ys, pair K xs ys = 0
+def Radical (K : X → X → Q) (xs : Combo X) : Prop := ∀ ys, pair K xs ys = 0
 
-theorem radical_iff_zero_quadratic (K : X → X → Rat) (hs : Symmetric K)
+theorem radical_iff_zero_quadratic (K : X → X → Q) (hs : Symmetric K)
     (hp : KernelPSD K) (xs : Combo X) : Radical K xs ↔ pair K xs xs = 0 := by
   constructor
   · intro h; exact h xs
   · intro h ys; exact null_pairing K hs hp xs ys h
 
 /-- Direct presentation of F/N: equality is equality of every comparison.
-The list presentation's additive/scalar relations are proved below. -/
-def reportSetoid (K : X → X → Rat) : Setoid (Combo X) where
+The list presentation's additive/scalar relations are shown below. -/
+def reportSetoid (K : X → X → Q) : Setoid (Combo X) where
   r xs ys := ∀ zs, pair K xs zs = pair K ys zs
   iseqv := ⟨fun _ _ => rfl, fun h z => (h z).symm, fun h g z => (h z).trans (g z)⟩
 
-def H (K : X → X → Rat) := Quotient (reportSetoid K)
-def classOf (K : X → X → Rat) (xs : Combo X) : H K := Quotient.mk _ xs
-def zero (K : X → X → Rat) : H K := classOf K []
+def H (K : X → X → Q) := Quotient (reportSetoid K)
+def classOf (K : X → X → Q) (xs : Combo X) : H K := Quotient.mk _ xs
+def zero (K : X → X → Q) : H K := classOf K []
 
-theorem class_eq_iff (K : X → X → Rat) (xs ys : Combo X) :
+theorem class_eq_iff (K : X → X → Q) (xs ys : Combo X) :
     classOf K xs = classOf K ys ↔ ∀ zs, pair K xs zs = pair K ys zs := by
   constructor
   · exact Quotient.exact
   · intro h; exact Quotient.sound (s := reportSetoid K) h
 
-def add (K : X → X → Rat) (u v : H K) : H K :=
+def add (K : X → X → Q) (u v : H K) : H K :=
   Quotient.liftOn₂ u v (fun xs ys => classOf K (xs ++ ys)) (by
     intro a b c d hab hcd
     apply Quotient.sound
     intro z
-    simp only [pair_append_left]
-    rw [hab z, hcd z])
+    rw [pair_append_left, pair_append_left, hab z, hcd z])
 
-def smul (K : X → X → Rat) (t : Rat) (u : H K) : H K :=
+def smul (K : X → X → Q) (t : Q) (u : H K) : H K :=
   Quotient.liftOn u (fun xs => classOf K (scale t xs)) (by
     intro a b hab
     apply Quotient.sound
     intro z
-    simp only [pair_scale_left]
-    rw [hab z])
+    rw [pair_scale_left, pair_scale_left, hab z])
 
-def form (K : X → X → Rat) (hs : Symmetric K) (u v : H K) : Rat :=
+def form (K : X → X → Q) (hs : Symmetric K) (u v : H K) : Q :=
   Quotient.liftOn₂ u v (pair K) (by
     intro a b c d hab hcd
     calc pair K a b = pair K c b := hab b
@@ -197,60 +234,63 @@ def form (K : X → X → Rat) (hs : Symmetric K) (u v : H K) : Rat :=
          _ = pair K d c := hcd c
          _ = pair K c d := pair_symm K hs d c)
 
-theorem class_zero_iff (K : X → X → Rat) (hs : Symmetric K) (hp : KernelPSD K)
+theorem class_zero_iff (K : X → X → Q) (hs : Symmetric K) (hp : KernelPSD K)
     (xs : Combo X) : classOf K xs = zero K ↔ pair K xs xs = 0 := by
   rw [zero, class_eq_iff]
-  exact radical_iff_zero_quadratic K hs hp xs
+  constructor
+  · intro h; exact h xs
+  · intro h zs; exact null_pairing K hs hp xs zs h
 
-theorem form_positive (K : X → X → Rat) (hs : Symmetric K) (hp : KernelPSD K)
+theorem form_positive (K : X → X → Q) (hs : Symmetric K) (hp : KernelPSD K)
     (u : H K) : 0 ≤ form K hs u u := by
   induction u using Quotient.inductionOn with
   | _ xs => exact hp xs
 
-theorem form_definite (K : X → X → Rat) (hs : Symmetric K) (hp : KernelPSD K)
+theorem form_definite (K : X → X → Q) (hs : Symmetric K) (hp : KernelPSD K)
     (u : H K) : form K hs u u = 0 ↔ u = zero K := by
   induction u using Quotient.inductionOn with
   | _ xs => exact (class_zero_iff K hs hp xs).symm
 
 def difference (xs ys : Combo X) : Combo X := xs ++ scale (-1) ys
 
-theorem pair_difference (K : X → X → Rat) (xs ys zs : Combo X) :
+theorem pair_difference (K : X → X → Q) (xs ys zs : Combo X) :
     pair K (difference xs ys) zs = pair K xs zs - pair K ys zs := by
-  simp only [difference, pair_append_left, pair_scale_left]
-  grind
+  rw [difference, pair_append_left, pair_scale_left]
+  rat_ring
 
-theorem push_respects (K : X → X → Rat) (S : X → X)
+theorem push_difference (S : X → X) (xs ys : Combo X) :
+    push S (difference xs ys) = difference (push S xs) (push S ys) := by
+  simp only [push, difference, scale, List.map_append, List.map_map, Function.comp_def]
+
+theorem push_respects (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K)
     (hc : ∀ x y, K (S x) (S y) = K x y)
     (xs ys : Combo X) (he : ∀ z, pair K xs z = pair K ys z) :
     ∀ z, pair K (push S xs) z = pair K (push S ys) z := by
   have hz : pair K (difference xs ys) (difference xs ys) = 0 := by
-    rw [pair_difference, he]; grind
-  have h := null_pairing K hs hp (push S (difference xs ys))
+    rw [pair_difference, he, Q.sub_self]
   have hq : pair K (push S (difference xs ys)) (push S (difference xs ys)) = 0 := by
     rw [pair_push K S hc, hz]
   intro z
-  have hpz := h z hq
-  have heq : push S (difference xs ys) = difference (push S xs) (push S ys) := by
-    simp [push, difference, scale, List.map_append, List.map_map, Function.comp_def]
-  rw [heq, pair_difference] at hpz
-  grind
+  have hpz := null_pairing K hs hp _ z hq
+  rw [push_difference, pair_difference] at hpz
+  exact Q.eq_of_sub_eq_zero hpz
 
-def action (K : X → X → Rat) (S : X → X) (hs : Symmetric K) (hp : KernelPSD K)
+def action (K : X → X → Q) (S : X → X) (hs : Symmetric K) (hp : KernelPSD K)
     (hc : ∀ x y, K (S x) (S y) = K x y) (u : H K) : H K :=
   Quotient.liftOn u (fun xs => classOf K (push S xs)) (by
     intro a b hab
     apply Quotient.sound
     exact push_respects K S hs hp hc a b hab)
 
-theorem action_isometric (K : X → X → Rat) (S : X → X)
+theorem action_isometric (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
     (u v : H K) : form K hs (action K S hs hp hc u) (action K S hs hp hc v) = form K hs u v := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
     | _ ys => exact pair_push K S hc xs ys
 
-theorem action_injective (K : X → X → Rat) (S : X → X)
+theorem action_injective (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
     (u v : H K) (he : action K S hs hp hc u = action K S hs hp hc v) : u = v := by
   induction u using Quotient.inductionOn with
@@ -262,135 +302,163 @@ theorem action_injective (K : X → X → Rat) (S : X → X)
       have hz : pair K (difference xs ys) (difference xs ys) = 0 := by
         have h1 := hh (push S (difference xs ys))
         rw [pair_push K S hc, pair_push K S hc] at h1
-        rw [pair_difference, h1]; grind
+        rw [pair_difference, h1, Q.sub_self]
       have h := null_pairing K hs hp (difference xs ys) z hz
       rw [pair_difference] at h
-      grind
+      exact Q.eq_of_sub_eq_zero h
 
-theorem action_add (K : X → X → Rat) (S : X → X)
+theorem action_add (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
     (u v : H K) : action K S hs hp hc (add K u v) =
       add K (action K S hs hp hc u) (action K S hs hp hc v) := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
-    | _ ys => change classOf K (push S (xs ++ ys)) = classOf K (push S xs ++ push S ys)
-              simp [push, List.map_append]
+    | _ ys =>
+      change classOf K (push S (xs ++ ys)) = classOf K (push S xs ++ push S ys)
+      rw [push, push, push, List.map_append]
 
-theorem action_smul (K : X → X → Rat) (S : X → X)
+theorem action_smul (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
-    (t : Rat) (u : H K) : action K S hs hp hc (smul K t u) = smul K t (action K S hs hp hc u) := by
+    (t : Q) (u : H K) : action K S hs hp hc (smul K t u) = smul K t (action K S hs hp hc u) := by
   induction u using Quotient.inductionOn with
-  | _ xs => change classOf K (push S (scale t xs)) = classOf K (scale t (push S xs))
-            simp [push, scale, List.map_map, Function.comp_def]
+  | _ xs =>
+    change classOf K (push S (scale t xs)) = classOf K (scale t (push S xs))
+    simp only [push, scale, List.map_map, Function.comp_def]
 
 /-- The list presentation supplies the ordinary rational vector-space laws. -/
-theorem add_assoc (K : X → X → Rat) (u v w : H K) :
+theorem add_assoc (K : X → X → Q) (u v w : H K) :
     add K (add K u v) w = add K u (add K v w) := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
     | _ ys => induction w using Quotient.inductionOn with
       | _ zs => exact congrArg (classOf K) (List.append_assoc xs ys zs)
 
-theorem add_comm (K : X → X → Rat) (u v : H K) : add K u v = add K v u := by
+theorem add_comm (K : X → X → Q) (u v : H K) : add K u v = add K v u := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
-    | _ ys => apply Quotient.sound; intro z; simp only [pair_append_left]; grind
+    | _ ys =>
+      apply Quotient.sound; intro z
+      rw [pair_append_left, pair_append_left, Q.add_comm]
 
-theorem add_zero (K : X → X → Rat) (u : H K) : add K u (zero K) = u := by
+theorem add_zero (K : X → X → Q) (u : H K) : add K u (zero K) = u := by
   induction u using Quotient.inductionOn with
   | _ xs => exact congrArg (classOf K) (List.append_nil xs)
 
-theorem add_neg (K : X → X → Rat) (u : H K) : add K u (smul K (-1) u) = zero K := by
+theorem add_neg (K : X → X → Q) (u : H K) : add K u (smul K (-1) u) = zero K := by
   induction u using Quotient.inductionOn with
-  | _ xs => apply Quotient.sound; intro z; simp only [pair_append_left, pair_scale_left, pair]; grind
+  | _ xs =>
+    apply Quotient.sound; intro z
+    show pair K (xs ++ scale (-1) xs) z = pair K [] z
+    rw [pair_append_left, pair_scale_left]
+    show pair K xs z + -1 * pair K xs z = 0
+    rat_ring
 
-theorem smul_one (K : X → X → Rat) (u : H K) : smul K 1 u = u := by
+theorem smul_one (K : X → X → Q) (u : H K) : smul K 1 u = u := by
   induction u using Quotient.inductionOn with
-  | _ xs => apply Quotient.sound; intro z; rw [pair_scale_left]; grind
+  | _ xs => apply Quotient.sound; intro z; rw [pair_scale_left, Q.one_mul]
 
-theorem smul_mul (K : X → X → Rat) (s t : Rat) (u : H K) :
+theorem smul_mul (K : X → X → Q) (s t : Q) (u : H K) :
     smul K (s*t) u = smul K s (smul K t u) := by
   induction u using Quotient.inductionOn with
-  | _ xs => apply Quotient.sound; intro z; simp only [pair_scale_left]; grind
+  | _ xs =>
+    apply Quotient.sound; intro z
+    show pair K (scale (s*t) xs) z = pair K (scale s (scale t xs)) z
+    rw [pair_scale_left, pair_scale_left, pair_scale_left, Q.mul_assoc]
 
-theorem smul_add (K : X → X → Rat) (t : Rat) (u v : H K) :
+theorem smul_add (K : X → X → Q) (t : Q) (u v : H K) :
     smul K t (add K u v) = add K (smul K t u) (smul K t v) := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
-    | _ ys => apply Quotient.sound; intro z; simp only [pair_scale_left, pair_append_left]; grind
+    | _ ys =>
+      apply Quotient.sound; intro z
+      show pair K (scale t (xs ++ ys)) z = pair K (scale t xs ++ scale t ys) z
+      rw [pair_scale_left, pair_append_left, pair_append_left, pair_scale_left,
+        pair_scale_left, Q.mul_add]
 
-theorem add_smul (K : X → X → Rat) (s t : Rat) (u : H K) :
+theorem add_smul (K : X → X → Q) (s t : Q) (u : H K) :
     smul K (s+t) u = add K (smul K s u) (smul K t u) := by
   induction u using Quotient.inductionOn with
-  | _ xs => apply Quotient.sound; intro z; simp only [pair_scale_left, pair_append_left]; grind
+  | _ xs =>
+    apply Quotient.sound; intro z
+    show pair K (scale (s+t) xs) z = pair K (scale s xs ++ scale t xs) z
+    rw [pair_scale_left, pair_append_left, pair_scale_left, pair_scale_left, Q.add_mul]
 
-theorem form_symmetric (K : X → X → Rat) (hs : Symmetric K) (u v : H K) :
+theorem form_symmetric (K : X → X → Q) (hs : Symmetric K) (u v : H K) :
     form K hs u v = form K hs v u := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
     | _ ys => exact pair_symm K hs xs ys
 
-theorem form_add (K : X → X → Rat) (hs : Symmetric K) (u v w : H K) :
+theorem form_add (K : X → X → Q) (hs : Symmetric K) (u v w : H K) :
     form K hs (add K u v) w = form K hs u w + form K hs v w := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
     | _ ys => induction w using Quotient.inductionOn with
       | _ zs => exact pair_append_left K xs ys zs
 
-theorem form_smul (K : X → X → Rat) (hs : Symmetric K) (t : Rat) (u v : H K) :
+theorem form_smul (K : X → X → Q) (hs : Symmetric K) (t : Q) (u v : H K) :
     form K hs (smul K t u) v = t * form K hs u v := by
   induction u using Quotient.inductionOn with
   | _ xs => induction v using Quotient.inductionOn with
     | _ ys => exact pair_scale_left K t xs ys
 
-def sumOn (is : List I) (f : I → Rat) : Rat := is.foldr (fun i s => f i + s) 0
-def sumFin (n : Nat) (f : Fin n → Rat) : Rat := sumOn (List.ofFn id) f
+def sumOn (is : List I) (f : I → Q) : Q := is.foldr (fun i s => f i + s) 0
+def sumFin (n : Nat) (f : Fin n → Q) : Q := sumOn (List.ofFn id) f
 
-theorem sumOn_add (is : List I) (f g : I → Rat) :
+theorem sumOn_cons (i : I) (is : List I) (f : I → Q) :
+    sumOn (i :: is) f = f i + sumOn is f := rfl
+
+theorem sumOn_add (is : List I) (f g : I → Q) :
     sumOn is (fun i => f i + g i) = sumOn is f + sumOn is g := by
   induction is with
-  | nil => simp [sumOn]
-  | cons i is ih => simp only [sumOn, List.foldr_cons] at *; grind
+  | nil => exact (Q.add_zero 0).symm
+  | cons i is ih => rw [sumOn_cons, sumOn_cons, sumOn_cons, ih]; rat_ring
 
-theorem sumOn_mul (is : List I) (f : I → Rat) (t : Rat) :
+theorem sumOn_mul (is : List I) (f : I → Q) (t : Q) :
     sumOn is (fun i => t * f i) = t * sumOn is f := by
   induction is with
-  | nil => simp [sumOn]
-  | cons i is ih => simp only [sumOn, List.foldr_cons] at *; grind
+  | nil => exact (Q.mul_zero t).symm
+  | cons i is ih => rw [sumOn_cons, sumOn_cons, ih, Q.mul_add]
 
 theorem sumOn_zero (is : List I) : sumOn is (fun _ => 0) = 0 := by
   induction is with
   | nil => rfl
-  | cons i is ih => simp [sumOn] at *; exact ih
+  | cons i is ih => rw [sumOn_cons, ih, Q.add_zero]
 
-def indexed (x : Fin m → X) (a : Fin m → Rat) : Combo X :=
+theorem sumOn_congr (is : List I) (f g : I → Q) (h : ∀ i, f i = g i) :
+    sumOn is f = sumOn is g := congrArg (sumOn is) (funext h)
+
+def indexed (x : Fin m → X) (a : Fin m → Q) : Combo X :=
   (List.ofFn id).map (fun i => (a i, x i))
 
-theorem pair_map (K : X → X → Rat) (is : List I) (x : I → X) (a : I → Rat) (ys : Combo X) :
+theorem pair_map (K : X → X → Q) (is : List I) (x : I → X) (a : I → Q) (ys : Combo X) :
     pair K (is.map (fun i => (a i, x i))) ys =
-    sumOn is (fun i => a i * ys.foldr (fun ay s => ay.1 * K (x i) ay.2 + s) 0) := by
+    sumOn is (fun i => a i * row K (x i) ys) := by
   induction is with
   | nil => rfl
-  | cons i is ih => simp [pair, sumOn, ih]
+  | cons i is ih => rw [List.map_cons, pair_cons, ih]; rfl
 
-theorem pair_indexed (K : X → X → Rat) (x : Fin m → X) (a : Fin m → Rat)
-    (y : Fin n → X) (b : Fin n → Rat) :
+theorem row_map (K : X → X → Q) (x : X) (js : List J) (y : J → X) (b : J → Q) :
+    row K x (js.map (fun j => (b j, y j))) = sumOn js (fun j => b j * K x (y j)) := by
+  induction js with
+  | nil => rfl
+  | cons j js ih => rw [List.map_cons, row_cons, ih]; rfl
+
+theorem pair_indexed (K : X → X → Q) (x : Fin m → X) (a : Fin m → Q)
+    (y : Fin n → X) (b : Fin n → Q) :
     pair K (indexed x a) (indexed y b) =
     sumFin m (fun i => sumFin n (fun j => a i * b j * K (x i) (y j))) := by
   rw [indexed, pair_map]
-  simp only [indexed, List.foldr_map, sumFin, sumOn]
-  congr 1
-  funext i s
-  have h := sumOn_mul (List.ofFn (id : Fin n → Fin n)) (fun j => b j * K (x i) (y j)) (a i)
-  simp only [sumOn] at h
-  rw [← h]
-  congr 1
-  congr 1
-  funext j t
-  grind
+  unfold sumFin
+  apply sumOn_congr
+  intro i
+  rw [indexed, row_map, ← sumOn_mul]
+  apply sumOn_congr
+  intro j
+  rat_ring
 
-theorem psd_iff_indexed (K : X → X → Rat) : KernelPSD K ↔
-    ∀ (m : Nat) (x : Fin m → X) (a : Fin m → Rat),
+theorem psd_iff_indexed (K : X → X → Q) : KernelPSD K ↔
+    ∀ (m : Nat) (x : Fin m → X) (a : Fin m → Q),
       0 ≤ sumFin m (fun i => sumFin m (fun j => a i * a j * K (x i) (x j))) := by
   constructor
   · intro hp m x a; rw [← pair_indexed]; exact hp _
@@ -403,14 +471,17 @@ theorem psd_iff_indexed (K : X → X → Rat) : KernelPSD K ↔
     rw [he] at h
     exact h
 
-theorem pair_reference_map (K : X → X → Rat) (is : List I) (x : I → X) (a : I → Rat) (y : X) :
+theorem pair_reference_map (K : X → X → Q) (is : List I) (x : I → X) (a : I → Q) (y : X) :
     pair K (is.map (fun i => (a i, x i))) [(1,y)] = sumOn is (fun i => a i * K (x i) y) := by
   rw [pair_map]
-  simp
+  apply sumOn_congr
+  intro i
+  show a i * (1 * K (x i) y + 0) = a i * K (x i) y
+  rw [Q.one_mul, Q.add_zero]
 
-theorem indexed_propagation (K : X → X → Rat) (S : X → X)
+theorem indexed_propagation (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
-    (x : Fin m → X) (a : Fin m → Rat)
+    (x : Fin m → X) (a : Fin m → Q)
     (hz : sumFin m (fun i => sumFin m (fun j => a i * a j * K (x i) (x j))) = 0)
     (n : Nat) (y : X) : sumFin m (fun i => a i * K (iterate S n (x i)) y) = 0 := by
   have h := propagation_all_iterates K S hs hp hc (indexed x a) (by rw [pair_indexed]; exact hz) n [(1,y)]
@@ -418,33 +489,38 @@ theorem indexed_propagation (K : X → X → Rat) (S : X → X)
   rw [pair_reference_map] at h
   exact h
 
-theorem references_radical (K : X → X → Rat) (hs : Symmetric K) (xs : Combo X)
+theorem references_radical (K : X → X → Q) (hs : Symmetric K) (xs : Combo X)
     (h : ∀ y, pair K xs [(1,y)] = 0) : Radical K xs := by
   intro ys
   rw [pair_symm K hs]
   induction ys with
   | nil => rfl
   | cons ay ys ih =>
-    have hy := h ay.2
-    rw [pair_symm K hs] at hy
-    simp only [pair, Rat.add_zero, Rat.one_mul] at hy
-    simp only [pair, hy, ih, Rat.mul_zero, Rat.add_zero]
+    obtain ⟨b, y⟩ := ay
+    have hy := h y
+    rw [pair_symm K hs, pair_cons] at hy
+    rw [pair_cons, ih]
+    have hr : row K y xs = 0 := by
+      have he : 1 * row K y xs + pair K [] xs = row K y xs := by
+        rw [Q.one_mul]; exact Q.add_zero _
+      rw [← he]; exact hy
+    rw [hr, Q.mul_zero, Q.add_zero]
 
 /-- K a, expressed by exact column sums. Symmetry identifies this with
 the comparison of the combination a against the reference y. -/
-def matVec (K : Fin m → Fin m → Rat) (a : Fin m → Rat) (y : Fin m) : Rat :=
+def matVec (K : Fin m → Fin m → Q) (a : Fin m → Q) (y : Fin m) : Q :=
   sumFin m (fun i => a i * K i y)
 
 /-- (K J) a: column i of KJ is column S(i) of K. Multiple preimages
 contribute separate summands, hence add rather than overwrite. -/
-def afterVec (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
-    (a : Fin m → Rat) (y : Fin m) : Rat := sumFin m (fun i => a i * K (S i) y)
+def afterVec (K : Fin m → Fin m → Q) (S : Fin m → Fin m)
+    (a : Fin m → Q) (y : Fin m) : Q := sumFin m (fun i => a i * K (S i) y)
 
-def gram (K : Fin m → Fin m → Rat) (a : Fin m → Rat) : Rat :=
+def gram (K : Fin m → Fin m → Q) (a : Fin m → Q) : Q :=
   sumFin m (fun i => sumFin m (fun j => a i * a j * K i j))
 
-theorem zero_quadratic_iff_kernel (K : Fin m → Fin m → Rat) (hs : Symmetric K) (hp : KernelPSD K)
-    (a : Fin m → Rat) : gram K a = 0 ↔ ∀ y, matVec K a y = 0 := by
+theorem zero_quadratic_iff_kernel (K : Fin m → Fin m → Q) (hs : Symmetric K) (hp : KernelPSD K)
+    (a : Fin m → Q) : gram K a = 0 ↔ ∀ y, matVec K a y = 0 := by
   have he : gram K a = pair K (indexed id a) (indexed id a) := (pair_indexed K id a id a).symm
   have hr (y : Fin m) : matVec K a y = pair K (indexed id a) [(1,y)] := by
     rw [indexed, pair_reference_map]; rfl
@@ -452,7 +528,7 @@ theorem zero_quadratic_iff_kernel (K : Fin m → Fin m → Rat) (hs : Symmetric 
   · intro h y; rw [hr]; exact finite_sum_reference K hs hp _ (he ▸ h) y
   · intro h; rw [he]; exact references_radical K hs _ (fun y => (hr y) ▸ h y) _
 
-theorem finite_matrix_criterion (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
+theorem finite_matrix_criterion (K : Fin m → Fin m → Q) (S : Fin m → Fin m)
     (hs : Symmetric K) (hp : KernelPSD K) :
     (∀ a, gram K a = 0 → ∀ y, afterVec K S a y = 0) ↔
     (∀ a, (∀ y, matVec K a y = 0) → ∀ y, afterVec K S a y = 0) := by
@@ -460,35 +536,34 @@ theorem finite_matrix_criterion (K : Fin m → Fin m → Rat) (S : Fin m → Fin
   · intro h a ha; exact h a ((zero_quadratic_iff_kernel K hs hp a).mpr ha)
   · intro h a ha; exact h a ((zero_quadratic_iff_kernel K hs hp a).mp ha)
 
-theorem sumOn_swap (is : List I) (js : List J) (f : I → J → Rat) :
+theorem sumOn_swap (is : List I) (js : List J) (f : I → J → Q) :
     sumOn is (fun i => sumOn js (f i)) = sumOn js (fun j => sumOn is (fun i => f i j)) := by
   induction is with
-  | nil => simp only [sumOn, List.foldr_nil]; exact (sumOn_zero js).symm
+  | nil => exact (sumOn_zero js).symm
   | cons i is ih =>
     change sumOn js (f i) + sumOn is (fun k => sumOn js (f k)) =
       sumOn js (fun j => f i j + sumOn is (fun k => f k j))
     rw [sumOn_add, ih]
 
-def combineVectors (basis : Fin r → Fin m → Rat) (c : Fin r → Rat) (i : Fin m) : Rat :=
+def combineVectors (basis : Fin r → Fin m → Q) (c : Fin r → Q) (i : Fin m) : Q :=
   sumFin r (fun j => c j * basis j i)
 
-theorem after_combine (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
-    (basis : Fin r → Fin m → Rat) (c : Fin r → Rat) (y : Fin m) :
+theorem after_combine (K : Fin m → Fin m → Q) (S : Fin m → Fin m)
+    (basis : Fin r → Fin m → Q) (c : Fin r → Q) (y : Fin m) :
     afterVec K S (combineVectors basis c) y = sumFin r (fun j => c j * afterVec K S (basis j) y) := by
   simp only [afterVec, combineVectors, sumFin]
   have hm (i : Fin m) : sumOn (List.ofFn id) (fun j => c j * basis j i) * K (S i) y =
       sumOn (List.ofFn id) (fun j => c j * (basis j i * K (S i) y)) := by
-    rw [Rat.mul_comm, ← sumOn_mul]
-    congr 1; funext j; grind
-  simp only [hm]
-  rw [sumOn_swap]
-  congr 1; funext j
+    rw [Q.mul_comm, ← sumOn_mul]
+    apply sumOn_congr; intro j; rat_ring
+  rw [sumOn_congr _ _ _ hm, sumOn_swap]
+  apply sumOn_congr; intro j
   exact sumOn_mul _ _ _
 
 /-- Completeness is an explicit spanning premise, not inferred from a supplied
 list. Rust independently checks rank, membership and independence. -/
-theorem complete_basis_criterion (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
-    (basis : Fin r → Fin m → Rat)
+theorem complete_basis_criterion (K : Fin m → Fin m → Q) (S : Fin m → Fin m)
+    (basis : Fin r → Fin m → Q)
     (members : ∀ j y, matVec K (basis j) y = 0)
     (complete : ∀ a, (∀ y, matVec K a y = 0) → ∃ c, a = combineVectors basis c) :
     (∀ a, (∀ y, matVec K a y = 0) → ∀ y, afterVec K S a y = 0) ↔
@@ -497,11 +572,10 @@ theorem complete_basis_criterion (K : Fin m → Fin m → Rat) (S : Fin m → Fi
   · intro h j; exact h (basis j) (members j)
   · intro h a ha y
     obtain ⟨c, rfl⟩ := complete a ha
-    rw [after_combine]
-    simp only [h, Rat.mul_zero, sumFin]
+    rw [after_combine, sumFin, sumOn_congr _ _ (fun _ => 0) (fun j => by rw [h j y, Q.mul_zero])]
     exact sumOn_zero _
 
-theorem sumFin_succ (f : Fin (n+1) → Rat) :
+theorem sumFin_succ (f : Fin (n+1) → Q) :
     sumFin (n+1) f = f 0 + sumFin n (fun i => f i.succ) := by
   unfold sumFin sumOn
   rw [List.ofFn_succ]
@@ -511,7 +585,7 @@ theorem sumFin_succ (f : Fin (n+1) → Rat) :
     (List.map_ofFn (f := id) (g := Fin.succ)).symm
   rw [he, List.foldr_map]
 
-theorem sumFin_select (f : Fin n → Rat) (i : Fin n) :
+theorem sumFin_select (f : Fin n → Q) (i : Fin n) :
     sumFin n (fun j => if i = j then f j else 0) = f i := by
   induction n with
   | zero => exact Fin.elim0 i
@@ -520,28 +594,30 @@ theorem sumFin_select (f : Fin n → Rat) (i : Fin n) :
     refine Fin.cases ?_ (fun k => ?_) i
     · have hn (j : Fin n) : (0 : Fin (n+1)) ≠ j.succ := fun h => Fin.succ_ne_zero j h.symm
       simp only [↓reduceIte, hn, sumFin]
-      rw [sumOn_zero, Rat.add_zero]
-    · simp only [Fin.succ_ne_zero, ↓reduceIte, Fin.succ_inj, Rat.zero_add]
+      rw [sumOn_zero, Q.add_zero]
+    · simp only [Fin.succ_ne_zero, ↓reduceIte, Fin.succ_inj, Q.zero_add]
       exact ih (fun j => f j.succ) k
 
-def pushVector (S : Fin m → Fin m) (a : Fin m → Rat) (j : Fin m) : Rat :=
+def pushVector (S : Fin m → Fin m) (a : Fin m → Q) (j : Fin m) : Q :=
   sumFin m (fun i => if S i = j then a i else 0)
 
-theorem matVec_pushVector (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
-    (a : Fin m → Rat) (y : Fin m) : matVec K (pushVector S a) y = afterVec K S a y := by
+theorem matVec_pushVector (K : Fin m → Fin m → Q) (S : Fin m → Fin m)
+    (a : Fin m → Q) (y : Fin m) : matVec K (pushVector S a) y = afterVec K S a y := by
   unfold matVec pushVector afterVec sumFin
   have hm (j : Fin m) : sumOn (List.ofFn id) (fun i => if S i = j then a i else 0) * K j y =
       sumOn (List.ofFn id) (fun i => if S i = j then a i * K j y else 0) := by
-    rw [Rat.mul_comm, ← sumOn_mul]
-    congr 1; funext i; split <;> grind
-  simp only [hm]
-  rw [sumOn_swap]
-  congr 1; funext i
+    rw [Q.mul_comm, ← sumOn_mul]
+    apply sumOn_congr; intro i
+    split
+    · exact Q.mul_comm _ _
+    · exact Q.mul_zero _
+  rw [sumOn_congr _ _ _ hm, sumOn_swap]
+  apply sumOn_congr; intro i
   exact sumFin_select (fun j => a i * K j y) (S i)
 
-theorem descent_all_iterates (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
+theorem descent_all_iterates (K : Fin m → Fin m → Q) (S : Fin m → Fin m)
     (hd : ∀ a, (∀ y, matVec K a y = 0) → ∀ y, afterVec K S a y = 0)
-    (a : Fin m → Rat) (ha : ∀ y, matVec K a y = 0) (n : Nat) :
+    (a : Fin m → Q) (ha : ∀ y, matVec K a y = 0) (n : Nat) :
     ∀ y, matVec K (iterate (pushVector S) n a) y = 0 := by
   induction n with
   | zero => exact ha
@@ -550,44 +626,54 @@ theorem descent_all_iterates (K : Fin m → Fin m → Rat) (S : Fin m → Fin m)
 /-- An infinite carrier matters: the successor pushforward cannot reach e₀.
 This is an infinite quantifier over arbitrary finite combinations, not a
 truncated finite-matrix simulation. -/
-def delta (i j : Nat) : Rat := if i = j then 1 else 0
+def delta (i j : Nat) : Q := if i = j then 1 else 0
 
 theorem successor_zero_report (xs : Combo Nat) : pair delta (push Nat.succ xs) [(1,0)] = 0 := by
   induction xs with
   | nil => rfl
   | cons ax xs ih =>
-    simp only [push, List.map_cons, pair, List.foldr_cons, List.foldr_nil] at *
-    simp [delta, ih]
+    obtain ⟨a, x⟩ := ax
+    change pair delta ((a, x.succ) :: push Nat.succ xs) [(1,0)] = 0
+    rw [pair_cons, ih]
+    have hd : delta x.succ 0 = 0 := if_neg (Nat.succ_ne_zero x)
+    show a * (1 * delta x.succ 0 + 0) + 0 = 0
+    rw [hd]
+    rat_ring
 
 theorem infinite_shift_misses_initial_class (xs : Combo Nat) :
     classOf delta (push Nat.succ xs) ≠ classOf delta [(1,0)] := by
   intro h
   have he := (class_eq_iff delta _ _).mp h [(1,0)]
   rw [successor_zero_report] at he
-  have h1 : pair delta [(1,0)] [(1,0)] = 1 := by simp [pair, delta]
+  have h1 : pair delta [(1,0)] [(1,0)] = 1 := by
+    show 1 * (1 * delta 0 0 + 0) + 0 = 1
+    have hd : delta 0 0 = 1 := if_pos rfl
+    rw [hd]
+    rat_ring
   rw [h1] at he
-  contradiction
+  exact absurd he (by decide)
 
 theorem iterate_succ_input (S : X → X) (n : Nat) (x : X) :
     iterate S n (S x) = S (iterate S n x) := by
   induction n with
   | zero => rfl
-  | succ n ih => simp [iterate, ih]
+  | succ n ih => rw [iterate, iterate, ih]
 
-theorem recurrence_initial_null (K : X → X → Rat) (hs : Symmetric K)
-    (x₀ x₁ x₂ : X) (c : Rat)
+theorem recurrence_initial_null (K : X → X → Q) (hs : Symmetric K)
+    (x₀ x₁ x₂ : X) (c : Q)
     (h₀ : K x₀ x₀ = 1) (h₁ : K x₁ x₁ = 1) (h₂ : K x₂ x₂ = 1)
     (h₀₁ : K x₀ x₁ = c) (h₁₂ : K x₁ x₂ = c) (h₀₂ : K x₀ x₂ = 2*c*c-1) :
     pair K [(1,x₂),(-2*c,x₁),(1,x₀)] [(1,x₂),(-2*c,x₁),(1,x₀)] = 0 := by
-  have h₁₀ := hs x₁ x₀
-  have h₂₁ := hs x₂ x₁
-  have h₂₀ := hs x₂ x₀
-  simp only [pair, List.foldr_cons, List.foldr_nil]
-  grind
+  show 1 * (1 * K x₂ x₂ + (-2*c * K x₂ x₁ + (1 * K x₂ x₀ + 0))) +
+      (-2*c * (1 * K x₁ x₂ + (-2*c * K x₁ x₁ + (1 * K x₁ x₀ + 0))) +
+      (1 * (1 * K x₀ x₂ + (-2*c * K x₀ x₁ + (1 * K x₀ x₀ + 0))) + 0)) = 0
+  rw [hs x₂ x₁, hs x₂ x₀, hs x₁ x₀, h₀, h₁, h₂, h₀₁, h₁₂, h₀₂]
+  rw [Q.two_mul]
+  rat_ring
 
-theorem recurrence_all_iterates (K : X → X → Rat) (S : X → X)
+theorem recurrence_all_iterates (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
-    (x₀ : X) (c : Rat)
+    (x₀ : X) (c : Q)
     (h₀ : K x₀ x₀ = 1) (h₀₁ : K x₀ (S x₀) = c)
     (h₀₂ : K x₀ (S (S x₀)) = 2*c*c-1) (n : Nat) (y : X) :
     K y (iterate S (n+2) x₀) = 2*c*K y (iterate S (n+1) x₀) - K y (iterate S n x₀) := by
@@ -595,39 +681,68 @@ theorem recurrence_all_iterates (K : X → X → Rat) (S : X → X)
     (by rw [hc]; exact h₀) (by rw [hc, hc]; exact h₀)
     h₀₁ (by rw [hc]; exact h₀₁) h₀₂
   have h := propagation_all_iterates K S hs hp hc _ hz n [(1,y)]
-  simp only [push, List.map_cons, List.map_nil, pair, List.foldr_cons, List.foldr_nil,
-    iterate_succ_input] at h
-  have hs₀ := hs (iterate S n x₀) y
-  have hs₁ := hs (S (iterate S n x₀)) y
-  have hs₂ := hs (S (S (iterate S n x₀))) y
-  simp only [iterate]
-  grind
+  have hu : pair K (push (iterate S n) [(1, S (S x₀)), (-2*c, S x₀), (1, x₀)]) [(1,y)] =
+      1 * (1 * K (iterate S n (S (S x₀))) y + 0) +
+      (-2*c * (1 * K (iterate S n (S x₀)) y + 0) +
+      (1 * (1 * K (iterate S n x₀) y + 0) + 0)) := rfl
+  rw [hu] at h
+  simp only [iterate_succ_input] at h
+  rw [hs (S (S (iterate S n x₀))) y, hs (S (iterate S n x₀)) y,
+    hs (iterate S n x₀) y] at h
+  show K y (S (S (iterate S n x₀))) = 2*c*K y (S (iterate S n x₀)) - K y (iterate S n x₀)
+  apply Q.eq_of_sub_eq_zero
+  rw [← h, Q.two_mul]
+  rat_ring
 
-theorem third_comparison (K : X → X → Rat) (S : X → X)
+theorem third_comparison (K : X → X → Q) (S : X → X)
     (hs : Symmetric K) (hp : KernelPSD K) (hc : ∀ x y, K (S x) (S y) = K x y)
-    (x₀ : X) (c : Rat) (h₀ : K x₀ x₀ = 1) (h₀₁ : K x₀ (S x₀) = c)
+    (x₀ : X) (c : Q) (h₀ : K x₀ x₀ = 1) (h₀₁ : K x₀ (S x₀) = c)
     (h₀₂ : K x₀ (S (S x₀)) = 2*c*c-1) : K x₀ (S (S (S x₀))) = 4*c*c*c-3*c := by
   have h := recurrence_all_iterates K S hs hp hc x₀ c h₀ h₀₁ h₀₂ 1 x₀
-  simp only [iterate] at h
-  grind
+  have e3 : iterate S (1+2) x₀ = S (S (S x₀)) := rfl
+  have e2 : iterate S (1+1) x₀ = S (S x₀) := rfl
+  have e1 : iterate S 1 x₀ = S x₀ := rfl
+  rw [e3, e2, e1] at h
+  rw [h, h₀₂, h₀₁]
+  have h4 : (4 : Q) = 2 + 2 := by decide
+  have h3 : (3 : Q) = 2 + 1 := by decide
+  rw [h4, h3, Q.two_mul]
+  rat_ring
 
-theorem groq_arithmetic_correction (g h : Rat) (hh : h ≠ 0) :
-    2*(-g/(2*h))*g + (-g/(2*h))*(-g/(2*h))*h = -3*g*g/(4*h) := by grind
+theorem groq_arithmetic_correction (g h : Q) (hh : h ≠ 0) :
+    2*(-g/(2*h))*g + (-g/(2*h))*(-g/(2*h))*h = -3*g*g/(4*h) := by
+  have h2 : (2 : Q) * h ≠ 0 := Q.mul_ne_zero (by decide) hh
+  have h4 : (4 : Q) * h ≠ 0 := Q.mul_ne_zero (by decide) hh
+  apply (Q.eq_div_iff h4).mpr
+  generalize ht : -g/(2*h) = t
+  have hth : t * (2 * h) = -g := by rw [← ht]; exact Q.div_mul_cancel h2
+  have h4e : (4 : Q) * h = 2 * (2 * h) := by
+    have : (4 : Q) = 2 * 2 := by decide
+    rw [this, Q.mul_assoc]
+  have h3 : (3 : Q) = 2 + 1 := by decide
+  rw [h4e]
+  calc (2*t*g + t*t*h) * (2 * (2*h))
+      = 2 * (t*(2*h)) * g * 2 + (t*(2*h)) * (t*(2*h)) := by rat_ring
+    _ = 2 * (-g) * g * 2 + (-g) * (-g) := by rw [hth]
+    _ = -3*g*g := by rw [h3, Q.two_mul]; rat_ring
 
 /-- No sampled coefficient grid: every symmetric normalized two-label kernel
 is invariant under every injective (hence bijective) label operation. -/
-theorem normalized_two_invariant (K : Fin 2 → Fin 2 → Rat) (hs : Symmetric K)
+theorem normalized_two_invariant (K : Fin 2 → Fin 2 → Q) (hs : Symmetric K)
     (hn : ∀ i, K i i = 1) (S : Fin 2 → Fin 2)
     (hinj : ∀ i j, S i = S j → i = j) (i j : Fin 2) : K (S i) (S j) = K i j := by
-  have h01 : S 0 ≠ S 1 := by intro h; have hh := hinj 0 1 h; contradiction
-  have h0 : S 0 = 0 ∨ S 0 = 1 := by omega
-  have h1 : S 1 = 0 ∨ S 1 = 1 := by omega
-  have hi : i = 0 ∨ i = 1 := by omega
-  have hj : j = 0 ∨ j = 1 := by omega
-  have hk := hs 0 1
-  have hn0 := hn 0
-  have hn1 := hn 1
-  grind
+  by_cases hij : i = j
+  · subst hij; rw [hn, hn]
+  · have hs' : S i ≠ S j := fun h => hij (hinj i j h)
+    have two (a b : Fin 2) (hab : a ≠ b) : K a b = K 0 1 := by
+      match a, b with
+      | ⟨0, _⟩, ⟨0, _⟩ => exact absurd rfl hab
+      | ⟨0, _⟩, ⟨1, _⟩ => rfl
+      | ⟨1, _⟩, ⟨0, _⟩ => exact hs 1 0
+      | ⟨1, _⟩, ⟨1, _⟩ => exact absurd rfl hab
+      | ⟨n+2, hn⟩, _ => exact absurd hn (by omega)
+      | _, ⟨n+2, hn⟩ => exact absurd hn (by omega)
+    rw [two (S i) (S j) hs', two i j hij]
 
 #print axioms psd_iff_indexed
 #print axioms form_definite
@@ -647,5 +762,6 @@ theorem normalized_two_invariant (K : Fin 2 → Fin 2 → Rat) (hs : Symmetric K
 #print axioms recurrence_all_iterates
 #print axioms third_comparison
 #print axioms normalized_two_invariant
+#print axioms groq_arithmetic_correction
 
 end ComparisonPropagation
