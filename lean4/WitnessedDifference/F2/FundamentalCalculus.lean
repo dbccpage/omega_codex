@@ -1,4 +1,4 @@
-import dag.derivations.«09_information».f2_interval_domain.IntervalDomain
+import WitnessedDifference.F2.IntervalDomain
 
 /-! F2 accumulation from finite local linear models and controlled remainders.
 Completion and fine schedules, when used, are explicit supplied data. -/

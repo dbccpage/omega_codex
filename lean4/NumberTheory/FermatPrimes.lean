@@ -1,7 +1,7 @@
 /-!
 # Fermat Numbers, Goldbach Coprimality, and Euler-Lucas Factor Congruence (HYP-N2-M0 / HYP-N2-M1)
 
-Formalizes in Lean 4 core (`Init` only; zero Mathlib, zero `Classical.choice`, zero `sorry`):
+Formalizes in Lean 4 core (`Init` only; zero Mathlib, zero `Classical.choice`, no proof placeholder):
 1. `fermatNum n = 2 ^ (2 ^ n) + 1` and `fermatProd k = ∏_{i < k} F_i`.
 2. Goldbach's recurrence identity (`fermatProd k + 2 = fermatNum k`) and pairwise
    coprimality (`m < n → Nat.gcd (fermatNum m) (fermatNum n) = 1`).

@@ -1,3 +1,5 @@
+> Moved: `ScoreBounds.lean` now lives at [lean4/WitnessedDifference/F2/ScoreBounds.lean](../../../../lean4/WitnessedDifference/F2/ScoreBounds.lean) (module `WitnessedDifference.F2.ScoreBounds`, a `WitnessedDifference` Lake root).
+
 # F2 Quantitative Score Controls and Horner Polynomial Bounds
 
 ## Scope and claim separation
@@ -39,10 +41,10 @@ real host or resolve `OWE-204`.
   `atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md`
   at upstream revision `5a132051a6ca5f44eed0d3e72c964d524b04208f`.
 - Reused Omega Codex formal modules (unmodified):
-  - `dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean`
-  - `dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean` (`DER-9133`)
-  - `dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean`
-  - `dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean` (`DER-9127`)
+  - `lean4/WitnessedDifference/F2/DyadicSchedules.lean`
+  - `lean4/WitnessedDifference/F2/MinimumPolynomial.lean` (`DER-9133`)
+  - `lean4/WitnessedDifference/F2/FundamentalCalculus.lean`
+  - `lean4/WitnessedDifference/F2/IntervalDomain.lean` (`DER-9127`)
   - `lean4/WitnessedDifference/ActivationScore.lean` (`DER-9126`)
 
 ## Key theorems (`F2ScoreBounds`)

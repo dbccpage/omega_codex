@@ -6,7 +6,26 @@
 
 ## Finite H3 pin accounts
 
-[DER-9300](atlas_claim_ledger.md#der-9300), [DER-9301](atlas_claim_ledger.md#der-9301), and [DER-9302](atlas_claim_ledger.md#der-9302) record finite readings, minima, and the zero-loop rank for the named pin carriers at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. [OWE-5000](atlas_claim_ledger.md#owe-5000) through [OWE-5022](atlas_claim_ledger.md#owe-5022) record an open remainder where the seed row is partial, and add no further blocking claim where the seed row is full. The carrying criterion for every well-formed state stays [OWE-26](atlas_claim_ledger.md#owe-26). The seventeenth seed stays the refutation [DER-503](atlas_claim_ledger.md#der-503). File receipts for every pin path are in `dag/derivations/integration/h3_completion_2026-11-15/file_receipts.tsv`.
+[DER-9300](atlas_claim_ledger.md#der-9300), [DER-9301](atlas_claim_ledger.md#der-9301), and [DER-9302](atlas_claim_ledger.md#der-9302) record finite readings, minima, and the zero-loop rank for the named pin carriers at `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. [OWE-5000](atlas_claim_ledger.md#owe-5000) through [OWE-5022](atlas_claim_ledger.md#owe-5022) record an open remainder where the seed row is partial, and add no further blocking claim where the seed row is full. The carrying criterion for every well-formed state stays [OWE-26](atlas_claim_ledger.md#owe-26). The seventeenth seed stays the refutation [DER-503](atlas_claim_ledger.md#der-503). File receipts for every pin path are in `dag/derivations/integration/h3_completion_2026-11-15/file_receipts.tsv`. The derivation receipt manifest `dag/derivations/FILE_RECEIPTS.tsv` also records these account files, their Lean receipts, and the recovery notes.
+
+
+## Rational form transport and the coordinate square criterion
+
+[DER-9164](atlas_claim_ledger.md#der-9164) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).
+
+Added the square criterion for realizing the supplied form in rational coordinates, the c=1/2 obstruction through the existing mod-three descent, and the intertwining with DER-9162's rotation carrier.
+
+## Boundary-preserving gluing of the Bell fragments
+
+[DER-9165](atlas_claim_ledger.md#der-9165) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md).
+
+Added the boundary-preserving four-bit joint for each shared value, the two facet inequalities for the converse, and the general division gluing with its zero-marginal branch as a written proof with finite replay. The DER-9161 gap for an arbitrary specified feasible t is closed for its explicit fragments.
+
+## Exact negative mass of a triangle
+
+[DER-9166](atlas_claim_ledger.md#der-9166) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
+
+Added the exact minimum negative mass for the binary triangle, its lower bound for every signed joint, attainment by the equal antipodal split, and the one-parameter description of all minimizers.
 
 ## Finite reconstruction certificate soundness
 

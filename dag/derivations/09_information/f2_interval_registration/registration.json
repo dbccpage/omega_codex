@@ -3,12 +3,12 @@
   "reviewed_source_commit": "6d1de92574172640a90e36ab6ce07c648721ec00",
   "merged_parent_commit": "fbf2d2c622232ad3ddf7c16ce78c93e82e9baf0a",
   "registered_der_node": "DER-9127",
-  "module": "dag.derivations.09_information.f2_interval_domain.IntervalDomain",
+  "module": "WitnessedDifference.F2.IntervalDomain",
   "complete_f2_import": false,
   "lggr_deletion_eligible": false,
-  "default_lake_root": false,
+  "default_lake_root": true,
   "historical_manifest": "dag/derivations/09_information/f2_interval_domain/sources.json",
-  "historical_manifest_sha256": "2f09d31b4841920bfb0d83ce37425c4c6496200ddf18ba2ecef5d7e5534595c2",
-  "receipt_sha256": "ad5a6e97135c50507e555210632d2065eb892d321e91a16dac75d0c685c7596b",
+  "historical_manifest_sha256": "dde757b0ebcb1a6226669ffb209d6f10328fe89e9603137ef6ef2112053691e4",
+  "receipt_sha256": "4a2bbf542bcd905f888feaaa077d7aa457cacbb50e268dd7bac3c030d4b365b4",
   "theorem_types_sha256": "8b14f2ee48ee4ffc2be550f7f1e8a3b1f020b3f513dedf253b18822838e72c4a"
 }

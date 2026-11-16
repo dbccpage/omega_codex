@@ -219,6 +219,11 @@ path = "tests/test_conditional_coordinate_lift.rs"
 required-features = ["grp_c"]
 
 [[test]]
+name = "test_born_normalization_laws"
+path = "tests/test_born_normalization_laws.rs"
+required-features = ["grp_c"]
+
+[[test]]
 name = "test_attained_carrier_coordinate_lift"
 path = "tests/test_attained_carrier_coordinate_lift.rs"
 required-features = ["grp_c"]
@@ -291,3 +296,8 @@ path = "tests/test_lggr_collision_recovery.rs"
 name = "test_f2_score_bounds"
 path = "tests/test_f2_score_bounds.rs"
 required-features = ["grp_d"]
+
+[[test]]
+name = "test_hilbert_lift_completion"
+path = "tests/test_hilbert_lift_completion.rs"
+required-features = ["grp_c"]

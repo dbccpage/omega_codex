@@ -5,8 +5,8 @@
   "claim": "Quantitative LinearControl algebra, F2 activation score remainder moduli under explicit visible bounds, recursive Horner polynomial controls reusing DER-9133, and certified dyadic error bounds and Q-convergence on nontrivial rational polynomial curves",
   "hash_mode": "SHA256 of raw bytes",
   "formal_imports": [
-    "dag.derivations.09_information.f2_dyadic_schedules.DyadicSchedules",
-    "dag.derivations.09_information.f2_minimum_polynomial.MinimumPolynomial"
+    "WitnessedDifference.F2.DyadicSchedules",
+    "WitnessedDifference.F2.MinimumPolynomial"
   ],
   "theorem_count": 106,
   "inputs": [
@@ -32,43 +32,43 @@
     },
     {
       "path": "code/rust/src/spine/information/f2_score_bounds.rs",
-      "sha256": "22eb22a7d9b785d0497864d79612719235967b63afaad25d656cab2c25cdabba"
+      "sha256": "51ed6c580bc4956928b1ea2c1781896ae2497d1d45174246f0fd342e753a76c2"
     },
     {
       "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
       "sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f"
     },
     {
-      "path": "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean",
-      "sha256": "9e721b91a732ad054191062ca45652f57411cb7168691ff54f991c506bbbd126"
+      "path": "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
+      "sha256": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388"
     },
     {
       "path": "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
-      "sha256": "ba5ea714a14a5e934986bf5d2189866da51a067d187fbcf3cc3577bb32ac8cae"
+      "sha256": "dcbb570a4df34432b3beb627039091f3ffd5002974e82152aa49363e5e3090c2"
     },
     {
-      "path": "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
-      "sha256": "0e0b8c9b343c86844fa18895d06e410f2bec4d81dff8cc4991bfe3e7c83e771f"
+      "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
     },
     {
-      "path": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
       "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
     },
     {
-      "path": "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
-      "sha256": "0d7877091506699b8bce07411c0e50db92d821394a10620fb77b3bd86fd74110"
+      "path": "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
+      "sha256": "74b349f5c5641f263c761a8d184492b447d61d067d3b1904368e644eff8f071e"
     },
     {
       "path": "dag/derivations/09_information/f2_minimum_polynomial/sources.json",
-      "sha256": "5e13d10b563804acd91952e3343aaee3594da27df29407c897cb7dba3840b5fe"
+      "sha256": "96008013e6a36344e5805833fd82d34936b299ed70e6539f41eb902b95053b31"
     },
     {
       "path": "dag/derivations/09_information/f2_score_bounds/OracleSuffix.lean",
       "sha256": "b9b93a34881b4a79de6ebf84238354e94afc044b4d846062e1f4c311f1558b9f"
     },
     {
-      "path": "dag/derivations/09_information/f2_score_bounds/ScoreBounds.lean",
-      "sha256": "9d564064d0bcbf5d4d64831d6b7665e8bb8fb6851f9679dd6a965fc0534677a1"
+      "path": "lean4/WitnessedDifference/F2/ScoreBounds.lean",
+      "sha256": "f0a4c3fbabafd02f3ed69e66e729ddca4b98e1366a7d24e476df185e762f060e"
     },
     {
       "path": "dag/derivations/09_information/f2_score_bounds/axioms.txt",

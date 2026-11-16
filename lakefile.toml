@@ -23,6 +23,7 @@ defaultTargets = [
   "RequirementChannel",
   "AdmissionAcyclicity",
   "NumberTheory",
+  "Handoffs",
   # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
   "LocalStrategyCapacity",
   "RuleCoverageBlindness",
@@ -129,14 +130,6 @@ srcDir = "lean4"
 roots = ["research.unnamed_structure.C2.UnnamedStructure"]
 
 [[lean_lib]]
-name = "F2DerivativeProofs"
-srcDir = "."
-roots = [
-  "dag.derivations.«09_information».f2_interval_domain.IntervalDomain",
-  "dag.derivations.«09_information».f2_minimum_polynomial.MinimumPolynomial",
-]
-
-[[lean_lib]]
 name = "WitnessedDifference"
 srcDir = "lean4"
 roots = [
@@ -152,11 +145,15 @@ roots = [
   "WitnessedDifference.RepairMassBridge",
   "WitnessedDifference.ReturnPairingBridge",
   "WitnessedDifference.BellFragmentBoundary",
+  "WitnessedDifference.BellFragmentGluing",
+  "WitnessedDifference.TriangleNegativeMass",
+  "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",
   "WitnessedDifference.ConditionalCoordinateLift",
   "WitnessedDifference.SignedBellReconstruction",
   "WitnessedDifference.NoisyTriangleMarginals",
+  "WitnessedDifference.ComparisonPropagation",
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
   "WitnessedDifference.FiniteDistinction",
@@ -453,6 +450,9 @@ roots = [
   "WitnessedDifference.CarJordanWigner",
   "WitnessedDifference.DropOneImports",
   "WitnessedDifference.ShadowPhaseBlindDescent",
+  # QM-020 Theorems 1, 2a, 7 and the 2026-10-20 supplement; core only.
+  "WitnessedDifference.BornNormalizationLaws",
+  "WitnessedDifference.HilbertLiftCompletion",
   # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
   "WitnessedDifference.ExchangeSignCharacter",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -519,7 +519,15 @@ roots = [
   "WitnessedDifference.LggrRecovery.Batch01.Contextual",
   "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
   "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
-  "WitnessedDifference.LggrRecovery.Batch01.HostRule"
+  "WitnessedDifference.LggrRecovery.Batch01.HostRule",
+  "WitnessedDifference.RationalLorentzBoost",
+  "WitnessedDifference.F2.IntervalDomain",
+  "WitnessedDifference.F2.MinimumPolynomial",
+  "WitnessedDifference.F2.FundamentalCalculus",
+  "WitnessedDifference.F2.DyadicSchedules",
+  "WitnessedDifference.F2.ScoreBounds",
+  "WitnessedDifference.F2.CompatibilityProbe",
+  "WitnessedDifference.F2.RealHostReductions",
 ]
 
 [[lean_lib]]
@@ -679,4 +687,13 @@ name = "NumberTheory"
 srcDir = "lean4"
 roots = [
   "NumberTheory.FermatPrimes"
+]
+
+# Handoff check files registered in the derivation DAG; core only.
+[[lean_lib]]
+name = "Handoffs"
+srcDir = "lean4"
+roots = [
+  "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
+  "Handoffs.InvolutionPrimitive.PostMergeReviewChecks"
 ]

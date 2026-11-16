@@ -1,3 +1,5 @@
+> Moved: `IntervalDomain.lean` now lives at [lean4/WitnessedDifference/F2/IntervalDomain.lean](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean) (module `WitnessedDifference.F2.IntervalDomain`, a `WitnessedDifference` Lake root).
+
 # F2 interval-domain slice
 
 This slice removes the requirement that the **curves** be supplied on the entire
@@ -18,7 +20,7 @@ compatibility as obligation 5. Its coordinate proof informs the change of
 variables below; this module imports `WitnessedDifference.ActivationScore` and
 reuses DER-9125/9126, without changing their definitions or historical receipts.
 
-The new [Lean module](IntervalDomain.lean) is a scoped implementation, not a new
+The new [Lean module](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean) is a scoped implementation, not a new
 registered DER node or default Lake root. The required slice command below
 explicitly compiles it and checks its receipt. The existing DAG's
 580 nodes, 372 registered modules and 10,048 registered theorems do not include
@@ -128,7 +130,7 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09
 ```
 
 For a proof-only elaboration, use
-`lake env lean dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean`.
+`lake build WitnessedDifference.F2.IntervalDomain`.
 This alone does not check the receipt or execute the Rust oracle. Use writable
 `TEMP`/`TMP` under `.lake/` on restricted Windows hosts. The CONTRIBUTING gates
 also apply. The new command is explicit, not automatically selected by the shared

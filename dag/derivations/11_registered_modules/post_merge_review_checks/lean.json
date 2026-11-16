@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "source": "lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean",
+  "source_sha256": "eaa7a9a459529d809b101614f652e694e56c93a435817a0e9863fa2780d4c158",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "not_not_bool": [],
+    "not_ne_bool": [],
+    "flip_invol": [
+      "Quot.sound"
+    ],
+    "flip_exchanges": [],
+    "const_ne": [],
+    "flip_fixed_point_free": [],
+    "involution_without_decidable_eq": [
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

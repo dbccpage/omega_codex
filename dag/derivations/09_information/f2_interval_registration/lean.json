@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
+  "source": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
   "source_sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
   "direct_imports": {
     "lean4/WitnessedDifference/ActivationScore.lean": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"

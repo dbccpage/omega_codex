@@ -12,7 +12,7 @@ use std::{collections::BTreeSet, path::Path, process::Command, sync::OnceLock, t
 
 const DIR: &str = "dag/derivations/09_information/f2_score_bounds";
 const H: Harness = Harness::new(
-    "dag/derivations/09_information/f2_score_bounds/ScoreBounds.lean",
+    "lean4/WitnessedDifference/F2/ScoreBounds.lean",
     "ScoreBoundsMutant.lean",
 );
 
@@ -151,28 +151,11 @@ fn deps_dir() -> &'static Path {
             let mut build = command("lake", scratch);
             build.args([
                 "build",
-                "WitnessedDifference.ActivationScore",
-                "WitnessedDifference.DyadicPresentation",
+                "WitnessedDifference.F2.DyadicSchedules",
+                "WitnessedDifference.F2.MinimumPolynomial",
             ]);
             let b = run_captured(build, Some(Duration::from_secs(600)));
             assert!(b.ok(), "{}", b.out);
-
-            for rel in [
-                "dag/derivations/09_information/f2_interval_domain/IntervalDomain",
-                "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus",
-                "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules",
-                "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial",
-            ] {
-                let out = scratch.join(format!("{rel}.olean"));
-                std::fs::create_dir_all(out.parent().unwrap()).unwrap();
-                let mut cmd = command("lean", scratch);
-                cmd.arg("--root=.")
-                    .arg("-o")
-                    .arg(&out)
-                    .arg(format!("{rel}.lean"));
-                let r = run_captured(cmd, Some(Duration::from_secs(180)));
-                assert!(r.ok(), "{rel}: {}", r.out);
-            }
             td
         })
         .0
@@ -219,11 +202,11 @@ fn source_custody_and_anchors() {
         "code/rust/checks/common/src/lib.rs",
         "code/rust/src/spine/information/f2_score_bounds.rs",
         "code/rust/src/spine/information/ordered_field_calculus.rs",
-        "dag/derivations/09_information/f2_dyadic_schedules/DyadicSchedules.lean",
+        "lean4/WitnessedDifference/F2/DyadicSchedules.lean",
         "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
-        "dag/derivations/09_information/f2_fundamental_calculus/FundamentalCalculus.lean",
-        "dag/derivations/09_information/f2_interval_domain/IntervalDomain.lean",
-        "dag/derivations/09_information/f2_minimum_polynomial/MinimumPolynomial.lean",
+        "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+        "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+        "lean4/WitnessedDifference/F2/MinimumPolynomial.lean",
         "dag/derivations/09_information/f2_minimum_polynomial/sources.json",
         "lakefile.toml",
         "lean-toolchain",
@@ -243,8 +226,8 @@ fn source_custody_and_anchors() {
     ] {
         expected.insert(format!("lean4/WitnessedDifference/{name}.lean"));
     }
+    expected.insert("lean4/WitnessedDifference/F2/ScoreBounds.lean".to_owned());
     for name in [
-        "ScoreBounds.lean",
         "OracleSuffix.lean",
         "axioms.txt",
         "theorem_types.txt",
