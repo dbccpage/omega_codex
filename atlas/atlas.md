@@ -1291,6 +1291,10 @@ The active scope of [DER-48] is conditional size and growth bounds over the natu
 
 Beside the cochain strand, a Boolean retraction is idempotent, and a supplied ambient step can create a leftover while its projection looks unchanged [TFQ-0600]; an oblique tangent projector preserves all single-site marginals, is idempotent and annihilates 1-local variations [TFQ-0607]; higher-cell tangent isolation and support locality hold for degree-$k$ cochain projectors on finite cellular complexes [TFQ-0685]. One node is a refusal: the sequence $S(n)$ cannot be the Postnikov tower of a single space, because such towers preserve $\pi_0$ and $S(0)$, $S(1)$ differ there [TFQ-0520]. One concerns precision: a classifier working on thickened affine intervals avoids false verdicts by abstaining in the boundary zone [TFQ-0581].
 
+For binary pair marginals, the signed reconstruction and the existence of a nonnegative joint are separate checks. The isotropic family gives an exact minimum negative mass, and another report has a positive joint despite negative entries in its chosen section [DER-9159]. [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md).
+
+For noisy binary triangle reports with uniform singles, the three mismatch triangle inequalities and the perimeter bound give exact positive joint feasibility. Full pair support alone can pass on an infeasible report [DER-9160]. [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
+
 ### What is forced, what is admitted, what is missing
 
 The spine gives these lists to rungs only; the nodes support the following.
@@ -2347,6 +2351,8 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
 | [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
+| [DER-9159 · Signed reconstruction and positive joint feasibility](atlas_claim_ledger.md#der-9159) | DERIVED | Obstruction geometry | Yes |
+| [DER-9160 · Positive joint feasibility for noisy triangle marginals](atlas_claim_ledger.md#der-9160) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

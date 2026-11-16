@@ -4265,6 +4265,20 @@
         "WitnessedDifference.ReturnPairingBridge"
       ],
       "receipt": "dag/derivations/06_wdp/conditional_coordinate_lift/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.SignedBellReconstruction",
+      "namespace": "WitnessedDifference.SignedBellReconstruction.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.NoisyTriangleMarginals",
+      "namespace": "WitnessedDifference.NoisyTriangleMarginals.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json"
     }
   ]
 }

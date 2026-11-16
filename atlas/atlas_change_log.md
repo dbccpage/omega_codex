@@ -1,5 +1,13 @@
 # Atlas change log
 
+## Positive joint feasibility for noisy triangle marginals
+
+[DER-9160](atlas_claim_ledger.md#der-9160) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
+
+## Signed reconstruction and positive joint feasibility
+
+[DER-9159](atlas_claim_ledger.md#der-9159) · [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md).
+
 ## Conditional finite lift of attained repair weights
 
 [DER-9154](atlas_claim_ledger.md#der-9154) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).

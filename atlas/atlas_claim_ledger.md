@@ -10197,3 +10197,23 @@ On a supplied weighted cycle family, scaled charges determine the stage values e
 For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/conditional_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs).
+
+<a id="der-9159"></a>
+
+## DER-9159 · Signed reconstruction and positive joint feasibility
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For a supplied binary two-setting report, a signed section reproduces all reported moments after the declared scaling. On the supplied isotropic CHSH family with visibility p/d between zero and one and d positive, the minimum negative mass of normalized signed extensions is max(0,p/d-1/2), attained by the signed section, and a nonnegative joint exists exactly when 2p is at most d. For an all-correlations-one report the canonical signed section has negative mass 3/8 but the same report has a nonnegative joint. The scope is finite signed weights at a common integer scale.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md) · [Lean](../lean4/WitnessedDifference/SignedBellReconstruction.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs) · [Rust check 2](../code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs).
+
+<a id="der-9160"></a>
+
+## DER-9160 · Positive joint feasibility for noisy triangle marginals
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For three supplied binary edge tables with uniform single marginals and disagreement probabilities p/d, q/d and r/d, with d positive, one nonnegative joint exists exactly when the three triangle inequalities hold and p+q+r is at most 2d. The common scale is 4d. The full-support report p=q=r=3 and d=4 is infeasible. Rust compares the criterion with direct complementary-assignment enumeration on 783 bounded triples.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md) · [Lean](../lean4/WitnessedDifference/NoisyTriangleMarginals.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs).
