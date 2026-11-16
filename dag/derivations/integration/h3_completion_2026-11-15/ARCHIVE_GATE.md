@@ -31,21 +31,21 @@ A seed is `full` when an Omega derivation accounts for the pin's derived claims 
 | second | 69 | partial | DER-147 | Carrying-map converse and the pair search. `Second/Cost.lean` and `Second/Rename.lean` have no live home. |
 | third | 67 | partial | DER-149 | Up-to-writing clause. `Answers.lean`, `Contain.lean`, and `Step.lean` have no live home. |
 | fourth | 111 | partial | DER-149 | Two-term closed form and the bra-once bijection. `Answers.lean`, `Rename.lean`, `State.lean`, and `Step.lean` have no live home. |
-| fifth | 111 | absent | | The whole seed. |
-| sixth | 110 | absent | | The whole seed. |
-| seventh | 59 | absent | | The whole seed. `part_fewest_changes` is on the ninth carrier. |
+| fifth | 111 | partial | | `H3SeedFifth.cleared_minimum`. The rest of Fifth has no live home. |
+| sixth | 110 | partial | | `H3SeedSixth.merged_loop_minimum`. The rest of Sixth has no live home. |
+| seventh | 59 | partial | | `H3AccountSeventh.fewest_changes7`. `Compare.lean`, `Rename.lean`, `State.lean`, and `Step.lean` have no live home. |
 | eighth | 110 | partial | DER-99, OWE-42 | The named cost and reach, which are OWE-42. `Compare.lean`, `Rename.lean`, `State.lean`, and `Step.lean` have no live home. |
 | ninth | 59 | partial | DER-99 | Counts past the bound in `two_relation_counts.rs`. `Compare.lean` and `Rename.lean` have no live home. |
 | tenth | 47 | partial | DER-146, DER-172 | Tagged-cost reading C-L2. `Rename.lean` has no live home. |
-| eleventh | 47 | absent | | The whole seed. `TFQ-0593` does not name it. |
+| eleventh | 47 | partial | | `H3AccountEleventh` separates an r collision from s. `Rename.lean` and the ninth-state quotient have no live home. |
 | twelfth | 47 | partial | DER-146 | Reading C-M2. `Rename.lean` and `State.lean` have no live home. |
-| thirteenth | 47 | absent | | The whole seed, including C-C2. |
-| fourteenth | 47 | absent | | The whole seed. |
-| fifteenth | 47 | absent | | The whole seed. `AdmissionCount` is the sixteenth aggregate. |
+| thirteenth | 47 | partial | | `H3AccountThirteenth` separates `0 r 1` from `0 s 1` after the coarser sum. The ninth-state quotient has no live home. |
+| fourteenth | 47 | partial | | `H3AccountFourteenth.remove_minimum`. The two-relation census has no live home. |
+| fifteenth | 47 | partial | | `H3AccountFifteenth.admitted_minimum`. `Rename.lean` has no live home. |
 | sixteenth | 57 | partial | DER-144, DER-145, OWE-26, OWE-35 | Carrying-criterion search of 27,889 pairs (OWE-26) and the totals map (OWE-35). |
 | seventeenth | 30 | full | DER-95, DER-165, DER-503 | Recorded by DER-503. The false attainment statement is not a theorem. `H3SeedSeventeenth.seventeenth_attainment_refuted` names `owe41_as_worded_false`. |
 | eighteenth | 21 | partial | DER-95 | Letter supply, and named-round cost as a theorem. |
-| nineteenth | 21 | absent | | The whole seed. |
+| nineteenth | 21 | partial | | `H3AccountNineteenth` keeps three terms under the one-pair rewrite. The 68-result census has no live home. |
 | twentieth | 20 | partial | DER-95 | The order-invariance census. |
 | twentyfirst | 20 | partial | DER-95 | `Refusal.lean`, and the refusing closure against the base exploration. |
 | twentysecond | 69 | partial | DER-88 | `Merge.lean`, `Undo.lean`, `Record.lean`, and `Seventh.lean`. |
