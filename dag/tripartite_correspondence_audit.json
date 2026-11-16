@@ -49,7 +49,7 @@
     "unique_rust_checks": 350,
     "nodes_with_rust_checks_count": 526,
     "rust_verified": true,
-    "rust_files_present": 877,
+    "rust_files_present": 912,
     "rust_mechanized_nodes_count": 258
   },
   "perfected_nodes": [

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 633 Derivation DAG Nodes",
-  "generated_at": "2026-11-16T08:56:21.053103+00:00",
+  "generated_at": "2026-11-16T09:06:53.186841+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
