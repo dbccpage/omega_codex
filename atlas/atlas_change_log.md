@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Finite reconstruction certificate soundness
+
+[DER-9163](atlas_claim_ledger.md#der-9163) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
+
+Added finite certificate soundness over the existing constructive rational field, independent symmetry rejection and an arbitrary-precision Rust checker. Original source proposals remain evidence, with the nonsymmetric acceptance defect and continuation-scope corrections recorded. OWE-05 and IMG-03 remain open.
+
 ## Generator freedom and calibrated transport identifiability
 
 [DER-9162](atlas_claim_ledger.md#der-9162) · [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md).

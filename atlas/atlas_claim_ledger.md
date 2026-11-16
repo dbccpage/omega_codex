@@ -10247,3 +10247,14 @@ For supplied isotropic binary Bell reports of visibility p/d, with d positive an
 For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md) · [Lean](../lean4/WitnessedDifference/TransportIdentifiability.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/transport_identifiability/lean.json) · [Rust checks](../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
+
+
+<a id="der-9163"></a>
+
+## DER-9163 · Finite reconstruction certificate soundness
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md) · [Lean](../lean4/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json) · [Rust kernel](../code/rust/src/reconstruction_certificate.rs) · [Rust checks](../code/rust/tests/port/reconstruction_certificate.rs).

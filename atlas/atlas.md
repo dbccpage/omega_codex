@@ -1299,6 +1299,8 @@ Retaining each fragment's feasible boundary interval detects incompatibility tha
 
 Integer path discrepancy does not select a rational rotation. Within a supplied proper orthogonal transport model, a calibrated first component leaves two branches at 3/5, identical under the entire first-component history. A signed second calibrated component distinguishes them relative to its reference [DER-9162]. [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md).
 
+A finite reconstruction certificate can check its own metric and orbit without trusting the producer. Finite symmetry, inverse, isometry, basis and receipt equations yield a nondegenerate rational bilinear realization and shift invariance in the observed window. Both positive and indefinite examples are admitted. A nonsymmetric table that passed the old arithmetic checks is rejected independently; future operation remains supplied [DER-9163]. [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
+
 The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
 
 ### What is forced, what is admitted, what is missing
@@ -2361,6 +2363,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9160 · Positive joint feasibility for noisy triangle marginals](atlas_claim_ledger.md#der-9160) | DERIVED | Obstruction geometry | Yes |
 | [DER-9161 · Shared-boundary feasibility for isotropic Bell fragments](atlas_claim_ledger.md#der-9161) | DERIVED | Obstruction geometry | Yes |
 | [DER-9162 · Generator freedom and calibrated transport identifiability](atlas_claim_ledger.md#der-9162) | DERIVED | Obstruction geometry | Yes |
+| [DER-9163 · Finite reconstruction certificate soundness](atlas_claim_ledger.md#der-9163) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

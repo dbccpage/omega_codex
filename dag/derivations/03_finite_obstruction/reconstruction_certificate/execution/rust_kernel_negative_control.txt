@@ -1,0 +1,10 @@
+warn: could not canonicalize path C:\Users\a343o
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust)
+    Finished `test` profile [unoptimized] target(s) in 23.87s
+     Running unittests src\lib.rs (code\rust\target\debug\deps\omega_codex_kernels-856647455a54de8b.exe)
+
+running 1 test
+test reconstruction_certificate::tests::nonsymmetric_fixture_passes_all_arithmetic_checks_but_is_rejected ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 486 filtered out; finished in 0.01s
+

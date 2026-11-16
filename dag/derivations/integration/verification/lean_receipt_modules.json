@@ -4360,6 +4360,13 @@
         "WitnessedDifference.FiniteHermitianization"
       ],
       "receipt": "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json"
+    },
+    {
+      "module": "WitnessedDifference.ReconstructionCertificate",
+      "namespace": "WitnessedDifference.ReconstructionCertificate.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": ["WitnessedDifference.FiniteHermitianization"],
+      "receipt": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json"
     }
   ]
 }

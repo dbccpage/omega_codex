@@ -1,0 +1,132 @@
+{
+  "id": "DER-9163",
+  "date": "2026-11-16",
+  "status": "VERIFIED_CERTIFICATE_SOUNDNESS_SLICE",
+  "authority_effect": "None",
+  "base_commit": "04acbc3a28c8f5ea7fc9d683a93d277bd1fa0952",
+  "lean": {
+    "theorems": 29,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "receipt": "lean.json",
+    "full_build_jobs": 476
+  },
+  "rust": {
+    "integration_tests_debug": 9,
+    "integration_tests_release": 9,
+    "kernel_negative_controls": 1,
+    "source_fixtures": 7,
+    "direct_equation_comparisons": 3125,
+    "accepted_in_bounded_domain": 24,
+    "rejected_cell_coefficient_mutations": 22,
+    "arithmetic": "arbitrary-precision BigRational; canonical scalar input guard"
+  },
+  "catalogue_regressions": {
+    "passed": 275,
+    "failed": 0,
+    "ignored": 0
+  },
+  "derivation_audit": {
+    "papers": 285,
+    "with_rust_oracle": 257,
+    "existing_missing_oracle_gaps": 28
+  },
+  "obligations": {
+    "OWE-05": {
+      "unchanged": true,
+      "status_detail": "OPEN_PROOF_OBLIGATION"
+    },
+    "IMG-03": {
+      "unchanged": true,
+      "status_detail": "PLANNED_STAGE"
+    }
+  },
+  "all_630_prior_dag_nodes_unchanged": true,
+  "historical_receipt_policy": "Historical source receipts unchanged; before-images of the three refreshed active bindings are preserved under sources/active_receipts_before and bound by sources/manifest.json.",
+  "active_receipt_changes": [
+    "dag/derivations/integration/verification/rust_kernels_verification.json",
+    "operations/cicd/receipts/u0_relocation/s3_regression_lean_receipt.json",
+    "operations/cicd/receipts/u0_relocation/circuit_lean_receipt.json"
+  ],
+  "checks": "execution/checks.json",
+  "corrections": [
+    "Added the explicit Atlas ledger anchor required by its validator.",
+    "Replayed the original Rust kernel four-tier tests in debug and release before refreshing the active source binding; retained its original bytes.",
+    "Replaced explicit Cargo target registration with automatic discovery after the S4 firmware bundle exposed a manifest-input coupling; final Cargo manifest and lockfile are byte-identical to base.",
+    "Replayed the workspace build after a running audit executable caused a Windows file-lock failure.",
+    "Updated DAG census fixtures, restored an unrelated arithmetic constant caught after an overbroad count edit, and passed all 275 regressions."
+  ],
+  "scope_limits": [
+    "Certificate soundness only; no rank algorithm, producer completeness, minimality, uniqueness, positivity classifier, or extrapolation theorem.",
+    "No verified extraction or compiler-equivalence theorem between Lean and Rust.",
+    "No full Rust workspace test run is claimed; workspace build and listed targeted tests/gates passed.",
+    "The general positive/indefinite reconstruction proposal is retained as source evidence, not promoted as Lean-verified.",
+    "No physical operation, experiment, probability law, or phase-selection law is derived."
+  ],
+  "source_hashes": {
+    "lean4/WitnessedDifference/ReconstructionCertificate.lean": "ad922f2e1d0521d2e3f6152958795a6fd689c08d9fc51f906b285a42009ece70",
+    "code/rust/src/reconstruction_certificate.rs": "ccc2570c2ced04d6f68a2783d9ddeb52590045e882be989ca5242cad544c90ec",
+    "code/rust/src/lib.rs": "cc30b24613c45cf6543a446a6ef1e8c2ec7c1856b0c26c82e1eef7ed7afe218a",
+    "code/rust/tests/reconstruction_certificate.rs": "0dd76c026df59e3afc25f6550bb82247b7491b895a29fdbcbdc0a62418ef663a",
+    "code/rust/tests/port/reconstruction_certificate.rs": "58cd9c424fb5eca373505a5652aba28ed2c4cd9fef8f4cc10e5cf1ca7e476e69",
+    "dag/derivation_dag.json": "ad0e638b25df50b8378961ba93c671e9e81d0747f7bded72c361dd2d90230be6",
+    "dag/codex_spine.json": "fdd2634d9ae9bfc5c20890199936f64a660a18c2f66f78fcb8f3860497040ae4",
+    "atlas/atlas.md": "89ffd9f717f062786b240b24068e98edbfe59225e1aaa73ae3e15cb6cc95f7f0",
+    "atlas/atlas_claim_ledger.md": "f11345cbe0c5c55c726d96ec79be66c003bbcff74157450df5e29059f8a6f920",
+    "atlas/atlas_change_log.md": "6081837b477767db649d80fb07ec4fdff5b00f28eea1e1ab1b2d3ef6208f699e",
+    "dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md": "651cc2eb0f3de962b9e9b5013f64ed17a56498ccede0cba4cb2baca6fdab9978",
+    "dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md": "0da46b1c245636b70847a4412f9cfdab4bd54971e6902d41cf35334b02826e7f",
+    "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json": "690c1314540ba57d686880b28dfad06956928de102c079317d66b332437a4f87",
+    "dag/derivations/03_finite_obstruction/reconstruction_certificate/sources/manifest.json": "1d1ddda9f3811fb8a58284c592546606f8764d08b85e364804998ca172904d6d",
+    "dag/derivations/integration/verification/rust_kernels_verification.json": "6b8f853ead61dfd77ce7ae2e81fa4bb6dda6efd6a5dc0a9f77a36e0eed564709",
+    "operations/cicd/receipts/u0_relocation/s3_regression_lean_receipt.json": "ec0fbf43b233127067e35f15c1284455e38875d9f76d516b4da134684e6146b7",
+    "operations/cicd/receipts/u0_relocation/circuit_lean_receipt.json": "8d3bba021980dbf40b95ecb7802c8d95e7aeb282618e5b0409900b7bf2e3e95f"
+  },
+  "execution_hashes": {
+    "execution/atlas_initial_missing_anchor.txt": "c6a6c6746aad51147a7314f26763a24573ae8ecd9794cd1afbb512deddc4df18",
+    "execution/atlas_validation.txt": "2c912fabe40534194513993890e2c419bb90effebf20beb5c8b38692a03a1f4c",
+    "execution/atlas_validation_final.txt": "81e05733cba0fcbcd2dd24c60a640dabc0e6225889e306b5d50b8028ed136edf",
+    "execution/atpu_s4.txt": "d5d6c012efd54be023137298d6628b7015f11eecd5e9d7ecdc6ac0980a01d65c",
+    "execution/atpu_s4_final.txt": "bbf6efe455d8d812356d0f9fa746d6799de13132ba0e436d09b308d321586e91",
+    "execution/atpu_s4_initial_manifest_coupling.txt": "d5d6c012efd54be023137298d6628b7015f11eecd5e9d7ecdc6ac0980a01d65c",
+    "execution/autop_s1.txt": "ea92f6821e433db097f23a8f9c83aa004a1e8a4b0cd82bac248977e2812b6a9f",
+    "execution/autop_s1_final.txt": "0f7dba4bed6b724d4ae4d6fbf43191c63e9cc8a5ee4ddf62d4bef55099653d03",
+    "execution/autop_s2.txt": "e5872462a1e6dda1c3a456001ce9d70e1eb745e1369e5a126933973d517ea435",
+    "execution/autop_s2_final.txt": "dcb6cf995afe7b0505f75e9c30c8a04f362c64fadcb8bbc1e314f60ca0cf653c",
+    "execution/autop_s3.txt": "441710da629b7a1cb1abd02fc54710dc4ce9f639e0b5b4008d4f2c894234963a",
+    "execution/autop_s3_final.txt": "38486e036ff90ca1dca232791250b05021550c3ada40e52e65f369f3bf2f7843",
+    "execution/catalogue_checks.txt": "8d83913bc96725753bbcdfde1d9117fcbdb77f35d8a64417b44a37e31b2e98e5",
+    "execution/catalogue_generation.txt": "d0767b1b41b2f42e8ccdbe0b167ef7e0390192c578dff6d0b502bd4dae2d9690",
+    "execution/catalogue_generation_final.txt": "3904634b7a9795785f97e28e9cde57ca25e3ddbfb05b9e38981bd2a098bee891",
+    "execution/catalogue_initial_edge_count.txt": "bb5b9e4ba3a40e82163dddeb6711cc601793f89d1dab90c3f19a8fc61b4c5c66",
+    "execution/catalogue_remaining_counts_and_edit.txt": "a3b01fe7cf77c8cf1dc29e0ad8923958723d25fba6d0ab89118e5275f8dd9e7b",
+    "execution/checks.json": "86980c51dcbec055a52e9d683a521b2d3792e88f92c7f7f634f45274ba37c500",
+    "execution/correspondence_audit.txt": "95bc4d60ca41c441e813d833ac40f0a3a01e0765da620ebf4f5b2107b1966ac2",
+    "execution/correspondence_final.txt": "892d1f207676bada49d6e2bc0c5a2bd407337b7352799b0ca7665acd3ca51851",
+    "execution/correspondence_initial_stale_kernel_binding.txt": "db870e2e809698bd61c6e671661b9ab9adeaa57f32b60791cfc34a2ce937a7ae",
+    "execution/dag_validation.txt": "a1fa87545fa05256365efe689c56a4de3e1aacfc4c17cdddd78ed4531587b6a3",
+    "execution/dag_validation_final.txt": "ca7710cea45268267707a3b213b73217e8875d633bc2323c8e6207a9d1f4243f",
+    "execution/derivation_audit.txt": "d15c38704aca9f274edf06328f56613811870117b223c96fd5d62beaa1e947ae",
+    "execution/derivation_audit_final.txt": "117f2e2a96f4943e0a4cdc6770a747842803791d2cf79581fe83b14bcac9a231",
+    "execution/fisher_compile.txt": "9a68f17b7d379142c6e60f76441f06afc48b2811970c1c70a28588e943ba0270",
+    "execution/kernels_debug.txt": "9b019fc0c021cd885c881cc4d3be4b03346450b8e028a44e4bd888f50e34fabc",
+    "execution/kernels_debug_final.txt": "1e7d75a55f0bd4dabafc7d1b96757d08511ed2b7be76509fd632a85b479cafa7",
+    "execution/kernels_release.txt": "aa51d7fea3a03cee35ab5c9fd4ce94fe32af5c0f67f8053562f85584279f84b2",
+    "execution/kernels_release_final.txt": "c4eba71f755c675fe7e6dd5c16273b3833d63bc1877c1ab4a216031cff0db38a",
+    "execution/lean_build.txt": "3ad7f6af2f3fa959c45bd1def35fce2e503217d17314bfcda585a6fee6dedf66",
+    "execution/lean_census.txt": "1ee3da328c15a71ccf034878f270844167f66bb58ac70674c7d70c9a4f2309d8",
+    "execution/lean_verify.txt": "7d58509afda3a5d138fcd5c0247358e1902bbe112e07a5af4dcaf390bd0335dc",
+    "execution/required_gates.json": "b5948f0b5df87852a41f595c7f80273cdeebe3c77159c9bad4a42da5177fa7a4",
+    "execution/required_gates_initial.json": "5a220f8451d4669c59707988dca53f654bf1fffd41fad78e58593371ec152f9d",
+    "execution/rust_build.txt": "cb1e90db7ef1d65ed288003dee3ad67a13280ed8a9a32d34eed2c4d7d1401cb0",
+    "execution/rust_build_final.txt": "7a611d0d769616402b6b77ef82316f057036242a138fcc015fc77918d3f23dbf",
+    "execution/rust_build_running_executable_lock.txt": "c3ed3df3cf8eea500be4d9909717b1ab45bc9f4f06b24b75ac8852881a787d4c",
+    "execution/rust_kernel_negative_control.txt": "53450bea6c8651349e941f15b442e5d44100d69e11d9517f783d4c370dd298ad",
+    "execution/rust_release.txt": "970b746e04eec52f65efbe5d8291792c94f645554ed04a7dd4922da2b6dd7ffb",
+    "execution/rust_release_final.txt": "3ce12d077b5a388f6f3ceb1924f17f8f398405876e7676e7f876a8b4e5442a0b",
+    "execution/rust_slice.txt": "625dfa463b56be390510b254964af508083564420096cd0d2299fdb0aaa36c83",
+    "execution/rust_slice_final.txt": "6dd9c97ff84b87016e8575ee43f71e607633c145ff40b8510483b4b20346dae9"
+  }
+}
