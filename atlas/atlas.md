@@ -133,6 +133,8 @@ On a supplied byte frame, the exact spelling of the mark admits a receipt event 
 
 A report with one occupant in each of its two fibers licenses the received mark as one unordered occurrence when its supplied scope matches the frame's. The host supplies the carrier and trustworthy binding [DER-9149, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md).
 
+A supplied section turns a licensed report into a partner, and changing both labels leaves that partner invariant. Declared links between sites admit a locally distinct filling precisely when their generated equality leaves both poles distinct [DER-9150]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md).
+
 Pair labels modulo exchange give one occurrence. With a supplied end and the stated equality decisions, the label quotient and full-support symmetric relation give presentations of U0. Equivariant map classes are unique modulo target swap with source equality decisions. The raw maps retain the swap obstruction [DER-800, DER-801].
 
 Two cautions apply to the whole chapter. First, the central results here are formal distinctions: statements proved in a supplied formal setting about relations, points and maps. None is an operational specification, and none is a performed witnessing. The central nodes say so in their own statements [DER-102, DER-331, DER-333, DER-335], and two of them add that a token is a term of a supplied sort and that nothing states that anything occurred [DER-331, DER-333]. Second, the word "beginning" names the first position in an order of dependence and not a moment [DER-333]. Nothing in this chapter is a claim about the physical world.
@@ -2332,6 +2334,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9147 · Exact four-step orbit from a surviving half turn and two even arrivals](atlas_claim_ledger.md#der-9147) | DERIVED | Outside models and analysis | Yes |
 | [DER-9148 · Exact boundary receipt and replay preservation](atlas_claim_ledger.md#der-9148) | DERIVED | Floor | Yes |
 | [DER-9149 · Scoped receipt and a two-ended occurrence](atlas_claim_ledger.md#der-9149) | DERIVED | Floor | Yes |
+| [DER-9150 · Receipt-certified partners and incidence links](atlas_claim_ledger.md#der-9150) | DERIVED | Floor | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

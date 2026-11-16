@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Receipt-certified partners and incidence links
+
+[DER-9150](atlas_claim_ledger.md#der-9150) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md).
+
 ## Scoped receipt and a two-ended occurrence
 
 [DER-9149](atlas_claim_ledger.md#der-9149) · [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md).
