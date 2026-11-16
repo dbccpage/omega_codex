@@ -147,6 +147,7 @@ roots = [
   "WitnessedDifference.FourIntervalGluing",
   "WitnessedDifference.SharedCarrierGluing",
   "WitnessedDifference.AttainedCarrierCoordinateLift",
+  "WitnessedDifference.IntervalCandidateSearch",
   "WitnessedDifference.PairedPartnerReturn",
   "WitnessedDifference.RepairMassBridge",
   "WitnessedDifference.ReturnPairingBridge",

@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Formal replay of the interval candidate search
+
+[DER-9158](atlas_claim_ledger.md#der-9158) · [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md).
+
 ## Coordinate masses from jointly attained carrier costs
 
 [DER-9157](atlas_claim_ledger.md#der-9157) · [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).

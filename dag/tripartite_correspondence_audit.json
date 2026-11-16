@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 629 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 500 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 630 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 501 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 121 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 500 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 501 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 257 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 70 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,33 +21,33 @@
     ]
   },
   "summary": {
-    "total_nodes": 629,
-    "perfected_count": 500,
+    "total_nodes": 630,
+    "perfected_count": 501,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 121,
     "bucket_counts": {
-      "DERIVED": 536,
+      "DERIVED": 537,
       "OWED": 83,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 532,
+      "lean_verified": 533,
       "lean_partial": 3,
       "lean_missing": 94,
-      "checks_present": 522,
+      "checks_present": 523,
       "checks_missing": 107,
       "gated_nodes": 195,
       "gated_execution_verified": 51,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 257,
-      "prose_documented": 629,
+      "prose_documented": 630,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 518
+      "nodes_with_ungated_checks": 519
     },
-    "lean_formalized_total_theorems": 10430,
-    "lean_formalized_total_modules": 408,
+    "lean_formalized_total_theorems": 10435,
+    "lean_formalized_total_modules": 409,
     "unique_rust_checks": 344,
-    "nodes_with_rust_checks_count": 522,
+    "nodes_with_rust_checks_count": 523,
     "rust_verified": true,
     "rust_files_present": 854,
     "rust_mechanized_nodes_count": 257
@@ -552,7 +552,8 @@
     "DER-9154",
     "DER-9155",
     "DER-9156",
-    "DER-9157"
+    "DER-9157",
+    "DER-9158"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -64522,6 +64523,80 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md"
+          ],
+          "research_map_refs": [
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-9158",
+      "code": "INTERVAL-CANDIDATE-SEARCH-REPLAY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Formal replay of the interval candidate search",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.IntervalCandidateSearch",
+          "source_file": "lean4/WitnessedDifference/IntervalCandidateSearch.lean",
+          "receipt_file": "dag/derivations/06_wdp/interval_candidate_search/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "sound_iff_all_cross",
+            "ordered_cross_encoding",
+            "passes_iff_sound",
+            "unique_survivor",
+            "bounded_sound_iff_unique"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/06_wdp/interval_candidate_search/README.md"
           ],
           "research_map_refs": [
             "N29"

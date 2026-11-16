@@ -10227,3 +10227,13 @@ For a supplied finite family of split cycles whose carrier identifies only the c
 For a supplied finite split-cycle carrier sharing only the root and overlap, pairwise joint attainment supplies one rooted potential attaining every independent chart minimum. Over the declared rational field, if the sum of the minima is nonzero and square roots of the normalized minima and unit-mass pairs are supplied for every chart, the squared coordinate masses equal the actual attained repair costs divided by their total, and sum to one. The readout equality holds for every attaining potential. OWE-05 and IMG-03 remain open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs).
+
+<a id="der-9158"></a>
+
+## DER-9158 · Formal replay of the interval candidate search
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For four nonempty closed integer intervals, the grammar of subsets of the twelve ordered cross inequalities has 4096 masks. The Lean result equates the Boolean acceptance test with soundness for all integer endpoint assignments. Mask 4095 selects all twelve inequalities and is the sole sound mask in this grammar. The independent Rust search reproduces that survivor on the 50625 bounded configurations. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md) · [Lean](../lean4/WitnessedDifference/IntervalCandidateSearch.lean) · [Lean receipt](../dag/derivations/06_wdp/interval_candidate_search/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
