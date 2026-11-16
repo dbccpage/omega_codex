@@ -57,3 +57,5 @@ In the first reciprocal critique, A advanced B2 (cycle holonomy) and B4 (signed 
 Both final-round prompts use the same round-two snapshot and the same four selected proposals. B's sealed critique later added clarifications about the regularity and units of the diffusion example and the distinction between the incidence report and the tree restriction. Those additions are preserved in the sealed critique. The nominations and selected proposal texts are unchanged.
 
 The final reviews nominated B4 and A1 on side A, and B2 and B4 on side B. The adjudication selects B4 first and B2 second and points to their scoped Lean and Rust evidence. [A final answer](debate-r3-a.answer.md) · [A final prompt](debate-r3-a.prompt.md) · [A API receipt](debate-r3-a.json) · [B final answer](debate-r3-b.answer.md) · [B final prompt](debate-r3-b.prompt.md) · [B Codex run record](debate-r3-b.json) · [Adjudication](adjudication.md)
+
+The merge review checked all six debate records, the shared prompt snapshots, and the three API settlements. [Receipt review](receipt_review.md)

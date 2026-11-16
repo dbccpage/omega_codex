@@ -36,6 +36,10 @@
 
 [DER-9148](atlas_claim_ledger.md#der-9148) records exact framed receipt and replay preservation on the existing admission route. [OWE-05](atlas_claim_ledger.md#owe-05) remains open.
 
+## LGGR recovery batch 01
+
+Eight modules under `lean4/WitnessedDifference/LggrRecovery/Batch01/` are checked on `leanprover/lean4:v4.33.0`. Theorem axioms in the family receipts are `propext` and `Quot.sound`. Fixture theorems discharge the fixture types only. `dag/derivation_dag.json` is unchanged, so those fixtures are not new DAG nodes. The family records are under `dag/derivations/integration/lggr_recovery_batch_01/`.
+
 ## Derivation evidence relocation
 
 The evidence links now use the derivation tree. The claim ledger also includes the twelve finite repair and return nodes already present in the DAG. [Relocation record](../dag/evidence_relocation.md).

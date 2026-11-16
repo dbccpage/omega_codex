@@ -1,0 +1,100 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
+  "source_sha256": "a588104dfe49d05744cb3c1bdca09b7d434b09ff4202fd1224b289c0c34adfa5",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "l1_dual_witness_subgradient_weight_sensitivity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_bottleneck_weight_pivot_threshold": [
+      "propext"
+    ],
+    "single_colliding_pair_error_lower_bound": [
+      "propext"
+    ],
+    "disjoint_colliding_pairs_additive_error_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realizable_defect_soundness_kernel_intersection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_retraction_residual_vs_local_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_player_shapley_efficiency_and_symmetry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quorum_threshold_vs_product_defect_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kraus_trace_preservation_and_blindspot_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simplicial_cup_product_and_leibniz_cocycle_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mayer_vietoris_local_exactness_gluing_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "discrete_hodge_harmonic_orthogonality_and_decomposition": [],
+    "dfa_concatenation_state_mismatch_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "catalyst_residual_accumulation_and_cycle_ceiling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hodge_laplacian_energy_sum_of_squares_kernel": [],
+    "discrete_regge_hinge_deficit_and_gauss_bonnet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fibered_pullback_compatibility_and_mediator_uniqueness": [],
+    "optional_stopping_expectation_conservation_vs_skew": [
+      "propext",
+      "Quot.sound"
+    ],
+    "skew_repair_norm_attainment_divergence_and_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "side_information_channel_capacity_and_fiber_error_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_of_experts_disjoint_support_collapse_vs_mixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry": [],
+    "coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence": [],
+    "infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linearized_pipeline_jacobian_soundness_vs_stealth_blindspot": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1109,6 +1109,19 @@ fn tier1_f13_all_receipt_files_marked_verified() {
         assert!(expected.remove(scoped), "{scoped} missing from the DAG inventory");
     }
     assert!(expected.contains("IncidenceIdentity"));
+    // Batch 01 fixture proofs have registered receipts outside the core DAG inventory.
+    for fixture in [
+        "WitnessedDifference.LggrRecovery.Batch01.Cochains",
+        "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
+        "WitnessedDifference.LggrRecovery.Batch01.Contextual",
+        "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
+        "WitnessedDifference.LggrRecovery.Batch01.Histories",
+        "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
+        "WitnessedDifference.LggrRecovery.Batch01.HostRule",
+        "WitnessedDifference.LggrRecovery.Batch01.Reports",
+    ] {
+        assert!(expected.insert(fixture), "{fixture} is already in the DAG inventory");
+    }
     let registered: BTreeSet<_> = modules.iter().map(|entry| text(entry.g("module"))).collect();
     assert_eq!(registered.len(), modules.len());
     assert_eq!(registered, expected);

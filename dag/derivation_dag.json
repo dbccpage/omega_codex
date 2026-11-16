@@ -15859,12 +15859,12 @@
         "rust_checks": [
           "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
-        "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
+          "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
-        "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md"
         ]
       }
     },
@@ -43131,7 +43131,7 @@
         "doc_refs": [
           "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md"
         ],
-        "rust_correspondence": "The first Rust test sums all binary context cells over 560 rational visibilities and checks the positive alternative control. The independently certified LP check already compares the isotropic negative mass and contextual fraction on its declared fixtures."
+        "rust_correspondence": "The first Rust test sums all binary context cells over 560 numerator-and-denominator cases and checks the positive alternative control. The independently certified LP check already compares the isotropic negative mass and contextual fraction on its declared fixtures."
       }
     },
     {

@@ -1,0 +1,36 @@
+{
+  "lggr_pin": "067c9bc92b377fc3250ab7fe8bb667d47266181d",
+  "omega_base": "cf94669f1d6ac019bd984e549561d08acdf923de",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "official_remaining_obligation_count": null,
+  "official_count_reason": "N is the number of distinct unresolved mathematical obligations among all 662 source records after comparison with current Omega theorem types. That comparison is not finished. This file does not substitute the queue length 100 for N.",
+  "queue_size": 100,
+  "recovered_on_canonical_main": false,
+  "merged": false,
+  "pr_url": "https://github.com/dbccpage/omega_codex/pull/239",
+  "pr_commit": "27605e7b24faedd72a911cdfbf4810a896435852",
+  "family": "reports",
+  "files": {
+    "lean": {
+      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
+      "sha256": "a0488e04f893e6b19199f68e3033eda81613f85d763051e8a87cfcc71ea1a853"
+    },
+    "rust": {
+      "path": "code/rust/src/lggr_recovery/batch01/reports.rs",
+      "sha256": "1ae490d229dbe70504d9f2c8238a061f5b601f4c3ab7627405deeea19792a253"
+    },
+    "test": {
+      "path": "code/rust/checks/checks_g05/tests/test_lggr_batch01_reports.rs",
+      "sha256": "1ba050037669905ccfe93b6ec82fc91c6bb33d80eb0b756acb94969437bb549d"
+    },
+    "lean_receipt": {
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/lean_receipt.json",
+      "sha256": "7c2bbb74f31a1ace269bb4006cf01e3558cdff1af9c39d2f77020be97023b571"
+    }
+  },
+  "dag_registration": "dag/derivation_dag.json was not edited. Fixture rows without a catalog-safe owner stay an open registration obligation."
+}
