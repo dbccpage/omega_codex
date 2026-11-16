@@ -24,7 +24,7 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing).
+**Package:** [`genesis_ongoing`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing).
 
 ![Level 08: the D8 bound and its path witness](../_images/genesis_ongoing_08_discrete_primal_dual.svg)
 
@@ -38,6 +38,6 @@ The education filename says primal-dual. The ledger row D8 does not use that nam
 
 ## Files
 
-- [`paper/paper.md`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/paper/paper.md)
-- [`paper/claim_ledger.md`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/paper/claim_ledger.md)
-- [`lean4/H3V7N5QF/Paths.lean`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean)
+- [`paper/paper.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/paper.md)
+- [`paper/claim_ledger.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/claim_ledger.md)
+- [`lean4/H3V7N5QF/Paths.lean`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/lean4/H3V7N5QF/Paths.lean)

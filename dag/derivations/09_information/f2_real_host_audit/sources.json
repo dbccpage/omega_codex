@@ -60,37 +60,37 @@
       "sha256_lf": "a515d7516cad092768037b78a8dbfdbd00159d0a503440ba7437329240a5384d"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "sha256_lf": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "sha256_lf": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "sha256_lf": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "path": "atlas/archive/lggr/papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean",
       "sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
       "sha256_lf": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/lean-toolchain",
+      "path": "atlas/archive/lggr/papers/lggr_v_local_green_global_red/lean4/lean-toolchain",
       "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
       "sha256_lf": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/lean4/lake-manifest.json",
+      "path": "atlas/archive/lggr/papers/lggr_v_local_green_global_red/lean4/lake-manifest.json",
       "sha256": "284657df33b07f3f40857060b57bc5deea672ad64654b1d3a77783747f64faa7",
       "sha256_lf": "284657df33b07f3f40857060b57bc5deea672ad64654b1d3a77783747f64faa7"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_v_local_green_global_red/manifest.json",
+      "path": "atlas/archive/lggr_local_green_global_red/lggr_v_local_green_global_red/manifest.json",
       "sha256": "cfb691db67c03e695bb848cd5d94947bb614fac0782619c86e4ac5a96235e91d",
       "sha256_lf": "cfb691db67c03e695bb848cd5d94947bb614fac0782619c86e4ac5a96235e91d"
     },

@@ -207,13 +207,13 @@ them unchanged. G/T remain separate report-interface data, and no `R→G`
 encoder is supplied by the original tuple. Input-independent updates may also
 retain history-length parity, so they do not by themselves imply O0.
 
-See the [completion theorem and source bindings](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/observer_adapter_completion.md),
-[universal adapter proof](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_observer_adapter_completeness.md),
-[original history proof](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_original_genesis_observer.md),
-[world fact criterion](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/source_observer_world_adapter.md),
-[policy hypotheses](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_policy_observer_adapter.md),
-[operator proof](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/source_operator_observer_adapters.md),
-and [source recovery report](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/source_recovery_report.md).
+See the [completion theorem and source bindings](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/observer_adapter_completion.md),
+[universal adapter proof](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_observer_adapter_completeness.md),
+[original history proof](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_original_genesis_observer.md),
+[world fact criterion](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/source_observer_world_adapter.md),
+[policy hypotheses](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_policy_observer_adapter.md),
+[operator proof](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/source_operator_observer_adapters.md),
+and [source recovery report](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/source_recovery_report.md).
 
 ### 2.4 The quotient observer as an adapter (§10.5)
 
@@ -338,7 +338,7 @@ $(f_1-f_0)+(f_2-f_1)-(f_2-f_0)=0$. Take $\delta=(1,0,1,0,0)$ with unit weights.
 ## 4. Evidence bindings
 
 Paths are relative to the monograph package
-[`witnessed_difference_programme/`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/).
+[`witnessed_difference_programme/`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/).
 
 | Row | Status | Ledger evidence | Lean | Executable binding | Notebook |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -492,7 +492,7 @@ source texts are recovered, all 529 absorbed occurrences are verified, and
 source-specific partial adapters retain the distinct six-, ten-, five-, nine-
 and other source families. The original 154 identifiers and historical Lean
 census are preserved. New standalone proofs and source-specific evidence are
-linked in the [completion guide](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/observer_adapter_completion.md)
+linked in the [completion guide](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/observer_adapter_completion.md)
 and [derivation guide](../derivation_review.md). Physical interpretation and
 authority remain separate assumptions.
 

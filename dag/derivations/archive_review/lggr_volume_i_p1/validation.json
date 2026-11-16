@@ -6,12 +6,12 @@
   "independent_review": false,
   "source_inputs": [
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "source_matches": true
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "source_matches": true
     }
@@ -61,7 +61,7 @@
     },
     {
       "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.json",
-      "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2"
+      "sha256": "5c22e23302c93345a683f008f8c73cffcffe51bd4458afffbc43b567cc4429c1"
     }
   ],
   "checks": [

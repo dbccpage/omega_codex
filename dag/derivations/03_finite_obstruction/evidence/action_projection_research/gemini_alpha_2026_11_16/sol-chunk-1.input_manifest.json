@@ -60,8 +60,8 @@
     "image53",
     "image54"
   ],
-  "prompt_sha256": "b31b2feab6bed0bf6a368755d1162d063971efd68079aaea0f349ae994555683",
-  "request_sha256": "407e46420451a9ac8292b22f5adbe3676d9b494a829354b7d835d307c8a5bfa0",
+  "prompt_sha256": "f73844f0afed6ab9ce3ff83033f6a702009cc362f71855974a9d4dac5d7582ca",
+  "request_sha256": "6c5b75152623628c30ec46b619790280706eead4b9d054e61eb9b5a7d2c99154",
   "model": "gpt-6.1-sol",
   "reasoning_effort": "high",
   "output_token_limit": 128000

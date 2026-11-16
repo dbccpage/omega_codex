@@ -4,7 +4,7 @@ AuthorityEffect: None. The MSS atlas has entries 0–100. An entry is a
 specification with a carrier, grammar, evaluator and lift obligations; its
 presence does not certify that Genesis derived that stage.
 
-Read [the foundational monograph](/atlas/archive/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md) alongside the
+Read [the foundational monograph](/atlas/archive/000_finite_obstruction_calculus/000_pregenesis_to_minimal_symbol_systems/paper.md) alongside the
 [levels index](levels/README.md). Start with [extension and retraction](levels/level_06_tower_extension_retraction.md)
 before using higher entries. The former frontier laboratories (retired 2026-10-06)
 explored particular finite examples; a hardcoded status or count in a notebook
@@ -47,7 +47,7 @@ compress it with T=[1,0,0,-1;0,1,1,0] and reuse the operator factor 1/2.
 Compute T(I_4/4)T^t/2: it is I_2/4 and has trace 1/2. A syntax or shape
 check cannot establish normalized-state preservation.
 
-[Checked] The [tensor derivation](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md)
+[Checked] The [tensor derivation](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md)
 requires unscaled compression for this raw product. Balanced lifted states
 use a separate normalization and inverse view. Name the protected question
 that the faulty evaluator changes: the total probability of an exhaustive
@@ -65,13 +65,13 @@ refuse, and describe the witness needed to admit it lawfully. When a level
 uses a non-cochain carrier, identify its own evaluator instead of assigning
 Phi or Gamma to it without a bridge.
 
-A concrete loss test is supplied by the [source-16 admission kernel](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/admission_execution_refinement.md).
+A concrete loss test is supplied by the [source-16 admission kernel](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/admission_execution_refinement.md).
 Two states can have identical r/s assertion tables while one has a leftover
 and the other does not. Forgetting the record changes future enabled
 admissions. Explain why an evaluator that observes only r/s cannot establish
 a lift preserving those future questions, even when its present value agrees.
 
-The [primitive context kernel](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/primitive_execution_refinement.md)
+The [primitive context kernel](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/primitive_execution_refinement.md)
 gives another preservation test. A well-formed uniform-rule admission can
 make two previously unequal profiles equal. Its successful syntax check
 therefore does not certify that an earlier separation requirement survived.
@@ -79,7 +79,7 @@ Name the protected pair, compute both profiles and test the requirement
 after the change. When an arity-bounded minimum search returns no response,
 record those bounds instead of declaring the whole atlas entry unachievable.
 
-The [complete raising-key example](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/gauge_result_refinement.md)
+The [complete raising-key example](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/gauge_result_refinement.md)
 tests another evaluator boundary. Two three-term states have the same
 sorted loop, pair and triangle summaries, but only one has its nonzero
 two-way edge touching its nonzero loop. Their complete result keys differ.
@@ -88,7 +88,7 @@ explain why a complete key still cannot recover raw cost when raising
 changes that cost. Choose the report according to the questions a lift
 must preserve; successful computation alone does not supply preservation.
 
-The [future-balance counterexample](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/marked_result_refinement.md) strengthens the lifting
+The [future-balance counterexample](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/marked_result_refinement.md) strengthens the lifting
 exercise. Zero assertions on two terms and the result of raising term 0
 have equal complete result marks. Apply the same AddTerm event, then fill
 (0,1,2). One balance answer is true and the other false. Exhibit the cycle
@@ -105,7 +105,7 @@ name the protected question in each case.
 [Declared] Suppose the protected question is whether all retained
 intervals enclose one common target at a declared contraction rate 1/2.
 Use [0,1], [1/2,3/2], [1,2], [3/2,5/2]. [Pinned] The original functions
-in the [dyadic source audit](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/dyadic_refinement_and_duality.md)
+in the [dyadic source audit](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/dyadic_refinement_and_duality.md)
 return a true contraction flag and a true mark-lift witness flag.
 [Proved] The first and last intervals are disjoint and every width is one.
 The flags therefore fail to preserve the declared common-target question.
@@ -118,7 +118,7 @@ continuum label and an exact rational payload do not supply that proof.
 
 ## Test continuity of the protected verdict
 
-The [presentation-completion criterion](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md)
+The [presentation-completion criterion](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md)
 has a separate mechanized metric proof. It transports a protected answer only
 when the answer is uniformly controlled in the presentation metric. Give the
 positive real numbers 2^-n their usual metric and give Boolean verdicts the
@@ -133,7 +133,7 @@ numeric query, decision boundary and permission rule separately.
 
 ## Audit the actual refinement parameter
 
-Use the [declared chain example](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_time_and_volume_refinement.md)
+Use the [declared chain example](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/02_requiring_derivation/meron_time_and_volume_refinement.md)
 to compare two syntactically valid plans with the same q and different M.
 Their temperatures differ. A protected fixed-temperature evaluator cannot
 equate them just because each trace is exact. State the Hamiltonian, source
@@ -146,7 +146,7 @@ successful finite source check nor the written limit authorizes an atlas lift.
 
 ## Keep the query and boundary in a normal representation
 
-The [actual spin/observable map](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_spin_and_observable_transport.md) gives an invertible
+The [actual spin/observable map](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/02_requiring_derivation/meron_spin_and_observable_transport.md) gives an invertible
 staggered basis change. Work out D^2=I, then show why the periodic fermion
 model requires both matching parity blocks in its spin presentation. Discarding
 that selector changes a spectral readout even though the interior bonds have
@@ -170,14 +170,14 @@ not solely the current instance. Replay its recorded FD-closure applications.
 For SJ→T,T→J, compute the closure of T and check the (J,T),(S,T) split.
 Both components are BCNF and the split is lossless; identify why SJ→T is
 nevertheless lost as a locally enforceable dependency. State which edits leave
-the actual image of the projection. The [written argument](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/sql_normal_form_presentation.md)
+the actual image of the projection. The [written argument](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/sql_normal_form_presentation.md)
 and eight native/twenty-two compiler-SQL checks have separate scopes. Explain
 why a zero decision budget is unknown and why a checked snapshot does not
 authorize a migration or establish a blanket mathematics language.
 
 ## Preserve the resolution of a reconstructed response
 
-The [source-field proof](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_source_field_response.md) connects actual signed SQL histories to a
+The [source-field proof](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/02_requiring_derivation/meron_source_field_response.md) connects actual signed SQL histories to a
 pressure function and a weak response measure. Write Q as the sum of A over
 half-time states and justify the factor v^Q. For one common temperature,
 propagate three pressure intervals through their second difference, taking
@@ -188,7 +188,7 @@ its proof. Evaluation of this enclosure grants no authorization.
 
 ## A pointwise response with an actual regularity witness
 
-The [analytic-source proof](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_analytic_response.md) supplies a uniform source disk and
+The [analytic-source proof](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/02_requiring_derivation/meron_analytic_response.md) supplies a uniform source disk and
 derivative bounds for the declared theta<=1/192 region. Derive the half-time factor (2M)^2 and per-site factor L in AR-10.
 Explain why omitting either would protect a different query.
 Check why the q=3,M=2 example is outside this theorem even though its
@@ -197,7 +197,7 @@ estimates are still needed before claiming a continuum field theory.
 
 ## From the selected circle to a spatial Gaussian source
 
-Read the [spatial-source derivation](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_spatial_gaussian_source.md). Use the same signed histories with weights exp[u Q_F/(2M sqrt(L))].
+Read the [spatial-source derivation](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/02_requiring_derivation/meron_spatial_gaussian_source.md). Use the same signed histories with weights exp[u Q_F/(2M sqrt(L))].
 Explain why a Gaussian limiting functional does not certify that every finite
 signed source sum is a probability characteristic function.
 For the triangle profile (0,0),(1/2,1),(1,0), compute its norm, Lipschitz
@@ -207,7 +207,7 @@ difference. State what remains needed for an interacting dynamical field.
 
 ## Read CODA through six common constructions
 
-Use [Appendix P and the CODA decomposition](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/coda_mathematical_decomposition.md).
+Use [Appendix P and the CODA decomposition](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/01_substantiated/coda_mathematical_decomposition.md).
 First derive the report fiber criterion, then apply it to a repair quotient.
 For the map `(0,0,1,2)` and potential `(0,0,1,0)`, compute the transported
 cycle `−1`; explain why no quotient arrow descends on all representatives.
@@ -221,7 +221,7 @@ physical-model and institutional premises needed before making broader claims.
 
 ## Predict which Genesis edits preserve balance
 
-Read [Appendix P.7](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#p7-complete-balance-preservation-rules-for-the-five-source-25-edits)
+Read [Appendix P.7](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md#p7-complete-balance-preservation-rules-for-the-five-source-25-edits)
 and [lesson 720.24](../8_witnessed_difference_programme/curriculum/720_wdp_levels/concepts/lesson_720_24_balance_preserving_edits.md).
 Classify an assertion on a forward arc, its reverse, a loop and an identification
 whose merged vertex touches a surviving face. Distinguish one balanced output

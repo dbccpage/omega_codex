@@ -232,7 +232,7 @@
       "path": "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
       "sha": "f35d6bd8f9a421970267d01e18593332671ad5ce",
       "status": "added",
-      "sha256": "030adb380a9cc011df2b6056e6f9cdecb5db9f636b3c3f10adb989e5d9588528"
+      "sha256": "3e2da02f31ba89204b7de6f611cc4a1c13b71d5c92c626609df52fdd1efd0e98"
     },
     {
       "path": "dag/derivations/09_information/der_9127/numerical_port/validation.json",
@@ -305,7 +305,7 @@
     {
       "path": "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
       "bytes": 3035,
-      "sha256": "030adb380a9cc011df2b6056e6f9cdecb5db9f636b3c3f10adb989e5d9588528",
+      "sha256": "3e2da02f31ba89204b7de6f611cc4a1c13b71d5c92c626609df52fdd1efd0e98",
       "git_blob": "f35d6bd8f9a421970267d01e18593332671ad5ce"
     },
     {
@@ -372,17 +372,17 @@
       "git_blob": "025e59548e48cf71f2744154e2890beefe30a258"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "git_blob": "b54b939befe91bde489cb50e614d1bf449e62007"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "git_blob": "a01ab2c243c62504e3679ab337091f6374dad996"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "git_blob": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe"
     }

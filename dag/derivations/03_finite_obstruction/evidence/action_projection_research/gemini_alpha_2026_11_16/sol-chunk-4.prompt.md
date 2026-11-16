@@ -447,14 +447,14 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
       "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.yaml",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md",
-      "atlas/archive/projection_obstruction/projection_obstruction_paper/release_identity.json"
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction.md",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction_claim_ledger.yaml",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.md",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/release_review.md",
+      "atlas/archive/001_projection_obstruction/000_projection_obstruction/release_identity.json"
     ]
   }
 }

@@ -245,17 +245,17 @@
     ],
     "preserved_sources": [
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
         "sha256": "330d286aefd956358a0a059d3781f9f80815440f62216d9b91ec0af561bc9aa5",
         "rawMatch": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "rawMatch": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "rawMatch": true
       }

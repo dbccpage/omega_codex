@@ -133,8 +133,8 @@
     "image170",
     "image171"
   ],
-  "prompt_sha256": "0227c57213fc12f6f9b0183d1183dccbd708c4efaaedfe5458e95567e15e7514",
-  "request_sha256": "0e2e37761c263b2c9b4bfc429ef672fee7c8be38bc21a6e871f2e5765ccb3640",
+  "prompt_sha256": "6d9072fb23461876e67ec27ec8814945d87d18866fa3e58030796c0aaa714f9f",
+  "request_sha256": "56bea8cccd5bad67e607ee54d89c4a4b8ed6bd36dd34dcdd78aba9d5b36f2610",
   "model": "gpt-6.1-sol",
   "reasoning_effort": "high",
   "output_token_limit": 128000

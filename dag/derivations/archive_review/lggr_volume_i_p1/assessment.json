@@ -29,12 +29,12 @@
   "preserved_sources": [
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
     }
   ],
@@ -43,7 +43,7 @@
   "existing_assessment": {
     "claim": "LGGR-PI-F1",
     "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.json",
-    "sha256": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1",
+    "sha256": "116454679b2ed88a094283c5b361d13d7486046b9141096160675f30db7a942f",
     "scope": "Reuse the existing eight protocol requirements and evidence ceiling, not an experiment or proof of benchmark adequacy."
   },
   "current_remote_search": {

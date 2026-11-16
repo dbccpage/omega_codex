@@ -1024,7 +1024,7 @@
     },
     {
       "path": "code/rust/checks/checks_g07/src/check_cayley_menger_volume.rs",
-      "sha256": "aa6f4ba2d6905a3ce8e72434271b1e211248b1349c08a215eeea14ef740adec4"
+      "sha256": "5a24506e96ae820b6f2ec10ae0f4245857cf1479940f4f14007e2a6aa40d8566"
     },
     {
       "path": "code/rust/checks/checks_g07/src/check_certificate_refusal.rs",
@@ -1824,7 +1824,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
-      "sha256": "ba78196a279ed3fed8e74ecda6bdc20cc7e47d735459d03df19b2f3a47fc4ae5"
+      "sha256": "77f3adf8ceb5002f3380a2672c8f93d0c8d233ba10996b0d905a30b4a2ee9b14"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
@@ -1868,7 +1868,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-      "sha256": "77832adfaaab7bc4927ede622e285aa9a3a11fb0b49b673ef48db0109106ae64"
+      "sha256": "554467df211a6a1128a8bc53b48ecdfd8a4c629ac80b24e21b6606a01c2a6ce0"
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",

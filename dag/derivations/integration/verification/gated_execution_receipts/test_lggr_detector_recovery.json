@@ -31,7 +31,7 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs": "627a0000286ddd0dc5042c29e68bf4d27c67c75a3c83eef23487a64936229b1a",
+    "code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs": "21c69a9a4b3851126d0c677cd9c4b214ae93c930d9da8e38676ed7b9eafdee3b",
     "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json": "8a38387aff33ac2197fa85fdd259481b4bee6ce1ee87d1312ff45be34a62829e",
     "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a"
   },

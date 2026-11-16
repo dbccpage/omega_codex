@@ -10,14 +10,14 @@ Goal of this slice: put Ongoing Genesis on the Omega Codex DAG homes so the GitH
 
 | Omega home | Genesis path | What landed |
 |---|---|---|
-| Atlas archive | `paper/`, `research/`, `prompt/`, `meta/`, and the rest of the tree already stored at `atlas/archive/finite_obstruction_calculus/genesis_ongoing/` | Byte custody. A claim there is archive text. |
-| Atlas pin delta | Files whose pin text differs, at `atlas/archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/` | Exact pin bytes, 123 files, `SHA256SUMS.txt`. |
+| Atlas archive | `paper/`, `research/`, `prompt/`, `meta/`, and the rest of the tree already stored at `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/` | Byte custody. A claim there is archive text. |
+| Atlas pin delta | Files whose pin text differs, at `atlas/archive/000_finite_obstruction_calculus/004_genesis_ongoing_pin_e38945d/` | Exact pin bytes, 123 files, `SHA256SUMS.txt`. |
 | Lean | `lean4/`, `lean4_core/` | Live core-only reconstructions listed below. The legacy packages require Mathlib and are not Lake targets of Omega. |
 | Rust | `code/`, `tests/` | Witnessed where a DAG node names a Rust check. The legacy tree is Python and stays archive evidence. |
 
 ## Custody against the historical archive
 
-The historical tree `atlas/archive/finite_obstruction_calculus/genesis_ongoing/` has 1897 tracked files. After newline normalization (the pin uses CRLF, the archive uses LF):
+The historical tree `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/` has 1897 tracked files. After newline normalization (the pin uses CRLF, the archive uses LF):
 
 - 1779 paths match the pin.
 - 113 paths differ. Their pin bytes are in the pin-delta directory.

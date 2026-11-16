@@ -13,19 +13,19 @@
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
       "bytes": 3314
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     },
@@ -37,25 +37,25 @@
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
       "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
       "bytes": 3951
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
       "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
       "bytes": 5729
     }
   ],
   "earlier_omega_root": {
-    "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
     "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
     "unchanged": true
   },
   "source_reused_blocks": [
     {
-      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
       "start": "def singletonAllGreen",
       "end": "theorem local_pass_count_does_not_determine_global_pass_count",
       "scope": "Exact LF fixture definitions and three proof declarations, including all five conjuncts."
@@ -119,7 +119,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-      "sha256_lf": "77832adfaaab7bc4927ede622e285aa9a3a11fb0b49b673ef48db0109106ae64"
+      "sha256_lf": "554467df211a6a1128a8bc53b48ecdfd8a4c629ac80b24e21b6606a01c2a6ce0"
     },
     {
       "path": "dag/derivations/09_information/der_9107/evidence/E3Oracle.lean",

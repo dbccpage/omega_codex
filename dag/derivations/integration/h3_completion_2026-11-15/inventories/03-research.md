@@ -5,11 +5,11 @@ Clone (read-only): `C:\Users\a343o\AppData\Local\Temp\H3V7N5QF-e38945d`.
 Omega: `C:\Users\a343o\source\repos\omega_codex`.
 Neither tree was modified. No clone, download, `lake`, or `cargo`.
 
-Archive custody (56 files, directory listing): `atlas/archive/finite_obstruction_calculus/genesis_ongoing/research/`.
-Pin-delta custody (1 file under `research/`): `atlas/archive/finite_obstruction_calculus/genesis_ongoing_pin_e38945d/research/ninth/reading_the_seed.md`.
+Archive custody (56 files, directory listing): `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/research/`.
+Pin-delta custody (1 file under `research/`): `atlas/archive/000_finite_obstruction_calculus/004_genesis_ongoing_pin_e38945d/research/ninth/reading_the_seed.md`.
 That pin README states the directory is custody of the pin and is not a DAG node.
 
-`ARCH` below means `atlas/archive/finite_obstruction_calculus/genesis_ongoing/research/`.
+`ARCH` below means `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/research/`.
 
 ## Counts
 

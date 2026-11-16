@@ -87,7 +87,7 @@ fn e2_exact_source_correspondence_and_custody() {
             p["sha256"].as_str().unwrap()
         );
     }
-    let source=norm("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean");
+    let source=norm("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean");
     let copied = &source[source.find("def isLocalGreenTriple").unwrap()
         ..source.find("def singletonAllGreen").unwrap()];
     let target = norm("lean4/WitnessedDifference/LggrICountGap.lean");

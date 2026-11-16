@@ -346,7 +346,7 @@ readouts $\tfrac1{25}$ and $\tfrac{49}{25}$ from $R$ show.
 ## 4. Evidence bindings
 
 Paths are relative to the monograph package
-[`witnessed_difference_programme/`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/).
+[`witnessed_difference_programme/`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/).
 Lean names are in the namespace `WitnessedDifference`.
 
 | Row | Status | Ledger evidence | Lean | Executable binding | Notebook |

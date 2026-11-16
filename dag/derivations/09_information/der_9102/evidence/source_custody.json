@@ -7,42 +7,42 @@
   "preserved_files": [
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
       "sha256": "aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6",
       "bytes": 5307
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
       "sha256": "0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db",
       "bytes": 4025
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     }
   ],
   "source_sections": [
     {
-      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
       "start": "def flatten",
       "end": "def boundaryKernel"
     },
     {
-      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+      "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
       "start": "theorem list_sum_map_congr_mem",
       "end": "def globalContribution"
     },
     {
-      "source": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+      "source": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
       "start": "def weightedKernel",
       "end": "def correctedCompositeContribution"
     }

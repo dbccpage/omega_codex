@@ -131,7 +131,7 @@ Every successful Level 08 terminalization emits a machine-verifiable `TerminalRe
 | **DDC-T-04** | Terminal receipt asserts `AuthorityEffect::None` unconditionally. | Sovereign Non-Authority | [`op_verification.rs::verified_trace_threads_state_and_still_mints_nothing`](../../../../../omega_engine/crates_rs/omega_wdp/src/ddc/op_verification.rs#L753) | `test_terminalization.py::test_authority_none` |
 
 ### Lean 4 Proof Kernel
-[`lean4/Ddc/Terminalization.lean`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Terminalization.lean):
+[`lean4/Ddc/Terminalization.lean`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Terminalization.lean):
 ```lean
 theorem Ddc.terminal_absorbing : ∀ (s : State) (op : DdcOp), step (Terminal s) op = Terminal s
 ```
