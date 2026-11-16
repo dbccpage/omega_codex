@@ -51,20 +51,20 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 633);
-    assert_eq!(summary["perfected_count"], 504);
+    assert_eq!(summary["total_nodes"], 638);
+    assert_eq!(summary["perfected_count"], 509);
     assert_eq!(summary["conditionally_perfected_count"], 8);
     assert_eq!(summary["non_perfected_count"], 121);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 540, "OWED": 83, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 10506);
-    assert_eq!(summary["lean_formalized_total_modules"], 412);
-    assert_eq!(summary["unique_rust_checks"], 350);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 545, "OWED": 83, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 10557);
+    assert_eq!(summary["lean_formalized_total_modules"], 417);
+    assert_eq!(summary["unique_rust_checks"], 356);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 195);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 51);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 144);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 912);
+    assert_eq!(summary["rust_files_present"], 918);
     assert_eq!(summary["rust_mechanized_nodes_count"], 258);
 }
 
@@ -81,7 +81,7 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 504);
+    assert_eq!(perfected.len(), 509);
     assert_eq!(cond_perfected.len(), 8);
     assert_eq!(non_perfected.len(), 121);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();

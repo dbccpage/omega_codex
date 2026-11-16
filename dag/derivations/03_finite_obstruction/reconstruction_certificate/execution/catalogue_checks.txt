@@ -1,0 +1,363 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g09)
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g03)
+    Finished `test` profile [unoptimized] target(s) in 8.88s
+     Running tests\test_lean_receipts.rs (code\rust\target\debug\deps\test_lean_receipts-8c3f5644751f1241.exe)
+
+running 24 tests
+test test_crlf_source_census_preserves_theorem_dependencies ... ok
+test test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected ... ok
+test test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected ... ok
+test test_local_global_der27_theorem_removal_and_weakening_are_rejected ... ok
+test test_profile_preorder_der25_theorem_removal_and_weakening_are_rejected ... ok
+test test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected ... ok
+test test_unused_theorem_removal_and_weakening_are_rejected ... ok
+test test_unmutated_census_reproduces_the_reviewed_receipt ... ok
+test test_wave2_and_projection_obstruction_ast_mutations_are_rejected ... ok
+test test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected ... ok
+test test_closure_contains_transitive_sources ... ok
+test test_platform_text_and_dependency_order_do_not_change_contract ... ok
+test test_contract_changes_fail_closed ... ok
+test with_dag_validator::test_validator_parser_follows_every_import_form ... ok
+test with_dag_validator::test_transitive_change_fails_dag_validation ... ok
+test test_closure_parser_follows_every_import_form ... ok
+test test_mutation_table_matches_current_sources ... ok
+test with_dag_validator::test_dag_validator_rejects_omission_of_transitive_import ... ok
+test with_dag_validator::test_dag_validator_rejects_a_source_outside_the_closure ... ok
+test test_all_registered_receipts_match_source_hashes_and_schema ... ok
+test test_every_receipt_records_its_current_closure ... ok
+test with_dag_validator::test_checker_and_validator_read_the_same_closure ... ok
+test test_transitive_change_fails_receipt ... ok
+test with_dag_validator::test_unedited_repository_validates ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.26s
+
+     Running tests\test_build_dag.rs (code\rust\target\debug\deps\test_build_dag-44628a125de6f390.exe)
+
+running 3 tests
+test rust_modules_survive_a_rebuild ... ok
+test rebuild_is_idempotent_and_keeps_the_node_set ... ok
+test validator_accepts_existing_rust_modules_and_refuses_others ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.21s
+
+     Running tests\test_dag_evidence_class.rs (code\rust\target\debug\deps\test_dag_evidence_class-1d76ac3185029164.exe)
+
+running 16 tests
+test check_roles_are_declared_not_inferred_from_directory ... ok
+test stale_receipt_hash_refused_in_schema ... ok
+test canonical_classes_are_witnessed ... ok
+test an_unwitnessed_class_is_an_error_and_an_absent_one_is_none ... ok
+test pinned_classes ... ok
+test class_on_owed_node_refused ... ok
+test no_lean_theorems_refused ... ok
+test formal_with_any_extra_computation_refused ... ok
+test missing_receipt_refused ... ok
+test theorem_outside_receipt_refused ... ok
+test receipt_for_another_file_refused ... ok
+test unknown_class_refused ... ok
+test anchored_without_computation_refused ... ok
+test anchored_check_cannot_promote_itself ... ok
+test computation_moved_to_tests_cannot_promote ... ok
+test edited_lean_source_refuses_the_validator ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.02s
+
+     Running tests\test_dag_mutations.rs (code\rust\target\debug\deps\test_dag_mutations-21347643d2400117.exe)
+
+running 32 tests
+test all_admission_edges_come_from_owed_providers ... ok
+test dangling_node_reference_in_node_statement_fails_and_recovers ... ok
+test dangling_node_reference_in_node_title_fails_and_recovers ... ok
+test cycle_injection_terminal_sinks_reports_exactly_those_nodes ... ok
+test cycle_injection_layer6_cross_depth_fails_and_recovers ... ok
+test dangling_node_reference_in_edge_note_fails_and_recovers ... ok
+test cycle_injection_multihop_fails_and_recovers ... ok
+test bridge_obligation_status_revocation_fails_and_recovers ... ok
+test admissions_catalog_provider_bucket_tampering_fails_and_recovers ... ok
+test cycle_injection_2node_fails_and_recovers ... ok
+test cycle_injection_layer4_to_layer6_fails_and_recovers ... ok
+test admission_edge_drop_s0_host_fails_and_recovers ... ok
+test admission_edge_drop_path_amplitude_fails_and_recovers ... ok
+test discharged_obligation_needs_a_checked_result ... ok
+test admission_edge_drop_with_compensating_edge_fails_and_recovers ... ok
+test disconnected_bridge_node_deletion_fails_and_recovers ... ok
+test s0_host_removal_fails_and_recovers ... ok
+test substrate_admission_token_removal_fails_and_recovers ... ok
+test invalid_node_bucket_label_fails_and_recovers ... ok
+test spurious_admission_edge_fails_and_recovers ... ok
+test self_loop_fails_and_recovers ... ok
+test top_level_bucket_count_mismatch_fails_and_recovers ... ok
+test epistemic_ordering_imagined_to_derived_fails_and_recovers ... ok
+test epistemic_ordering_imagined_to_owed_fails_and_recovers ... ok
+test invalid_edge_kind_fails_and_recovers ... ok
+test unpriced_debt_injection_fails_and_recovers ... ok
+test nonexistent_parent_node_fails_and_recovers ... ok
+test nonexistent_child_node_fails_and_recovers ... ok
+test unresolved_admission_token_fails_and_recovers ... ok
+test unearned_promotion_of_conditional_derivations_fails_closed ... ok
+test admission_edge_drop_bridge_debts_fails_and_recovers ... ok
+test unearned_promotion_of_open_bridge_obligations_fails_closed ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.50s
+
+     Running tests\test_e2e_wdp_suite.rs (code\rust\target\debug\deps\test_e2e_wdp_suite-3e078fcffb1a622b.exe)
+
+running 126 tests
+test tier1_f03_positive_cost_trace_admissibility ... ok
+test tier1_f01_trotter_closed_form_m1 ... ok
+test tier1_f04_refusal_sequence_exact_agreement ... ok
+test tier1_f03_auxiliary_cost_linear_scaling ... ok
+test tier1_f03_budget_compensation_identity ... ok
+test tier1_f03_budget_inequality_saturation ... ok
+test tier1_f01_trotter_closed_form_m2 ... ok
+test tier1_f03_zero_cost_baseline_equivalence ... ok
+test tier1_f04_hworld_to_represented_commutation ... ok
+test tier1_f04_projection_keeps_the_data_count ... ok
+test tier1_f04_event_trace_projection_preservation ... ok
+test tier1_f04_multi_round_step_invariance ... ok
+test tier1_f05_capacity_decrement_safety ... ok
+test tier1_f05_five_gate_guard_schedule_execution ... ok
+test tier1_f05_prefix_safe_criterion_evaluation ... ok
+test tier1_f05_schedule_endpoint_ordering ... ok
+test tier1_f05_two_state_retention_automaton ... ok
+test tier1_f06_cancellation_property_simulation ... ok
+test tier1_f06_embedding_of_positive_elements ... ok
+test tier1_f06_formal_inverse_addition ... ok
+test tier1_f07_conjugate_symmetry_property ... ok
+test tier1_f06_grothendieck_group_equivalence_classes ... ok
+test tier1_f07_dagger_involution_identity ... ok
+test tier1_f07_gram_matrix_of_an_orthonormal_pair ... ok
+test tier1_f07_sesquilinear_pairing_additivity ... ok
+test tier1_f07_zero_vector_pairs_to_zero ... ok
+test tier1_f08_discrete_bianchi_identity ... ok
+test tier1_f08_discrete_gauss_bonnet_tetrahedron ... ok
+test tier1_f08_exactness_d1_circ_d0_eq_zero ... ok
+test tier1_f08_regge_deficit_equilateral_formula ... ok
+test tier1_f09_identity_transport_preservation ... ok
+test tier1_f09_batch_transport_composition_associativity ... ok
+test tier1_f09_transport_norm_contraction_bound ... ok
+test tier1_f09_thirteen_steps_scale_the_total_by_the_column_sum ... ok
+test tier1_f01_trotter_calculator_dimension_and_trace ... ok
+test tier1_f01_trotter_response_matrix_is_symmetric ... ok
+test tier1_f01_trotter_staggered_rayleigh_quotient ... ok
+test tier1_f02_m1_characteristic_polynomial_roots ... ok
+test tier1_f13_audit_theorem_total ... ok
+test tier1_f12_perfected_nodes_exact_count ... ok
+test tier1_f12_non_perfected_nodes_exact_count ... ok
+test tier1_f11_theorem_census_exact_enumeration ... ok
+test tier1_f12_conditional_nodes_exact_enumeration ... ok
+test tier1_f10_total_edges_exact_count ... ok
+test tier1_f11_every_inventory_receipt_is_marked_verified ... ok
+test tier1_f10_admission_edges_exact_count ... ok
+test tier1_f11_allowed_axioms_within_propext_and_quot_sound ... ok
+test tier1_f12_owed_nodes_exact_enumeration ... ok
+test tier1_f10_bucket_counts_exact_partition ... ok
+test tier1_f11_direct_imports_hash_validation ... ok
+test tier1_f11_source_to_receipt_sha256_binding ... ok
+test tier1_f13_module_receipt_census ... ok
+test tier1_f14_eight_open_bridge_obligations_are_not_perfected ... ok
+test tier1_f14_no_forbidden_terms_in_audit_text ... ok
+test tier1_f14_narrowest_defensible_claim_presence ... ok
+test tier1_f13_no_classical_choice_in_any_receipt ... ok
+test tier1_f10_canonical_dag_is_acyclic ... ok
+test tier1_f13_no_sorry_axiom_in_any_receipt ... ok
+test tier1_f14_no_forbidden_terms_in_dag_text ... ok
+test tier2_f01_trotter_boundary_singular_coupling ... ok
+test tier2_f01_trotter_boundary_zero_and_negative_m ... ok
+test tier1_f12_dag_and_audit_hold_the_same_nodes ... ok
+test tier2_f02_negative_variance_decays_from_m1_to_m2 ... ok
+test tier2_f01_trotter_boundary_zero_coupling_limit ... ok
+test tier1_f14_no_forbidden_terms_in_gap_catalog ... ok
+test tier2_f02_staggered_rayleigh_quotient_is_negative ... ok
+test tier2_f03_boundary_budget_exhaustion_at_exact_step ... ok
+test tier2_f03_boundary_empty_trace_preservation ... ok
+test tier2_f03_boundary_extreme_large_costs ... ok
+test tier2_f03_boundary_negative_cost_rejection ... ok
+test tier2_f03_boundary_zero_budget_rejection ... ok
+test tier2_f04_boundary_alternating_accept_refuse ... ok
+test tier2_f04_boundary_empty_world_projection ... ok
+test tier2_f04_boundary_hundred_rounds ... ok
+test tier2_f04_boundary_instance_without_forms_is_refused ... ok
+test tier2_f04_boundary_single_event_spends_the_whole_budget ... ok
+test tier2_f05_boundary_capacity_overflow_refusal ... ok
+test tier2_f05_boundary_illegal_bypass_attempt ... ok
+test tier2_f05_boundary_negative_capacity_refusal ... ok
+test tier2_f05_boundary_zero_initial_supply ... ok
+test tier2_f06_boundary_adding_zero_changes_nothing ... ok
+test tier2_f06_boundary_distinct_differences_are_not_equivalent ... ok
+test tier2_f06_boundary_equal_sides_cancel ... ok
+test tier2_f02_number_operator_trace_on_fock_space ... ok
+test tier2_f06_boundary_fifty_distinct_words_do_not_cancel ... ok
+test tier2_f07_boundary_anti_linear_scalar_scaling ... ok
+test tier2_f07_boundary_orthogonal_vectors ... ok
+test tier2_f07_boundary_squared_norm_of_the_identity ... ok
+test tier2_f08_boundary_constant_potential_has_zero_differences ... ok
+test tier2_f06_boundary_zero_plus_zero ... ok
+test tier2_f08_boundary_single_vertex_potential_is_closed ... ok
+test tier2_f09_boundary_identity_step ... ok
+test tier2_f09_boundary_norm_of_a_permutation_is_one ... ok
+test tier2_f09_boundary_swap_squared_is_the_identity ... ok
+test tier2_f09_boundary_composition_does_not_commute ... ok
+test tier2_f09_boundary_singular_transport_operator ... ok
+test tier2_f11_unregistered_module_is_not_in_the_inventory ... ok
+test tier2_f12_boundary_admissions_catalog_providers_are_owe_or_img ... ok
+test tier2_f12_boundary_audit_summary_total ... ok
+test tier2_f12_boundary_perfected_and_conditional_lists_are_disjoint ... ok
+test tier2_f13_boundary_corrupted_json_is_refused ... ok
+test tier2_f12_boundary_no_node_named_owe_99 ... ok
+test tier2_f13_boundary_every_module_has_at_least_one_theorem ... ok
+test tier2_f14_boundary_case_insensitive_forbidden_terms ... ok
+test tier2_f13_boundary_missing_receipt_file ... ok
+test tier2_f14_boundary_continuum_claim_refusal ... ok
+test tier2_f14_boundary_owe_12_is_not_perfected ... ok
+test tier2_f14_boundary_unhedged_claim_fails_closed ... ok
+test tier3_cross02_compensated_budget_under_step_transitions ... ok
+test tier3_cross03_schedule_state_and_one_transport_step ... ok
+test tier2_f14_boundary_word_boundary_detection ... ok
+test tier3_cross04_simplified_pair_sizes_a_gram_entry ... ok
+test tier3_cross07_first_ten_receipts_count_and_axioms ... ok
+test tier3_cross09_owe_12_is_owed_and_non_perfected_in_the_audit ... ok
+test tier3_cross10_scope_says_constructive_and_refuses_the_continuum ... ok
+test tier3_cross06_acyclic_dag_matches_the_audit_node_census ... ok
+test tier4_scenario02_budget_compensated_replay ... ok
+test tier4_scenario01_dag_and_tripartite_audit_census ... ok
+test tier4_scenario04_transport_composition_and_cochain_identities ... ok
+test tier4_scenario05_claim_hygiene_and_receipt_gate ... ok
+test tier2_f10_mutation_back_edge_and_self_loop_are_cycles ... ok
+test tier3_cross08_audit_node_titles_pass_claim_hygiene ... ok
+test tier3_cross01_trotter_matrix_feeds_its_characteristic_polynomial ... ok
+test tier4_scenario03_trotter_zero_modes_and_closed_forms ... ok
+test tier4_scenario06_wdp_lean_files_and_education_levels ... ok
+test tier1_f13_all_receipt_files_marked_verified ... ok
+
+test result: ok. 126 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running tests\test_audit_and_gap_catalog.rs (code\rust\target\debug\deps\test_audit_and_gap_catalog-f1701509a2fefb0e.exe)
+
+running 9 tests
+test adversary_one_items_are_split_on_numbering ... ok
+test execution_evidence_reads_gated_status ... ok
+test execution_only_items_are_not_missing_tests ... ok
+test hygiene_percent_and_timestamp_helpers ... ok
+test rust_modules_count_as_code_only_when_the_path_exists ... ok
+test unit_reference_rules_for_python_and_rust_oracles ... ok
+test audit_structure_and_hygiene_controls ... ok
+test wdp_derivation_papers_audit_and_negative_controls ... ok
+test catalog_of_the_current_dag_is_consistent ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.12s
+
+     Running tests\test_derivation_dag.rs (code\rust\target\debug\deps\test_derivation_dag-432335f2b7a2c26a.exe)
+
+running 24 tests
+test conditional_admission_results_leave_the_bridge_owed ... ok
+test derived_node_without_executable_artifacts_fails_closed ... ok
+test missing_theorem_in_receipt_fails_closed ... ok
+test derived_without_s0_host_admission_fails_closed ... ok
+test missing_lean_module_fails_closed ... ok
+test tfq_0609_conditional_short_time_bound_binding ... ok
+test missing_research_map_ref_fails_closed ... ok
+test three_digit_node_references_are_validated ... ok
+test derived_conditionally_without_bridge_provider_fails_closed ... ok
+test dangling_node_id_reference_in_statement_fails_closed ... ok
+test bucket_count_mismatch_fails_closed ... ok
+test wrong_lean_module_fails_closed ... ok
+test missing_artifact_files_fail_closed ... ok
+test canonical_dag_validates ... ok
+test removing_single_requires_admission_edge_with_compensating_edge_fails_closed ... ok
+test interval_registration_binds_transitive_imports ... ok
+test removing_all_requires_admission_edges_fails_closed ... ok
+test cycle_detection_fails_closed ... ok
+test wrong_existing_lean_file_fails_closed ... ok
+test unreferenced_theorem_in_module_fails_closed ... ok
+test unresolved_admission_identifier_fails_closed ... ok
+test epistemic_ordering_violations_fail_closed ... ok
+test self_loop_and_duplicate_edge_fail_closed ... ok
+test claim_hygiene_violations_fail_closed ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.17s
+
+     Running tests\test_test_gap_catalog.rs (code\rust\target\debug\deps\test_test_gap_catalog-6aa3f3af18fa3205.exe)
+
+running 13 tests
+test artifacts_exist_and_non_empty ... ok
+test forbidden_term_scanner_matches_whole_words_only ... ok
+test top_level_metadata ... ok
+test all_gap_categories_contain_valid_items_or_execution_evidence ... ok
+test key_vulnerabilities_populated ... ok
+test systemic_vulnerabilities_coverage ... ok
+test adversary_critique_text_non_empty ... ok
+test node_schema_completeness ... ok
+test covers_all_derivation_dag_nodes ... ok
+test census_summary_arithmetic_consistency ... ok
+test both_adversaries_represented_in_test_categories ... ok
+test claim_hygiene_across_markdown_catalog ... ok
+test claim_hygiene_across_json_catalog ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.01s
+
+     Running tests\test_claim_registry.rs (code\rust\target\debug\deps\test_claim_registry-790e5d4acdb622a1.exe)
+
+running 17 tests
+test missing_maps_refused_and_output_kept ... ok
+test missing_verifier_refused ... ok
+test short_commit_prefix_refused ... ok
+test unlisted_map_refused ... ok
+test corrupt_verifier_refused ... ok
+test empty_manifest_refused ... ok
+test changed_map_bytes_refused ... ok
+test check_mode_detects_drift ... ok
+test check_mode_accepts_a_reproduced_output ... ok
+test unverified_unit_is_exposed_not_hidden ... ok
+test valid_correction_is_applied ... ok
+test mismatched_pin_refused ... ok
+test correction_to_unknown_field_refused ... ok
+test committed_coverage_names_unmapped_unit ... ok
+test verifier_for_other_unit_refused ... ok
+test unmatched_correction_refused ... ok
+test committed_registry_is_reproduced ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests\test_dag_scope_counts.rs (code\rust\target\debug\deps\test_dag_scope_counts-98f684cce2d92bd1.exe)
+
+running 5 tests
+test readme_conditional_bridges ... ok
+test buckets_block ... ok
+test readme_conditional_list ... ok
+test claim_hygiene_scope ... ok
+test readme_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests\test_tripartite_correspondence_audit.rs (code\rust\target\debug\deps\test_tripartite_correspondence_audit-5ff336d0b283dba8.exe)
+
+running 6 tests
+test non_perfected_derived_baseline ... ok
+test schema_and_summary_totals ... ok
+test conditional_nodes_exact_enumeration ... ok
+test perfected_nodes_have_all_facets_and_zero_bridge_dependencies ... ok
+test node_set_parity_with_dag ... ok
+test claim_hygiene_zero_forbidden_words ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+

@@ -1,0 +1,31 @@
+{
+  "finish": "max_tokens",
+  "output_token_limit": 128000,
+  "provider": "anthropic",
+  "reasoning_effort": "xhigh",
+  "request_sha256": "ae9ee85cfd884a2198ec26d37626b2fc3ab92761b3efdc96f80a2adc98c27aa6",
+  "requested_model": "claude-opus-5-5",
+  "response_id": "msg_011Ch5i8hUczBR64KbJiSJ7X",
+  "response_model": "claude-opus-5-5",
+  "scenario_sha256": "3a1d83f9279bc2020bd0173e8e5563152cfab22b788b08ea8110842963aa28dd",
+  "schema": "omega-codex.first-things-review/1",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 760,
+    "output_tokens": 128000,
+    "output_tokens_details": {
+      "thinking_tokens": 124270
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "scenario_file": "route-interval-opus.prompt.md",
+  "answer_file": "route-interval-opus.answer.md",
+  "answer_sha256": "900a35dd1f53628da7a203103588b8b5029fe4fd7a80f71382b6fa9f6943fdf7"
+}

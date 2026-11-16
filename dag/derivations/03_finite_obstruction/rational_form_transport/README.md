@@ -1,4 +1,4 @@
-# DER-9163 · Rational form transport and the coordinate square criterion
+# DER-9164 · Rational form transport and the coordinate square criterion
 
 ## Supplied inputs and claim boundary
 
@@ -16,7 +16,7 @@ The distinction is exact. T is a rational symmetry of a rational positive-defini
 
 ## Exact Lean and Rust correspondence
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9163) · [DAG DER-9163](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/RationalFormTransport.lean) · [Lean receipt](lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_rational_form_transport.rs).
+[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9164) · [DAG DER-9164](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/RationalFormTransport.lean) · [Lean receipt](lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_rational_form_transport.rs).
 
 | Claim | Lean theorem(s) | Rust test |
 | --- | --- | --- |

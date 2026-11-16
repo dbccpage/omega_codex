@@ -4522,6 +4522,56 @@
       ]
     },
     {
+      "module": "WitnessedDifference.ReconstructionCertificate",
+      "source": "lean4/WitnessedDifference/ReconstructionCertificate.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json",
+      "theorems_checked": 29,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FourIntervalGluing",
+      "source": "lean4/WitnessedDifference/FourIntervalGluing.lean",
+      "receipt": "dag/derivations/06_wdp/four_interval_gluing/lean.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SharedCarrierGluing",
+      "source": "lean4/WitnessedDifference/SharedCarrierGluing.lean",
+      "receipt": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+      "source": "lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean",
+      "receipt": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.IntervalCandidateSearch",
+      "source": "lean4/WitnessedDifference/IntervalCandidateSearch.lean",
+      "receipt": "dag/derivations/06_wdp/interval_candidate_search/lean.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.RationalFormTransport",
       "source": "lean4/WitnessedDifference/RationalFormTransport.lean",
       "receipt": "dag/derivations/03_finite_obstruction/rational_form_transport/lean.json",
@@ -43239,6 +43289,148 @@
       }
     },
     {
+      "id": "DER-9155",
+      "code": "PAIRWISE-INTERVAL-REPAIR-GLUING",
+      "title": "Pairwise overlap for supplied repair charts",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N29"
+      ],
+      "statement": "For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FourIntervalGluing.lean",
+        "lean_module": "WitnessedDifference.FourIntervalGluing",
+        "receipt_json": "dag/derivations/06_wdp/four_interval_gluing/lean.json",
+        "lean_theorems": [
+          "median_mem",
+          "median_swap",
+          "median_rotate",
+          "triple_helly",
+          "pairwise_joint_attainment_gives_three",
+          "four_closed_helly",
+          "each_cross_inequality_is_needed",
+          "three_binary_links_can_conflict"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/four_interval_gluing/README.md"
+        ],
+        "rust_correspondence": "Reproduces the bounded 4096-rule falsification over 50625 configurations and checks all omitted-inequality countermodels and binary-link obstruction."
+      }
+    },
+    {
+      "id": "DER-9156",
+      "code": "SHARED-CARRIER-JOINT-ATTAINMENT",
+      "title": "Common repair on a carrier with two shared vertices",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N29"
+      ],
+      "statement": "For a supplied finite family of split cycles whose carrier identifies only the common root and common overlap and keeps all strict interiors private to each arc, pairwise joint attainment is equivalent to one rooted carrier potential attaining every independent chart minimum. Lean constructs the potential and checks the original costs. Identifying a third vertex can raise the joint minimum from zero to two in the two unit-price triangle example. OWE-05 and IMG-03 remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SharedCarrierGluing.lean",
+        "lean_module": "WitnessedDifference.SharedCarrierGluing",
+        "receipt_json": "dag/derivations/06_wdp/shared_carrier_gluing/lean.json",
+        "lean_theorems": [
+          "common_interval_witness",
+          "finite_interval_helly",
+          "assembled_at_position",
+          "assembled_cost",
+          "carrier_minimum_implies_contains",
+          "shared_carrier_joint_attainment",
+          "third_shared_vertex_positive_gap"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/shared_carrier_gluing/README.md"
+        ],
+        "rust_correspondence": "Compares the interval decision and assembled costs with bounded direct vertex-label searches on 54757 separated triangle families and checks the coupled-interior counterexample."
+      }
+    },
+    {
+      "id": "DER-9157",
+      "code": "ATTAINED-CARRIER-COORDINATE-READOUT",
+      "title": "Coordinate masses from jointly attained carrier costs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N29"
+      ],
+      "statement": "For a supplied finite split-cycle carrier sharing only the root and overlap, pairwise joint attainment supplies one rooted potential attaining every independent chart minimum. Over the declared rational field, if the sum of the minima is nonzero and square roots of the normalized minima and unit-mass pairs are supplied for every chart, the squared coordinate masses equal the actual attained repair costs divided by their total, and sum to one. The readout equality holds for every attaining potential. OWE-05 and IMG-03 remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean",
+        "lean_module": "WitnessedDifference.AttainedCarrierCoordinateLift",
+        "receipt_json": "dag/derivations/06_wdp/attained_carrier_coordinate_lift/lean.json",
+        "lean_theorems": [
+          "attaining_potential_readout",
+          "joint_attainment_readout"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md"
+        ],
+        "rust_correspondence": "Searches direct vertex-label assignments and compares 2808 exact coordinate readouts on all bounded jointly attaining witnesses in three separated triangle families. Separately checks incompatible chart minima and inadmissible scalar inputs."
+      }
+    },
+    {
+      "id": "DER-9158",
+      "code": "INTERVAL-CANDIDATE-SEARCH-REPLAY",
+      "title": "Formal replay of the interval candidate search",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N29"
+      ],
+      "statement": "For four nonempty closed integer intervals, the grammar of subsets of the twelve ordered cross inequalities has 4096 masks. The Lean result equates the Boolean acceptance test with soundness for all integer endpoint assignments. Mask 4095 selects all twelve inequalities and is the sole sound mask in this grammar. The independent Rust search reproduces that survivor on the 50625 bounded configurations. OWE-05 and IMG-03 remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/IntervalCandidateSearch.lean",
+        "lean_module": "WitnessedDifference.IntervalCandidateSearch",
+        "receipt_json": "dag/derivations/06_wdp/interval_candidate_search/lean.json",
+        "lean_theorems": [
+          "sound_iff_all_cross",
+          "ordered_cross_encoding",
+          "passes_iff_sound",
+          "unique_survivor",
+          "bounded_sound_iff_unique"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/06_wdp/interval_candidate_search/README.md"
+        ],
+        "rust_correspondence": "Reuses the direct bounded search of the same 4096 masks on 50625 endpoint configurations and verifies the twelve omission witnesses. The Lean statement quantifies over arbitrary integer endpoints."
+      }
+    },
+    {
       "id": "DER-9159",
       "code": "SIGNED-MARGINAL-RECONSTRUCTION-POSITIVITY",
       "title": "Signed reconstruction and positive joint feasibility",
@@ -43424,6 +43616,69 @@
     },
     {
       "id": "DER-9163",
+      "code": "RECONSTRUCTION-CERTIFICATE-SOUNDNESS",
+      "title": "Finite reconstruction certificate soundness",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N08",
+        "RT-03"
+      ],
+      "statement": "An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ReconstructionCertificate.lean",
+        "lean_module": "WitnessedDifference.ReconstructionCertificate",
+        "receipt_json": "dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json",
+        "lean_theorems": [
+          "sum_congr",
+          "sum_zero",
+          "sum_add",
+          "sum_mul",
+          "mul_sum",
+          "sum_swap",
+          "sum_delta",
+          "dot_congr",
+          "dot_basis",
+          "mv_ident",
+          "mv_add",
+          "mv_smul",
+          "mv_mm",
+          "dot_transpose",
+          "form_symm",
+          "form_isometry",
+          "form_nondegenerate",
+          "check_iff",
+          "certificate_sound",
+          "accepted_shift_invariant",
+          "form_add_left",
+          "form_smul_left",
+          "form_add_right",
+          "form_smul_right",
+          "nonsymmetric_rejected",
+          "nonsymmetric_negative_control",
+          "positive_example_accepted",
+          "indefinite_example_accepted",
+          "example_next_values"
+        ],
+        "rust_checks": [
+          "code/rust/src/reconstruction_certificate.rs",
+          "code/rust/tests/port/reconstruction_certificate.rs",
+          "code/rust/tests/reconstruction_certificate.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md",
+          "dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md"
+        ],
+        "rust_correspondence": "Arbitrary-precision independent checker; seven source fixtures; 3,125 direct scalar-equation comparisons with 24 accepted certificates; 22 cell/coefficient mutations; malformed and noncanonical scalar boundaries; a regression that the nonsymmetric input passes arithmetic checks but is rejected by the symmetry guard. Separate implementations, not verified extraction."
+      }
+    },
+    {
+      "id": "DER-9164",
       "code": "RATIONAL-FORM-TRANSPORT",
       "title": "Rational form transport and the coordinate square criterion",
       "bucket": "DERIVED",
@@ -43475,7 +43730,7 @@
       }
     },
     {
-      "id": "DER-9164",
+      "id": "DER-9165",
       "code": "BELL-FRAGMENT-GLUING",
       "title": "Boundary-preserving gluing of the Bell fragments",
       "bucket": "DERIVED",
@@ -43515,7 +43770,7 @@
       }
     },
     {
-      "id": "DER-9165",
+      "id": "DER-9166",
       "code": "TRIANGLE-NEGATIVE-MASS",
       "title": "Exact negative mass of a triangle",
       "bucket": "DERIVED",
@@ -55845,56 +56100,146 @@
       "note": "Requires the supplied Lean core host; the rational carrier, proper orthogonality, composition and calibrated readouts are explicit premises, not consequences of receipt."
     },
     {
+      "from": "TFQ-0617",
+      "to": "DER-9163",
+      "kind": "derives",
+      "note": "Uses the constructive rational quotient and its exact field operations; reconstructs finite sum and matrix certificate soundness."
+    },
+    {
       "from": "OWE-01",
       "to": "DER-9163",
+      "kind": "requires_admission",
+      "note": "Supplied Lean core host, rational carriers and comparison semantics; no derivation of the boundary mark or physical continuation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9155",
+      "kind": "requires_admission",
+      "note": "Uses the constructive host and supplied interval and split-cycle charts."
+    },
+    {
+      "from": "DER-9152",
+      "to": "DER-9155",
+      "kind": "derives",
+      "note": "Uses exact minimizing intervals and two-cycle joint attainment."
+    },
+    {
+      "from": "DER-9155",
+      "to": "OWE-05",
+      "kind": "motivates_bridge",
+      "note": "The receipt and carrier binding remain supplied."
+    },
+    {
+      "from": "DER-9155",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "The scoped repair comparison leaves the scalar and phase bridge open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9156",
+      "kind": "requires_admission",
+      "note": "Uses the constructive Lean host and supplied finite chart family."
+    },
+    {
+      "from": "DER-9152",
+      "to": "DER-9156",
+      "kind": "derives",
+      "note": "Uses the original split-cycle costs, arc potential, and minimizing intervals."
+    },
+    {
+      "from": "DER-9155",
+      "to": "DER-9156",
+      "kind": "derives",
+      "note": "Extends the finite interval overlap result to a family and supplies an explicit separated carrier."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9157",
+      "kind": "requires_admission",
+      "note": "Uses the constructive host and supplied finite chart and scalar inputs."
+    },
+    {
+      "from": "DER-9156",
+      "to": "DER-9157",
+      "kind": "derives",
+      "note": "Supplies a rooted potential realizing all independent chart minima on the declared carrier."
+    },
+    {
+      "from": "DER-9154",
+      "to": "DER-9157",
+      "kind": "derives",
+      "note": "Uses the supplied rational roots and unit-pair coordinate calculation."
+    },
+    {
+      "from": "DER-9157",
+      "to": "IMG-03",
+      "kind": "motivates_bridge",
+      "note": "The finite coordinate readout remains conditional on the rational roots and unit-mass pairs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9158",
+      "kind": "requires_admission",
+      "note": "Uses the constructive host and the supplied interval criterion grammar."
+    },
+    {
+      "from": "DER-9155",
+      "to": "DER-9158",
+      "kind": "derives",
+      "note": "Uses the four-interval sufficiency theorem, omission witnesses, and original search record."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9164",
       "kind": "requires_admission",
       "note": "Uses the constructive host; the form, the transport and the coordinate notion are supplied premises."
     },
     {
       "from": "TFQ-0617",
-      "to": "DER-9163",
+      "to": "DER-9164",
       "kind": "derives",
       "note": "Uses the checked constructive rational quotient, its order lemmas and the rat_ring normalizer of FiniteHermitianization."
     },
     {
       "from": "TFQ-0661",
-      "to": "DER-9163",
+      "to": "DER-9164",
       "kind": "derives",
       "note": "Uses the checked mod-three descent to exclude a rational square root of 3/4."
     },
     {
       "from": "OWE-01",
-      "to": "DER-9164",
+      "to": "DER-9165",
       "kind": "requires_admission",
       "note": "Uses the constructive host, the supplied binary variables, uniform singles and the reconstruction interface of DER-9161."
     },
     {
       "from": "DER-9161",
-      "to": "DER-9164",
+      "to": "DER-9165",
       "kind": "derives",
       "note": "Closes the stated arbitrary-boundary gap: for each shared value t the two fragments glue to a nonnegative joint exactly on the common interval."
     },
     {
       "from": "DER-9159",
-      "to": "DER-9164",
+      "to": "DER-9165",
       "kind": "derives",
       "note": "The glued joint is the signed section plus the shared character and is compared through the same report."
     },
     {
       "from": "DER-9160",
-      "to": "DER-9164",
+      "to": "DER-9165",
       "kind": "derives",
       "note": "The explicit fragments satisfy the triangle FullReports predicate used by DER-9161."
     },
     {
       "from": "OWE-01",
-      "to": "DER-9165",
+      "to": "DER-9166",
       "kind": "requires_admission",
       "note": "Uses the constructive host and the supplied three-variable report carrier and scale."
     },
     {
       "from": "DER-9160",
-      "to": "DER-9165",
+      "to": "DER-9166",
       "kind": "derives",
       "note": "Extends the positive-joint criterion to the exact minimum negative mass; zero exactly on that criterion."
     }
@@ -55997,7 +56342,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 540,
+      "count": 545,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -56010,9 +56355,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 540 derived results (checked by 10506 constructive Lean 4.33.0 theorems across 412 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 545 derived results (checked by 10557 constructive Lean 4.33.0 theorems across 417 modules with 100% theorem coverage and Rust check programs), 83 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 70 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 633-node derivation DAG is explicitly typed as DERIVED (540), OWED (83), or IMAGINED (10), all 10506 theorems across 412 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 638-node derivation DAG is explicitly typed as DERIVED (545), OWED (83), or IMAGINED (10), all 10557 theorems across 417 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

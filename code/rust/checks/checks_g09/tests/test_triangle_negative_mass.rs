@@ -1,4 +1,4 @@
-//! DER-9165. Independent exact optimization of the negative mass of signed three-bit
+//! DER-9166. Independent exact optimization of the negative mass of signed three-bit
 //! joints with the DER-9160 triangle reports. The solution set is the line
 //! base + tau * abc (rank 7 of 8 is checked here); the negative mass is convex and
 //! piecewise linear in tau with integer breakpoints at scale 8d, so its minimum is

@@ -1,4 +1,4 @@
-# DER-9164 · Boundary-preserving gluing of the Bell fragments
+# DER-9165 · Boundary-preserving gluing of the Bell fragments
 
 ## Supplied inputs and claim boundary
 
@@ -20,7 +20,7 @@ The Lean statements hold for all integers d and t with p≥0. On the probability
 
 ## Exact Lean and Rust correspondence
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9164) · [DAG DER-9164](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/BellFragmentGluing.lean) · [Lean receipt](lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs).
+[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9165) · [DAG DER-9165](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/BellFragmentGluing.lean) · [Lean receipt](lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs).
 
 | Lean theorem | Exact scope |
 | --- | --- |

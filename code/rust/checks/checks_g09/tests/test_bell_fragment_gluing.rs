@@ -1,4 +1,4 @@
-//! DER-9164. The conditional-independence gluing W = P0*P1/M of the two DER-9161
+//! DER-9165. The conditional-independence gluing W = P0*P1/M of the two DER-9161
 //! fragments, computed by exact integer division with the M = 0 branch, equals the
 //! four-bit joint d + p*chsh + t*b0*b1 at scale 16d for every shared numerator t.
 //! Run: cargo test --offline -p checks_g09 --test test_bell_fragment_gluing

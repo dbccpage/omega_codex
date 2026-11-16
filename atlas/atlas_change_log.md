@@ -2,21 +2,27 @@
 
 ## Rational form transport and the coordinate square criterion
 
-[DER-9163](atlas_claim_ledger.md#der-9163) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).
+[DER-9164](atlas_claim_ledger.md#der-9164) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).
 
 Added the square criterion for realizing the supplied form in rational coordinates, the c=1/2 obstruction through the existing mod-three descent, and the intertwining with DER-9162's rotation carrier.
 
 ## Boundary-preserving gluing of the Bell fragments
 
-[DER-9164](atlas_claim_ledger.md#der-9164) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md).
+[DER-9165](atlas_claim_ledger.md#der-9165) · [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_gluing/README.md).
 
 Added the boundary-preserving four-bit joint for each shared value, the two facet inequalities for the converse, and the general division gluing with its zero-marginal branch as a written proof with finite replay. The DER-9161 gap for an arbitrary specified feasible t is closed for its explicit fragments.
 
 ## Exact negative mass of a triangle
 
-[DER-9165](atlas_claim_ledger.md#der-9165) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
+[DER-9166](atlas_claim_ledger.md#der-9166) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
 
 Added the exact minimum negative mass for the binary triangle, its lower bound for every signed joint, attainment by the equal antipodal split, and the one-parameter description of all minimizers.
+
+## Finite reconstruction certificate soundness
+
+[DER-9163](atlas_claim_ledger.md#der-9163) · [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
+
+Added finite certificate soundness over the existing constructive rational field, independent symmetry rejection and an arbitrary-precision Rust checker. Original source proposals remain evidence, with the nonsymmetric acceptance defect and continuation-scope corrections recorded. OWE-05 and IMG-03 remain open.
 
 ## Generator freedom and calibrated transport identifiability
 
@@ -41,6 +47,22 @@ Added the five-theorem shared-boundary result, 502 fragment comparisons and 27 e
 ## Signed reconstruction and positive joint feasibility
 
 [DER-9159](atlas_claim_ledger.md#der-9159) · [Derivation](../dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md).
+
+## Formal replay of the interval candidate search
+
+[DER-9158](atlas_claim_ledger.md#der-9158) · [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md).
+
+## Coordinate masses from jointly attained carrier costs
+
+[DER-9157](atlas_claim_ledger.md#der-9157) · [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).
+
+## Common repair on a carrier with two shared vertices
+
+[DER-9156](atlas_claim_ledger.md#der-9156) · [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).
+
+## Pairwise overlap for supplied repair charts
+
+[DER-9155](atlas_claim_ledger.md#der-9155) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
 
 ## Conditional finite lift of attained repair weights
 

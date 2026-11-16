@@ -282,6 +282,10 @@ dag/derivations/03_finite_obstruction/bell_fragment_boundary/** -text -whitespac
 dag/derivations/03_finite_obstruction/transport_identifiability/** -text -whitespace
 dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md -text
 
+# Preserve certificate source proposals, native receipts and execution bytes.
+dag/derivations/03_finite_obstruction/reconstruction_certificate/** -text -whitespace
+dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md -text
+
 # LGGR import: keep source bytes (mixed line endings) and hashed evidence exact.
 lean4/LGGR/** -text
 dag/derivations/lggr/** -text

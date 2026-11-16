@@ -1,4 +1,4 @@
-//! DER-9163. Exact rational checks for the transport T = [[0,-1],[1,2c]] of the
+//! DER-9164. Exact rational checks for the transport T = [[0,-1],[1,2c]] of the
 //! form H = [[1,c],[c,1]] and the square criterion for a rational S with S^T S = H.
 //! Run: cargo test --offline -p checks_g09 --test test_rational_form_transport
 //! Finite tests are receipts for instances, not proofs for all rationals.

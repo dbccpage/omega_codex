@@ -1,7 +1,7 @@
 import WitnessedDifference.NoisyTriangleMarginals
 
 /-!
-DER-9165. Exact minimum negative mass of a signed joint that reproduces the
+DER-9166. Exact minimum negative mass of a signed joint that reproduces the
 DER-9160 triangle reports, in DER-9160's integer units (total 4*d). The
 lower bound uses only the total and the three mismatch counts.
 -/

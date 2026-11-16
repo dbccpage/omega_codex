@@ -10,7 +10,7 @@ const OPENAI_CAP: u64 = 25 * USD;
 const FABLE_CAP: u64 = 20 * USD;
 pub const OUTPUT_CAP: u64 = 128_000;
 pub const COUNTED_OPENAI_CAP: u64 = 32_000;
-const SLOTS: usize = 14;
+const SLOTS: usize = 18;
 const SCHEMA: &str = "omega-codex.first-things-campaign/2";
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
@@ -18,6 +18,7 @@ pub enum Model {
     Fable,
     Sol,
     Astra,
+    Opus,
 }
 
 impl Model {
@@ -26,6 +27,7 @@ impl Model {
             "claude-fable-5-2" => Ok(Self::Fable),
             "gpt-6.1-sol" => Ok(Self::Sol),
             "gpt-6-astra" => Ok(Self::Astra),
+            "claude-opus-5-5" => Ok(Self::Opus),
             _ => Err("model is outside the campaign allowlist".into()),
         }
     }
@@ -35,14 +37,16 @@ impl Model {
             Self::Fable => "claude-fable-5-2",
             Self::Sol => "gpt-6.1-sol",
             Self::Astra => "gpt-6-astra",
+            Self::Opus => "claude-opus-5-5",
         }
     }
 
     fn slots(self) -> usize {
         match self {
-            Self::Fable => 3,
+            Self::Fable => 5,
             Self::Sol => 10,
             Self::Astra => 1,
+            Self::Opus => 2,
         }
     }
 
@@ -52,6 +56,7 @@ impl Model {
             Self::Fable => (8_000, 40_000),
             Self::Sol => (2_000, 10_000),
             Self::Astra => (10_000, 50_000),
+            Self::Opus => (4_000, 20_000),
         }
     }
 
@@ -78,7 +83,7 @@ impl Bound {
             return Err(format!("campaign output limit must be 1..={OUTPUT_CAP}"));
         }
         let input = match (model, counted_input) {
-            (Model::Fable, None) => 1_000_000,
+            (Model::Fable | Model::Opus, None) => 1_000_000,
             (Model::Sol | Model::Astra, Some(tokens)) if tokens <= COUNTED_OPENAI_CAP => {
                 tokens + tokens.div_ceil(4)
             }
@@ -87,9 +92,11 @@ impl Bound {
                     "OpenAI requires a verified input count of at most {COUNTED_OPENAI_CAP}"
                 ));
             }
-            (Model::Fable, Some(_)) => return Err("Fable uses the full context reservation".into()),
+            (Model::Fable | Model::Opus, Some(_)) => {
+                return Err("Anthropic uses the full context reservation".into())
+            }
         };
-        let full_output = if model == Model::Fable {
+        let full_output = if matches!(model, Model::Fable | Model::Opus) {
             OUTPUT_CAP
         } else {
             output
@@ -165,7 +172,7 @@ impl Reservation {
 
 #[derive(Default)]
 struct Totals {
-    counts: [usize; 3],
+    counts: [usize; 4],
     pending: usize,
     spent: u64,
     reserved: u64,
@@ -187,10 +194,12 @@ impl Totals {
         if self.counts[model as usize] >= model.slots() {
             return Err(format!("campaign attempt limit reached for {}", model.id()));
         }
-        if model == Model::Fable && self.fable + bound.charge > FABLE_CAP {
-            return Err("Fable reservation would exceed its $20 cap".into());
+        if matches!(model, Model::Fable | Model::Opus) && self.fable + bound.charge > FABLE_CAP {
+            return Err("Anthropic reservation would exceed its $20 cap".into());
         }
-        if model != Model::Fable && self.openai_committed() + bound.charge > OPENAI_CAP {
+        if matches!(model, Model::Sol | Model::Astra)
+            && self.openai_committed() + bound.charge > OPENAI_CAP
+        {
             return Err("reservation would exceed the $25 OpenAI cap".into());
         }
         Ok(())
@@ -305,13 +314,13 @@ impl Ledger {
                 totals.reserved += bound.charge;
                 bound.charge
             };
-            if bound.model == Model::Fable {
+            if matches!(bound.model, Model::Fable | Model::Opus) {
                 totals.fable += charge;
             }
         }
         if totals.openai_committed() > OPENAI_CAP
             || totals.fable > FABLE_CAP
-            || [Model::Fable, Model::Sol, Model::Astra]
+            || [Model::Fable, Model::Sol, Model::Astra, Model::Opus]
                 .into_iter()
                 .any(|model| totals.counts[model as usize] > model.slots())
         {
@@ -335,6 +344,7 @@ impl Ledger {
                 "fable": totals.counts[Model::Fable as usize],
                 "sol": totals.counts[Model::Sol as usize],
                 "astra": totals.counts[Model::Astra as usize],
+                "opus": totals.counts[Model::Opus as usize],
             },
             "outstanding": totals.pending,
             "halted": self.0.join("halt.json").exists(),
@@ -420,7 +430,7 @@ pub fn usage(reservation: &Reservation, reply: &Value) -> Usage {
     ) else {
         return Usage::Unknown;
     };
-    let input = if bound.model == Model::Fable {
+    let input = if matches!(bound.model, Model::Fable | Model::Opus) {
         let optional_count = |field: &str| {
             let value = &usage[field];
             if value.is_null() {
@@ -562,7 +572,7 @@ mod tests {
         let fixture = Fixture::new();
         let ledger = &fixture.ledger;
         let fable = Bound::new(Model::Fable, None, OUTPUT_CAP).unwrap();
-        for n in 1..=3 {
+        for n in 1..=5 {
             let (slot, reply) = ledger
                 .reserve_and_run(fable, HASH, |_| Ok(mock_reply(Model::Fable, 10, 20)))
                 .unwrap();
@@ -576,8 +586,8 @@ mod tests {
         }
         let status = ledger.status().unwrap();
         assert_eq!(status["outstanding_nanodollars"], 0);
-        assert_eq!(status["spent_nanodollars_upper_bound"], 2_640_000);
-        assert_eq!(status["attempts"]["fable"], 3);
+        assert_eq!(status["spent_nanodollars_upper_bound"], 4_400_000);
+        assert_eq!(status["attempts"]["fable"], 5);
         assert!(ledger
             .reserve(fable, HASH)
             .unwrap_err()
@@ -611,6 +621,22 @@ mod tests {
             .unwrap_err()
             .contains("attempt limit"));
         assert!(ledger.reserve(fable, HASH).unwrap_err().contains("$20"));
+    }
+
+    #[test]
+    fn opus_and_fable_share_the_anthropic_cap() {
+        let fixture = Fixture::new();
+        let ledger = &fixture.ledger;
+        let opus = Bound::new(Model::Opus, None, OUTPUT_CAP).unwrap();
+        let fable = Bound::new(Model::Fable, None, OUTPUT_CAP).unwrap();
+        assert_eq!(opus.charge, 6_560_000_000);
+        ledger.reserve(opus, HASH).unwrap();
+        ledger.reserve(fable, HASH).unwrap();
+        assert!(ledger.reserve(opus, HASH).unwrap_err().contains("$20"));
+        assert_eq!(
+            ledger.status().unwrap()["fable_committed_nanodollars"],
+            19_680_000_000u64
+        );
     }
 
     #[test]

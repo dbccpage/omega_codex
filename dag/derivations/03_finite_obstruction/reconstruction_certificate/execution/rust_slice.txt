@@ -1,0 +1,30 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust)
+    Finished `test` profile [unoptimized] target(s) in 1.04s
+     Running tests\port\reconstruction_certificate.rs (code\rust\target\debug\deps\reconstruction_certificate-75df8efb098bf5e5.exe)
+
+running 9 tests
+test nonsymmetric_negative_control_is_rejected_independently ... ok
+test accepted_model_does_not_authorize_observed_continuation ... ok
+test malformed_shapes_and_certificate_lengths_are_rejected_without_panics ... ok
+test arbitrary_precision_exceeds_i128_without_overflow ... ok
+test raw_invalid_or_noncanonical_rationals_are_rejected ... ok
+test singular_metric_bad_transport_and_unreproduced_cells_are_rejected ... ok
+22 cell/coefficient mutations rejected
+test every_fixture_cell_and_coefficient_mutation_is_rejected ... ok
+7 source fixtures; all exact predictions and independent determinants passed
+test all_seven_supplied_fixtures_and_recurrence_predictions ... ok
+3125 direct equation comparisons; 24 accepted certificates
+test bounded_two_dimensional_certificates_match_direct_equations ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+

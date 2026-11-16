@@ -1,7 +1,7 @@
 import WitnessedDifference.BellFragmentBoundary
 
 /-!
-DER-9164. Boundary-preserving gluing of the two DER-9161 Bell fragments.
+DER-9165. Boundary-preserving gluing of the two DER-9161 Bell fragments.
 For every shared B0/B1 numerator t the conditional-independence gluing of the
 two explicit fragment joints is the four-bit joint d + p*chsh + t*b0*b1 at
 scale 16*d (the division by the shared table cancels). It has the isotropic
