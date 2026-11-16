@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3050 Derivation DAG Nodes",
-  "generated_at": "2026-11-16T10:37:29.533946+00:00",
+  "generated_at": "2026-11-16T10:59:50.320805+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3050,
-    "perfected_nodes": 500,
+    "perfected_nodes": 515,
     "conditionally_perfected_nodes": 8,
-    "non_perfected_nodes": 2542,
+    "non_perfected_nodes": 2527,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2394,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1939,
     "total_missing_mutation_tests": 2002,
     "total_missing_test_items": 8302,
-    "existing_tests_with_sufficient_execution_evidence": 155,
-    "existing_tests_with_insufficient_execution_evidence": 170
+    "existing_tests_with_sufficient_execution_evidence": 170,
+    "existing_tests_with_insufficient_execution_evidence": 155
   },
   "nodes": {
     "DER-52": {
@@ -39166,7 +39166,7 @@
       "code": "QM020-HILBERT-LIFT-FINITE-COMPLETION",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1",
       "current_coverage": {
@@ -39203,8 +39203,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39214,7 +39214,7 @@
       "code": "QM020-BORN-NORMALIZATION-LAWS",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Born normalization laws, the finite l1 defect, Hadamard mixing and the trace form on two-by-two Hermitian matrices",
       "current_coverage": {
@@ -39251,8 +39251,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39309,7 +39309,7 @@
       "code": "LGGR-F2-DYADIC-SCHEDULES",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: cofinal dyadic partition schedules and quantitative rational convergence",
       "current_coverage": {
@@ -39345,8 +39345,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39395,7 +39395,7 @@
       "code": "LGGR-F2-SCORE-BOUNDS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: quantitative linear controls for the activation score and Horner polynomial bounds",
       "current_coverage": {
@@ -39431,8 +39431,8 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39481,7 +39481,7 @@
       "code": "HYP-B2-INCREMENTAL-F2-REPAIR",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair",
       "current_coverage": {
@@ -39518,8 +39518,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39569,7 +39569,7 @@
       "code": "HYP-N2-FERMAT-NUMBERS-EULER-LUCAS",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test",
       "current_coverage": {
@@ -39606,8 +39606,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39617,7 +39617,7 @@
       "code": "HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it",
       "current_coverage": {
@@ -39656,8 +39656,8 @@
         {
           "check": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39667,7 +39667,7 @@
       "code": "LGGR-BATCH01-COCHAINS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: cochain, cycle, retraction and two-point floor rows",
       "current_coverage": {
@@ -39703,8 +39703,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39714,7 +39714,7 @@
       "code": "LGGR-BATCH01-COMPLETION-FINITE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: finite threads and the stage formula 3 x_n + 1 = (-2)^n without a 2-adic limit",
       "current_coverage": {
@@ -39750,8 +39750,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39761,7 +39761,7 @@
       "code": "LGGR-BATCH01-CONTEXTUAL",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: the contextual-fraction row PVII-C-14 named on the DER-164 certificates",
       "current_coverage": {
@@ -39797,8 +39797,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39808,7 +39808,7 @@
       "code": "LGGR-BATCH01-FINITE-STRUCTURES",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: twenty-five finite fixtures from LGGR VIII at their source types",
       "current_coverage": {
@@ -39844,8 +39844,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39855,7 +39855,7 @@
       "code": "LGGR-BATCH01-HISTORIES",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: prefix, endpoint and telescope history rows on DER-208",
       "current_coverage": {
@@ -39891,8 +39891,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39902,7 +39902,7 @@
       "code": "LGGR-BATCH01-HOLONOMY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: integer holonomy and tolerance statements for rational source rows",
       "current_coverage": {
@@ -39938,8 +39938,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39949,7 +39949,7 @@
       "code": "LGGR-BATCH01-HOST-RULE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: the survivor host rule, sound in model and false-accepting out of model",
       "current_coverage": {
@@ -39985,8 +39985,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39996,7 +39996,7 @@
       "code": "LGGR-BATCH01-REPORTS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR recovery batch 01: report collisions, Boolean defect trichotomy, samples and descent",
       "current_coverage": {
@@ -40032,8 +40032,8 @@
         {
           "check": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
