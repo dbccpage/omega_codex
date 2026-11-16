@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Pairwise overlap for supplied repair charts
+
+[DER-9155](atlas_claim_ledger.md#der-9155) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
+
 ## Conditional finite lift of attained repair weights
 
 [DER-9154](atlas_claim_ledger.md#der-9154) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).

@@ -1706,6 +1706,8 @@ The paired-partner orbit supplies the four-return order. Shared staging and a co
 
 A declared scalar field with the required normalized roots and unit pairs gives the same sector masses as the finite rational refinement. The checked lift recovers the conditional normalization statement with its carrier and phase inputs exposed [DER-9154, IMG-03]. [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
 
+For three supplied split cycles sharing a root and overlap, pairwise attainment yields one overlap value and a separate attaining potential for each. For four nonempty closed intervals, the twelve directed inequalities give a common point and each is needed in the specified grammar [DER-9155]. [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2347,6 +2349,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
 | [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
+| [DER-9155 · Pairwise overlap for supplied repair charts](atlas_claim_ledger.md#der-9155) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

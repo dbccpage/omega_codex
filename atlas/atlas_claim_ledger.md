@@ -10197,3 +10197,13 @@ On a supplied weighted cycle family, scaled charges determine the stage values e
 For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md) · [Lean](../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](../dag/derivations/06_wdp/conditional_coordinate_lift/lean.json) · [Rust check](../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs).
+
+<a id="der-9155"></a>
+
+## DER-9155 · Pairwise overlap for supplied repair charts
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md) · [Lean](../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](../dag/derivations/06_wdp/four_interval_gluing/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs).
