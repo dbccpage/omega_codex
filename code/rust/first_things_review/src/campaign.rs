@@ -449,6 +449,14 @@ pub fn usage(reservation: &Reservation, reply: &Value) -> Usage {
         ) {
             return Usage::Breach("unexpected OpenAI service tier");
         }
+        let writes = &usage["input_tokens_details"]["cache_write_tokens"];
+        if !writes.is_null() {
+            match writes.as_u64() {
+                Some(0) => {}
+                Some(_) => return Usage::Breach("unexpected OpenAI cache write pricing"),
+                None => return Usage::Unknown,
+            }
+        }
         input
     };
     if input > bound.input || output > bound.output {
@@ -635,6 +643,20 @@ mod tests {
         assert_eq!(status["halted"], true);
         assert_eq!(status["outstanding"], 1);
         assert!(ledger.reserve(sol, HASH).unwrap_err().contains("halted"));
+    }
+
+    #[test]
+    fn openai_cache_write_never_settles_at_the_base_rate() {
+        let fixture = Fixture::new();
+        let sol = Bound::new(Model::Sol, Some(2048), OUTPUT_CAP).unwrap();
+        let slot = fixture.ledger.reserve(sol, HASH).unwrap();
+        let mut reply = mock_reply(Model::Sol, 2048, 16);
+        reply["usage"]["input_tokens_details"]["cache_write_tokens"] = json!(1024);
+        assert!(matches!(usage(&slot, &reply), Usage::Breach(_)));
+        assert!(fixture.ledger.settle(&slot, &reply, 4_256_000).is_err());
+        let status = fixture.ledger.status().unwrap();
+        assert_eq!(status["outstanding"], 1);
+        assert_eq!(status["spent_nanodollars_upper_bound"], 0);
     }
 
     #[test]
