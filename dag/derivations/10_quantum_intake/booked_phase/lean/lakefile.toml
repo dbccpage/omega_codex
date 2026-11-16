@@ -1,0 +1,56 @@
+name = "booked_phase"
+defaultTargets = ["BookedPhase", "AQEval", "Clifford", "Compare", "AffineBook", "CCZCompiler", "SupportAware", "Round6", "LowerBound", "MinTwoCCZ", "Invariance", "Equiv", "CircEquiv", "Choi", "ProjEquiv", "Normalised", "ChoiCCZ", "Unitarity"]
+
+[[lean_lib]]
+name = "BookedPhase"
+
+[[lean_lib]]
+name = "AQEval"
+
+[[lean_lib]]
+name = "Clifford"
+
+[[lean_lib]]
+name = "Compare"
+
+[[lean_lib]]
+name = "AffineBook"
+
+[[lean_lib]]
+name = "CCZCompiler"
+
+[[lean_lib]]
+name = "SupportAware"
+
+[[lean_lib]]
+name = "Round6"
+
+[[lean_lib]]
+name = "LowerBound"
+
+[[lean_lib]]
+name = "MinTwoCCZ"
+
+[[lean_lib]]
+name = "Invariance"
+
+[[lean_lib]]
+name = "Equiv"
+
+[[lean_lib]]
+name = "CircEquiv"
+
+[[lean_lib]]
+name = "Choi"
+
+[[lean_lib]]
+name = "ProjEquiv"
+
+[[lean_lib]]
+name = "Normalised"
+
+[[lean_lib]]
+name = "ChoiCCZ"
+
+[[lean_lib]]
+name = "Unitarity"

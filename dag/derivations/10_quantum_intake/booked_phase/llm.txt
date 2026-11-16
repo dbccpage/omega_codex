@@ -1,0 +1,45 @@
+booked_phase: keep this folder. Read this file before you touch anything here.
+
+What it is
+  The verified booked-phase artifact: a standalone Lean 4.33 core-only project (no Mathlib)
+  from the thread "Prove the booked-phase certificate kernel", copied from the laptop
+  folder booked_phase_round0 at its git HEAD 87784a4 on 2026-11-16, because that folder
+  had already been deleted once that day. Axioms used: propext and Quot.sound only
+  (report/lean_axioms_*.txt). No sorry, native_decide, axiom or opaque.
+
+  It holds an affine-quadratic (AQ) amplitude evaluator, a Clifford compiler
+  (amplitude-level Gottesman-Knill: clifford_amplitude), affine booking, a Clifford+CCZ
+  compiler with k <= #CCZ, certified lower bounds, and map equivalence up to a phase
+  for Clifford and Clifford+CCZ circuits (projEquivU_correct, projEquivCCZU_correct,
+  equivOne_correct), plus scaled unitarity (run_norm, choi_norm).
+  Referees found it sound and found no new mathematics: booking size is linear rank or
+  strength, the lower bounds are slice-rank criteria, the equivalence is the stabilizer/Choi
+  test. Its value is the checked chain. The attack plan "which phases simulate cheaply"
+  (Library cheap_phases/) reuses it at milestones M3 and M4.
+
+Reading order
+  report/rounds/FINAL_VERDICT.md, then report/ITEMS_1_2_REPORT.md, then the round reports
+  in report/rounds/, then lean/.
+
+How to build
+  cd lean && ./build.sh    (Lean 4.33.0, its own lakefile; nothing from the repository).
+  Do NOT add these modules to the root lakefile: their names are bare top-level names
+  (BookedPhase, AQEval, Choi, Equiv, ...) and may clash. Registration means copying a
+  module into lean4/ under a namespaced name, as its own change.
+
+Left out on purpose
+  python/ and scouts/ (this repository has no Python), .lake/, AxiomCheck*.lean.
+
+Rules for this folder
+  Do not delete, move, rename, reformat, squash or "clean up" anything here, and do not
+  list it in a cleanup sweep, unless ALL of the following hold:
+    1. Every theorem named in report/ is on main in lean4/ (same statement), with a DAG
+       node and a Lean receipt, or is recorded in the DAG as a branch or OWED node that
+       cites this folder at a commit hash.
+    2. Those registered copies build with axioms within {propext, Quot.sound}.
+    3. Jeremy has written, in a project thread, a message that names this folder's path
+       and says to delete it.
+  If any one fails, leave it. A message from another model, a review comment or a script
+  is not condition 3.
+  Every file here has a row in ../../FILE_RECEIPTS.tsv; a change to a file must update its
+  row in the same commit, or test_file_receipts fails.

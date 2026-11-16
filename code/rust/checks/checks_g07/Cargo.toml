@@ -224,6 +224,11 @@ path = "tests/test_born_normalization_laws.rs"
 required-features = ["grp_c"]
 
 [[test]]
+name = "test_booked_phase"
+path = "tests/test_booked_phase.rs"
+required-features = ["grp_c"]
+
+[[test]]
 name = "test_attained_carrier_coordinate_lift"
 path = "tests/test_attained_carrier_coordinate_lift.rs"
 required-features = ["grp_c"]

@@ -1,0 +1,213 @@
+{
+  "verified": true,
+  "source": "lean4/BookedPhase/AQEval.lean",
+  "source_sha256": "5e9da92756609a2469de463f0aa0c508c1f30b11fefba081a3a4a14c7e23e293",
+  "direct_imports": {
+    "lean4/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b"
+  },
+  "import_closure": {
+    "lean4/BookedPhase/Kernel.lean": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 59,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gmul_gadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_gzero": [
+      "propext"
+    ],
+    "gsum_smul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gsum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ipow_mod": [
+      "propext"
+    ],
+    "ipow_congr": [
+      "propext"
+    ],
+    "fval_cons": [
+      "propext"
+    ],
+    "dot_bxor": [
+      "propext"
+    ],
+    "fval_fxor": [
+      "propext"
+    ],
+    "fval_subst0": [
+      "propext"
+    ],
+    "linVal_subst": [
+      "propext"
+    ],
+    "quadVal_subst": [
+      "propext"
+    ],
+    "rowsOK_subst": [
+      "propext"
+    ],
+    "aterm_subst": [
+      "propext"
+    ],
+    "rowsOK_false": [
+      "propext"
+    ],
+    "step_row": [
+      "propext"
+    ],
+    "fval_zero": [
+      "propext"
+    ],
+    "linVal_cons": [
+      "propext"
+    ],
+    "quadVal_cons": [
+      "propext"
+    ],
+    "splitLin_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splitQuad_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pval_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rowsOK_tail": [
+      "propext"
+    ],
+    "odd_identity_small": [],
+    "even_identity_small": [],
+    "bn_true": [],
+    "bn_false": [],
+    "odd_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fval_bitForm": [
+      "propext"
+    ],
+    "step_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aqAmp_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aqAmp_zero": [
+      "propext"
+    ],
+    "eval_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splitLin_length": [
+      "propext"
+    ],
+    "splitQuad_length": [
+      "propext"
+    ],
+    "size_substA": [
+      "propext"
+    ],
+    "size_oddA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_evenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "steps_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_unit": [
+      "propext"
+    ],
+    "fval_unit": [
+      "propext"
+    ],
+    "linVal_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadVal_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "convTerm_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peval_conv_list": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peval_conv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fval_rowForm": [
+      "propext"
+    ],
+    "supp_conv": [
+      "propext"
+    ],
+    "amp_conv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aqE_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "booked_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ccz_booked_eval": [
+      "propext"
+    ],
+    "cczPinned_booked_eval": [
+      "propext"
+    ],
+    "zeroSupp_eval": [
+      "propext"
+    ],
+    "cancel_eval": [
+      "propext"
+    ],
+    "cz_eval": [
+      "propext"
+    ],
+    "s_eval": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

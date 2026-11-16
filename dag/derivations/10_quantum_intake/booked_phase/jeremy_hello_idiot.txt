@@ -1,0 +1,14 @@
+Hello. This is Jeremy's note to whoever is about to delete this folder.
+
+Don't.
+
+It was deleted once already, on 2026-11-16, and rebuilt by hand. It is 23 rounds of
+checked Lean work. It is here so it cannot vanish again.
+
+You may delete it only when all three are true:
+  1. Everything it proves is registered on main (lean4/ module, DAG node, receipt),
+     or recorded in the DAG as a branch that cites this folder at a commit.
+  2. Those copies build with only propext and Quot.sound.
+  3. I, Jeremy, have said so in a project thread, naming this folder.
+
+Not one of the three? Leave it alone. The details are in llm.txt.

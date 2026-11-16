@@ -1,0 +1,146 @@
+{
+  "verified": true,
+  "source": "lean4/BookedPhase/Kernel.lean",
+  "source_sha256": "4413e57b0e01f1570d278dd3098f53257e782fcea1ef944a99a1519efb9da41b",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 38,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gadd_zero": [
+      "propext"
+    ],
+    "gadd_assoc": [
+      "propext"
+    ],
+    "gsum_append": [
+      "propext"
+    ],
+    "gsum_map": [
+      "propext"
+    ],
+    "gsum_congr": [],
+    "length_allVecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_of_mem_allVecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gsum_allVecs_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getB_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "monoVal_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peval_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parity_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supp_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "term_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "branch_decomposition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "monoAQ_zero": [
+      "propext"
+    ],
+    "bookedAQ_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kernel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idxOK_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kernel_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "calls_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "calls_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ccz_amp": [
+      "propext"
+    ],
+    "ccz_not_AQ": [
+      "propext"
+    ],
+    "ccz_booked_one": [
+      "propext"
+    ],
+    "ccz_branch_values": [
+      "propext"
+    ],
+    "ccz_branch_is_cz": [
+      "propext"
+    ],
+    "cs_amp": [
+      "propext"
+    ],
+    "cs_not_AQ": [
+      "propext"
+    ],
+    "cs_booked_one": [
+      "propext"
+    ],
+    "zeroSupp_amp": [
+      "propext"
+    ],
+    "cancel_amp": [
+      "propext"
+    ],
+    "cczPinned_amp": [
+      "propext"
+    ],
+    "cczPinned_zero_branch": [
+      "propext"
+    ],
+    "E0_exact_on_AQ": [
+      "propext"
+    ],
+    "needs_certificate": [
+      "propext"
+    ],
+    "needs_dimension": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

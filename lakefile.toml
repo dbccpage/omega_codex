@@ -697,3 +697,30 @@ roots = [
   "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
   "Handoffs.InvolutionPrimitive.PostMergeReviewChecks"
 ]
+
+# Booked-phase intake: namespaced copies of dag/derivations/10_quantum_intake/booked_phase/lean
+# (booked_phase_round0@87784a4). Known results; core only, axioms within propext and Quot.sound.
+[[lean_lib]]
+name = "BookedPhase"
+srcDir = "lean4"
+roots = [
+  "BookedPhase.Kernel",
+  "BookedPhase.AQEval",
+  "BookedPhase.Clifford",
+  "BookedPhase.Compare",
+  "BookedPhase.AffineBook",
+  "BookedPhase.CCZCompiler",
+  "BookedPhase.SupportAware",
+  "BookedPhase.Round6",
+  "BookedPhase.LowerBound",
+  "BookedPhase.MinTwoCCZ",
+  "BookedPhase.Invariance",
+  "BookedPhase.Equiv",
+  "BookedPhase.CircEquiv",
+  "BookedPhase.Choi",
+  "BookedPhase.ProjEquiv",
+  "BookedPhase.Normalised",
+  "BookedPhase.ChoiCCZ",
+  "BookedPhase.Unitarity",
+  "BookedPhase.Checked"
+]
