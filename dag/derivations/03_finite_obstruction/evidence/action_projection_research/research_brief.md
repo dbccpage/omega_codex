@@ -59,3 +59,5 @@ Both final-round prompts use the same round-two snapshot and the same four selec
 The final reviews nominated B4 and A1 on side A, and B2 and B4 on side B. The adjudication selects B4 first and B2 second and points to their scoped Lean and Rust evidence. [A final answer](debate-r3-a.answer.md) · [A final prompt](debate-r3-a.prompt.md) · [A API receipt](debate-r3-a.json) · [B final answer](debate-r3-b.answer.md) · [B final prompt](debate-r3-b.prompt.md) · [B Codex run record](debate-r3-b.json) · [Adjudication](adjudication.md)
 
 The merge review checked all six debate records, the shared prompt snapshots, and the three API settlements. [Receipt review](receipt_review.md)
+
+The subsequent [Gemini / Alpha source assessment](gemini_alpha_2026_11_16/README.md) preserves the user-supplied document, its equations, Sol 6.1 chunk reviews and Astra assessment against current source snapshots. The independently checked Bell-fragment extraction is [DER-9161](../../bell_fragment_boundary/README.md). Further research suggestions have no derived status from the model replies alone.

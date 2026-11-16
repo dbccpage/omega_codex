@@ -1,0 +1,23 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling checks_g08 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g08)
+   Compiling checks_g06 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g06)
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g05)
+    Finished `dev` profile [unoptimized] target(s) in 21.68s
+     Running `code\rust\target\debug\audit_wdp_derivation_papers.exe`
+Auditing 284 derivation papers across ['01_pregenesis', '03_finite_obstruction', '06_wdp']...
+
+AUDIT FAILED with 4 error(s):
+  [ERROR] der_9162_transport_identifiability.md: Missing required section header '## §1. Mathematical Statement'
+  [ERROR] der_9162_transport_identifiability.md: Missing required section header '## §2. Formal Proof Correspondence'
+  [ERROR] der_9162_transport_identifiability.md: Missing required section header '## §3. Computational Complexity / Mechanics'
+  [ERROR] der_9162_transport_identifiability.md: Missing required section header '## §4. Falsification Criteria / Negative Controls'
+error: process didn't exit successfully: `code\rust\target\debug\audit_wdp_derivation_papers.exe` (exit code: 1)

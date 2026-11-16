@@ -1,0 +1,125 @@
+[
+  {
+    "name": "lean_build",
+    "command": [
+      "lake",
+      "build"
+    ],
+    "exit_code": 0,
+    "output": "execution/lean_build.txt"
+  },
+  {
+    "name": "rust_build",
+    "command": [
+      "cargo",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--workspace"
+    ],
+    "exit_code": 0,
+    "output": "execution/rust_build_final.txt"
+  },
+  {
+    "name": "fisher_compile",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g07",
+      "-p",
+      "checks_g09",
+      "--test",
+      "test_check_discrete_fisher",
+      "--test",
+      "test_discrete_fisher_mutations",
+      "--no-run"
+    ],
+    "exit_code": 0,
+    "output": "execution/fisher_compile.txt"
+  },
+  {
+    "name": "autop_s1",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s1",
+      "--",
+      "--include-ignored"
+    ],
+    "exit_code": 0,
+    "output": "execution/autop_s1_final.txt",
+    "passed": 15,
+    "ignored": 0
+  },
+  {
+    "name": "autop_s2",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s2"
+    ],
+    "exit_code": 0,
+    "output": "execution/autop_s2_final.txt",
+    "passed": 25,
+    "ignored": 1
+  },
+  {
+    "name": "autop_s3",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s2",
+      "--test",
+      "s3_conformance",
+      "--",
+      "--include-ignored",
+      "--test-threads=1"
+    ],
+    "exit_code": 0,
+    "output": "execution/autop_s3_final.txt",
+    "passed": 3,
+    "ignored": 0
+  },
+  {
+    "name": "atpu_s4",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_atpu_c5",
+      "--",
+      "--include-ignored",
+      "--test-threads=1"
+    ],
+    "exit_code": 0,
+    "output": "execution/atpu_s4_final.txt",
+    "passed": 16,
+    "ignored": 0
+  }
+]

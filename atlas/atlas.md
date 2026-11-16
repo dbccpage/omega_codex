@@ -1307,6 +1307,14 @@ For binary pair marginals, the signed reconstruction and the existence of a nonn
 
 For noisy binary triangle reports with uniform singles, the three mismatch triangle inequalities and the perimeter bound give exact positive joint feasibility. Full pair support alone can pass on an infeasible report [DER-9160]. [Derivation](../dag/derivations/03_finite_obstruction/noisy_triangle_marginals/README.md).
 
+Retaining each fragment's feasible boundary interval detects incompatibility that separate success bits lose. For the supplied isotropic Bell reports the intervals overlap exactly at visibility at most one half; at three fifths each fragment succeeds separately but no common boundary completes both. This concerns a candidate reconstruction interface, and supplies no phase or physical selection rule [DER-9161]. [Derivation](../dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md).
+
+Integer path discrepancy does not select a rational rotation. Within a supplied proper orthogonal transport model, a calibrated first component leaves two branches at 3/5, identical under the entire first-component history. A signed second calibrated component distinguishes them relative to its reference [DER-9162]. [Derivation](../dag/derivations/03_finite_obstruction/transport_identifiability/README.md).
+
+A finite reconstruction certificate can check its own metric and orbit without trusting the producer. Finite symmetry, inverse, isometry, basis and receipt equations yield a nondegenerate rational bilinear realization and shift invariance in the observed window. Both positive and indefinite examples are admitted. A nonsymmetric table that passed the old arithmetic checks is rejected independently; future operation remains supplied [DER-9163]. [Derivation](../dag/derivations/03_finite_obstruction/reconstruction_certificate/README.md).
+
+The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
+
 ### What is forced, what is admitted, what is missing
 
 The spine gives these lists to rungs only; the nodes support the following.
@@ -1721,6 +1729,14 @@ Two cycle charts with one shared root and one additional shared vertex attain th
 The paired-partner orbit supplies the four-return order. Shared staging and a common anchor preserve the pairing, while squared-coordinate readout descends for exactly the row-sparse matrices in the denominator-cleared comparison [DER-9153]. [Derivation](../dag/derivations/06_wdp/return_pairing_bridge/README.md).
 
 A declared scalar field with the required normalized roots and unit pairs gives the same sector masses as the finite rational refinement. The checked lift recovers the conditional normalization statement with its carrier and phase inputs exposed [DER-9154, IMG-03]. [Derivation](../dag/derivations/06_wdp/conditional_coordinate_lift/README.md).
+
+For three supplied split cycles sharing a root and overlap, pairwise attainment yields one overlap value and a separate attaining potential for each. For four nonempty closed intervals, the twelve directed inequalities give a common point and each is needed in the specified grammar [DER-9155]. [Derivation](../dag/derivations/06_wdp/four_interval_gluing/README.md).
+
+The Lean replay enumerates all 4,096 masks for the four-interval criterion. Its acceptance test is equivalent to soundness for arbitrary integer endpoints, and the unique accepted mask selects all twelve cross inequalities [DER-9158]. [Derivation](../dag/derivations/06_wdp/interval_candidate_search/README.md).
+
+Pairwise joint attainment in a supplied finite family of split cycles gives one potential attaining every minimum when only the root and overlap are shared. Identifying another vertex can prevent joint attainment [DER-9156]. [Derivation](../dag/derivations/06_wdp/shared_carrier_gluing/README.md).
+
+On a supplied carrier whose charts share only the root and overlap, the costs of one jointly attaining potential give normalized weights equal to the squared coordinate masses under supplied rational roots and unit pairs [DER-9157]. [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).
 
 ## DAG index
 
@@ -2363,8 +2379,15 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9152 · Cycle overlap and rational repair mass](atlas_claim_ledger.md#der-9152) | DERIVED | Obstruction geometry | Yes |
 | [DER-9153 · Ordered return, shared staging and exact norm descent](atlas_claim_ledger.md#der-9153) | DERIVED | Outside models and analysis | Yes |
 | [DER-9154 · Conditional finite lift of attained repair weights](atlas_claim_ledger.md#der-9154) | DERIVED | Outside models and analysis | Yes |
+| [DER-9155 · Pairwise overlap for supplied repair charts](atlas_claim_ledger.md#der-9155) | DERIVED | Obstruction geometry | Yes |
+| [DER-9156 · Common repair on a carrier with two shared vertices](atlas_claim_ledger.md#der-9156) | DERIVED | Obstruction geometry | Yes |
+| [DER-9157 · Coordinate masses from jointly attained carrier costs](atlas_claim_ledger.md#der-9157) | DERIVED | Obstruction geometry | Yes |
+| [DER-9158 · Formal replay of the interval candidate search](atlas_claim_ledger.md#der-9158) | DERIVED | Obstruction geometry | Yes |
 | [DER-9159 · Signed reconstruction and positive joint feasibility](atlas_claim_ledger.md#der-9159) | DERIVED | Obstruction geometry | Yes |
 | [DER-9160 · Positive joint feasibility for noisy triangle marginals](atlas_claim_ledger.md#der-9160) | DERIVED | Obstruction geometry | Yes |
+| [DER-9161 · Shared-boundary feasibility for isotropic Bell fragments](atlas_claim_ledger.md#der-9161) | DERIVED | Obstruction geometry | Yes |
+| [DER-9162 · Generator freedom and calibrated transport identifiability](atlas_claim_ledger.md#der-9162) | DERIVED | Obstruction geometry | Yes |
+| [DER-9163 · Finite reconstruction certificate soundness](atlas_claim_ledger.md#der-9163) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

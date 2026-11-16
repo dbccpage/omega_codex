@@ -1,0 +1,275 @@
+[
+  {
+    "name": "rust",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g09",
+      "--test",
+      "test_transport_identifiability",
+      "--",
+      "--nocapture"
+    ],
+    "exit_code": 0,
+    "output": "execution/rust.txt"
+  },
+  {
+    "name": "lean_verify",
+    "command": [
+      "cargo",
+      "run",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g02",
+      "--bin",
+      "check_primitive_difference",
+      "--",
+      "--module",
+      "WitnessedDifference.TransportIdentifiability",
+      "--verify-receipt"
+    ],
+    "exit_code": 0,
+    "output": "execution/lean_verify.txt"
+  },
+  {
+    "name": "fisher_compile",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g07",
+      "-p",
+      "checks_g09",
+      "--test",
+      "test_check_discrete_fisher",
+      "--test",
+      "test_discrete_fisher_mutations",
+      "--no-run"
+    ],
+    "exit_code": 0,
+    "output": "execution/fisher_compile.txt"
+  },
+  {
+    "name": "autop_s1",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s1",
+      "--",
+      "--include-ignored"
+    ],
+    "exit_code": 0,
+    "output": "execution/autop_s1.txt"
+  },
+  {
+    "name": "autop_s3",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s2",
+      "--test",
+      "s3_conformance",
+      "--",
+      "--include-ignored",
+      "--test-threads=1"
+    ],
+    "exit_code": 0,
+    "output": "execution/autop_s3.txt"
+  },
+  {
+    "name": "atpu_s4",
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_atpu_c5",
+      "--",
+      "--include-ignored",
+      "--test-threads=1"
+    ],
+    "exit_code": 0,
+    "output": "execution/atpu_s4.txt"
+  },
+  {
+    "name": "derivation_audit",
+    "command": [
+      "cargo",
+      "run",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g05",
+      "--bin",
+      "audit_wdp_derivation_papers"
+    ],
+    "exit_code": 0,
+    "output": "execution/derivation_audit.txt"
+  },
+  {
+    "name": "catalogue_checks",
+    "command": [
+      "cargo",
+      "test",
+      "--no-fail-fast",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g02",
+      "-p",
+      "checks_g03",
+      "-p",
+      "checks_g04",
+      "-p",
+      "checks_g05",
+      "-p",
+      "checks_g07",
+      "-p",
+      "checks_g09",
+      "--test",
+      "test_lean_receipts",
+      "--test",
+      "test_dag_mutations",
+      "--test",
+      "test_dag_evidence_class",
+      "--test",
+      "test_build_dag",
+      "--test",
+      "test_derivation_dag",
+      "--test",
+      "test_audit_and_gap_catalog",
+      "--test",
+      "test_test_gap_catalog",
+      "--test",
+      "test_dag_scope_counts",
+      "--test",
+      "test_tripartite_correspondence_audit",
+      "--test",
+      "test_claim_registry",
+      "--test",
+      "test_e2e_wdp_suite"
+    ],
+    "exit_code": 0,
+    "passed": 275,
+    "output": "execution/catalogue_checks.txt"
+  },
+  {
+    "name": "lake_build",
+    "command": [
+      "lake",
+      "build"
+    ],
+    "exit_code": 0,
+    "output": "execution/lake_build.txt"
+  },
+  {
+    "name": "rust_build",
+    "command": [
+      "cargo",
+      "build",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--workspace"
+    ],
+    "exit_code": 0,
+    "output": "execution/rust_build.txt"
+  },
+  {
+    "name": "dag_validation",
+    "command": [
+      "cargo",
+      "run",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g03",
+      "--bin",
+      "validate_derivation_dag"
+    ],
+    "exit_code": 0,
+    "output": "execution/dag_validation.txt"
+  },
+  {
+    "name": "atlas_validation",
+    "command": [
+      "cargo",
+      "run",
+      "--offline",
+      "--manifest-path",
+      "tools/atlas_receipts/Cargo.toml",
+      "--",
+      "--root",
+      ".",
+      "--check"
+    ],
+    "exit_code": 0,
+    "output": "execution/atlas_validation.txt"
+  },
+  {
+    "name": "correspondence_audit",
+    "command": [
+      "cargo",
+      "run",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g04",
+      "--bin",
+      "generate_tripartite_correspondence_audit"
+    ],
+    "exit_code": 0,
+    "output": "execution/correspondence_audit.txt"
+  },
+  {
+    "name": "catalogue_generation",
+    "command": [
+      "cargo",
+      "run",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "checks_g05",
+      "--bin",
+      "generate_test_gap_catalog"
+    ],
+    "exit_code": 0,
+    "output": "execution/catalogue_generation.txt"
+  }
+]

@@ -1,0 +1,79 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: unused import: `std::hash::Hash`
+   --> checks\checks_g09\src\lggr_epk\data.rs:494:13
+    |
+494 |         use std::hash::Hash;
+    |             ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `checks_g09` (lib) generated 1 warning
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling checks_g09 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g09)
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling checks_g03 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g03)
+   Compiling checks_g07 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g07)
+   Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g05)
+   Compiling checks_g02 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g02)
+    Finished `test` profile [unoptimized] target(s) in 8.93s
+     Running tests\test_lean_receipts.rs (code\rust\target\debug\deps\test_lean_receipts-8c3f5644751f1241.exe)
+
+running 24 tests
+test test_unmutated_census_reproduces_the_reviewed_receipt ... ok
+test test_crlf_source_census_preserves_theorem_dependencies ... ok
+test test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected ... ok
+test test_contract_changes_fail_closed ... ok
+test test_local_global_der27_theorem_removal_and_weakening_are_rejected ... ok
+test test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected ... ok
+test test_unused_theorem_removal_and_weakening_are_rejected ... ok
+test test_closure_contains_transitive_sources ... ok
+test test_profile_preorder_der25_theorem_removal_and_weakening_are_rejected ... ok
+test test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected ... ok
+test test_platform_text_and_dependency_order_do_not_change_contract ... ok
+test test_wave2_and_projection_obstruction_ast_mutations_are_rejected ... ok
+test test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected ... ok
+test test_closure_parser_follows_every_import_form ... ok
+test with_dag_validator::test_validator_parser_follows_every_import_form ... ok
+test test_mutation_table_matches_current_sources ... ok
+test with_dag_validator::test_transitive_change_fails_dag_validation ... ok
+test with_dag_validator::test_dag_validator_rejects_omission_of_transitive_import ... ok
+test with_dag_validator::test_dag_validator_rejects_a_source_outside_the_closure ... ok
+test test_all_registered_receipts_match_source_hashes_and_schema ... ok
+test test_every_receipt_records_its_current_closure ... ok
+test with_dag_validator::test_checker_and_validator_read_the_same_closure ... ok
+test with_dag_validator::test_unedited_repository_validates ... ok
+test test_transitive_change_fails_receipt ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.66s
+
+     Running tests\test_build_dag.rs (code\rust\target\debug\deps\test_build_dag-44628a125de6f390.exe)
+
+running 3 tests
+test validator_accepts_existing_rust_modules_and_refuses_others ... FAILED
+test rust_modules_survive_a_rebuild ... ok
+test rebuild_is_idempotent_and_keeps_the_node_set ... ok
+
+failures:
+
+---- validator_accepts_existing_rust_modules_and_refuses_others stdout ----
+
+thread 'validator_accepts_existing_rust_modules_and_refuses_others' (27244) panicked at checks\checks_g03\tests\common\mod.rs:60:5:
+assertion `left == right` failed
+  left: 630
+ right: 629
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    validator_accepts_existing_rust_modules_and_refuses_others
+
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.34s
+
+error: test failed, to rerun pass `-p checks_g03 --test test_build_dag`

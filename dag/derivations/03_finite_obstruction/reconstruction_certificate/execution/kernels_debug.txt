@@ -1,0 +1,45 @@
+warn: could not canonicalize path C:\Users\a343o
+warning: function `gcd` is never used
+   --> src\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+   Compiling omega_codex_kernels v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust)
+    Finished `test` profile [unoptimized] target(s) in 2.11s
+     Running tests\e2e\test_trimodal_pipeline_e2e.rs (code\rust\target\debug\deps\e2e_trimodal_pipeline-2482de983eaa3e4c.exe)
+
+running 1 test
+test test_end_to_end_genesis_to_obstruction_and_projection_pipeline ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\integration\test_wdp_po_integration.rs (code\rust\target\debug\deps\integration_wdp_po-477af3f1b63a34c6.exe)
+
+running 1 test
+test test_l1_weak_and_strong_duality_on_frustrated_triangle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\mutation\test_adversarial_mutations.rs (code\rust\target\debug\deps\mutation_adversarial-c70eb7d18c9cd845.exe)
+
+running 1 test
+test test_adversarial_mutations_refused_fail_closed ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\unit\test_kernels_unit.rs (code\rust\target\debug\deps\unit_kernels-a66aaa23ce2192ae.exe)
+
+running 6 tests
+test test_exact_rat_256bit_comparison_and_overflow_guards ... ok
+test test_coboundary_exactness_d1_d0_is_zero ... ok
+test test_exact_rat_reduction_and_arithmetic ... ok
+test test_multi_ledger_replay_acceptance_and_budget ... ok
+test test_prime_triad_router_bijection_mod_30 ... ok
+test test_higher_cell_projection_idempotence_and_marginal_preservation ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

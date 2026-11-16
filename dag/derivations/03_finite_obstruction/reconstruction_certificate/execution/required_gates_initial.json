@@ -1,0 +1,72 @@
+[
+  {
+    "name": "autop_s1",
+    "output": "execution/autop_s1.txt",
+    "exit_code": 0,
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s1",
+      "--",
+      "--include-ignored"
+    ]
+  },
+  {
+    "name": "autop_s2",
+    "output": "execution/autop_s2.txt",
+    "exit_code": 0,
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s2"
+    ]
+  },
+  {
+    "name": "autop_s3",
+    "output": "execution/autop_s3.txt",
+    "exit_code": 0,
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_autop_s2",
+      "--test",
+      "s3_conformance",
+      "--",
+      "--include-ignored",
+      "--test-threads=1"
+    ]
+  },
+  {
+    "name": "atpu_s4",
+    "output": "execution/atpu_s4.txt",
+    "exit_code": 101,
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "-p",
+      "omega_atpu_c5",
+      "--",
+      "--include-ignored",
+      "--test-threads=1"
+    ]
+  }
+]
