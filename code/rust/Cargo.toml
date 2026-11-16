@@ -95,3 +95,7 @@ path = "tests/spine/succession.rs"
 [[test]]
 name = "spine_information"
 path = "tests/spine/information.rs"
+
+[[test]]
+name = "cw_paper000"
+path = "tests/cw_paper000.rs"

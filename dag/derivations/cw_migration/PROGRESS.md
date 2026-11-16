@@ -1,10 +1,10 @@
 # Cognitive warfare migration progress
 
-No milestone is done.
+M01 is done. M02 through M35 are not done.
 
 | id | theme | status |
 |---|---|---|
-| M01 | paper 000 relational memory and embedded limits | not done |
+| M01 | paper 000 relational memory and embedded limits | done |
 | M02 | paper 001 contextual prediction and self-certification | not done |
 | M03 | paper 002 institutions that can know | not done |
 | M04 | paper 003 Bell extensions and research history | not done |

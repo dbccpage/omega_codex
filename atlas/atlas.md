@@ -20,6 +20,10 @@ Three habits run through every chapter, and they are the point of the exercise.
 2. A minimum or a lower bound is stated with its task, its comparison class and its cost measure, as the node states it.
 3. Where the story needs a gloss that no node states, the text marks it as a reading.
 
+## Paper 000 finite memory bounds
+
+The relational-memory archive is recorded on a side branch. Checked statements are DER-10500 through DER-10508 in `CognitiveWarfare.Paper000Relational`, with host admission from OWE-01. OWE-8000 keeps an unreconstructed contextual-fraction comparison. OWE-8001 keeps trial and native logs as host observations. OWE-8002 keeps async and rewiring notes. The note is [der_10500_paper000_relational.md](../dag/derivations/cw_migration/der_10500_paper000_relational.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

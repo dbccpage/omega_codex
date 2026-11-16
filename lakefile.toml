@@ -697,3 +697,9 @@ roots = [
   "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
   "Handoffs.InvolutionPrimitive.PostMergeReviewChecks"
 ]
+
+# Paper 000 finite memory bounds. Core only. Pinned toolchain stays v4.33.0.
+[[lean_lib]]
+name = "CognitiveWarfare"
+srcDir = "lean4"
+roots = ["CognitiveWarfare.Paper000Relational"]

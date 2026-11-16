@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Paper 000 finite memory bounds
+
+[DER-10500](atlas_claim_ledger.md#der-10500) through [DER-10508](atlas_claim_ledger.md#der-10508), with [OWE-8000](atlas_claim_ledger.md#owe-8000), [OWE-8001](atlas_claim_ledger.md#owe-8001), and [OWE-8002](atlas_claim_ledger.md#owe-8002). [Derivation](../dag/derivations/cw_migration/der_10500_paper000_relational.md).
+
+Added the finite prefix bound, the total-descent negation, checked Bool-pair archive, run-word commutation, pair swap, gated run, four-state action classes, the 127-word count, and the 17-step orbit census. Three archive comparisons stay owed.
+
 ## Rational form transport and the coordinate square criterion
 
 [DER-9164](atlas_claim_ledger.md#der-9164) · [Derivation](../dag/derivations/03_finite_obstruction/rational_form_transport/README.md).

@@ -38367,3 +38367,133 @@ Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.
 Recovered claim (low value): WF43: a bare refusal passed 10/10 on two challenges before identifiers were neutralised; a gate is honest only if no answer-free reply passes. Legacy source: workflows/wf43_gate_honesty_and_answer_free_leak_audit/README.md. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/gate-honesty-bare-refusal; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
+<a id="der-10500"></a>
+
+## DER-10500 · Finite prefix spending for a supplied Nat budget
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For a supplied Nat budget and step cost, a drop on each step below L keeps spent cost plus the remaining budget at most the budget at 0. Unit costs spend k. Refinement counts, budget drops, and Bool lift events stay inside that prefix.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Receipt: [paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- Note: [der_10500_paper000_relational.md](../dag/derivations/cw_migration/der_10500_paper000_relational.md)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10501"></a>
+
+## DER-10501 · Total Nat descent at every index is a contradictory premise
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+No Nat-valued budget drops at every index, and no Nat-valued refinement count drops at every index. The checked statement is that negation, not a bound on one recorded execution.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10502"></a>
+
+## DER-10502 · Checked append and recall for Bool-pair rows
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+An append is accepted only when the extended rows stay label-compatible, and a recall returns the candidate only when the label is stable. The conflicting append and the stale recall are refused.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10503"></a>
+
+## DER-10503 · A memory map that commutes with one step commutes with a word
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+If memory commutes with a supplied step, the memory of a run word equals the run of the memory update.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10504"></a>
+
+## DER-10504 · Reversed-pair encoder against first-bit memory
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Swapping the bits of a Bool pair commutes with one conditional swap. First-bit memory agrees on (false, false) and (false, true) and disagrees after one swap. Task: exact future readout of the swapped pair. Comparison class: reversed-pair encoder against first-bit memory. Cost: one swap.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10505"></a>
+
+## DER-10505 · A Bool gate keeps a supplied safe bit
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+A step kept only when the successor is safe preserves a safe bit along a word. Overwriting (false, false) with (true, true) stays at (false, false).
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10506"></a>
+
+## DER-10506 · Two actions on a four-state readout
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Readout (0, 0, 1, 1) with action (0, 1, 2, 3) has two classes and one bit. Action (0, 2, 1, 3) has four classes and two bits and separates states 0 and 1.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10507"></a>
+
+## DER-10507 · A two-letter alphabet does not by itself bound history length
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Bool words of length at most 6 number 127. For every n there is a Bool word of length n.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10508"></a>
+
+## DER-10508 · Seventeen steps decide one action on a four-element carrier
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The comparison class of 16 readouts, 256 actions, and 16 pairs has size 65536. On a four-element carrier, label agreement on the first 17 steps yields agreement at every later step.
+
+- Lean: `CognitiveWarfare.Paper000Relational`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8000"></a>
+
+## OWE-8000 · Contextual fraction against half an L1 distance stays unreconstructed
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The archive comparison of a contextual fraction with half an unweighted L1 distance, including two disjoint box rows said to have contextual fraction 1 and L1 distance 4, is not reconstructed as a checked equality. DER-51 already records the cochain obstruction and is unchanged.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8001"></a>
+
+## OWE-8001 · Live-memory trials and native logs are host observations
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Live-memory trials, native gateway logs, numerical completion logs, and pre-integration campaign rows are host observations or unchecked history, not finite theorems.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8002"></a>
+
+## OWE-8002 · Async and rewiring notes are not a transport law
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+Synthetic async notes and vacuous async corollaries are not a transport law. The choice-bearing archive variant is not ported. The report-grounded part remains at DER-154.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
