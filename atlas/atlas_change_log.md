@@ -29,6 +29,12 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
 
+## Sequential retention: what a summary must keep when a later report will be read with it
+
+[DER-11010](atlas_claim_ledger.md#der-11010), with [OWE-9010](atlas_claim_ledger.md#owe-9010). [Derivation](../dag/derivations/09_information/der_11010_sequential_retention.md).
+
+Registered `lean4/WitnessedDifference/SequentialRetention.lean` (19 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/sequential_retention.rs`. Lean checks that a summary of a record, read later together with a second report, still determines the query exactly when it separates the two ends of every conflict: two record values that can meet the same later report with different query values. Fixtures: parity of two bits needs the first bit kept; a later report that repeats the record needs nothing kept; the pentagon needs three summary values, where the query alone takes five. DER-209 carries the case of a summary that answers alone. The count against every later report at once, and a Lean statement of the chromatic-number reading, stay open as OWE-9010. No reading of a ledger, an institution or a model is made.
+
 ## Peel one form: maps that make every fibre of a cubic quadratic
 
 [DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md).

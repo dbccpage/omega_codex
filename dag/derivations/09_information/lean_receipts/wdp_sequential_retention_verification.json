@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SequentialRetention.lean",
+  "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "adequate_iff_proper": [],
+    "jointlyDetermined_iff_no_loop": [],
+    "identity_adequate_iff": [],
+    "adequate_jointlyDetermined": [],
+    "adequate_of_factor": [],
+    "lookup_decodes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adequate_of_decoder": [],
+    "adequate_iff_decoder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_shot": [],
+    "parity_keep_bit": [],
+    "parity_constant_fails": [],
+    "parity_needs_two_values": [
+      "propext"
+    ],
+    "parity_not_one_shot": [],
+    "repeat_constant_adequate": [
+      "propext"
+    ],
+    "penta_three_adequate": [
+      "propext"
+    ],
+    "penta_two_fails": [
+      "propext"
+    ],
+    "tau2_eta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "penta_needs_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "penta_one_shot_needs_identity": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
