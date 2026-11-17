@@ -264,9 +264,26 @@ pub fn related_node(id: &str) -> Option<&'static str> {
     }
 }
 
+/// The m13 nodes of the normal_forms Rust port (DER-10051 through DER-10055) that link to
+/// an SNF obligation by `motivates_bridge`. Each replays the obligation's contract against
+/// pinned Python outputs and discharges nothing, so the closing sentence does not name them.
+pub fn port_nodes(id: &str) -> &'static [&'static str] {
+    match id {
+        "OWE-7000" | "OWE-7004" | "OWE-7308" => &["DER-10051"],
+        "OWE-7326" => &["DER-10051", "DER-10052"],
+        "OWE-7109" | "OWE-7115" | "OWE-7118" => &["DER-10052"],
+        "OWE-7325" => &["DER-10052", "DER-10054"],
+        "OWE-7003" | "OWE-7006" | "OWE-7010" | "OWE-7600" | "OWE-7601" => &["DER-10053"],
+        "OWE-7304" => &["DER-10054"],
+        "OWE-7604" | "OWE-7605" | "OWE-7606" | "OWE-7607" | "OWE-7608" => &["DER-10055"],
+        _ => &[],
+    }
+}
+
 /// Checks shared by every SNF obligation node: OWED and open on layer 6, clean prose,
 /// the intake admission from OWE-7999 (and not the older recovered-claim intake),
-/// the B-INTAKE band, the closing sentence and its related-node link, and a clean
+/// the B-INTAKE band, the closing sentence and its related-node link (plus the port-node
+/// links of [`port_nodes`]), and a clean
 /// ledger section that carries the statement.
 pub fn check_owed_node(dag: &J, spine: &J, ledger: &str, id: &str, check: &str) {
     let n = node(dag, id);
@@ -296,13 +313,16 @@ pub fn check_owed_node(dag: &J, spine: &J, ledger: &str, id: &str, check: &str) 
     assert!(!note.trim().is_empty(), "{id} admission note");
     assert_clean_prose(&format!("{id} admission note"), note);
     assert!(!edges.iter().any(|e| e.g("from").as_str() == Some("OWE-3000") && e.g("to").as_str() == Some(id)), "{id} still linked from OWE-3000");
-    let bridges: Vec<&str> = edges
+    let mut bridges: Vec<&str> = edges
         .iter()
         .filter(|e| e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("motivates_bridge"))
         .filter_map(|e| e.g("from").as_str())
         .filter(|from| !from.starts_with("OWE-"))
         .collect();
-    assert_eq!(bridges, related_node(id).into_iter().collect::<Vec<_>>(), "{id} related-node links");
+    bridges.sort_unstable();
+    let mut expect: Vec<&str> = related_node(id).into_iter().chain(port_nodes(id).iter().copied()).collect();
+    expect.sort_unstable();
+    assert_eq!(bridges, expect, "{id} related-node and port-node links");
     for e in edges.iter().filter(|e| e.g("to").as_str() == Some(id) || e.g("from").as_str() == Some(id)) {
         assert_clean_prose(&format!("{id} link note"), e.g("note").as_str().unwrap_or(""));
     }

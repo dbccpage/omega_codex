@@ -158,7 +158,8 @@ fn check_global(w: &World) {
         assert!(codes.insert(n.g("code").as_str().unwrap_or("").to_string()), "duplicate code in {id}");
     }
     let fresh: Vec<&str> = ids.iter().map(String::as_str).filter(|id| in_block(id, "DER-", 10050, 10059) || in_block(id, "OWE-", 7850, 7869)).collect();
-    assert_eq!(fresh, vec![NODE]);
+    // DER-10051 through DER-10055 are the m13 nodes of the normal_forms Rust port.
+    assert_eq!(fresh, vec![NODE, "DER-10051", "DER-10052", "DER-10053", "DER-10054", "DER-10055"]);
     // The cited theorem, on the node this one derives from.
     let cited = node(dag, "DER-10002");
     assert!(cited.g("statement").as_str().unwrap_or("").contains("nonzero_circulation_rules_out_potential"));
@@ -259,6 +260,7 @@ fn require_node() {
         links,
         vec![
             ("DER-10002 -> DER-10050".to_string(), "derives".to_string()),
+            ("DER-10050 -> DER-10052".to_string(), "derives".to_string()),
             ("OWE-01 -> DER-10050".to_string(), "requires_admission".to_string()),
         ],
         "DER-10050 links"
