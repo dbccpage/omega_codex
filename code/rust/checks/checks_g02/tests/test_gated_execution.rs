@@ -664,7 +664,7 @@ mod repository_audit {
         };
         assert!(has_edge("DER-330", "OWE-110", "motivates_bridge"));
         // a classification over supplied characters, not conditional on the bridge
-        assert!(!has_edge("OWE-110", "DER-330", "requires_admission"));
+        assert!(!has_edge("OWE-110", "DER-330", "supplies_terms"));
         let audit = audit();
         let node = audit["nodes"].as_array().unwrap().iter().find(|n| n["id"] == json!("DER-330")).unwrap();
         assert_eq!(node["classification"], json!("PERFECTED"));

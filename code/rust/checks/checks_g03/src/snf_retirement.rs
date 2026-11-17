@@ -307,12 +307,12 @@ pub fn check_owed_node(dag: &J, spine: &J, ledger: &str, id: &str, check: &str) 
     assert!(strings(art.g("rust_checks")).iter().any(|c| c == check), "{id} rust check");
     assert!(art.g("lean_file").as_str().is_none(), "{id} must not name a Lean file");
     assert!(art.g("lean_module").as_str().is_none(), "{id} must not name a Lean module");
-    assert_eq!(strings(n.g("unpriced_inputs_or_admissions")), vec![INTAKE_ADMISSION.to_string()], "{id} admissions");
+    assert_eq!(strings(n.g("holds_on")), vec![INTAKE_ADMISSION.to_string()], "{id} admissions");
     assert_eq!(strings(n.g("research_map_refs")), vec![INTAKE_REF.to_string()], "{id} research refs");
     let edges = dag.g("edges").items();
     let admission: Vec<&J> = edges
         .iter()
-        .filter(|e| e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("requires_admission"))
+        .filter(|e| e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("supplies_terms"))
         .collect();
     assert_eq!(admission.len(), 1, "{id} admission link count");
     assert_eq!(admission[0].g("from").as_str(), Some(INTAKE_HUB), "{id} admission source");

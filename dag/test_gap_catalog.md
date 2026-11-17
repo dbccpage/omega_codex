@@ -75,7 +75,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Severity**: `HIGH`
 - **Affected Files**: `dag/derivation_dag.json, dag/tripartite_correspondence_audit.json`
-- **Description**: (1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their unpriced_inputs_or_admissions (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).
+- **Description**: (1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their holds_on (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).
 - **Epistemic Impact**: Downstream derivations appear unconditionally established despite depending transitively on open bridge debts or unpriced foundational admissions.
 - **Remediation**: Compute transitive closures of admission dependencies during DAG validation and propagate open bridge debts downstream.
 
@@ -85,7 +85,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Affected Files**: `dag/derivation_dag.json`
 - **Description**: Open bridge obligations OWE-05 (diamond-to-root gap), OWE-06 (genesis-to-window gap), and OWE-10 (infinite completion) have zero outgoing edges in dag/derivation_dag.json. Downstream nodes bypass them completely by assuming restricted finite carriers without explicit graph dependency edges.
 - **Epistemic Impact**: The DAG topology masks open foundational debts by isolating bridge nodes rather than explicitly wiring them to consumers.
-- **Remediation**: Connect open bridge obligations to their downstream recipient nodes with explicit requires_admission or motivates_bridge edges.
+- **Remediation**: Connect open bridge obligations to their downstream recipient nodes with explicit supplies_terms or motivates_bridge edges.
 
 ### VULN-08: Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)
 
@@ -6817,7 +6817,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test verifying that DER-22 carries an explicit requires_admission dependency on OWE-08, and that removing the dependency flag triggers an audit error.
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-22 carries an explicit supplies_terms dependency on OWE-08, and that removing the dependency flag triggers an audit error.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-01', 'OWE-04', 'OWE-08'] satisfy type preconditions and invariants of DER-22.
 - [Adversary 2 - Mechanization] Downstream integration tests verifying that outputs of DER-22 satisfy input contracts for dependent nodes ['DER-49'].
 - [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['S0_lean_core_host', 'M2_indexed_context_family']) are enforced without silent omission.
@@ -7358,7 +7358,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Negative control unit tests asserting that invalid states or malformed inputs raise structured exceptions.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test verifying that DER-23 audit records incoming requires_admission edges from OWE-07 and OWE-13.
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-23 audit records incoming supplies_terms edges from OWE-07 and OWE-13.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying that outputs from ['OWE-01', 'OWE-04', 'OWE-07'] satisfy type preconditions and invariants of DER-23.
 - [Adversary 2 - Mechanization] Terminal boundary integration tests checking that DER-23 exports valid terminal invariants or extension interfaces.
 - [Adversary 2 - Mechanization] Transitive admission propagation integration tests verifying that required admissions (['S0_lean_core_host', 'M2_indexed_context_family']) are enforced without silent omission.
@@ -10333,8 +10333,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test verifying that DER-78 asymmetry motivates OWE-14 and feeds DER-82.
-- [Adversary 2 - Mechanization] Integration tests verifying that OWE-14 is registered in admissions_catalog under reciprocity_admission.
-- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-14.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-14 is registered in terms_catalog under reciprocity_admission.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-14.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-14 is classified as NON_PERFECTED open bridge obligation.
 
 **Missing End-to-End Tests**:
@@ -10346,7 +10346,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-14 as DERIVED without Lean theorems; verify DAG validation and tripartite audit fail closed.
 - [Adversary 2 - Mechanization] Admission catalog mutation tests deleting reciprocity_admission and verifying DAG validation fails closed.
-- [Adversary 2 - Mechanization] Edge kind mutation tests changing OWE-14 -> DER-82 from requires_admission to derives.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing OWE-14 -> DER-82 from supplies_terms to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-14 as PERFECTED without Lean formalization.
 
 ---
@@ -10380,8 +10380,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test linking DER-77 and DER-79 capacity defects to OWE-15 and DER-82.
-- [Adversary 2 - Mechanization] Integration tests verifying that OWE-15 is registered in admissions_catalog under capacity_conservation_admission.
-- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-15.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-15 is registered in terms_catalog under capacity_conservation_admission.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-15.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-15 is classified as NON_PERFECTED open bridge obligation.
 
 **Missing End-to-End Tests**:
@@ -10410,7 +10410,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices the fixed real-embedded sqrt(2) scalar action needed to cross the Z[sqrt(2)] Galois conjugation boundary (DER-80). Vulnerability: Integer polarization uniqueness (DER-82) establishes Z-homogeneity, leaving the choice between +sqrt(2) and -sqrt(2) embeddings as an explicit admission.
-- *Prose vs Code*: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in admissions_catalog and wires it to DER-82.
+- *Prose vs Code*: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in terms_catalog and wires it to DER-82.
 - *Boundaries & Assumptions*: Boundary conditions: Rational vs quadratic-surd coordinates; Galois involution sigma(sqrt(2)) = -sqrt(2). Unstated assumption: an ordered field embedding selecting the positive root of x^2 = 2 is fixed externally.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -10429,8 +10429,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-80 readout plurality and OWE-16 to DER-82 and IMG-03.
-- [Adversary 2 - Mechanization] Integration tests verifying that OWE-16 is registered in admissions_catalog under sqrt2_scalar_action_admission.
-- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-16.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-16 is registered in terms_catalog under sqrt2_scalar_action_admission.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-16.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-16 is classified as NON_PERFECTED open bridge obligation.
 
 **Missing End-to-End Tests**:
@@ -10477,7 +10477,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-122 to OWE-18 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-18 is registered in admissions_catalog under transcript_evaluator_converse_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-18 is registered in terms_catalog under transcript_evaluator_converse_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-122.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10525,7 +10525,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-122 to OWE-19 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-19 is registered in admissions_catalog under at_most_n_probe_count_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-19 is registered in terms_catalog under at_most_n_probe_count_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-122, DER-101.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10573,7 +10573,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-155 to OWE-20 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-20 is registered in admissions_catalog under exchange_linear_forest_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-20 is registered in terms_catalog under exchange_linear_forest_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-155.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10621,7 +10621,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-136 to OWE-21 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-21 is registered in admissions_catalog under demand_decidability_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-21 is registered in terms_catalog under demand_decidability_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-136, DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10669,7 +10669,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-106 to OWE-22 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-22 is registered in admissions_catalog under unary_check_converse_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-22 is registered in terms_catalog under unary_check_converse_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10717,7 +10717,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-135 to OWE-23 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-23 is registered in admissions_catalog under stake_rule_readings_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-23 is registered in terms_catalog under stake_rule_readings_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-135.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10765,7 +10765,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-74 to OWE-24 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-24 is registered in admissions_catalog under engine_simulation_morphism_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-24 is registered in terms_catalog under engine_simulation_morphism_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-74.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10813,7 +10813,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-135 to OWE-25 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-25 is registered in admissions_catalog under rule_label_map_capability_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-25 is registered in terms_catalog under rule_label_map_capability_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-135, DER-74.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10861,7 +10861,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-145 to OWE-26 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-26 is registered in admissions_catalog under carrying_criterion_sufficiency_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-26 is registered in terms_catalog under carrying_criterion_sufficiency_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-145, DER-144.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -10909,7 +10909,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-137 to OWE-27 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-27 is registered in admissions_catalog under class_count_representative_length_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-27 is registered in terms_catalog under class_count_representative_length_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-137, DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11181,7 +11181,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-127 to OWE-34 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-34 is registered in admissions_catalog under translation_event_list_selection_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-34 is registered in terms_catalog under translation_event_list_selection_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-127.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11229,7 +11229,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-144 to OWE-35 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-35 is registered in admissions_catalog under record_totals_map_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-35 is registered in terms_catalog under record_totals_map_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-144, DER-145.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11277,7 +11277,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-146 to OWE-36 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-36 is registered in admissions_catalog under undone_excluded_middle_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-36 is registered in terms_catalog under undone_excluded_middle_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-146.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11323,7 +11323,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-97 to OWE-37 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-37 is registered in admissions_catalog under ordered_pair_edge_cochain_translation_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-37 is registered in terms_catalog under ordered_pair_edge_cochain_translation_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-97, DER-148, DER-114.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11371,7 +11371,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-147 to OWE-38 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-38 is registered in admissions_catalog under split_colouring_domain_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-38 is registered in terms_catalog under split_colouring_domain_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-147.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11419,7 +11419,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-106 to OWE-39 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-39 is registered in admissions_catalog under stake_weaker_than_uniform_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-39 is registered in terms_catalog under stake_weaker_than_uniform_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11467,7 +11467,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-106 to OWE-40 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-40 is registered in admissions_catalog under exhaustion_step_keep_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-40 is registered in terms_catalog under exhaustion_step_keep_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11515,7 +11515,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-95 to OWE-41 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-41 is registered in admissions_catalog under cost_bound_attainment_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-41 is registered in terms_catalog under cost_bound_attainment_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-95.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11563,7 +11563,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-99 to OWE-42 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-42 is registered in admissions_catalog under eighth_seed_named_forms_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-42 is registered in terms_catalog under eighth_seed_named_forms_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-99.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11611,7 +11611,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-100 to OWE-43 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-43 is registered in admissions_catalog under de_bruijn_window_sequence_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-43 is registered in terms_catalog under de_bruijn_window_sequence_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-100.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11659,7 +11659,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-103 to OWE-44 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-44 is registered in admissions_catalog under located_relation_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-44 is registered in terms_catalog under located_relation_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-103, DER-90.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11707,7 +11707,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-112 to OWE-45 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-45 is registered in admissions_catalog under decidable_carrier_equality_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-45 is registered in terms_catalog under decidable_carrier_equality_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-112.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11755,7 +11755,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-107 to OWE-46 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-46 is registered in admissions_catalog under real_analysis_host_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-46 is registered in terms_catalog under real_analysis_host_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-107.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11803,7 +11803,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in terms_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-177.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11851,7 +11851,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-175 to OWE-48 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-48 is registered in admissions_catalog under circle_haar_integral_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-48 is registered in terms_catalog under circle_haar_integral_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-175, DER-176, OWE-47, OWE-49.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11899,7 +11899,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-176 to OWE-49 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-49 is registered in admissions_catalog under primitive_dyadic_root_tower_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-49 is registered in terms_catalog under primitive_dyadic_root_tower_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-176.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11947,7 +11947,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-180 to OWE-50 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-50 is registered in admissions_catalog under declared_regularity_constant_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-50 is registered in terms_catalog under declared_regularity_constant_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-180, DER-181.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -11995,7 +11995,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-62, OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-51 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Integration tests that OWE-51 is registered in terms_catalog under tm_cost_model_laws.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-62, OWE-54, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12043,7 +12043,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-193, DER-191 to OWE-52 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-52 is registered in admissions_catalog under cook_levin_import.
+- [Adversary 2 - Mechanization] Integration tests that OWE-52 is registered in terms_catalog under cook_levin_import.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-193, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12091,7 +12091,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-192 to OWE-53 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-53 is registered in admissions_catalog under karp_np_completeness.
+- [Adversary 2 - Mechanization] Integration tests that OWE-53 is registered in terms_catalog under karp_np_completeness.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-192.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12139,7 +12139,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-187 to OWE-54 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-54 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Integration tests that OWE-54 is registered in terms_catalog under tm_cost_model_laws.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-187.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12187,7 +12187,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-187 to OWE-55 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-55 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-55 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-187.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12234,7 +12234,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-186, DER-187 to OWE-56 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-56 is registered in admissions_catalog under unbounded_fresh_mark_supply.
+- [Adversary 2 - Mechanization] Integration tests that OWE-56 is registered in terms_catalog under unbounded_fresh_mark_supply.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-186, DER-187.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12282,7 +12282,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-55, DER-188 to OWE-57 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-57 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-57 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-55, DER-188.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12330,7 +12330,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-192 to OWE-58 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-58 is registered in admissions_catalog under phi1_coefficient_dichotomy.
+- [Adversary 2 - Mechanization] Integration tests that OWE-58 is registered in terms_catalog under phi1_coefficient_dichotomy.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-192.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12378,7 +12378,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-46, DER-184, DER-185 to OWE-59 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-59 is registered in admissions_catalog under real_analysis_host_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-59 is registered in terms_catalog under real_analysis_host_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-46, DER-184, DER-185.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12426,7 +12426,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-183 to OWE-60 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-60 is registered in admissions_catalog under finite_quantum_gate_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-60 is registered in terms_catalog under finite_quantum_gate_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-183.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12474,7 +12474,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-194 to OWE-61 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-61 is registered in admissions_catalog under complex_matrix_host_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-61 is registered in terms_catalog under complex_matrix_host_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-194.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12522,7 +12522,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-54, DER-191 to OWE-62 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-62 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Integration tests that OWE-62 is registered in terms_catalog under tm_cost_model_laws.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-54, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -12570,7 +12570,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from OWE-55, DER-188 to OWE-63 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-63 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Integration tests that OWE-63 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-55, DER-188.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 

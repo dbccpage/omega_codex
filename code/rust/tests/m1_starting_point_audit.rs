@@ -1889,7 +1889,7 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
         assert_eq!(n.get("bucket").and_then(Json::as_str), Some("IMAGINED"));
         assert_eq!(n.get("status_detail").and_then(Json::as_str), Some("PLANNED_STAGE"));
         assert_eq!(
-            n.get("defines_admissions").unwrap().as_string_list().unwrap(),
+            n.get("defines_terms").unwrap().as_string_list().unwrap(),
             vec![expected_adm]
         );
         let art = n.get("artifacts").unwrap();

@@ -674,7 +674,7 @@ fn bucket_counts() -> (usize, usize, usize) {
 }
 
 fn admission_edges() -> usize {
-    dag().g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("requires_admission")).count()
+    dag().g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("supplies_terms")).count()
 }
 
 fn summary(key: &str) -> Option<i64> {
@@ -1475,8 +1475,8 @@ fn tier2_f12_boundary_no_node_named_owe_99() {
 }
 
 #[test]
-fn tier2_f12_boundary_admissions_catalog_providers_are_owe_or_img() {
-    for (adm, provider) in dag().g("admissions_catalog").members() {
+fn tier2_f12_boundary_terms_catalog_providers_are_owe_or_img() {
+    for (adm, provider) in dag().g("terms_catalog").members() {
         assert!(text(provider).starts_with("OWE-") || text(provider).starts_with("IMG-"), "{adm}");
     }
 }

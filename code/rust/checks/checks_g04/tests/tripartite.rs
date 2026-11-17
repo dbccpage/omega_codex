@@ -77,7 +77,7 @@ fn fixture(name: &str, extra_title: &str) -> PathBuf {
                 node("OWE-C", "OWED", "OPEN_PROOF_OBLIGATION", None, &[], &["code/rust/src/a.rs"]),
             ]),
         ),
-        ("edges", J::Arr(vec![obj(vec![("from", s("OWE-C")), ("to", s("DER-B")), ("kind", s("requires_admission"))])])),
+        ("edges", J::Arr(vec![obj(vec![("from", s("OWE-C")), ("to", s("DER-B")), ("kind", s("supplies_terms"))])])),
         ("lean_inventory", J::Arr(vec![obj(vec![("module", s("A")), ("receipt", s("docs/a_verification.json")), ("theorems_checked", J::Int(1))])])),
     ]);
     std::fs::write(root.join("dag/derivation_dag.json"), pyjson::dumps(&dag, pyjson::indent(1))).unwrap();
