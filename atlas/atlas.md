@@ -82,6 +82,10 @@ The checked-archive numerals, the shifted fibre midpoint, the joint-stop and mem
 
 The synthetic trials are DER-10563 through DER-10567 in `CognitiveWarfare.SyntheticTrials`, with OWE-8031 for the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean receipt and no admitted Rust check stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port of the three replays (done in code/cognitive_warfare and checked by its crate test, with no Lean node to discharge it), and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
 
+## Test civilization
+
+The test civ builds the cognitive warfare actors and institutions up into a civilization of actors, institutions, claims and channels. Slice 1 is DER-10603 in `CognitiveWarfare.TestCiv.WitnessIndependence`: the independent witnesses behind a belief are the observers upstream of it, so a thousand repeaters of one outlet that heard six sources stand on six witnesses. Design note and proposed taxonomy: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
 LGGR asks when passing every local check still fails to establish a declared global property. The whole repository was imported on 2026-11-16 from [`dbccpage/local_green_global_red_lggr`](https://github.com/dbccpage/local_green_global_red_lggr) at `771463b`. That revision includes the [audit repairs of PR #175](https://github.com/dbccpage/local_green_global_red_lggr/pull/175). LGGR keeps its own DAG: 662 records, of which 171 are core claims (148 `PROVED_LEAN`, 11 `TESTED_RUST`, 7 `EMPIRICAL`, 5 `OPEN`) and 491 are unreplayed paper assertions. No LGGR record counts as an Omega DERIVED node. An LGGR result enters the main DAG when an Omega slice reconstructs or reuses it, as earlier LGGR recoveries did.

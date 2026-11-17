@@ -6087,6 +6087,16 @@
       ]
     },
     {
+      "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+      "source": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+      "receipt": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Computation.PeelOneForm",
       "source": "lean4/Computation/PeelOneForm.lean",
       "receipt": "dag/derivations/07_computation/lean_receipts/computation_peel_one_form_verification.json",
@@ -119449,6 +119459,67 @@
       }
     },
     {
+      "id": "DER-10603",
+      "code": "CIV-01-WITNESS-INDEPENDENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Test civ slice 1: repeaters add no witnesses",
+      "statement": "In CognitiveWarfare.TestCiv.WitnessIndependence, 28 theorems check the following for a civ of numbered actors, each of which may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observers reached by walking back along heard within a stated step budget, and its witness count is their number. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. The count does not read the authority mark. With one observer and n repeaters each repeater has exactly 1 witness at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k witnesses at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 witnesses. No function of the number of voices returns the witness count. The step budget is a term of the slice: it is not shown sufficient in general in Lean. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules; its crate tests code/cognitive_warfare/tests/witness_independence.rs (7 tests, including all 65,536 civs on 4 actors, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree) passed on 2026-11-17 and are this node's Rust checks.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+        "lean_module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+        "receipt_json": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json",
+        "lean_theorems": [
+          "mem_upto",
+          "length_upto",
+          "any_congr_mem",
+          "filter_congr_mem",
+          "any_false",
+          "filter_false",
+          "any_upto_eq",
+          "filter_upto_zero",
+          "filter_upto_all",
+          "length_filter_upto_lt",
+          "relay_inherits",
+          "unsourced_has_no_origin",
+          "no_observer_no_origin",
+          "no_observer_count_zero",
+          "ring_voices_without_witness",
+          "authority_not_counted",
+          "star_source",
+          "star_repeater",
+          "star_one_witness",
+          "fan_source",
+          "fan_outlet",
+          "fan_repeater",
+          "fan_k_witnesses",
+          "fan_outlet_k_witnesses",
+          "six_sources_thousand_repeaters",
+          "star2_count",
+          "threeObservers_count",
+          "no_witness_count_from_voices"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/witness_independence.rs"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/witness_independence.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/test_civ/der_10603_witness_independence.md",
+          "atlas/atlas_claim_ledger.md"
+        ]
+      }
+    },
+    {
       "id": "OWE-8032",
       "code": "CW-RAT-LEAN-OWED",
       "bucket": "OWED",
@@ -165372,6 +165443,18 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-10603",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for the test civ witness-independence slice."
+    },
+    {
+      "from": "DER-10601",
+      "to": "DER-10603",
+      "kind": "extends_to",
+      "note": "Extends the institutions core from summaries of one record to a civ of actors who pass a claim along channels, and counts the independent witnesses behind each belief."
+    },
+    {
+      "from": "OWE-01",
       "to": "OWE-8032",
       "kind": "supplies_terms",
       "note": "Lean core host admission stays required while this node is owed."
@@ -165718,7 +165801,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 771,
+      "count": 772,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -165731,9 +165814,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14437 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 772 derived results (checked by 14465 constructive Lean 4.33.0 theorems across 575 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14437 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3414-node derivation DAG is explicitly typed as DERIVED (772), OWED (2632), or IMAGINED (10), all 14465 theorems across 575 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

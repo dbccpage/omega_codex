@@ -42076,6 +42076,19 @@ In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the follo
 - Rust modules: [code/cognitive_warfare/src/proof_obligations.rs](../code/cognitive_warfare/src/proof_obligations.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-10603"></a>
+
+## DER-10603 · Test civ slice 1: repeaters add no witnesses
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In CognitiveWarfare.TestCiv.WitnessIndependence, 28 theorems check the following for a civ of numbered actors, each of which may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observers reached by walking back along heard within a stated step budget, and its witness count is their number. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. The count does not read the authority mark. With one observer and n repeaters each repeater has exactly 1 witness at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k witnesses at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 witnesses. No function of the number of voices returns the witness count. The step budget is a term of the slice: it is not shown sufficient in general in Lean. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules; its crate tests code/cognitive_warfare/tests/witness_independence.rs (7 tests, including all 65,536 civs on 4 actors, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree) passed on 2026-11-17 and are this node's Rust checks.
+
+- Lean: `CognitiveWarfare.TestCiv.WitnessIndependence`
+- Rust modules: [code/cognitive_warfare/src/witness_independence.rs](../code/cognitive_warfare/src/witness_independence.rs)
+- Derivation: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
 <a id="owe-8032"></a>
 
 ## OWE-8032 · Five core-Rat Lean files of the source are not carried

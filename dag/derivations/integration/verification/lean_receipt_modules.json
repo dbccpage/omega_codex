@@ -6091,6 +6091,17 @@
       "receipt": "dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json"
     },
     {
+      "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+      "standalone": true,
+      "namespace": "CognitiveWarfare.TestCiv.WitnessIndependence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json"
+    },
+    {
       "module": "CognitiveWarfare.Source.ReportFibers",
       "standalone": true,
       "namespace": "ReportFibers.",

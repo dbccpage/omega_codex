@@ -1,5 +1,12 @@
 # Atlas change log
 
+## Test civ slice 1: independence of witnesses
+
+[DER-10603](atlas_claim_ledger.md#der-10603). Derivation and design note: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md).
+
+First slice toward a test civilization built from the cognitive warfare actors and institutions. A belief's independent witnesses are the observers upstream of it along who-heard-from-whom; repeaters, outlets in uniform and circular citation add none. Lean `CognitiveWarfare.TestCiv.WitnessIndependence` (28 theorems) and the Rust twin in code/cognitive_warfare with 7 crate tests. The note also proposes a kingdom-to-species taxonomy for the prompt civilization, for review.
+
+
 ## Cognitive warfare M16 to M35
 
 [DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).

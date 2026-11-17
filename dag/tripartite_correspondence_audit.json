@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 689 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3414 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 690 nodes as unconditionally perfected, 9 nodes as conditionally perfected, and 2715 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 689 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 309 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 690 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 310 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2582 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3413,
-    "perfected_count": 689,
+    "total_nodes": 3414,
+    "perfected_count": 690,
     "conditionally_perfected_count": 9,
     "non_perfected_count": 2715,
     "bucket_counts": {
-      "DERIVED": 771,
+      "DERIVED": 772,
       "OWED": 2632,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 761,
+      "lean_verified": 762,
       "lean_partial": 3,
       "lean_missing": 2649,
-      "checks_present": 799,
+      "checks_present": 800,
       "checks_missing": 2614,
       "gated_nodes": 244,
       "gated_execution_verified": 96,
       "gated_recorded_under_python": 139,
-      "rust_mechanized": 309,
-      "prose_documented": 3413,
+      "rust_mechanized": 310,
+      "prose_documented": 3414,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 784
+      "nodes_with_ungated_checks": 785
     },
-    "lean_formalized_total_theorems": 14437,
-    "lean_formalized_total_modules": 574,
-    "unique_rust_checks": 525,
-    "nodes_with_rust_checks_count": 799,
+    "lean_formalized_total_theorems": 14465,
+    "lean_formalized_total_modules": 575,
+    "unique_rust_checks": 526,
+    "nodes_with_rust_checks_count": 800,
     "rust_verified": true,
     "rust_files_present": 1172,
-    "rust_mechanized_nodes_count": 309
+    "rust_mechanized_nodes_count": 310
   },
   "perfected_nodes": [
     "DER-52",
@@ -729,6 +729,7 @@
     "DER-10599",
     "DER-10600",
     "DER-10602",
+    "DER-10603",
     "DER-11000",
     "DER-11010",
     "DER-704",
@@ -257885,6 +257886,108 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10603",
+      "code": "CIV-01-WITNESS-INDEPENDENCE",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Test civ slice 1: repeaters add no witnesses",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.TestCiv.WitnessIndependence",
+          "source_file": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+          "receipt_file": "dag/derivations/test_civ/lean_receipts/witness_independence_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 28,
+          "theorems": [
+            "mem_upto",
+            "length_upto",
+            "any_congr_mem",
+            "filter_congr_mem",
+            "any_false",
+            "filter_false",
+            "any_upto_eq",
+            "filter_upto_zero",
+            "filter_upto_all",
+            "length_filter_upto_lt",
+            "relay_inherits",
+            "unsourced_has_no_origin",
+            "no_observer_no_origin",
+            "no_observer_count_zero",
+            "ring_voices_without_witness",
+            "authority_not_counted",
+            "star_source",
+            "star_repeater",
+            "star_one_witness",
+            "fan_source",
+            "fan_outlet",
+            "fan_repeater",
+            "fan_k_witnesses",
+            "fan_outlet_k_witnesses",
+            "six_sources_thousand_repeaters",
+            "star2_count",
+            "threeObservers_count",
+            "no_witness_count_from_voices"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/witness_independence.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/witness_independence.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/cognitive_warfare/src/witness_independence.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/test_civ/der_10603_witness_independence.md",
             "atlas/atlas_claim_ledger.md"
           ],
           "research_map_refs": [
