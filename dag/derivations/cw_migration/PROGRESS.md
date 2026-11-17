@@ -1,6 +1,6 @@
 # Cognitive warfare migration progress
 
-M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M07 is done. M08 is done. M09 is done. M10 is done. M11 is done. M12 is done. M13 through M35 are not done.
+M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M07 is done. M08 is done. M09 is done. M10 is done. M11 is done. M12 is done. M13 is done. M14 is done. M15 is done. M16 is partial: Lean and Rust only, its nodes DER-10563..DER-10567 and OWE-8031 are not in the DAG yet. M17 through M35 are not done.
 
 | id | theme | status |
 |---|---|---|
@@ -16,10 +16,10 @@ M01 is done. M02 is done. M03 is done. M04 is done. M05 is done. M06 is done. M0
 | M10 | perception divergence cascades | done |
 | M11 | deficiency LP and bounded loss | done |
 | M12 | probabilistic gluing and cycle repair | done |
-| M13 | cochain and context boundaries | not done |
-| M14 | guarded query and latency planning | not done |
-| M15 | report fibers, memory, and ranking | not done |
-| M16 | synthetic trials and repository audit | not done |
+| M13 | cochain and context boundaries | done |
+| M14 | guarded query and latency planning | done |
+| M15 | report fibers, memory, and ranking | done |
+| M16 | synthetic trials and repository audit | partial |
 | M17 | claim graph, catalogue, and axiom census | not done |
 | M18 | observer editions, Bell replay, and obligation fixtures | not done |
 | M19 | report memory, admission, and comparison horizons | not done |
