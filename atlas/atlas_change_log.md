@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Floor pieces and the L1/L2 joints
+
+An outside audit of the floor and of the four L1/L2 joints was checked against main `18386537`; the [receipt table](../dag/derivations/03_finite_obstruction/floor_and_joints/README.md) records, item by item, which pieces are already settled by checked negatives and which are new. Two nodes are new. [DER-11300](atlas_claim_ledger.md#der-11300) states the carrier translation owed by OWE-37: the least shift sum is twice $\Phi_1$ on the complete graph for antisymmetric tables, the loop and two-way parts are the residue no shift moves, and a sparser declared complex differs. [DER-11301](atlas_claim_ledger.md#der-11301) reads a curvature deficit as the order of a frame map around a cube corner, with the fold rule as receipt OWE-9300; its theorems use no axioms. Nothing was deleted.
+
 ## Unordered pointings
 
 [DER-704](atlas_claim_ledger.md#der-704) takes section E of the involution handoff into `lean4/WitnessedDifference/UnorderedPointing.lean`. In a class of pointed witnessed relations that contains `s2`, no object is initial for morphisms that keep the pointing only as an unordered pair. When the target's designated edge has no reverse, such a morphism is ordered, and `d2` is initial among those targets. Axioms in the receipt are `propext` and `Quot.sound`. The finite census is `unordered_endo_census`. The node discharges OWE-3010, OWE-3011 and OWE-3200. OWE-202 and the one-way reading matrix of section B stay open. Nothing was deleted: the handoff, the referee answer, and `GEMINI_PROMPT_round3.md` remain cited records.

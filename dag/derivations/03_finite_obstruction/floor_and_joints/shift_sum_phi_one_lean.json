@@ -1,0 +1,91 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+  "source_sha256": "0c0b1adfd498a4256529ae06770fcdc37589d98208b00c855309c96bdfa15002",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21",
+    "lean4/WitnessedDifference/MarkedGaugeTransport.lean": "8c592eb72e295d8397ad424a34aad4d5da73dfff8c85f36dfd815be8087a5aba",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/RootGaugeNormalization.lean": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
+    "lean4/WitnessedDifference/Source25PairTransport.lean": "eb030bf1a1b4a1ae87e8ac52b1022a6aa725250fdedaf4fcf70e556b40117c90",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "rowSum_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "upper_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "upper_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "upper_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridSum_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridSum_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_doubled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loopSum_antisymmetric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_antisymmetric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_antisymmetric_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minimisers_agree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_ge_twoWay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoWay_shift_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_K3_unfold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_K3_least": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path_vs_complete": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

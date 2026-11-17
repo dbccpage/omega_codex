@@ -5839,6 +5839,26 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ShiftSumPhiOne",
+      "source": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CornerHolonomy",
+      "source": "lean4/WitnessedDifference/CornerHolonomy.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -32079,10 +32099,10 @@
       "id": "OWE-37",
       "code": "SHIFT-SUM-TO-PHI1-CARRIER-TRANSLATION",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Carrier Translation Between the Least Shift Sum Over Ordered Pairs and Phi_1 on Edge Cochains",
-      "statement": "OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
+      "statement": "Discharged by DER-11300 (shiftSum_doubled, shiftSum_antisymmetric, cost3_antisymmetric_iff, shiftSum_ge_twoWay, path_vs_complete). For every table the shift sum is the loop sum plus Phi_1 on the complete graph K_n counted twice (cochains e(x,y) and -e(y,x)); for antisymmetric loop-free tables it is exactly 2 * Phi_1 on K_n, with the same minimisers; the loop and two-way parts are the residue no shift moves. The translation holds on K_n and on no sparser declared complex (fixture on three terms). Original request: OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
       "research_map_refs": [
         "N27",
         "N28",
@@ -117227,9 +117247,193 @@
           "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
         ]
       }
+    },
+    {
+      "id": "DER-11300",
+      "code": "SHIFT-SUM-PHI1-TRANSLATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves",
+      "statement": "In lean4/WitnessedDifference/ShiftSumPhiOne.lean (new core-only derivation on WitnessedDifference.GaugeCostDistance of DER-97; axioms within propext and Quot.sound; operational specification). The shift sum of DER-97 sums |e(x,y) + g x - g y| with unit weight over all n^2 ordered pairs of present terms, loops included. (1) For every table, the shift sum at g equals the loop sum plus the unit-weight objective phi1 on the complete graph K_n with links x -> y (x < y) counted twice, once with the 1-cochain e(x,y) and once with -e(y,x), both against the potential g (shiftSum_doubled): each ordered pair is one row of the linear system with (M gamma)(x,y) = gamma y - gamma x. (2) For a table antisymmetric on the present terms, the loops vanish (loopSum_antisymmetric) and the shift sum at g is exactly 2 * phi1 n e g (shiftSum_antisymmetric); the change cost of a well-formed such state is n + 2 * min_T phi1 n e T with the least attained (cost3_antisymmetric_iff), and the two objectives have the same minimisers (minimisers_agree). (3) For every table and every shift, the shift sum is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay, twoWay_shift_free): the exact part of the table that no shift moves, with no 1-cochain counterpart. (4) The translation is to K_n only: on three terms the antisymmetric table with e(0,1) = 1 is repaired at zero on the path 0 - 1 - 2, while phi1 on K_3 is at least 1 for every potential and equals 1 at T = 0 (phi1_K3_least, path_vs_complete), so the least shift sum is 2. Task, class and cost of the minima are those of Cost3 in DER-97 (change sequences, counted) and, for phi1, all potentials T : Nat -> Int with the unit-weight sum over the declared oriented pairs. Receipts: S0_lean_core_host and the receipts of DER-97 (additive cost target, carrier multiplicity, step histories); the presentation of ordered pairs as oriented links of K_n with the reverse pair read with the cochain negated. Not claimed: an identity with Phi_1 on a declared complex sparser than K_n, or with a weighted Phi_1 whose weights are not those of K_n. Six statement mutations fail to compile. This node discharges OWE-37.",
+      "research_map_refs": [
+        "N24",
+        "RT-11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
+        "lean_module": "WitnessedDifference.ShiftSumPhiOne",
+        "receipt_json": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json",
+        "lean_theorems": [
+          "rowSum_mono",
+          "upper_congr",
+          "upper_mono",
+          "upper_add",
+          "gridSum_succ",
+          "gridSum_split",
+          "shiftSum_doubled",
+          "loopSum_antisymmetric",
+          "shiftSum_antisymmetric",
+          "cost3_antisymmetric_iff",
+          "minimisers_agree",
+          "shiftSum_ge_twoWay",
+          "twoWay_shift_free",
+          "phi1_K3_unfold",
+          "phi1_K3_least",
+          "path_vs_complete"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/shift_sum_phi_one.rs",
+          "code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs",
+          "code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md",
+          "dag/derivations/03_finite_obstruction/floor_and_joints/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-11301",
+      "code": "CORNER-FRAME-HOLONOMY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges",
+      "statement": "In lean4/WitnessedDifference/CornerHolonomy.lean (new core-only derivation; no imports; every theorem uses no axioms; structural obstruction on a declared finite frame transport, no physical reading). Frames are integer 3 x 3 matrices; inside a face of a cube nothing turns the frame, and crossing the fold between two faces turns it by the quarter turn about the fold line taking one face normal to the next (fold_transports). (1) Around the corner where x = 1, y = 1, z = 1 meet, the holonomy fixes the normal of the starting face and turns its tangent plane by a quarter turn; it is not 1, its square is not 1, its fourth power is 1 (corner_holonomy_turns). Three squares meet there, one short of the four of a flat vertex: the deficit is read as the order of a map. (2) Around a point of a fold line away from the corners the loop crosses one fold out and back and the holonomy is 1 (fold_holonomy_trivial): bending without a corner leaves no trace. (3) The loops around two corners of the face x = 1 give frame maps fixing that face's normal, and they commute (corners_agree_on_face): on a surface the holonomy stays abelian. (4) Two quarter-turn hinges along different lines do not commute (hinges_do_not_commute), and their loop is a turn of order three about the diagonal (1,-1,1), fixing no coordinate axis (two_hinge_loop_axis): holonomies compose, where the cochain curvature d1 omega of DER-53 adds. (5) The quarter-turn deficits 4 - k_v sum to 4 chi on the cube (V,E,F) = (8,12,6) and on its 2 x 2 subdivision (26,48,24), and the added vertices have holonomy 1 (cube_turn_count, deficit_matches_holonomy). No transport reads a length, so the holonomy is of degree zero in scale, against the linear scaling of d1 omega. Receipts: S0_lean_core_host and the fold transport rule (OWE-9300). Not claimed: a Regge action, dynamical lengths (IMG-08, OWE-46), a non-abelian gauge sector (IMG-07), or that hinges along different lines occur in a declared three-dimensional complex here; (4) is stated for the two hinge turns only. Seven statement mutations fail to compile.",
+      "research_map_refs": [
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "fold_transport_receipt"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CornerHolonomy.lean",
+        "lean_module": "WitnessedDifference.CornerHolonomy",
+        "receipt_json": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json",
+        "lean_theorems": [
+          "fold_transports",
+          "corner_holonomy_turns",
+          "fold_holonomy_trivial",
+          "corners_agree_on_face",
+          "hinges_do_not_commute",
+          "two_hinge_loop_axis",
+          "cube_turn_count",
+          "deficit_matches_holonomy"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/corner_holonomy.rs",
+          "code/rust/checks/checks_g02/tests/test_corner_holonomy.rs",
+          "code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md",
+          "dag/derivations/03_finite_obstruction/floor_and_joints/README.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9300",
+      "code": "FOLD-TRANSPORT-RULE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Fold transport rule: crossing a fold turns a frame by the quarter turn about the fold line",
+      "statement": "OWED: DER-11301 takes as its receipt that a frame carried across the fold between two faces of a cube is turned by the quarter turn about the shared line that takes one face normal to the next, and is not turned inside a face. It is the transport of the flattened strip of two squares read back in space. Owed: derive the rule from a declared developing map of two adjacent squares (each face a copy of the unit square, glued along one side), or from shift isometries of DER-9163, so that the turn is computed rather than supplied.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [
+        "fold_transport_receipt"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md"
+        ]
+      }
     }
   ],
   "edges": [
+    {
+      "from": "OWE-01",
+      "to": "DER-11300",
+      "kind": "requires_admission",
+      "note": "Node DER-11300 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-11300",
+      "kind": "requires_admission",
+      "note": "The cost statement goes through Cost3 of DER-97, booked against the additive cost target."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-11300",
+      "kind": "requires_admission",
+      "note": "The cost statement goes through Cost3 of DER-97, booked against carrier multiplicity and step histories."
+    },
+    {
+      "from": "DER-97",
+      "to": "DER-11300",
+      "kind": "derives",
+      "note": "DER-11300 rewrites shiftSum and cost3_iff_min of DER-97 as Phi_1 on the complete graph."
+    },
+    {
+      "from": "DER-11300",
+      "to": "OWE-37",
+      "kind": "extends_to",
+      "note": "DER-11300 discharges the carrier translation between the least shift sum and Phi_1."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-11301",
+      "kind": "requires_admission",
+      "note": "Node DER-11301 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "OWE-9300",
+      "to": "DER-11301",
+      "kind": "requires_admission",
+      "note": "DER-11301 is booked against the fold transport rule."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9300",
+      "kind": "requires_admission",
+      "note": "Node OWE-9300 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-53",
+      "to": "DER-11301",
+      "kind": "derives",
+      "note": "DER-11301 answers the cochain-versus-deficit split of DER-53 with a deficit read as the order of a frame map."
+    },
+    {
+      "from": "DER-11301",
+      "to": "IMG-08",
+      "kind": "extends_to",
+      "note": "Scale-free deficits as frame holonomy are the first step toward the simplicial gravity stage; dynamical lengths stay open."
+    },
     {
       "from": "OWE-01",
       "to": "DER-704",
@@ -161499,15 +161703,16 @@
     "f3_mean_value_witness_admission": "OWE-204",
     "f4_real_gibbs_weight_admission": "OWE-205",
     "recovered_claim_intake_2026_11_16": "OWE-3000",
-    "snf_retirement_intake_2026_11_17": "OWE-7999"
+    "snf_retirement_intake_2026_11_17": "OWE-7999",
+    "fold_transport_receipt": "OWE-9300"
   },
   "buckets": {
     "DERIVED": {
-      "count": 729,
+      "count": 730,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2612,
+      "count": 2613,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -161516,9 +161721,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 729 derived results (checked by 13812 constructive Lean 4.33.0 theorems across 541 modules with 100% theorem coverage and Rust check programs), 2612 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2570 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3351-node derivation DAG is explicitly typed as DERIVED (729), OWED (2612), or IMAGINED (10), all 13812 theorems across 541 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 730 derived results (checked by 13836 constructive Lean 4.33.0 theorems across 543 modules with 100% theorem coverage and Rust check programs), 2613 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2590 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3353-node derivation DAG is explicitly typed as DERIVED (730), OWED (2613), or IMAGINED (10), all 13836 theorems across 543 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
