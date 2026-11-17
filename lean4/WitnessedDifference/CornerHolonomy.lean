@@ -15,25 +15,37 @@ frame carried once around a loop is the holonomy.
 
 * `corner_holonomy_turns`: around the corner where the faces `x = 1`, `y = 1`, `z = 1` meet, the
   holonomy `H` fixes the normal of the starting face and turns its tangent plane by a quarter
-  turn (`e_y ↦ e_z`, `e_z ↦ −e_y`); `H ≠ 1`, `H² ≠ 1`, `H⁴ = 1`. Three squares meet at the corner,
-  one quarter turn short of the four of a flat vertex: the deficit is read as the order of a map.
-* `fold_holonomy_trivial`: around a point on a fold line away from the corners the loop crosses
-  the same fold twice, once each way, and the holonomy is `1`. Bending without a corner leaves
-  no trace in the frame.
-* `corners_agree_on_face`: the loops around two different corners of the face `x = 1` give the
-  same holonomy, and the holonomies based on one face commute: on a surface the frame turns in
-  one plane only, so the map stays abelian there.
-* `hinges_do_not_commute`: in three dimensions a hinge turns the frame about its own line. Two
-  quarter-turn hinges along different lines (`z` and `x`) give holonomies that do not commute,
-  and their product fixes no coordinate axis (`two_hinge_loop_axis`: it is a turn of order
-  three about the diagonal `(1, −1, 1)`). This is the step scalar 1-cochains cannot
-  take: `d_1 ω` adds, these compose.
-* `cube_turn_count`: summing the turn deficit `4 − k_v` (in quarter turns, `k_v` squares at the
-  vertex) over the plain cube (`V = 8, E = 12, F = 6`) and over its 2×2 subdivision
-  (`V = 26, E = 48, F = 24`) gives `8 = 4 χ` both times, with `χ = V − E + F = 2`. The added
-  vertices are fold or face points with holonomy `1`.
-* Scale: no transport matrix reads a length, so the holonomy of the cube of side `s` is the same
-  for every `s` (degree zero), against the linear scaling of `d_1 ω`
+  turn (`e_y ↦ e_z`, `e_z ↦ −e_y`); `H ≠ 1`, `H² ≠ 1`, `H⁴ = 1`.
+* `deficit_as_turn`: `H = qx`, one quarter turn about the face normal `e_x` in the positive
+  sense (`e_y ↦ e_z`). Three squares meet at the corner, one short of the four of a flat
+  vertex, and `deficit 3 = 1`; reading, no theorem: the deficit of one quarter turn is read as
+  the turn `H` itself, sign included.
+* `fold_holonomy_trivial`: by the fold rule, crossing the fold between `x = 1` and `y = 1` back
+  is the transpose `qzInv` of crossing it out, and `qzInv · qz = 1`. A loop around a point of
+  that fold away from the corners crosses it out and back (reading, no theorem), so its
+  holonomy is `1`.
+* `corners_inverse_on_face`: the loops around the corners `(1, 1, 1)` and `(1, −1, 1)`, both
+  based on the face `x = 1`, give mutually inverse quarter turns about `e_x`:
+  `H' = Hᵀ`, `H · H' = 1`, `H' ≠ H`.
+* `cubeTurns_closed`, `face_stabiliser`, `xTurns_commute`, `fixing_ex_is_x_turn`,
+  `face_holonomies_commute`: the 24 frame maps that permute the coordinate axes with signs
+  contain `1` and are closed under the six quarter turns about the coordinate lines, so every
+  product of those turns is among them; the ones fixing `e_x` are the four powers of `qx`, and
+  these commute. So any two products of the six turns that fix `e_x` commute. Reading, no
+  theorem: every fold crossing of the cube is one of the six turns and a loop based on the face
+  `x = 1` brings its normal `e_x` back, so the holonomies based on that face commute.
+* `hinges_do_not_commute`, `two_hinge_loop_axis`: two quarter-turn hinges along different lines
+  (`z` and `x`) do not commute, and the product of the two hinge turns sends no coordinate axis
+  to itself or to its negative; it is a turn of order three about the diagonal `(1, −1, 1)`.
+  `d_1 ω` adds; these compose.
+* `cube_turn_count` (supplied counts): summing the turn deficit `4 − k_v` (in quarter turns,
+  `k_v` squares at the vertex) with the supplied counts for the plain cube
+  (`V = 8, E = 12, F = 6`) and its 2×2 subdivision (`V = 26, E = 48, F = 24`) gives `8 = 4 χ`
+  both times, with `χ = V − E + F = 2`. The theorem is arithmetic on those counts. Reading, no
+  theorem: the added vertices are fold points (holonomy `1`, `fold_holonomy_trivial` for one
+  fold) and face centres (a loop there crosses no fold).
+* Scale (reading, no theorem): no transport matrix reads a length, so the holonomy of the cube
+  of side `s` is the same for every `s`, against the linear scaling of `d_1 ω`
   (`cochain_curvature_linear_scaling` in DER-53).
 
 Layer: structural obstruction on a declared finite frame transport; no physical reading. The
@@ -134,38 +146,115 @@ theorem corner_holonomy_turns :
       act cornerHol ez = neg ey ∧ cornerHol ≠ one ∧ mul cornerHol cornerHol ≠ one ∧
       pow4 cornerHol = one := by decide
 
-/-- The inverse quarter turn about `z` (the same fold crossed back). -/
+/-- The inverse quarter turn about `z`: by the fold rule, the same fold crossed back. -/
 def qzInv : M3 := transpose qz
 
-/-- Around a point on the fold between `x = 1` and `y = 1`, away from the corners, the loop
-crosses the fold out and back: holonomy one. -/
+/-- Crossing the fold between `x = 1` and `y = 1` out (`qz`) and back (`qzInv`, its transpose)
+composes to one, in either order. -/
 theorem fold_holonomy_trivial : mul qzInv qz = one ∧ mul qz qzInv = one := by decide
 
 /-- Quarter turn about the `x` line the other way (`e_z ↦ e_y`). -/
 def qxInv : M3 := transpose qx
-/-- Quarter turn about the `z` line the other way. -/
-def qyInv : M3 := transpose qy
 
 /-- Holonomy around the corner `(1, −1, 1)`, also based on the face `x = 1`:
 faces `x = 1 → y = −1 → z = 1 → x = 1`. -/
 def cornerHol' : M3 := mul qy (mul qxInv qzInv)
 
-/-- The loops around two different corners of one face give frame maps fixing that face's
-normal, and they commute. -/
-theorem corners_agree_on_face :
+/-- The loops around two different corners of the face `x = 1` give mutually inverse quarter
+turns about that face's normal; they are not the same map. -/
+theorem corners_inverse_on_face :
     IsTurn cornerHol' ∧ act cornerHol' ex = ex ∧ act qzInv ex = neg ey ∧
-      act qxInv (neg ey) = ez ∧
-      mul cornerHol cornerHol' = mul cornerHol' cornerHol := by decide
+      act qxInv (neg ey) = ez ∧ cornerHol' = transpose cornerHol ∧
+      mul cornerHol cornerHol' = one ∧ cornerHol' ≠ cornerHol := by decide
 
-/-- Two quarter-turn hinges along different lines do not commute, and the loop around both
-fixes no coordinate axis. -/
+/-! ## Holonomies based on one face -/
+
+/-- The six quarter turns about the coordinate lines. -/
+def foldTurns : List M3 := [qx, qy, qz, qxInv, transpose qy, qzInv]
+
+/-- The 24 frame maps that permute the coordinate axes with signs. -/
+def cubeTurns : List M3 :=
+  [⟨1, 0, 0, 0, 1, 0, 0, 0, 1⟩, ⟨1, 0, 0, 0, -1, 0, 0, 0, -1⟩, ⟨-1, 0, 0, 0, 1, 0, 0, 0, -1⟩,
+   ⟨-1, 0, 0, 0, -1, 0, 0, 0, 1⟩, ⟨1, 0, 0, 0, 0, 1, 0, -1, 0⟩, ⟨1, 0, 0, 0, 0, -1, 0, 1, 0⟩,
+   ⟨-1, 0, 0, 0, 0, 1, 0, 1, 0⟩, ⟨-1, 0, 0, 0, 0, -1, 0, -1, 0⟩, ⟨0, 1, 0, 1, 0, 0, 0, 0, -1⟩,
+   ⟨0, 1, 0, -1, 0, 0, 0, 0, 1⟩, ⟨0, -1, 0, 1, 0, 0, 0, 0, 1⟩, ⟨0, -1, 0, -1, 0, 0, 0, 0, -1⟩,
+   ⟨0, 1, 0, 0, 0, 1, 1, 0, 0⟩, ⟨0, 1, 0, 0, 0, -1, -1, 0, 0⟩, ⟨0, -1, 0, 0, 0, 1, -1, 0, 0⟩,
+   ⟨0, -1, 0, 0, 0, -1, 1, 0, 0⟩, ⟨0, 0, 1, 1, 0, 0, 0, 1, 0⟩, ⟨0, 0, 1, -1, 0, 0, 0, -1, 0⟩,
+   ⟨0, 0, -1, 1, 0, 0, 0, -1, 0⟩, ⟨0, 0, -1, -1, 0, 0, 0, 1, 0⟩, ⟨0, 0, 1, 0, 1, 0, -1, 0, 0⟩,
+   ⟨0, 0, 1, 0, -1, 0, 1, 0, 0⟩, ⟨0, 0, -1, 0, 1, 0, 1, 0, 0⟩, ⟨0, 0, -1, 0, -1, 0, -1, 0, 0⟩]
+
+/-- The four turns about the `x` line: the powers of `qx`. -/
+def xTurns : List M3 := [one, qx, mul qx qx, mul qx (mul qx qx)]
+
+/-- The product of a list of turns, the first applied last. -/
+def word : List M3 → M3
+  | [] => one
+  | F :: w => mul F (word w)
+
+/-- Membership decided by comparing entries, so that `decide` needs no axioms. -/
+def Among (A : M3) : List M3 → Prop
+  | [] => False
+  | B :: l => A = B ∨ Among A l
+
+instance decAmong (A : M3) : (l : List M3) → Decidable (Among A l)
+  | [] => isFalse fun h => h
+  | B :: l =>
+    have := decAmong A l
+    inferInstanceAs (Decidable (A = B ∨ Among A l))
+
+theorem among_mem {A : M3} : {l : List M3} → Among A l → A ∈ l
+  | [], h => h.elim
+  | B :: l, h => h.elim (fun e => e ▸ List.Mem.head l) fun h => List.Mem.tail B (among_mem h)
+
+/-- The 24 maps are frame maps, contain `1`, and are closed under the six quarter turns. -/
+theorem cubeTurns_closed :
+    cubeTurns.length = 24 ∧ Among one cubeTurns ∧ (∀ A ∈ cubeTurns, IsTurn A) ∧
+      ∀ F ∈ foldTurns, ∀ A ∈ cubeTurns, Among (mul F A) cubeTurns := by decide
+
+/-- Among the 24, the maps fixing `e_x` are exactly the four powers of `qx`. -/
+theorem face_stabiliser :
+    (∀ A ∈ cubeTurns, act A ex = ex → Among A xTurns) ∧
+      ∀ A ∈ xTurns, Among A cubeTurns ∧ act A ex = ex := by decide
+
+/-- The four powers of `qx` commute. -/
+theorem xTurns_commute : ∀ A ∈ xTurns, ∀ B ∈ xTurns, mul A B = mul B A := by decide
+
+/-- Every product of the six quarter turns is one of the 24. -/
+theorem word_mem_cubeTurns (w : List M3) (h : ∀ F ∈ w, F ∈ foldTurns) : word w ∈ cubeTurns := by
+  induction w with
+  | nil => exact among_mem cubeTurns_closed.2.1
+  | cons F w ih =>
+    exact among_mem (cubeTurns_closed.2.2.2 F (h F (List.Mem.head w)) (word w)
+      (ih fun G hG => h G (List.Mem.tail F hG)))
+
+/-- A product of the six quarter turns that fixes `e_x` is a power of `qx`. -/
+theorem fixing_ex_is_x_turn (w : List M3) (h : ∀ F ∈ w, F ∈ foldTurns)
+    (hfix : act (word w) ex = ex) : word w ∈ xTurns :=
+  among_mem (face_stabiliser.1 _ (word_mem_cubeTurns w h) hfix)
+
+/-- Two products of the six quarter turns that both fix `e_x` commute. -/
+theorem face_holonomies_commute (w w' : List M3) (h : ∀ F ∈ w, F ∈ foldTurns)
+    (h' : ∀ F ∈ w', F ∈ foldTurns) (hf : act (word w) ex = ex) (hf' : act (word w') ex = ex) :
+    mul (word w) (word w') = mul (word w') (word w) :=
+  xTurns_commute _ (fixing_ex_is_x_turn w h hf) _ (fixing_ex_is_x_turn w' h' hf')
+
+/-- The two corner loops are products of the six quarter turns: `qx` and its third power. -/
+theorem corner_words :
+    cornerHol = word [qy, qx, qz] ∧ cornerHol' = word [qy, qxInv, qzInv] ∧
+      cornerHol = qx ∧ cornerHol' = mul qx (mul qx qx) := by decide
+
+/-! ## Hinges along different lines -/
+
+/-- Two quarter-turn hinges along different lines do not commute, and the product of the two
+hinge turns sends no coordinate axis to itself or to its negative. -/
 theorem hinges_do_not_commute :
     mul qz qx ≠ mul qx qz ∧
       act (mul qx qz) ex ≠ ex ∧ act (mul qx qz) ey ≠ ey ∧ act (mul qx qz) ez ≠ ez ∧
-      act (mul qx qz) (neg ex) ≠ ex := by decide
+      act (mul qx qz) ex ≠ neg ex ∧ act (mul qx qz) ey ≠ neg ey ∧
+      act (mul qx qz) ez ≠ neg ez := by decide
 
-/-- The loop around both hinges is a turn of order three about the diagonal `(1, −1, 1)`:
-a new axis that neither hinge line supplies. -/
+/-- The product of the two hinge turns is a turn of order three about the diagonal
+`(1, −1, 1)`: an axis that neither hinge line supplies. -/
 theorem two_hinge_loop_axis :
     IsTurn (mul qx qz) ∧ act (mul qx qz) ⟨1, -1, 1⟩ = ⟨1, -1, 1⟩ ∧
       mul qx qz ≠ one ∧ mul (mul qx qz) (mul qx qz) ≠ one ∧
@@ -182,10 +271,11 @@ theorem cube_turn_count :
     8 * deficit 3 = 4 * ((8 : Int) - 12 + 6) ∧
       8 * deficit 3 + 12 * deficit 4 + 6 * deficit 4 = 4 * ((26 : Int) - 48 + 24) := by decide
 
-/-- The turn is read from the holonomy: a vertex of three squares gives order four
-(`deficit 3 = 1` quarter turn), a fold point gives the identity (`deficit 4 = 0`). -/
-theorem deficit_matches_holonomy :
-    deficit 3 = 1 ∧ cornerHol ≠ one ∧ pow4 cornerHol = one ∧
+/-- The corner holonomy is the quarter turn `qx` about the face normal, positive sense
+(`e_y ↦ e_z`), and the corner's deficit is one quarter turn; a fold point has deficit zero and
+the out-and-back fold crossing composes to one. -/
+theorem deficit_as_turn :
+    deficit 3 = 1 ∧ cornerHol = qx ∧ act cornerHol ey = ez ∧
       deficit 4 = 0 ∧ mul qzInv qz = one := by decide
 
 end WitnessedDifference.CornerHolonomy

@@ -28,9 +28,9 @@ const TABLE: &[Mutation] = &[
         "    mul qz qx = mul qx qz ∧",
     ),
     (
-        "M04_corner_commutes_with_a_hinge_off_its_axis",
-        "      mul cornerHol cornerHol' = mul cornerHol' cornerHol := by decide",
-        "      mul cornerHol qz = mul qz cornerHol := by decide",
+        "M04_inverse_corner_claimed_equal",
+        "      mul cornerHol cornerHol' = one ∧ cornerHol' ≠ cornerHol := by decide",
+        "      mul cornerHol cornerHol' = one ∧ cornerHol' = cornerHol := by decide",
     ),
     (
         "M05_turn_count_off_by_one_face",
@@ -47,6 +47,26 @@ const TABLE: &[Mutation] = &[
         "def qy : M3 := ⟨0, 0, 1, 0, 1, 0, -1, 0, 0⟩",
         "def qy : M3 := ⟨0, 0, -1, 0, 1, 0, 1, 0, 0⟩",
     ),
+    (
+        "M08_inverse_corner_claimed_same_map",
+        "      act qxInv (neg ey) = ez ∧ cornerHol' = transpose cornerHol ∧",
+        "      act qxInv (neg ey) = ez ∧ cornerHol' = cornerHol ∧",
+    ),
+    (
+        "M09_face_stabiliser_without_the_half_turn",
+        "def xTurns : List M3 := [one, qx, mul qx qx, mul qx (mul qx qx)]",
+        "def xTurns : List M3 := [one, qx, mul qx (mul qx qx)]",
+    ),
+    (
+        "M10_corner_turn_in_the_negative_sense",
+        "    deficit 3 = 1 ∧ cornerHol = qx ∧ act cornerHol ey = ez ∧",
+        "    deficit 3 = 1 ∧ cornerHol = qxInv ∧ act cornerHol ey = ez ∧",
+    ),
+    (
+        "M11_hinge_product_reverses_an_axis",
+        "      act (mul qx qz) ex ≠ neg ex ∧ act (mul qx qz) ey ≠ neg ey ∧",
+        "      act (mul qx qz) ex = neg ex ∧ act (mul qx qz) ey ≠ neg ey ∧",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -55,7 +75,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 7);
+    assert_eq!(TABLE.len(), 11);
     harness().assert_table_well_formed(TABLE);
 }
 

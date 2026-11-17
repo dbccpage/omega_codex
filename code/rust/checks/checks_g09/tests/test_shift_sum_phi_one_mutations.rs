@@ -47,6 +47,11 @@ const TABLE: &[Mutation] = &[
         "theorem tri_cost : Cost3 triState (3 + 2 * 1) := by",
         "theorem tri_cost : Cost3 triState (3 + 2 * 0) := by",
     ),
+    (
+        "M08_swap_table_repaired_where_phi1_is_least",
+        "    (∀ g, 2 ≤ shiftSum swapState g) ∧ shiftSum swapState (fun _ => 0) = 2 ∧",
+        "    (∀ g, 2 ≤ shiftSum swapState g) ∧ shiftSum swapState (fun x => (x : Int)) = 0 ∧",
+    ),
 ];
 
 fn harness() -> Harness {
@@ -55,7 +60,7 @@ fn harness() -> Harness {
 
 #[test]
 fn mutation_anchors_occur_exactly_once() {
-    assert_eq!(TABLE.len(), 7);
+    assert_eq!(TABLE.len(), 8);
     harness().assert_table_well_formed(TABLE);
 }
 

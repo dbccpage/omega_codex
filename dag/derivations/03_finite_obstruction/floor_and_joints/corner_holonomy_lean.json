@@ -1,12 +1,12 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/CornerHolonomy.lean",
-  "source_sha256": "a6ea820034bbef00941ccc1d49fd906bbc074202d911e0306a3086e375da05f5",
+  "source_sha256": "26ca8e3ac83de5b7ae248d04525e85c03a3fac63fe3d1213150409243dadbbd1",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 8,
+  "theorems_checked": 16,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -15,11 +15,19 @@
     "fold_transports": [],
     "corner_holonomy_turns": [],
     "fold_holonomy_trivial": [],
-    "corners_agree_on_face": [],
+    "corners_inverse_on_face": [],
+    "among_mem": [],
+    "cubeTurns_closed": [],
+    "face_stabiliser": [],
+    "xTurns_commute": [],
+    "word_mem_cubeTurns": [],
+    "fixing_ex_is_x_turn": [],
+    "face_holonomies_commute": [],
+    "corner_words": [],
     "hinges_do_not_commute": [],
     "two_hinge_loop_axis": [],
     "cube_turn_count": [],
-    "deficit_matches_holonomy": []
+    "deficit_as_turn": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

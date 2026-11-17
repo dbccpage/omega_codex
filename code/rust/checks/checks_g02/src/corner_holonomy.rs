@@ -78,3 +78,24 @@ pub fn order(a: &M3, limit: u32) -> Option<u32> {
     }
     None
 }
+
+/// Every product of `gens` (the empty product included), found by closing `{1}` under left
+/// multiplication; `None` on overflow or if more than `limit` maps appear.
+pub fn generated(gens: &[M3], limit: usize) -> Option<Vec<M3>> {
+    let mut found = vec![ONE];
+    let mut next = 0;
+    while next < found.len() {
+        let a = found[next];
+        next += 1;
+        for g in gens {
+            let p = mul(g, &a)?;
+            if !found.contains(&p) {
+                if found.len() == limit {
+                    return None;
+                }
+                found.push(p);
+            }
+        }
+    }
+    Some(found)
+}
