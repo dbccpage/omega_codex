@@ -3444,6 +3444,7 @@ The 2736 non-perfected nodes include the following records.
 | `OWE-9000` | `PEEL-ONE-FORM-CANDIDATE-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | None | None | Open bridge proof obligation (OWE-9000). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-9010` | `SEQUENTIAL-RETENTION-EVERY-LATER-REPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | None | Open bridge proof obligation (OWE-9010). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-9300` | `FOLD-TRANSPORT-RULE` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-9300). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-9301` | `SHIFT-SUM-PHI1-NON-ANTISYMMETRIC` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-9301). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-9030` | `REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | None | None | Open bridge proof obligation (OWE-9030). Awaiting constructive discharge or minimal-premise reduction. |
 
 ### Group 3.4: OWED Discharged Historical Obligations (43 Nodes)
@@ -6873,6 +6874,7 @@ The 2736 non-perfected nodes include the following records.
 | `DER-11300` | `SHIFT-SUM-PHI1-TRANSLATION` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ShiftSumPhiOne` | 20 | 4 scripts | `NON_PERFECTED` |
 | `DER-11301` | `CORNER-FRAME-HOLONOMY` | `DERIVED` | `DERIVED_CONDITIONALLY` | `WitnessedDifference.CornerHolonomy` | 8 | 4 scripts | `NON_PERFECTED` |
 | `OWE-9300` | `FOLD-TRANSPORT-RULE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-9301` | `SHIFT-SUM-PHI1-NON-ANTISYMMETRIC` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-11020` | `HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.HarmonicResidualL1` | 15 | 2 scripts | `PERFECTED` |
 | `DER-11021` | `OBSERVER-CENSUS-SMALL-CARRIERS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverCensus` | 9 | 2 scripts | `PERFECTED` |
 | `DER-11030` | `REPAIR-COST-LINEAR-PIECES` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RepairPieces` | 18 | 2 scripts | `PERFECTED` |

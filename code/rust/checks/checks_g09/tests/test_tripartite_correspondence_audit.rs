@@ -51,12 +51,12 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3368);
+    assert_eq!(summary["total_nodes"], 3369);
     assert_eq!(summary["perfected_count"], 624);
     assert_eq!(summary["conditionally_perfected_count"], 8);
-    assert_eq!(summary["non_perfected_count"], 2736);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 744, "OWED": 2614, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 13922);
+    assert_eq!(summary["non_perfected_count"], 2737);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 744, "OWED": 2615, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 13934);
     assert_eq!(summary["lean_formalized_total_modules"], 551);
     assert_eq!(summary["unique_rust_checks"], 489);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 244);
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 624);
     assert_eq!(cond_perfected.len(), 8);
-    assert_eq!(non_perfected.len(), 2736);
+    assert_eq!(non_perfected.len(), 2737);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));

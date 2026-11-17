@@ -146184,7 +146184,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves",
       "current_coverage": {
-        "lean_theorems_count": 20,
+        "lean_theorems_count": 21,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/shift_sum_phi_one.rs",
           "code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs",
@@ -146194,7 +146194,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -146205,7 +146205,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 4, Outgoing edges: 1.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 2.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
@@ -146234,7 +146234,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "title": "Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges",
       "current_coverage": {
-        "lean_theorems_count": 8,
+        "lean_theorems_count": 19,
         "rust_checks": [
           "code/rust/checks/checks_g02/src/corner_holonomy.rs",
           "code/rust/checks/checks_g02/tests/test_corner_holonomy.rs",
@@ -146301,6 +146301,45 @@
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
         "integration_seams": "Incoming edges: 1, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-9301": {
+      "id": "OWE-9301",
+      "code": "SHIFT-SUM-PHI1-NON-ANTISYMMETRIC",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "Least shift sum against Phi_1 for tables that are not antisymmetric",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
