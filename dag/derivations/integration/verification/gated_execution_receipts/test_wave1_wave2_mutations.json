@@ -20,12 +20,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "4c0808bca103cb9dc20cbb6dab3af38c491917ca",
+  "commit": "7b0506928e79235a43569bff29b6ca0442ad73b3",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.97.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-16T10:56:29+00:00",
+  "recorded_at": "2026-11-17T23:24:02+00:00",
   "exit_code": 0,
   "tests_run": 5,
   "failures": 0,
@@ -34,9 +34,9 @@
   "result": "PASS",
   "bound_sha256": {
     "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs": "e3e167c2340d5cc6e24e902f2b32e9caac8e9824857b426edf9a9dad77491536",
-    "dag/derivations/11_registered_modules/fermat_primes/lean.json": "92cdf378d6a56f7aaad78f91277ded28cf5656bba56f7efb017c6a9c43eabb24",
-    "dag/derivations/11_registered_modules/incremental_f2_repair/lean.json": "634fb0584625bfa1d7fb035e12047b2dea2b717e4fd992e3b242b571d4060c22",
-    "dag/derivations/11_registered_modules/witnessed_package_composition/lean.json": "fe3beb19d4a4719fce6577f25b006895530d984cb8fb7efc7e30f10439832a99",
+    "dag/derivations/11_registered_modules/fermat_primes/lean.json": "134563d487650c6e2e3fd019d8a26f3510d7db358124d3cf912eb4db0ec411c6",
+    "dag/derivations/11_registered_modules/incremental_f2_repair/lean.json": "2919a58933e9a672102e52418718001976efefc22843d8ebe2ee2b1a314b13bf",
+    "dag/derivations/11_registered_modules/witnessed_package_composition/lean.json": "f790862c5b5e1f6abbf247178b7cd472f76179dfbf708cc45bce88ac4f990024",
     "lean4/Computation/CircuitCounting.lean": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
     "lean4/Computation/PolyTimeClasses.lean": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
     "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",

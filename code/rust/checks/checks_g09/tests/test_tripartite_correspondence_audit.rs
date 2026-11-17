@@ -52,19 +52,19 @@ fn schema_and_summary_totals() {
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
     assert_eq!(summary["total_nodes"], 3413);
-    assert_eq!(summary["perfected_count"], 689);
+    assert_eq!(summary["perfected_count"], 687);
     assert_eq!(summary["conditionally_perfected_count"], 9);
-    assert_eq!(summary["non_perfected_count"], 2715);
+    assert_eq!(summary["non_perfected_count"], 2717);
     assert_eq!(summary["bucket_counts"], json!({"DERIVED": 771, "OWED": 2632, "IMAGINED": 10}));
     assert_eq!(summary["lean_formalized_total_theorems"], 15147);
     assert_eq!(summary["lean_formalized_total_modules"], 574);
     assert_eq!(summary["unique_rust_checks"], 525);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 244);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 96);
-    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 139);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 98);
+    assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 137);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1172);
+    assert_eq!(summary["rust_files_present"], 1173);
     assert_eq!(summary["rust_mechanized_nodes_count"], 309);
 }
 
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 689);
+    assert_eq!(perfected.len(), 687);
     assert_eq!(cond_perfected.len(), 9);
-    assert_eq!(non_perfected.len(), 2715);
+    assert_eq!(non_perfected.len(), 2717);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -138,11 +138,13 @@ fn non_perfected_derived_baseline() {
     // conditionally perfected; a CRLF checkout records them GATED_RECEIPT_STALE.
     // DER-10601 (InstitutionsCore) is a cognitive-warfare source Lean module with a receipt and no
     // crate test that exercises a Rust twin of it.
+    // DER-04 and TFQ-0003 carry claim_alignment MISMATCH (external review 2026-11-17): the
+    // statement is not what the cited Lean gives, so the audit does not perfect them.
     assert_eq!(
         derived_non_perfected,
         [
-            "DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
-            "DER-38", "DER-51", "DER-114", "DER-115", "DER-208", "DER-214", "DER-219", "DER-340",
+            "DER-04", "DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24",
+            "DER-38", "DER-51", "TFQ-0003", "DER-114", "DER-115", "DER-208", "DER-214", "DER-219", "DER-340",
             "DER-363", "DER-800", "DER-801", "DER-802", "DER-803", "DER-804", "DER-805", "DER-806",
             "DER-807", "DER-808", "DER-809", "DER-810", "DER-811", "DER-812", "DER-9130", "DER-9131",
             "DER-9141", "DER-9142", "DER-9143", "DER-9702", "DER-9704", "DER-9705", "DER-9706", "DER-9719",
