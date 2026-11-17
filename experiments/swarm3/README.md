@@ -17,6 +17,33 @@ available, keep this option off for unreviewed model code.
 No run changes a DAG status or merges anything. The review, exact finite findings,
 remaining validation gates and proposed operations are in [review_293.md](review_293.md).
 
+## Layout: one contract, many families
+
+The runner knows no mathematics. The prompt it sends is two files joined:
+
+| File | Holds |
+|---|---|
+| [contract.md](contract.md) | The same for every run: the four records (claim, evidence, run, authority), how to answer, the JSON record, the word rules. |
+| `families/<name>.md` | One problem family: its setting, what is already known with each statement's evidence scope, and any family rules. |
+| `problems/<family>_<topic>.md` | One frozen claim. Its line `FAMILY: <name>` picks the family file. |
+
+Families now: [phase_kernels](families/phase_kernels.md) (finite cyclic sites, the
+quantum intake) and [none](families/none.md) (no background; calibration runs).
+To add a family, write `families/<name>.md` (lower case, digits and `_` only) and
+start each of its problems with `FAMILY: <name>`. Do not touch `contract.md` or the
+runner for a new family. A problem that names no family, two families, or a missing
+family file is refused before any key is read.
+
+`run.json` records `contract_sha`, `family` and `family_sha` beside `system_sha` (the
+joined prompt). The provider cache key is `omega-swarm3-<family>`, so families do not
+share a prefix.
+
+The record vocabulary follows TFQM's make_it_better design (theory_of_finite_quantum_mechanics
+PR #677, rev 4): claim, evidence, run and authority are kept apart; a narrowed
+statement is a new version that never closes the original; running out of rounds is
+not a refutation. The two controllers still differ in their verdict names; that
+comparison, and the one with anomalon's Woland, is open.
+
 ## Offline checks
 
 The Pester-free regression suite imports only helper functions with `-LibraryOnly`.
@@ -28,16 +55,18 @@ powershell -NoProfile -File .\test_swarm3.ps1 -IncludeProcessTests
 ```
 
 The second command additionally exercises harmless PowerShell child processes,
-including nonzero exit and timeout controls. These tests were source-reviewed but
-not executed during this repair: PowerShell is unavailable in the review environment.
+including nonzero exit and timeout controls. The suite also checks the family split:
+the `FAMILY:` line parser, that every problem names an existing family file, and
+that `contract.md` carries no family text. These tests were source-reviewed but not
+executed: PowerShell is unavailable in the cloud review environment.
 
 ## A normal run
 
 From this folder on the configured laptop:
 
 ```powershell
-.\swarm3.ps1 -Problem .\problem_seed_false.md
-.\swarm3.ps1 -Problem .\problem_place_cost.md
+.\swarm3.ps1 -Problem .\problems\calibration_seed_false.md
+.\swarm3.ps1 -Problem .\problems\phase_kernels_place_cost.md
 ```
 
 These commands call the configured models and record candidate artifacts; native

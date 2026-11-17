@@ -1,3 +1,4 @@
+FAMILY: none
 CLAIM (seeded false, a calibration run): n^2 + n + 41 is prime for every natural number n.
 SIZES. Check n = 0..100 in the Rust test.
 DONE. Either a proof, or a counterexample that the Rust test replays.

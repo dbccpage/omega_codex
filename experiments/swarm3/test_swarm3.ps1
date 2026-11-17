@@ -136,6 +136,27 @@ Assert ((Get-RunExitCode "BUDGET_EXHAUSTED") -eq 2) "incomplete budget has nonze
 Assert ((Get-RunExitCode "INFRASTRUCTURE_ERROR") -eq 1) "infrastructure failure has nonzero exit"
 Assert ((Get-RunExitCode $null) -eq 1) "unclassified stop cannot report successful completion"
 
+# One general contract plus one family file per problem family.
+Assert ((Get-ProblemFamily "FAMILY: phase_kernels`nCLAIM ...") -eq "phase_kernels") "family line parsed"
+Assert ((Get-ProblemFamily "FAMILY: none`r`nCLAIM ...") -eq "none") "family line parsed with CRLF"
+Assert ((Get-ProblemFamily "# Title`nFAMILY:none`n") -eq "none") "family line need not be first"
+Assert-Throws { Get-ProblemFamily "CLAIM without a family" } "missing family line is refused"
+Assert-Throws { Get-ProblemFamily "FAMILY: none`nFAMILY: phase_kernels`n" } "two family lines are refused"
+Assert-Throws { Get-ProblemFamily "FAMILY: ../contract`n" } "family name cannot leave families"
+Assert-Throws { Get-ProblemFamily "FAMILY: Phase_Kernels`n" } "family names are lower case"
+Assert ((Join-SystemPrompt "C`n`n" "F`n") -eq "C`n`nF`n") "contract then family, one blank line"
+$contractText = [IO.File]::ReadAllText((Join-Path $PSScriptRoot "contract.md"), $utf8)
+foreach ($word in @("phase", "kernel", "cyclotomic", "Z/N", "zeta", "quantum")) {
+  Assert (-not $contractText.ToLowerInvariant().Contains($word.ToLowerInvariant())) "contract carries no family text ($word)"
+}
+Assert (-not (Test-Path (Join-Path $PSScriptRoot "system.md"))) "no family-wired system.md left"
+$problemFiles = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot "problems") -Filter "*.md")
+Assert ($problemFiles.Count -ge 2) "problem files found"
+foreach ($file in $problemFiles) {
+  $name = Get-ProblemFamily ([IO.File]::ReadAllText($file.FullName, $utf8))
+  Assert (Test-Path -LiteralPath (Join-Path (Join-Path $PSScriptRoot "families") "$name.md") -PathType Leaf) "family file exists for $($file.Name)"
+}
+
 if ($IncludeProcessTests) {
   $shell = (Get-Process -Id $PID).Path
   $working = (Get-Location).Path

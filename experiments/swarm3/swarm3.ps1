@@ -284,6 +284,17 @@ function Select-ReviewedFinal($rows) {
   if ($eligible.Count -eq 1) { return @{ final = $eligible[0]; alternatives = @() } }
   return @{ final = $null; alternatives = $eligible }
 }
+function Get-ProblemFamily([string]$text) {
+  # A problem names its family on one line: "FAMILY: <name>" (families\<name>.md) or "FAMILY: none".
+  $all = [regex]::Matches($text, '(?m)^FAMILY:')
+  if ($all.Count -gt 1) { throw "Problem declares more than one FAMILY line." }
+  $m = [regex]::Match($text, '(?m)^FAMILY:[ \t]*([a-z0-9_]+)[ \t]*\r?$')
+  if (-not $m.Success) { throw "Problem must declare one line 'FAMILY: <name>' (families\<name>.md), or 'FAMILY: none'." }
+  return $m.Groups[1].Value
+}
+function Join-SystemPrompt([string]$contract, [string]$familyText) {
+  return $contract.TrimEnd() + "`n`n" + $familyText.TrimEnd() + "`n"
+}
 function Get-RunExitCode($stop) {
   if ($stop -in @("ROUND_LIMIT", "STALLED")) { return 0 }
   if ($stop -eq "BUDGET_EXHAUSTED") { return 2 }
@@ -293,8 +304,13 @@ function Get-RunExitCode($stop) {
 # No key, problem, network, filesystem writes, or subprocesses above this boundary.
 if ($LibraryOnly) { return }
 if (-not $Problem) { throw "Supply -Problem, or use -LibraryOnly for offline helper tests." }
-$system = [IO.File]::ReadAllText((Join-Path $PSScriptRoot "system.md"), $utf8)
 $task = [IO.File]::ReadAllText((Resolve-Path $Problem).Path, $utf8)
+$contract = [IO.File]::ReadAllText((Join-Path $PSScriptRoot "contract.md"), $utf8)
+$family = Get-ProblemFamily $task
+$familyPath = Join-Path (Join-Path $PSScriptRoot "families") "$family.md"
+if (-not (Test-Path -LiteralPath $familyPath -PathType Leaf)) { throw "Unknown family '$family': add families\$family.md first." }
+$familyText = [IO.File]::ReadAllText($familyPath, $utf8)
+$system = Join-SystemPrompt $contract $familyText
 $toolchainPath = Join-Path $PSScriptRoot "..\..\lean-toolchain"
 $expectedLeanVersion = $null
 if (Test-Path $toolchainPath) {
@@ -308,6 +324,7 @@ $run = [IO.Path]::GetFullPath((Join-Path $Out $runId))
 $cacheDirectory = Join-Path $PSScriptRoot "cache"
 $null = New-Item -ItemType Directory -Force -Path $run, $cacheDirectory
 $R = [ordered]@{ run_id = $runId; schema = "omega.swarm3.run.v2"; claim_v1_sha = (H $task); system_sha = (H $system)
+  contract_sha = (H $contract); family = $family; family_sha = (H $familyText)
   harness_sha = (H ([IO.File]::ReadAllText($PSCommandPath, $utf8))); expected_lean_version = $expectedLeanVersion
   models = @{ sol = $Sol; astra = $Astra; effort = $Effort; falsifier_effort = $FalsifierEffort }
   execute_candidates = [bool]$ExecuteCandidates; isolation = "NOT_PROVIDED_BY_THIS_HARNESS"
@@ -324,7 +341,7 @@ function AskMany($items, [int]$ReserveLaunches = 0) {
   if (@($items.tag | Select-Object -Unique).Count -ne $items.Count) { throw "INFRASTRUCTURE_ERROR (duplicate request tags)" }
   foreach ($item in $items) {
     $body = [ordered]@{ model = $item.model; instructions = $system; input = $item.text; reasoning = [ordered]@{ effort = $item.effort }
-      max_output_tokens = $MaxOutputTokens; prompt_cache_key = "omega-phase-kernels" } | ConvertTo-Json -Depth 8 -Compress
+      max_output_tokens = $MaxOutputTokens; prompt_cache_key = "omega-swarm3-$family" } | ConvertTo-Json -Depth 8 -Compress
     $requestSha = H $body; $cachePath = Join-Path $cacheDirectory "$requestSha.json"
     W (Join-Path $run "$($item.tag).request.json") $body
     $cached = $null

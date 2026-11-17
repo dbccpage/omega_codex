@@ -388,7 +388,7 @@ terms rename of the DAG schema (#288), which landed on main as a76e3013, so it i
 unblocked. `PlaceCostP5.lean` and `place_cost_p5.rs` (§6) came from the review, not the
 swarm, and go with them. Section 6 now
 answers the fixed-coordinate question negatively and records the full p = 5
-canonical census. `experiments/swarm3/problem_place_cost.md` fixes the broader
+canonical census. `experiments/swarm3/problems/phase_kernels_place_cost.md` fixes the broader
 family and asks what survives beyond that checked finite scope.
 
 ## Appendix: the scratch check

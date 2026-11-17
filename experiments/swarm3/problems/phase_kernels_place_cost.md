@@ -1,3 +1,4 @@
+FAMILY: phase_kernels
 # Place-dependent kernels: next finite classification
 
 This replaces the earlier p=5 fixed-coordinate question, which has an explicit
