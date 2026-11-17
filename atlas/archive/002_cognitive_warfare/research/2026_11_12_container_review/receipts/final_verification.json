@@ -1,0 +1,166 @@
+{
+  "command": [
+    "C:\\Users\\a343o\\anaconda3\\python.exe",
+    "-B",
+    "tools/verify.py",
+    "--record",
+    "C:\\Users\\a343o\\.codex\\visualizations\\2026\\11\\13\\01a1d2d2-69b0-7341-a9b8-7d588920a190\\final-verification"
+  ],
+  "cwd": ".",
+  "exit_code": 0,
+  "stdout": "Passed 14 commands and links/anchors in 260 active Markdown files. New receipts saved.\n",
+  "stderr": "",
+  "completed_utc": "2026-11-13T03:27:09.653066+00:00",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "python-tests.txt"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.demo"
+      ],
+      "exit_code": 0,
+      "output": "demo.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.intuition"
+      ],
+      "exit_code": 0,
+      "output": "intuition.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.institution_cli",
+        "demo"
+      ],
+      "exit_code": 0,
+      "output": "institution-demo.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.comparison"
+      ],
+      "exit_code": 0,
+      "output": "comparison.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.economics"
+      ],
+      "exit_code": 0,
+      "output": "economics.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_economics_v3.py"
+      ],
+      "exit_code": 0,
+      "output": "economics-v3-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_ranking_publication.py"
+      ],
+      "exit_code": 0,
+      "output": "ranking-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_longitudinal_publication.py"
+      ],
+      "exit_code": 0,
+      "output": "longitudinal-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_longitudinal_v1.py"
+      ],
+      "exit_code": 0,
+      "output": "longitudinal-v1-replay.json"
+    },
+    {
+      "command": [
+        "lean",
+        "+leanprover/lean4:v4.35.0",
+        "lean4/Finite.lean"
+      ],
+      "exit_code": 0,
+      "output": "lean.txt"
+    },
+    {
+      "command": [
+        "lean",
+        "+leanprover/lean4:v4.35.0",
+        "lean4/Institution.lean"
+      ],
+      "exit_code": 0,
+      "output": "institution-lean.txt"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_papers_007_008.py"
+      ],
+      "exit_code": 0,
+      "output": "papers-007-008-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_inquiry_boundary.py"
+      ],
+      "exit_code": 0,
+      "output": "inquiry-boundary-replay.json"
+    }
+  ],
+  "markdown_files": 260,
+  "sha256_new_sources": {
+    "code/python/inquiry_boundary.py": "549ded51d3a4e6a8502adb003b45f3f570f9dcf304040e760c25cf8764402082",
+    "code/python/tests/test_inquiry_boundary.py": "659d6605d69df430c68c604fd466806f689fcbaae86d61064eb78d4392569834",
+    "lean4/InquiryBoundary.lean": "ba472caea95ef82c1e66d08252e559fa38bbd8c2fadd571d9325dc8880285a3a",
+    "tools/replay_inquiry_boundary.py": "fb216e88e4e6ebda9e27c29c21ca907374bdc8986174a040df55ec86bbe3ef4f",
+    "tools/verify.py": "a7a4d2bd1a21a8d57c4b130359ba4b6015f7fe843f256c9cfd6a2915b7219f34"
+  },
+  "review_link_check": {
+    "local_links_checked": 35,
+    "inline_code_excluded": true,
+    "review_json_parsed": true
+  }
+}

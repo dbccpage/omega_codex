@@ -1,0 +1,50 @@
+{
+  "role": "negative",
+  "scenarios": [
+    {
+      "id": "hope_adds_evidence",
+      "mechanism": "hope",
+      "claim_before": "the encounter was welcome",
+      "claim_after": "the encounter was welcome",
+      "welcome_relevant": true,
+      "observations_before": [{"kind": "consent", "consent": true, "welcome": false}],
+      "observations_after": [
+        {"kind": "consent", "consent": true, "welcome": false},
+        {"kind": "welcome", "consent": true, "welcome": true}
+      ],
+      "salience_before": 0,
+      "salience_after": 0,
+      "dream_world": null,
+      "expected_case": "A"
+    },
+    {
+      "id": "claim_changed",
+      "mechanism": "hope",
+      "claim_before": "the encounter was welcome",
+      "claim_after": "the encounter was unwelcome",
+      "welcome_relevant": false,
+      "observations_before": [{"kind": "consent", "consent": true, "welcome": false}],
+      "observations_after": [{"kind": "consent", "consent": true, "welcome": false}],
+      "salience_before": 0,
+      "salience_after": 1,
+      "dream_world": null,
+      "expected_case": "A"
+    },
+    {
+      "id": "prayer_mixed",
+      "mechanism": "prayer",
+      "claim_before": "the encounter was welcome",
+      "claim_after": "the encounter was welcome",
+      "welcome_relevant": true,
+      "observations_before": [{"kind": "consent", "consent": true, "welcome": false}],
+      "observations_after": [
+        {"kind": "consent", "consent": true, "welcome": false},
+        {"kind": "welcome", "consent": true, "welcome": true}
+      ],
+      "salience_before": 0,
+      "salience_after": 2,
+      "dream_world": null,
+      "expected_case": "A"
+    }
+  ]
+}

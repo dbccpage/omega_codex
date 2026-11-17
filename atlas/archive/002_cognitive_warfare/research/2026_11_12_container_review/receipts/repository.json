@@ -1,0 +1,10 @@
+{
+  "command": [
+    "C:\\Users\\a343o\\anaconda3\\python.exe",
+    "-B",
+    "tools/verify.py"
+  ],
+  "exit_code": 0,
+  "stdout": "Passed 13 commands and links/anchors in 260 active Markdown files. No receipts rewritten.\n",
+  "stderr": ""
+}

@@ -1,0 +1,5 @@
+'WTFATA.no_carrier_independent_interpretation' does not depend on any axioms
+'WTFATA.carrier_selection_suffices' does not depend on any axioms
+'WTFATA.selected_carrier_suffices' does not depend on any axioms
+'WTFATA.no_transport_accept_reject' does not depend on any axioms
+'WTFATA.no_comm_accept_reject' does not depend on any axioms
