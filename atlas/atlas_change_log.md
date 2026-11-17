@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Cognitive warfare M16 to M35
+
+[DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+
+Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no Rust check under code/rust stay owed. The five core-Rat Lean files and the Institution module stay owed. The three Python replays are ported to Rust in code/cognitive_warfare and checked by the crate test papers_009_011.rs and two replay bins; [OWE-8033](atlas_claim_ledger.md#owe-8033) records the port and stays open, because crate tests are not admitted as Rust checks.
+
 ## Certification sweep 2026-11-17
 
 The [certification sweep](atlas_claim_ledger.md#certification-sweep-2026-11-17) checked every cited Lean theorem mechanically (names, axioms) and read 41 sampled nodes against their theorem types. The default Lean build now covers all 56 cited modules it missed. [TFQ-0676](atlas_claim_ledger.md#tfq-0676), [DER-65](atlas_claim_ledger.md#der-65), [TFQ-0595](atlas_claim_ledger.md#tfq-0595), [TFQ-0326](atlas_claim_ledger.md#tfq-0326), [TFQ-0619](atlas_claim_ledger.md#tfq-0619), [TFQ-0658](atlas_claim_ledger.md#tfq-0658), [TFQ-0666](atlas_claim_ledger.md#tfq-0666), [DER-208](atlas_claim_ledger.md#der-208) and [DER-801](atlas_claim_ledger.md#der-801) were restated to say what their theorems carry. The new Rust bin `next_owed` writes [dag/next_owed.md](../dag/next_owed.md), the ready frontier of open obligations by spine rung.

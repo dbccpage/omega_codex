@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+  "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pairs_satisfiable": [],
+    "singleton_projections_full": [],
+    "no_global_assignment": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

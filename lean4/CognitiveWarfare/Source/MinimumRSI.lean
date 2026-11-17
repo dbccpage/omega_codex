@@ -1,5 +1,3 @@
-import Std.Tactic
-
 namespace MinimumRSI
 
 inductive Instruction where

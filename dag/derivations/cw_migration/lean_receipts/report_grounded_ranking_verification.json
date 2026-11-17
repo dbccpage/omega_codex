@@ -1,0 +1,122 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+  "source_sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collision_excludes_dominance": [],
+    "adjacent_implies_pairwise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grounded_trace_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinct_reports_have_index_rank": [
+      "propext"
+    ],
+    "trace_rank_iff_distinct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grounded_trace_carrier_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_order_agrees": [],
+    "grounding_iff_report_factor": [],
+    "report_factor_unique_on_image": [],
+    "report_order_strict": [],
+    "failed_step_before_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_into_repeat_can_improve": [],
+    "admitted_prefix_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admission_fails_by_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admission_fails_by_combined_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "combined_admission_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_prefix_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charged_count_within_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_admission_fails_by_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_admission_combined_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncharged_chain_bypasses_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_admission_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decision_tick_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hold_sync_first_refusal_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hold_sync_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hold_sync_refusal_can_be_fresh": [],
+    "untimed_admission_can_wait": [
+      "propext",
+      "Quot.sound"
+    ],
+    "covered_uniform_sync_repeats": [
+      "Quot.sound"
+    ],
+    "uniform_sync_first_failure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_sync_skip_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_sync_clipped_first_failure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_sync_refusal_routes": [
+      "propext"
+    ],
+    "uniform_sync_order_can_fail_before_lag": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

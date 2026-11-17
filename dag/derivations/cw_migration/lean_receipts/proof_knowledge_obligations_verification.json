@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
+  "source_sha256": "60d613cde603338b9473e6905af9be24c1b34d2763d6b03f2d1368b5fdaee48e",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "empty_never_supported": [],
+    "matched_positive_supported": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matched_negative_refutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conflicting_observations_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "release_requires_mandate": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
