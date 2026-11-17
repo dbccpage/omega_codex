@@ -213,7 +213,7 @@ mod tests {
             {"from":"DER-1","to":"OWE-2","kind":"derives"},
             {"from":"OWE-1","to":"OWE-2","kind":"motivates_bridge"},
             {"from":"OWE-2","to":"OWE-3","kind":"extends_to"},
-            {"from":"OWE-4","to":"DER-1","kind":"requires_admission"}]}"#);
+            {"from":"OWE-4","to":"DER-1","kind":"supplies_terms"}]}"#);
         let spine = dag(r#"{"assignments":{"OWE-1":"R2"}}"#);
         let f = frontier(&d, &spine).unwrap();
         let ready: Vec<&str> = f.ready.values().flatten().map(|r| r.id.as_str()).collect();

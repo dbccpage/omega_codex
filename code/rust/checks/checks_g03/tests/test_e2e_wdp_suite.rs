@@ -674,7 +674,7 @@ fn bucket_counts() -> (usize, usize, usize) {
 }
 
 fn admission_edges() -> usize {
-    dag().g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("requires_admission")).count()
+    dag().g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("supplies_terms")).count()
 }
 
 fn summary(key: &str) -> Option<i64> {
@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 14376);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 14437);
 }
 
 #[test]
@@ -1132,7 +1132,7 @@ fn tier1_f13_module_receipt_census() {
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(14376));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(14437));
 }
 
 #[test]
@@ -1475,8 +1475,8 @@ fn tier2_f12_boundary_no_node_named_owe_99() {
 }
 
 #[test]
-fn tier2_f12_boundary_admissions_catalog_providers_are_owe_or_img() {
-    for (adm, provider) in dag().g("admissions_catalog").members() {
+fn tier2_f12_boundary_terms_catalog_providers_are_owe_or_img() {
+    for (adm, provider) in dag().g("terms_catalog").members() {
         assert!(text(provider).starts_with("OWE-") || text(provider).starts_with("IMG-"), "{adm}");
     }
 }
@@ -1684,7 +1684,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (574, 14376));
+    assert_eq!((inventory().len(), total), (574, 14437));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");

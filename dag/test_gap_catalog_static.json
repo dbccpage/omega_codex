@@ -78,7 +78,7 @@
         "dag/derivation_dag.json",
         "dag/tripartite_correspondence_audit.json"
       ],
-      "description": "(1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their unpriced_inputs_or_admissions (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).",
+      "description": "(1) DER-22 is marked DERIVED_CONDITIONALLY on open bridge OWE-08. DER-49 derives directly from DER-22, yet DER-49 is classified as unconditionally PERFECTED without inheriting OWE-08 or an incoming admission edge. (2) 51 of 56 DERIVED nodes drop transitive OWED admission dependencies from their holds_on (such as OWE-02 S1-S3 substrate, declared only on DER-01 and DER-02).",
       "epistemic_impact": "Downstream derivations appear unconditionally established despite depending transitively on open bridge debts or unpriced foundational admissions.",
       "remediation": "Compute transitive closures of admission dependencies during DAG validation and propagate open bridge debts downstream."
     },
@@ -91,7 +91,7 @@
       ],
       "description": "Open bridge obligations OWE-05 (diamond-to-root gap), OWE-06 (genesis-to-window gap), and OWE-10 (infinite completion) have zero outgoing edges in dag/derivation_dag.json. Downstream nodes bypass them completely by assuming restricted finite carriers without explicit graph dependency edges.",
       "epistemic_impact": "The DAG topology masks open foundational debts by isolating bridge nodes rather than explicitly wiring them to consumers.",
-      "remediation": "Connect open bridge obligations to their downstream recipient nodes with explicit requires_admission or motivates_bridge edges."
+      "remediation": "Connect open bridge obligations to their downstream recipient nodes with explicit supplies_terms or motivates_bridge edges."
     },
     {
       "id": "VULN-08",

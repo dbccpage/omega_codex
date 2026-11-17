@@ -302,7 +302,7 @@ fn check_global(w: &World) {
         assert!(!note.trim().is_empty(), "{from} -> {to} has no note");
         assert_clean_prose(&format!("{from} -> {to} note"), note);
         if from == "OWE-01" {
-            assert_eq!(kind, "requires_admission");
+            assert_eq!(kind, "supplies_terms");
             assert!(note.contains("does not place the node on rungs R1 through R7"), "{to}");
             assert!(got.insert((from.to_string(), to.to_string(), kind.to_string())), "{to} has two admissions");
             continue;
@@ -312,7 +312,7 @@ fn check_global(w: &World) {
     let mut expect: BTreeSet<(String, String, String)> =
         LINKS.iter().map(|(f, t, k)| (f.to_string(), t.to_string(), k.to_string())).collect();
     for s in &SPECS {
-        expect.insert(("OWE-01".into(), s.id.into(), "requires_admission".into()));
+        expect.insert(("OWE-01".into(), s.id.into(), "supplies_terms".into()));
     }
     assert_eq!(got, expect, "m9 links");
     for (id, _, _) in DISCHARGED {
@@ -421,8 +421,8 @@ fn require_node(id: &str) {
     assert_eq!(n.g("layer").as_str(), Some("4_LOCAL_GLOBAL_AND_L1_GEOMETRY"), "{id}");
     assert!(n.g("code").as_str().unwrap_or("").starts_with("SNF-M9-"), "{id} code");
     assert_eq!(strings(n.g("research_map_refs")), vec!["INTAKE-2026-11-16".to_string()]);
-    assert_eq!(strings(n.g("unpriced_inputs_or_admissions")), vec!["S0_lean_core_host".to_string()]);
-    assert!(n.g("defines_admissions").items().is_empty(), "{id} must not declare admissions");
+    assert_eq!(strings(n.g("holds_on")), vec!["S0_lean_core_host".to_string()]);
+    assert!(n.g("defines_terms").items().is_empty(), "{id} must not declare admissions");
     let art = n.g("artifacts");
     assert_eq!(art.g("lean_file").as_str(), Some(lean_file), "{id}");
     assert_eq!(art.g("lean_module").as_str(), Some(module), "{id}");
