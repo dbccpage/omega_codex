@@ -5,7 +5,7 @@
   "integrated_base_commit": "763ced20af01ada5e7c3a9604e3a8d52e731e46f",
   "implementation_commit": "2adcbf28db664cdd58c3036748e7c11ff93855c1",
   "source_manifest_path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
-  "source_manifest_sha256": "4585c1239c9a1cb1875a8fce70e902aa8a92e2223eb33b6a82f387ac213d8ec9",
+  "source_manifest_sha256": "fc4b292a838abdf0677e6ac0e3ce2031f00705176b780b7a394c7a32213ec3dc",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "scope": "Finite partitions and uniform-control conditional FTC on the unit interval over a supplied decidably linearly ordered field",
   "theorem_audit": {

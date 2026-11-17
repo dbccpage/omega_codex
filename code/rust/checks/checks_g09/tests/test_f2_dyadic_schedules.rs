@@ -175,7 +175,7 @@ fn source_custody_and_anchors() {
     }
     assert_eq!(m["cofinal_rat_schedule_constructed"], true);
     let mut expected: std::collections::BTreeSet<String> = [
-        "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g09/src/lean_mutation.rs",
         "code/rust/checks/checks_g09/src/textscan.rs",
         "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",

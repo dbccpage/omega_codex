@@ -11,7 +11,7 @@
   "theorem_count": 106,
   "inputs": [
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
-      "sha256": "dcbb570a4df34432b3beb627039091f3ffd5002974e82152aa49363e5e3090c2"
+      "sha256": "d5816bf098e7267f40fa3a84617084ccbbc3be08bae2225e30b2b000b19d6190"
     },
     {
       "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",

@@ -554,31 +554,31 @@
     ],
     "preserved_files": [
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
         "tree_sha": "b54b939befe91bde489cb50e614d1bf449e62007",
         "local_sha": "b54b939befe91bde489cb50e614d1bf449e62007",
         "matches": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
         "tree_sha": "a01ab2c243c62504e3679ab337091f6374dad996",
         "local_sha": "a01ab2c243c62504e3679ab337091f6374dad996",
         "matches": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
         "tree_sha": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe",
         "local_sha": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe",
         "matches": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "tree_sha": "bdfb01be230816d7d5fd635868c67646e4ced123",
         "local_sha": "bdfb01be230816d7d5fd635868c67646e4ced123",
         "matches": true
       },
       {
-        "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "tree_sha": "37cbb4dece3f463619d2422abbc32b9114c49a54",
         "local_sha": "37cbb4dece3f463619d2422abbc32b9114c49a54",
         "matches": true
@@ -632,12 +632,12 @@
     },
     {
       "path": "dag/derivations/09_information/der_9127/evidence/source_custody.json",
-      "sha256": "6a5e2b1236b072d6bbfcfdbf75741325c20f530ee20be701f23c2cfd55550c84",
+      "sha256": "aba3cc1417c30bcfbed7bb31f5556160a93ebfa6deb4820892d8b2ed9271c3e7",
       "bytes": 4693
     },
     {
       "path": "dag/derivations/09_information/der_9127/evidence/validation.json",
-      "sha256": "25c44aebf8a7fcab9500ded569c24d28ae79619103da90ac8bf80e11a3a45e2d",
+      "sha256": "22a803b840c7f59b19b8a53d96e1151bb2891712b9dd829831b10c26b24d29a3",
       "bytes": 25964
     },
     {
@@ -649,38 +649,38 @@
   "published_source_comparison": [
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "matches": true
     }
   ],
   "validation": {
     "path": "dag/derivations/09_information/der_9127/evidence/validation.json",
-    "sha256": "25c44aebf8a7fcab9500ded569c24d28ae79619103da90ac8bf80e11a3a45e2d",
+    "sha256": "22a803b840c7f59b19b8a53d96e1151bb2891712b9dd829831b10c26b24d29a3",
     "snapshot": {
       "schema": "omega_codex.lggr_f3_single_crossing_validation/1",
       "status": "LOCAL_VERIFIED_CONDITIONAL_DERIVATION",
@@ -690,31 +690,31 @@
       "published_source_comparison": [
         {
           "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
-          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
           "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
-          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
           "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
           "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
           "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-          "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+          "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
           "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
           "matches": true
         }
@@ -767,7 +767,7 @@
         "bound_inputs": 10,
         "note": "The registry conservatively identifies the shared mutation Harness as gated; these four tests run unconditionally. This receipt records actual execution at clean committed source inputs."
       },
-      "source_custody_sha256": "6a5e2b1236b072d6bbfcfdbf75741325c20f530ee20be701f23c2cfd55550c84",
+      "source_custody_sha256": "aba3cc1417c30bcfbed7bb31f5556160a93ebfa6deb4820892d8b2ed9271c3e7",
       "comparison": {
         "path": "dag/derivations/09_information/der_9127/evidence/comparison.tsv",
         "sha256": "cdfce7c0d1247465a8e43b7a4978c7e5d9089173485c23dda716b0cd002fe715",

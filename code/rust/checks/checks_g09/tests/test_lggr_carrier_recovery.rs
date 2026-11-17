@@ -3,7 +3,7 @@ use codex_check_common::{repo_root, sha256_hex};
 use checks_g09::lean_mutation::{run_captured, Compiled};
 use std::{env, fs, path::Path, process::Command, time::{Duration, SystemTime, UNIX_EPOCH}};
 const DIR: &str = "dag/derivations/09_information/lggr_carrier_recovery";
-const ARCHIVE: &str = "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4";
+const ARCHIVE: &str = "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4";
 // These literals are bound by the standard execution receipt through this test file.
 // Editing a separate manifest cannot silently change the checked proof/oracle/source inputs.
 const PINNED_LF_INPUTS: &[(&str, &str)] = &[
@@ -16,9 +16,9 @@ const PINNED_LF_INPUTS: &[(&str, &str)] = &[
     ("lean-toolchain", "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
 ];
 const PINNED_RAW_SOURCES: &[(&str, &str)] = &[
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean", "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean", "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
 ];
 fn lean(root: &Path, scratch: &Path, args: &[&str]) -> Compiled {
     let mut cmd = Command::new("lean");

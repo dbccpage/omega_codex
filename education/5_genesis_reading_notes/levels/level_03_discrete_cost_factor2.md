@@ -26,7 +26,7 @@ last_verified: 2026-10-11
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing).
+**Package:** [`genesis_ongoing`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing).
 
 ![Level 03: fewest changes, claim D8](../_images/genesis_ongoing_03_discrete_cost_factor2.svg)
 
@@ -48,9 +48,9 @@ The research notes in `research/notes.md` (Note 3) and `research/third/reading_t
 
 ## Files
 
-- [`paper/claim_ledger.md`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/paper/claim_ledger.md)
-- [`lean4/H3V7N5QF/Paths.lean`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean)
-- [`code/xry/cost.py`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/code/xry/cost.py)
-- [`research/notes.md`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/research/notes.md)
-- [`research/third/reading_the_seed.md`](/atlas/archive/finite_obstruction_calculus/genesis_ongoing/research/third/reading_the_seed.md)
+- [`paper/claim_ledger.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/paper/claim_ledger.md)
+- [`lean4/H3V7N5QF/Paths.lean`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/lean4/H3V7N5QF/Paths.lean)
+- [`code/xry/cost.py`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/code/xry/cost.py)
+- [`research/notes.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/research/notes.md)
+- [`research/third/reading_the_seed.md`](/atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing/research/third/reading_the_seed.md)
 

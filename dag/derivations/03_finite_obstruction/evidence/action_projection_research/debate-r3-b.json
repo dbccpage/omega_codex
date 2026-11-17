@@ -5,7 +5,7 @@
   "finish": "completed",
   "agent_path": "/root/astra_max_final_review",
   "prompt_file": "debate-r3-b.prompt.md",
-  "prompt_sha256": "1c97be09957681cb8f10aafe0f1be82e615a9ebced50d5d4e17a2ae879ac18f3",
+  "prompt_sha256": "a6abaad433b1cd31881460d21b43052dee5c65aa7870a4a8e10129ac630412ca",
   "answer_file": "debate-r3-b.answer.md",
-  "answer_sha256": "a733daeecc8fbbd6a1cc66d9a605d7c222aa8eaa2d8cbbbc7e3f08c011ee8ba5"
+  "answer_sha256": "4cdf831bcf8d7b1e8ef05a1b2ccc19586ae0b3080fd53c2c366d6f704160696b"
 }

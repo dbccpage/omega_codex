@@ -32,7 +32,7 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs": "2cdd5062cc31e2741e7b9bd13138dbf27b834f5921561206a1827afa8a362549",
+    "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs": "5790806f09c1ed3749cd24288b91eda79cc7a4345a7574a6f5fa0b8e1688af6f",
     "dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json": "4d615f6a0a566413ce6410a4b9a2cd5311c4bf4c5b7054436318fee28111526f",
     "dag/derivations/09_information/der_9101/evidence/lean.json": "00c1c9284052446eaf8a7d1a7804f38b43ff0db3da4a734d9c19f6cf2cc98020",
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",

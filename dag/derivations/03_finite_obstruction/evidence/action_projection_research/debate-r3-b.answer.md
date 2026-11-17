@@ -6,7 +6,7 @@
 
 I read all 1,699 lines of the authoritative round-three prompt. Its SHA-256 is:
 
-    1c97be09957681cb8f10aafe0f1be82e615a9ebced50d5d4e17a2ae879ac18f3
+    a6abaad433b1cd31881460d21b43052dee5c65aa7870a4a8e10129ac630412ca
 
 The input contains proposals and previous critiques, not participant A's concurrent final response. “Revised hypotheses” here means qualifications justified by the supplied exchange. I do not attribute an unseen concession or final theorem to A.
 

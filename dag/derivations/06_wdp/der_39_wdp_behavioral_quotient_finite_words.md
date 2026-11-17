@@ -54,7 +54,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This node traces the greatest behavioral congruence and minimal quotient of the exact-readout case of WDP-CH03-O01. [Archived Appendix I.1](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
+This node traces the greatest behavioral congruence and minimal quotient of the exact-readout case of WDP-CH03-O01. [Archived Appendix I.1](../../../atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
 
 ### 1.2 Formal Mathematical Statement
 For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.

@@ -20479,14 +20479,14 @@
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
             "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.yaml",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/release_identity.json"
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction_claim_ledger.yaml",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/release_review.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/release_identity.json"
           ],
           "research_map_refs": [
             "N08",
@@ -21313,9 +21313,9 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/critical_window.json",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md"
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/critical_window.json",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md"
           ],
           "research_map_refs": [
             "N08",
@@ -21471,10 +21471,10 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
-            "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md"
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md",
+            "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/release_review.md"
           ],
           "research_map_refs": [
             "N08",
@@ -56997,8 +56997,8 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-            "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-            "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
+            "atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+            "atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md"
           ],
           "research_map_refs": [
             "N14",

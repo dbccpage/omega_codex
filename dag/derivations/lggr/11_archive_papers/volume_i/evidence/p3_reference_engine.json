@@ -82,7 +82,7 @@
   "scope": "Typed Rust implementation and source-bound finite checks for the reference engine. No theorem of all-input Python/Rust equivalence, evaluator adequacy or real analysis.",
   "source_custody": {
     "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody.json",
-    "sha256": "7b871df157159fcb87bb96bfbe786199ea2190240c284fbc07fd75dd85902b35",
+    "sha256": "c6cb20348c8e108912661b6c077bca78e2456cda6652e8e0056b4ad30da40ceb",
     "files": 45,
     "all_bindings_verified": true,
     "original_receipt_preserved": true
@@ -312,7 +312,7 @@
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json",
-      "sha256": "3070a9152a2e83c05985a071a90f07cc325fd3352db374ee2f59d2069d75694d",
+      "sha256": "53ab0e3f821951dfc082d14c8f2ee65bcf0db73d3cfad40144f29244c9bcc2e8",
       "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json"
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json",
-      "sha256": "3c31612296f24903f5808d399a285f3fedbc2df41149c0f74d7399cc12d635d1",
+      "sha256": "77baa93a87b8a10dbf99549a57efc889f9a11215b1523f9111242861bb715208",
       "url": "https://github.com/dbccpage/omega_codex/blob/cf7518990996e22d556997f8f269307085471e4f/dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json"
     },
     {

@@ -36,7 +36,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This source record maps the greatest-invariant-relation clause of WDP-CH03-O01 to `greatest_invariant_relation`. [Archived Appendix I.1](../../../atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
+This source record maps the greatest-invariant-relation clause of WDP-CH03-O01 to `greatest_invariant_relation`. [Archived Appendix I.1](../../../atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
 
 ### 1.2 Formal Mathematical Statement
 This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.

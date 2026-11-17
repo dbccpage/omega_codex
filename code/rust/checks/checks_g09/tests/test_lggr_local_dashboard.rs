@@ -55,7 +55,7 @@ fn e3_exact_proof_reuse_and_custody() {
             p["sha256"].as_str().unwrap()
         );
     }
-    let source=norm("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean");
+    let source=norm("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean");
     let target = norm("lean4/WitnessedDifference/LggrILocalDashboard.lean");
     let old = &source[source.find("def singletonAllGreen").unwrap()
         ..source

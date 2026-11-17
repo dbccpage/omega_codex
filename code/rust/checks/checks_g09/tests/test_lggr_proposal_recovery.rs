@@ -3,7 +3,7 @@ use codex_check_common::{repo_root,sha256_hex};
 use checks_g09::lean_mutation::{run_captured,Compiled};
 use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPOCH}};
 const DIR:&str="dag/derivations/09_information/lggr_proposal_recovery";
-const ARCHIVE:&str="atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4";
+const ARCHIVE:&str="atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4";
 const LF_PINS:&[(&str,&str)]=&[
     ("dag/derivations/09_information/lggr_proposal_recovery/ProposalRecovery.lean","f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04"),
     ("dag/derivations/09_information/lggr_proposal_recovery/Oracle.lean","b98629dab87aefbd269d780831820b17e0224430b9977bbd6533339a8366efee"),
@@ -15,12 +15,12 @@ const LF_PINS:&[(&str,&str)]=&[
     ("code/rust/checks/checks_g09/src/lggr_epk/data.rs","93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"),
 ];
 const RAW_PINS:&[(&str,&str)]=&[
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean","33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean","46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean","aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean","3142e58a5a550a60cec4a6ddafe59b5ab9e7e3be7958f8d5d7daf33f160ee465"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean","0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db"),
-    ("atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean","d6b20aa4594ff27c596eb1df431e944f624740bef794e56ad5a6f6bf84dbdeda"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean","33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean","46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean","aa8ba48eb4138e337714c2d8ff50f13ea8cc3c4bcd47befdbb6c1c77a6bb06e6"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean","3142e58a5a550a60cec4a6ddafe59b5ab9e7e3be7958f8d5d7daf33f160ee465"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean","0493a3f2d7de33469c240c3e89172700d5e08ca79656a60daea0ec53fcb711db"),
+    ("atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean","d6b20aa4594ff27c596eb1df431e944f624740bef794e56ad5a6f6bf84dbdeda"),
 ];
 const SOURCE_ORDER:&[&str]=&["01_local_green_counterexample","02_delta_partition","03_kernel_composition","03b_product_of_sums","04_defect_corrected_kernel","05_proposal_weighted_composition"];
 fn lean(root:&Path,scratch:&Path,args:&[&str])->Compiled {

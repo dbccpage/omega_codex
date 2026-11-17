@@ -10,7 +10,7 @@
       "status": "completed",
       "reasoning": "high",
       "receipt": "sol-chunk-1.receipt.json",
-      "request_sha256": "407e46420451a9ac8292b22f5adbe3676d9b494a829354b7d835d307c8a5bfa0",
+      "request_sha256": "6c5b75152623628c30ec46b619790280706eead4b9d054e61eb9b5a7d2c99154",
       "usage": {
         "input_tokens": 54588,
         "input_tokens_details": {
@@ -34,7 +34,7 @@
       "status": "completed",
       "reasoning": "high",
       "receipt": "sol-chunk-2.receipt.json",
-      "request_sha256": "0e2e37761c263b2c9b4bfc429ef672fee7c8be38bc21a6e871f2e5765ccb3640",
+      "request_sha256": "56bea8cccd5bad67e607ee54d89c4a4b8ed6bd36dd34dcdd78aba9d5b36f2610",
       "usage": {
         "input_tokens": 47307,
         "input_tokens_details": {
@@ -58,7 +58,7 @@
       "status": "completed",
       "reasoning": "high",
       "receipt": "sol-chunk-3.receipt.json",
-      "request_sha256": "2cbb63a9672ccb471ce238746df442d17bd68aa5d8166bce6a96be04be38100b",
+      "request_sha256": "383185130de42417965a870ce8515afb8e58f4197fb8840db552296f9eb4ba50",
       "usage": {
         "input_tokens": 32483,
         "input_tokens_details": {
@@ -82,7 +82,7 @@
       "status": "completed",
       "reasoning": "high",
       "receipt": "sol-chunk-4.receipt.json",
-      "request_sha256": "1957b86d6f078ccb88a52e9c6de22cc9fda61e747ff0fa8111bb602a50fa3381",
+      "request_sha256": "1c1011227e99798fc53b98d2c918f5aafeb5c64fc9beb4557f9c88ed1d8f5e92",
       "usage": {
         "input_tokens": 52964,
         "input_tokens_details": {
@@ -130,7 +130,7 @@
       "status": "completed",
       "reasoning": "xhigh",
       "receipt": "astra-final.receipt.json",
-      "request_sha256": "bb06841bd1bfa88d12c4603bfacaa67d7dd8fdbe510b4d023fd8434b48c4c28d",
+      "request_sha256": "aafb3398c37a66ac014575f776fe8db34e1f204710fe3f0fbff88cdf703748ca",
       "usage": {
         "input_tokens": 161558,
         "input_tokens_details": {

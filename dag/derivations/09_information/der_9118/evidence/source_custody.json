@@ -13,19 +13,19 @@
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
       "bytes": 3314
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     },
@@ -37,85 +37,85 @@
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
       "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
       "bytes": 3951
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
       "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
       "bytes": 5729
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
       "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
       "bytes": 1872
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
       "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
       "bytes": 2746
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
       "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
       "bytes": 2488
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
       "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
       "bytes": 3891
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
       "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
       "bytes": 2333
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
       "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
       "bytes": 2782
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
       "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
       "bytes": 5141
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
       "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
       "bytes": 4176
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
       "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
       "bytes": 38627
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
       "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
       "bytes": 2596
     },
     {
       "source": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
-      "destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
       "bytes": 5059
     }
   ],
   "earlier_omega_root": {
-    "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+    "path": "atlas/archive/lggr_local_green_global_red/lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
     "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
     "unchanged": true
   },
@@ -123,31 +123,31 @@
     {
       "role": "source_pair_definitions",
       "text_lf": "def defectPacketWithLocal (t : EvalTriple) : DefectPacket × Bool :=\n  (defectPacket t, isLocalGreenTriple t)\n\ndef defectPacketWithGlobal (t : EvalTriple) : DefectPacket × Bool :=\n  (defectPacket t, isGlobalGreenTriple t)",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256_lf": "f3c3bd9cfa0e12b80791f7243c448e666d7a7cb8a20f0e06bfd2fddcdc148a76"
     },
     {
       "role": "source_leaf_proof",
       "text_lf": "theorem defect_packet_plus_local_determines_global\n    {x y : EvalTriple}\n    (hpacket : defectPacket x = defectPacket y)\n    (hlocal : isLocalGreenTriple x = isLocalGreenTriple y) :\n    isGlobalGreenTriple x = isGlobalGreenTriple y := by\n  have hpair : defectPacketWithLocal x = defectPacketWithLocal y := by\n    simp [defectPacketWithLocal, hpacket, hlocal]\n  have hdiag :=\n    (defect_packet_with_local_eq_iff_diagnostic_dashboard_zero x y).1 hpair\n  exact (diagnostic_dashboard_zero_iff_same_local_and_global x y).1 hdiag |>.2",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256_lf": "dd0d1f2aeea7e397234af506ef441227a12e77e81d535d829c304c9ed5823303"
     },
     {
       "role": "source_leaf_proof",
       "text_lf": "theorem defect_packet_plus_global_determines_local\n    {x y : EvalTriple}\n    (hpacket : defectPacket x = defectPacket y)\n    (hglobal : isGlobalGreenTriple x = isGlobalGreenTriple y) :\n    isLocalGreenTriple x = isLocalGreenTriple y := by\n  have hpair : defectPacketWithGlobal x = defectPacketWithGlobal y := by\n    simp [defectPacketWithGlobal, hpacket, hglobal]\n  have hdiag :=\n    (defect_packet_with_global_eq_iff_diagnostic_dashboard_zero x y).1 hpair\n  exact (diagnostic_dashboard_zero_iff_same_local_and_global x y).1 hdiag |>.1",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256_lf": "e729a2a52b3eb88cbb196a08a6e4b9a06abe3688a4ea32a117c67388a5371468"
     },
     {
       "role": "source_leaf_proof",
       "text_lf": "theorem defect_packet_with_local_factors_through_diagnostic_dashboard :\n    ∃ F :\n        OmegaCore.PrimitiveDifference.ResidualQuotient\n            diagnosticDashboardPrimitiveDifference → DefectPacket × Bool,\n      ∀ x : EvalTriple,\n        F (OmegaCore.PrimitiveDifference.classOf\n              diagnosticDashboardPrimitiveDifference x) =\n          defectPacketWithLocal x := by\n  refine\n    (OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacketWithLocal).2 ?_\n  intro x y hxy\n  exact\n    (defect_packet_with_local_eq_iff_diagnostic_dashboard_zero x y).2 hxy",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256_lf": "98bfb3a1538aec893bbdedae298c29afc2cc5925b08a1f996014a4e4a3b0ec04"
     },
     {
       "role": "source_leaf_proof",
       "text_lf": "theorem defect_packet_with_global_factors_through_diagnostic_dashboard :\n    ∃ F :\n        OmegaCore.PrimitiveDifference.ResidualQuotient\n            diagnosticDashboardPrimitiveDifference → DefectPacket × Bool,\n      ∀ x : EvalTriple,\n        F (OmegaCore.PrimitiveDifference.classOf\n              diagnosticDashboardPrimitiveDifference x) =\n          defectPacketWithGlobal x := by\n  refine\n    (OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacketWithGlobal).2 ?_\n  intro x y hxy\n  exact\n    (defect_packet_with_global_eq_iff_diagnostic_dashboard_zero x y).2 hxy",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256_lf": "8df758a0baea4dcdb070139ed8cd9b2e65b6da938ecf523280b6a42378428773"
     },
     {
@@ -161,7 +161,7 @@
     {
       "name": "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
       "role": "source_leaf_proof",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "original_text_lf": "theorem defect_packet_with_local_eq_iff_diagnostic_dashboard_zero\n    (x y : EvalTriple) :\n    defectPacketWithLocal x = defectPacketWithLocal y ↔\n      diagnosticDashboardPrimitiveDifference.ZeroRel x y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      defectPacketWithLocal,\n      defectPacket,\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      tripleEvaluatorDefect,\n      isEGDTriple,\n      isNGDTriple,\n      isPGDTriple,\n      isZDRTriple,\n      isNGD,\n      isPGD,\n      isZDR,\n      deltaEval,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ]",
       "original_sha256_lf": "8a925ffd1b8c0ee5002c1b16da8f65732798b3f87e98dbd97721e441bc1e05e6",
       "replacement_text_lf": "theorem defect_packet_with_local_eq_iff_diagnostic_dashboard_zero\n    (x y : EvalTriple) :\n    defectPacketWithLocal x = defectPacketWithLocal y ↔\n      diagnosticDashboardPrimitiveDifference.ZeroRel x y := by\n  change defectPacketWithLocal x = defectPacketWithLocal y ↔ sameDiagnosticDashboardDiff x y = true\n  rcases x with ⟨a,b,c⟩\n  rcases y with ⟨d,e,f⟩\n  cases a <;> cases b <;> cases c <;> cases d <;> cases e <;> cases f <;> decide",
@@ -175,7 +175,7 @@
     {
       "name": "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
       "role": "source_leaf_proof",
-      "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "original_text_lf": "theorem defect_packet_with_global_eq_iff_diagnostic_dashboard_zero\n    (x y : EvalTriple) :\n    defectPacketWithGlobal x = defectPacketWithGlobal y ↔\n      diagnosticDashboardPrimitiveDifference.ZeroRel x y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      defectPacketWithGlobal,\n      defectPacket,\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      tripleEvaluatorDefect,\n      isEGDTriple,\n      isNGDTriple,\n      isPGDTriple,\n      isZDRTriple,\n      isNGD,\n      isPGD,\n      isZDR,\n      deltaEval,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ]",
       "original_sha256_lf": "e7f318447eb3e550d30a35ee4b75ba663770f85cb1fbcb5e88d1fca69f9be965",
       "replacement_text_lf": "theorem defect_packet_with_global_eq_iff_diagnostic_dashboard_zero\n    (x y : EvalTriple) :\n    defectPacketWithGlobal x = defectPacketWithGlobal y ↔\n      diagnosticDashboardPrimitiveDifference.ZeroRel x y := by\n  change defectPacketWithGlobal x = defectPacketWithGlobal y ↔ sameDiagnosticDashboardDiff x y = true\n  rcases x with ⟨a,b,c⟩\n  rcases y with ⟨d,e,f⟩\n  cases a <;> cases b <;> cases c <;> cases d <;> cases e <;> cases f <;> decide",
@@ -380,7 +380,7 @@
   "archived_source_audit": {
     "full_leaf_text_lf": "def defectPacketWithLocal (t : EvalTriple) : DefectPacket × Bool :=\n  (defectPacket t, isLocalGreenTriple t)\n\ndef defectPacketWithGlobal (t : EvalTriple) : DefectPacket × Bool :=\n  (defectPacket t, isGlobalGreenTriple t)\n\ntheorem defect_packet_with_local_eq_iff_diagnostic_dashboard_zero\n    (x y : EvalTriple) :\n    defectPacketWithLocal x = defectPacketWithLocal y ↔\n      diagnosticDashboardPrimitiveDifference.ZeroRel x y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      defectPacketWithLocal,\n      defectPacket,\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      tripleEvaluatorDefect,\n      isEGDTriple,\n      isNGDTriple,\n      isPGDTriple,\n      isZDRTriple,\n      isNGD,\n      isPGD,\n      isZDR,\n      deltaEval,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ]\n\ntheorem defect_packet_with_global_eq_iff_diagnostic_dashboard_zero\n    (x y : EvalTriple) :\n    defectPacketWithGlobal x = defectPacketWithGlobal y ↔\n      diagnosticDashboardPrimitiveDifference.ZeroRel x y := by\n  rcases x with ⟨x1, x2, xg⟩\n  rcases y with ⟨y1, y2, yg⟩\n  cases x1 <;> cases x2 <;> cases xg <;>\n    cases y1 <;> cases y2 <;> cases yg <;>\n    simp [\n      defectPacketWithGlobal,\n      defectPacket,\n      OmegaCore.PrimitiveDifference.ZeroRel,\n      diagnosticDashboardPrimitiveDifference,\n      sameDiagnosticDashboardDiff,\n      tripleEvaluatorDefect,\n      isEGDTriple,\n      isNGDTriple,\n      isPGDTriple,\n      isZDRTriple,\n      isNGD,\n      isPGD,\n      isZDR,\n      deltaEval,\n      isLocalGreenTriple,\n      isGlobalGreenTriple,\n      localProduct,\n      b2i\n    ]\n\ntheorem defect_packet_plus_local_determines_global\n    {x y : EvalTriple}\n    (hpacket : defectPacket x = defectPacket y)\n    (hlocal : isLocalGreenTriple x = isLocalGreenTriple y) :\n    isGlobalGreenTriple x = isGlobalGreenTriple y := by\n  have hpair : defectPacketWithLocal x = defectPacketWithLocal y := by\n    simp [defectPacketWithLocal, hpacket, hlocal]\n  have hdiag :=\n    (defect_packet_with_local_eq_iff_diagnostic_dashboard_zero x y).1 hpair\n  exact (diagnostic_dashboard_zero_iff_same_local_and_global x y).1 hdiag |>.2\n\ntheorem defect_packet_plus_global_determines_local\n    {x y : EvalTriple}\n    (hpacket : defectPacket x = defectPacket y)\n    (hglobal : isGlobalGreenTriple x = isGlobalGreenTriple y) :\n    isLocalGreenTriple x = isLocalGreenTriple y := by\n  have hpair : defectPacketWithGlobal x = defectPacketWithGlobal y := by\n    simp [defectPacketWithGlobal, hpacket, hglobal]\n  have hdiag :=\n    (defect_packet_with_global_eq_iff_diagnostic_dashboard_zero x y).1 hpair\n  exact (diagnostic_dashboard_zero_iff_same_local_and_global x y).1 hdiag |>.1\n\ntheorem defect_packet_with_local_factors_through_diagnostic_dashboard :\n    ∃ F :\n        OmegaCore.PrimitiveDifference.ResidualQuotient\n            diagnosticDashboardPrimitiveDifference → DefectPacket × Bool,\n      ∀ x : EvalTriple,\n        F (OmegaCore.PrimitiveDifference.classOf\n              diagnosticDashboardPrimitiveDifference x) =\n          defectPacketWithLocal x := by\n  refine\n    (OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacketWithLocal).2 ?_\n  intro x y hxy\n  exact\n    (defect_packet_with_local_eq_iff_diagnostic_dashboard_zero x y).2 hxy\n\ntheorem defect_packet_with_global_factors_through_diagnostic_dashboard :\n    ∃ F :\n        OmegaCore.PrimitiveDifference.ResidualQuotient\n            diagnosticDashboardPrimitiveDifference → DefectPacket × Bool,\n      ∀ x : EvalTriple,\n        F (OmegaCore.PrimitiveDifference.classOf\n              diagnosticDashboardPrimitiveDifference x) =\n          defectPacketWithGlobal x := by\n  refine\n    (OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent\n      diagnosticDashboardPrimitiveDifference defectPacketWithGlobal).2 ?_\n  intro x y hxy\n  exact\n    (defect_packet_with_global_eq_iff_diagnostic_dashboard_zero x y).2 hxy",
     "full_leaf_sha256_lf": "a8a9d63d1247e56c0ae6abae3432433535b6382e7dc6c26a1cadaff9cc70d783",
-    "source_destination": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+    "source_destination": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
     "replay_source": "dag/derivations/09_information/der_9118/evidence/LegacyProofAudit.lean",
     "log": "dag/derivations/09_information/der_9118/evidence/legacy_proof_audit.txt",
     "theorems": 7,

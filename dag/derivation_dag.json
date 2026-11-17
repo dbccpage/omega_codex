@@ -329,7 +329,7 @@
         },
         {
           "path": "dag/derivations/archive_review/lggr_volume_i_f1/assessment.json",
-          "sha256": "0423a29577a4e814ae715c742a7cc2e4137d373540e453ad1c9acc59ea6f05b1"
+          "sha256": "116454679b2ed88a094283c5b361d13d7486046b9141096160675f30db7a942f"
         }
       ],
       "open": "Prospective held-out experiment with justified evaluators and frozen features remains absent from the assessed evidence. No F1 derivation or predictive improvement is asserted; no LGGR deletion is enabled."
@@ -352,7 +352,7 @@
         },
         {
           "path": "dag/derivations/archive_review/lggr_volume_i_p1/assessment.json",
-          "sha256": "4a4a6315febe097adf14be72bbaee1d3f9d11009632f765e239012321351ddf2"
+          "sha256": "5c22e23302c93345a683f008f8c73cffcffe51bd4458afffbc43b567cc4429c1"
         }
       ],
       "open": "Benchmark-specific evaluator split, reproducible Rust instrumentation and complete prospective held-out traces remain absent from the assessed evidence. No P1 derivation, experiment or LGGR deletion is asserted."
@@ -363,71 +363,71 @@
       "authority_effect": "None",
       "atlas": "atlas/atlas.md#projection-obstruction-v6-9-26-archive",
       "atlas_ledger": "atlas/atlas_claim_ledger.md#po000-v6926-archive-sync",
-      "archive_root": "atlas/archive/projection_obstruction/projection_obstruction_paper",
+      "archive_root": "atlas/archive/001_projection_obstruction/000_projection_obstruction",
       "release_version": "6.9.26",
       "code_version": "6.9.7",
       "source_basis": "theory_of_finite_quantum_mechanics/main@8a8c0e14e + unique projection_obstruction_taylor_review 117-circuit QPU design pilot",
       "artifacts": [
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction.md",
           "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.tex",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction.tex",
           "sha256": "02d45fcd9a12b63cb99684e91a6d076d06b7c6c83cf5d99c1da0396644aefdca"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.pdf",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction.pdf",
           "sha256": "cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac",
           "bytes": 500919,
           "pages": 84,
           "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt."
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.md",
           "sha256": "f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.tex",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.tex",
           "sha256": "08904780aca198cf77bc4fd3f83400bbff74b40de58fe9be29a492856d9778c0"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.pdf",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.pdf",
           "sha256": "1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682",
           "bytes": 69656,
           "pages": 6,
           "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt; embeds upstream 8a8c0e14e ReportLab cycle_comparison.pdf."
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/code/signed_cut_purity.py",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/signed_cut_purity.py",
           "sha256": "42dd892cbdbda3834e2ede86145baf486a56a0366044bca6614d2a88bd3b8b9e"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/lean4/SignedCutCycle.lean",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/lean4/SignedCutCycle.lean",
           "sha256": "4e59b808c083905d88bc78e722a78f5890264facbf35951deb7344a868c04a8a"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/entropy_taylor.rs",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/entropy_taylor.rs",
           "sha256": "e9c4749bf0a0a1b8a0982b64ef86b156a881797bac3fc23f1edb6a7dedb22be1"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/graph_state_timing.rs",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/graph_state_timing.rs",
           "sha256": "ff3c444be33d8443a61264530c7b57daa30d7ddb26fed3fdb39b4dfa806f9f0b"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/code/republication/qpu_experiment.py",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/republication/qpu_experiment.py",
           "sha256": "98a6c2476d1b85d9e31e4337963c8dd34d5274020d85697ce84edd5605a4e7d3"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
           "sha256": "d1b6001ddcc544b5c66086f508440f425ece1394362f72c009135240ee91a9f9"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_plan.json",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_plan.json",
           "sha256": "939913cc6f1e397ef7eaebf730afa04329af153556734a755634caa8254272ea"
         },
         {
-          "path": "atlas/archive/projection_obstruction/projection_obstruction_paper/dist/projection_obstruction_v6.9.26.zip",
+          "path": "atlas/archive/001_projection_obstruction/000_projection_obstruction/dist/projection_obstruction_v6.9.26.zip",
           "sha256": "35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9",
           "bytes": 6519862,
           "member_count": 246
@@ -17052,14 +17052,14 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
           "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.yaml",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/qpu_protocol.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/release_identity.json"
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/projection_obstruction_claim_ledger.yaml",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/release_review.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/release_identity.json"
         ]
       }
     },
@@ -17716,9 +17716,9 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/critical_window.json",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md"
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/critical_window.json",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md"
         ]
       }
     },
@@ -17823,10 +17823,10 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/physical_review_a/manuscript.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/republication_evidence/README.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/code/rust/README.md",
-          "atlas/archive/projection_obstruction/projection_obstruction_paper/docs/release_review.md"
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/republication_evidence/README.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/code/rust/README.md",
+          "atlas/archive/001_projection_obstruction/000_projection_obstruction/docs/release_review.md"
         ]
       }
     },
@@ -39498,8 +39498,8 @@
         ],
         "doc_refs": [
           "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-          "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-          "atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md"
+          "atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+          "atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/witnessed_difference_programme.md"
         ]
       }
     },

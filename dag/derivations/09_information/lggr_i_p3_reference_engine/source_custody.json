@@ -4,62 +4,62 @@
   "source_claim": "LGGR-PI-P3",
   "files": [
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
       "bytes": 48315,
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "bytes": 4847,
       "sha256": "f9fc845909961b87d6d2c7e0fec43a408c04ac58b51ec9e44a720cd764af128f"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "bytes": 61527,
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "bytes": 8973,
       "sha256": "e1e606f35ef59a0b5e515e908e586f5bac26b6055a39d8c7670fefaaa15e0e63"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "bytes": 5020,
       "sha256": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "bytes": 24581,
       "sha256": "cf27e616cb11f00579e3c639d916911e4298f600b93631cfc3c709c1dcd30ec8"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "bytes": 13421,
       "sha256": "b94b859f52d22b2f173a6007fdc1aea2c33ba0c7394455f2a0866fcfcc34c3b0"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "bytes": 10294,
       "sha256": "73530b1a27be9a2de076916d5ac405bb7e3be8a84f253169f6a168a9f9877ddc"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "bytes": 14519,
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
       "bytes": 32814,
       "sha256": "6be7f5194d4cc188852ecd8e785165a78b766019873a63a4aa7149540ad999a7"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
       "bytes": 844451,
       "sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776"
     },
     {
-      "path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
+      "path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
       "bytes": 5907,
       "sha256": "1a2b00097c50738c5a43980b23dad741b2d27fdb7c4e95afb57f412db593ac98"
     },
@@ -201,12 +201,12 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json",
       "bytes": 1146039,
-      "sha256": "3c31612296f24903f5808d399a285f3fedbc2df41149c0f74d7399cc12d635d1"
+      "sha256": "77baa93a87b8a10dbf99549a57efc889f9a11215b1523f9111242861bb715208"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json",
       "bytes": 179544,
-      "sha256": "3070a9152a2e83c05985a071a90f07cc325fd3352db374ee2f59d2069d75694d"
+      "sha256": "53ab0e3f821951dfc082d14c8f2ee65bcf0db73d3cfad40144f29244c9bcc2e8"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json",
@@ -221,18 +221,18 @@
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/execution/capture_driver.py.txt",
       "bytes": 7188,
-      "sha256": "919f8f471a27104fe0f20b49ee211efae233a8698f608a8373b6eaa4bb0a21e3"
+      "sha256": "5b736a54f453d6088297d8aef3cb434ca7f09aec65a2e3dcbfbd60fcba3f3c60"
     },
     {
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/execution/inventory_driver.py.txt",
       "bytes": 1970,
-      "sha256": "2c40e92dd8d165eea4554934a930d95e835adbf543b504f8580e807540905897"
+      "sha256": "f1c5c6650a8269d089e9f2f196029d18b8a3f523da8d0f219618cc199e8e82e0"
     }
   ],
   "original_lggr_comparison": [
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/epk_core.py",
       "lggr_bytes": 48315,
       "lggr_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
@@ -240,7 +240,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "lggr_bytes": 4847,
       "lggr_sha256": "f9fc845909961b87d6d2c7e0fec43a408c04ac58b51ec9e44a720cd764af128f",
       "omega_sha256": "f9fc845909961b87d6d2c7e0fec43a408c04ac58b51ec9e44a720cd764af128f",
@@ -248,7 +248,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "lggr_bytes": 61527,
       "lggr_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
@@ -256,7 +256,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "lggr_bytes": 8973,
       "lggr_sha256": "e1e606f35ef59a0b5e515e908e586f5bac26b6055a39d8c7670fefaaa15e0e63",
       "omega_sha256": "e1e606f35ef59a0b5e515e908e586f5bac26b6055a39d8c7670fefaaa15e0e63",
@@ -264,7 +264,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "lggr_bytes": 5020,
       "lggr_sha256": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0",
       "omega_sha256": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0",
@@ -272,7 +272,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "lggr_bytes": 24581,
       "lggr_sha256": "cf27e616cb11f00579e3c639d916911e4298f600b93631cfc3c709c1dcd30ec8",
       "omega_sha256": "cf27e616cb11f00579e3c639d916911e4298f600b93631cfc3c709c1dcd30ec8",
@@ -280,7 +280,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "lggr_bytes": 13421,
       "lggr_sha256": "b94b859f52d22b2f173a6007fdc1aea2c33ba0c7394455f2a0866fcfcc34c3b0",
       "omega_sha256": "b94b859f52d22b2f173a6007fdc1aea2c33ba0c7394455f2a0866fcfcc34c3b0",
@@ -288,7 +288,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "lggr_bytes": 10294,
       "lggr_sha256": "73530b1a27be9a2de076916d5ac405bb7e3be8a84f253169f6a168a9f9877ddc",
       "omega_sha256": "73530b1a27be9a2de076916d5ac405bb7e3be8a84f253169f6a168a9f9877ddc",
@@ -296,7 +296,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "lggr_bytes": 14519,
       "lggr_sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "omega_sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
@@ -304,7 +304,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
       "lggr_bytes": 32814,
       "lggr_sha256": "6be7f5194d4cc188852ecd8e785165a78b766019873a63a4aa7149540ad999a7",
       "omega_sha256": "6be7f5194d4cc188852ecd8e785165a78b766019873a63a4aa7149540ad999a7",
@@ -312,7 +312,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
       "lggr_bytes": 844451,
       "lggr_sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776",
       "omega_sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776",
@@ -320,7 +320,7 @@
     },
     {
       "source_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
       "lggr_bytes": 5907,
       "lggr_sha256": "1a2b00097c50738c5a43980b23dad741b2d27fdb7c4e95afb57f412db593ac98",
       "omega_sha256": "1a2b00097c50738c5a43980b23dad741b2d27fdb7c4e95afb57f412db593ac98",

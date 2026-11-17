@@ -102,8 +102,8 @@
     "image332",
     "image333"
   ],
-  "prompt_sha256": "98dbdd91b3e8e6ed1976dd479b4c6448bb88e1e643083359d58fc72d6e30c24d",
-  "request_sha256": "1957b86d6f078ccb88a52e9c6de22cc9fda61e747ff0fa8111bb602a50fa3381",
+  "prompt_sha256": "373eda92b39cf766c0a1abf08cb4ea818e565917d17b0518156522ee5e136d75",
+  "request_sha256": "1c1011227e99798fc53b98d2c918f5aafeb5c64fc9beb4557f9c88ed1d8f5e92",
   "model": "gpt-6.1-sol",
   "reasoning_effort": "high",
   "output_token_limit": 128000

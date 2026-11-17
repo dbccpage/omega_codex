@@ -261,7 +261,7 @@ $PA(1-P)=A\ne0$.
 ## 4. Evidence bindings
 
 Paths are relative to the monograph package
-[`witnessed_difference_programme/`](/atlas/archive/finite_obstruction_calculus/witnessed_difference_programme/).
+[`witnessed_difference_programme/`](/atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme/).
 Executable modules are under `code/witnessed_difference/`; tests are under
 `code/unit_tests/`, `code/integration_tests/`, and `code/injection_tests/`.
 

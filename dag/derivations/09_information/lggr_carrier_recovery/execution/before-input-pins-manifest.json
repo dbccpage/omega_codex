@@ -297,19 +297,19 @@
   "published_sources": [
     {
       "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "byte_identical": true
     },
     {
       "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
       "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
       "byte_identical": true
     },
     {
       "lggr_path": "atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
-      "omega_path": "atlas/archive/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "omega_path": "atlas/archive/lggr/papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
       "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
       "byte_identical": true
     }

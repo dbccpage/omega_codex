@@ -5,7 +5,7 @@
   "request_file": "astra-final.request.json",
   "response_file": "astra-final.response.json",
   "answer_file": "astra-final.answer.md",
-  "request_sha256": "bb06841bd1bfa88d12c4603bfacaa67d7dd8fdbe510b4d023fd8434b48c4c28d",
+  "request_sha256": "aafb3398c37a66ac014575f776fe8db34e1f204710fe3f0fbff88cdf703748ca",
   "response_sha256": "ae5d13edfccba1e33e174189090fc106fd048697a9c2ca4fff4d415cbc5d1877",
   "answer_sha256": "c3700da8aef2fbc355df9677bda3a2508d7c09b66a2e7d37e1ef6b18b3798ba5",
   "requested_model": "gpt-6-astra",
