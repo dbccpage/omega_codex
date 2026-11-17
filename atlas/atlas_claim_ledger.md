@@ -40105,6 +40105,7 @@ The container-review narrative, quantum-round essays, proposal notes, large-arch
 The contract nf.classical.1nf declares obligation 1nf.set_semantics_and_domain_admissibility with declared status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10051](#der-10051)
 
 <a id="owe-7001"></a>
 
@@ -40135,6 +40136,7 @@ The contract nf.classical.3nf declares obligation 3nf.zaniolo_membership with de
 The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependency_theorem with declared status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10053](#der-10053)
 
 <a id="owe-7004"></a>
 
@@ -40145,6 +40147,7 @@ The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependen
 The contract nf.classical.5nf declares obligation 5nf.fagin_project_join_theorem with declared status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10051](#der-10051)
 
 <a id="owe-7005"></a>
 
@@ -40165,7 +40168,7 @@ The contract nf.classical.6nf declares obligation 6nf.trivial_jd_characterizatio
 The contract nf.classical.bcnf declares obligation bcnf.functional_dependency_superkey_condition with declared status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The source Lean theorem bcnf_implies_3nf, recorded open as OWE-4378, shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [OWE-4378](#owe-4378)
+- Belongs next to: [OWE-4378](#owe-4378), [DER-10053](#der-10053)
 
 <a id="owe-7007"></a>
 
@@ -40206,6 +40209,7 @@ The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with
 The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10053](#der-10053)
 
 <a id="owe-7050"></a>
 
@@ -40320,7 +40324,7 @@ The contract nf.derivation.obnf declares this proof obligation, whitespace colla
 The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. DER-01 states that pairwise soundness of a relation is equivalent to its irreflexivity; the contract statement stays open here until it is matched to that theorem.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-01](#der-01)
+- Belongs next to: [DER-01](#der-01), [DER-10052](#der-10052)
 
 <a id="owe-7110"></a>
 
@@ -40381,7 +40385,7 @@ The contract nf.derivation.pdnf declares this proof obligation, whitespace colla
 The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-250](#der-250)
+- Belongs next to: [DER-250](#der-250), [DER-10052](#der-10052)
 
 <a id="owe-7116"></a>
 
@@ -40412,6 +40416,7 @@ The contract nf.derivation.rpnf declares this proof obligation, whitespace colla
 The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.first_separation_costs_two_items, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10052](#der-10052)
 
 <a id="owe-7119"></a>
 
@@ -40504,6 +40509,7 @@ The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: 
 The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.receipt_unverified_firewall, status theorem_shaped, ref ow/omega_engine_pfp_v0.2/grammar/README.md, section Source and wire boundaries. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10054](#der-10054)
 
 <a id="owe-7305"></a>
 
@@ -40544,6 +40550,7 @@ The contract nf.security.efnf declares this proof obligation, whitespace collaps
 The contract nf.operational.schema-totality declares this proof obligation, whitespace collapsed: id sql_totality.semantic_nf4_nf5_nf6, status open, statement Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10051](#der-10051)
 
 <a id="owe-7309"></a>
 
@@ -40715,6 +40722,7 @@ The contract nf.bridge.wir_relvar declares this proof obligation, whitespace col
 The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_exactness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.1. The index record is bqnf.obligation.boundary_exactness. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10052](#der-10052), [DER-10054](#der-10054)
 
 <a id="owe-7326"></a>
 
@@ -40725,6 +40733,7 @@ The contract nf.change.bqnf declares this proof obligation, whitespace collapsed
 The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_repair_soundness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.2. The index record is bqnf.obligation.boundary_repair_soundness. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10051](#der-10051), [DER-10052](#der-10052)
 
 <a id="owe-7600"></a>
 
@@ -40735,6 +40744,7 @@ The contract nf.change.bqnf declares this proof obligation, whitespace collapsed
 The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10053](#der-10053)
 
 <a id="owe-7601"></a>
 
@@ -40745,6 +40755,7 @@ The tower grammar module states Obligation #2: serialize composed after parse is
 The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10053](#der-10053)
 
 <a id="owe-7602"></a>
 
@@ -40775,6 +40786,7 @@ The tower grammar module states parsing law 6: the parser uses maximal recogniti
 The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10055](#der-10055)
 
 <a id="owe-7605"></a>
 
@@ -40785,6 +40797,7 @@ The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == ev
 The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10055](#der-10055)
 
 <a id="owe-7606"></a>
 
@@ -40795,6 +40808,7 @@ The wiring module states commutativity of the terminal severity join and commuta
 The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10055](#der-10055)
 
 <a id="owe-7607"></a>
 
@@ -40805,6 +40819,7 @@ The wiring module states Merkle loss-chain accumulation across multi-hop lossy p
 The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10055](#der-10055)
 
 <a id="owe-7608"></a>
 
@@ -40815,6 +40830,7 @@ The wiring module states fail-closed short-circuiting in a sequential compositio
 The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module in this repo states it.
 
 - Admissions: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Belongs next to: [DER-10055](#der-10055)
 
 <a id="owe-7999"></a>
 
@@ -41048,6 +41064,76 @@ On each shared fixture the finite checker in code/rust/checks/checks_g03/src/bqn
 - Rust modules: [code/rust/checks/checks_g03/src/bqnf_exactness.rs](../code/rust/checks/checks_g03/src/bqnf_exactness.rs)
 - Rust checks: [code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs](../code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs)
 - Document references: [dag/derivations/10_snf_retirement/m10_rust_python_checkers.md](../dag/derivations/10_snf_retirement/m10_rust_python_checkers.md), [dag/derivations/10_snf_retirement/source_file_receipts.md](../dag/derivations/10_snf_retirement/source_file_receipts.md)
+
+<a id="der-10051"></a>
+
+## DER-10051 · Rust port of the normal forms contract layer matches pinned Python outputs
+
+**DERIVED** · `RUST_VERIFIED` · Obstruction geometry
+
+The Rust module code/rust/checks/normal_forms/src/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Lean: no module.
+- Rust modules: [code/rust/checks/normal_forms/src/lib.rs](../code/rust/checks/normal_forms/src/lib.rs), [code/rust/checks/normal_forms/src/contracts/catalog.rs](../code/rust/checks/normal_forms/src/contracts/catalog.rs), [code/rust/checks/normal_forms/src/contracts/evaluator.rs](../code/rust/checks/normal_forms/src/contracts/evaluator.rs), [code/rust/checks/normal_forms/src/contracts/golden/contract_schema.rs](../code/rust/checks/normal_forms/src/contracts/golden/contract_schema.rs), [code/rust/checks/normal_forms/src/contracts/golden/definitions.rs](../code/rust/checks/normal_forms/src/contracts/golden/definitions.rs), [code/rust/checks/normal_forms/src/contracts/golden/lax.rs](../code/rust/checks/normal_forms/src/contracts/golden/lax.rs), [code/rust/checks/normal_forms/src/contracts/golden/mod.rs](../code/rust/checks/normal_forms/src/contracts/golden/mod.rs), [code/rust/checks/normal_forms/src/contracts/golden/standard_schema.rs](../code/rust/checks/normal_forms/src/contracts/golden/standard_schema.rs), [code/rust/checks/normal_forms/src/contracts/json.rs](../code/rust/checks/normal_forms/src/contracts/json.rs), [code/rust/checks/normal_forms/src/contracts/mod.rs](../code/rust/checks/normal_forms/src/contracts/mod.rs), [code/rust/checks/normal_forms/src/contracts/model.rs](../code/rust/checks/normal_forms/src/contracts/model.rs), [code/rust/checks/normal_forms/src/contracts/parser.rs](../code/rust/checks/normal_forms/src/contracts/parser.rs), [code/rust/checks/normal_forms/src/contracts/paths.rs](../code/rust/checks/normal_forms/src/contracts/paths.rs), [code/rust/checks/normal_forms/src/contracts/pyvalue.rs](../code/rust/checks/normal_forms/src/contracts/pyvalue.rs), [code/rust/checks/normal_forms/src/contracts/schema_totality.rs](../code/rust/checks/normal_forms/src/contracts/schema_totality.rs), [code/rust/checks/normal_forms/src/contracts/validate_v0.rs](../code/rust/checks/normal_forms/src/contracts/validate_v0.rs), [code/rust/checks/normal_forms/src/contracts/validate_v1.rs](../code/rust/checks/normal_forms/src/contracts/validate_v1.rs)
+- Rust checks: [code/rust/checks/normal_forms/tests/contracts_catalog.rs](../code/rust/checks/normal_forms/tests/contracts_catalog.rs), [code/rust/checks/normal_forms/tests/contracts_evaluator.rs](../code/rust/checks/normal_forms/tests/contracts_evaluator.rs), [code/rust/checks/normal_forms/tests/contracts_model.rs](../code/rust/checks/normal_forms/tests/contracts_model.rs), [code/rust/checks/normal_forms/tests/contracts_mutations.rs](../code/rust/checks/normal_forms/tests/contracts_mutations.rs), [code/rust/checks/normal_forms/tests/contracts_totality.rs](../code/rust/checks/normal_forms/tests/contracts_totality.rs)
+- Document references: [dag/derivations/10_snf_retirement/m13_rust_port.md](../dag/derivations/10_snf_retirement/m13_rust_port.md)
+
+<a id="der-10052"></a>
+
+## DER-10052 · Rust port of the normal forms cochain and BQNF layer matches pinned Python outputs
+
+**DERIVED** · `RUST_VERIFIED` · Obstruction geometry
+
+The Rust module code/rust/checks/normal_forms/src/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Lean: no module.
+- Rust modules: [code/rust/checks/normal_forms/src/cochain/bqnf_extrema.rs](../code/rust/checks/normal_forms/src/cochain/bqnf_extrema.rs), [code/rust/checks/normal_forms/src/cochain/bqnf_fsign.rs](../code/rust/checks/normal_forms/src/cochain/bqnf_fsign.rs), [code/rust/checks/normal_forms/src/cochain/bqnf_repair.rs](../code/rust/checks/normal_forms/src/cochain/bqnf_repair.rs), [code/rust/checks/normal_forms/src/cochain/bqnf_validator.rs](../code/rust/checks/normal_forms/src/cochain/bqnf_validator.rs), [code/rust/checks/normal_forms/src/cochain/evaluator.rs](../code/rust/checks/normal_forms/src/cochain/evaluator.rs), [code/rust/checks/normal_forms/src/cochain/fixture_ports.rs](../code/rust/checks/normal_forms/src/cochain/fixture_ports.rs), [code/rust/checks/normal_forms/src/cochain/mod.rs](../code/rust/checks/normal_forms/src/cochain/mod.rs), [code/rust/checks/normal_forms/src/cochain/pyval.rs](../code/rust/checks/normal_forms/src/cochain/pyval.rs), [code/rust/checks/normal_forms/src/cochain/relational_eval.rs](../code/rust/checks/normal_forms/src/cochain/relational_eval.rs), [code/rust/checks/normal_forms/src/cochain/rop.rs](../code/rust/checks/normal_forms/src/cochain/rop.rs), [code/rust/checks/normal_forms/src/cochain/sales_cochain.rs](../code/rust/checks/normal_forms/src/cochain/sales_cochain.rs), [code/rust/checks/normal_forms/src/cochain/sn_dispatch.rs](../code/rust/checks/normal_forms/src/cochain/sn_dispatch.rs), [code/rust/checks/normal_forms/src/cochain/sn_forms.rs](../code/rust/checks/normal_forms/src/cochain/sn_forms.rs), [code/rust/checks/normal_forms/src/cochain/store.rs](../code/rust/checks/normal_forms/src/cochain/store.rs)
+- Rust checks: [code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs](../code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs), [code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs](../code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs), [code/rust/checks/normal_forms/tests/cochain_fixtures.rs](../code/rust/checks/normal_forms/tests/cochain_fixtures.rs), [code/rust/checks/normal_forms/tests/cochain_normal_forms.rs](../code/rust/checks/normal_forms/tests/cochain_normal_forms.rs), [code/rust/checks/normal_forms/tests/cochain_pyval.rs](../code/rust/checks/normal_forms/tests/cochain_pyval.rs), [code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs](../code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs), [code/rust/checks/normal_forms/tests/cochain_rop.rs](../code/rust/checks/normal_forms/tests/cochain_rop.rs), [code/rust/checks/normal_forms/tests/cochain_sn_forms.rs](../code/rust/checks/normal_forms/tests/cochain_sn_forms.rs), [code/rust/checks/normal_forms/tests/cochain_store.rs](../code/rust/checks/normal_forms/tests/cochain_store.rs), [code/rust/checks/normal_forms/tests/cochain_streams.rs](../code/rust/checks/normal_forms/tests/cochain_streams.rs)
+- Document references: [dag/derivations/10_snf_retirement/m13_rust_port.md](../dag/derivations/10_snf_retirement/m13_rust_port.md)
+
+<a id="der-10053"></a>
+
+## DER-10053 · Rust port of the normal forms domain layer matches pinned Python outputs
+
+**DERIVED** · `RUST_VERIFIED` · Obstruction geometry
+
+The Rust module code/rust/checks/normal_forms/src/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Lean: no module.
+- Rust modules: [code/rust/checks/normal_forms/src/domain/asrf.rs](../code/rust/checks/normal_forms/src/domain/asrf.rs), [code/rust/checks/normal_forms/src/domain/contract_validation.rs](../code/rust/checks/normal_forms/src/domain/contract_validation.rs), [code/rust/checks/normal_forms/src/domain/contracts.rs](../code/rust/checks/normal_forms/src/domain/contracts.rs), [code/rust/checks/normal_forms/src/domain/error.rs](../code/rust/checks/normal_forms/src/domain/error.rs), [code/rust/checks/normal_forms/src/domain/examples.rs](../code/rust/checks/normal_forms/src/domain/examples.rs), [code/rust/checks/normal_forms/src/domain/mod.rs](../code/rust/checks/normal_forms/src/domain/mod.rs), [code/rust/checks/normal_forms/src/domain/nf_domain_index.rs](../code/rust/checks/normal_forms/src/domain/nf_domain_index.rs), [code/rust/checks/normal_forms/src/domain/pyfmt.rs](../code/rust/checks/normal_forms/src/domain/pyfmt.rs), [code/rust/checks/normal_forms/src/domain/quantum_forms.rs](../code/rust/checks/normal_forms/src/domain/quantum_forms.rs), [code/rust/checks/normal_forms/src/domain/reconciliation.rs](../code/rust/checks/normal_forms/src/domain/reconciliation.rs), [code/rust/checks/normal_forms/src/domain/relational.rs](../code/rust/checks/normal_forms/src/domain/relational.rs), [code/rust/checks/normal_forms/src/domain/relational_advanced.rs](../code/rust/checks/normal_forms/src/domain/relational_advanced.rs), [code/rust/checks/normal_forms/src/domain/relational_extensions.rs](../code/rust/checks/normal_forms/src/domain/relational_extensions.rs), [code/rust/checks/normal_forms/src/domain/scalar.rs](../code/rust/checks/normal_forms/src/domain/scalar.rs), [code/rust/checks/normal_forms/src/domain/topology.rs](../code/rust/checks/normal_forms/src/domain/topology.rs), [code/rust/checks/normal_forms/src/domain/tower/golden_corpus.rs](../code/rust/checks/normal_forms/src/domain/tower/golden_corpus.rs), [code/rust/checks/normal_forms/src/domain/tower/grammar.rs](../code/rust/checks/normal_forms/src/domain/tower/grammar.rs), [code/rust/checks/normal_forms/src/domain/tower/mod.rs](../code/rust/checks/normal_forms/src/domain/tower/mod.rs), [code/rust/checks/normal_forms/src/domain/tower/parser.rs](../code/rust/checks/normal_forms/src/domain/tower/parser.rs), [code/rust/checks/normal_forms/src/domain/tower_forms.rs](../code/rust/checks/normal_forms/src/domain/tower_forms.rs)
+- Rust checks: [code/rust/checks/normal_forms/tests/domain_contracts.rs](../code/rust/checks/normal_forms/tests/domain_contracts.rs), [code/rust/checks/normal_forms/tests/domain_forms_reference.rs](../code/rust/checks/normal_forms/tests/domain_forms_reference.rs), [code/rust/checks/normal_forms/tests/domain_relational_properties.rs](../code/rust/checks/normal_forms/tests/domain_relational_properties.rs), [code/rust/checks/normal_forms/tests/domain_relational_reference.rs](../code/rust/checks/normal_forms/tests/domain_relational_reference.rs), [code/rust/checks/normal_forms/tests/domain_research_forum.rs](../code/rust/checks/normal_forms/tests/domain_research_forum.rs), [code/rust/checks/normal_forms/tests/domain_tower_golden.rs](../code/rust/checks/normal_forms/tests/domain_tower_golden.rs)
+- Document references: [dag/derivations/10_snf_retirement/m13_rust_port.md](../dag/derivations/10_snf_retirement/m13_rust_port.md)
+
+<a id="der-10054"></a>
+
+## DER-10054 · Rust port of the normal forms multi-hop composition matches pinned Python outputs
+
+**DERIVED** · `RUST_VERIFIED` · Obstruction geometry
+
+The Rust module code/rust/checks/normal_forms/src/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Lean: no module.
+- Rust modules: [code/rust/checks/normal_forms/src/composition/examples.rs](../code/rust/checks/normal_forms/src/composition/examples.rs), [code/rust/checks/normal_forms/src/composition/ledger.rs](../code/rust/checks/normal_forms/src/composition/ledger.rs), [code/rust/checks/normal_forms/src/composition/mod.rs](../code/rust/checks/normal_forms/src/composition/mod.rs), [code/rust/checks/normal_forms/src/composition/pyhelp.rs](../code/rust/checks/normal_forms/src/composition/pyhelp.rs), [code/rust/checks/normal_forms/src/composition/relational_hop.rs](../code/rust/checks/normal_forms/src/composition/relational_hop.rs), [code/rust/checks/normal_forms/src/composition/stream_hops.rs](../code/rust/checks/normal_forms/src/composition/stream_hops.rs), [code/rust/checks/normal_forms/src/composition/transport_hops.rs](../code/rust/checks/normal_forms/src/composition/transport_hops.rs), [code/rust/checks/normal_forms/src/composition/watermark.rs](../code/rust/checks/normal_forms/src/composition/watermark.rs)
+- Rust checks: [code/rust/checks/normal_forms/tests/composition_examples.rs](../code/rust/checks/normal_forms/tests/composition_examples.rs), [code/rust/checks/normal_forms/tests/composition_multi_hop.rs](../code/rust/checks/normal_forms/tests/composition_multi_hop.rs)
+- Document references: [dag/derivations/10_snf_retirement/m13_rust_port.md](../dag/derivations/10_snf_retirement/m13_rust_port.md)
+
+<a id="der-10055"></a>
+
+## DER-10055 · Rust port of the normal forms IR layer matches pinned Python outputs
+
+**DERIVED** · `RUST_VERIFIED` · Obstruction geometry
+
+The Rust module code/rust/checks/normal_forms/src/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- Lean: no module.
+- Rust modules: [code/rust/checks/normal_forms/src/ir/kernel.rs](../code/rust/checks/normal_forms/src/ir/kernel.rs), [code/rust/checks/normal_forms/src/ir/lowering.rs](../code/rust/checks/normal_forms/src/ir/lowering.rs), [code/rust/checks/normal_forms/src/ir/mod.rs](../code/rust/checks/normal_forms/src/ir/mod.rs), [code/rust/checks/normal_forms/src/ir/pyrandom.rs](../code/rust/checks/normal_forms/src/ir/pyrandom.rs), [code/rust/checks/normal_forms/src/ir/subsumption.rs](../code/rust/checks/normal_forms/src/ir/subsumption.rs), [code/rust/checks/normal_forms/src/ir/wiring.rs](../code/rust/checks/normal_forms/src/ir/wiring.rs)
+- Rust checks: [code/rust/checks/normal_forms/tests/ir_kernel.rs](../code/rust/checks/normal_forms/tests/ir_kernel.rs), [code/rust/checks/normal_forms/tests/ir_lowering.rs](../code/rust/checks/normal_forms/tests/ir_lowering.rs), [code/rust/checks/normal_forms/tests/ir_pyrandom.rs](../code/rust/checks/normal_forms/tests/ir_pyrandom.rs), [code/rust/checks/normal_forms/tests/ir_subsumption.rs](../code/rust/checks/normal_forms/tests/ir_subsumption.rs), [code/rust/checks/normal_forms/tests/ir_wiring.rs](../code/rust/checks/normal_forms/tests/ir_wiring.rs)
+- Document references: [dag/derivations/10_snf_retirement/m13_rust_port.md](../dag/derivations/10_snf_retirement/m13_rust_port.md)
 
 <a id="der-10535"></a>
 
