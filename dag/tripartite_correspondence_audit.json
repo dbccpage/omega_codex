@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3352 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 661 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2683 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3354 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 662 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2684 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 661 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 276 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2588 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 662 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 277 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2589 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3352,
-    "perfected_count": 661,
+    "total_nodes": 3354,
+    "perfected_count": 662,
     "conditionally_perfected_count": 8,
-    "non_perfected_count": 2683,
+    "non_perfected_count": 2684,
     "bucket_counts": {
-      "DERIVED": 730,
-      "OWED": 2612,
+      "DERIVED": 731,
+      "OWED": 2613,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 725,
+      "lean_verified": 726,
       "lean_partial": 3,
-      "lean_missing": 2624,
-      "checks_present": 758,
-      "checks_missing": 2594,
-      "gated_nodes": 240,
-      "gated_execution_verified": 94,
+      "lean_missing": 2625,
+      "checks_present": 759,
+      "checks_missing": 2595,
+      "gated_nodes": 241,
+      "gated_execution_verified": 95,
       "gated_recorded_under_python": 143,
-      "rust_mechanized": 276,
-      "prose_documented": 3352,
+      "rust_mechanized": 277,
+      "prose_documented": 3354,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 743
+      "nodes_with_ungated_checks": 744
     },
-    "lean_formalized_total_theorems": 13811,
-    "lean_formalized_total_modules": 542,
-    "unique_rust_checks": 441,
-    "nodes_with_rust_checks_count": 758,
+    "lean_formalized_total_theorems": 13829,
+    "lean_formalized_total_modules": 543,
+    "unique_rust_checks": 443,
+    "nodes_with_rust_checks_count": 759,
     "rust_verified": true,
-    "rust_files_present": 1053,
-    "rust_mechanized_nodes_count": 276
+    "rust_files_present": 1056,
+    "rust_mechanized_nodes_count": 277
   },
   "perfected_nodes": [
     "DER-52",
@@ -713,7 +713,8 @@
     "DER-11010",
     "DER-704",
     "DER-11020",
-    "DER-11021"
+    "DER-11021",
+    "DER-11030"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -3408,7 +3409,8 @@
     "OWE-8029",
     "OWE-8030",
     "OWE-9000",
-    "OWE-9010"
+    "OWE-9010",
+    "OWE-9030"
   ],
   "nodes": [
     {
@@ -254564,6 +254566,181 @@
           ],
           "research_map_refs": [
             "N14"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11030",
+      "code": "REPAIR-COST-LINEAR-PIECES",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RepairPieces",
+          "source_file": "lean4/WitnessedDifference/RepairPieces.lean",
+          "receipt_file": "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 18,
+          "theorems": [
+            "signs_length",
+            "mem_signs",
+            "signs_sound",
+            "dot_le_sumAbs",
+            "signOf_length",
+            "signOf_isSign",
+            "dot_signOf",
+            "dot_self",
+            "dot_le_length",
+            "piece_strict",
+            "sumAbs_is_max_of_sign_pieces",
+            "sign_piece_needed",
+            "tri_pieces",
+            "theta_pieces",
+            "diamond_pieces",
+            "eight_pieces",
+            "k4_pieces",
+            "count_not_a_function_of_cycle_rank"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_repair_pieces.rs",
+            "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs",
+              "commit": "5fc2532cd456a926bead88fd8d29326efc45d963",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_repair_pieces_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_repair_pieces.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/repair_pieces.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/09_information/der_11030_repair_pieces.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N27"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-9030",
+      "code": "REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH",
+      "bucket": "OWED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-9030). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/09_information/der_11030_repair_pieces.md",
+            "atlas/atlas_claim_ledger.md"
+          ],
+          "research_map_refs": [
+            "N26"
           ],
           "all_docs_exist": true
         }

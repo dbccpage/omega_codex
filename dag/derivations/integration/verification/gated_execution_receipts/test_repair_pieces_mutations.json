@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs",
+  "nodes": [
+    "DER-11030"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_repair_pieces_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "5fc2532cd456a926bead88fd8d29326efc45d963",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-17T08:13:49+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs": "22d4e9c816f1a3c9517608fbb2b732a844fc0603eb067393ad3ae379117727ae",
+    "dag/derivations/09_information/lean_receipts/wdp_repair_pieces_verification.json": "a3cd039c063c2a0a6f590c2032bf3619af9f795466d12494c939d357622e8cd4",
+    "lean4/WitnessedDifference/RepairPieces.lean": "265524c6e65c4bbf017ebab072aaa7461f24ffdede3f04301ea7c3f8f69c4a9f"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
