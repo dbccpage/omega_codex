@@ -18,9 +18,12 @@ records a p = 5 counterexample from the review.
 Further review of the same PR distinguishes the reduced phase denominator from
 its numerator, supplies a self-composing p = 5 counterexample in the fixed shift
 coordinate, and records an exhaustive p = 5 reduction under diagonal gauge and
-global phase. The added Lean and Rust regressions are source-reviewed; native
-replay remains required because the review environment has neither toolchain.
-See `experiments/swarm3/review_293.md` for the exact verification boundary.
+global phase. All Lean and Rust files, including these regressions, were then
+replayed natively in the cloud box (2026-11-17, Lean 4.33.0, rustc 1.97.0): every Lean
+file checks with axioms within propext and Quot.sound, after one fix
+(`coefficient_phase_not_forced` needed `unfold WD` before `decide`), and every Rust
+test passes. The PowerShell suite of the swarm runner still has to run on the laptop.
+See `experiments/swarm3/review_293.md` for the verification record.
 
 ## 1. What the whiteboard path needs
 
@@ -261,7 +264,7 @@ The mixed differences at (0,0) and (0,1) are 2 and 4. Every fixed-coordinate
 `a(y−x)²+b(y−x)+f(y)−f(x)+g(x)` has constant mixed difference −2a, so this table is
 outside that family. The new `conjugated_*` Lean statements check finite count
 vectors and the obstruction; the two named Rust regressions replay mass keeping,
-all 25 square identities and the mixed differences. Their native replay is pending.
+all 25 square identities and the mixed differences. Both pass natively.
 
 The witness is inside the broader family when an arbitrary simultaneous site
 bijection is allowed. The translation operator must be transported with that
@@ -269,7 +272,7 @@ bijection if it is to describe the same coordinates. Also, diagonal conjugation
 is a change of basis, whereas an arbitrary onsite factor g changes the dynamics;
 these operations must not be conflated.
 
-**Exhaustive p = 5 reduction (independent exact arithmetic; Rust replay pending).**
+**Exhaustive p = 5 reduction (independent exact arithmetic; Rust replay passes).**
 Dephase a table by `Axy = Wxy − Wx0 − W0y + W00`. Its first row and column are zero,
 and each other row must permute 1,2,3,4. Checking pairwise row differences gives
 144 dephased mass-keeping tables. Write `W=A+r(x)+c(y)`. Diagonal conjugation and
@@ -297,7 +300,7 @@ self-compose. At p = 7, `Wxy=xy+2y²` gives `K²=G(2)K'`, with
 The added Rust regression `p7_self_composition_is_not_closed_under_repeated_squaring`
 checks both stages as exact histograms. This is an obstruction to repeated closure
 of the all-entry-phase class, not a counterexample to the broader family-membership
-question. Its native replay is pending with the other review regressions.
+question. It passes natively.
 
 ## 7. Swarm: forcing ħ, the phases and the cycle (2026-11-17)
 
@@ -307,10 +310,11 @@ axioms within propext and Quot.sound, no sorry, no native_decide) and a Rust tes
 (integers only); both were re-run by the adversary and again by the thread on
 2026-11-17. The files sit in [`phase_kernels_swarm/`](phase_kernels_swarm/) next to
 this write-up, **unregistered**: no DAG node, no lake target, no cargo target yet (see
-"Next"). These original checks are the author's recorded runs. The added numerator
-and simultaneous-relabeling regressions in this review have not been compiled here;
-their source and independent arithmetic checks are recorded separately. Each
-paragraph gives its bounds and terms.
+"Next"). All five Lean files and five Rust files, with the review regressions, were
+rerun on 2026-11-17 (Lean 4.33.0, axioms within propext and Quot.sound; rustc 1.97.0):
+Rust tests 5 (ħ), 12 (place cost), 5 (cycle), 8 (mass keeping), 6 (root order) pass.
+The test counts named below are the original suites. Each paragraph gives its bounds
+and terms.
 
 **ħ (`HbarTurnQuantum.lean`, theorems `forced_denominator`, `least_units`, `attained`,
 `units_not_forced`, general in N, M, A; original Rust suite: 4 tests).** On Z/N take the phase
@@ -382,7 +386,7 @@ does not determine a physical ħ. The number of sites N is still not fixed here.
 into `lean4/` and their Rust into `code/rust`, as its own change. That waited on the
 terms rename of the DAG schema (#288), which landed on main as a76e3013, so it is now
 unblocked. `PlaceCostP5.lean` and `place_cost_p5.rs` (§6) came from the review, not the
-swarm, and go with them after native replay of the new regressions. Section 6 now
+swarm, and go with them. Section 6 now
 answers the fixed-coordinate question negatively and records the full p = 5
 canonical census. `experiments/swarm3/problem_place_cost.md` fixes the broader
 family and asks what survives beyond that checked finite scope.

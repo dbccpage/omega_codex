@@ -1,7 +1,7 @@
 // place_cost_p5.rs: integers only. Place-dependent p = 5 kernels outside the
 // fixed-coordinate quadratic family, including one that also self-composes.
 // Simultaneous site permutation, diagonal gauge, and onsite phases are distinct.
-// Review regressions added 2026-11-17 await native Rust replay.
+// Review regressions added 2026-11-17; replayed natively (rustc 1.97.0): 12 tests pass.
 //
 // Elements of Z[z], z of exact order p prime, in characteristic zero: count vectors
 // n[j] (coefficient of z^j), equal in Z[z] iff their difference is a constant vector
@@ -310,7 +310,6 @@ fn complete_p5_census_modulo_diagonal_conjugacy_and_global_phase() {
     assert_eq!(accepted * 5usize.pow(5), 1_500_000); // all raw self-composing keepers
 }
 // Repeated-composition control using exact characteristic-zero cyclotomic helpers.
-// Native Rust replay is pending.
 
 #[test]
 fn p7_self_composition_is_not_closed_under_repeated_squaring() {

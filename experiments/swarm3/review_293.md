@@ -318,3 +318,22 @@ lake build
 
 See CONTRIBUTING.md for the remaining DAG/Atlas gates. No merge or automatic result
 promotion is justified by the review environment's static checks alone.
+
+## Native replay (2026-11-17, cloud box, after a6b0333e)
+
+Run by Claude in the thread "Derive Schrödinger from our terms", on Lean 4.33.0 and
+rustc 1.97.0, every standalone file in `dag/derivations/10_quantum_intake/phase_kernels_swarm`:
+
+| File | Result |
+|---|---|
+| `HbarTurnQuantum.lean` | failed at a6b0333e: `decide` could not synthesize `Decidable (WD 5 5 1)` in `coefficient_phase_not_forced`. Fixed with `unfold WD; decide`; now checks, axioms propext and Quot.sound. |
+| `PlaceCostP5.lean` | checks; all 12 `#print axioms` within propext and Quot.sound. |
+| `QuadraticMassKeeping.lean`, `QuadraticCycle.lean`, `RootOrderForced.lean` | check; axioms within propext and Quot.sound. |
+| `hbar_turn_quantum.rs` | 5 passed |
+| `place_cost_p5.rs` | 12 passed (incl. the 90,000-case census and the p = 7 control) |
+| `quadratic_cycle.rs`, `quadratic_mass_keeping.rs`, `root_order_forced.rs` | 5, 8, 6 passed |
+
+Repository checks selected by `select_checks --base origin/main` are recorded in the
+PR. Not run here: the PowerShell suites (`test_swarm3.ps1`, with and without
+`-IncludeProcessTests`); they need Windows PowerShell on the laptop. No paid model call.
+

@@ -20,8 +20,8 @@ Take σ = (0, 2, 1, 3, 4) on Z/5, `W(x, y) = x · σ(y) mod 5`, the kernel
 The added `conjugated_*` statements give a second witness, (σ(y)-σ(x))², that also
 self-composes. It is outside this fixed-coordinate family but inside the orbit of
 the usual quadratic under simultaneous site permutations. These are finite
-histogram/obstruction statements; the cyclotomic interpretation uses Φ_5. The added
-review regressions await native Lean replay; earlier proof receipts do not cover them.
+histogram/obstruction statements; the cyclotomic interpretation uses Φ_5. Replayed
+natively 2026-11-17 (Lean 4.33.0): axioms within propext and Quot.sound.
 -/
 
 namespace PlaceCostP5

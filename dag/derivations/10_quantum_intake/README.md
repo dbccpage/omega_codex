@@ -45,8 +45,8 @@ family of Theorem 7.
   review's p = 5 counterexamples and canonical census (`PlaceCostP5.lean`,
   `place_cost_p5.rs`). A forced denominator does not fix the phase numerator. The
   self-composing counterexample distinguishes a fixed shift coordinate from an
-  arbitrary simultaneous site relabeling. Original checks are author-reported;
-  native replay of the added review regressions is pending, as recorded in
+  arbitrary simultaneous site relabeling. All files, with the review regressions,
+  replayed natively on 2026-11-17 (Lean 4.33.0, rustc 1.97.0), as recorded in
   `experiments/swarm3/review_293.md`.
   Unregistered: they are owed as DAG nodes in `lean4/` and `code/rust`, in their own
   change.

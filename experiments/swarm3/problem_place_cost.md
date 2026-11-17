@@ -43,8 +43,9 @@ Axy=k u(x)u(y), s(y)=c u(y)^2+d u(y),
 where u fixes 0,1 and permutes Z/5, k,c!=0, and d is arbitrary. The complete Rust
 regression is `complete_p5_census_modulo_diagonal_conjugacy_and_global_phase` in
 `phase_kernels_swarm/place_cost_p5.rs`; independent exact integer enumeration has
-reproduced these counts. Native Rust replay and formal Lean completeness remain
-pending. No p=7 completeness follows from that result.
+reproduced these counts, and the Rust regression passes natively (2026-11-17). A
+formal Lean completeness proof remains open. No p=7 completeness follows from that
+result.
 
 ## Search and proof discipline
 

@@ -29,7 +29,7 @@
     (the reduced fraction (A d^2 mod M)/M). So M itself is a unit choice.
   * coefficient_phase_not_forced: at N=M=5, both A=1 and A=2 satisfy WD and Orth,
     with denominator 5 but different phases at displacement 1. No unique numerator
-    or physical value of hbar is forced. This added regression awaits native replay.
+    or physical value of hbar is forced.
 -/
 
 def D (N : Nat) : Nat := if N % 2 = 1 then N else 2 * N
@@ -214,7 +214,7 @@ theorem coefficient_phase_not_forced :
     redDen 5 1 = 5 ∧ redDen 5 2 = 5 ∧
     readout 5 1 1 = (1, 5) ∧ readout 5 2 1 = (2, 5) ∧
     readout 5 1 1 ≠ readout 5 2 1 := by
-  refine ⟨by decide, ?_, by decide, ?_, by decide, by decide,
+  refine ⟨by unfold WD; decide, ?_, by unfold WD; decide, ?_, by decide, by decide,
     by decide, by decide, by decide⟩
   all_goals
     intro u hu hlt

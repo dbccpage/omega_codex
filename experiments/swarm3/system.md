@@ -45,8 +45,8 @@ BACKGROUND (retain the evidence scope of each statement):
   diagonal conjugacy plus global phase gives W=A+s(y),s(0)=0. There are 144 admissible
   A and 625 profiles each; exactly 480 of 90,000 self-compose, precisely
   Axy=k u(x)u(y), s(y)=c u(y)^2+d u(y), u a permutation fixing 0,1, k,c!=0.
-  This is independent exact arithmetic with a Rust replay source; native replay
-  and a Lean completeness proof of this new census remain pending. It does not
+  This is independent exact arithmetic with a Rust regression that passes natively;
+  a Lean completeness proof of this census remains open. It does not
   classify arbitrary primes. Arbitrary onsite phases are not dynamics equivalence.
 
 HOW TO ANSWER.
