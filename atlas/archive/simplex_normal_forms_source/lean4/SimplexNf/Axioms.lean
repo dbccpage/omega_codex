@@ -1,0 +1,27 @@
+import SimplexNf.BqnfSlice
+import SimplexNf.ExternalBqnf
+
+#print axioms Atlas.Bqnf.residual_zero_of_exact
+#print axioms Atlas.Bqnf.circulation_of_coboundary
+#print axioms Atlas.Bqnf.nonzero_circulation_rules_out_potential
+#print axioms Atlas.Bqnf.d1_d0_of_declared_face
+#print axioms Atlas.Bqnf.insert_agrees_with_recomputed_group_sum
+#print axioms Atlas.Bqnf.d1_d0_does_not_determine_group_sum
+
+#print axioms ResearchPrograms.NormalForms.BQNF.distinct_of_witnessed_difference
+#print axioms ResearchPrograms.NormalForms.BQNF.d1_d0_cancellation
+#print axioms ResearchPrograms.NormalForms.BQNF.repair_composition
+#print axioms ResearchPrograms.NormalForms.BQNF.repair_identity
+#print axioms ResearchPrograms.NormalForms.BQNF.repair_preserves_d1
+#print axioms ResearchPrograms.NormalForms.BQNF.exact_repair_vanishes
+#print axioms ResearchPrograms.NormalForms.BQNF.circulation_coboundary_zero
+#print axioms ResearchPrograms.NormalForms.BQNF.circulation_invariant_under_repairs
+#print axioms ResearchPrograms.NormalForms.BQNF.non_exact_circulation_unrepairable
+#print axioms ResearchPrograms.NormalForms.BQNF.report_insufficiency_scalar_mean
+#print axioms ResearchPrograms.NormalForms.BQNF.extended_insert_sound_hist_a
+#print axioms ResearchPrograms.NormalForms.BQNF.extended_update_sound
+#print axioms ResearchPrograms.NormalForms.BQNF.extended_delete_sound
+#print axioms ResearchPrograms.NormalForms.BQNF.empty_sum_count_delete_is_refused
+#print axioms ResearchPrograms.NormalForms.BQNF.zero_defect_preserves
+#print axioms ResearchPrograms.NormalForms.BQNF.obstruction_routes_to_extension
+#print axioms ResearchPrograms.NormalForms.BQNF.unextended_obstruction_retains_remainder

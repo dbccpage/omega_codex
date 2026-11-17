@@ -1,0 +1,15 @@
+{
+  "input_sha256": {
+    "code/python/replay_bqnf.py": "ef60ceb96001ec4c9917972ca267375b5e7b432af96d4c4ee9ce02fa84865dd9",
+    "dag/derivations/bqnf/fixtures/simulator_cases.json": "f3f4a9919900b7eef202c81ae9dbcd7d6fec255e4b8ecc3c4ce36344ff74c555"
+  },
+  "revision": "content-addressed",
+  "revision_role": "The adapter and fixture are bound by input_sha256. This receipt is not the frozen Python-to-Rust comparison.",
+  "toolchain": "Python 3.12.10",
+  "command": "python -m pytest code/python/test_replay_bqnf.py -q",
+  "result": "not_replayed",
+  "replayed": "2026-11-15",
+  "observed": "Not replayed after web/app.py left the tree. The 2026-11-15 run recorded 3 passed.",
+  "implementation": "web.app.simulate_bqnf_stream with use_cochain=False",
+  "comparison": "independent integer multiset SUM and COUNT over the initial rows and events"
+}

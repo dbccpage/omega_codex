@@ -1,5 +1,45 @@
 # Atlas change log
 
+## Cognitive warfare M16 to M35
+
+[DER-10563](atlas_claim_ledger.md#der-10563) through [DER-10602](atlas_claim_ledger.md#der-10602), with [OWE-8031](atlas_claim_ledger.md#owe-8031) through [OWE-8034](atlas_claim_ledger.md#owe-8034). Derivations: [M16](../dag/derivations/cw_migration/der_10563_synthetic_trials.md), [M17 to M35](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
+
+Added the synthetic trial nodes, one node for each of M17 to M35, and one node for each further registered Lean module of the source tree. Milestones with no Lean receipt and no Rust check under code/rust stay owed. The five core-Rat Lean files and the Institution module stay owed. The three Python replays are ported to Rust in code/cognitive_warfare and checked by the crate test papers_009_011.rs and two replay bins; [OWE-8033](atlas_claim_ledger.md#owe-8033) records the port and stays open, because crate tests are not admitted as Rust checks.
+
+## Certification sweep 2026-11-17
+
+The [certification sweep](atlas_claim_ledger.md#certification-sweep-2026-11-17) checked every cited Lean theorem mechanically (names, axioms) and read 41 sampled nodes against their theorem types. The default Lean build now covers all 56 cited modules it missed. [TFQ-0676](atlas_claim_ledger.md#tfq-0676), [DER-65](atlas_claim_ledger.md#der-65), [TFQ-0595](atlas_claim_ledger.md#tfq-0595), [TFQ-0326](atlas_claim_ledger.md#tfq-0326), [TFQ-0619](atlas_claim_ledger.md#tfq-0619), [TFQ-0658](atlas_claim_ledger.md#tfq-0658), [TFQ-0666](atlas_claim_ledger.md#tfq-0666), [DER-208](atlas_claim_ledger.md#der-208) and [DER-801](atlas_claim_ledger.md#der-801) were restated to say what their theorems carry. The new Rust bin `next_owed` writes [dag/next_owed.md](../dag/next_owed.md), the ready frontier of open obligations by spine rung.
+
+## Floor pieces and the L1/L2 joints
+
+An outside audit of the floor and of the four L1/L2 joints was checked against main `18386537`; the [receipt table](../dag/derivations/03_finite_obstruction/floor_and_joints/README.md) records, item by item, which pieces are already settled by checked negatives and which are new. Two derivations are new. [DER-11300](atlas_claim_ledger.md#der-11300) states the carrier translation owed by OWE-37: the least shift sum is twice $\Phi_1$ on the complete graph for antisymmetric tables, the loop and two-way parts bound it from below and no shift moves them, and it differs from $\Phi_1$ on the path $0-1-2$ already on three terms; the least-value relation for tables that are not antisymmetric is open as [OWE-9301](atlas_claim_ledger.md#owe-9301). [DER-11301](atlas_claim_ledger.md#der-11301) reads the corner's deficit as the turn qx the frame comes back with, loops taken counterclockwise seen from outside (a reading), with the fold rule as receipt OWE-9300; its theorems use no axioms, and the vertex counts in its turn count are supplied. The first review pass corrected the wording before submission, and a three-round review after the merge as #280 corrected the rest (counterclockwise loops at the four corners of one face all give qx, a corner traversed clockwise gives the inverse, and the two-way part is a lower bound, not a closed form). The one-way reading registered on this branch is DER-705, with its Lean file and receipt. Nothing was deleted.
+
+## Normal forms Rust port
+
+Added [DER-10051](atlas_claim_ledger.md#der-10051) through [DER-10055](atlas_claim_ledger.md#der-10055), one node for each module of the crate code/rust/checks/normal_forms: contracts, cochain, domain, composition and IR. The crate ports the simplex-normal-forms Python package at 17a9adf. Its 170 tests replay the Python test cases against outputs pinned from the Python, so each node is `RUST_VERIFIED` with no Lean module, and what is checked is agreement with those outputs, not the contract statements. The nodes take the Lean-core host admission from OWE-01 and sit on band B-GEO next to DER-10050, which derives the cochain node. Each node links by `motivates_bridge` to up to five source obligations whose contracts its module evaluates; none of them is discharged. The contracts are read from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose manifest hashes were checked. The module map, the parts left out and the behaviour differences are in [m13](../dag/derivations/10_snf_retirement/m13_rust_port.md).
+
+## Link census on one, two and three incidences
+
+[DER-709](atlas_claim_ledger.md#der-709) records two tagged carriers. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is `sect true` composed with `read false`, and every other such map agrees with it on every point. The seven theorems in the receipt use no axioms. The distinction is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3980. OWE-44 stays open. Nothing was deleted: the sol-adversary note remains a cited record.
+
+[DER-708](atlas_claim_ledger.md#der-708) records the finite link census. One incidence is `(2, 1, 1)` and two incidences are `(64, 7, 2)`. Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop returns `(32768, 243, 64)` for three incidences. Axioms in the receipt are `propext` and `Quot.sound`; `edges_k3` uses none. The count is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3979. OWE-44 stays open. Nothing was deleted: the route-foundation note remains a cited record.
+
+## End labels are a coordinate choice
+
+[DER-707](atlas_claim_ledger.md#der-707) records that an involution of the two end labels at each incidence leaves local non-collapse and the existence of a completion unchanged (`no_local_collapse_iff_renamed`, `completion_invariant`). The two-pole identification is the one in [DER-9140](atlas_claim_ledger.md#der-9140). Axioms in the receipt are `propext` and `Quot.sound`. The finite sample on three incidences is not a minimum: no comparison class and no cost measure are fixed. The node discharges OWE-3978. OWE-44 stays open. Nothing was deleted: the codex extension note remains a cited record.
+
+## Fixture names already stated
+
+OWE-3977 named `oLoop_o`, `d2Bare_o`, `d2Merged_o`, `s2_back` and `uhom_ext` and said no node stated them. The four fixture lemmas are theorems of [DER-705](atlas_claim_ledger.md#der-705). `uhom_ext` is a theorem of [DER-704](atlas_claim_ledger.md#der-704). The obligation is discharged by that citation. No new Lean module and no new Rust check are added. OWE-44 stays open. Nothing was deleted: the handoff axiom list remains a cited record.
+
+## The one-way rebuild is the pointing-floor rebuild
+
+[DER-706](atlas_claim_ledger.md#der-706) records that the reading O of DER-705 is the predicate OneWay of DER-331. The least relation on a supplied pair is one-way exactly when the endpoints differ, which is `rebuild_oneway_iff` under the name `rebuild_o_iff`. Both theorems in the receipt use no axioms. The finite sample is `least_edge_oneway_on_fin2` on Fin 2. The node discharges OWE-3976. OWE-44 stays open. Nothing was deleted: the handoff and the referee answer remain cited records.
+
+## One-way reading against the nine readings
+
+[DER-705](atlas_claim_ledger.md#der-705) takes section B of the involution handoff into `lean4/WitnessedDifference/OneWayReading.lean`. O says the designated edge runs from a to b and not back. O implies W and D, and O excludes Bs on every setting. Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions. Axioms in the receipt are `propext` on twenty-two theorems; `imp_o_w`, `imp_o_d` and `o_excludes_bs` use none. The finite census is `one_way_cell_census`. The node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261. OWE-44 and OWE-3976 stay open. The unordered-pointings entry records what DER-704 left open, including this section. Nothing was deleted: the handoff and the referee answer remain cited records.
+
 ## Unordered pointings
 
 [DER-704](atlas_claim_ledger.md#der-704) takes section E of the involution handoff into `lean4/WitnessedDifference/UnorderedPointing.lean`. In a class of pointed witnessed relations that contains `s2`, no object is initial for morphisms that keep the pointing only as an unordered pair. When the target's designated edge has no reverse, such a morphism is ordered, and `d2` is initial among those targets. Axioms in the receipt are `propext` and `Quot.sound`. The finite census is `unordered_endo_census`. The node discharges OWE-3010, OWE-3011 and OWE-3200. OWE-202 and the one-way reading matrix of section B stay open. Nothing was deleted: the handoff, the referee answer, and `GEMINI_PROMPT_round3.md` remain cited records.
@@ -40,6 +80,24 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 [DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
+
+## What disjoint additivity and homogeneity give: the weighted L1 gauges
+
+[DER-11040](atlas_claim_ledger.md#der-11040), beside [TFQ-0357](atlas_claim_ledger.md#tfq-0357). [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md).
+
+Registered `lean4/WitnessedDifference/DisjointAdditiveGauge.lean` (17 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/disjoint_additive_gauge.rs`. A gauge on integer sequences of finite support that is additive on disjoint supports and homogeneous on each axis is a weighted L1, with the weight of an axis equal to the gauge of its unit vector. It is the unweighted L1 only when the unit vectors all have gauge 1; the gauge |x 0| + 2 |x 1| has both properties and is not. TFQ-0357 says the two properties isolate L1 as the one such norm and its Lean file holds no uniqueness statement. TFQ-0357 is not edited; a wording change is proposed in the derivation note.
+
+## Linear pieces of the least L1 repair cost
+
+[DER-11030](atlas_claim_ledger.md#der-11030), with [OWE-9030](atlas_claim_ledger.md#owe-9030). [Derivation](../dag/derivations/09_information/der_11030_repair_pieces.md).
+
+Registered `lean4/WitnessedDifference/RepairPieces.lean` (18 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/repair_pieces.rs`. For every length k the sum of k absolute values is the maximum of 2^k sign pieces and each is needed. On five declared graphs the number of conserved labellings in {-1, 0, 1} with acyclic zero set is 2, 6, 6, 4 and 14. Rust finds the same counts without a cycle list, finds 12, 26, 28, 30 and 24 on five more graphs, and finds the least cost equal to the largest piece on every small load run. The counting rule on every graph, the cycle-disjointness criterion for the balanced residual and the spanning-forest lemma stay open as OWE-9030.
+
+## Two recovered claims discharged: balanced residual against least L1, and the observer census
+
+[DER-11020](atlas_claim_ledger.md#der-11020) discharges [OWE-3464](atlas_claim_ledger.md#owe-3464). [DER-11021](atlas_claim_ledger.md#der-11021) discharges [OWE-3634](atlas_claim_ledger.md#owe-3634). [Derivation 1](../dag/derivations/09_information/der_11020_harmonic_residual_l1.md). [Derivation 2](../dag/derivations/09_information/der_11021_observer_census.md).
+
+Registered `lean4/WitnessedDifference/HarmonicResidualL1.lean` (15 theorems, core only, no imports, axioms within propext and Quot.sound) with the Rust mirror `code/rust/src/spine/information/harmonic_residual_l1.rs`. On the 3-cycle the balanced residual reaches the least L1 cost. On two triangles that share an edge it costs 6|c| against a least cost of 4|c|, and no balanced residual reaches the least cost. The least-squares reading of the balanced residual stays with DER-199 and is not restated. Registered `lean4/WitnessedDifference/ObserverCensus.lean` (9 theorems, core only, closed by decide): the census numbers on carriers of size 2, 3 and 4, and on every listed pair a non-constant common invariant exactly when the join is not total. `code/rust/checks/checks_g07/tests/test_observer_census.rs` recomputes in Rust every field of the two recorded legacy outputs of the observer census, on carriers of size 2 to 4 and on the eight graphs on three labelled nodes, and every field agrees. The statement for every carrier is DER-158. The legacy Python is not carried. No reading of the supplied observers is made.
 
 ## Sequential retention: what a summary must keep when a later report will be read with it
 

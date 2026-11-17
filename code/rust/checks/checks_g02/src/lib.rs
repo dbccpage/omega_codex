@@ -7,7 +7,14 @@
 //! * [`tempdir`]: a temporary directory removed on drop.
 
 pub mod lean_checker;
+pub mod corner_holonomy;
+pub mod shift_sum_phi_one;
 pub mod unordered_pointing;
+pub mod one_way_reading;
+pub mod rebuild_oneway;
+pub mod label_exchange;
+pub mod link_census;
+pub mod tagged_carrier;
 pub mod pyjson;
 pub mod tempdir;
 pub mod trotter;

@@ -12,7 +12,7 @@ use common::*;
 const CYCLE: &str = "Cycle detected in derivation DAG involving nodes:";
 
 fn missing_edge(node_id: &str, provider: &str) -> String {
-    format!("Node {node_id} is missing required 'requires_admission' edge(s) from OWED provider(s): ['{provider}']")
+    format!("Node {node_id} is missing required 'supplies_terms' edge(s) from OWED provider(s): ['{provider}']")
 }
 
 fn drop_edge(from: &'static str, to: &'static str, expect: &str) {
@@ -20,7 +20,7 @@ fn drop_edge(from: &'static str, to: &'static str, expect: &str) {
 }
 
 fn admissions<'a>(d: &'a mut J, id: &str) -> &'a mut Vec<J> {
-    list(node(d, id), "unpriced_inputs_or_admissions")
+    list(node(d, id), "holds_on")
 }
 
 // --- acyclicity -------------------------------------------------------------------------
@@ -113,8 +113,8 @@ fn admission_edge_drop_with_compensating_edge_fails_and_recovers() {
 #[test]
 fn spurious_admission_edge_fails_and_recovers() {
     break_with_edges(
-        vec![edge("OWE-03", "DER-01", "requires_admission", "Spurious unpriced debt edge.")],
-        &["Node DER-01 has 'requires_admission' edge(s) from ['OWE-03'] not matching its declared unpriced_inputs_or_admissions"],
+        vec![edge("OWE-03", "DER-01", "supplies_terms", "Spurious unpriced debt edge.")],
+        &["Node DER-01 has 'supplies_terms' edge(s) from ['OWE-03'] not matching its declared holds_on"],
     );
 }
 
@@ -139,7 +139,7 @@ fn unpriced_debt_injection_fails_and_recovers() {
 fn unresolved_admission_token_fails_and_recovers() {
     declare_extra_admission(
         "unknown_admission_token",
-        "Node DER-01 references unresolved admission identifier 'unknown_admission_token' not in admissions_catalog",
+        "Node DER-01 references unresolved admission identifier 'unknown_admission_token' not in terms_catalog",
     );
 }
 
@@ -153,8 +153,8 @@ fn s0_host_removal_fails_and_recovers() {
 }
 
 #[test]
-fn admissions_catalog_provider_bucket_tampering_fails_and_recovers() {
-    let set = |d: &mut J, to: &str| d.get_mut("admissions_catalog").unwrap().set("S1_off_diagonal_pair_witness", J::s(to));
+fn terms_catalog_provider_bucket_tampering_fails_and_recovers() {
+    let set = |d: &mut J, to: &str| d.get_mut("terms_catalog").unwrap().set("S1_off_diagonal_pair_witness", J::s(to));
     break_and_recover(
         |d| set(d, "DER-01"),
         |d, ()| set(d, "OWE-02"),
@@ -244,7 +244,7 @@ fn top_level_bucket_count_mismatch_fails_and_recovers() {
             saved
         },
         |d, saved| derived(d).set("count", saved),
-        &["Bucket count mismatch for DERIVED: declared=999, actual=728"],
+        &["Bucket count mismatch for DERIVED: declared=999, actual=771"],
     );
 }
 
@@ -305,7 +305,7 @@ fn unearned_promotion_of_open_bridge_obligations_fails_closed() {
                     }
                 }
             },
-            &["Only OWED or IMAGINED nodes may declare defines_admissions"],
+            &["Only OWED or IMAGINED nodes may declare defines_terms"],
         );
     }
 }
@@ -331,13 +331,13 @@ fn unearned_promotion_of_conditional_derivations_fails_closed() {
 #[test]
 fn all_admission_edges_come_from_owed_providers() {
     let data = canonical();
-    assert_eq!(validate(&data).unwrap().requires_admission_edges, 3489);
+    assert_eq!(validate(&data).unwrap().supplies_terms_edges, 3555);
     let bucket = |id: &str| {
         data.g("nodes").items().iter().find(|n| n.g("id").as_str() == Some(id)).unwrap().g("bucket").as_str().unwrap().to_string()
     };
     let admission_edges: Vec<&J> =
-        data.g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("requires_admission")).collect();
-    assert_eq!(admission_edges.len(), 3489);
+        data.g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("supplies_terms")).collect();
+    assert_eq!(admission_edges.len(), 3555);
     for e in admission_edges {
         assert_eq!(bucket(e.g("from").as_str().unwrap()), "OWED");
         assert!(["DERIVED", "OWED"].contains(&bucket(e.g("to").as_str().unwrap()).as_str()));
@@ -350,7 +350,7 @@ fn disconnected_bridge_node_deletion_fails_and_recovers() {
         |d| {
             let idx = nodes(d).iter().position(|n| n.g("id").as_str() == Some("OWE-05")).unwrap();
             let removed = nodes(d).remove(idx);
-            let catalog = d.get_mut("admissions_catalog").unwrap();
+            let catalog = d.get_mut("terms_catalog").unwrap();
             let owned: Vec<String> =
                 catalog.members().iter().filter(|(_, p)| p.as_str() == Some("OWE-05")).map(|(k, _)| k.clone()).collect();
             let entries: Vec<(String, J)> = owned.iter().map(|k| (k.clone(), catalog.remove(k).unwrap())).collect();
@@ -359,18 +359,18 @@ fn disconnected_bridge_node_deletion_fails_and_recovers() {
         |d, (idx, removed, entries)| {
             nodes(d).insert(idx, removed);
             for (k, v) in entries {
-                d.get_mut("admissions_catalog").unwrap().set(&k, v);
+                d.get_mut("terms_catalog").unwrap().set(&k, v);
             }
         },
-        &["Bucket count mismatch for OWED: declared=2612, actual=2611"],
+        &["Bucket count mismatch for OWED: declared=2632, actual=2631"],
     );
 }
 
 #[test]
 fn substrate_admission_token_removal_fails_and_recovers() {
     break_and_recover(
-        |d| d.get_mut("admissions_catalog").unwrap().remove("S0_lean_core_host").unwrap(),
-        |d, saved| d.get_mut("admissions_catalog").unwrap().set("S0_lean_core_host", saved),
-        &["Node OWE-01 declares defines_admissions entry 'S0_lean_core_host' not mapped to OWE-01 in admissions_catalog"],
+        |d| d.get_mut("terms_catalog").unwrap().remove("S0_lean_core_host").unwrap(),
+        |d, saved| d.get_mut("terms_catalog").unwrap().set("S0_lean_core_host", saved),
+        &["Node OWE-01 declares defines_terms entry 'S0_lean_core_host' not mapped to OWE-01 in terms_catalog"],
     );
 }

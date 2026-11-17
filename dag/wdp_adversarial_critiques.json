@@ -263,7 +263,7 @@
     },
     "OWE-16": {
       "soundness": "Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices the fixed real-embedded sqrt(2) scalar action needed to cross the Z[sqrt(2)] Galois conjugation boundary (DER-80). Vulnerability: Integer polarization uniqueness (DER-82) establishes Z-homogeneity, leaving the choice between +sqrt(2) and -sqrt(2) embeddings as an explicit admission.",
-      "prose_vs_code": "Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in admissions_catalog and wires it to DER-82.",
+      "prose_vs_code": "Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in terms_catalog and wires it to DER-82.",
       "boundaries_assumptions": "Boundary conditions: Rational vs quadratic-surd coordinates; Galois involution sigma(sqrt(2)) = -sqrt(2). Unstated assumption: an ordered field embedding selecting the positive root of x^2 = 2 is fixed externally.",
       "missing_unit": "Unit: (1) Lean theorem showing that polar_int_homogeneous commutes with both Galois embeddings on Z[sqrt(2)]; (2) Python unit test comparing positive and negative sqrt(2) embedding readouts on normalized states.",
       "missing_integration": "Integration: Seam test connecting DER-80 readout plurality and OWE-16 to DER-82 and IMG-03.",
@@ -4634,6 +4634,24 @@
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
       "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3464": {
+      "soundness": "The historical obligation links to DER-11020 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-11020 to OWE-3464.",
+      "boundaries_assumptions": "Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
+    },
+    "OWE-3634": {
+      "soundness": "The historical obligation links to DER-11021 and the corresponding Lean receipt.",
+      "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634.",
+      "boundaries_assumptions": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
+      "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
+      "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
+      "missing_mutation": "Mutation: (1) Removing the linked result must invalidate a discharged record."
     }
   },
   "ADV2_WDP_NODES": {
@@ -5702,8 +5720,8 @@
         "Counterexample unit tests verifying that l1 counting cost with asymmetric probe scaling violates reciprocity."
       ],
       "missing_integration_tests": [
-        "Integration tests verifying that OWE-14 is registered in admissions_catalog under reciprocity_admission.",
-        "Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-14.",
+        "Integration tests verifying that OWE-14 is registered in terms_catalog under reciprocity_admission.",
+        "Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-14.",
         "Tripartite audit integration tests checking that OWE-14 is classified as NON_PERFECTED open bridge obligation."
       ],
       "missing_end_to_end_tests": [
@@ -5713,7 +5731,7 @@
       ],
       "missing_mutation_tests": [
         "Admission catalog mutation tests deleting reciprocity_admission and verifying DAG validation fails closed.",
-        "Edge kind mutation tests changing OWE-14 -> DER-82 from requires_admission to derives.",
+        "Edge kind mutation tests changing OWE-14 -> DER-82 from supplies_terms to derives.",
         "Status mutation tests marking OWE-14 as PERFECTED without Lean formalization."
       ]
     },
@@ -5740,8 +5758,8 @@
         "Defect unit tests measuring N(u+v) + N(u-v) - 2*(N(u)+N(v)) across l1, l2, and l4 readouts."
       ],
       "missing_integration_tests": [
-        "Integration tests verifying that OWE-15 is registered in admissions_catalog under capacity_conservation_admission.",
-        "Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-15.",
+        "Integration tests verifying that OWE-15 is registered in terms_catalog under capacity_conservation_admission.",
+        "Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-15.",
         "Tripartite audit integration tests checking that OWE-15 is classified as NON_PERFECTED open bridge obligation."
       ],
       "missing_end_to_end_tests": [
@@ -5778,8 +5796,8 @@
         "Order-reversal unit tests checking that mixed-surd vectors flip sector preference under Galois conjugation."
       ],
       "missing_integration_tests": [
-        "Integration tests verifying that OWE-16 is registered in admissions_catalog under sqrt2_scalar_action_admission.",
-        "Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-16.",
+        "Integration tests verifying that OWE-16 is registered in terms_catalog under sqrt2_scalar_action_admission.",
+        "Downstream integration tests confirming that DER-82 declares an incoming supplies_terms edge from OWE-16.",
         "Tripartite audit integration tests checking that OWE-16 is classified as NON_PERFECTED open bridge obligation."
       ],
       "missing_end_to_end_tests": [
@@ -15433,7 +15451,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-18 is registered in admissions_catalog under transcript_evaluator_converse_admission.",
+        "Integration tests that OWE-18 is registered in terms_catalog under transcript_evaluator_converse_admission.",
         "Upstream integration tests from DER-122.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15469,7 +15487,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-19 is registered in admissions_catalog under at_most_n_probe_count_admission.",
+        "Integration tests that OWE-19 is registered in terms_catalog under at_most_n_probe_count_admission.",
         "Upstream integration tests from DER-122, DER-101.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15505,7 +15523,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-20 is registered in admissions_catalog under exchange_linear_forest_admission.",
+        "Integration tests that OWE-20 is registered in terms_catalog under exchange_linear_forest_admission.",
         "Upstream integration tests from DER-155.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15541,7 +15559,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-21 is registered in admissions_catalog under demand_decidability_admission.",
+        "Integration tests that OWE-21 is registered in terms_catalog under demand_decidability_admission.",
         "Upstream integration tests from DER-136, DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15577,7 +15595,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-22 is registered in admissions_catalog under unary_check_converse_admission.",
+        "Integration tests that OWE-22 is registered in terms_catalog under unary_check_converse_admission.",
         "Upstream integration tests from DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15613,7 +15631,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-23 is registered in admissions_catalog under stake_rule_readings_admission.",
+        "Integration tests that OWE-23 is registered in terms_catalog under stake_rule_readings_admission.",
         "Upstream integration tests from DER-135.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15649,7 +15667,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-24 is registered in admissions_catalog under engine_simulation_morphism_admission.",
+        "Integration tests that OWE-24 is registered in terms_catalog under engine_simulation_morphism_admission.",
         "Upstream integration tests from DER-74.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15685,7 +15703,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-25 is registered in admissions_catalog under rule_label_map_capability_admission.",
+        "Integration tests that OWE-25 is registered in terms_catalog under rule_label_map_capability_admission.",
         "Upstream integration tests from DER-135, DER-74.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15721,7 +15739,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-26 is registered in admissions_catalog under carrying_criterion_sufficiency_admission.",
+        "Integration tests that OWE-26 is registered in terms_catalog under carrying_criterion_sufficiency_admission.",
         "Upstream integration tests from DER-145, DER-144.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15757,7 +15775,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-27 is registered in admissions_catalog under class_count_representative_length_admission.",
+        "Integration tests that OWE-27 is registered in terms_catalog under class_count_representative_length_admission.",
         "Upstream integration tests from DER-137, DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15961,7 +15979,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-34 is registered in admissions_catalog under translation_event_list_selection_admission.",
+        "Integration tests that OWE-34 is registered in terms_catalog under translation_event_list_selection_admission.",
         "Upstream integration tests from DER-127.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -15997,7 +16015,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-35 is registered in admissions_catalog under record_totals_map_admission.",
+        "Integration tests that OWE-35 is registered in terms_catalog under record_totals_map_admission.",
         "Upstream integration tests from DER-144, DER-145.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16033,7 +16051,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-36 is registered in admissions_catalog under undone_excluded_middle_admission.",
+        "Integration tests that OWE-36 is registered in terms_catalog under undone_excluded_middle_admission.",
         "Upstream integration tests from DER-146.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16069,7 +16087,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-37 is registered in admissions_catalog under ordered_pair_edge_cochain_translation_admission.",
+        "Integration tests that OWE-37 is registered in terms_catalog under ordered_pair_edge_cochain_translation_admission.",
         "Upstream integration tests from DER-97, DER-148, DER-114.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16105,7 +16123,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-38 is registered in admissions_catalog under split_colouring_domain_admission.",
+        "Integration tests that OWE-38 is registered in terms_catalog under split_colouring_domain_admission.",
         "Upstream integration tests from DER-147.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16141,7 +16159,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-39 is registered in admissions_catalog under stake_weaker_than_uniform_admission.",
+        "Integration tests that OWE-39 is registered in terms_catalog under stake_weaker_than_uniform_admission.",
         "Upstream integration tests from DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16177,7 +16195,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-40 is registered in admissions_catalog under exhaustion_step_keep_admission.",
+        "Integration tests that OWE-40 is registered in terms_catalog under exhaustion_step_keep_admission.",
         "Upstream integration tests from DER-106.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16213,7 +16231,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-41 is registered in admissions_catalog under cost_bound_attainment_admission.",
+        "Integration tests that OWE-41 is registered in terms_catalog under cost_bound_attainment_admission.",
         "Upstream integration tests from DER-95.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16249,7 +16267,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-42 is registered in admissions_catalog under eighth_seed_named_forms_admission.",
+        "Integration tests that OWE-42 is registered in terms_catalog under eighth_seed_named_forms_admission.",
         "Upstream integration tests from DER-99.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16285,7 +16303,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-43 is registered in admissions_catalog under de_bruijn_window_sequence_admission.",
+        "Integration tests that OWE-43 is registered in terms_catalog under de_bruijn_window_sequence_admission.",
         "Upstream integration tests from DER-100.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16321,7 +16339,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-44 is registered in admissions_catalog under located_relation_admission.",
+        "Integration tests that OWE-44 is registered in terms_catalog under located_relation_admission.",
         "Upstream integration tests from DER-103, DER-90.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16357,7 +16375,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-45 is registered in admissions_catalog under decidable_carrier_equality_admission.",
+        "Integration tests that OWE-45 is registered in terms_catalog under decidable_carrier_equality_admission.",
         "Upstream integration tests from DER-112.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16393,7 +16411,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-46 is registered in admissions_catalog under real_analysis_host_admission.",
+        "Integration tests that OWE-46 is registered in terms_catalog under real_analysis_host_admission.",
         "Upstream integration tests from DER-107.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16747,7 +16765,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
+        "Integration tests that OWE-47 is registered in terms_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
         "Upstream integration tests from DER-177.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16783,7 +16801,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-48 is registered in admissions_catalog under circle_haar_integral_admission.",
+        "Integration tests that OWE-48 is registered in terms_catalog under circle_haar_integral_admission.",
         "Upstream integration tests from DER-175, DER-176, OWE-47, OWE-49.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16819,7 +16837,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-49 is registered in admissions_catalog under primitive_dyadic_root_tower_admission.",
+        "Integration tests that OWE-49 is registered in terms_catalog under primitive_dyadic_root_tower_admission.",
         "Upstream integration tests from DER-176.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -16855,7 +16873,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-50 is registered in admissions_catalog under declared_regularity_constant_admission.",
+        "Integration tests that OWE-50 is registered in terms_catalog under declared_regularity_constant_admission.",
         "Upstream integration tests from DER-180, DER-181.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17402,7 +17420,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-51 is registered in admissions_catalog under tm_cost_model_laws.",
+        "Integration tests that OWE-51 is registered in terms_catalog under tm_cost_model_laws.",
         "Upstream integration tests from OWE-62, OWE-54, DER-191.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17438,7 +17456,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-52 is registered in admissions_catalog under cook_levin_import.",
+        "Integration tests that OWE-52 is registered in terms_catalog under cook_levin_import.",
         "Upstream integration tests from DER-193, DER-191.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17474,7 +17492,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-53 is registered in admissions_catalog under karp_np_completeness.",
+        "Integration tests that OWE-53 is registered in terms_catalog under karp_np_completeness.",
         "Upstream integration tests from DER-192.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17510,7 +17528,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-54 is registered in admissions_catalog under tm_cost_model_laws.",
+        "Integration tests that OWE-54 is registered in terms_catalog under tm_cost_model_laws.",
         "Upstream integration tests from DER-187.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17546,7 +17564,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-55 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.",
+        "Integration tests that OWE-55 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.",
         "Upstream integration tests from DER-187.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17566,7 +17584,7 @@
       "code": "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
-      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "status_detail": "SUPPLIED_HOST_TERMS",
       "title": "Unbounded fresh-mark supply for unbounded computation (host admission)",
       "current_coverage": {
         "lean_theorems_count": 0,
@@ -17582,7 +17600,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-56 is registered in admissions_catalog under unbounded_fresh_mark_supply.",
+        "Integration tests that OWE-56 is registered in terms_catalog under unbounded_fresh_mark_supply.",
         "Upstream integration tests from DER-186, DER-187.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17618,7 +17636,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-57 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.",
+        "Integration tests that OWE-57 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.",
         "Upstream integration tests from OWE-55, DER-188.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17654,7 +17672,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-58 is registered in admissions_catalog under phi1_coefficient_dichotomy.",
+        "Integration tests that OWE-58 is registered in terms_catalog under phi1_coefficient_dichotomy.",
         "Upstream integration tests from DER-192.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17690,7 +17708,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-59 is registered in admissions_catalog under real_analysis_host_admission.",
+        "Integration tests that OWE-59 is registered in terms_catalog under real_analysis_host_admission.",
         "Upstream integration tests from OWE-46, DER-184, DER-185.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17726,7 +17744,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-60 is registered in admissions_catalog under finite_quantum_gate_model.",
+        "Integration tests that OWE-60 is registered in terms_catalog under finite_quantum_gate_model.",
         "Upstream integration tests from DER-183.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17762,7 +17780,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-61 is registered in admissions_catalog under complex_matrix_host_admission.",
+        "Integration tests that OWE-61 is registered in terms_catalog under complex_matrix_host_admission.",
         "Upstream integration tests from DER-194.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17798,7 +17816,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-62 is registered in admissions_catalog under tm_cost_model_laws.",
+        "Integration tests that OWE-62 is registered in terms_catalog under tm_cost_model_laws.",
         "Upstream integration tests from OWE-54, DER-191.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -17834,7 +17852,7 @@
         "Counterexample unit tests searching small instances for a countermodel."
       ],
       "missing_integration_tests": [
-        "Integration tests that OWE-63 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.",
+        "Integration tests that OWE-63 is registered in terms_catalog under fixed_interpreter_in_rewriting_model.",
         "Upstream integration tests from OWE-55, DER-188.",
         "Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -20623,7 +20641,7 @@
       "code": "ACT-PATH-AMPLITUDE-CARRIER",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "OWED",
-      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "status_detail": "SUPPLIED_HOST_TERMS",
       "title": "Amplitude addition for finite path sums over a supplied carrier",
       "current_coverage": {
         "lean_theorems_count": 0,
@@ -22489,7 +22507,7 @@
       "code": "R1-SUPPLIED-FREE-SINGLE-ORBIT",
       "layer": "0_HOST_AND_ADMISSIONS",
       "bucket": "OWED",
-      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "status_detail": "SUPPLIED_HOST_TERMS",
       "title": "Supplied U0 Carrier and Free Single Orbit",
       "current_coverage": {
         "lean_theorems_count": 0,
@@ -22959,6 +22977,62 @@
       },
       "missing_unit_tests": [
         "Finite checks are attached to DER-10012."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3464": {
+      "id": "OWE-3464",
+      "code": "INTAKE-3464",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-11020."
+      ],
+      "missing_integration_tests": [
+        "Follow the discharge link to the result and its receipts."
+      ],
+      "missing_end_to_end_tests": [
+        "The historical node remains traceable through the generated audit."
+      ],
+      "missing_mutation_tests": [
+        "Removing a discharge link must fail the DAG validator."
+      ]
+    },
+    "OWE-3634": {
+      "id": "OWE-3634",
+      "code": "INTAKE-3634",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "OWED",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+      "title": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists …",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "missing_unit_tests": [
+        "Finite checks are attached to DER-11021."
       ],
       "missing_integration_tests": [
         "Follow the discharge link to the result and its receipts."

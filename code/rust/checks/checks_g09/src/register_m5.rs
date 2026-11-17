@@ -1,7 +1,7 @@
 //! Register the 64 Milestone 5 WDP nodes (TFQ-0615 to TFQ-0678) in the derivation DAG.
 //!
 //! The nodes form one chain hanging from TFQ-0614, each with a
-//! `requires_admission` edge from OWE-01. The paper table is
+//! `supplies_terms` edge from OWE-01. The paper table is
 //! `code/rust/checks/checks_g09/data/m5_papers.json` (the `PAPERS` table of the
 //! former `author_m5_papers` script). The titles and statements written here are
 //! built mechanically from the paper slug and the theorem names; they describe
@@ -42,6 +42,25 @@ pub fn clean_statement(title_slug: &str, lean_thms: &[&str]) -> String {
         "Discrete {words} formalizes exact relations verified by Lean theorems {} over declared finite carriers.",
         names.join(", ")
     )
+}
+
+/// The title of a paper row: its reviewed `title` when the row has one, else the
+/// title made from the slug. Reviewed text replaces the generated text once a reader has
+/// checked the node against its theorem types (certification sweep 2026-11-17).
+pub fn row_title(row: &J, title_slug: &str) -> String {
+    match row.get("title").and_then(|v| v.as_str()) {
+        Some(reviewed) => reviewed.to_string(),
+        None => clean_title(title_slug),
+    }
+}
+
+/// The statement of a paper row: its reviewed `statement` when the row has one, else the
+/// generated template, which names no claim and marks the node as not yet read.
+pub fn row_statement(row: &J, title_slug: &str, lean_thms: &[&str]) -> String {
+    match row.get("statement").and_then(|v| v.as_str()) {
+        Some(reviewed) => reviewed.to_string(),
+        None => clean_statement(title_slug, lean_thms),
+    }
 }
 
 /// The first `uuid: "..."` value in a paper, or the empty string.
@@ -117,11 +136,11 @@ pub fn register(
             ("bucket", J::str("DERIVED")),
             ("layer", J::str("6_WDP_CANONICAL_CHAPTER")),
             ("status_detail", J::str("LEAN4_AND_RUST_VERIFIED")),
-            ("title", J::Str(clean_title(slug))),
-            ("statement", J::Str(clean_statement(slug, &thms))),
+            ("title", J::Str(row_title(p, slug))),
+            ("statement", J::Str(row_statement(p, slug, &thms))),
             ("research_map_refs", strs(&["N14", "RT-07"])),
-            ("unpriced_inputs_or_admissions", strs(&["S0_lean_core_host"])),
-            ("defines_admissions", J::Arr(vec![])),
+            ("holds_on", strs(&["S0_lean_core_host"])),
+            ("defines_terms", J::Arr(vec![])),
             ("lean_module", J::str(text(p, "lean_module")?)),
             ("lean_theorems", thms_json),
             ("rust_module", codex_check_common::python_port::map_kernel_source(&codex_check_common::repo_root(), text(p, "python_oracle")?).map(J::Str).unwrap_or(J::Null)),
@@ -147,7 +166,7 @@ pub fn register(
         new_edges.push(edge(
             "OWE-01",
             id,
-            "requires_admission",
+            "supplies_terms",
             format!("Node {id} requires explicit admission(s) provided by OWE-01."),
         ));
     }

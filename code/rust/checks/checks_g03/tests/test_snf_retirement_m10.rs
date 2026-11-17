@@ -8,7 +8,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, assert_clean_prose, atlas_section, blob_at, git_out, in_block, ledger_section, node, parsed, read, receipt_rows,
-    source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, UPSTREAM,
+    source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::{BTreeSet, HashSet};
@@ -158,7 +158,8 @@ fn check_global(w: &World) {
         assert!(codes.insert(n.g("code").as_str().unwrap_or("").to_string()), "duplicate code in {id}");
     }
     let fresh: Vec<&str> = ids.iter().map(String::as_str).filter(|id| in_block(id, "DER-", 10050, 10059) || in_block(id, "OWE-", 7850, 7869)).collect();
-    assert_eq!(fresh, vec![NODE]);
+    // DER-10051 through DER-10055 are the m13 nodes of the normal_forms Rust port.
+    assert_eq!(fresh, vec![NODE, "DER-10051", "DER-10052", "DER-10053", "DER-10054", "DER-10055"]);
     // The cited theorem, on the node this one derives from.
     let cited = node(dag, "DER-10002");
     assert!(cited.g("statement").as_str().unwrap_or("").contains("nonzero_circulation_rules_out_potential"));
@@ -174,8 +175,8 @@ fn check_global(w: &World) {
     let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:dag/derivation_dag.json")])).unwrap()).expect("base dag");
     assert!(base.g("nodes").items().iter().all(|n| n.g("id").as_str() != Some(NODE)), "{NODE} was on main");
 
-    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added: {added:?}");
+    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = worktree_git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file is present: {untracked:?}");
     assert!(!Source::repo().is_file("code/python/replay_bqnf.py"), "inventory Python file was copied");
@@ -227,8 +228,8 @@ fn require_node() {
     assert_eq!(n.g("title").as_str(), Some("Finite cochain checker refuses nonzero circulation"));
     assert_eq!(n.g("statement").as_str(), Some(STATEMENT));
     assert_eq!(strings(n.g("research_map_refs")), vec!["INTAKE-2026-11-16".to_string()]);
-    assert_eq!(strings(n.g("unpriced_inputs_or_admissions")), vec!["S0_lean_core_host".to_string()]);
-    assert!(n.g("defines_admissions").items().is_empty());
+    assert_eq!(strings(n.g("holds_on")), vec!["S0_lean_core_host".to_string()]);
+    assert!(n.g("defines_terms").items().is_empty());
     let art = n.g("artifacts");
     assert!(art.g("lean_file").is_null());
     assert!(art.g("lean_module").is_null());
@@ -259,7 +260,8 @@ fn require_node() {
         links,
         vec![
             ("DER-10002 -> DER-10050".to_string(), "derives".to_string()),
-            ("OWE-01 -> DER-10050".to_string(), "requires_admission".to_string()),
+            ("DER-10050 -> DER-10052".to_string(), "derives".to_string()),
+            ("OWE-01 -> DER-10050".to_string(), "supplies_terms".to_string()),
         ],
         "DER-10050 links"
     );

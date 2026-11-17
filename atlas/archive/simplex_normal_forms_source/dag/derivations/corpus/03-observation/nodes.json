@@ -1,0 +1,203 @@
+{
+  "slice": "03-observation",
+  "nodes": [
+    {
+      "id": "obl.eqnf.claim_hygiene_invariant",
+      "statement": "The contract nf.coda.eqnf declares this proof obligation, whitespace collapsed: id eqnf.claim_hygiene_invariant, status declared_upstream, ref AGENTS.md, section Claim Hygiene Rule.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.coda.eqnf proof_obligations entry eqnf.claim_hygiene_invariant only. The upstream ref AGENTS.md is not evaluated in this slice.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "declared_upstream",
+      "archive_refs": [
+        "atlas/archive/04-observation-authority-and-refusal.md"
+      ],
+      "sources": [
+        "normal_forms/nf.coda.eqnf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.coda.eqnf.yaml",
+          "sha256": "11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. certified_implies_authorized remains false. verification_status executable does not change the atlas status. The ref and section chain fields are not depends_on edges.",
+      "contract": {
+        "id": "nf.coda.eqnf",
+        "path": "normal_forms/nf.coda.eqnf.yaml",
+        "obligation_id": "eqnf.claim_hygiene_invariant",
+        "section": "Claim Hygiene Rule",
+        "declared_status": "declared_upstream",
+        "theory_status": "established",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "obl.narnf.boxed_law_two",
+      "statement": "The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md.",
+      "assumptions": [
+        "the obligation text is the declaration in the contract file"
+      ],
+      "scope": "nf.epistemic.nar_nf proof_obligations entry narnf.boxed_law_two only. The upstream ref 002_s_n section sn.md is not evaluated in this slice.",
+      "status": "OPEN",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": "upstream_theorem",
+      "archive_refs": [
+        "atlas/archive/04-observation-authority-and-refusal.md"
+      ],
+      "sources": [
+        "normal_forms/nf.epistemic.nar_nf.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.epistemic.nar_nf.yaml",
+          "sha256": "791b83b265df928cea444c1b9d5583065e1cd63a30855ae0be8cee8d50bc2d80"
+        }
+      ],
+      "notes": "The declaration does not discharge the obligation. certified_implies_authorized remains false. verification_status executable does not change the atlas status. The ref and section chain fields are not depends_on edges.",
+      "contract": {
+        "id": "nf.epistemic.nar_nf",
+        "path": "normal_forms/nf.epistemic.nar_nf.yaml",
+        "obligation_id": "narnf.boxed_law_two",
+        "section": "sn.md",
+        "declared_status": "upstream_theorem",
+        "theory_status": "established",
+        "contract_status": "draft",
+        "verification_status": "executable"
+      }
+    },
+    {
+      "id": "src.observation.certified_does_not_authorize",
+      "statement": "wiki/Observer-Relative-Ontology.md states AuthorityEffect: None (certified_implies_authorized: false) and states that Authority Normal Form together with the terminal partition enforce that every contract evaluation has AuthorityEffect: None and certified_implies_authorized: false. normal_forms/nf.epistemic.authority.yaml lists the non-claim certified does not imply authorized, and sets authorized_by null and certified_implies_authorized false. The other contracts in this slice set the same authorization pair. Certification does not authorize.",
+      "assumptions": [
+        "the wall is the text in the pinned local files"
+      ],
+      "scope": "Hygiene claim only. Not a theorem and not a test. Not a depends_on edge for any node.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/04-observation-authority-and-refusal.md"
+      ],
+      "sources": [
+        "wiki/Observer-Relative-Ontology.md",
+        "normal_forms/nf.epistemic.authority.yaml"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Observer-Relative-Ontology.md",
+          "sha256": "3248641e425b7536f1067cf7bd993b27802cad786096178b124206b3c23a31d5"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.epistemic.authority.yaml",
+          "sha256": "2b04e6f7068f1854510ddb287b7dea9b3f62dd03bc7e85581dc72a3890b182e2"
+        }
+      ],
+      "notes": "Do not use this node as a dependency of anything. The declaration of the wall does not authorize. certified_implies_authorized remains false. AuthorityEffect: None. Hashes for the other slice contracts are in manifest.json. Each of their authorization blocks sets authorized_by null and certified_implies_authorized false."
+    },
+    {
+      "id": "src.observation.eqnf_sources_disagree",
+      "statement": "wiki/Observer-Relative-Ontology.md says nf.coda.eqnf requires every observation map to respect an epistemic equivalence kernel and routes a sub-quotient leak to KernelViolationRefusal. wiki/nf.coda.eqnf.md section Epistemic Claim Quadrant says EQNF supports canonical factor uniqueness on declared kernels. normal_forms/nf.coda.eqnf.yaml excludes authority laundering, ungrounded hype verbs, promotion of implementation tests to universal mathematical theorems, and arbitrary breaking of tied minimal models, and its terminals are Accept, WeakenClaim, StripHypeVerbs, RetainTie, and Refuse. KernelViolationRefusal is not a declared terminal. atlas/archive/04-observation-authority-and-refusal.md calls the same contract the Symbol Game four-point hygiene quad. The treatise embed also rewrites universal mathematical theorems as canonical mathematical theorems and rewrites the contract hype-verb list. README.md likewise names epistemic quotient kernels for EQNF. These sources disagree. The contract file is the declaration.",
+      "assumptions": [
+        "both the guide and the contract are quoted from the pinned local files"
+      ],
+      "scope": "Wording and terminal names for nf.coda.eqnf only. Not an obligation and not a depends_on edge.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/04-observation-authority-and-refusal.md"
+      ],
+      "sources": [
+        "wiki/Observer-Relative-Ontology.md",
+        "wiki/nf.coda.eqnf.md",
+        "normal_forms/nf.coda.eqnf.yaml",
+        "atlas/archive/04-observation-authority-and-refusal.md",
+        "README.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Observer-Relative-Ontology.md",
+          "sha256": "3248641e425b7536f1067cf7bd993b27802cad786096178b124206b3c23a31d5"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.coda.eqnf.md",
+          "sha256": "b95c9bc7eea359034179a2099538a5822fb15e28fdef771a15f530010cc0a8e9"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.coda.eqnf.yaml",
+          "sha256": "11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "atlas/archive/04-observation-authority-and-refusal.md",
+          "sha256": "3d789f0e7004fd6a74f77f52b3d1297be20a52c714cf0d2103e41f7cfcf9f26e"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "README.md",
+          "sha256": "fdb6633be121a4bbe9471ea33af33d923341e7de7b5284805fdcc36a27f3248c"
+        }
+      ],
+      "notes": "Source disagreement only. The obligation id eqnf.claim_hygiene_invariant inside the treatise embed still matches the contract and stays on obl.eqnf.claim_hygiene_invariant. This node does not depend on src.observation.certified_does_not_authorize. verification_status executable does not choose either wording. certified_implies_authorized remains false."
+    },
+    {
+      "id": "src.observation.freshness_poset_not_declared",
+      "statement": "wiki/Observer-Relative-Ontology.md states a monotonicity functor law for nf.epistemic.freshness: if a more stringent observer admits a packet as AuthorizedFresh (Preserve), every less stringent observer on the same chain also admits it. normal_forms/nf.epistemic.freshness.yaml declares terminals Fresh, Stale, LagExceeded, Invalidate, and Refuse, with proof_obligations empty, theory_status proposed, and verification_status absent. AuthorizedFresh is not a declared terminal. wiki/nf.epistemic.freshness.md lists the contract terminals. atlas/archive/04-observation-authority-and-refusal.md says the narrow claim does not cover a theorem that observer posets are monotone in every implementation. The guide's law is not a declared obligation. The label AuthorizedFresh is not an authorization.",
+      "assumptions": [
+        "the guide and the freshness contract are quoted from the pinned local files"
+      ],
+      "scope": "Observer-guide wording against nf.epistemic.freshness. Not an obligation and not a depends_on edge.",
+      "status": "PROSE_ONLY",
+      "lean_proof_status": "not_applicable",
+      "claim_correspondence": "NOT_APPLICABLE",
+      "contract_declared_status": null,
+      "archive_refs": [
+        "atlas/archive/04-observation-authority-and-refusal.md"
+      ],
+      "sources": [
+        "wiki/Observer-Relative-Ontology.md",
+        "normal_forms/nf.epistemic.freshness.yaml",
+        "wiki/nf.epistemic.freshness.md",
+        "atlas/archive/04-observation-authority-and-refusal.md"
+      ],
+      "source_anchors": [
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/Observer-Relative-Ontology.md",
+          "sha256": "3248641e425b7536f1067cf7bd993b27802cad786096178b124206b3c23a31d5"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "normal_forms/nf.epistemic.freshness.yaml",
+          "sha256": "bb6e4d6b29f3850cef40ebaff7827c63255cef3dfa3cad821814747c02e5e0fa"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "wiki/nf.epistemic.freshness.md",
+          "sha256": "403eae3d84e11f3204c05890ff74e50cf2f0fbd80d5512ecb92c187bfd39fc37"
+        },
+        {
+          "repository": "https://github.com/dbccpage/simplex-normal-forms.git",
+          "path": "atlas/archive/04-observation-authority-and-refusal.md",
+          "sha256": "3d789f0e7004fd6a74f77f52b3d1297be20a52c714cf0d2103e41f7cfcf9f26e"
+        }
+      ],
+      "notes": "The guide conflicts with the contract. Empty proof_obligations is not filled from the guide. certified_implies_authorized remains false. This node does not depend on src.observation.certified_does_not_authorize. Chain fields are not depends_on edges."
+    }
+  ]
+}

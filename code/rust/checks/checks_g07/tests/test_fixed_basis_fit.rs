@@ -217,7 +217,7 @@ fn open_presentation_question_is_not_a_premise_or_a_p_vs_np_edge() {
     assert_eq!(owe["bucket"], "OWED");
     assert_eq!(owe["status_detail"], "OPEN_PROOF_OBLIGATION");
     for n in nodes.iter().filter(|n| n["bucket"] == "DERIVED") {
-        assert!(!n["unpriced_inputs_or_admissions"].as_array().unwrap().iter()
+        assert!(!n["holds_on"].as_array().unwrap().iter()
             .any(|a| a == "presentation_family_search_hardness_open_question"));
     }
     for e in dag["edges"].as_array().unwrap() {

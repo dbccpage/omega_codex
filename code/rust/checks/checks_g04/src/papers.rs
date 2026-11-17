@@ -445,7 +445,7 @@ pub fn all_missing(root: &Path) -> Result<Vec<Paper>, String> {
                 lean_theorems,
                 tiers: &node_tiers,
                 statement: sanitize_hygiene(&field(node, "statement")?)?,
-                admissions: list_or("unpriced_inputs_or_admissions", "S0_lean_core_host"),
+                admissions: list_or("holds_on", "S0_lean_core_host"),
             },
         )?;
         out.push(Paper { rel_path: format!("dag/derivations/{stage}/der_{num:02}_{title_slug}.md"), content });

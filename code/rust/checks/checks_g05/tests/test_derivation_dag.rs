@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 3350);
-    assert_eq!(summary.total_edges, 7362);
-    assert_eq!(summary.requires_admission_edges, 3489);
+    assert_eq!(summary.total_nodes, 3413);
+    assert_eq!(summary.total_edges, 7543);
+    assert_eq!(summary.supplies_terms_edges, 3555);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 728), ("IMAGINED", 10), ("OWED", 2612)]);
-    assert_eq!(summary.lean_modules_verified, 540);
-    assert_eq!(summary.total_lean_theorems, 13848);
+    assert_eq!(counts, vec![("DERIVED", 771), ("IMAGINED", 10), ("OWED", 2632)]);
+    assert_eq!(summary.lean_modules_verified, 574);
+    assert_eq!(summary.total_lean_theorems, 14437);
 }
 
 #[test]
@@ -75,7 +75,7 @@ fn conditional_admission_results_leave_the_bridge_owed() {
     for id in results {
         let conditional = node(&mut dag, id);
         assert_eq!(conditional.g("bucket").as_str(), Some("DERIVED"));
-        assert!(!conditional.g("unpriced_inputs_or_admissions").items().iter().any(|admission| {
+        assert!(!conditional.g("holds_on").items().iter().any(|admission| {
             admission.as_str() == Some("pg_r_gap_diamond_to_root_admission")
         }));
     }
@@ -196,7 +196,7 @@ fn missing_lean_module_fails_closed() {
 #[test]
 fn derived_without_s0_host_admission_fails_closed() {
     refused(
-        |d| node(d, "DER-01").set("unpriced_inputs_or_admissions", J::strs(&["S1_off_diagonal_pair_witness"])),
+        |d| node(d, "DER-01").set("holds_on", J::strs(&["S1_off_diagonal_pair_witness"])),
         "DERIVED node DER-01 must declare 'S0_lean_core_host'",
     );
 }
@@ -206,44 +206,44 @@ fn derived_conditionally_without_bridge_provider_fails_closed() {
     refused(
         |d| {
             node(d, "DER-12").set(
-                "unpriced_inputs_or_admissions",
+                "holds_on",
                 J::strs(&["S0_lean_core_host", "S4_retention_state_bit", "S5_additive_cost_target"]),
             );
             list(d, "edges")
-                .retain(|e| !(is_edge(e, "OWE-12", "DER-12") && e.g("kind").as_str() == Some("requires_admission")));
+                .retain(|e| !(is_edge(e, "OWE-12", "DER-12") && e.g("kind").as_str() == Some("supplies_terms")));
         },
         "DERIVED_CONDITIONALLY node DER-12 must depend on at least one OWED OPEN_PROOF_OBLIGATION",
     );
 }
 
-/// Reproducer: removing all requires_admission edges must fail closed.
+/// Reproducer: removing all supplies_terms edges must fail closed.
 #[test]
-fn removing_all_requires_admission_edges_fails_closed() {
+fn removing_all_supplies_terms_edges_fails_closed() {
     refused(
-        |d| list(d, "edges").retain(|e| e.g("kind").as_str() != Some("requires_admission")),
-        "missing required 'requires_admission' edge",
+        |d| list(d, "edges").retain(|e| e.g("kind").as_str() != Some("supplies_terms")),
+        "missing required 'supplies_terms' edge",
     );
 }
 
 /// Removing one required admission edge must fail even if an unrelated edge preserves the total edge count.
 #[test]
-fn removing_single_requires_admission_edge_with_compensating_edge_fails_closed() {
+fn removing_single_supplies_terms_edge_with_compensating_edge_fails_closed() {
     let before = canonical().g("edges").items().len();
     refused(
         |d| {
             let edges = list(d, "edges");
-            edges.retain(|e| !(is_edge(e, "OWE-01", "DER-01") && e.g("kind").as_str() == Some("requires_admission")));
+            edges.retain(|e| !(is_edge(e, "OWE-01", "DER-01") && e.g("kind").as_str() == Some("supplies_terms")));
             edges.push(edge("DER-01", "DER-05", "derives", "Unrelated compensating edge preserving total edge count."));
             assert_eq!(edges.len(), before);
         },
-        "missing required 'requires_admission' edge",
+        "missing required 'supplies_terms' edge",
     );
 }
 
 #[test]
 fn unresolved_admission_identifier_fails_closed() {
     refused(
-        |d| list(node(d, "DER-01"), "unpriced_inputs_or_admissions").push(J::s("unknown_admission_xyz")),
+        |d| list(node(d, "DER-01"), "holds_on").push(J::s("unknown_admission_xyz")),
         "unresolved admission identifier",
     );
 }
@@ -299,7 +299,7 @@ fn epistemic_ordering_violations_fail_closed() {
             let e = list(d, "edges").iter_mut().find(|e| is_edge(e, "OWE-01", "DER-01")).unwrap();
             e.set("kind", J::s("derives"));
         },
-        "must have kind 'requires_admission'",
+        "must have kind 'supplies_terms'",
     );
 }
 

@@ -3,7 +3,7 @@
 //! no test; these are new.)
 
 use checks_g09::pyjson::{parse, parse_bytes, J};
-use checks_g09::register_m5::{clean_statement, clean_title, register, ANCHOR_ID, PAPERS_DATA, PAPERS_DIR};
+use checks_g09::register_m5::{register, row_statement, row_title, ANCHOR_ID, PAPERS_DATA, PAPERS_DIR};
 use codex_check_common::repo_path;
 
 fn load(rel: &str) -> J {
@@ -50,7 +50,7 @@ fn append_builds_one_chain_and_is_not_repeated() {
     }
     let edges = list(&data, "edges");
     assert_eq!(edges.len(), 64 + 1 + 63);
-    assert!(edges[..64].iter().all(|e| s(e, "from") == "OWE-01" && s(e, "kind") == "requires_admission"));
+    assert!(edges[..64].iter().all(|e| s(e, "from") == "OWE-01" && s(e, "kind") == "supplies_terms"));
     assert!(edges[64..].iter().all(|e| s(e, "kind") == "derives"));
     assert_eq!((s(&edges[64], "from"), s(&edges[64], "to")), ("TFQ-0614", "TFQ-0615"));
     assert_eq!((s(&edges[127], "from"), s(&edges[127], "to")), ("TFQ-0677", "TFQ-0678"));
@@ -87,7 +87,7 @@ fn paper_table_agrees_with_the_committed_dag() {
         let thms: Vec<&str> = list(row, "lean_theorems").iter().map(|t| t.as_str().unwrap()).collect();
         assert_eq!(s(node, "code"), s(row, "code"), "{id}");
         assert_eq!(s(node, "lean_module"), s(row, "lean_module"), "{id}");
-        assert_eq!(s(node, "title"), clean_title(s(row, "title_slug")), "{id}");
-        assert_eq!(s(node, "statement"), clean_statement(s(row, "title_slug"), &thms), "{id}");
+        assert_eq!(s(node, "title"), row_title(row, s(row, "title_slug")), "{id}");
+        assert_eq!(s(node, "statement"), row_statement(row, s(row, "title_slug"), &thms), "{id}");
     }
 }

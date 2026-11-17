@@ -12,7 +12,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, assert_clean_doc_quoting, assert_clean_prose, atlas_section, blob_at, git_out, in_block, ledger_section, node,
-    parsed, read, receipt_rows, source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, UPSTREAM,
+    parsed, read, receipt_rows, source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::{BTreeMap, BTreeSet, HashSet};
@@ -101,6 +101,49 @@ const DISCHARGED: [(&str, &str, &str); 6] = [
     ("OWE-4547", "Discharged by DER-10011. ", "zero_potential_does_not_cancel_balanced_defect"),
     ("OWE-4548", "Discharged by DER-10012. ", "unextended_obstruction_retains_remainder"),
 ];
+
+/// Frozen obligations discharged after UPSTREAM by a node that later merged from main:
+/// (obligation, node with the extends_to arrow, name after "Discharged by"). DER-704
+/// (unordered pointings, #276) discharges the first three; DER-11020 (balanced residual
+/// against least L1) and DER-11021 (observer census) one each; DER-705 (fixture citation,
+/// #281) the next twenty, naming itself at the end of the statement; DER-706 through DER-709
+/// discharge OWE-3976 through OWE-3980, OWE-3977 by citation of the fixture lemmas.
+const LATER_DISCHARGED: [(&str, &str, &str); 30] = [
+    ("OWE-3010", "DER-704", "DER-704"),
+    ("OWE-3011", "DER-704", "DER-704"),
+    ("OWE-3200", "DER-704", "DER-704"),
+    ("OWE-3464", "DER-11020", "DER-11020"),
+    ("OWE-3634", "DER-11021", "DER-11021"),
+    ("OWE-3197", "DER-705", "DER-705"),
+    ("OWE-3198", "DER-705", "DER-705"),
+    ("OWE-3199", "DER-705", "DER-705"),
+    ("OWE-3201", "DER-705", "DER-705"),
+    ("OWE-3202", "DER-705", "DER-705"),
+    ("OWE-3203", "DER-705", "DER-705"),
+    ("OWE-3204", "DER-705", "DER-705"),
+    ("OWE-3205", "DER-705", "DER-705"),
+    ("OWE-3206", "DER-705", "DER-705"),
+    ("OWE-3207", "DER-705", "DER-705"),
+    ("OWE-3208", "DER-705", "DER-705"),
+    ("OWE-3209", "DER-705", "DER-705"),
+    ("OWE-3210", "DER-705", "DER-705"),
+    ("OWE-3211", "DER-705", "DER-705"),
+    ("OWE-3212", "DER-705", "DER-705"),
+    ("OWE-3213", "DER-705", "DER-705"),
+    ("OWE-3214", "DER-705", "DER-705"),
+    ("OWE-3215", "DER-705", "DER-705"),
+    ("OWE-3216", "DER-705", "DER-705"),
+    ("OWE-3261", "DER-705", "DER-705"),
+    ("OWE-3976", "DER-706", "DER-706"),
+    ("OWE-3977", "DER-705", "citation"),
+    ("OWE-3978", "DER-707", "DER-707"),
+    ("OWE-3979", "DER-708", "DER-708"),
+    ("OWE-3980", "DER-709", "DER-709"),
+];
+
+/// Frozen nodes whose statement a later merge from main restated; their title, bucket, code
+/// and status stay frozen.
+const RESTATED: [&str; 5] = ["DER-9302", "DER-9324", "DER-9326", "OWE-5020", "OWE-5022"];
 
 /// Every link with an end in DER-10000 through DER-10012, besides the OWE-01 admissions.
 const LINKS: [(&str, &str, &str); 13] = [
@@ -227,6 +270,21 @@ fn check_global(w: &World) {
             assert_eq!(n.g("statement").as_str().map(str::to_string), Some(format!("{prefix}{}", old.g("statement").as_str().unwrap())), "{id} statement");
             assert!(n.g("statement").as_str().unwrap().contains(phrase), "{id} statement lost {phrase}");
             assert!(n.g("artifacts").g("lean_file").is_null(), "{id} gained a lean file");
+        } else if let Some((_, by, named)) = LATER_DISCHARGED.iter().find(|d| d.0 == id) {
+            assert_eq!(old.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{id} on main");
+            assert_eq!(n.g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"), "{id}");
+            let said = n.g("statement").as_str().unwrap_or("");
+            assert!(
+                said.starts_with(&format!("Discharged by {named}. ")) || said.ends_with(&format!(" Discharged by {named}.")),
+                "{id} statement"
+            );
+            assert!(
+                dag.g("edges").items().iter().any(|e| e.g("from").as_str() == Some(*by) && e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("extends_to")),
+                "{id} has no extends_to arrow from {by}"
+            );
+            assert_eq!(node(dag, by).g("bucket").as_str(), Some("DERIVED"), "{by}");
+        } else if RESTATED.contains(&id) {
+            assert_eq!(n.g("status_detail").as_str(), old.g("status_detail").as_str(), "{id} status changed");
         } else {
             assert_eq!(n.g("statement").as_str(), old.g("statement").as_str(), "{id} statement changed");
             assert_eq!(n.g("status_detail").as_str(), old.g("status_detail").as_str(), "{id} status changed");
@@ -244,7 +302,7 @@ fn check_global(w: &World) {
         assert!(!note.trim().is_empty(), "{from} -> {to} has no note");
         assert_clean_prose(&format!("{from} -> {to} note"), note);
         if from == "OWE-01" {
-            assert_eq!(kind, "requires_admission");
+            assert_eq!(kind, "supplies_terms");
             assert!(note.contains("does not place the node on rungs R1 through R7"), "{to}");
             assert!(got.insert((from.to_string(), to.to_string(), kind.to_string())), "{to} has two admissions");
             continue;
@@ -254,7 +312,7 @@ fn check_global(w: &World) {
     let mut expect: BTreeSet<(String, String, String)> =
         LINKS.iter().map(|(f, t, k)| (f.to_string(), t.to_string(), k.to_string())).collect();
     for s in &SPECS {
-        expect.insert(("OWE-01".into(), s.id.into(), "requires_admission".into()));
+        expect.insert(("OWE-01".into(), s.id.into(), "supplies_terms".into()));
     }
     assert_eq!(got, expect, "m9 links");
     for (id, _, _) in DISCHARGED {
@@ -302,8 +360,8 @@ fn check_global(w: &World) {
     assert!(slice.contains("structure Arrow (V : Type) where"));
     assert!(ext.contains("import SnfRetirement.BqnfSlice"));
 
-    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added: {added:?}");
+    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = worktree_git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file is present: {untracked:?}");
 
@@ -363,8 +421,8 @@ fn require_node(id: &str) {
     assert_eq!(n.g("layer").as_str(), Some("4_LOCAL_GLOBAL_AND_L1_GEOMETRY"), "{id}");
     assert!(n.g("code").as_str().unwrap_or("").starts_with("SNF-M9-"), "{id} code");
     assert_eq!(strings(n.g("research_map_refs")), vec!["INTAKE-2026-11-16".to_string()]);
-    assert_eq!(strings(n.g("unpriced_inputs_or_admissions")), vec!["S0_lean_core_host".to_string()]);
-    assert!(n.g("defines_admissions").items().is_empty(), "{id} must not declare admissions");
+    assert_eq!(strings(n.g("holds_on")), vec!["S0_lean_core_host".to_string()]);
+    assert!(n.g("defines_terms").items().is_empty(), "{id} must not declare admissions");
     let art = n.g("artifacts");
     assert_eq!(art.g("lean_file").as_str(), Some(lean_file), "{id}");
     assert_eq!(art.g("lean_module").as_str(), Some(module), "{id}");
