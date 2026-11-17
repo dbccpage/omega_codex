@@ -1,0 +1,39 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs",
+  "nodes": [
+    "DER-11040"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_disjoint_additive_gauge_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "ce7c31cd923c459d3b1aab02f58afe3a892e4a55",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-17T08:37:54+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs": "62e7c92aa7c7dd49b36beb8fc4b10052e1c2d57ee7f71252e6647d420e11df20",
+    "dag/derivations/09_information/lean_receipts/wdp_disjoint_additive_gauge_verification.json": "c01bceb56b1c675fc5d3b4db1d9b7715e9493bb209858b3028811d214f4e8284",
+    "lean4/WitnessedDifference/DisjointAdditiveGauge.lean": "9daa28b6e61454624d8097f7ec33253c424e65c5b9cdc30b1f2a8521b9b9a6fa"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

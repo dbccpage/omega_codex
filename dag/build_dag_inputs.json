@@ -2114,7 +2114,7 @@
       "lean_mod": "WitnessedDifference.WdpBatch5",
       "py_mod": "code/python/src/wdp/quantum_foundations.py",
       "title": "record-replica-extensivity-as-a-reason-l1-appears",
-      "ctx": "Extensivity across disjoint replicas isolates L1 as the unique norm satisfying both disjoint additivity and degree-1 positive homogeneity.",
+      "ctx": "Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that.",
       "narrowest": "L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
       "code": "L1-WDP-CH08-C01-REPLICA-L1",
       "uuid": "e539275b-9f8c-5840-8f4d-f4adab3eeb1b",

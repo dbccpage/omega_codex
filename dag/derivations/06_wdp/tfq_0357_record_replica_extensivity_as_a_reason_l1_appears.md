@@ -39,7 +39,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Extensivity across disjoint replicas isolates L1 as the unique norm satisfying both disjoint additivity and degree-1 positive homogeneity.
+Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that.
 
 ### 1.2 Formal Mathematical Statement
 For disjointly supported cochains $x, y$, both weighted $\ell^1$ and squared $\ell^2$ satisfy disjoint replica additivity: $\|x + y\| = \|x\| + \|y\|$. However, degree-1 positive homogeneity under scalar scaling ($\|c x\| = c \|x\|$ for $c > 0$) holds for $\ell^1$ and fails for squared $\ell^2$ ($\|c x\|_2^2 = c^2 \|x\|_2^2$). Unsquared $\ell^2$ fails disjoint additivity: $\sqrt{a^2 + b^2} \ne a + b$ for $a, b > 0$.
@@ -52,7 +52,7 @@ Establish disjoint replica additivity and degree-1 positive homogeneity separati
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Axiomatic characterization separating L1 from squared L2 and unsquared L2 via replica additivity and scaling.
-2. **What it does not support**: Uniqueness of L1 without assuming degree-1 positive homogeneity.
+2. **What it does not support**: That the unweighted L1 is the only gauge with both properties: every weighted L1 has them (DER-11040).
 3. **The narrowest defensible claim**: L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.
 4. **The next test needed**: Evaluate replica scaling across tensor power combinations of discrete states.
 
