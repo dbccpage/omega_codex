@@ -194,7 +194,7 @@ roots = [
   "WitnessedDifference.ObserverDescent",
   "WitnessedDifference.ClockComparison",
   "WitnessedDifference.OriginalGenesisObserver",
-  "WitnessedDifference.PrimitiveAdmissionFloor",
+  "WitnessedDifference.PrimitiveTermsFloor",
   "WitnessedDifference.PrimitiveContextFloor",
   "WitnessedDifference.RootGaugeNormalization",
   "WitnessedDifference.SparseChainTransportBounds",

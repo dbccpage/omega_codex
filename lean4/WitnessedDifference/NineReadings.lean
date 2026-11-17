@@ -54,7 +54,7 @@ are countermodels that fail on the `A` conjunct.
 Omega counterparts.  Related declarations already in the repository are
 `WitnessedDifference.PointedRelation.pointed_relation_independence` and
 `pointed_relation_independence_fin` (pointed relation countermodels on `Fin 1`,
-`Fin 2`), `WitnessedDifference.PrimitiveAdmissionFloor.no_cut_on_subsingleton`
+`Fin 2`), `WitnessedDifference.PrimitiveTermsFloor.no_cut_on_subsingleton`
 and `endpoints_apart` (no exhibited cut on a subsingleton carrier), and
 `PrimitiveDifference.irrefl_witness_ne` with `Irrefl`.  They are not imported:
 this module needs `Irrefl`, `Irred` and the nine readings over one `Setting`

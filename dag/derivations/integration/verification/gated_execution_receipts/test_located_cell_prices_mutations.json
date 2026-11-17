@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
-  "worktree_clean_for_bound_files": true,
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.97.0",
-  "platform": "linux-x86_64",
-  "recorded_at": "2026-11-17T07:43:06+00:00",
+  "commit": "9589b424130ad9925afa5153162a08eab3816cfb",
+  "worktree_clean_for_bound_files": false,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.99.0",
+  "platform": "windows-x86_64",
+  "recorded_at": "2026-11-17T23:12:02+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -35,7 +35,7 @@
     "dag/derivations/06_wdp/lean_receipts/wdp_located_cell_prices_verification.json": "80496ca542e16846114fb70733eb4a96d455fb2f6aaac181f23084cf4dbcbb02",
     "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
     "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
-    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/NineReadings.lean": "cb855e22bb795d6b3f544f094bfeb6e98f25a4fddcef8f5504df6bd6688e9bc0",
     "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
     "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
   },

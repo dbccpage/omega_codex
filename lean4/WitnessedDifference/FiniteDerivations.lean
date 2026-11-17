@@ -20,7 +20,7 @@ import WitnessedDifference.OriginalGenesisObserver
 import WitnessedDifference.PolicyObserverAdapter
 import WitnessedDifference.ProposalAdmissionBridge
 import WitnessedDifference.FoundationalBridges
-import WitnessedDifference.PrimitiveAdmissionFloor
+import WitnessedDifference.PrimitiveTermsFloor
 import WitnessedDifference.CochainTransport
 import WitnessedDifference.Source25PairTransport
 import WitnessedDifference.AdmissionCount

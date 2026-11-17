@@ -1071,20 +1071,20 @@ In lean4/WitnessedDifference/OriginalGenesisObserver.lean, formalizes the six-fi
 
 <a id="der-45"></a>
 
-## DER-45 · Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
+## DER-45 · Witnessed-Difference Primitive Terms Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Floor
 
-In lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean, establishes the primitive admission floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires an explicit supply admission, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.
+In lean4/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.
 
 - Terms: `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S3_endomorphism_composition`
-- Derivation: [dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md)
-- Lean: [lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean](../lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean) · `WitnessedDifference.PrimitiveAdmissionFloor`
+- Derivation: [dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md)
+- Lean: [lean4/WitnessedDifference/PrimitiveTermsFloor.lean](../lean4/WitnessedDifference/PrimitiveTermsFloor.lean) · `WitnessedDifference.PrimitiveTermsFloor`
 - Lean declarations: `endpoints_apart`, `no_cut_on_subsingleton`, `identification_breaks_law`, `instance_without_law_allows_singleton`, `law_without_instance_allows_singleton`, `minimum_has_two_orientations`, `raw_item_cost_ties`, `declared_arity_cost_selects`
-- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json)
+- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g07/src/bin/check_admission_replay.rs](../code/rust/checks/checks_g07/src/bin/check_admission_replay.rs), [code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs](../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs), [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
-- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_admission_floor_no_phantom_reduction.md)
+- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/README.md](../dag/README.md), [dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md](../dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md)
 
 <a id="der-46"></a>
 
@@ -3674,9 +3674,9 @@ Discrete wdp gb05 primitive admission floor subsingleton refusal formalizes exac
 
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md](../dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md)
-- Lean: [lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean](../lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean) · `WitnessedDifference.PrimitiveAdmissionFloor`
+- Lean: [lean4/WitnessedDifference/PrimitiveTermsFloor.lean](../lean4/WitnessedDifference/PrimitiveTermsFloor.lean) · `WitnessedDifference.PrimitiveTermsFloor`
 - Lean declarations: `endpoints_apart`, `no_cut_on_subsingleton`, `identification_breaks_law`, `instance_without_law_allows_singleton`, `law_without_instance_allows_singleton`, `minimum_has_two_orientations`, `raw_item_cost_ties`, `declared_arity_cost_selects`
-- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_admission_floor_verification.json)
+- Verification receipt: [dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json](../dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json)
 - Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/tests/spine/floor.rs](../code/rust/tests/spine/floor.rs)
 - Rust modules: [code/rust/src/spine/floor.rs](../code/rust/src/spine/floor.rs)
 - Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md](../dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md)
