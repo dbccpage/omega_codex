@@ -11131,6 +11131,16 @@ For three supplied binary edge tables with uniform singles and disagreement nume
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md) · [Lean](../lean4/WitnessedDifference/TriangleNegativeMass.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs).
 
+<a id="der-11100"></a>
+
+## DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For the isotropic report c,c,c,-c with c=p/d (0<=p, 0<d), a reader who keeps only the tallies of N independent runs asks for one nonnegative joint of the four tallies whose pair tables are exactly the N-fold convolutions of the single-run table. At N=2 the tallies glue iff p^2+4pd<=3d^2 (c<=sqrt7-2): necessity is the integer certificate 2*#{contexts with (a,b) != (0,0)} - S >= 0 on all 81 assignments, sufficiency two explicit symmetric joint families. At N=3 gluing forces p^3+3pd^2<=2d^3 (c^3+3c<=2): CHSH on majority votes is at most 2. So 3/5 glues at two runs and is refused at three, and 13/20 is refused at two although 2*13^2<20^2. Receipts: independent repetition inside each context, one positive joint, integer scaling; no Gaussian, limit, reals or inner product. Not claimed: the three-run converse, c_N<1/sqrt2 for every N, or the limit of the ladder.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md) · [Lean](../lean4/WitnessedDifference/TallyLadder.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/tally_ladder/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_tally_ladder.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs).
+
 <a id="der-9700"></a>
 
 ## DER-9700 · Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1

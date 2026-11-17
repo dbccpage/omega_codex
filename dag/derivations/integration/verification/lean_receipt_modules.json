@@ -4725,6 +4725,13 @@
       "receipt": "dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json"
     },
     {
+      "module": "WitnessedDifference.TallyLadder",
+      "namespace": "WitnessedDifference.TallyLadder.",
+      "allowed_axioms": ["propext", "Quot.sound"],
+      "imports": [],
+      "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json"
+    },
+    {
       "module": "BookedPhase.Kernel",
       "namespace": "BookedPhase.Kernel.",
       "allowed_axioms": ["propext", "Quot.sound"],

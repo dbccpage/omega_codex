@@ -4602,6 +4602,16 @@
       ]
     },
     {
+      "module": "WitnessedDifference.TallyLadder",
+      "source": "lean4/WitnessedDifference/TallyLadder.lean",
+      "receipt": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json",
+      "theorems_checked": 36,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.HilbertLiftCompletion",
       "source": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
       "receipt": "dag/derivations/10_quantum_intake/hilbert_lift_completion/lean.json",
@@ -44906,6 +44916,74 @@
           "dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md"
         ],
         "rust_correspondence": "The Rust target checks that the eight-cell constraint system has rank seven with kernel abc, then minimizes the convex piecewise-linear negative mass over that whole solution line at its integer breakpoints on all 4,355 instances with d at most 10. It compares the minimum with the formula and its zero set with the DER-9160 criterion, and checks the (3,3,3,4) entries, a second minimizer and a non-minimizing point."
+      }
+    },
+    {
+      "id": "DER-11100",
+      "code": "TALLY-LADDER",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "N08",
+        "RT-03"
+      ],
+      "statement": "For the isotropic report c,c,c,-c with c=p/d (0<=p, 0<d), a reader who keeps only the tallies of N independent runs asks for one nonnegative joint of the four tallies whose pair tables are exactly the N-fold convolutions of the single-run table. At N=2 the tallies glue iff p^2+4pd<=3d^2 (c<=sqrt7-2): necessity is the integer certificate 2*#{contexts with (a,b) != (0,0)} - S >= 0 on all 81 assignments, sufficiency two explicit symmetric joint families. At N=3 gluing forces p^3+3pd^2<=2d^3 (c^3+3c<=2): CHSH on majority votes is at most 2. So 3/5 glues at two runs and is refused at three, and 13/20 is refused at two although 2*13^2<20^2. Receipts: independent repetition inside each context, one positive joint, integer scaling; no Gaussian, limit, reals or inner product. Not claimed: the three-run converse, c_N<1/sqrt2 for every N, or the limit of the ladder.",
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TallyLadder.lean",
+        "lean_module": "WitnessedDifference.TallyLadder",
+        "receipt_json": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json",
+        "lean_theorems": [
+          "sum_map_add",
+          "sum_map_mul_left",
+          "sum_map_zero",
+          "sum_nonneg",
+          "pairing_eq",
+          "pairing_nonneg",
+          "pairing_tables",
+          "grid2_length",
+          "mul_lin2",
+          "tab2_conv",
+          "two_run_form",
+          "two_run_pointwise",
+          "two_run_cap",
+          "cell_lin",
+          "famA_tables",
+          "famB_tables",
+          "famA_values",
+          "famB_values",
+          "two_run_joint",
+          "sq_self_nonneg",
+          "sq_expand",
+          "lowfac_expand",
+          "two_run_iff",
+          "fixture_half",
+          "fixture_three_fifths",
+          "fixture_thirteen_twentieths",
+          "fixture_below_cap",
+          "grid3_length",
+          "mul_lin3",
+          "tab3_conv",
+          "three_run_form",
+          "three_run_pointwise",
+          "three_run_cap_atoms",
+          "three_run_cap",
+          "fixture_three_fifths_refused_at_three",
+          "fixture_59_passes_at_three"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
+          "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/tally_ladder/README.md"
+        ],
+        "rust_correspondence": "The Rust target rebuilds the 81- and 256-assignment grids, recomputes every two- and three-run pair table by enumerating single runs for d at most 7 and all p in [-d,d], checks both certificates pointwise on every assignment, pairs them with the tables to get 512(3d^2-p^2-4pd) and 128(2d^3-3d^2p-p^3) for d at most 40, checks that both joint families reproduce the two-run tables coefficient by coefficient, and that the chosen family is nonnegative exactly below the two-run cap with exact pair tables for d at most 60. Eight statement mutations of the Lean module fail to compile."
       }
     },
     {
@@ -125923,6 +126001,24 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-11100",
+      "kind": "requires_admission",
+      "note": "Uses the constructive host, the supplied isotropic report, independent repetition inside each context and integer scaling."
+    },
+    {
+      "from": "DER-9165",
+      "to": "DER-11100",
+      "kind": "derives",
+      "note": "Climbs the single-run gluing rung 2p <= d to two and three runs: the same question asked of tallies."
+    },
+    {
+      "from": "DER-9161",
+      "to": "DER-11100",
+      "kind": "derives",
+      "note": "Same isotropic report, contexts and sign convention; the two-run cap is strictly above the single-run boundary and strictly below 2p^2 <= d^2."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-9700",
       "kind": "requires_admission",
       "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
@@ -157041,7 +157137,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 711,
+      "count": 712,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -157054,9 +157150,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 711 derived results (checked by 13697 constructive Lean 4.33.0 theorems across 535 modules with 100% theorem coverage and Rust check programs), 2539 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 712 derived results (checked by 13733 constructive Lean 4.33.0 theorems across 536 modules with 100% theorem coverage and Rust check programs), 2539 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2526 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3260-node derivation DAG is explicitly typed as DERIVED (711), OWED (2539), or IMAGINED (10), all 13697 theorems across 535 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3261-node derivation DAG is explicitly typed as DERIVED (712), OWED (2539), or IMAGINED (10), all 13733 theorems across 536 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }
