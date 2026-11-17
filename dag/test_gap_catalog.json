@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3413 Derivation DAG Nodes",
-  "generated_at": "2026-11-17T19:49:07.316109+00:00",
+  "generated_at": "2026-11-17T20:54:20.852172+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 809.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 854.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -39569,9 +39569,9 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1",
       "current_coverage": {
-        "lean_theorems_count": 36,
+        "lean_theorems_count": 97,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
           "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs"
@@ -145990,7 +145990,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146031,7 +146030,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146072,7 +146070,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146113,7 +146110,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146154,7 +146150,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146692,7 +146687,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
