@@ -46,7 +46,7 @@ the ninth step, not to the aggregate step, so the link was never made there eith
 map, results on `Totals` cannot be quoted for record states: DER-145 cites the aggregate mass
 bound as an analogue and does not use it.
 
-Admission while open (`record_totals_map_admission`): the pair-level change class and the
+Admission while open (`record_totals_map_terms`): the pair-level change class and the
 aggregate change class are two separately declared change systems, and the identification of
 aggregates with record states is a chosen reading.
 
@@ -78,9 +78,9 @@ that is one aggregate step is exactly what has to be checked.
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `record_totals_map_admission`.
+Admissions named by the DAG node: `record_totals_map_terms`.
 
-Admission defined by this node: `record_totals_map_admission`.
+Admission defined by this node: `record_totals_map_terms`.
 
 Edges:
 

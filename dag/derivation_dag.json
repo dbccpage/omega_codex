@@ -7328,7 +7328,7 @@
         "S0_lean_core_host",
         "S4_retention_state_bit",
         "S5_additive_cost_target",
-        "wdp_ch01_d03_full_represented_world_bridge_admission"
+        "wdp_ch01_d03_full_represented_world_bridge_terms"
       ],
       "defines_terms": []
     },
@@ -7782,7 +7782,7 @@
         "S0_lean_core_host",
         "M2_indexed_context_family",
         "M3_step_history_dynamics",
-        "ten_stick_carrier_and_period_four_necessity_admission"
+        "ten_stick_carrier_and_period_four_necessity_terms"
       ],
       "artifacts": {
         "lean_file": "lean4/ProfilePreorderAndGenerator.lean",
@@ -7828,8 +7828,8 @@
         "S0_lean_core_host",
         "M2_indexed_context_family",
         "M3_step_history_dynamics",
-        "operational_witness_acquisition_invocation_admission",
-        "multi_round_law_and_repair_persistence_admission"
+        "operational_witness_acquisition_invocation_terms",
+        "multi_round_law_and_repair_persistence_terms"
       ],
       "artifacts": {
         "lean_file": "lean4/ProfilePreorderAndGenerator.lean",
@@ -9537,10 +9537,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "pg_r_gap_diamond_to_root_admission"
+        "pg_r_gap_diamond_to_root_terms"
       ],
       "defines_terms": [
-        "pg_r_gap_diamond_to_root_admission"
+        "pg_r_gap_diamond_to_root_terms"
       ]
     },
     {
@@ -9566,10 +9566,10 @@
         ]
       },
       "holds_on": [
-        "pg_r_gap_genesis_to_window_admission"
+        "pg_r_gap_genesis_to_window_terms"
       ],
       "defines_terms": [
-        "pg_r_gap_genesis_to_window_admission"
+        "pg_r_gap_genesis_to_window_terms"
       ]
     },
     {
@@ -9593,10 +9593,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "operational_witness_acquisition_invocation_admission"
+        "operational_witness_acquisition_invocation_terms"
       ],
       "defines_terms": [
-        "operational_witness_acquisition_invocation_admission"
+        "operational_witness_acquisition_invocation_terms"
       ]
     },
     {
@@ -9624,10 +9624,10 @@
         ]
       },
       "holds_on": [
-        "ten_stick_carrier_and_period_four_necessity_admission"
+        "ten_stick_carrier_and_period_four_necessity_terms"
       ],
       "defines_terms": [
-        "ten_stick_carrier_and_period_four_necessity_admission"
+        "ten_stick_carrier_and_period_four_necessity_terms"
       ]
     },
     {
@@ -9664,10 +9664,10 @@
         ]
       },
       "holds_on": [
-        "canonical_admissibility_pricing_functional_admission"
+        "canonical_admissibility_pricing_functional_terms"
       ],
       "defines_terms": [
-        "canonical_admissibility_pricing_functional_admission"
+        "canonical_admissibility_pricing_functional_terms"
       ]
     },
     {
@@ -9694,10 +9694,10 @@
         ]
       },
       "holds_on": [
-        "infinite_completion_admission"
+        "infinite_completion_terms"
       ],
       "defines_terms": [
-        "infinite_completion_admission"
+        "infinite_completion_terms"
       ]
     },
     {
@@ -9713,10 +9713,10 @@
       "title": "Source-Level Bridge Between Prose WDP-CH01-D03 and Pinned Legacy Represented/Horizon (OQ-08)",
       "statement": "In lean4/InternalMetatheory.lean (DER-19 and DER-28), lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), and lean4/AdmissionReplay.lean (DER-33), adapted 5-gate FullWDPWorld commutes with Represented.replay at c_adm = c_ret = 0, singleton-view embedHWorld commutes iff v notin hw.views, increaseB = true, and licensed = true, multi-locus view carrier boundedness decomposes into singleton loci (multi_locus_view_bounded_iff_all_singleton_loci), positive auxiliary costs (cSup, cAdm, cRet) reduce to event-only admissibility under budget compensation (positive_cost_budget_compensation_iff), the 4-Pool Multi-Ledger world transition model (step_multi_ledger_wdp_world) commutes step-for-step with step_represented_world under positive event cost (cEv > 0) and funded auxiliary pools, and the synchronized auxiliary pool replenishment protocol (step_replenished_multi_ledger_wdp_world, replay_replenished_multi_ledger_commutes) bridges arbitrary-length traces from zero initial auxiliary pools while multi-locus mark refinement bridges singleton-to-multi-locus views when internal pairs are unrequested (multi_locus_mark_refinement_protocol_and_obstruction). Conversely, unreplenished auxiliary pool monotonicity (unreplenished_aux_pools_monotone_and_exhaustion_boundary), constituent singleton dominance blocking post-singleton multi-locus augmentation (increaseB_false_of_constituent_singletons_present), internal co-membership collapse (multi_locus_co_membership_collapses_pair), and zero-event-cost (cEv = 0) degeneracy remain irreducible admissions keeping OWE-12 OWED.",
       "holds_on": [
-        "wdp_ch01_d03_full_represented_world_bridge_admission"
+        "wdp_ch01_d03_full_represented_world_bridge_terms"
       ],
       "defines_terms": [
-        "wdp_ch01_d03_full_represented_world_bridge_admission"
+        "wdp_ch01_d03_full_represented_world_bridge_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -9746,10 +9746,10 @@
         "N22"
       ],
       "holds_on": [
-        "multi_round_law_and_repair_persistence_admission"
+        "multi_round_law_and_repair_persistence_terms"
       ],
       "defines_terms": [
-        "multi_round_law_and_repair_persistence_admission"
+        "multi_round_law_and_repair_persistence_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -9785,10 +9785,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "higher_simplicial_carrier_admission"
+        "higher_simplicial_carrier_terms"
       ],
       "defines_terms": [
-        "higher_simplicial_carrier_admission"
+        "higher_simplicial_carrier_terms"
       ]
     },
     {
@@ -9810,10 +9810,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "causal_poset_window_admission"
+        "causal_poset_window_terms"
       ],
       "defines_terms": [
-        "causal_poset_window_admission"
+        "causal_poset_window_terms"
       ]
     },
     {
@@ -9836,10 +9836,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "parseval_l2_pairing_admission"
+        "parseval_l2_pairing_terms"
       ],
       "defines_terms": [
-        "parseval_l2_pairing_admission"
+        "parseval_l2_pairing_terms"
       ]
     },
     {
@@ -9853,7 +9853,7 @@
         "N31",
         "N32"
       ],
-      "statement": "Connect the Omega Codex minimal chain to finite-dimensional quantum probability: frame-function additivity, Born rule weights, Stinespring dilation, and completely positive trace-preserving (CPTP) channel dynamics. Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting readouts by s^2 <= 8, full frame additivity across multi-outcome projectors still requires discharging frame_additivity_admission.",
+      "statement": "Connect the Omega Codex minimal chain to finite-dimensional quantum probability: frame-function additivity, Born rule weights, Stinespring dilation, and completely positive trace-preserving (CPTP) channel dynamics. Remains IMAGINED: while DER-79 bounds capacity-respecting two-setting readouts by s^2 <= 8, full frame additivity across multi-outcome projectors still requires discharging frame_additivity_terms.",
       "artifacts": {
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
@@ -9861,10 +9861,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "frame_additivity_admission"
+        "frame_additivity_terms"
       ],
       "defines_terms": [
-        "frame_additivity_admission"
+        "frame_additivity_terms"
       ]
     },
     {
@@ -9885,10 +9885,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "composite_tensor_pairing_admission"
+        "composite_tensor_pairing_terms"
       ],
       "defines_terms": [
-        "composite_tensor_pairing_admission"
+        "composite_tensor_pairing_terms"
       ]
     },
     {
@@ -9910,10 +9910,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "discrete_variational_stationarity_admission"
+        "discrete_variational_stationarity_terms"
       ],
       "defines_terms": [
-        "discrete_variational_stationarity_admission"
+        "discrete_variational_stationarity_terms"
       ]
     },
     {
@@ -9935,10 +9935,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "gauge_group_fiber_admission"
+        "gauge_group_fiber_terms"
       ],
       "defines_terms": [
-        "gauge_group_fiber_admission"
+        "gauge_group_fiber_terms"
       ]
     },
     {
@@ -9960,10 +9960,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "simplicial_metric_edge_admission"
+        "simplicial_metric_edge_terms"
       ],
       "defines_terms": [
-        "simplicial_metric_edge_admission"
+        "simplicial_metric_edge_terms"
       ]
     },
     {
@@ -9987,10 +9987,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "bath_partition_admission"
+        "bath_partition_terms"
       ],
       "defines_terms": [
-        "bath_partition_admission"
+        "bath_partition_terms"
       ]
     },
     {
@@ -10014,10 +10014,10 @@
         "rust_checks": []
       },
       "holds_on": [
-        "internal_syntax_encoding_admission"
+        "internal_syntax_encoding_terms"
       ],
       "defines_terms": [
-        "internal_syntax_encoding_admission"
+        "internal_syntax_encoding_terms"
       ]
     },
     {
@@ -11424,10 +11424,10 @@
         ]
       },
       "holds_on": [
-        "sqrt2_homogeneity_admission"
+        "sqrt2_homogeneity_terms"
       ],
       "defines_terms": [
-        "sqrt2_homogeneity_admission"
+        "sqrt2_homogeneity_terms"
       ]
     },
     {
@@ -11443,10 +11443,10 @@
         "RT-07"
       ],
       "holds_on": [
-        "reciprocity_admission"
+        "reciprocity_terms"
       ],
       "defines_terms": [
-        "reciprocity_admission"
+        "reciprocity_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -11474,10 +11474,10 @@
         "RT-11"
       ],
       "holds_on": [
-        "capacity_conservation_admission"
+        "capacity_conservation_terms"
       ],
       "defines_terms": [
-        "capacity_conservation_admission"
+        "capacity_conservation_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -11505,10 +11505,10 @@
         "RT-07"
       ],
       "holds_on": [
-        "sqrt2_scalar_action_admission"
+        "sqrt2_scalar_action_terms"
       ],
       "defines_terms": [
-        "sqrt2_scalar_action_admission"
+        "sqrt2_scalar_action_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -11798,9 +11798,9 @@
       "holds_on": [
         "S0_lean_core_host",
         "S5_additive_cost_target",
-        "reciprocity_admission",
-        "capacity_conservation_admission",
-        "sqrt2_scalar_action_admission"
+        "reciprocity_terms",
+        "capacity_conservation_terms",
+        "sqrt2_scalar_action_terms"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -31833,10 +31833,10 @@
         "N16"
       ],
       "holds_on": [
-        "transcript_evaluator_converse_admission"
+        "transcript_evaluator_converse_terms"
       ],
       "defines_terms": [
-        "transcript_evaluator_converse_admission"
+        "transcript_evaluator_converse_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -31863,10 +31863,10 @@
         "N16"
       ],
       "holds_on": [
-        "at_most_n_probe_count_admission"
+        "at_most_n_probe_count_terms"
       ],
       "defines_terms": [
-        "at_most_n_probe_count_admission"
+        "at_most_n_probe_count_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -31898,10 +31898,10 @@
         "RT-04"
       ],
       "holds_on": [
-        "exchange_linear_forest_admission"
+        "exchange_linear_forest_terms"
       ],
       "defines_terms": [
-        "exchange_linear_forest_admission"
+        "exchange_linear_forest_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -31928,10 +31928,10 @@
         "N28"
       ],
       "holds_on": [
-        "demand_decidability_admission"
+        "demand_decidability_terms"
       ],
       "defines_terms": [
-        "demand_decidability_admission"
+        "demand_decidability_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -31958,10 +31958,10 @@
         "N32"
       ],
       "holds_on": [
-        "unary_check_converse_admission"
+        "unary_check_converse_terms"
       ],
       "defines_terms": [
-        "unary_check_converse_admission"
+        "unary_check_converse_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -31988,10 +31988,10 @@
         "N32"
       ],
       "holds_on": [
-        "stake_rule_readings_admission"
+        "stake_rule_readings_terms"
       ],
       "defines_terms": [
-        "stake_rule_readings_admission"
+        "stake_rule_readings_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32019,10 +32019,10 @@
         "RT-04"
       ],
       "holds_on": [
-        "engine_simulation_morphism_admission"
+        "engine_simulation_morphism_terms"
       ],
       "defines_terms": [
-        "engine_simulation_morphism_admission"
+        "engine_simulation_morphism_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32049,10 +32049,10 @@
         "N32"
       ],
       "holds_on": [
-        "rule_label_map_capability_admission"
+        "rule_label_map_capability_terms"
       ],
       "defines_terms": [
-        "rule_label_map_capability_admission"
+        "rule_label_map_capability_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32078,10 +32078,10 @@
         "N28"
       ],
       "holds_on": [
-        "carrying_criterion_sufficiency_admission"
+        "carrying_criterion_sufficiency_terms"
       ],
       "defines_terms": [
-        "carrying_criterion_sufficiency_admission"
+        "carrying_criterion_sufficiency_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32109,10 +32109,10 @@
         "N30"
       ],
       "holds_on": [
-        "class_count_representative_length_admission"
+        "class_count_representative_length_terms"
       ],
       "defines_terms": [
-        "class_count_representative_length_admission"
+        "class_count_representative_length_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32139,10 +32139,10 @@
         "N18"
       ],
       "holds_on": [
-        "holonomy_root_choice_admission"
+        "holonomy_root_choice_terms"
       ],
       "defines_terms": [
-        "holonomy_root_choice_admission"
+        "holonomy_root_choice_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32170,10 +32170,10 @@
         "N18"
       ],
       "holds_on": [
-        "heterogeneous_crossing_carrier_admission"
+        "heterogeneous_crossing_carrier_terms"
       ],
       "defines_terms": [
-        "heterogeneous_crossing_carrier_admission"
+        "heterogeneous_crossing_carrier_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32201,10 +32201,10 @@
         "N18"
       ],
       "holds_on": [
-        "presentation_record_equality_admission"
+        "presentation_record_equality_terms"
       ],
       "defines_terms": [
-        "presentation_record_equality_admission"
+        "presentation_record_equality_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32232,10 +32232,10 @@
         "N18"
       ],
       "holds_on": [
-        "family_arrow_relations_admission"
+        "family_arrow_relations_terms"
       ],
       "defines_terms": [
-        "family_arrow_relations_admission"
+        "family_arrow_relations_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32263,10 +32263,10 @@
         "N18"
       ],
       "holds_on": [
-        "heterogeneous_family_closure_admission"
+        "heterogeneous_family_closure_terms"
       ],
       "defines_terms": [
-        "heterogeneous_family_closure_admission"
+        "heterogeneous_family_closure_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32294,10 +32294,10 @@
         "N18"
       ],
       "holds_on": [
-        "obstruction_witness_under_closure_admission"
+        "obstruction_witness_under_closure_terms"
       ],
       "defines_terms": [
-        "obstruction_witness_under_closure_admission"
+        "obstruction_witness_under_closure_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32324,10 +32324,10 @@
         "N15"
       ],
       "holds_on": [
-        "translation_event_list_selection_admission"
+        "translation_event_list_selection_terms"
       ],
       "defines_terms": [
-        "translation_event_list_selection_admission"
+        "translation_event_list_selection_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32354,10 +32354,10 @@
         "N28"
       ],
       "holds_on": [
-        "record_totals_map_admission"
+        "record_totals_map_terms"
       ],
       "defines_terms": [
-        "record_totals_map_admission"
+        "record_totals_map_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32384,10 +32384,10 @@
         "N28"
       ],
       "holds_on": [
-        "undone_excluded_middle_admission"
+        "undone_excluded_middle_terms"
       ],
       "defines_terms": [
-        "undone_excluded_middle_admission"
+        "undone_excluded_middle_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32415,10 +32415,10 @@
         "OQ-02"
       ],
       "holds_on": [
-        "ordered_pair_edge_cochain_translation_admission"
+        "ordered_pair_edge_cochain_translation_terms"
       ],
       "defines_terms": [
-        "ordered_pair_edge_cochain_translation_admission"
+        "ordered_pair_edge_cochain_translation_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32444,10 +32444,10 @@
         "N08"
       ],
       "holds_on": [
-        "split_colouring_domain_admission"
+        "split_colouring_domain_terms"
       ],
       "defines_terms": [
-        "split_colouring_domain_admission"
+        "split_colouring_domain_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32475,10 +32475,10 @@
         "N32"
       ],
       "holds_on": [
-        "stake_weaker_than_uniform_admission"
+        "stake_weaker_than_uniform_terms"
       ],
       "defines_terms": [
-        "stake_weaker_than_uniform_admission"
+        "stake_weaker_than_uniform_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32505,10 +32505,10 @@
         "N32"
       ],
       "holds_on": [
-        "exhaustion_step_keep_admission"
+        "exhaustion_step_keep_terms"
       ],
       "defines_terms": [
-        "exhaustion_step_keep_admission"
+        "exhaustion_step_keep_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32535,10 +32535,10 @@
         "N12"
       ],
       "holds_on": [
-        "cost_bound_attainment_admission"
+        "cost_bound_attainment_terms"
       ],
       "defines_terms": [
-        "cost_bound_attainment_admission"
+        "cost_bound_attainment_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32565,10 +32565,10 @@
         "N28"
       ],
       "holds_on": [
-        "eighth_seed_named_forms_admission"
+        "eighth_seed_named_forms_terms"
       ],
       "defines_terms": [
-        "eighth_seed_named_forms_admission"
+        "eighth_seed_named_forms_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32595,10 +32595,10 @@
         "N22"
       ],
       "holds_on": [
-        "de_bruijn_window_sequence_admission"
+        "de_bruijn_window_sequence_terms"
       ],
       "defines_terms": [
-        "de_bruijn_window_sequence_admission"
+        "de_bruijn_window_sequence_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32625,10 +32625,10 @@
         "N04"
       ],
       "holds_on": [
-        "located_relation_admission"
+        "located_relation_terms"
       ],
       "defines_terms": [
-        "located_relation_admission"
+        "located_relation_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32653,10 +32653,10 @@
         "N03"
       ],
       "holds_on": [
-        "decidable_carrier_equality_admission"
+        "decidable_carrier_equality_terms"
       ],
       "defines_terms": [
-        "decidable_carrier_equality_admission"
+        "decidable_carrier_equality_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -32682,10 +32682,10 @@
         "N31"
       ],
       "holds_on": [
-        "real_analysis_host_admission"
+        "real_analysis_host_terms"
       ],
       "defines_terms": [
-        "real_analysis_host_admission"
+        "real_analysis_host_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -33093,19 +33093,19 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
-      "statement": "OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate admissions. (a1) Selection (dyadic_integer_thread_selection_admission): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_admission): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for (a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
+      "statement": "OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate admissions. (a1) Selection (dyadic_integer_thread_selection_terms): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_terms): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for (a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms.",
       "research_map_refs": [
         "N23",
         "N26",
         "OQ-05"
       ],
       "holds_on": [
-        "dyadic_integer_thread_selection_admission",
-        "integer_thread_discrete_topology_admission"
+        "dyadic_integer_thread_selection_terms",
+        "integer_thread_discrete_topology_terms"
       ],
       "defines_terms": [
-        "dyadic_integer_thread_selection_admission",
-        "integer_thread_discrete_topology_admission"
+        "dyadic_integer_thread_selection_terms",
+        "integer_thread_discrete_topology_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -33125,16 +33125,16 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Circle Dual U(1) and the Haar Integral of Characters, Integral of e_k Equal to [k = 0]",
-      "statement": "OWED: The circle group U(1), its characters e_k, the normalized Haar measure, and the integral of e_k equal to 1 for k = 0 and 0 otherwise, as the value that the normalized dyadic sums of DER-176 and the normalized finite sums of DER-175 take. Carried today only in the Mathlib-dependent legacy file atlas/finite_to_continuum/lean4/circle_haar.lean (finiteCircleAverage_eq_haar, dyadic_character_haar_limit), which this repository's core-only Lean cannot import. Discharge: a statement over a declared analysis host with the circle and its measure supplied, plus the identification with the finite sums of DER-176. Admission: circle_haar_integral_admission.",
+      "statement": "OWED: The circle group U(1), its characters e_k, the normalized Haar measure, and the integral of e_k equal to 1 for k = 0 and 0 otherwise, as the value that the normalized dyadic sums of DER-176 and the normalized finite sums of DER-175 take. Carried today only in the Mathlib-dependent legacy file atlas/finite_to_continuum/lean4/circle_haar.lean (finiteCircleAverage_eq_haar, dyadic_character_haar_limit), which this repository's core-only Lean cannot import. Discharge: a statement over a declared analysis host with the circle and its measure supplied, plus the identification with the finite sums of DER-176. Admission: circle_haar_integral_terms.",
       "research_map_refs": [
         "N23",
         "N30"
       ],
       "holds_on": [
-        "circle_haar_integral_admission"
+        "circle_haar_integral_terms"
       ],
       "defines_terms": [
-        "circle_haar_integral_admission"
+        "circle_haar_integral_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -33154,16 +33154,16 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n",
-      "statement": "OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and over the integers no level n >= 2 has one (no_integer_dyadic_root). Owed: one exact scalar ring without zero divisors carrying a compatible family zeta_n with zeta_(n+1)^2 = zeta_n, primitive at every level. A constructive route: the cyclotomic quotients Z[x]/(x^(2^(n-1)) + 1) with x as zeta_n, and their direct limit, with the absence of zero divisors shown for each quotient. Discharge: a core-only Lean construction meeting the PrimitiveRoot structure of DER-176 at every n. Admission: primitive_dyadic_root_tower_admission.",
+      "statement": "OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and over the integers no level n >= 2 has one (no_integer_dyadic_root). Owed: one exact scalar ring without zero divisors carrying a compatible family zeta_n with zeta_(n+1)^2 = zeta_n, primitive at every level. A constructive route: the cyclotomic quotients Z[x]/(x^(2^(n-1)) + 1) with x as zeta_n, and their direct limit, with the absence of zero divisors shown for each quotient. Discharge: a core-only Lean construction meeting the PrimitiveRoot structure of DER-176 at every n. Admission: primitive_dyadic_root_tower_terms.",
       "research_map_refs": [
         "N23",
         "OQ-05"
       ],
       "holds_on": [
-        "primitive_dyadic_root_tower_admission"
+        "primitive_dyadic_root_tower_terms"
       ],
       "defines_terms": [
-        "primitive_dyadic_root_tower_admission"
+        "primitive_dyadic_root_tower_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -33183,16 +33183,16 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Declared Regularity Constants: a Bound on the Defect or Remainder of an Observable",
-      "statement": "OWED: The defect carriers of DER-180 enclose the exact value only when the declared constant C bounds the defect (for the trapezoid rule, M2 bounds |f''|), and the Neville output of DER-181 is a limit only when the data have a polynomial finite-size expansion with a bounded remainder. Neither is derived for any observable of the programme; the source modules supply them as constructor arguments. Discharge: for a named observable, a statement of its regularity bound, or a finite certificate of the constant, with the understated-constant countermodel of DER-180 showing it is needed. Admission: declared_regularity_constant_admission.",
+      "statement": "OWED: The defect carriers of DER-180 enclose the exact value only when the declared constant C bounds the defect (for the trapezoid rule, M2 bounds |f''|), and the Neville output of DER-181 is a limit only when the data have a polynomial finite-size expansion with a bounded remainder. Neither is derived for any observable of the programme; the source modules supply them as constructor arguments. Discharge: for a named observable, a statement of its regularity bound, or a finite certificate of the constant, with the understated-constant countermodel of DER-180 showing it is needed. Admission: declared_regularity_constant_terms.",
       "research_map_refs": [
         "N23",
         "N24"
       ],
       "holds_on": [
-        "declared_regularity_constant_admission"
+        "declared_regularity_constant_terms"
       ],
       "defines_terms": [
-        "declared_regularity_constant_admission"
+        "declared_regularity_constant_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -34557,7 +34557,7 @@
         "N09"
       ],
       "holds_on": [
-        "real_analysis_host_admission"
+        "real_analysis_host_terms"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -34612,10 +34612,10 @@
         "N23"
       ],
       "holds_on": [
-        "complex_matrix_host_admission"
+        "complex_matrix_host_terms"
       ],
       "defines_terms": [
-        "complex_matrix_host_admission"
+        "complex_matrix_host_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -38015,7 +38015,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit",
-      "statement": "In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of PFP@8050c66:code/rust/core_quantum_physics/src/no_cloning.rs and classical_storage.rs with their tests code/rust/tests/core_quantum_physics/classical_storage.rs and states_channels_exact_tests.rs, and of TFQM@127b151:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md (CONDITIONAL sketch), code/python/src/majorana/test_no_cloning.py, dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md and the classical-storage obstruction of dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md; layer structural obstruction, no physical reading): over Z[i] (GaussianInt of GaussianIntQuantumReadout), z z = z m forces z = 0 or z = m (gram_cases; normalised form idempotent_cases, z = z^2 forces z in {0, 1}), using that Z[i] has no zero divisors (gmul_eq_zero via gnorm_gmul). For vectors as lists over Z[i] with the Hermitian inner product ip and the Kronecker product tensor, inner products of Kronecker products factor (ip_tensor). If a map U preserves the inner product of the inputs psi (x) e, phi (x) e and sends them to psi (x) psi, phi (x) phi, then z z = z <e, e> for z = <psi, phi> (no_cloning_gram); if U preserves the Gram matrix of the two inputs and clones both, psi and phi are orthogonal or equal (no_cloning_pair; no linearity or unitarity of U and no normalisation assumed, equal norms are forced); if U preserves the whole Gram matrix of the two inputs, the blank is nonzero and the outputs are alpha (psi (x) psi), beta (phi (x) phi) for any scalars (in particular phases), the squared overlap t is 0 or <psi, psi> <phi, phi>, the cleared form of t (1 - t) = 0 for the transition probability (no_cloning_up_to_scalar). Cleared instance psi = (5, 0), phi = (3, 4): overlap 15, norms 25, 15 * 25 != 15^2, no cloner, and none up to output scalars since t = 225 != 625 (pair_50_34_values, pair_50_34_not_clonable, pair_50_34_not_clonable_up_to_scalar); the CNOT permutation clones the orthogonal pair |0>, |1> (cnot_clones_basis). Linearity: every additive map on Z^4 copying |0>, |1> into the blank |0> sends |+>|0> to |00> + |11>, never a multiple of |+>|+> (additive_copy_forced), with CNOT as instance (cnot_instance) and the legacy toy map shown non-injective (basisCloner_not_injective); the linear classical copy broadcasts (both marginals w) but is not the product clone w (x) w on a mixed weight, and the product clone is quadratic (copy_broadcasts_not_clones). Six Pauli eigenstates: |0><0| + |1><1| = |+><+| + |-><-| and the clone sums differ by -1/2 at (00, 11) and (11, 00) (xz_completeness_and_clone_defect), so no additive map clones |0>, |1>, |+>, |-> (no_additive_xz_cloner, stated for an Int-valued additive Psi = 2 Phi on integer real 2 x 2 matrices with Psi(2 rho) = (2 rho) (x) (2 rho)), while an additive map clones |0>, |1>, |+> (three_states_clonable); Z measure-and-prepare clones the Z basis and preserves trace (cloneZ_facts); squared overlaps are 1, 0, 1/2 (six_state_overlaps); exactly 10 of the 64 subsets are pairwise equal-or-orthogonal, the maximal ones the three antipodal pairs (six_state_census); x <= x^2 on [0, 1] forces x in {0, 1} (le_square_endpoint). Classical storage: for a finite list of letters (effect F_l, preparation s_l, rational entries cleared by common denominators D and E; the cleared effect trace sum T fixes D = T / 2, so the effects are scaled to total trace 2) with positive semidefinite effects and positive semidefinite preparations of common cleared trace E, the average survival S of Phi(rho) = sum_l tr(F_l rho) s_l over Z+, Z-, X+, X- (total = 8 E T S) satisfies 6 E T - total = 2 sum_l D E d_l, that is 3/4 - S = (1/8) sum_l d_l with d_l = w_l - f_X s_X - f_Z s_Z (storage_gap_identity), d_l >= 0 by a square-root-free Cauchy-Schwarz step (slack_nonneg), hence S <= 3/4 (storage_bound), and S = 1 (the identity channel) is out of reach (identity_storage_not_classical). Bound: task, transfer of an unknown qubit through a finite classical alphabet scored on four equiprobable probes; comparison class, all such letter lists (every measure-and-prepare qubit channel with rational data); cost measure, the average survival S (a score); value, max S = 3/4, attained by Z storage (z_storage_attains, survivals 1, 1, 1/2, 1/2) and by rotated projective storage along (3/5) X + (4/5) Z (rotated_storage_attains) and refined letters (refined_storage_attains); Y storage has S = 1/2 (y_storage_margin). Negative fixtures: a nonpositive effect reaches S = 1, a nonpositive preparation exceeds 3/4, and preparations of traces 2 and 1 have no common E and exceed the bound at E = 1 (storage_refusals, mixedTrace_no_common_E); the effect scale is not a refusal, since T fixes D. Differences from the source: the PFP doc states non-clonability by any linear unitary, here only Gram preservation of the two inputs is assumed and vector and ray cloning are separated; source normalisation is dropped; the legacy linearity harness checks one non-injective map, here every additive map; broadcasting is separated from product cloning; the six-state record's note says 13 subsets, the census gives 10; the storage bound needs only the trace of sum_l F_l = I; the six-state no-cloner covers Int-valued Psi on integer real matrices, not Q(i)-valued maps. Rust: code/rust/checks/checks_g05/src/bin/check_no_cloning_storage.rs replays t(1 - t) = 1/4, 0, 0, the cleared pair, the Gram witness, a noncommuting broadcasting pair (theorem cited), the cited fidelity formula value 5/6, the census and defect, and the storage certificates on explicit channels with refusals. Admissions: Lean core host, the Kronecker list as composite (composite_tensor_pairing_admission), additivity of cloning maps as a hypothesis (frame_additivity_admission), chosen carriers, 2 x 2 positivity as nonnegative diagonal and determinant, the measure-and-prepare form of classical storage taken from the source. OPEN/OWED: the converse for orthogonal families beyond CNOT, the broadcasting theorem, the 5/6 cloning fidelity, complete positivity of the X and Y measure-and-prepare maps, fidelity monotonicity, the operational derivation of the measure-and-prepare form, real or continuum versions.",
+      "statement": "In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of PFP@8050c66:code/rust/core_quantum_physics/src/no_cloning.rs and classical_storage.rs with their tests code/rust/tests/core_quantum_physics/classical_storage.rs and states_channels_exact_tests.rs, and of TFQM@127b151:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md (CONDITIONAL sketch), code/python/src/majorana/test_no_cloning.py, dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md and the classical-storage obstruction of dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md; layer structural obstruction, no physical reading): over Z[i] (GaussianInt of GaussianIntQuantumReadout), z z = z m forces z = 0 or z = m (gram_cases; normalised form idempotent_cases, z = z^2 forces z in {0, 1}), using that Z[i] has no zero divisors (gmul_eq_zero via gnorm_gmul). For vectors as lists over Z[i] with the Hermitian inner product ip and the Kronecker product tensor, inner products of Kronecker products factor (ip_tensor). If a map U preserves the inner product of the inputs psi (x) e, phi (x) e and sends them to psi (x) psi, phi (x) phi, then z z = z <e, e> for z = <psi, phi> (no_cloning_gram); if U preserves the Gram matrix of the two inputs and clones both, psi and phi are orthogonal or equal (no_cloning_pair; no linearity or unitarity of U and no normalisation assumed, equal norms are forced); if U preserves the whole Gram matrix of the two inputs, the blank is nonzero and the outputs are alpha (psi (x) psi), beta (phi (x) phi) for any scalars (in particular phases), the squared overlap t is 0 or <psi, psi> <phi, phi>, the cleared form of t (1 - t) = 0 for the transition probability (no_cloning_up_to_scalar). Cleared instance psi = (5, 0), phi = (3, 4): overlap 15, norms 25, 15 * 25 != 15^2, no cloner, and none up to output scalars since t = 225 != 625 (pair_50_34_values, pair_50_34_not_clonable, pair_50_34_not_clonable_up_to_scalar); the CNOT permutation clones the orthogonal pair |0>, |1> (cnot_clones_basis). Linearity: every additive map on Z^4 copying |0>, |1> into the blank |0> sends |+>|0> to |00> + |11>, never a multiple of |+>|+> (additive_copy_forced), with CNOT as instance (cnot_instance) and the legacy toy map shown non-injective (basisCloner_not_injective); the linear classical copy broadcasts (both marginals w) but is not the product clone w (x) w on a mixed weight, and the product clone is quadratic (copy_broadcasts_not_clones). Six Pauli eigenstates: |0><0| + |1><1| = |+><+| + |-><-| and the clone sums differ by -1/2 at (00, 11) and (11, 00) (xz_completeness_and_clone_defect), so no additive map clones |0>, |1>, |+>, |-> (no_additive_xz_cloner, stated for an Int-valued additive Psi = 2 Phi on integer real 2 x 2 matrices with Psi(2 rho) = (2 rho) (x) (2 rho)), while an additive map clones |0>, |1>, |+> (three_states_clonable); Z measure-and-prepare clones the Z basis and preserves trace (cloneZ_facts); squared overlaps are 1, 0, 1/2 (six_state_overlaps); exactly 10 of the 64 subsets are pairwise equal-or-orthogonal, the maximal ones the three antipodal pairs (six_state_census); x <= x^2 on [0, 1] forces x in {0, 1} (le_square_endpoint). Classical storage: for a finite list of letters (effect F_l, preparation s_l, rational entries cleared by common denominators D and E; the cleared effect trace sum T fixes D = T / 2, so the effects are scaled to total trace 2) with positive semidefinite effects and positive semidefinite preparations of common cleared trace E, the average survival S of Phi(rho) = sum_l tr(F_l rho) s_l over Z+, Z-, X+, X- (total = 8 E T S) satisfies 6 E T - total = 2 sum_l D E d_l, that is 3/4 - S = (1/8) sum_l d_l with d_l = w_l - f_X s_X - f_Z s_Z (storage_gap_identity), d_l >= 0 by a square-root-free Cauchy-Schwarz step (slack_nonneg), hence S <= 3/4 (storage_bound), and S = 1 (the identity channel) is out of reach (identity_storage_not_classical). Bound: task, transfer of an unknown qubit through a finite classical alphabet scored on four equiprobable probes; comparison class, all such letter lists (every measure-and-prepare qubit channel with rational data); cost measure, the average survival S (a score); value, max S = 3/4, attained by Z storage (z_storage_attains, survivals 1, 1, 1/2, 1/2) and by rotated projective storage along (3/5) X + (4/5) Z (rotated_storage_attains) and refined letters (refined_storage_attains); Y storage has S = 1/2 (y_storage_margin). Negative fixtures: a nonpositive effect reaches S = 1, a nonpositive preparation exceeds 3/4, and preparations of traces 2 and 1 have no common E and exceed the bound at E = 1 (storage_refusals, mixedTrace_no_common_E); the effect scale is not a refusal, since T fixes D. Differences from the source: the PFP doc states non-clonability by any linear unitary, here only Gram preservation of the two inputs is assumed and vector and ray cloning are separated; source normalisation is dropped; the legacy linearity harness checks one non-injective map, here every additive map; broadcasting is separated from product cloning; the six-state record's note says 13 subsets, the census gives 10; the storage bound needs only the trace of sum_l F_l = I; the six-state no-cloner covers Int-valued Psi on integer real matrices, not Q(i)-valued maps. Rust: code/rust/checks/checks_g05/src/bin/check_no_cloning_storage.rs replays t(1 - t) = 1/4, 0, 0, the cleared pair, the Gram witness, a noncommuting broadcasting pair (theorem cited), the cited fidelity formula value 5/6, the census and defect, and the storage certificates on explicit channels with refusals. Admissions: Lean core host, the Kronecker list as composite (composite_tensor_pairing_terms), additivity of cloning maps as a hypothesis (frame_additivity_terms), chosen carriers, 2 x 2 positivity as nonnegative diagonal and determinant, the measure-and-prepare form of classical storage taken from the source. OPEN/OWED: the converse for orthogonal families beyond CNOT, the broadcasting theorem, the 5/6 cloning fidelity, complete positivity of the X and Y measure-and-prepare maps, fidelity monotonicity, the operational derivation of the measure-and-prepare form, real or continuum versions.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -38100,7 +38100,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool",
-      "statement": "In lean4/WitnessedDifference/LocalTomographyTensor.lean (core-only reconstruction of TFQM@127b151:code/rust/src/finite_probability/complex_selection.rs, code/python/src/qm/complex_selection.py, code/lean4/ComplexFieldSelection.lean, code/lean4/BilinearProduct.lean, lean4/TensorProductImport.lean, lean4/FrontierEntanglingPhase.lean, code/rust/src/qm/report_fiber.rs, dag/derivations/27_tensor_composition (TFQ-0410 to TFQ-0416, qm_071) and finite_quantum_foundations_proofs.md, and of PFP@8050c66:code/rust/core_quantum_physics/src/operational_axiom_selection.rs, composition_tomography.rs and the tests descent_census.rs and product_non_factorization.rs; layers formal distinction, structural obstruction and operational specification; no minimum or bound is claimed): with K d n = n + d C(n, 2), equal to DER-72's carrierDimK (K_eq_carrierDimK), 4 (K_d(nm) - K_d(n) K_d(m)) = d (2 - d) n m (n - 1)(m - 1) for all n, m (dimension_identity); for n, m >= 2 multiplicativity holds iff d = 0 or d = 2 (K_mul_iff; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity), so among positive d only d = 2 (positive_parameter_selects_two), and der72_case re-derives DER-72's statement; the real deficit is C(n,2) C(m,2) and the quaternionic excess 8 C(n,2) C(m,2) (real_deficit, quaternion_excess), with the table 16/16, 9/10, 36/28, 64/64, 27/36, 216/120 (count_table); for two real qutrits K_1(9) = 45 = 36 + 9 (real_qutrit_deficit). For d in {1, 2} the Kronecker map of local Hermitian spaces is injective, so the count equality is equivalent to the local products filling the composite (cited, not stated; the real 2 x 2 case is hidden_direction_unique); for d = 4 local products are not Hermitian and the count is not the relevant test. Real witness: Delta = Y (x) Y is trace-orthogonal to every A (x) B with A real symmetric (real_product_orthogonality); the scaled states I +- Delta are positive semidefinite by an explicit Gram identity (rho_psd), agree on all such products (rho_same_product_statistics) and give +-4 on Delta (rho_separated); on symmetric 4 x 4 matrices the product pairings determine everything except the Delta coordinate (hidden_direction_unique). An integer 2 x 2 matrix anticommuting with X and Z is skew, so no integer matrix, symmetric or not, squares to k^2 I with k != 0 and anticommutes with X and Z (anticommute_XZ_forces_skew, no_real_pauli_y; the cleared form of: no rational R with R^2 = I anticommutes with X and Z), and sigma_y (x) sigma_y = -Delta over Z[i] (sigmaY_complex_witness). Over Z[i] (cleared Q(i) data): the scaled witness is the Lagrange square |conj a0 b1 - conj a1 b0|^2 on product vectors (witness_on_product), nonnegative on product mixtures (witness_nonneg_on_mixtures) and -2 on the scaled Bell state, which is no positive multiple of a Z[i] product mixture with nonnegative integer weights (bell_not_separable); separability is thus over Q(i) (cleared Q(i)-rational separable decompositions), which is weaker than separability over C; product vectors are taken up to nonzero integer multiples, and a Gaussian multiple lambda reduces to the integer |lambda|^2 by replacing a with conj(lambda) a (cited, not stated); the Bell state and the dephased mixture share their computational table and the witness reads 0 on the mixture (bell_mixture_collision); the uniform-table state (1,1,1,-1)/2 is entangled (uniform_table_entangled); the 2 x 2 product defect is +-det at each cell (table_defect). Premise countermodels: Gamma(2 rho_B) = SWAP, negative on the singlet, block positive on products; the controlled shift maps the separable seed to 2 rho_B and its inverse takes SWAP negative on |-,1> (cone_countermodels, swap_block_positive); the twisted gate Gamma Ad_C Gamma and the dephased gate agree with Ad_C on basis inputs but read 4 versus 0 and 2 versus 4 on coherent product tests, and dephasing identifies 2 rho_B with 2 rho_C (calibration_countermodels). No signalling: for V over Z[i] with V^dagger V = s I and for Kraus families with sum V^dagger V = s I, the reduced state on A is s times the original (no_signalling, no_signalling_channel). Entangling phase: for u = p / q, psi_u is a product iff u = 1 (psiU_product_iff), the squared concurrence formula holds in scaled form (concurrence_formula), diag(1,1,1,u) maps psi_1 to psi_u (phase_gate_entangles), and local maps keep a zero coefficient determinant (local_ops_keep_product_det). On Bool x Bool, an additive map sending Kronecker deltas to Kronecker deltas is the Kronecker product (additive_kronecker_unique, embed_eq_tensor), with homogeneity over Int implied by additivity (additive_int_linear); rivals that drop the delta law, left additivity or covariance exist (dumpRight_rival, gateLeft_rival, sumRival_not_covariant) while the Kronecker product is covariant (tensor_covariant). Rust (code/rust/checks/checks_g04/src/bin/check_local_tomography.rs, exact rationals and Q(i)): the span tuples (3,10,9,9,0), (4,16,16,16,0), (6,28,31,28,6), product fiducials, the two-qubit tomographic basis, the doubled hidden-coordinate countermodel, and the Tiles state, which is PPT with range(rho) equal to the orthogonal complement of an unextendible product basis; its entanglement follows from the cited range criterion (product vectors of a separable decomposition lie in the range), which is not checked. Declared: the Kronecker trace pairing of composites (composite_tensor_pairing_admission); rational data only, through cleared denominators.",
+      "statement": "In lean4/WitnessedDifference/LocalTomographyTensor.lean (core-only reconstruction of TFQM@127b151:code/rust/src/finite_probability/complex_selection.rs, code/python/src/qm/complex_selection.py, code/lean4/ComplexFieldSelection.lean, code/lean4/BilinearProduct.lean, lean4/TensorProductImport.lean, lean4/FrontierEntanglingPhase.lean, code/rust/src/qm/report_fiber.rs, dag/derivations/27_tensor_composition (TFQ-0410 to TFQ-0416, qm_071) and finite_quantum_foundations_proofs.md, and of PFP@8050c66:code/rust/core_quantum_physics/src/operational_axiom_selection.rs, composition_tomography.rs and the tests descent_census.rs and product_non_factorization.rs; layers formal distinction, structural obstruction and operational specification; no minimum or bound is claimed): with K d n = n + d C(n, 2), equal to DER-72's carrierDimK (K_eq_carrierDimK), 4 (K_d(nm) - K_d(n) K_d(m)) = d (2 - d) n m (n - 1)(m - 1) for all n, m (dimension_identity); for n, m >= 2 multiplicativity holds iff d = 0 or d = 2 (K_mul_iff; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity), so among positive d only d = 2 (positive_parameter_selects_two), and der72_case re-derives DER-72's statement; the real deficit is C(n,2) C(m,2) and the quaternionic excess 8 C(n,2) C(m,2) (real_deficit, quaternion_excess), with the table 16/16, 9/10, 36/28, 64/64, 27/36, 216/120 (count_table); for two real qutrits K_1(9) = 45 = 36 + 9 (real_qutrit_deficit). For d in {1, 2} the Kronecker map of local Hermitian spaces is injective, so the count equality is equivalent to the local products filling the composite (cited, not stated; the real 2 x 2 case is hidden_direction_unique); for d = 4 local products are not Hermitian and the count is not the relevant test. Real witness: Delta = Y (x) Y is trace-orthogonal to every A (x) B with A real symmetric (real_product_orthogonality); the scaled states I +- Delta are positive semidefinite by an explicit Gram identity (rho_psd), agree on all such products (rho_same_product_statistics) and give +-4 on Delta (rho_separated); on symmetric 4 x 4 matrices the product pairings determine everything except the Delta coordinate (hidden_direction_unique). An integer 2 x 2 matrix anticommuting with X and Z is skew, so no integer matrix, symmetric or not, squares to k^2 I with k != 0 and anticommutes with X and Z (anticommute_XZ_forces_skew, no_real_pauli_y; the cleared form of: no rational R with R^2 = I anticommutes with X and Z), and sigma_y (x) sigma_y = -Delta over Z[i] (sigmaY_complex_witness). Over Z[i] (cleared Q(i) data): the scaled witness is the Lagrange square |conj a0 b1 - conj a1 b0|^2 on product vectors (witness_on_product), nonnegative on product mixtures (witness_nonneg_on_mixtures) and -2 on the scaled Bell state, which is no positive multiple of a Z[i] product mixture with nonnegative integer weights (bell_not_separable); separability is thus over Q(i) (cleared Q(i)-rational separable decompositions), which is weaker than separability over C; product vectors are taken up to nonzero integer multiples, and a Gaussian multiple lambda reduces to the integer |lambda|^2 by replacing a with conj(lambda) a (cited, not stated); the Bell state and the dephased mixture share their computational table and the witness reads 0 on the mixture (bell_mixture_collision); the uniform-table state (1,1,1,-1)/2 is entangled (uniform_table_entangled); the 2 x 2 product defect is +-det at each cell (table_defect). Premise countermodels: Gamma(2 rho_B) = SWAP, negative on the singlet, block positive on products; the controlled shift maps the separable seed to 2 rho_B and its inverse takes SWAP negative on |-,1> (cone_countermodels, swap_block_positive); the twisted gate Gamma Ad_C Gamma and the dephased gate agree with Ad_C on basis inputs but read 4 versus 0 and 2 versus 4 on coherent product tests, and dephasing identifies 2 rho_B with 2 rho_C (calibration_countermodels). No signalling: for V over Z[i] with V^dagger V = s I and for Kraus families with sum V^dagger V = s I, the reduced state on A is s times the original (no_signalling, no_signalling_channel). Entangling phase: for u = p / q, psi_u is a product iff u = 1 (psiU_product_iff), the squared concurrence formula holds in scaled form (concurrence_formula), diag(1,1,1,u) maps psi_1 to psi_u (phase_gate_entangles), and local maps keep a zero coefficient determinant (local_ops_keep_product_det). On Bool x Bool, an additive map sending Kronecker deltas to Kronecker deltas is the Kronecker product (additive_kronecker_unique, embed_eq_tensor), with homogeneity over Int implied by additivity (additive_int_linear); rivals that drop the delta law, left additivity or covariance exist (dumpRight_rival, gateLeft_rival, sumRival_not_covariant) while the Kronecker product is covariant (tensor_covariant). Rust (code/rust/checks/checks_g04/src/bin/check_local_tomography.rs, exact rationals and Q(i)): the span tuples (3,10,9,9,0), (4,16,16,16,0), (6,28,31,28,6), product fiducials, the two-qubit tomographic basis, the doubled hidden-coordinate countermodel, and the Tiles state, which is PPT with range(rho) equal to the orthogonal complement of an unextendible product basis; its entanglement follows from the cited range criterion (product vectors of a separable decomposition lie in the range), which is not checked. Declared: the Kronecker trace pairing of composites (composite_tensor_pairing_terms); rational data only, through cleared denominators.",
       "research_map_refs": [
         "N30",
         "N31"
@@ -39695,10 +39695,10 @@
       ],
       "statement": "OWED: for finite presentations (DiffObs with PresIso, DER-700), the map from identifications of two presentations to their isomorphisms is an equivalence, every isomorphism kept, not only their existence. DER-701 states the truncated form in Lean and shows that with Lean's equality the untruncated form holds only at presentations whose sole automorphism is refl (xorObs_aut_not_from_host_eq): a limit of the host, since a Lean equality has at most one proof. Planned track (dag/derivations/08_finite_to_continuum/cubical_agda_track.md): restate DiffObs, Bij and PresIso in Cubical Agda, where univalence is a theorem of the host, and state the structure identity principle for presentations there; separately, ask whether the Codex's own notion of identification (rung 7) yields it without a univalent host. Nothing is installed or built for this track yet. Admission: the univalent host, named here and not used by any derived node. Discharge: a checked Cubical Agda statement of the equivalence for finite presentations, with xorObs as the worked case, or a Codex-native derivation.",
       "holds_on": [
-        "univalent_identity_host_admission"
+        "univalent_identity_host_terms"
       ],
       "defines_terms": [
-        "univalent_identity_host_admission"
+        "univalent_identity_host_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -40542,16 +40542,16 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation",
-      "statement": "OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_admission.",
+      "statement": "OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_terms.",
       "research_map_refs": [
         "N23",
         "OQ-05"
       ],
       "holds_on": [
-        "action_continuum_bridge_admission"
+        "action_continuum_bridge_terms"
       ],
       "defines_terms": [
-        "action_continuum_bridge_admission"
+        "action_continuum_bridge_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -40835,12 +40835,12 @@
         "N28",
         "N29"
       ],
-      "statement": "OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_admission.",
+      "statement": "OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_terms.",
       "holds_on": [
-        "accountability_operational_binding_admission"
+        "accountability_operational_binding_terms"
       ],
       "defines_terms": [
-        "accountability_operational_binding_admission"
+        "accountability_operational_binding_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -43440,7 +43440,7 @@
       ],
       "holds_on": [
         "S0_lean_core_host",
-        "f3_mean_value_witness_admission"
+        "f3_mean_value_witness_terms"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -43502,10 +43502,10 @@
         "N29"
       ],
       "holds_on": [
-        "real_analysis_host_admission"
+        "real_analysis_host_terms"
       ],
       "defines_terms": [
-        "f3_mean_value_witness_admission"
+        "f3_mean_value_witness_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -43583,7 +43583,7 @@
       ],
       "holds_on": [
         "S0_lean_core_host",
-        "f4_real_gibbs_weight_admission"
+        "f4_real_gibbs_weight_terms"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -43651,10 +43651,10 @@
         "N29"
       ],
       "holds_on": [
-        "real_analysis_host_admission"
+        "real_analysis_host_terms"
       ],
       "defines_terms": [
-        "f4_real_gibbs_weight_admission"
+        "f4_real_gibbs_weight_terms"
       ],
       "artifacts": {
         "lean_file": null,
@@ -125912,7 +125912,7 @@
       "from": "DER-94",
       "to": "IMG-04",
       "kind": "extends_to",
-      "note": "A finite Kochen-Specker parity obstruction on supplied rays; it does not discharge frame_additivity_admission and is not a Born-rule or Gleason result, so IMG-04 stays IMAGINED."
+      "note": "A finite Kochen-Specker parity obstruction on supplied rays; it does not discharge frame_additivity_terms and is not a Born-rule or Gleason result, so IMG-04 stays IMAGINED."
     },
     {
       "from": "OWE-01",
@@ -128120,7 +128120,7 @@
       "from": "OWE-46",
       "to": "OWE-59",
       "kind": "supplies_terms",
-      "note": "OWE-59 names real_analysis_host_admission, provided by OWE-46."
+      "note": "OWE-59 names real_analysis_host_terms, provided by OWE-46."
     },
     {
       "from": "OWE-55",
@@ -165628,62 +165628,62 @@
     "M1_carrier_multiplicity": "OWE-04",
     "M2_indexed_context_family": "OWE-04",
     "M3_step_history_dynamics": "OWE-04",
-    "pg_r_gap_diamond_to_root_admission": "OWE-05",
-    "pg_r_gap_genesis_to_window_admission": "OWE-06",
-    "operational_witness_acquisition_invocation_admission": "OWE-07",
-    "ten_stick_carrier_and_period_four_necessity_admission": "OWE-08",
-    "canonical_admissibility_pricing_functional_admission": "OWE-09",
-    "infinite_completion_admission": "OWE-10",
-    "wdp_ch01_d03_full_represented_world_bridge_admission": "OWE-12",
-    "multi_round_law_and_repair_persistence_admission": "OWE-13",
-    "higher_simplicial_carrier_admission": "IMG-01",
-    "causal_poset_window_admission": "IMG-02",
-    "parseval_l2_pairing_admission": "IMG-03",
-    "frame_additivity_admission": "IMG-04",
-    "composite_tensor_pairing_admission": "IMG-05",
-    "discrete_variational_stationarity_admission": "IMG-06",
-    "gauge_group_fiber_admission": "IMG-07",
-    "simplicial_metric_edge_admission": "IMG-08",
-    "bath_partition_admission": "IMG-09",
-    "internal_syntax_encoding_admission": "IMG-10",
-    "reciprocity_admission": "OWE-14",
-    "capacity_conservation_admission": "OWE-15",
-    "sqrt2_scalar_action_admission": "OWE-16",
-    "sqrt2_homogeneity_admission": "OWE-17",
-    "transcript_evaluator_converse_admission": "OWE-18",
-    "at_most_n_probe_count_admission": "OWE-19",
-    "exchange_linear_forest_admission": "OWE-20",
-    "demand_decidability_admission": "OWE-21",
-    "unary_check_converse_admission": "OWE-22",
-    "stake_rule_readings_admission": "OWE-23",
-    "engine_simulation_morphism_admission": "OWE-24",
-    "rule_label_map_capability_admission": "OWE-25",
-    "carrying_criterion_sufficiency_admission": "OWE-26",
-    "class_count_representative_length_admission": "OWE-27",
-    "holonomy_root_choice_admission": "OWE-28",
-    "heterogeneous_crossing_carrier_admission": "OWE-29",
-    "presentation_record_equality_admission": "OWE-30",
-    "family_arrow_relations_admission": "OWE-31",
-    "heterogeneous_family_closure_admission": "OWE-32",
-    "obstruction_witness_under_closure_admission": "OWE-33",
-    "translation_event_list_selection_admission": "OWE-34",
-    "record_totals_map_admission": "OWE-35",
-    "undone_excluded_middle_admission": "OWE-36",
-    "ordered_pair_edge_cochain_translation_admission": "OWE-37",
-    "split_colouring_domain_admission": "OWE-38",
-    "stake_weaker_than_uniform_admission": "OWE-39",
-    "exhaustion_step_keep_admission": "OWE-40",
-    "cost_bound_attainment_admission": "OWE-41",
-    "eighth_seed_named_forms_admission": "OWE-42",
-    "de_bruijn_window_sequence_admission": "OWE-43",
-    "located_relation_admission": "OWE-44",
-    "decidable_carrier_equality_admission": "OWE-45",
-    "real_analysis_host_admission": "OWE-46",
-    "dyadic_integer_thread_selection_admission": "OWE-47",
-    "integer_thread_discrete_topology_admission": "OWE-47",
-    "circle_haar_integral_admission": "OWE-48",
-    "primitive_dyadic_root_tower_admission": "OWE-49",
-    "declared_regularity_constant_admission": "OWE-50",
+    "pg_r_gap_diamond_to_root_terms": "OWE-05",
+    "pg_r_gap_genesis_to_window_terms": "OWE-06",
+    "operational_witness_acquisition_invocation_terms": "OWE-07",
+    "ten_stick_carrier_and_period_four_necessity_terms": "OWE-08",
+    "canonical_admissibility_pricing_functional_terms": "OWE-09",
+    "infinite_completion_terms": "OWE-10",
+    "wdp_ch01_d03_full_represented_world_bridge_terms": "OWE-12",
+    "multi_round_law_and_repair_persistence_terms": "OWE-13",
+    "higher_simplicial_carrier_terms": "IMG-01",
+    "causal_poset_window_terms": "IMG-02",
+    "parseval_l2_pairing_terms": "IMG-03",
+    "frame_additivity_terms": "IMG-04",
+    "composite_tensor_pairing_terms": "IMG-05",
+    "discrete_variational_stationarity_terms": "IMG-06",
+    "gauge_group_fiber_terms": "IMG-07",
+    "simplicial_metric_edge_terms": "IMG-08",
+    "bath_partition_terms": "IMG-09",
+    "internal_syntax_encoding_terms": "IMG-10",
+    "reciprocity_terms": "OWE-14",
+    "capacity_conservation_terms": "OWE-15",
+    "sqrt2_scalar_action_terms": "OWE-16",
+    "sqrt2_homogeneity_terms": "OWE-17",
+    "transcript_evaluator_converse_terms": "OWE-18",
+    "at_most_n_probe_count_terms": "OWE-19",
+    "exchange_linear_forest_terms": "OWE-20",
+    "demand_decidability_terms": "OWE-21",
+    "unary_check_converse_terms": "OWE-22",
+    "stake_rule_readings_terms": "OWE-23",
+    "engine_simulation_morphism_terms": "OWE-24",
+    "rule_label_map_capability_terms": "OWE-25",
+    "carrying_criterion_sufficiency_terms": "OWE-26",
+    "class_count_representative_length_terms": "OWE-27",
+    "holonomy_root_choice_terms": "OWE-28",
+    "heterogeneous_crossing_carrier_terms": "OWE-29",
+    "presentation_record_equality_terms": "OWE-30",
+    "family_arrow_relations_terms": "OWE-31",
+    "heterogeneous_family_closure_terms": "OWE-32",
+    "obstruction_witness_under_closure_terms": "OWE-33",
+    "translation_event_list_selection_terms": "OWE-34",
+    "record_totals_map_terms": "OWE-35",
+    "undone_excluded_middle_terms": "OWE-36",
+    "ordered_pair_edge_cochain_translation_terms": "OWE-37",
+    "split_colouring_domain_terms": "OWE-38",
+    "stake_weaker_than_uniform_terms": "OWE-39",
+    "exhaustion_step_keep_terms": "OWE-40",
+    "cost_bound_attainment_terms": "OWE-41",
+    "eighth_seed_named_forms_terms": "OWE-42",
+    "de_bruijn_window_sequence_terms": "OWE-43",
+    "located_relation_terms": "OWE-44",
+    "decidable_carrier_equality_terms": "OWE-45",
+    "real_analysis_host_terms": "OWE-46",
+    "dyadic_integer_thread_selection_terms": "OWE-47",
+    "integer_thread_discrete_topology_terms": "OWE-47",
+    "circle_haar_integral_terms": "OWE-48",
+    "primitive_dyadic_root_tower_terms": "OWE-49",
+    "declared_regularity_constant_terms": "OWE-50",
     "p_versus_np_open_question": "OWE-51",
     "cook_levin_import": "OWE-52",
     "karp_np_completeness": "OWE-53",
@@ -165693,7 +165693,7 @@
     "tm0_output_form_open": "OWE-57",
     "phi1_coefficient_dichotomy": "OWE-58",
     "finite_quantum_gate_model": "OWE-60",
-    "complex_matrix_host_admission": "OWE-61",
+    "complex_matrix_host_terms": "OWE-61",
     "standard_complexity_class_equivalence": "OWE-62",
     "computable_decider_class_bridge": "OWE-63",
     "exchange_observation_character_connector": "OWE-110",
@@ -165704,14 +165704,14 @@
     "marked_neighbourhood_graph_large_n_variety": "OWE-115",
     "marked_neighbourhood_graph_open_items": "OWE-111",
     "discrete_fisher_form_open_items": "OWE-116",
-    "univalent_identity_host_admission": "OWE-350",
+    "univalent_identity_host_terms": "OWE-350",
     "external_witness_selD": "OWE-117",
     "path_amplitude_carrier": "OWE-118",
-    "action_continuum_bridge_admission": "OWE-120",
+    "action_continuum_bridge_terms": "OWE-120",
     "presentation_family_search_hardness_open_question": "OWE-119",
-    "accountability_operational_binding_admission": "OWE-121",
-    "f3_mean_value_witness_admission": "OWE-204",
-    "f4_real_gibbs_weight_admission": "OWE-205",
+    "accountability_operational_binding_terms": "OWE-121",
+    "f3_mean_value_witness_terms": "OWE-204",
+    "f4_real_gibbs_weight_terms": "OWE-205",
     "recovered_claim_intake_2026_11_16": "OWE-3000",
     "snf_retirement_intake_2026_11_17": "OWE-7999",
     "fold_transport_receipt": "OWE-9300"

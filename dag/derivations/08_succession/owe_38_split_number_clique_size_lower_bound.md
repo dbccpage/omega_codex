@@ -48,7 +48,7 @@ The node records that this is not a legacy open cell: the source (`paper/second/
 states monotonicity only and no clique statement was found there. It is owed by this repository's
 own module.
 
-Admission while open (`split_colouring_domain_admission`): the colouring is of all of `Nat` and
+Admission while open (`split_colouring_domain_terms`): the colouring is of all of `Nat` and
 only endpoints of asserted pairs are tested, as in the module.
 
 ## §3. Partial Results Already Carried
@@ -76,9 +76,9 @@ exceeds its largest clique); the attained case is already `least_split_tri`.
 
 ## §5. Admission and Neighbours
 
-Admissions named by the DAG node: `split_colouring_domain_admission`.
+Admissions named by the DAG node: `split_colouring_domain_terms`.
 
-Admission defined by this node: `split_colouring_domain_admission`.
+Admission defined by this node: `split_colouring_domain_terms`.
 
 Edges:
 

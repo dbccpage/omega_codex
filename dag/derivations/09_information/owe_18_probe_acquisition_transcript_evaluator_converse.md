@@ -56,9 +56,9 @@ Work a discharge would have to supply: a computed equivalence closure of a finit
 
 ## §4. Admissions and Neighbours
 
-Admission defined by this node: `transcript_evaluator_converse_admission`.
+Admission defined by this node: `transcript_evaluator_converse_terms`.
 
-Admissions named in the DAG: `transcript_evaluator_converse_admission` (OWE-18).
+Admissions named in the DAG: `transcript_evaluator_converse_terms` (OWE-18).
 
 Edges:
 

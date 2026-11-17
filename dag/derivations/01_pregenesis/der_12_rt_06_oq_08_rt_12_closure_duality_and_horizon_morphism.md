@@ -49,7 +49,7 @@ This derivation manuscript specifies the formal mathematical structure, construc
 In a simplified horizon model (WDPWorld / HWorld) that omits Represented.World guard conditions, guarded refinement steps commute with projection at c_adm = c_ret = 0 (rt12_guarded_refinement_commutes_at_zero_adm_ret_cost); DER-19 and DER-28 establish the 4 concrete guard-discrepancy regressions, adapted 5-gate FullWDPWorld single-step and multi-step replay commutation, and exact singleton-view HWorld-to-Represented guard equivalence (embedHWorld_addView_accepted_iff), while non-singleton multi-locus prose WDP-CH01-D03 alignment remains OWED (OWE-12).
 
 ### 1.3 Admitted Structural Imports
-- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `wdp_ch01_d03_full_represented_world_bridge_admission`
+- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `wdp_ch01_d03_full_represented_world_bridge_terms`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `RetentionAndRefusal`.
 
 ### 1.4 Governing Obligation

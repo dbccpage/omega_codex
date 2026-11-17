@@ -24,9 +24,9 @@ A second formalization of the same seam was merged first, as
 | `OmegaCodex.Core` | `DER-83` | general declared sector lists, list-form dual bound |
 | `OmegaCodex.Recovery` | `DER-84` | capacity bound, the two recovery moves over abstract capacity data |
 | `OmegaCodex.Bridge` | `DER-85` | pair scalars `a + b√2`, readout non-selection, polarization |
-| Move 1 (reciprocity) | `OWE-14` | shared with `WitnessedDifference.TwoMoves` (`reciprocity_admission`) |
-| Move 2 (capacity conservation) | `OWE-15` | shared with `WitnessedDifference.TwoMoves` (`capacity_conservation_admission`) |
-| `√2`-homogeneity of a readout | `OWE-17` | `sqrt2_homogeneity_admission`; distinct from the scalar-action admission `OWE-16` |
+| Move 1 (reciprocity) | `OWE-14` | shared with `WitnessedDifference.TwoMoves` (`reciprocity_terms`) |
+| Move 2 (capacity conservation) | `OWE-15` | shared with `WitnessedDifference.TwoMoves` (`capacity_conservation_terms`) |
+| `√2`-homogeneity of a readout | `OWE-17` | `sqrt2_homogeneity_terms`; distinct from the scalar-action admission `OWE-16` |
 
 The phase records were written against snapshot `2236b54`, before that merge; their node ids
 were renumbered to the table above when the two lines of work were joined.
