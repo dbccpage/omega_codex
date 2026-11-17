@@ -49,6 +49,24 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
 
+## What disjoint additivity and homogeneity give: the weighted L1 gauges
+
+[DER-11040](atlas_claim_ledger.md#der-11040), beside [TFQ-0357](atlas_claim_ledger.md#tfq-0357). [Derivation](../dag/derivations/09_information/der_11040_disjoint_additive_gauge.md).
+
+Registered `lean4/WitnessedDifference/DisjointAdditiveGauge.lean` (17 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/disjoint_additive_gauge.rs`. A gauge on integer sequences of finite support that is additive on disjoint supports and homogeneous on each axis is a weighted L1, with the weight of an axis equal to the gauge of its unit vector. It is the unweighted L1 only when the unit vectors all have gauge 1; the gauge |x 0| + 2 |x 1| has both properties and is not. TFQ-0357 says the two properties isolate L1 as the one such norm and its Lean file holds no uniqueness statement. TFQ-0357 is not edited; a wording change is proposed in the derivation note.
+
+## Linear pieces of the least L1 repair cost
+
+[DER-11030](atlas_claim_ledger.md#der-11030), with [OWE-9030](atlas_claim_ledger.md#owe-9030). [Derivation](../dag/derivations/09_information/der_11030_repair_pieces.md).
+
+Registered `lean4/WitnessedDifference/RepairPieces.lean` (18 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/repair_pieces.rs`. For every length k the sum of k absolute values is the maximum of 2^k sign pieces and each is needed. On five declared graphs the number of conserved labellings in {-1, 0, 1} with acyclic zero set is 2, 6, 6, 4 and 14. Rust finds the same counts without a cycle list, finds 12, 26, 28, 30 and 24 on five more graphs, and finds the least cost equal to the largest piece on every small load run. The counting rule on every graph, the cycle-disjointness criterion for the balanced residual and the spanning-forest lemma stay open as OWE-9030.
+
+## Two recovered claims discharged: balanced residual against least L1, and the observer census
+
+[DER-11020](atlas_claim_ledger.md#der-11020) discharges [OWE-3464](atlas_claim_ledger.md#owe-3464). [DER-11021](atlas_claim_ledger.md#der-11021) discharges [OWE-3634](atlas_claim_ledger.md#owe-3634). [Derivation 1](../dag/derivations/09_information/der_11020_harmonic_residual_l1.md). [Derivation 2](../dag/derivations/09_information/der_11021_observer_census.md).
+
+Registered `lean4/WitnessedDifference/HarmonicResidualL1.lean` (15 theorems, core only, no imports, axioms within propext and Quot.sound) with the Rust mirror `code/rust/src/spine/information/harmonic_residual_l1.rs`. On the 3-cycle the balanced residual reaches the least L1 cost. On two triangles that share an edge it costs 6|c| against a least cost of 4|c|, and no balanced residual reaches the least cost. The least-squares reading of the balanced residual stays with DER-199 and is not restated. Registered `lean4/WitnessedDifference/ObserverCensus.lean` (9 theorems, core only, closed by decide): the census numbers on carriers of size 2, 3 and 4, and on every listed pair a non-constant common invariant exactly when the join is not total. `code/rust/checks/checks_g07/tests/test_observer_census.rs` recomputes in Rust every field of the two recorded legacy outputs of the observer census, on carriers of size 2 to 4 and on the eight graphs on three labelled nodes, and every field agrees. The statement for every carrier is DER-158. The legacy Python is not carried. No reading of the supplied observers is made.
+
 ## Sequential retention: what a summary must keep when a later report will be read with it
 
 [DER-11010](atlas_claim_ledger.md#der-11010), with [OWE-9010](atlas_claim_ledger.md#owe-9010). [Derivation](../dag/derivations/09_information/der_11010_sequential_retention.md).

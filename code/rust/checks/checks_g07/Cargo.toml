@@ -321,3 +321,23 @@ required-features = ["grp_c"]
 name = "test_sequential_retention"
 path = "tests/test_sequential_retention.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_harmonic_residual_l1"
+path = "tests/test_harmonic_residual_l1.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_observer_census"
+path = "tests/test_observer_census.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_repair_pieces"
+path = "tests/test_repair_pieces.rs"
+required-features = ["grp_c"]
+
+[[test]]
+name = "test_disjoint_additive_gauge"
+path = "tests/test_disjoint_additive_gauge.rs"
+required-features = ["grp_c"]

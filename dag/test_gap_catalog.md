@@ -1,30 +1,30 @@
-# Two-Person Adversarial Test Gap Catalog across 3359 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3364 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3359 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3364 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3359 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3364 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3359 | 100.0% |
-| Unconditionally Perfected Nodes | 660 | 19.6% |
+| Total Derivation DAG Nodes Audited | 3364 | 100.0% |
+| Unconditionally Perfected Nodes | 664 | 19.7% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 9 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2690 | 80.1% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2691 | 80.0% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2406 | N/A |
-| Total Missing Integration Test Prescriptions | 1979 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1951 | N/A |
-| Total Missing Mutation Test Prescriptions | 2014 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **8350** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 197 | not missing |
+| Total Missing Unit Test Prescriptions | 2410 | N/A |
+| Total Missing Integration Test Prescriptions | 1983 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1955 | N/A |
+| Total Missing Mutation Test Prescriptions | 2018 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 201 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 157 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (173 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (177 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -4636,7 +4636,48 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (16 Nodes)
+#### `DER-11020` — HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM: Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs', 'code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11030` — REPAIR-COST-LINEAR-PIECES: Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_repair_pieces.rs', 'code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-9030` — REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH: On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced residual, and the spanning-forest lemma
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-11040` — DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1: A gauge additive on disjoint supports and homogeneous on each axis is a weighted L1; the unweighted L1 needs equal unit gauges of value 1
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs', 'code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+### Layer: 5_INTERNAL_METATHEORY (17 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -5408,6 +5449,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-11021` — OBSERVER-CENSUS-SMALL-CARRIERS: Observer census on carriers of size 2 to 4 and six supplied observers on three-node graphs, recomputed against the recorded outputs
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_observer_census.rs', 'code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 0_HOST_AND_ADMISSIONS (5 Nodes)
 
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
@@ -5427,7 +5478,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 799.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 804.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -17972,10 +18023,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-11020 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-11020 to OWE-3464....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-11020 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-11020 to OWE-3464.
+- *Boundaries & Assumptions*: Discharged by DER-11020. Recovered claim (medium value): Legacy phi1_d_sel.rs: on the 3-cycle with omega=(3,0,0) the harmonic (least-squares) residual (1,1,1) attains the L1 minimum 3; on a two-triangle graph with omega on the shared edge it does not Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row phi1_d_sel.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-11020.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-3465` — INTAKE-3465: Legacy solver_of_solvers.rs 30-edge case: v* = 15/2, premium 3/2, b1 = 1; Omega checks_g04 refuses rather …
 
@@ -19842,10 +19919,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Formal limitation: The historical obligation links to DER-11021 and the corresponding Lean receipt....
+- Prose vs code gap: A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634....
 
-**Independent adversarial review pending.**
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: The historical obligation links to DER-11021 and the corresponding Lean receipt.
+- *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-11021 to OWE-3634.
+- *Boundaries & Assumptions*: Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (lean4/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: The checked discharge carries the relevant mechanization.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) Evidence is recorded at the referenced derived node.
+- [Adversary 2 - Mechanization] Finite checks are attached to DER-11021.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Further coverage belongs to the referenced derived node.
+- [Adversary 2 - Mechanization] Follow the discharge link to the result and its receipts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) A regression exercises the historical-obligation link convention.
+- [Adversary 2 - Mechanization] The historical node remains traceable through the generated audit.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) Removing the linked result must invalidate a discharged record.
+- [Adversary 2 - Mechanization] Removing a discharge link must fail the DAG validator.
+
+---
 
 #### `OWE-3635` — INTAKE-3635: For optimal (h,phi) with Phi>0 and N=||phi||_1: 1<=N<=m and (1/2)||rho(h)-rho(phi)||_tr <= sqrt(1-1/N) <= …
 
@@ -58364,7 +58467,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-3461` | `INTAKE-3461` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3462` | `INTAKE-3462` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3463` | `INTAKE-3463` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3464` | `INTAKE-3464` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-3464` | `INTAKE-3464` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-3465` | `INTAKE-3465` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3466` | `INTAKE-3466` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3467` | `INTAKE-3467` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -58534,7 +58637,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-3631` | `INTAKE-3631` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3632` | `INTAKE-3632` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3633` | `INTAKE-3633` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3634` | `INTAKE-3634` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-3634` | `INTAKE-3634` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-3635` | `INTAKE-3635` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3636` | `INTAKE-3636` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3637` | `INTAKE-3637` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60580,6 +60683,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-11301` | `CORNER-FRAME-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9300` | `FOLD-TRANSPORT-RULE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9301` | `SHIFT-SUM-PHI1-NON-ANTISYMMETRIC` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11020` | `HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11021` | `OBSERVER-CENSUS-SMALL-CARRIERS` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11030` | `REPAIR-COST-LINEAR-PIECES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-9030` | `REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11040` | `DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
