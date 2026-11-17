@@ -4,6 +4,9 @@ defaultTargets = [
   "PrimitiveDifference",
   "MirrorNonIdentification",
   "IncidenceIdentity",
+  "IncidenceLabelExchange",
+  "LinkCensus",
+  "TaggedCarrier",
   "IncidenceBudgets",
   "IncidenceGraphBudgets",
   "ZeroEquivalence",
@@ -46,7 +49,13 @@ defaultTargets = [
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "SideRecordMinimum",
   # Simplex normal forms retirement m9; core only, no Mathlib.
-  "SnfRetirement"
+  "SnfRetirement",
+  # Built by the default gate so every DAG-cited module is checked (certification sweep 2026-11-17).
+  "CognitiveWarfare",
+  "CognitiveWarfareSource",
+  "BookedPhase",
+  "CheapPhases",
+  "UnnamedStructureC2"
 ]
 
 [[lean_lib]]
@@ -84,6 +93,18 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceLabelExchange"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "LinkCensus"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "TaggedCarrier"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -129,7 +150,7 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "UnnamedStructureC2"
 srcDir = "lean4"
-roots = ["research.unnamed_structure.C2.UnnamedStructure"]
+roots = ["research.unnamed_structure.C2.UnnamedStructure", "research.unnamed_structure.C1.Yardstick", "research.unnamed_structure.C2.Presentations", "research.unnamed_structure.C3.ApartFirst", "research.unnamed_structure.C3.ApartnessFibres", "research.unnamed_structure.C4.LocalDifference", "research.unnamed_structure.C4.ContextualModels", "research.unnamed_structure.C4.QuantumFork", "research.unnamed_structure.C4.HalfExchangeExtension", "research.unnamed_structure.C5.Reflective", "research.unnamed_structure.C5.ReflectionBridges", "research.unnamed_structure.C6.Rebuild", "research.unnamed_structure.C6.OrientationPrice"]
 
 [[lean_lib]]
 name = "WitnessedDifference"
@@ -383,6 +404,8 @@ roots = [
   "WitnessedDifference.FamilyKnowledge",
   "WitnessedDifference.PointedInitiality",
   "WitnessedDifference.UnorderedPointing",
+  "WitnessedDifference.OneWayReading",
+  "WitnessedDifference.RebuildOneWay",
   "WitnessedDifference.NineReadings",
   "WitnessedDifference.RungIso",
   "WitnessedDifference.DiscreteNoetherLadder",
@@ -603,6 +626,12 @@ roots = [
   "WitnessedDifference.F2.ScoreBounds",
   "WitnessedDifference.F2.CompatibilityProbe",
   "WitnessedDifference.F2.RealHostReductions",
+  # DAG-cited modules that no build target reached (certification sweep 2026-11-17).
+  "WitnessedDifference.ActorReport",
+  "WitnessedDifference.CommonActionBellman",
+  "WitnessedDifference.EffectAckCrash",
+  "WitnessedDifference.EngineEvidence",
+  "ObserverReadoutCensus",
 ]
 
 [[lean_lib]]

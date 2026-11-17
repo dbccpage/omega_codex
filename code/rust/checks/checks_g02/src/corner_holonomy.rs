@@ -78,3 +78,78 @@ pub fn order(a: &M3, limit: u32) -> Option<u32> {
     }
     None
 }
+
+/// Every product of `gens` (the empty product included), found by closing `{1}` under left
+/// multiplication; `None` on overflow or if more than `limit` maps appear.
+pub fn generated(gens: &[M3], limit: usize) -> Option<Vec<M3>> {
+    let mut found = vec![ONE];
+    let mut next = 0;
+    while next < found.len() {
+        let a = found[next];
+        next += 1;
+        for g in gens {
+            let p = mul(g, &a)?;
+            if !found.contains(&p) {
+                if found.len() == limit {
+                    return None;
+                }
+                found.push(p);
+            }
+        }
+    }
+    Some(found)
+}
+
+/// The six outward face normals of the cube.
+pub const NORMALS: [[i64; 3]; 6] =
+    [[1, 0, 0], [0, 1, 0], [0, 0, 1], [-1, 0, 0], [0, -1, 0], [0, 0, -1]];
+
+pub fn cross(u: [i64; 3], v: [i64; 3]) -> Option<[i64; 3]> {
+    let m = |p: i64, q: i64| p.checked_mul(q);
+    Some([
+        m(u[1], v[2])?.checked_sub(m(u[2], v[1])?)?,
+        m(u[2], v[0])?.checked_sub(m(u[0], v[2])?)?,
+        m(u[0], v[1])?.checked_sub(m(u[1], v[0])?)?,
+    ])
+}
+
+pub fn dot(u: [i64; 3], v: [i64; 3]) -> Option<i64> {
+    let mut s: i64 = 0;
+    for k in 0..3 {
+        s = s.checked_add(u[k].checked_mul(v[k])?)?;
+    }
+    Some(s)
+}
+
+/// Quarter turn about the unit axis `u`, positive sense: `u uᵀ` plus the cross-product matrix.
+pub fn quarter(u: [i64; 3]) -> Option<M3> {
+    let mut r = [[0i64; 3]; 3];
+    for i in 0..3 {
+        for j in 0..3 {
+            r[i][j] = u[i].checked_mul(u[j])?;
+        }
+    }
+    let skew = [[0, -u[2], u[1]], [u[2], 0, -u[0]], [-u[1], u[0], 0]];
+    for i in 0..3 {
+        for j in 0..3 {
+            r[i][j] = r[i][j].checked_add(skew[i][j])?;
+        }
+    }
+    Some(r)
+}
+
+/// The fold rule: crossing from the face with normal `n` to the face with normal `m` turns the
+/// frame by the quarter turn about `n × m`.
+pub fn fold_turn(n: [i64; 3], m: [i64; 3]) -> Option<M3> {
+    quarter(cross(n, m)?)
+}
+
+/// The frame carried `a → b → c → a` around a corner.
+pub fn loop3(a: [i64; 3], b: [i64; 3], c: [i64; 3]) -> Option<M3> {
+    mul(&fold_turn(c, a)?, &mul(&fold_turn(b, c)?, &fold_turn(a, b)?)?)
+}
+
+/// `1`: the loop `a → b → c` runs counterclockwise seen from outside; `-1`: clockwise.
+pub fn orient(a: [i64; 3], b: [i64; 3], c: [i64; 3]) -> Option<i64> {
+    dot(cross(a, b)?, c)
+}

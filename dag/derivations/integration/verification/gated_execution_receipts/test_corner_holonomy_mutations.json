@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "5357b63ee92729916eb0c5ee09a483e706db3961",
+  "commit": "ac63cfbad6eb7370e3087a76e6cfde154f0566e0",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "rustc_version": "1.97.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-17T07:37:52+00:00",
+  "recorded_at": "2026-11-17T18:53:55+00:00",
   "exit_code": 0,
   "tests_run": 3,
   "failures": 0,
@@ -31,9 +31,9 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs": "b77da28c5fa14c4806b6618149c35b192e891acbcc985709cf51e8998b90fc75",
-    "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json": "e17eff4460ba1b556b8f272f5f1da652dbf20ccd96127e88ed8a5a0e8c07599d",
-    "lean4/WitnessedDifference/CornerHolonomy.lean": "a6ea820034bbef00941ccc1d49fd906bbc074202d911e0306a3086e375da05f5"
+    "code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs": "b6b3911c6cf003ca2394b41690e902e52f24c249f1c38c00473421bd20f31e8e",
+    "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json": "13f2a9128ad6e2fd3a6046710d4d12d0418ba818c50c2b00a9ea2ef39924c6fa",
+    "lean4/WitnessedDifference/CornerHolonomy.lean": "c4ebaac118bdcce70b11b64058eab90c05800715e7394491b7ad1a06eeaa3f8f"
   },
   "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
 }

@@ -96,12 +96,15 @@ fn isqrt(n: i128) -> Option<i128> {
     if n < 0 {
         return None;
     }
-    let mut r = (n as f64).sqrt() as i128;
-    while r * r > n {
-        r -= 1;
+    // Integer Newton iteration: no floating point.
+    if n < 2 {
+        return Some(n);
     }
-    while (r + 1) * (r + 1) <= n {
-        r += 1;
+    let mut r = n / 2 + 1;
+    let mut next = (r + n / r) / 2;
+    while next < r {
+        r = next;
+        next = (r + n / r) / 2;
     }
     (r * r == n).then_some(r)
 }

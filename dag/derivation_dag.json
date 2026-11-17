@@ -2208,6 +2208,24 @@
       ]
     },
     {
+      "module": "WitnessedDifference.OneWayReading",
+      "source": "lean4/WitnessedDifference/OneWayReading.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RebuildOneWay",
+      "source": "lean4/WitnessedDifference/RebuildOneWay.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "source": "lean4/WitnessedDifference/NineReadings.lean",
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json",
@@ -4276,6 +4294,33 @@
       ]
     },
     {
+      "module": "IncidenceLabelExchange",
+      "source": "lean4/IncidenceLabelExchange.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "LinkCensus",
+      "source": "lean4/LinkCensus.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "TaggedCarrier",
+      "source": "lean4/TaggedCarrier.lean",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": []
+    },
+    {
       "module": "WitnessedDifference.EnergySlopeExperiment",
       "source": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
       "receipt": "dag/derivations/09_information/lean_receipts/energy_slope_recovery_verification.json",
@@ -6065,7 +6110,7 @@
       "module": "WitnessedDifference.ShiftSumPhiOne",
       "source": "lean4/WitnessedDifference/ShiftSumPhiOne.lean",
       "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json",
-      "theorems_checked": 20,
+      "theorems_checked": 21,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6075,7 +6120,7 @@
       "module": "WitnessedDifference.CornerHolonomy",
       "source": "lean4/WitnessedDifference/CornerHolonomy.lean",
       "receipt": "dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json",
-      "theorems_checked": 8,
+      "theorems_checked": 19,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -10487,8 +10532,8 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Cleared-Denominator Meron Action Constants, Plaquette Frustration Thresholds, and Thermodynamic Scaling Bounds",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.MeronThermoLimitConstants (18 theorems, zero sorry, zero Classical.choice): formalizes exact cleared-denominator rational bounds for lattice plaquette frustration, meron half-flux action deficits, and extensive thermodynamic scaling constants.",
+      "title": "Cleared-Denominator Meron Action and Thermodynamic Scaling Constants (Arithmetic Only)",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.MeronThermoLimitConstants (18 theorems, zero sorry, zero Classical.choice): formalizes exact cleared-denominator rational bounds for lattice plaquette frustration, meron half-flux action deficits, and extensive thermodynamic scaling constants. Scope: all 18 theorems are closed integer equalities and inequalities among supplied constants; no lattice, plaquette, series, meron or thermodynamic object is defined in Lean, and the bounds these constants support are the written proof.",
       "research_map_refs": [
         "N26",
         "N29",
@@ -13339,7 +13384,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Quantum Reconstruction Audit and Classical Corner",
-      "statement": "Column-stochastic matrices with column-stochastic inverses are permutation matrices; signed weights exit the non-negative probability cone.",
+      "statement": "A signed negative indicator has no nonnegative classical realization, the PR value exceeds the squared quantum bound on stated integers, and a readout factors through a surjective report exactly when it is constant on report fibres. Not established here: that a column-stochastic matrix with a column-stochastic inverse is a permutation matrix (no matrix appears in the cited types; ClassicalCorner checks only the converse direction for the two 2x2 permutation matrices).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -17463,7 +17508,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Import Finite Obstruction Host Only After Cochain Quotient",
-      "statement": "The quotient space Q^1 = C^1 / im(d_0) inherits an exact seminorm Phi_1([H]) = min_T ||H - d_0 T||_{1,w} satisfying weak duality. Scope note: in this node's module (ProjectionObstruction.DualWitness.WeakDuality) weak_duality_bound has the form dual <= primal -> dual <= primal, and the weak_duality field of DualWitnessCertificateCore is supplied by whoever builds a certificate. The derivation of dual <= primal from box feasibility and the cocycle condition is carried by DER-115 (weak_duality_of_box_cocycle, DualWitnessCertificateCore.ofBoxCocycle).",
+      "statement": "The quotient seminorm Phi_1([H]) = min_T ||H - d_0 T||_{1,w} on Q^1 = C^1 / im(d_0) is the written definition; this module records only the weak-duality interface. Scope note: in this node's module (ProjectionObstruction.DualWitness.WeakDuality) weak_duality_bound has the form dual <= primal -> dual <= primal, and the weak_duality field of DualWitnessCertificateCore is supplied by whoever builds a certificate. The derivation of dual <= primal from box feasibility and the cocycle condition is carried by DER-115 (weak_duality_of_box_cocycle, DualWitnessCertificateCore.ofBoxCocycle).",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -19168,7 +19213,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Qs05 Finite State Effect Readout Trace Bounds",
-      "statement": "Discrete wdp qs05 finite state effect readout trace bounds formalizes exact relations verified by Lean theorems frobenius_nonnegative, probability_normalized over declared finite carriers.",
+      "statement": "For 2x2 Gaussian-rational state and two-outcome effect factors with C*C + D*D = I (conjugate transposes), the Frobenius-ratio probabilities are nonnegative, lie in [0, 1] and sum to 1 (frobenius_nonnegative, probability_normalized).",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -22275,7 +22320,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Sc11 Component Completion Rational Bisection",
-      "statement": "Discrete wdp sc11 component completion rational bisection formalizes exact relations verified by Lean theorems inv_start, inv_step over declared finite carriers.",
+      "statement": "Integer-scaled bisection for sqrt(a) keeps l^2 <= a*s^2 <= u^2 at every step and contains any root (inv_start, inv_step), and sqrt 2 is not rational; six steps are tabulated for a = 2. No convergence rate beyond scale doubling is established.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -23051,7 +23096,7 @@
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Wdp Sc19 Distinct Image Completion Kernel Defect",
-      "statement": "Discrete wdp sc19 distinct image completion kernel defect formalizes exact relations verified by Lean theorems both_rows_leave_only_zero, quotient_row_kernel_lies_in_repair over declared finite carriers.",
+      "statement": "Concrete integer encoding of the distinct-image examples on Int^3 with coordinate observers (both_rows_leave_only_zero, quotient_row_kernel_lies_in_repair): z = 0 and x = y = 0 force the zero vector, and z = y = 0 puts v on the e1 line; the counts are closed numerals for one example. The general dimension theorem is the written proof, not a Lean theorem.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -23719,8 +23764,8 @@
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_CHAPTER",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Wdp Sc29 Meron Thermo Limit Kotecky Preiss Convergence",
-      "statement": "Discrete wdp sc29 meron thermo limit kotecky preiss convergence formalizes exact relations verified by Lean theorems connected_series_converges, s1_denominator over declared finite carriers.",
+      "title": "Wdp Sc29 Meron Thermo Limit Rational Constants (Arithmetic Only)",
+      "statement": "Checks stated integer equalities and inequalities among the supplied constants of the meron thermodynamic-limit argument, for example 28*3 < 127 and (7+1)*3 < 43 (connected_series_converges, s1_denominator). Arithmetic only: no series, polymer model or Kotecky-Preiss criterion is defined in Lean, and the convergence argument they support is the written proof.",
       "research_map_refs": [
         "N14",
         "RT-07"
@@ -32363,7 +32408,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Carrier Translation Between the Least Shift Sum Over Ordered Pairs and Phi_1 on Edge Cochains",
-      "statement": "Discharged by DER-11300 (shiftSum_doubled, shiftSum_antisymmetric, cost3_antisymmetric_iff, shiftSum_ge_twoWay, tri_cost). For every table the shift sum is the loop sum plus Phi_1 on the complete graph K_n counted twice (cochains e(x,y) and -e(y,x)), an exact identity at every shift; for antisymmetric tables, the class named below for the factor two, it is exactly 2 * Phi_1 on K_n with the same minimisers. The loop part is an exact constant no shift moves; the two-way part is a lower bound, not a closed form, for other tables. The translation differs from Phi_1 on the path 0 - 1 - 2 already on three terms. Original request: OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
+      "statement": "Discharged for antisymmetric tables by DER-11300 (shiftSum_doubled, shiftSum_antisymmetric, cost3_antisymmetric_iff, shiftSum_ge_twoWay, swapState_least_gap, tri_cost). For every table, at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for the cochain e(x,y) plus the same objective at g for -e(y,x); this is an identity at each g, not of least values: the table e(0,1) = e(1,0) = 1 has least shift sum 2 while the loop sum and both least objectives are 0. For antisymmetric tables, the class named below for the factor two, the shift sum at g is exactly twice the K_n objective at g, so the least shift sum is 2 * Phi_1 on K_n, with the same minimisers. The loop part is an exact constant no shift moves; the two-way part is a lower bound, not a closed form, for other tables. The relation between least values for tables that are not antisymmetric is open as OWE-9301. The translation differs from Phi_1 on the path 0 - 1 - 2 already on three terms. Original request: OWED: A translation of the n^2 ordered pairs of a state (loops included, integer table e not required to be antisymmetric, unit weight, shift g in Int^Nat) into rows of a linear system K = e with (M gamma)(x, y) = gamma y - gamma x, together with a statement of the relation between the least shift sum min over g of shiftSum G g and Phi_1 = min over T of the weighted L1 norm of H - d_0 T on a declared finite complex; the factor two on unordered pairs is to be stated when the table is antisymmetric and loop-free. Task: least L1 distance of the table from the image of the coboundary; comparison class: all integer shifts g; cost measure: the unit-weight sum of absolute values. DER-97 carries n plus the least shift sum as the exact change minimum (cost3_iff_min) and DER-148 builds on it for filled marks; DER-114 carries the unit-weight Phi1 for a k-cycle (cycle_unit_minimum) without the ordered-pair carrier, and TFQ-0003 carries Phi_1 on triangle and unfilled 4-cycle data. Source: WAVE2_REPORT.md section 8 and WAVE3_REPORT.md section 8 (GaugeCostDistance, FilledMarkCost); the caveat in the GaugeCostDistance module. Admission: a chosen presentation of ordered pairs as edges with orientation and weights, since loops and two-way sums are not moved by any shift. Discharge: a core-only Lean theorem equating the least shift sum with Phi_1 for the stated class of tables, or a carried statement of the matching of weights and orientations together with the exact residual that no shift moves (the loop and two-way invariants Same3.loop and Same3.twoWay of DER-97 already carry part of this residual).",
       "research_map_refs": [
         "N27",
         "N28",
@@ -35770,7 +35815,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking",
-      "statement": "In lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (core-only reconstruction of LGGR@0b026fa:lean4/LggrVIII.lean and lean4/LggrVII.lean, history and report sections; layer formal distinction with structural obstruction, no physical or institutional reading): on Int histories as List Int, prefix admissibility (every visited state within B of the start) implies endpoint admissibility for every B and history (prefix_implies_endpoint) and is endpoint admissibility of every prefix (prefixBounded_iff_every_prefix_endpoint); the converse fails on [0,1,2,1] with B = 1 (endpoint_not_implies_prefix). A prefix breach persists under every extension H ++ H', so early stopping on a prefix breach is sound (prefix_breach_persists), while an endpoint breach does not persist ([0,2] then [0,2,1], endpoint_breach_not_persistent). Step bounds give the endpoint bound (number of steps) * B (steps_endpoint_bound), attained at every length by the unit ramp 0, 1, ..., n (steps_endpoint_bound_attained), and not the bound B ([0,1,2], B = 1, drift 2, steps_not_endpoint); endpoint budgets add under splicing (splice_endpoint_add) and a common budget is not kept ([0,2] and [2,4] with B = 3, splice_breach). The unsigned step report collides on [0,1,0] and [0,1,2] (report [1,1], endpoint verdicts at B = 1 differ), so the verdict is not fibre-constant over it (unsigned_report_collision, unsigned_report_not_fiber_constant); the signed step report decides the verdict for every B >= 0 by telescoping (sum_signedSteps, signed_report_fiber_constant) and B >= 0 is needed under the empty-history convention, the only countermodel being [] against [0] (signed_report_negative_budget). A checkpoint audit over a supplied index list follows from prefix admissibility (prefix_implies_checkpoint) and gives it back when the indices cover every position (checkpoint_cover_implies_prefix); coarsening masks the interior breach of [0,1,3,1] at B = 2 (coarsened_stage_masks_breach), and the deltas 2, 2, -2 show a prefix-scope effect of regrouping, not a failure of associativity (regrouping_prefix_scope). A triangle cochain is exact iff h01 + h12 = h02 (triExact_iff); dropping the chord sends the non-exact (1,1,1) to the exact chain (1,1), collides it with the exact (1,1,2), and has no left inverse (chord_drop_masks, chord_drop_exactness_collision, chord_drop_no_left_inverse). Bound: steps_endpoint_bound, TASK bound the endpoint drift from per-step bounds, COMPARISON CLASS every Int history with all steps of magnitude at most B, COST MEASURE |x_end - x0|, attained with B = 1 at every length by the ramp 0, 1, ..., n. Differences from the source: three- and four-state predicates restated on lists of any length; the splice deltas restated as stage histories; the legacy non-associativity reading of 2, 2, -2 restated as a prefix-scope effect, the legacy right grouping (whose inner check |d2 + d3| is relative to x1) being modelled as the checkpoint audit at indices 1, 3; the coarsened macro step generalised to checkpoint audits; collisions stated with ComponentReports.Collision and FiberConstant; exactness of a triangle cochain stated as existence of a potential. Not carried: the two-point fiber minimax and its online monotonicity (on main in FiberMinimaxAcceptor and ComponentReports.fiber_diameter_le), the cycle L1 residual theorems, the generic non-injective left-inverse lemma, other LggrVIII sections. Integer data only; no real-valued claim. Admissions: Lean core host, chosen carrier (List Int histories, Int triples for triangle cochains), supplied budget, index list and reports, qabs as absolute value, Decidable instances and DecidableEq on Int and List Int for decided fixtures, the empty-history convention. The content planned for a separate HistoryAudit module (coarsening, chord-drop masking, two-point minimax) is merged here. OPEN/OWED: attainment of the step bound for budgets other than 1, real-valued histories. Exact LGGR C06-C10 correspondence at ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c is recorded in dag/derivations/08_succession/lggr_history_recovery/recovery.json: eleven source-typed recovery statements apply the existing canonical results, retaining both conjuncts of the tuple/list prefix separation and the signed-report separation. The checked i64 adapter reuses prefix_endpoint kernels; source-runtime parity, native Lean comparison and original JSON fixtures have separate executable checks. Full history predicates include the baseline; the post-step streaming monitor omits it at construction, so agreement requires a nonnegative budget. Arbitrary Int mathematics does not certify all i64 inputs; unsafe arithmetic is refused. No new node or dependency edge, full witness-audit API, physical assertion or LGGR retirement is introduced. The C19/C20 source-typed recovery in dag/derivations/06_wdp/lggr_transport_recovery/recovery.json now covers the previously excluded generic non-injective left-inverse lemma by unchanged source-proof reuse and the generic retraction law by application of DER-38. It retains the exact/nonexact chord-drop witness and both streaming source conjuncts. This does not promote noninjectivity alone to a failure of exactness reflection.",
+      "statement": "In lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (core-only reconstruction of LGGR@0b026fa:lean4/LggrVIII.lean and lean4/LggrVII.lean, history and report sections; layer formal distinction with structural obstruction, no physical or institutional reading): on Int histories as List Int, prefix admissibility (every visited state within B of the start) implies endpoint admissibility for every B and history (prefix_implies_endpoint) and is endpoint admissibility of every prefix (prefixBounded_iff_every_prefix_endpoint); the converse fails on [0,1,2,1] with B = 1 (endpoint_not_implies_prefix). A prefix breach persists under every extension H ++ H', so early stopping on a prefix breach is sound (prefix_breach_persists), while an endpoint breach does not persist ([0,2] then [0,2,1], endpoint_breach_not_persistent). Step bounds give the endpoint bound (number of steps) * B (steps_endpoint_bound), attained at every length by the unit ramp 0, 1, ..., n (steps_endpoint_bound_attained), and not the bound B ([0,1,2], B = 1, drift 2, steps_not_endpoint); endpoint budgets add under splicing (splice_endpoint_add) and a common budget is not kept ([0,2] and [2,4] with B = 3, splice_breach). The unsigned step report collides on [0,1,0] and [0,1,2] (report [1,1], endpoint verdicts at B = 1 differ), so the verdict is not fibre-constant over it (unsigned_report_collision, unsigned_report_not_fiber_constant); the signed step report decides the verdict for every B >= 0 by telescoping (sum_signedSteps, signed_report_fiber_constant) and B >= 0 is needed under the empty-history convention, the countermodels being [] against any singleton [k] when B < 0 (signed_report_negative_budget checks k = 0). A checkpoint audit over a supplied index list follows from prefix admissibility (prefix_implies_checkpoint) and gives it back when the indices cover every position (checkpoint_cover_implies_prefix); coarsening masks the interior breach of [0,1,3,1] at B = 2 (coarsened_stage_masks_breach), and the deltas 2, 2, -2 show a prefix-scope effect of regrouping, not a failure of associativity (regrouping_prefix_scope). A triangle cochain is exact iff h01 + h12 = h02 (triExact_iff); dropping the chord sends the non-exact (1,1,1) to the exact chain (1,1), collides it with the exact (1,1,2), and has no left inverse (chord_drop_masks, chord_drop_exactness_collision, chord_drop_no_left_inverse). Bound: steps_endpoint_bound, TASK bound the endpoint drift from per-step bounds, COMPARISON CLASS every Int history with all steps of magnitude at most B, COST MEASURE |x_end - x0|, attained with B = 1 at every length by the ramp 0, 1, ..., n. Differences from the source: three- and four-state predicates restated on lists of any length; the splice deltas restated as stage histories; the legacy non-associativity reading of 2, 2, -2 restated as a prefix-scope effect, the legacy right grouping (whose inner check |d2 + d3| is relative to x1) being modelled as the checkpoint audit at indices 1, 3; the coarsened macro step generalised to checkpoint audits; collisions stated with ComponentReports.Collision and FiberConstant; exactness of a triangle cochain stated as existence of a potential. Not carried: the two-point fiber minimax and its online monotonicity (on main in FiberMinimaxAcceptor and ComponentReports.fiber_diameter_le), the cycle L1 residual theorems, the generic non-injective left-inverse lemma, other LggrVIII sections. Integer data only; no real-valued claim. Admissions: Lean core host, chosen carrier (List Int histories, Int triples for triangle cochains), supplied budget, index list and reports, qabs as absolute value, Decidable instances and DecidableEq on Int and List Int for decided fixtures, the empty-history convention. The content planned for a separate HistoryAudit module (coarsening, chord-drop masking, two-point minimax) is merged here. OPEN/OWED: attainment of the step bound for budgets other than 1, real-valued histories. Exact LGGR C06-C10 correspondence at ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c is recorded in dag/derivations/08_succession/lggr_history_recovery/recovery.json: eleven source-typed recovery statements apply the existing canonical results, retaining both conjuncts of the tuple/list prefix separation and the signed-report separation. The checked i64 adapter reuses prefix_endpoint kernels; source-runtime parity, native Lean comparison and original JSON fixtures have separate executable checks. Full history predicates include the baseline; the post-step streaming monitor omits it at construction, so agreement requires a nonnegative budget. Arbitrary Int mathematics does not certify all i64 inputs; unsafe arithmetic is refused. No new node or dependency edge, full witness-audit API, physical assertion or LGGR retirement is introduced. The C19/C20 source-typed recovery in dag/derivations/06_wdp/lggr_transport_recovery/recovery.json now covers the previously excluded generic non-injective left-inverse lemma by unchanged source-proof reuse and the generic retraction law by application of DER-38. It retains the exact/nonexact chord-drop witness and both streaming source conjuncts. This does not promote noninjectivity alone to a failure of exactness reflection.",
       "research_map_refs": [
         "RT-07"
       ],
@@ -35846,8 +35891,7 @@
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/prefix_endpoint.rs",
-          "code/rust/src/spine/succession/lggr_history.rs",
-          "code/rust/src/wdp/linalg.rs"
+          "code/rust/src/spine/succession/lggr_history.rs"
         ]
       }
     },
@@ -42377,7 +42421,7 @@
         "N06",
         "N15"
       ],
-      "statement": "Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop.",
+      "statement": "Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop. The singleton of equivariant map classes and the general one-edge relation round trip are carried by the parent DER-800 (Unnamed.unique_map_class, Unnamed.relation_iff_ends); this node's own theorems give the Bool fixture bool_graph_iff_s2.",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host",
         "U0_free_single_orbit"
@@ -52868,10 +52912,10 @@
       "id": "OWE-3197",
       "code": "INTAKE-3197",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_a: O does not imply A (countermodel).",
-      "statement": "Recovered claim (medium value): nimp_o_a: O does not imply A (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N10. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_a) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_a: O does not imply A (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N10. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -52893,10 +52937,10 @@
       "id": "OWE-3198",
       "code": "INTAKE-3198",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_a_o: A does not imply O (countermodel).",
-      "statement": "Recovered claim (medium value): nimp_a_o: A does not imply O (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N11. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_a_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_a_o: A does not imply O (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N11. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -52918,10 +52962,10 @@
       "id": "OWE-3199",
       "code": "INTAKE-3199",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "o_excludes_bs: O excludes Bs.",
-      "statement": "Recovered claim (medium value): o_excludes_bs: O excludes Bs. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N12. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:o_excludes_bs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): o_excludes_bs: O excludes Bs. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N12. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -52968,10 +53012,10 @@
       "id": "OWE-3201",
       "code": "INTAKE-3201",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_bs: O does not imply BS (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_o_bs: O does not imply BS (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_bs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_bs: O does not imply BS (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -52993,10 +53037,10 @@
       "id": "OWE-3202",
       "code": "INTAKE-3202",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_bc: O does not imply BC (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_o_bc: O does not imply BC (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_bc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_bc: O does not imply BC (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53018,10 +53062,10 @@
       "id": "OWE-3203",
       "code": "INTAKE-3203",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_bl) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53043,10 +53087,10 @@
       "id": "OWE-3204",
       "code": "INTAKE-3204",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_c: O does not imply C (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_o_c: O does not imply C (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_c) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_c: O does not imply C (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53068,10 +53112,10 @@
       "id": "OWE-3205",
       "code": "INTAKE-3205",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_e: O does not imply E (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_o_e: O does not imply E (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_e) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_e: O does not imply E (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53093,10 +53137,10 @@
       "id": "OWE-3206",
       "code": "INTAKE-3206",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_o_f) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53118,10 +53162,10 @@
       "id": "OWE-3207",
       "code": "INTAKE-3207",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_w_o: W does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_w_o: W does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_w_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_w_o: W does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53143,10 +53187,10 @@
       "id": "OWE-3208",
       "code": "INTAKE-3208",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_bs_o: BS does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_bs_o: BS does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_bs_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_bs_o: BS does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53168,10 +53212,10 @@
       "id": "OWE-3209",
       "code": "INTAKE-3209",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_bc_o: BC does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_bc_o: BC does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_bc_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_bc_o: BC does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53193,10 +53237,10 @@
       "id": "OWE-3210",
       "code": "INTAKE-3210",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_bl_o: BL does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_bl_o: BL does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_bl_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_bl_o: BL does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53218,10 +53262,10 @@
       "id": "OWE-3211",
       "code": "INTAKE-3211",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_c_o: C does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_c_o: C does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_c_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_c_o: C does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53243,10 +53287,10 @@
       "id": "OWE-3212",
       "code": "INTAKE-3212",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_d_o: D does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_d_o: D does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_d_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_d_o: D does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53268,10 +53312,10 @@
       "id": "OWE-3213",
       "code": "INTAKE-3213",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_e_o: E does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_e_o: E does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_e_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_e_o: E does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53293,10 +53337,10 @@
       "id": "OWE-3214",
       "code": "INTAKE-3214",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "nimp_f_o: F does not imply O (countermodel; part of 18-cell O-reading census).",
-      "statement": "Recovered claim (medium value): nimp_f_o: F does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:nimp_f_o) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): nimp_f_o: F does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53318,10 +53362,10 @@
       "id": "OWE-3215",
       "code": "INTAKE-3215",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "imp_o_d: the one-way reading O implies D.",
-      "statement": "Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:imp_o_d) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53343,10 +53387,10 @@
       "id": "OWE-3216",
       "code": "INTAKE-3216",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "imp_o_w: the one-way reading O implies W.",
-      "statement": "Recovered claim (medium value): imp_o_w: the one-way reading O implies W. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:imp_o_w) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): imp_o_w: the one-way reading O implies W. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -54468,10 +54512,10 @@
       "id": "OWE-3261",
       "code": "INTAKE-3261",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O …",
-      "statement": "Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:o_excludes_bs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. Discharged by DER-705.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -72343,10 +72387,10 @@
       "id": "OWE-3976",
       "code": "INTAKE-3976",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "rebuild_o_iff: one-way reading rebuild characterization (near-duplicate of DER-331 rebuild_oneway_iff).",
-      "statement": "Recovered claim (low value): rebuild_o_iff: one-way reading rebuild characterization (near-duplicate of DER-331 rebuild_oneway_iff). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N8. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:rebuild_o_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-706. The reading O holds of the least relation on a supplied pair exactly when the endpoints differ, because O is the predicate OneWay of DER-331 (o_iff_oneway, rebuild_o_iff). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N8.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -72368,10 +72412,10 @@
       "id": "OWE-3977",
       "code": "INTAKE-3977",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "oLoop_o, d2Bare_o, d2Merged_o, s2_back, uhom_ext: O-reading fixtures and hom extensionality.",
-      "statement": "Recovered claim (low value): oLoop_o, d2Bare_o, d2Merged_o, s2_back, uhom_ext: O-reading fixtures and hom extensionality. Read in dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:oLoop_o/d2Bare_o/d2Merged_o/s2_back/uhom_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_back are theorems of DER-705 in lean4/WitnessedDifference/OneWayReading.lean. Equality of unordered morphisms, uhom_ext, is a theorem of DER-704 in lean4/WitnessedDifference/UnorderedPointing.lean. No further module is required. Source: dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -72385,7 +72429,9 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt"
+          "dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt",
+          "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
+          "dag/derivations/01_pregenesis/der_705_one_way_reading.md"
         ]
       }
     },
@@ -72393,10 +72439,10 @@
       "id": "OWE-3978",
       "code": "INTAKE-3978",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Satisfiability is invariant under exchange of labels.",
-      "statement": "Recovered claim (low value): Satisfiability is invariant under exchange of labels. Read in dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-707. An end exchange assigns to each incidence an involution of the two end labels. Local non-collapse, and the existence of a completion, are unchanged by the renaming (no_local_collapse_iff_renamed, completion_invariant). Source: dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), section 6.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -72418,10 +72464,10 @@
       "id": "OWE-3979",
       "code": "INTAKE-3979",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Link census: K=2 gives (64, 7, 2); K=3 gives (32768, 243, 64).",
-      "statement": "Recovered claim (low value): Link census: K=2 gives (64, 7, 2); K=3 gives (32768, 243, 64). Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7, 2). Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop link_census returns (32768, 243, 64) for three incidences. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), section 9.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -72443,10 +72489,10 @@
       "id": "OWE-3980",
       "code": "INTAKE-3980",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique …",
-      "statement": "Recovered claim (low value): Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique readout-preserving iso s_B o r_A. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 1. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-709. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is sect true composed with read false, and every other such map agrees with it on every point. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), section 1.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -108183,7 +108229,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Reading C-I3 and the zero-loop rank",
-      "statement": "On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 stays OWE-37.",
+      "statement": "On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables, the class here (shiftSum_antisymmetric).",
       "research_map_refs": [
         "N16"
       ],
@@ -109231,7 +109277,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Cost is the term count plus the least shift sum",
-      "statement": "On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 stays OWE-37.",
+      "statement": "On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
       "research_map_refs": [
         "N16"
       ],
@@ -109321,7 +109367,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "Map, record, and rename on the twenty-fifth carrier",
-      "statement": "On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table nothing is filled, and the pinned cost, 3 plus the minimum over integer gauges of the shifted absolute sum of all nine entries, is 5: the gauge (0, 0, 1) attains 5, gauge zero gives 7, and two gauge-invariant pair sums give the lower bound 5. The value 6 is 3 plus the absolute record triple, a statistic of the record. A term count reaches another exactly when the other count is positive or both are zero. Task: the fewest changes to this table's result with nothing filled. Comparison class: every integer gauge on the three terms, and those six values of n. Cost: 3 plus the shifted absolute sum over all nine entries, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 stays OWE-37.",
+      "statement": "On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table nothing is filled, and the pinned cost, 3 plus the minimum over integer gauges of the shifted absolute sum of all nine entries, is 5: the gauge (0, 0, 1) attains 5, gauge zero gives 7, and two gauge-invariant pair sums give the lower bound 5. The value 6 is 3 plus the absolute record triple, a statistic of the record. A term count reaches another exactly when the other count is positive or both are zero. Task: the fewest changes to this table's result with nothing filled. Comparison class: every integer gauge on the three terms, and those six values of n. Cost: 3 plus the shifted absolute sum over all nine entries, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
       "research_map_refs": [
         "N16"
       ],
@@ -111179,7 +111225,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Unrestated helpers of the twentythird seed",
-      "statement": "Historical helper declarations of the twentythird seed are not restated one by one. Map.lean has no declaration-level home on DER-9324. Equality with Phi_1 stays OWE-37. This node records that open remainder.",
+      "statement": "Historical helper declarations of the twentythird seed are not restated one by one. Map.lean has no declaration-level home on DER-9324. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; the twentythird table is not antisymmetric, so its least-value relation with Phi_1 stays open as OWE-9301. This node records that open remainder.",
       "research_map_refs": [
         "N16"
       ],
@@ -111221,7 +111267,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Unrestated helpers of the twentyfifth seed",
-      "statement": "Historical helper declarations of the twentyfifth seed are not restated one by one. Equality with Phi_1 stays OWE-37, and the account keeps full_recovery_honest no. The zero-loop rank stays DER-9302. This node records that open remainder.",
+      "statement": "Historical helper declarations of the twentyfifth seed are not restated one by one. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only (the twentyfifth table is not antisymmetric; its least-value relation with Phi_1 stays open as OWE-9301), and the account keeps full_recovery_honest no. The zero-loop rank stays DER-9302. This node records that open remainder.",
       "research_map_refs": [
         "N16"
       ],
@@ -119591,7 +119637,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves",
-      "statement": "In lean4/WitnessedDifference/ShiftSumPhiOne.lean (new core-only derivation on WitnessedDifference.GaugeCostDistance of DER-97; axioms within propext and Quot.sound; operational specification). The shift sum of DER-97 sums |e(x,y) + g x - g y| with unit weight over all n^2 ordered pairs of present terms, loops included. (1) For every table, the shift sum at g equals the loop sum plus the unit-weight objective phi1 on the complete graph K_n with links x -> y (x < y) counted twice, once with the 1-cochain e(x,y) and once with -e(y,x), both against the potential g (shiftSum_doubled): each ordered pair is one row of the linear system with (M gamma)(x,y) = gamma y - gamma x. (2) For a table antisymmetric on the present terms, the loops vanish (loopSum_antisymmetric) and the shift sum at g is exactly 2 * phi1 n e g (shiftSum_antisymmetric); the change cost of a well-formed such state is n + 2 * min_T phi1 n e T (cost3_antisymmetric_iff; a cost exists by cost3_exists of DER-97), and the two objectives have the same minimisers (minimisers_agree). (3) For every table and every shift, the shift sum is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay): the loop sum is an exact constant no shift moves, the two-way sum a lower bound attained pair by pair (pair_floor_attained) but in general not by one potential for all pairs; neither has a 1-cochain counterpart. (4) The translation is to K_n and differs from Phi_1 on the path 0 - 1 - 2 already on three terms: the antisymmetric table with e(0,1) = 1 is repaired at zero on the path, while phi1 on K_3 is at least 1 for every potential and equals 1 at T = 0 (phi1_K3_least, path_vs_complete); the state with one r(0,1) and one s(1,0) has this table and change cost 3 + 2 * 1 (tri_cost). Task, class and cost of the minima are those of Cost3 in DER-97 (change sequences, counted) and, for phi1, all potentials T : Nat -> Int with the unit-weight sum over the declared oriented pairs. Receipts: S0_lean_core_host and the receipts of DER-97 (additive cost target, carrier multiplicity, step histories). The presentation of ordered pairs as oriented links of K_n, with the reverse pair read with the cochain negated, is a definition here (phi1, shiftSum_doubled): it is the presentation OWE-37 asked to have stated. Not claimed: an identity with Phi_1 on a declared complex sparser than K_n beyond the three-term fixture, a closed form of the least shift sum for tables that are not antisymmetric, or a weighted Phi_1 whose weights are not those of K_n. Seven statement mutations fail to compile. This node discharges OWE-37.",
+      "statement": "In lean4/WitnessedDifference/ShiftSumPhiOne.lean (new core-only derivation on WitnessedDifference.GaugeCostDistance of DER-97; axioms within propext and Quot.sound; operational specification). The shift sum of DER-97 sums |e(x,y) + g x - g y| with unit weight over all n^2 ordered pairs of present terms, loops included. (1) For every table, the shift sum at g equals the loop sum plus the unit-weight objective phi1 on the complete graph K_n with links x -> y (x < y) counted twice, once with the 1-cochain e(x,y) and once with -e(y,x), both against the potential g (shiftSum_doubled): each ordered pair is one row of the linear system with (M gamma)(x,y) = gamma y - gamma x. The identity holds at each g and does not pass to least values: for the table e(0,1) = e(1,0) = 1 on two terms the least shift sum is 2, while the loop sum is 0 and the least phi1 with e(x,y) and with -e(y,x) are both 0 (swapState_least_gap). (2) For a table antisymmetric on the present terms, the loops vanish (loopSum_antisymmetric) and the shift sum at g is exactly 2 * phi1 n e g (shiftSum_antisymmetric); the change cost of a well-formed such state is n + 2 * min_T phi1 n e T (cost3_antisymmetric_iff; a cost exists by cost3_exists of DER-97), and the two objectives have the same minimisers (minimisers_agree). (3) For every table and every shift, the shift sum is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay): the loop sum is an exact constant no shift moves, the two-way sum a lower bound attained pair by pair (pair_floor_attained) but in general not by one potential for all pairs; neither has a 1-cochain counterpart. (4) The translation is to K_n and differs from Phi_1 on the path 0 - 1 - 2 already on three terms: the antisymmetric table with e(0,1) = 1 is repaired at zero on the path, while phi1 on K_3 is at least 1 for every potential and equals 1 at T = 0 (phi1_K3_least, path_vs_complete); the state with one r(0,1) and one s(1,0) has this table and change cost 3 + 2 * 1 (tri_cost). Task, class and cost of the minima are those of Cost3 in DER-97 (change sequences, counted) and, for phi1, all potentials T : Nat -> Int with the unit-weight sum over the declared oriented pairs. Receipts: S0_lean_core_host and the receipts of DER-97 (additive cost target, carrier multiplicity, step histories). The presentation of ordered pairs as oriented links of K_n, with the reverse pair read with the cochain negated, is a definition here (phi1, shiftSum_doubled): it is the presentation OWE-37 asked to have stated. Not claimed: an identity with Phi_1 on a declared complex sparser than K_n beyond the three-term fixture, a closed form of the least shift sum for tables that are not antisymmetric, or a weighted Phi_1 whose weights are not those of K_n. Eight statement mutations fail to compile. This node discharges OWE-37 for antisymmetric tables; for other tables it carries the identity (1) at each potential and the lower bound (3), and the relation between least values stays open as OWE-9301.",
       "research_map_refs": [
         "N24",
         "RT-11"
@@ -119627,7 +119673,8 @@
           "triState_table_fin",
           "triState_table",
           "triState_antisymmetric_fin",
-          "tri_cost"
+          "tri_cost",
+          "swapState_least_gap"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/shift_sum_phi_one.rs",
@@ -119648,7 +119695,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "title": "Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges",
-      "statement": "In lean4/WitnessedDifference/CornerHolonomy.lean (new core-only derivation; no imports; every theorem uses no axioms; structural obstruction on a declared finite frame transport, no physical reading). Frames are integer 3 x 3 matrices; inside a face of a cube nothing turns the frame, and crossing the fold between two faces turns it by the quarter turn about the fold line taking one face normal to the next (fold_transports). (1) Around the corner where x = 1, y = 1, z = 1 meet, the holonomy fixes the normal of the starting face and turns its tangent plane by a quarter turn; it is not 1, its square is not 1, its fourth power is 1 (corner_holonomy_turns). Three squares meet there, one short of the four of a flat vertex: the deficit is read as the order of a map. (2) Around a point of a fold line away from the corners the loop crosses one fold out and back and the holonomy is 1 (fold_holonomy_trivial): bending without a corner leaves no trace. (3) The loops around two corners of the face x = 1 give quarter turns about that face's normal, one the inverse of the other since the loops run in opposite senses, and they commute (corners_agree_on_face): on a surface the holonomy stays abelian. (4) Two quarter-turn hinges along different lines do not commute (hinges_do_not_commute), and their loop is a turn of order three about the diagonal (1,-1,1), fixing no coordinate axis (two_hinge_loop_axis): holonomies compose, where the cochain curvature d1 omega of DER-53 adds. (5) With the supplied counts (V,E,F) = (8,12,6) for the cube and (26,48,24) for its 2 x 2 subdivision, the quarter-turn deficits 4 - k_v sum to 4 chi (cube_turn_count, arithmetic on those counts); fold points have holonomy 1 (fold_holonomy_trivial), and a loop around a face centre crosses no fold (not stated as a theorem). Reading, no theorem: no transport reads a length, so the holonomy is of degree zero in scale, against the linear scaling of d1 omega. Receipts: S0_lean_core_host and the fold transport rule (OWE-9300). Not claimed: a Regge action, dynamical lengths (IMG-08, OWE-46), a non-abelian gauge sector (IMG-07), or that hinges along different lines occur in a declared three-dimensional complex here; (4) is stated for the two hinge turns only. Seven statement mutations fail to compile.",
+      "statement": "In lean4/WitnessedDifference/CornerHolonomy.lean (new core-only derivation; no imports; every theorem uses no axioms; structural obstruction on a declared finite frame transport, no physical reading). Frames are integer 3 x 3 matrices; inside a face of a cube nothing turns the frame, and crossing the fold from the face with outward normal n to the adjacent face with outward normal m turns it by the quarter turn about the fold line n x m (foldTurn); for any two adjacent faces this is a frame map taking n to m, crossing back gives its transpose, and it is one of the six quarter turns about the coordinate lines (fold_rule, fold_transports). A loop around a corner is taken counterclockwise seen from outside the cube unless it is called clockwise (orient a b c = 1 for the loop a -> b -> c, -1 for clockwise). (1) Around the corner where x = 1, y = 1, z = 1 meet, the holonomy H fixes the normal e_x of the starting face and turns its tangent plane by a quarter turn; it is not 1, its square is not 1, its fourth power is 1 (corner_holonomy_turns). H is qx, one quarter turn about e_x in the positive sense (e_y to e_z), and the corner's deficit 4 - 3 is one quarter turn (deficit_as_turn). Reading, no theorem: the deficit, sign included, is read as the turn H, loops taken counterclockwise seen from outside. (2) Crossing a fold out and back composes to 1 (fold_holonomy_trivial). Reading, no theorem: a loop around a point of a fold away from the corners does this, so bending without a corner leaves no trace. (3) Counterclockwise, the loops around all four corners (1,1,1), (1,-1,-1), (1,-1,1), (1,1,-1) of the face x = 1, started on that face, give the same turn qx (ccw_corner_loops_on_face); at every corner of the cube and from each of its three faces, the counterclockwise loop gives the positive quarter turn about the starting normal and the clockwise loop its transpose (every_corner_loop). The corner (1,-1,1) traversed the other way (clockwise, faces x = 1 -> y = -1 -> z = 1) gives H' = qx cubed, the transpose of H: H H' = 1 and H' is not H (clockwise_loop_inverse, corner_words). (4) The 24 frame maps that permute the coordinate axes with signs are pairwise distinct, contain 1 and are closed under the six quarter turns about the coordinate lines (cubeTurns_closed), so every product of those turns is among them (word_mem_cubeTurns); among the 24 the maps fixing e_x are the four powers of qx (face_stabiliser), and these commute (xTurns_commute). So a product of the six turns that fixes e_x is a power of qx (fixing_ex_is_x_turn), and two such products commute (face_holonomies_commute). Every fold crossing of the cube is one of the six turns (fold_rule). Reading, no theorem: a loop based on the face x = 1 is a sequence of fold crossings that brings e_x back, so the holonomies based on that face commute. (5) Two quarter-turn hinges along different lines (z and x) do not commute, and the product of the two hinge turns sends no coordinate axis to itself or to its negative (hinges_do_not_commute); it is a turn of order three about the diagonal (1,-1,1) (two_hinge_product_axis): these turns compose, where the cochain curvature d1 omega of DER-53 adds. (6) Supplied counts: with (V,E,F) = (8,12,6) for the cube and (26,48,24) for its 2 x 2 subdivision, the quarter-turn deficits 4 - k_v sum to 4 chi (cube_turn_count, arithmetic on those counts). Reading, no theorem: the added vertices are fold points and face centres, with holonomy 1. Reading, no theorem: no transport reads a length, so the holonomy is of degree zero in scale, against the linear scaling of d1 omega. Receipts: S0_lean_core_host and the fold transport rule (OWE-9300). Not claimed: a model of loops on the cube's surface beyond the three-face corner loops (other loops enter only as products of the six turns), a Regge action, dynamical lengths (IMG-08, OWE-46), a non-abelian gauge sector (IMG-07), or that hinges along different lines occur in a declared three-dimensional complex here; (5) is stated for the two hinge turns only. Fifteen statement mutations fail to compile.",
       "research_map_refs": [
         "N28",
         "N30"
@@ -119666,11 +119713,22 @@
           "fold_transports",
           "corner_holonomy_turns",
           "fold_holonomy_trivial",
-          "corners_agree_on_face",
+          "among_mem",
+          "fold_rule",
+          "ccw_corner_loops_on_face",
+          "every_corner_loop",
+          "clockwise_loop_inverse",
+          "cubeTurns_closed",
+          "face_stabiliser",
+          "xTurns_commute",
+          "word_mem_cubeTurns",
+          "fixing_ex_is_x_turn",
+          "face_holonomies_commute",
+          "corner_words",
           "hinges_do_not_commute",
-          "two_hinge_loop_axis",
+          "two_hinge_product_axis",
           "cube_turn_count",
-          "deficit_matches_holonomy"
+          "deficit_as_turn"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/src/corner_holonomy.rs",
@@ -119691,7 +119749,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Fold transport rule: crossing a fold turns a frame by the quarter turn about the fold line",
-      "statement": "OWED: DER-11301 takes as its receipt that a frame carried across the fold between two faces of a cube is turned by the quarter turn about the shared line that takes one face normal to the next, and is not turned inside a face. It is the transport of the flattened strip of two squares read back in space. Owed: derive the rule from a declared developing map of two adjacent squares (each face a copy of the unit square, glued along one side), or from shift isometries of DER-9163, so that the turn is computed rather than supplied.",
+      "statement": "OWED: DER-11301 takes as its receipt that a frame carried across the fold between two faces of a cube is turned by the quarter turn about the shared line that takes one face normal to the next, crossing back by its transpose, and is not turned inside a face; DER-11301 also reads every fold crossing of the cube as one of the six quarter turns about the coordinate lines. It is the transport of the flattened strip of two squares read back in space. Owed: derive the rule from a declared developing map of two adjacent squares (each face a copy of the unit square, glued along one side), or from shift isometries of DER-9163, so that the turn is computed rather than supplied.",
       "research_map_refs": [
         "N28"
       ],
@@ -119709,6 +119767,33 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-9301",
+      "code": "SHIFT-SUM-PHI1-NON-ANTISYMMETRIC",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Least shift sum against Phi_1 for tables that are not antisymmetric",
+      "statement": "OWED: the relation between the least shift sum (min over g of the shift sum of DER-97) and Phi_1 for integer tables that are not antisymmetric. Known from DER-11300: at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for e(x,y) plus the same objective at g for -e(y,x) (shiftSum_doubled); at every g it is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay); and the least shift sum is not the loop sum plus the two least objectives: for the table e(0,1) = e(1,0) = 1 on two terms the least shift sum is 2 while the loop sum and both least objectives are 0 (swapState_least_gap). Owed: a closed form, or a checked two-sided bound, for the least shift sum on that class, stated against Phi_1 on a declared complex.",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md"
         ]
       }
     },
@@ -119939,6 +120024,220 @@
         ]
       }
     }
+,
+    {
+      "id": "DER-705",
+      "code": "ONE-WAY-READING-AGAINST-NINE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "One-way reading against the nine readings: two implications and sixteen countermodels",
+      "statement": "In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). O says the designated edge runs from a to b and not back. O implies W and D (imp_o_w, imp_o_d). O excludes Bs on every setting (o_excludes_bs). Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions (nimp_o_a, nimp_o_bs, nimp_o_bc, nimp_o_bl, nimp_o_c, nimp_o_e, nimp_o_f, nimp_w_o, nimp_a_o, nimp_bs_o, nimp_bc_o, nimp_bl_o, nimp_c_o, nimp_d_o, nimp_e_o, nimp_f_o). Fixture lemmas record the carriers (oLoop_o, oLoop_not_a, d2_no_back, d2Bare_o, d2Merged_o, s2_back). Admissions: S0_lean_core_host, and the nine readings of DER-103. Not claimed: a tenth column of the matrix kind / cell_sound of DER-103; a decision of the four OPEN cells into Bl (OWE-44); the near-duplicate rebuild characterization OWE-3976; any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261.",
+      "research_map_refs": [
+        "N03",
+        "N04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/OneWayReading.lean",
+        "lean_module": "WitnessedDifference.OneWayReading",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json",
+        "lean_theorems": [
+          "imp_o_w",
+          "imp_o_d",
+          "o_excludes_bs",
+          "oLoop_o",
+          "oLoop_not_a",
+          "d2_no_back",
+          "d2Bare_o",
+          "d2Merged_o",
+          "s2_back",
+          "nimp_o_a",
+          "nimp_o_bs",
+          "nimp_o_bc",
+          "nimp_o_bl",
+          "nimp_o_c",
+          "nimp_o_e",
+          "nimp_o_f",
+          "nimp_w_o",
+          "nimp_a_o",
+          "nimp_bs_o",
+          "nimp_bc_o",
+          "nimp_bl_o",
+          "nimp_c_o",
+          "nimp_d_o",
+          "nimp_e_o",
+          "nimp_f_o"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/one_way_reading.rs",
+          "code/rust/checks/checks_g02/tests/test_one_way_reading.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_705_one_way_reading.md",
+          "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-706",
+      "code": "REBUILD-ONE-WAY-AGREES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The one-way rebuild is the pointing-floor rebuild",
+      "statement": "In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.",
+      "research_map_refs": [
+        "N03",
+        "N04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RebuildOneWay.lean",
+        "lean_module": "WitnessedDifference.RebuildOneWay",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json",
+        "lean_theorems": [
+          "o_iff_oneway",
+          "rebuild_o_iff"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/rebuild_oneway.rs",
+          "code/rust/checks/checks_g02/tests/test_rebuild_oneway.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_706_rebuild_oneway.md",
+          "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-707",
+      "code": "LABEL-EXCHANGE-SAT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Satisfiability is invariant under exchange of end labels",
+      "statement": "In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/IncidenceLabelExchange.lean",
+        "lean_module": "IncidenceLabelExchange",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json",
+        "lean_theorems": [
+          "push_involutive",
+          "push_separates",
+          "renamed_involutive",
+          "identified_rel",
+          "identified_push",
+          "identified_iff_push",
+          "no_collapse_of_renamed",
+          "no_local_collapse_iff_renamed",
+          "completion_invariant"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/label_exchange.rs",
+          "code/rust/checks/checks_g02/tests/test_label_exchange.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_707_label_exchange.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-708",
+      "code": "LINK-CENSUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Link census on incidence poles",
+      "statement": "In lean4/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md; formal distinctions for the one-incidence and two-incidence triples and for the three-incidence presentation count, and a performed Rust execution of the same loop for the class counts; none an operational specification). Poles are 0 .. 2*k. A presentation is any subset of the unordered pairs. It is faithful when the two poles of each incidence stay in different classes, and two-point when it is faithful and has exactly two classes. census_k1 is (2, 1, 1) and census_k2 is (64, 7, 2). Three incidences have 15 unordered pairs (edges_k3), so the presentation count is 32768 (census_k3_total). censusFrom_total says the first component of a fuel-bounded walk equals the starting total plus the fuel. The Rust function link_census returns (32768, 243, 64) on three incidences. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3979.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/LinkCensus.lean",
+        "lean_module": "LinkCensus",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json",
+        "lean_theorems": [
+          "census_k1",
+          "census_k2",
+          "censusFrom_total",
+          "edges_k3",
+          "census_k3_total"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/link_census.rs",
+          "code/rust/checks/checks_g02/tests/test_link_census.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_708_link_census.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-709",
+      "code": "TAGGED-CARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Two tagged carriers share a frame and a readout map",
+      "statement": "In lean4/TaggedCarrier.lean (section 1 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md; a finite distinction, not an operational specification). A carrier tagged by k : Bool is the pair (k, b). section_law says read k (sect k b) = b. onePerBit_read says each tag has one point for each bit. scopes_agree says the frame numeral is 7 on both tags. carriers_distinct says the two points with the same bit differ. iso is sect true composed with read false. iso_is_sb_ra records that composition. iso_preserves says the map keeps the bit. unique_readout_map says every other map that keeps the bit agrees with iso on every point. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3980.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/TaggedCarrier.lean",
+        "lean_module": "TaggedCarrier",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json",
+        "lean_theorems": [
+          "section_law",
+          "onePerBit_read",
+          "scopes_agree",
+          "carriers_distinct",
+          "iso_is_sb_ra",
+          "iso_preserves",
+          "unique_readout_map"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g02/src/tagged_carrier.rs",
+          "code/rust/checks/checks_g02/tests/test_tagged_carrier.rs",
+          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/01_pregenesis/der_709_tagged_carrier.md",
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+        ]
+      }
+    }
   ],
   "edges": [
     {
@@ -119970,6 +120269,216 @@
       "to": "OWE-3200",
       "kind": "extends_to",
       "note": "DER-704 discharges uhom_ordered_of_oneway."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-705",
+      "kind": "requires_admission",
+      "note": "Node DER-705 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-705",
+      "kind": "derives",
+      "note": "DER-705 uses the nine readings and the named fixtures of DER-103."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3197",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_a."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3198",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_a_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3199",
+      "kind": "extends_to",
+      "note": "DER-705 discharges o_excludes_bs."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3201",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_bs."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3202",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_bc."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3203",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_bl."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3204",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_c."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3205",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_e."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3206",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_o_f."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3207",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_w_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3208",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_bs_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3209",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_bc_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3210",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_bl_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3211",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_c_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3212",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_d_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3213",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_e_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3214",
+      "kind": "extends_to",
+      "note": "DER-705 discharges nimp_f_o."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3215",
+      "kind": "extends_to",
+      "note": "DER-705 discharges imp_o_d."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3216",
+      "kind": "extends_to",
+      "note": "DER-705 discharges imp_o_w."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3261",
+      "kind": "extends_to",
+      "note": "DER-705 discharges the section B one-way census."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-706",
+      "kind": "requires_admission",
+      "note": "Node DER-706 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-706",
+      "kind": "derives",
+      "note": "DER-706 uses rebuild and rebuild_oneway_iff from DER-331."
+    },
+    {
+      "from": "DER-705",
+      "to": "DER-706",
+      "kind": "derives",
+      "note": "DER-706 uses the reading O from DER-705."
+    },
+    {
+      "from": "DER-706",
+      "to": "OWE-3976",
+      "kind": "extends_to",
+      "note": "DER-706 discharges rebuild_o_iff by agreement with rebuild_oneway_iff."
+    },
+    {
+      "from": "DER-705",
+      "to": "OWE-3977",
+      "kind": "extends_to",
+      "note": "DER-705 states oLoop_o, d2Bare_o, d2Merged_o and s2_back."
+    },
+    {
+      "from": "DER-704",
+      "to": "OWE-3977",
+      "kind": "extends_to",
+      "note": "DER-704 states uhom_ext."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-707",
+      "kind": "requires_admission",
+      "note": "Node DER-707 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-9140",
+      "to": "DER-707",
+      "kind": "derives",
+      "note": "DER-707 uses the two-pole identification of DER-9140."
+    },
+    {
+      "from": "DER-707",
+      "to": "OWE-3978",
+      "kind": "extends_to",
+      "note": "DER-707 discharges satisfiability under exchange of end labels."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-708",
+      "kind": "requires_admission",
+      "note": "Node DER-708 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-708",
+      "to": "OWE-3979",
+      "kind": "extends_to",
+      "note": "DER-708 discharges the link census on one, two and three incidences."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-709",
+      "kind": "requires_admission",
+      "note": "Node DER-709 requires explicit admission(s) provided by OWE-01."
+    },
+    {
+      "from": "DER-709",
+      "to": "OWE-3980",
+      "kind": "extends_to",
+      "note": "DER-709 discharges the two tagged carriers and the readout-preserving map."
     },
     {
       "from": "OWE-01",
@@ -164861,7 +165370,7 @@
       "from": "DER-11300",
       "to": "OWE-37",
       "kind": "extends_to",
-      "note": "DER-11300 discharges the carrier translation between the least shift sum and Phi_1."
+      "note": "DER-11300 discharges the carrier translation between the least shift sum and Phi_1 for antisymmetric tables."
     },
     {
       "from": "OWE-01",
@@ -164884,8 +165393,8 @@
     {
       "from": "DER-53",
       "to": "DER-11301",
-      "kind": "derives",
-      "note": "DER-11301 answers the cochain-versus-deficit split of DER-53 with a deficit read as the order of a frame map."
+      "kind": "motivates_bridge",
+      "note": "DER-11301 answers the cochain-versus-deficit split of DER-53 with a deficit read as the turn of a frame map; it imports nothing from DER-53."
     },
     {
       "from": "DER-11301",
@@ -164976,6 +165485,18 @@
       "to": "DER-11040",
       "kind": "extends_to",
       "note": "TFQ-0357 checks that L1 has disjoint additivity and degree-1 homogeneity and that two other gauges lack one each; this node states what the two properties give, the weighted L1 gauges; cited, not imported, and TFQ-0357 is not edited."
+    },
+    {
+      "from": "DER-11300",
+      "to": "OWE-9301",
+      "kind": "motivates_bridge",
+      "note": "The least-value relation with Phi_1 for tables that are not antisymmetric stays owed beside the identity at each shift at DER-11300."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-9301",
+      "kind": "requires_admission",
+      "note": "Node OWE-9301 is booked against the constructive host receipt of OWE-01."
     }
   ],
   "admissions_catalog": {
@@ -165079,11 +165600,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 766,
+      "count": 771,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2631,
+      "count": 2632,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -165092,9 +165613,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 766 derived results (checked by 14316 constructive Lean 4.33.0 theorems across 569 modules with 100% theorem coverage and Rust check programs), 2631 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2606 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3407-node derivation DAG is explicitly typed as DERIVED (766), OWED (2631), or IMAGINED (10), all 14316 theorems across 569 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 771 derived results (checked by 14376 constructive Lean 4.33.0 theorems across 574 modules with 100% theorem coverage and Rust check programs), 2632 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2582 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3413-node derivation DAG is explicitly typed as DERIVED (771), OWED (2632), or IMAGINED (10), all 14376 theorems across 574 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

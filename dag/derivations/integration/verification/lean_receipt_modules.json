@@ -1966,6 +1966,59 @@
       "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json"
     },
     {
+      "module": "WitnessedDifference.OneWayReading",
+      "namespace": "WitnessedDifference.OneWayReading.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ApartnessSchemaPrices",
+        "WitnessedDifference.NineReadings"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.RebuildOneWay",
+      "namespace": "WitnessedDifference.RebuildOneWay.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.PointingFloor",
+        "WitnessedDifference.OneWayReading"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json"
+    },
+    {
+      "module": "IncidenceLabelExchange",
+      "namespace": "OmegaCodex.IncidenceLabelExchange.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "IncidenceIdentity"
+      ],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json"
+    },
+    {
+      "module": "LinkCensus",
+      "namespace": "OmegaCodex.LinkCensus.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json"
+    },
+    {
+      "module": "TaggedCarrier",
+      "namespace": "OmegaCodex.TaggedCarrier.",
+      "allowed_axioms": [],
+      "imports": [],
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json"
+    },
+    {
       "module": "WitnessedDifference.NineReadings",
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [

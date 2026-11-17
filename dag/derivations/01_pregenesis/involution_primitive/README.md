@@ -4,7 +4,7 @@ Copied on 2026-11-11 from the project Library folder `involution_primitive`, byt
 at Jeremy's request, so that the education wiki can link to files in this repository.
 This folder is a research record. It is not itself a DAG node. Pieces taken from it are
 registered elsewhere: the pointing floor is DER-331, the exchange sign character is DER-330,
-located cell prices are DER-400, and unordered pointings (section E) are DER-704. The
+located cell prices are DER-400, unordered pointings (section E) are DER-704, the one-way reading against the nine readings (section B) is DER-705, and the one-way rebuild agreement (N8) is DER-706. The fixture names `oLoop_o`, `d2Bare_o`, `d2Merged_o`, `s2_back` and `uhom_ext` are already theorems of DER-705 and DER-704; OWE-3977 records that citation. The
 involution trial, this review prompt, and the 50-step reading order are not nodes. The Lean
 files named below live in `lean4/Handoffs/InvolutionPrimitive/`.
 

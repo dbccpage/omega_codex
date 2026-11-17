@@ -89,7 +89,8 @@
   ],
   "python_oracle": "code/python/src/wdp/quantum_supplements/state_effect.py",
   "parent_decl": "TFQ-0618",
-  "child_decl": "TFQ-0620"
+  "child_decl": "TFQ-0620",
+  "statement": "For 2x2 Gaussian-rational state and two-outcome effect factors with C*C + D*D = I (conjugate transposes), the Frobenius-ratio probabilities are nonnegative, lie in [0, 1] and sum to 1 (frobenius_nonnegative, probability_normalized)."
  },
  {
   "id": "TFQ-0620",
@@ -783,7 +784,8 @@
   ],
   "python_oracle": "code/python/src/wdp/standalone_calculi/component_completion.py",
   "parent_decl": "TFQ-0657",
-  "child_decl": "TFQ-0659"
+  "child_decl": "TFQ-0659",
+  "statement": "Integer-scaled bisection for sqrt(a) keeps l^2 <= a*s^2 <= u^2 at every step and contains any root (inv_start, inv_step), and sqrt 2 is not rational; six steps are tabulated for a = 2. No convergence rate beyond scale doubling is established."
  },
  {
   "id": "TFQ-0659",
@@ -925,7 +927,8 @@
   ],
   "python_oracle": "code/python/src/wdp/standalone_calculi/distinct_image.py",
   "parent_decl": "TFQ-0665",
-  "child_decl": "TFQ-0667"
+  "child_decl": "TFQ-0667",
+  "statement": "Concrete integer encoding of the distinct-image examples on Int^3 with coordinate observers (both_rows_leave_only_zero, quotient_row_kernel_lies_in_repair): z = 0 and x = y = 0 force the zero vector, and z = y = 0 puts v on the e1 line; the counts are closed numerals for one example. The general dimension theorem is the written proof, not a Lean theorem."
  },
  {
   "id": "TFQ-0667",
@@ -1097,7 +1100,9 @@
   ],
   "python_oracle": "code/python/src/wdp/standalone_calculi/meron_thermo.py",
   "parent_decl": "TFQ-0675",
-  "child_decl": "TFQ-0677"
+  "child_decl": "TFQ-0677",
+  "statement": "Checks stated integer equalities and inequalities among the supplied constants of the meron thermodynamic-limit argument, for example 28*3 < 127 and (7+1)*3 < 43 (connected_series_converges, s1_denominator). Arithmetic only: no series, polymer model or Kotecky-Preiss criterion is defined in Lean, and the convergence argument they support is the written proof.",
+  "title": "Wdp Sc29 Meron Thermo Limit Rational Constants (Arithmetic Only)"
  },
  {
   "id": "TFQ-0677",
