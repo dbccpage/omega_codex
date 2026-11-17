@@ -18,6 +18,7 @@ ordered pairs of present terms, loops included, for the integer table `e = exces
   with the cochain `e(x, y)` and once with the cochain `−e(y, x)`, both against the same
   potential `g`. Each ordered pair is one row `K = e` of the linear system with
   `(M γ)(x, y) = γ y − γ x`; the loop rows have `(M γ)(x, x) = 0` and no shift moves them.
+  The identity holds at each `g`; it does not pass to the least values (`swapState_least_gap`).
 * `shiftSum_antisymmetric`: for a table antisymmetric on the present terms (loops then vanish),
   the shift sum at `g` is exactly `2 * phi1 n e g`. The factor two is the two orders of each
   unordered pair.
@@ -34,6 +35,10 @@ ordered pairs of present terms, loops included, for the integer table `e = exces
   at zero cost on the path but `Phi_1` on `K_3` is `1`; the state `triState` with one `r(0,1)` and
   one `s(1,0)` has this table and change cost `3 + 2 · 1` (`tri_cost`). The shift sum counts the
   pairs off a declared complex as links with cochain zero.
+* `swapState_least_gap`: for the table `e(0,1) = e(1,0) = 1` on two terms the least shift sum is
+  `2`, while the loop sum is `0` and the least `phi1` with `e(x, y)` and with `−e(y, x)` are
+  both `0`. For tables that are not antisymmetric the least shift sum is not the loop sum plus
+  the two least `phi1` values.
 
 ## The minima: task, comparison class, cost
 
@@ -287,5 +292,24 @@ theorem tri_cost : Cost3 triState (3 + 2 * 1) := by
   refine ⟨⟨fun _ => 0, ?_⟩, fun T => ?_⟩
   · rw [phi1_K3_least.2]
   · have := phi1_K3_least.1 T; omega
+
+/-! ## Fixture: the least shift sum is not a sum of least `Phi_1` values -/
+
+/-- The state with one `r(0,1)` and one `r(1,0)` on two terms: `e(0,1) = e(1,0) = 1`. -/
+def swapState : St := ⟨2, [⟨.r, 0, 1⟩, ⟨.r, 1, 0⟩]⟩
+
+/-- For the table `e(0,1) = e(1,0) = 1` the least shift sum is `2`, while the loop sum is `0`
+and `phi1` with the cochain `e(x, y)` and with `−e(y, x)` each reach `0` at some potential:
+`shiftSum_doubled` holds at each `g`, but the least shift sum is not the loop sum plus the two
+least `phi1` values. -/
+theorem swapState_least_gap :
+    (∀ g, 2 ≤ shiftSum swapState g) ∧ shiftSum swapState (fun _ => 0) = 2 ∧
+      loopSum swapState = 0 ∧ phi1 2 (excess swapState) (fun x => (x : Int)) = 0 ∧
+      phi1 2 (fun x y => -excess swapState y x) (fun x => -(x : Int)) = 0 := by
+  have h2 : twoWaySum swapState = 2 := by decide
+  have h0 : loopSum swapState = 0 := by decide
+  refine ⟨fun g => ?_, by decide, h0, by decide, by decide⟩
+  have := shiftSum_ge_twoWay swapState g
+  omega
 
 end WitnessedDifference.ShiftSumPhiOne
