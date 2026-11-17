@@ -20,7 +20,7 @@ A milestone is done only when this file says done. The lowest milestone that is 
 - M11 deficiency LP and bounded loss: done
 - M12 probabilistic gluing and cycle repair: done
 - M13 cochain and context boundaries: done
-- M14 guarded query and latency planning: not done
+- M14 guarded query and latency planning: done
 - M15 report fibers, memory, and ranking: not done
 - M16 synthetic trials and repository audit: not done
 - M17 claim graph, catalogue, and axiom census: not done

@@ -758,7 +758,7 @@ roots = [
 [[lean_lib]]
 name = "CognitiveWarfare"
 srcDir = "lean4"
-roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary"]
+roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery"]
 
 # Booked-phase intake: namespaced copies of dag/derivations/10_quantum_intake/booked_phase/lean
 # (booked_phase_round0@87784a4). Known results; core only, axioms within propext and Quot.sound.

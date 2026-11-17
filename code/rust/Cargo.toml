@@ -147,3 +147,7 @@ path = "tests/cw_probabilistic_gluing.rs"
 [[test]]
 name = "cw_cochain_boundary"
 path = "tests/cw_cochain_boundary.rs"
+
+[[test]]
+name = "cw_guarded_query"
+path = "tests/cw_guarded_query.rs"

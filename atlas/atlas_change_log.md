@@ -1,5 +1,11 @@
 # Atlas change log
 
+## Guarded query and latency planning
+
+[DER-10556](atlas_claim_ledger.md#der-10556) through [DER-10558](atlas_claim_ledger.md#der-10558), with [OWE-8029](atlas_claim_ledger.md#owe-8029). [Derivation](../dag/derivations/cw_migration/der_10556_guarded_query.md).
+
+Added the prefix-budget numerals, the query-gap and correction-window ticks, and the planner, latency, and partition fixtures. The process clock, named refusal enumerations, and the large searches stay owed. The depth-2 query fixture remains at DER-152.
+
 ## Cochain and context boundaries
 
 [DER-10553](atlas_claim_ledger.md#der-10553) through [DER-10555](atlas_claim_ledger.md#der-10555), with [OWE-8028](atlas_claim_ledger.md#owe-8028). [Derivation](../dag/derivations/cw_migration/der_10553_cochain_boundary.md).

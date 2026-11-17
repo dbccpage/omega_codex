@@ -40323,3 +40323,45 @@ Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 
 Named error enumerations, the exponential choice search, and the archived amplitude comparison are not finite Bool or Int identities in CognitiveWarfare.CochainBoundary. They stay owed. Coboundary numerals are DER-10553. Boundary residuals are DER-10554. Support-overlap numerals are DER-10555. Report-only acceptance stays at DER-153.
 
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+<a id="der-10556"></a>
+
+## DER-10556 · Prefix-budget agreement and the last admitted state
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+For every budget, remaining, and charge below 8, the subtraction rejection test agrees with the sum test. The empty trace spends 0. The charges 0, 1, 0, and 1 on remainings 5, 4, 4, and 2, from budget 5, spend 2, and the accepted prefixes keep spent plus remaining at most 5. The step with remaining 4 and charge 2 from budget 5 is rejected by both tests. Overwriting from the pair (false, false) through the blocked pair stays at (false, false), and the word blocked, admitted, blocked ends at (true, false). An unsafe initial state 1 returns no state. The guarded case product 27 * 27 * 8 * 3 * 15 equals 262440. These are finite identities in CognitiveWarfare.GuardedQuery. The query budget stays at DER-152.
+
+- Lean: `CognitiveWarfare.GuardedQuery`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10557"></a>
+
+## DER-10557 · Query gap and correction-window ticks
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+The values 5 and -1 differ by 6. That gap is above tolerance 5 and not above tolerance 6, and -1 is at most 5. The pair agrees on a shared false answer and differs when the second answer is true. With growth 2 and initial bound 1, margin 14 on horizon 100 has last tick 6, margin 13 has last tick 5, horizon 5 has last tick 5, and margin 1 has no tick. Zero growth on horizon 0 has last tick 0. The durations 2 and 1 sum to 3, and 2 and 4 sum to 6. Then 1 + 2 * 3 = 7 and 1 + 2 * 6 = 13, with 7 and 13 below 14, while 13 is not below 13. These are finite identities in CognitiveWarfare.GuardedQuery. The depth-2 query fixture stays at DER-152.
+
+- Lean: `CognitiveWarfare.GuardedQuery`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10558"></a>
+
+## DER-10558 · Planner receipt, latency clip, and partition fixtures
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+Plan actions 0 then 1 from state 0 spend 1 + 2 = 3 and stop at state 2 under budget 3. Budget 2, an unsafe successor, a missed goal, an unsupported action, an unsafe start, and action 9 each refuse. Recorded spend 0 does not equal 3. Clip of tick 3 by lag 5 yields 0. Skipping an incomplete tick yields no tick. Ticks 5 and 6 with lag 5 yield 0 and 1. The scaled profile pieces 44 - 40 and -1 - -2 are 4 and 1, and 4 + 1 = 5, which is below 40 and below 45. The cross identity 2 * 5 * 2 = 1 * 5 * 4 records the half cost. A zero factor gives cost 0. Unit distance matches the weight by 2 * 1 * 5 = 2 * 5 * 1. The identity partition is 0, 0, 1, 1. Adding the swap yields 0, 1, 2, 3. The two-action split yields 0, 1, 2, 3. Reports 3, 4, 3 with no update yield 0, 1, 0. The empty carrier stays empty. Two classes need one bit and four classes need two bits, since 1 < 2 = 2^1 and 2 < 4 = 2^2. A row of length 0 is not length 1, and index 1 is not strictly below 1. Intervention costs 2 + 4 = 6. Bound 9 is below 10, 10 is not below 10, and -1 is negative. Old evaluation of the first coordinate ignores the second. The standalone second coordinate evaluates to that bit, and a compound that still contains it does not. Sampled old questions ignore the second coordinate. Absolute gaps accept (0, 0) at tolerance 0, reject (0, 3) at tolerance 2, and accept (0, 3) at tolerance 4. Two copies of 2^200 sum to 2^201, and 2^201 - 1 is below 2^201. The empty observation list keeps both Boolean tables (false, true) and (true, false). Observation (false, true) keeps only (true, false). Retained weights 3 and 1 sit at index 1 of the lists 1, 3 and 3, 1. Target 0 accepts 0 and rejects the empty target. Duplicate answers on one mark collide, and one answer does not. Two of four width-2 tables set the high bit. Three equal roots have one distinct value. Across the sixteen presence masks, the all-present test and the always-false test are accepted and the always-true test is rejected. Tolerance -1 is negative and the empty pair list has length 0. On all 64 report-question pairs of width 3, a completing table exists exactly when the pairs do not collide. These are finite identities in CognitiveWarfare.GuardedQuery. Report-only acceptance stays at DER-153.
+
+- Lean: `CognitiveWarfare.GuardedQuery`
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8029"></a>
+
+## OWE-8029 · Process clock and the large searches stay unformalized
+
+**OWED** · `OPEN_PROOF_OBLIGATION`
+
+The process CPU clock, named refusal enumerations, the 65536-row partition search, the 262440-row guarded replay beyond the product 262440, the optimal query search beyond the recorded ticks, and the intervention search that returns initial error 7 are not finite Bool or Int identities in CognitiveWarfare.GuardedQuery. They stay owed. Prefix numerals are DER-10556. Query numerals are DER-10557. Planner and latency numerals are DER-10558. The query budget stays at DER-152.
+
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

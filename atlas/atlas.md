@@ -70,7 +70,9 @@ The triangle census, the losing-mass prices, the separator packing numerals, and
 
 ## Cochain and context boundaries
 
-The coboundary numerals, the archive boundary residuals, and the support-overlap counts are recorded on a side branch. Checked statements are DER-10553 through DER-10555 in `CognitiveWarfare.CochainBoundary`, with host admission from OWE-01. The three-window obstruction stays at DER-52. Bell checks stay at DER-200. The contextual-fraction checks stay at DER-201. Report-only acceptance stays at DER-153. OWE-8028 keeps named error enumerations, the exponential choice search, and the archived amplitude comparison unformalized. The note is [der_10553_cochain_boundary.md](../dag/derivations/cw_migration/der_10553_cochain_boundary.md).
+The coboundary numerals, the archive boundary residuals, and the support-overlap counts are recorded on a side branch. Checked statements are DER-10553 through DER-10555 in `CognitiveWarfare.CochainBoundary`, with host admission from OWE-01. The three-window obstruction stays at DER-52. Bell checks stay at DER-200. The contextual-fraction checks stay at DER-201. Report-only acceptance stays at DER-153. OWE-8028 keeps named error enumerations, the exponential choice search, and the archived amplitude comparison unformalized. ## Guarded query and latency planning
+
+The prefix-budget numerals, the query-gap and correction-window ticks, and the planner, latency, and partition fixtures are recorded on a side branch. Checked statements are DER-10556 through DER-10558 in `CognitiveWarfare.GuardedQuery`, with host admission from OWE-01. The depth-2 query fixture stays at DER-152. The three-window obstruction stays at DER-52. Report-only acceptance stays at DER-153. OWE-8029 keeps the process clock, named refusal enumerations, and the large searches unformalized. The note is [der_10556_guarded_query.md](../dag/derivations/cw_migration/der_10556_guarded_query.md).
 
 ## LGGR: Local Green, Global Red (imported sub-DAG)
 
