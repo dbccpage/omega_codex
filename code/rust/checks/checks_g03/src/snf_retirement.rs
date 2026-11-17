@@ -17,6 +17,13 @@ pub const CONTRACT_COMMIT: &str = "32cd93e9082e0e7b522d0b7183e3fa5b5d654625";
 /// The comparison base on main.
 pub const UPSTREAM: &str = "2d0b4ca302e5de4a207d7a393d41955a83eb9a82";
 pub const INTAKE_HUB: &str = "OWE-7999";
+/// Git pathspec that leaves `atlas/archive/` out of the "no Python file was added" checks.
+/// The archive is where this repository keeps legacy Python as cited records that are not
+/// run (about 2,700 `.py` files there on main, among them the cognitive-warfare build copies
+/// and `atlas/archive/simplex_normal_forms_python/`, the source package the normal_forms
+/// crate ports). A Python file added anywhere else still fails those checks, and an
+/// untracked Python file still fails anywhere.
+pub const OUTSIDE_ARCHIVE: &str = ":(exclude)atlas/archive/";
 pub const INTAKE_ADMISSION: &str = "snf_retirement_intake_2026_11_17";
 pub const INTAKE_REF: &str = "INTAKE-2026-11-16";
 /// The closing sentence of an SNF obligation that no related node is named for.

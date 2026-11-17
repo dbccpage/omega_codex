@@ -1,0 +1,123 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TallyLadder.lean",
+  "source_sha256": "d79500329e606f60a9839dbfd9452aaaa7d1bd80cf1bb619aa6bb68c059d36bf",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sum_map_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_mul_left": [
+      "propext"
+    ],
+    "sum_map_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_tables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grid2_length": [],
+    "mul_lin2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tab2_conv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_run_form": [],
+    "two_run_pointwise": [],
+    "two_run_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cell_lin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famA_tables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famB_tables": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famA_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "famB_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_run_joint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_self_nonneg": [
+      "propext"
+    ],
+    "sq_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lowfac_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_run_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_half": [],
+    "fixture_three_fifths": [],
+    "fixture_thirteen_twentieths": [],
+    "fixture_below_cap": [],
+    "grid3_length": [],
+    "mul_lin3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tab3_conv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_run_form": [],
+    "three_run_pointwise": [],
+    "three_run_cap_atoms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_run_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_three_fifths_refused_at_three": [],
+    "fixture_59_passes_at_three": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

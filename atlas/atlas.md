@@ -275,6 +275,7 @@ The earlier nodes had already found the same object from the side of maps. Consi
 
 That node adds something its legacy source did not have. The carrier of any initial object is in bijection with $\mathsf{Bool}$, by explicit inverse maps taken from the unique morphisms to and from $d_2$, matching the designated points, and with no use of choice (`initial_carrier_bool`). It also corrects a sentence of the legacy paper: $\mathrm{wideObj}\,0$, on the two-point carrier $\mathsf{Fin}\,2$, is initial, so the claim that every such structure admits two distinct morphisms out fails at $n = 0$, and $\mathrm{wideObj}\,n$ is initial exactly when $n = 0$. For the cardinality statement the node gives its terms as the rules require: the task is to map uniquely into every object; the comparison class is all pointed witnessed relations on types; there is no cost measure [DER-102].
 
+A morphism that keeps the pointing only as an unordered pair may exchange the two designated points. In any class that contains the symmetric two-point object, no object is initial for these morphisms (`no_initial_unordered`). When the target's designated edge has no reverse, such a morphism is ordered (`uhom_ordered_of_oneway`), and among those targets $d_2$ is initial (`d2_initial_unordered_oneway`). On $\mathsf{Bool}$ the identity and the swap are two distinct unordered endomorphisms of the symmetric object, and the swap is not an unordered endomorphism of $d_2$. This is a formal distinction. It does not derive two-ness, it leaves the price of extracting an ordered pair from a symmetric edge open [OWE-202], and it fixes no comparison class and no cost measure under which an unordered pointing would be least [DER-704]. The node discharges [OWE-3010](atlas_claim_ledger.md#owe-3010), [OWE-3011](atlas_claim_ledger.md#owe-3011) and [OWE-3200](atlas_claim_ledger.md#owe-3200).
 The central node of this chapter joins the two descriptions. Let $\mathrm{oneOcc}$ be the pointed relation on $\mathsf{Unit} \times \mathsf{Bool}$, pointed at the two ends of the one token. Then
 
 $$\text{for every pointed witnessed relation } X \text{ in the class of [DER-102] there is exactly one morphism } \mathrm{oneOcc} \to X$$
@@ -1377,6 +1378,8 @@ The same isotropic Bell fragments also glue at every common boundary value. Divi
 
 When the triangle report has no positive joint, the cost of a signed one is exact: the larger of zero, the perimeter excess and the three triangle-inequality excesses, divided by twice the denominator. The full-support report p=q=r=3, d=4 costs one eighth [DER-9166]. [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
 
+Repeating each test and keeping only tallies raises the gluing threshold but keeps it finite. With two runs per context the four tallies have one positive joint with the convolved pair tables exactly when p²+4pd ≤ 3d², that is c ≤ √7−2; with three runs gluing forces c³+3c ≤ 2, because CHSH on majority votes is at most 2. Both certificates are integer inequalities checked on every assignment of tallies, and the two-run joint is explicit [DER-11100]. Whether the ladder reaches 1/√2 is open. [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
+
 The accompanying [Alpha source assessment](../dag/derivations/03_finite_obstruction/evidence/action_projection_research/gemini_alpha_2026_11_16/README.md) distinguishes this checked extraction from the broader reconstruction. It records Sol's chunk reviews, recovered equations and Astra's final assessment. Existing conditional capacity constructions remain credited; the proposed independent-noise and pointed-cone adapters remain research candidates.
 
 ### What is forced, what is admitted, what is missing
@@ -2455,6 +2458,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9164 · Rational form transport and the coordinate square criterion](atlas_claim_ledger.md#der-9164) | DERIVED | Obstruction geometry | Yes |
 | [DER-9165 · Boundary-preserving gluing of the Bell fragments](atlas_claim_ledger.md#der-9165) | DERIVED | Obstruction geometry | Yes |
 | [DER-9166 · Exact negative mass of a triangle](atlas_claim_ledger.md#der-9166) | DERIVED | Obstruction geometry | Yes |
+| [DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report](atlas_claim_ledger.md#der-11100) | DERIVED | Obstruction geometry | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

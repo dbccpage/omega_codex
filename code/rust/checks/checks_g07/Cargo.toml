@@ -316,3 +316,8 @@ required-features = ["grp_c"]
 name = "test_peel_one_form"
 path = "tests/test_peel_one_form.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_sequential_retention"
+path = "tests/test_sequential_retention.rs"
+required-features = ["grp_c"]

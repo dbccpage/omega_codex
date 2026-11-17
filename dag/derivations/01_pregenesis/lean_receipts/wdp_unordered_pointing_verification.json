@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/UnorderedPointing.lean",
+  "source_sha256": "efcbc91babbca0901545d1e7067aebc25568e8f2e24feabaac4d8f850704471c",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "uhom_ext": [],
+    "not_ne_self": [],
+    "no_initial_unordered": [
+      "propext"
+    ],
+    "uhom_ordered_of_oneway": [],
+    "d2_initial_unordered_oneway": [
+      "Quot.sound"
+    ],
+    "s2_id_ne_swap": [
+      "propext"
+    ],
+    "d2_swap_not_uhom": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

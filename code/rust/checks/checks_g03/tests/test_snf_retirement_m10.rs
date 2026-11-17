@@ -8,7 +8,7 @@ use checks_g03::pyjson::J;
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
     assert_clean_doc, assert_clean_prose, atlas_section, blob_at, git_out, in_block, ledger_section, node, parsed, read, receipt_rows,
-    source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, UPSTREAM,
+    source_repo, strings, worktree_git_lines, ReceiptRow, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 use checks_g03::source::Source;
 use std::collections::{BTreeSet, HashSet};
@@ -175,8 +175,8 @@ fn check_global(w: &World) {
     let base = J::parse(&String::from_utf8(git_out(Source::repo().root(), &["show", &format!("{UPSTREAM}:dag/derivation_dag.json")])).unwrap()).expect("base dag");
     assert!(base.g("nodes").items().iter().all(|n| n.g("id").as_str() != Some(NODE)), "{NODE} was on main");
 
-    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py"]);
-    assert!(added.is_empty(), "a Python file was added: {added:?}");
+    let added = worktree_git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
     let untracked = worktree_git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
     assert!(untracked.is_empty(), "an untracked Python file is present: {untracked:?}");
     assert!(!Source::repo().is_file("code/python/replay_bqnf.py"), "inventory Python file was copied");

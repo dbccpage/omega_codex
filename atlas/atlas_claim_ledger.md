@@ -11131,6 +11131,16 @@ For three supplied binary edge tables with uniform singles and disagreement nume
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md) · [Lean](../lean4/WitnessedDifference/TriangleNegativeMass.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/triangle_negative_mass/lean.json) · [Rust check](../code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs).
 
+<a id="der-11100"></a>
+
+## DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Obstruction geometry
+
+For the isotropic report c,c,c,-c with c=p/d (0<=p, 0<d), a reader who keeps only the tallies of N independent runs asks for one nonnegative joint of the four tallies whose pair tables are exactly the N-fold convolutions of the single-run table. At N=2 the tallies glue iff p^2+4pd<=3d^2 (c<=sqrt7-2): necessity is the integer certificate 2*#{contexts with (a,b) != (0,0)} - S >= 0 on all 81 assignments, sufficiency two explicit symmetric joint families. At N=3 gluing forces p^3+3pd^2<=2d^3 (c^3+3c<=2): CHSH on majority votes is at most 2. So 3/5 glues at two runs and is refused at three, and 13/20 is refused at two although 2*13^2<20^2. Receipts: independent repetition inside each context, one positive joint, integer scaling; no Gaussian, limit, reals or inner product. Not claimed: the three-run converse, c_N<1/sqrt2 for every N, or the limit of the ladder.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md) · [Lean](../lean4/WitnessedDifference/TallyLadder.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/tally_ladder/lean.json) · [Rust check 1](../code/rust/checks/checks_g09/tests/test_tally_ladder.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs).
+
 <a id="der-9700"></a>
 
 ## DER-9700 · Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1
@@ -11692,13 +11702,24 @@ Recovered claim (high value): Discrete path interpolation: any multi-hole separa
 - Belongs next to: [DER-06](#der-06)
 - Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md)
 
+<a id="der-704"></a>
+
+## DER-704 · Unordered pointings: no initial object in a class that contains s2, and d2 initial among one-way targets
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED`
+
+In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). A morphism that keeps the pointing only as an unordered pair (UHom) may swap the two designated points. (1) In any class of pointed witnessed relations that contains the symmetric two-point object s2 of DER-102, no object is initial for these morphisms: the Bool swap of an unordered map into s2 is a second unordered map (no_initial_unordered). (2) When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). (3) Among targets whose designated edge has no reverse, d2 of DER-102 is initial for unordered morphisms (d2_initial_unordered_oneway). On the carrier Bool the identity and the swap are two distinct unordered endomorphisms of s2 (s2_id_ne_swap), and no unordered endomorphism of d2 is the swap (d2_swap_not_uhom). Equality of unordered morphisms is equality of their functions (uhom_ext). The Bool negation differs from its input (not_ne_self). Admissions: S0_lean_core_host, and the objects d2 and s2 of DER-102. Not claimed: a tenth reading of the one-way property in the matrix of DER-103; a derivation of two-ness; the price of producing the two ends of a symmetric single-edge relation as data (OWE-202); any minimum (no comparison class and no cost measure is fixed under which an unordered pointing is least). This node discharges OWE-3010, OWE-3011 and OWE-3200.
+
+- Discharges: [OWE-3010](#owe-3010), [OWE-3011](#owe-3011), [OWE-3200](#owe-3200)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01)); objects `d2` and `s2` of [DER-102](#der-102)
+- Derivation: [dag/derivations/01_pregenesis/der_704_unordered_pointing.md](../dag/derivations/01_pregenesis/der_704_unordered_pointing.md)
 <a id="owe-3010"></a>
 
 ## OWE-3010 · no_initial_unordered: with unordered pointings, no class containing s2 has an initial object.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (high value): no_initial_unordered: with unordered pointings, no class containing s2 has an initial object. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:no_initial_unordered) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-704. With unordered pointings, no class containing s2 has an initial object (no_initial_unordered). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-335](#der-335)
@@ -11708,9 +11729,9 @@ Recovered claim (high value): no_initial_unordered: with unordered pointings, no
 
 ## OWE-3011 · d2_initial_unordered_oneway: d2 is initial among unordered one-way structures.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (high value): d2_initial_unordered_oneway: d2 is initial among unordered one-way structures. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N17. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:d2_initial_unordered_oneway) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-704. Among unordered one-way structures, d2 is initial (d2_initial_unordered_oneway). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N17.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-335](#der-335)
@@ -13866,9 +13887,9 @@ Recovered claim (medium value): o_excludes_bs: O excludes Bs. Read in dag/deriva
 
 ## OWE-3200 · uhom_ordered_of_oneway: unordered homs between one-way structures are ordered.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): uhom_ordered_of_oneway: unordered homs between one-way structures are ordered. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N16. A check exists (lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean:uhom_ordered_of_oneway) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-704. When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N16.
 
 - Admissions: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-335](#der-335)
@@ -41478,4 +41499,26 @@ In lean4/Computation/PeelOneForm.lean (new core-only derivation; axioms within p
 Three statements used by the Rust search of DER-11000 to bound its candidates are written by hand and are not checked in Lean. For a symmetric alternating trilinear form T on F2^n and a null subspace K of codimension k: (1) a subspace W of dimension k + 1 that meets the radical of T only in zero holds a point of K outside the radical; (2) the contraction of T by a point of K has rank at most 2k; (3) a nonzero alternating bilinear form in the ideal generated by the annihilator U of K has a row in U. With these the search visits at most the product over j = 1..k of (2^(j+1) - 1)(2^(2j) - 1) branches: 9, 945, 893025, 7059362625. A Lean statement needs dimension and rank over F2, which Computation.PeelOneForm does not carry. Nothing is stated for k growing with n. Whether the method or the bound is already in the literature is not checked.
 
 - [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md) · raised by [DER-11000](#der-11000)
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-11010"></a>
+
+## DER-11010 · Sequential retention: a summary read with a later report is adequate exactly when it properly colours the conflict graph
+
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Information
+
+In lean4/WitnessedDifference/SequentialRetention.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16 and nothing is copied from a legacy repository; layer formal distinction with an operational specification of the lookup decoder, no reading of any ledger, institution or model). On a supplied list carrier X with a record O1 held now, a report O2 that arrives later, a query q and a summary tau of the record: Adequate says that listed states with equal summary and equal later report have equal query values; Conflict b b' says that two listed states with records b and b' have equal later reports and different query values; Proper says that tau separates the two ends of every conflict. A summary is adequate exactly when it is proper (adequate_iff_proper), with no hypothesis on O1, O2 or q. Joint determination of q by the record and the later report holds exactly when no record value conflicts with itself (jointlyDetermined_iff_no_loop); it is what keeping the whole record achieves (identity_adequate_iff), and an adequate summary exists only then (adequate_jointlyDetermined). A finer summary of an adequate one is adequate (adequate_of_factor). Adequacy is the existence of a decoder from the summary and the later report, given by a search of the carrier (lookup_decodes, adequate_of_decoder, adequate_iff_decoder). With a constant later report adequacy is factoring through the summary (one_shot), the setting of DER-209. Fixtures, by decide: parity of two bits needs the first bit kept and is not determined by it alone (parity_keep_bit, parity_constant_fails, parity_needs_two_values, parity_not_one_shot); when the later report repeats the record the constant summary is adequate (repeat_constant_adequate); on the pentagon, x in Fin 5 with later report x or x + 1, a three-valued summary is adequate and no two-valued one is, while the query alone takes five values (penta_three_adequate, penta_two_fails, tau2_eta, penta_needs_three, penta_one_shot_needs_identity). Minimum: task, answer q on every listed state from the summary and the later report; comparison class, every summary of the record with an unrestricted decoder; cost measure, the number of summary values; the fixture values are 2, 1 and 3. The identification of the least count with the chromatic number of the conflict graph is the definition of that number and is not a Lean statement; the count against every later report at once is OWE-9010. Known area: zero-error coding with side information at the decoder; no novelty is claimed and no search of the literature has been made.
+
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/09_information/der_11010_sequential_retention.md) · [Lean](../lean4/WitnessedDifference/SequentialRetention.lean) · [Lean receipt](../dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json) · [Rust module](../code/rust/src/spine/information/sequential_retention.rs) · [Rust check 1](../code/rust/checks/checks_g07/tests/test_sequential_retention.rs) · [Rust check 2](../code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs).
+- Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-9010"></a>
+
+## OWE-9010 · Retention against every later report: mixed fibres plus pure query values, and the chromatic-number statement
+
+**OWED** · `OPEN_PROOF_OBLIGATION` · Information
+
+A count used by the Omega Engine synthesis of 2026-11-16 beside DER-11010 is written by hand and is not checked in Lean or Rust here. Let the family of later reports be every report that determines the query jointly with the record. Call a fibre of the record pure when the query is constant on it and mixed otherwise. Stated: a summary of the record is adequate for every report of the family exactly when it gives a separate value to each mixed fibre and separates two pure fibres whenever their query values differ, so the least number of summary values is m + v, with m the number of mixed fibres and v the number of distinct query values on pure fibres. The written argument builds, for two fibres holding different query values, a later report that identifies exactly one pair of states. A finite check on 200 generated carriers exists outside this repository. Owed: state it in Lean or Rust and register it, or record why it is not needed. Also owed beside it: a Lean statement that the least count for one later report is the chromatic number of the conflict graph of DER-11010, which there is carried only as fixture values.
+
+- [Derivation](../dag/derivations/09_information/der_11010_sequential_retention.md) · raised by [DER-11010](#der-11010)
 - Admissions: `S0_lean_core_host` (from [OWE-01](#owe-01))

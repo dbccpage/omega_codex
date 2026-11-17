@@ -4,6 +4,10 @@
 
 Added [DER-10051](atlas_claim_ledger.md#der-10051) through [DER-10055](atlas_claim_ledger.md#der-10055), one node for each module of the crate code/rust/checks/normal_forms: contracts, cochain, domain, composition and IR. The crate ports the simplex-normal-forms Python package at 17a9adf. Its 170 tests replay the Python test cases against outputs pinned from the Python, so each node is `RUST_VERIFIED` with no Lean module, and what is checked is agreement with those outputs, not the contract statements. The nodes take the Lean-core host admission from OWE-01 and sit on band B-GEO next to DER-10050, which derives the cochain node. Each node links by `motivates_bridge` to up to five source obligations whose contracts its module evaluates; none of them is discharged. The contracts are read from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose manifest hashes were checked. The module map, the parts left out and the behaviour differences are in [m13](../dag/derivations/10_snf_retirement/m13_rust_port.md).
 
+## Unordered pointings
+
+[DER-704](atlas_claim_ledger.md#der-704) takes section E of the involution handoff into `lean4/WitnessedDifference/UnorderedPointing.lean`. In a class of pointed witnessed relations that contains `s2`, no object is initial for morphisms that keep the pointing only as an unordered pair. When the target's designated edge has no reverse, such a morphism is ordered, and `d2` is initial among those targets. Axioms in the receipt are `propext` and `Quot.sound`. The finite census is `unordered_endo_census`. The node discharges OWE-3010, OWE-3011 and OWE-3200. OWE-202 and the one-way reading matrix of section B stay open. Nothing was deleted: the handoff, the referee answer, and `GEMINI_PROMPT_round3.md` remain cited records.
+
 ## Peel one form: correction to one line of the check table
 
 The check table in the [DER-11000 note](../dag/derivations/07_computation/der_11000_peel_one_form.md) said the elementary symmetric cubic on 4 variables has 7 one-form maps, none of them a factor. One of the seven, the sum of the four variables, divides the cubic (over F2 the cubic is that sum times the elementary symmetric quadratic); the other six do not. The line and the name of the test in `checks_g07/tests/test_peel_one_form.rs` now say so. The test body already asserted this. No statement in the DAG, the ledger or Lean changes. Found while porting the search to the Omega Engine solver crate.
@@ -40,6 +44,12 @@ Added the triangle census, the losing-mass prices, the separator packing numeral
 [DER-10545](atlas_claim_ledger.md#der-10545) through [DER-10548](atlas_claim_ledger.md#der-10548), with [OWE-8026](atlas_claim_ledger.md#owe-8026). [Derivation](../dag/derivations/cw_migration/der_10545_deficiency_lp.md).
 
 Added the half-L1 loss gap, the erasure and garbling numerals, the prior-weight bound, and the composition and support numerals. Pivot search order and named error enumerations stay owed. The fibre criterion remains at DER-117.
+
+## Sequential retention: what a summary must keep when a later report will be read with it
+
+[DER-11010](atlas_claim_ledger.md#der-11010), with [OWE-9010](atlas_claim_ledger.md#owe-9010). [Derivation](../dag/derivations/09_information/der_11010_sequential_retention.md).
+
+Registered `lean4/WitnessedDifference/SequentialRetention.lean` (19 theorems, core only, no imports, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/sequential_retention.rs`. Lean checks that a summary of a record, read later together with a second report, still determines the query exactly when it separates the two ends of every conflict: two record values that can meet the same later report with different query values. Fixtures: parity of two bits needs the first bit kept; a later report that repeats the record needs nothing kept; the pentagon needs three summary values, where the query alone takes five. DER-209 carries the case of a summary that answers alone. The count against every later report at once, and a Lean statement of the chromatic-number reading, stay open as OWE-9010. No reading of a ledger, an institution or a model is made.
 
 ## Peel one form: maps that make every fibre of a cubic quadratic
 
@@ -152,6 +162,12 @@ Added the boundary-preserving four-bit joint for each shared value, the two face
 [DER-9166](atlas_claim_ledger.md#der-9166) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md).
 
 Added the exact minimum negative mass for the binary triangle, its lower bound for every signed joint, attainment by the equal antipodal split, and the one-parameter description of all minimizers.
+
+## Tally ladder
+
+[DER-11100](atlas_claim_ledger.md#der-11100) · [Derivation](../dag/derivations/03_finite_obstruction/tally_ladder/README.md).
+
+Registered `lean4/WitnessedDifference/TallyLadder.lean` (36 theorems, core only, axioms within propext and Quot.sound) and its Rust replay. Two-run tallies of the isotropic report glue exactly when p²+4pd ≤ 3d² (c ≤ √7−2), by an integer certificate on all 81 assignments and two explicit symmetric joints; three-run gluing forces c³+3c ≤ 2 (CHSH on majority votes). The three-run converse, the cap c_N < 1/√2 for every N and the limit of the ladder are not claimed. From the c-cap tournament and OpenAI referee rounds of 2026-11-17.
 
 ## Finite reconstruction certificate soundness
 

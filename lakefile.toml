@@ -149,6 +149,7 @@ roots = [
   "WitnessedDifference.BellFragmentBoundary",
   "WitnessedDifference.BellFragmentGluing",
   "WitnessedDifference.TriangleNegativeMass",
+  "WitnessedDifference.TallyLadder",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",
@@ -278,6 +279,8 @@ roots = [
   "WitnessedDifference.ComponentQuantum",
   "WitnessedDifference.ComponentRepair",
   "WitnessedDifference.ComponentReports",
+  # Woland seat-cover model v0 (wo_001): proposal dag/derivations/integration/woland_seat_cover_2026-11-16.
+  "WitnessedDifference.SeatCoverGluing",
   "WitnessedDifference.ComplexGrowth",
   "WitnessedDifference.DyadicCompactOpen",
   "WitnessedDifference.DyadicCompactOpenAxiomReport",
@@ -377,6 +380,7 @@ roots = [
   "WitnessedDifference.H3SeedTwentythird",
   "WitnessedDifference.FamilyKnowledge",
   "WitnessedDifference.PointedInitiality",
+  "WitnessedDifference.UnorderedPointing",
   "WitnessedDifference.NineReadings",
   "WitnessedDifference.RungIso",
   "WitnessedDifference.DiscreteNoetherLadder",
@@ -517,6 +521,8 @@ roots = [
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "WitnessedDifference.WalkTransportCovariance",
   "WitnessedDifference.DiscreteHodgeSplit",
+  # Sequential retention (DER-11010): a summary read with a later report; core only.
+  "WitnessedDifference.SequentialRetention",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

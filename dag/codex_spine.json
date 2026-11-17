@@ -798,6 +798,8 @@
     "DER-9824": "B-PHYS",
     "DER-11000": "B-PHYS",
     "OWE-9000": "B-PHYS",
+    "DER-11010": "R4",
+    "OWE-9010": "R4",
     "OWE-3000": "B-INTAKE",
     "OWE-3001": "B-INTAKE",
     "OWE-3002": "B-INTAKE",
@@ -3289,6 +3291,7 @@
     "DER-10052": "B-GEO",
     "DER-10053": "B-GEO",
     "DER-10054": "B-GEO",
-    "DER-10055": "B-GEO"
+    "DER-10055": "B-GEO",
+    "DER-11100": "B-GEO"
   }
 }

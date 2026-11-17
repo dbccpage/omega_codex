@@ -2,8 +2,11 @@
 
 Copied on 2026-11-11 from the project Library folder `involution_primitive`, byte for byte,
 at Jeremy's request, so that the education wiki can link to files in this repository.
-This folder is a research record. It is not a registered slice: nothing here is in
-`lakefile.toml`, has a receipt under `docs/`, or has a node in `dag/derivation_dag.json`.
+This folder is a research record. It is not itself a DAG node. Pieces taken from it are
+registered elsewhere: the pointing floor is DER-331, the exchange sign character is DER-330,
+located cell prices are DER-400, and unordered pointings (section E) are DER-704. The
+involution trial, this review prompt, and the 50-step reading order are not nodes. The Lean
+files named below live in `lean4/Handoffs/InvolutionPrimitive/`.
 
 | File | What it is |
 |---|---|
