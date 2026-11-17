@@ -1,20 +1,20 @@
-# Two-Person Adversarial Test Gap Catalog across 3260 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3261 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3260 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3261 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3260 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3261 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3260 | 100.0% |
-| Unconditionally Perfected Nodes | 644 | 19.8% |
+| Total Derivation DAG Nodes Audited | 3261 | 100.0% |
+| Unconditionally Perfected Nodes | 645 | 19.8% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2608 | 80.0% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
@@ -24,7 +24,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1939 | N/A |
 | Total Missing Mutation Test Prescriptions | 2002 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8302** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 194 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 195 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 156 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
@@ -124,7 +124,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 7, Outgoing edges: 11.
+- *Integration Seams*: Incoming edges: 7, Outgoing edges: 13.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Missing Unit Tests**:
@@ -4299,7 +4299,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_deficiency_lp.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4310,7 +4309,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_deficiency_lp.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4321,7 +4319,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_deficiency_lp.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4332,7 +4329,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_deficiency_lp.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4354,7 +4350,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_probabilistic_gluing.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4365,7 +4360,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_probabilistic_gluing.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4376,7 +4370,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_probabilistic_gluing.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4387,7 +4380,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_probabilistic_gluing.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4409,7 +4401,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_cochain_boundary.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4420,7 +4411,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_cochain_boundary.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -4431,7 +4421,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_cochain_boundary.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -5238,7 +5227,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 750.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 774.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -9054,7 +9043,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_guarded_query.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9065,7 +9053,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_guarded_query.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9076,7 +9063,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 26 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_guarded_query.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9098,7 +9084,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_report_fibers.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9109,7 +9094,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_report_fibers.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9120,7 +9104,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_report_fibers.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -9131,7 +9114,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/cw_report_fibers.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
@@ -50039,7 +50021,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (159 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (160 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -53762,6 +53744,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 36 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_tally_ladder.rs', 'code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 #### `DER-9702` — LGGR-F2-FUNDAMENTAL-CALCULUS: LGGR F2: a conditional fundamental theorem of calculus from local linear models and controlled remainders
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
@@ -56732,6 +56724,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9164` | `RATIONAL-FORM-TRANSPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |

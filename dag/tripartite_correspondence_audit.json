@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3260 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 644 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2608 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3261 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 645 nodes as unconditionally perfected, 8 nodes as conditionally perfected, and 2608 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 644 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 259 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 645 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 259 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2526 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 3260,
-    "perfected_count": 644,
+    "total_nodes": 3261,
+    "perfected_count": 645,
     "conditionally_perfected_count": 8,
     "non_perfected_count": 2608,
     "bucket_counts": {
-      "DERIVED": 711,
+      "DERIVED": 712,
       "OWED": 2539,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 707,
+      "lean_verified": 708,
       "lean_partial": 3,
       "lean_missing": 2550,
-      "checks_present": 668,
+      "checks_present": 669,
       "checks_missing": 2592,
-      "gated_nodes": 236,
-      "gated_execution_verified": 90,
+      "gated_nodes": 237,
+      "gated_execution_verified": 91,
       "gated_recorded_under_python": 144,
       "rust_mechanized": 259,
-      "prose_documented": 3260,
+      "prose_documented": 3261,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 653
+      "nodes_with_ungated_checks": 654
     },
-    "lean_formalized_total_theorems": 13697,
-    "lean_formalized_total_modules": 535,
-    "unique_rust_checks": 424,
-    "nodes_with_rust_checks_count": 668,
+    "lean_formalized_total_theorems": 13733,
+    "lean_formalized_total_modules": 536,
+    "unique_rust_checks": 426,
+    "nodes_with_rust_checks_count": 669,
     "rust_verified": true,
-    "rust_files_present": 1025,
+    "rust_files_present": 1027,
     "rust_mechanized_nodes_count": 259
   },
   "perfected_nodes": [
@@ -562,6 +562,7 @@
     "DER-9164",
     "DER-9165",
     "DER-9166",
+    "DER-11100",
     "DER-9700",
     "DER-9701",
     "DER-9703",
@@ -59021,7 +59022,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
               "commit": "c3adcf92d93025baf3141c94ddd54ac59ae94a7c",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -59155,7 +59156,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
               "commit": "f288f62c64e111eb2955f89201026c19c5f9a14d",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -59267,7 +59268,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
               "commit": "958bff67130575ec8068f39e863506e0936bc322",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -59364,7 +59365,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
               "commit": "b3255deaeffc098d235f06f53f4b98ff483000d1",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -59486,7 +59487,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
               "commit": "6687f685be21a22f4b7c1bd4ae2ae050c46975c2",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -59821,7 +59822,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",
               "commit": "c991fbe3ec8418be4df364860ec028a941caa350",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -59926,7 +59927,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
               "commit": "f986278081304629abf931be04b482467c052f5b",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60034,7 +60035,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
               "commit": "c2a6b60a4733c78bded7eb009bd1c5821709cef7",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60140,7 +60141,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
               "commit": "90d43c2b8cb424780a1e2cb4cc25c4c27464b6d0",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60248,7 +60249,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
               "commit": "599c454d2cca1e33aa8d1cc6626ea13630706b52",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60349,7 +60350,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
               "commit": "53206406e20d96590b0874d9306242bba47985da",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60453,7 +60454,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
               "commit": "f7144b12daf119446d1f2d39cec7cee9f4560e60",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60557,7 +60558,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
               "commit": "a62de92c7db1b987cc28384d72ad9c32767d36f9",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60673,7 +60674,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
               "commit": "4eaeec529a2c850968940926826b4cf7c42e9b09",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60784,7 +60785,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
               "commit": "fbb29e1586a60e5deab8baa68e61ca632e7e3a67",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -60902,7 +60903,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
               "commit": "d2096a78bcc973fa5b40a2870524d81f94ec4ec1",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -61026,7 +61027,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs",
               "commit": "59bc2aa299669fcd26d117050d843aa9a9c81fca",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -61140,7 +61141,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
               "commit": "8e2501eb5e2a2558bf91f1ea737f64a0f2aaa135",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -61262,7 +61263,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
               "commit": "2a98133fca19e096072fa17f5410627d53a38c37",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -61376,7 +61377,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
               "commit": "31a0b78e55b21356872e25165a80399eeffc0fea",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -61653,7 +61654,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
               "commit": "76ae9643adf2a74714ec304386a1fc06c16accaa",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -61752,7 +61753,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
               "commit": "3f1ba0c73651f7841369f1adab44772ddcdd33a2",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -63029,7 +63030,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
               "commit": "7a69118c08e18dc1db24ee461f1f2702bc7011dc",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -63131,7 +63132,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
               "commit": "7a69118c08e18dc1db24ee461f1f2702bc7011dc",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -64178,7 +64179,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
               "commit": "959c6d5bbd1bad0e4205ae9f5ef1e34eb275d26d",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -64476,7 +64477,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
               "commit": "f54747bb4c7f30f542499716ecf2e97b4276dfe6",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -64665,7 +64666,7 @@
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
               "commit": "190b70e7ddfa4ee8d5842827824b4277c30aea68",
-              "commit_binding": "MATCH",
+              "commit_binding": "UNAVAILABLE",
               "errors": 0,
               "failures": 0,
               "gate_env": [
@@ -67940,6 +67941,129 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "RT-03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-11100",
+      "code": "TALLY-LADDER",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TallyLadder",
+          "source_file": "lean4/WitnessedDifference/TallyLadder.lean",
+          "receipt_file": "dag/derivations/03_finite_obstruction/tally_ladder/lean.json",
+          "receipt_verified": true,
+          "theorems_count": 36,
+          "theorems": [
+            "sum_map_add",
+            "sum_map_mul_left",
+            "sum_map_zero",
+            "sum_nonneg",
+            "pairing_eq",
+            "pairing_nonneg",
+            "pairing_tables",
+            "grid2_length",
+            "mul_lin2",
+            "tab2_conv",
+            "two_run_form",
+            "two_run_pointwise",
+            "two_run_cap",
+            "cell_lin",
+            "famA_tables",
+            "famB_tables",
+            "famA_values",
+            "famB_values",
+            "two_run_joint",
+            "sq_self_nonneg",
+            "sq_expand",
+            "lowfac_expand",
+            "two_run_iff",
+            "fixture_half",
+            "fixture_three_fifths",
+            "fixture_thirteen_twentieths",
+            "fixture_below_cap",
+            "grid3_length",
+            "mul_lin3",
+            "tab3_conv",
+            "three_run_form",
+            "three_run_pointwise",
+            "three_run_cap_atoms",
+            "three_run_cap",
+            "fixture_three_fifths_refused_at_three",
+            "fixture_59_passes_at_three"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
+            "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs",
+              "commit": "bc367edfc4b6739bfe877ef4771d595f980bc558",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_tally_ladder_mutations.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g09/tests/test_tally_ladder.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/03_finite_obstruction/tally_ladder/README.md"
           ],
           "research_map_refs": [
             "N08",
