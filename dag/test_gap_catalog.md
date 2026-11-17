@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3364 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3368 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3364 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3368 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3364 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3368 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3364 | 100.0% |
-| Unconditionally Perfected Nodes | 664 | 19.7% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 9 | 0.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2691 | 80.0% |
+| Total Derivation DAG Nodes Audited | 3368 | 100.0% |
+| Unconditionally Perfected Nodes | 624 | 18.5% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 8 | 0.2% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2736 | 81.2% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 201 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 157 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 154 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 204 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -105,7 +105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (177 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (180 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -546,7 +546,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-38` — WDP-COCHAIN-TRANSPORT-NATURALITY: Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs', 'code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -591,7 +591,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-38 causes check failure).
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -838,7 +838,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-51` — WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY: Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/src/bin/check_admission_replay.rs', 'code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs', 'code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs', 'code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -883,7 +883,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-51 causes check failure).
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -939,7 +939,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-114` — PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE: Weighted L1 Minimum w_min*|h| on a k-Cycle, Uniqueness on a Strictly Lightest Edge, Tie Countermodel and C4 Fixture
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 43 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs', 'code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -984,7 +984,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -1736,7 +1736,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-208` — WDP-PREFIX-ENDPOINT-ADMISSIBILITY: Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs', 'code/rust/tests/spine/succession.rs', 'code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs', 'code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1781,8 +1781,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -3748,7 +3748,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9711` — LGGR-BATCH01-COCHAINS: LGGR recovery batch 01: cochain, cycle, retraction and two-point floor rows
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3758,7 +3758,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9712` — LGGR-BATCH01-COMPLETION-FINITE: LGGR recovery batch 01: finite threads and the stage formula 3 x_n + 1 = (-2)^n without a 2-adic limit
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3768,7 +3768,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9713` — LGGR-BATCH01-CONTEXTUAL: LGGR recovery batch 01: the contextual-fraction row PVII-C-14 named on the DER-164 certificates
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 1 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3778,7 +3778,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9714` — LGGR-BATCH01-FINITE-STRUCTURES: LGGR recovery batch 01: twenty-five finite fixtures from LGGR VIII at their source types
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3788,7 +3788,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9715` — LGGR-BATCH01-HISTORIES: LGGR recovery batch 01: prefix, endpoint and telescope history rows on DER-208
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3798,7 +3798,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9716` — LGGR-BATCH01-HOLONOMY: LGGR recovery batch 01: integer holonomy and tolerance statements for rational source rows
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3808,7 +3808,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9717` — LGGR-BATCH01-HOST-RULE: LGGR recovery batch 01: the survivor host rule, sound in model and false-accepting out of model
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -3818,7 +3818,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9718` — LGGR-BATCH01-REPORTS: LGGR recovery batch 01: report collisions, Boolean defect trichotomy, samples and descent
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 30 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -4628,8 +4628,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11301` — CORNER-FRAME-HOLONOMY: Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
-- **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/corner_holonomy.rs', 'code/rust/checks/checks_g02/tests/test_corner_holonomy.rs', 'code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/corner_holonomy.rs', 'code/rust/checks/checks_g02/tests/test_corner_holonomy.rs', 'code/rust/checks/checks_g09/tests/test_corner_holonomy_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'fold_transport_receipt'].
@@ -4671,6 +4671,36 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs', 'code/rust/checks/checks_g09/tests/test_disjoint_additive_gauge_mutations.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-707` — LABEL-EXCHANGE-SAT: Satisfiability is invariant under exchange of end labels
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/label_exchange.rs', 'code/rust/checks/checks_g02/tests/test_label_exchange.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-708` — LINK-CENSUS: Link census on incidence poles
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/link_census.rs', 'code/rust/checks/checks_g02/tests/test_link_census.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-709` — TAGGED-CARRIER: Two tagged carriers share a frame and a readout map
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/tagged_carrier.rs', 'code/rust/checks/checks_g02/tests/test_tagged_carrier.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -5694,7 +5724,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (22 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (24 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -6630,6 +6660,26 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/unordered_pointing.rs', 'code/rust/checks/checks_g02/tests/test_unordered_pointing.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-705` — ONE-WAY-READING-AGAINST-NINE: One-way reading against the nine readings: two implications and sixteen countermodels
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/one_way_reading.rs', 'code/rust/checks/checks_g02/tests/test_one_way_reading.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-706` — REBUILD-ONE-WAY-AGREES: The one-way rebuild is the pointing-floor rebuild
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/rebuild_oneway.rs', 'code/rust/checks/checks_g02/tests/test_rebuild_oneway.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
@@ -9021,7 +9071,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9710` — HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION: Witnessed package composition with additive certificate cost, and the clocked TM0 and behavioral-quotient fixtures built on it
 
-- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 156 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs', 'code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs', 'code/rust/checks/checks_g08/tests/test_five_input_circuit_counting.rs', 'code/rust/checks/checks_g07/tests/test_bench_behavioral_quotient.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -15009,8 +15059,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15020,8 +15069,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15031,8 +15079,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15052,8 +15099,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15063,8 +15109,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15074,8 +15119,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15085,8 +15129,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15096,8 +15139,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15107,8 +15149,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15118,8 +15159,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15129,8 +15169,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15140,8 +15179,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15151,8 +15189,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15162,8 +15199,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15173,8 +15209,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15184,8 +15219,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15195,8 +15229,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15206,8 +15239,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15217,8 +15249,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -15712,8 +15743,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23710,8 +23740,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23721,8 +23750,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23732,8 +23760,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23743,8 +23770,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23754,8 +23780,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -44574,8 +44599,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11300` — SHIFT-SUM-PHI1-TRANSLATION: Least shift sum and Phi_1: twice Phi_1 on the complete graph for antisymmetric tables, with the loop and two-way residue no shift moves
 
-- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/shift_sum_phi_one.rs', 'code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs', 'code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/shift_sum_phi_one.rs', 'code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs', 'code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs', 'code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs']`
 
 **Key Adversarial Vulnerabilities**:
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
@@ -51231,7 +51256,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9700` — QM020-HILBERT-LIFT-FINITE-COMPLETION: Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 53 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_hilbert_lift_completion.rs', 'code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -51241,7 +51266,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9701` — QM020-BORN-NORMALIZATION-LAWS: Born normalization laws, the finite l1 defect, Hadamard mixing and the trace form on two-by-two Hermitian matrices
 
-- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 63 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_born_normalization_laws.rs', 'code/rust/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -52896,7 +52921,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-115` — PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE: General Box-Cocycle Certificate Derives Weak Duality Field
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs', 'code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -52941,7 +52966,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g10/tests/test_po_dual_witness_general_certificate_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -54001,7 +54026,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-214` — WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS: Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 55 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs', 'code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -54046,7 +54071,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_detector_carrier_collapse_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -54984,7 +55009,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-11100` — TALLY-LADDER: Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 36 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g09/tests/test_tally_ladder.rs', 'code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -55046,7 +55071,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9707` — HYP-B2-INCREMENTAL-F2-REPAIR: Incremental F2 syndrome, dual-basis maintenance and rank-one row-update repair
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 47 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g04/tests/test_bench_incremental_repair.rs', 'code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57051,7 +57076,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9709` — HYP-N2-FERMAT-NUMBERS-EULER-LUCAS: Fermat numbers: Goldbach coprimality, the Euler-Lucas factor congruence and Pepin's test
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 59 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/tests/test_fermat_witness.rs', 'code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57061,7 +57086,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9800` — BOOKED-PHASE-KERNEL: Booked-phase branch kernel: booking a prefix of a Boolean phase presentation into 2^k AQ branches
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57071,7 +57096,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9801` — BOOKED-PHASE-AQ-EVALUATOR: Exact evaluator for affine-quadratic phase sums with a polynomial step bound
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 59 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57081,7 +57106,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9802` — BOOKED-PHASE-CLIFFORD-AMPLITUDE: Clifford circuits compile to affine-quadratic path sums (amplitude-level Gottesman-Knill)
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 33 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57091,7 +57116,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9803` — BOOKED-PHASE-BOOKING-COMPARISON: Coordinate booking on Clifford+CCZ phases is a cubic hitting set, with comparison fixtures
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57101,7 +57126,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9804` — BOOKED-PHASE-AFFINE-BOOKING: Booking affine forms instead of coordinates
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57111,7 +57136,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9805` — BOOKED-PHASE-CCZ-COMPILER: Clifford+CCZ circuits compile with one booked form per CCZ gate
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57121,7 +57146,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9806` — BOOKED-PHASE-SUPPORT-AWARE-REDUCTION: Support-aware reduction of booked cubic terms
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57131,7 +57156,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9807` — BOOKED-PHASE-AFFINE-VS-COORDINATE: Affine booking can be smaller than coordinate booking
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 3 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57141,7 +57166,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9808` — BOOKED-PHASE-BOOKING-LOWER-BOUND: Third-difference lower bound for affine booking
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57151,7 +57176,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9809` — BOOKED-PHASE-TWO-CCZ-MINIMUM: Two disjoint CCZ phases need two affine bookings
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57161,7 +57186,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9810` — BOOKED-PHASE-BOOKING-INVARIANCE: Bookability is invariant under invertible affine changes of variables
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57171,7 +57196,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9811` — BOOKED-PHASE-AQ-EQUIVALENCE: Pointwise equivalence test for affine-quadratic presentations
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 19 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57181,7 +57206,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9812` — BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE: Output-state equivalence of Clifford circuits from the zero state
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 21 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57191,7 +57216,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9813` — BOOKED-PHASE-CHOI-INNER-PRODUCT: The Choi inner product of two Clifford circuits as one AQ evaluation
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 17 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57201,7 +57226,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9814` — BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE: Clifford map equivalence up to a nonzero scalar
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57211,7 +57236,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9815` — BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE: Normalised Clifford map equivalence up to a global phase
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57221,7 +57246,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9816` — BOOKED-PHASE-CCZ-MAP-EQUIVALENCE: Clifford+CCZ map equivalence up to a phase
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 25 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57231,7 +57256,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9817` — BOOKED-PHASE-SCALED-UNITARITY: Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 31 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57241,7 +57266,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9818` — BOOKED-PHASE-CHECKED-EQUIVALENCE: Checked equivalence procedures that refuse malformed circuits
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 20 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_booked_phase.rs', 'code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57251,7 +57276,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9820` — CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES: The half swap and the quarter turn generate the single-qubit Clifford group (24 classes, 6 pointing rays)
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 16 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57261,7 +57286,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9821` — CHEAP-PHASES-SYMPLECTIC-PRESENTATION: Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 13 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57271,7 +57296,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9822` — CHEAP-PHASES-WEIGHTS-FROM-TABLE: Stabilizer states have weights 0 or 1/2^k, with k read from the stabilizer table (one and two registers)
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57281,7 +57306,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9823` — CHEAP-PHASES-EIGHTH-TURN-BOUNDARY: The eighth turn T leaves the cheap set: T X T^H is no Pauli up to phase and H T has infinite order
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 29 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57291,7 +57316,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9824` — CHEAP-PHASES-QUTRIT-WIGNER: Qutrit stabilizer states have Wigner tables that glue; states past them carry negative mass
 
-- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 10 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g07/tests/test_cheap_phases.rs', 'code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -57370,7 +57395,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 5 | **18** |
-| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 4 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 5 | **18** |
@@ -57383,7 +57408,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 5 | **18** |
-| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 31 | NO | 5 | 4 | 4 | 5 | **18** |
 | `OWE-05` | `PG-R-GAP-DIAMOND-TO-ROOT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
 | `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
 | `OWE-07` | `N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
@@ -57636,8 +57661,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -57776,13 +57801,13 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 48 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -57962,47 +57987,47 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9164` | `RATIONAL-FORM-TRANSPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9165` | `BELL-FRAGMENT-GLUING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9166` | `TRIANGLE-NEGATIVE-MASS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11100` | `TALLY-LADDER` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 36 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9700` | `QM020-HILBERT-LIFT-FINITE-COMPLETION` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 53 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9701` | `QM020-BORN-NORMALIZATION-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `NON_PERFECTED` | 63 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9702` | `LGGR-F2-FUNDAMENTAL-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 70 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9703` | `LGGR-F2-DYADIC-SCHEDULES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 92 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9704` | `LGGR-F2-COMPATIBILITY-PROBE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9705` | `LGGR-F2-SCORE-BOUNDS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 106 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9706` | `LGGR-F2-REAL-HOST-REDUCTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 87 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9707` | `HYP-B2-INCREMENTAL-F2-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 47 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9708` | `RATIONAL-LORENTZ-BOOST-INTERVAL` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9714` | `LGGR-BATCH01-FINITE-STRUCTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9715` | `LGGR-BATCH01-HISTORIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9716` | `LGGR-BATCH01-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9717` | `LGGR-BATCH01-HOST-RULE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9709` | `HYP-N2-FERMAT-NUMBERS-EULER-LUCAS` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9710` | `HYP-A-M2-WITNESSED-PACKAGE-COMPOSITION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 156 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9711` | `LGGR-BATCH01-COCHAINS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9712` | `LGGR-BATCH01-COMPLETION-FINITE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9713` | `LGGR-BATCH01-CONTEXTUAL` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9714` | `LGGR-BATCH01-FINITE-STRUCTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9715` | `LGGR-BATCH01-HISTORIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9716` | `LGGR-BATCH01-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9717` | `LGGR-BATCH01-HOST-RULE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9718` | `LGGR-BATCH01-REPORTS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 30 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9719` | `WIR-INVOLUTION-PRIMITIVE-TRIAL` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 26 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9720` | `WIR-INVOLUTION-POST-MERGE-REVIEW` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9800` | `BOOKED-PHASE-KERNEL` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9801` | `BOOKED-PHASE-AQ-EVALUATOR` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9802` | `BOOKED-PHASE-CLIFFORD-AMPLITUDE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 33 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9803` | `BOOKED-PHASE-BOOKING-COMPARISON` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9804` | `BOOKED-PHASE-AFFINE-BOOKING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9805` | `BOOKED-PHASE-CCZ-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9806` | `BOOKED-PHASE-SUPPORT-AWARE-REDUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9807` | `BOOKED-PHASE-AFFINE-VS-COORDINATE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9808` | `BOOKED-PHASE-BOOKING-LOWER-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9809` | `BOOKED-PHASE-TWO-CCZ-MINIMUM` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9810` | `BOOKED-PHASE-BOOKING-INVARIANCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9811` | `BOOKED-PHASE-AQ-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9812` | `BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9813` | `BOOKED-PHASE-CHOI-INNER-PRODUCT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9814` | `BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9815` | `BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9816` | `BOOKED-PHASE-CCZ-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9817` | `BOOKED-PHASE-SCALED-UNITARITY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9818` | `BOOKED-PHASE-CHECKED-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9800` | `BOOKED-PHASE-KERNEL` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9801` | `BOOKED-PHASE-AQ-EVALUATOR` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 59 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9802` | `BOOKED-PHASE-CLIFFORD-AMPLITUDE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 33 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9803` | `BOOKED-PHASE-BOOKING-COMPARISON` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9804` | `BOOKED-PHASE-AFFINE-BOOKING` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9805` | `BOOKED-PHASE-CCZ-COMPILER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9806` | `BOOKED-PHASE-SUPPORT-AWARE-REDUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9807` | `BOOKED-PHASE-AFFINE-VS-COORDINATE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9808` | `BOOKED-PHASE-BOOKING-LOWER-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9809` | `BOOKED-PHASE-TWO-CCZ-MINIMUM` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9810` | `BOOKED-PHASE-BOOKING-INVARIANCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9811` | `BOOKED-PHASE-AQ-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9812` | `BOOKED-PHASE-CLIFFORD-STATE-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9813` | `BOOKED-PHASE-CHOI-INNER-PRODUCT` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9814` | `BOOKED-PHASE-CLIFFORD-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9815` | `BOOKED-PHASE-NORMALISED-CLIFFORD-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9816` | `BOOKED-PHASE-CCZ-MAP-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9817` | `BOOKED-PHASE-SCALED-UNITARITY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9818` | `BOOKED-PHASE-CHECKED-EQUIVALENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3000` | `INTAKE-HUB-2026-11-16` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3001` | `INTAKE-3001` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3002` | `INTAKE-3002` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60484,11 +60509,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-5020` | `H3-TWENTYTHIRD-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5021` | `H3-TWENTYFOURTH-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-5022` | `H3-TWENTYFIFTH-OPEN-REMAINDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9820` | `CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9821` | `CHEAP-PHASES-SYMPLECTIC-PRESENTATION` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9822` | `CHEAP-PHASES-WEIGHTS-FROM-TABLE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9823` | `CHEAP-PHASES-EIGHTH-TURN-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9824` | `CHEAP-PHASES-QUTRIT-WIGNER` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9820` | `CHEAP-PHASES-CLIFFORD-FROM-BOOKED-PHASES` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 16 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9821` | `CHEAP-PHASES-SYMPLECTIC-PRESENTATION` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 13 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9822` | `CHEAP-PHASES-WEIGHTS-FROM-TABLE` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9823` | `CHEAP-PHASES-EIGHTH-TURN-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-9824` | `CHEAP-PHASES-QUTRIT-WIGNER` | `9_COMPUTATION_AND_COMPLEXITY` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10500` | `CW-M01-PREFIX-SPENDING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10501` | `CW-M01-TOTAL-DESCENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-10502` | `CW-M01-CHECKED-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60679,8 +60704,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-11010` | `SEQUENTIAL-RETENTION-CONFLICT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9010` | `SEQUENTIAL-RETENTION-EVERY-LATER-REPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-704` | `UNORDERED-POINTING-INITIALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11300` | `SHIFT-SUM-PHI1-TRANSLATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 21 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-11301` | `CORNER-FRAME-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `CONDITIONALLY_PERFECTED` | 19 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11300` | `SHIFT-SUM-PHI1-TRANSLATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-11301` | `CORNER-FRAME-HOLONOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9300` | `FOLD-TRANSPORT-RULE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9301` | `SHIFT-SUM-PHI1-NON-ANTISYMMETRIC` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11020` | `HARMONIC-RESIDUAL-AGAINST-L1-MINIMUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -60688,6 +60713,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-11030` | `REPAIR-COST-LINEAR-PIECES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-9030` | `REPAIR-COST-PIECES-AND-CYCLE-DISJOINTNESS-EVERY-GRAPH` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-11040` | `DISJOINT-ADDITIVE-GAUGE-IS-WEIGHTED-L1` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 17 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-705` | `ONE-WAY-READING-AGAINST-NINE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 25 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-706` | `REBUILD-ONE-WAY-AGREES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-707` | `LABEL-EXCHANGE-SAT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-708` | `LINK-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-709` | `TAGGED-CARRIER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

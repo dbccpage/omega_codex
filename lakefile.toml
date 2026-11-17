@@ -4,6 +4,9 @@ defaultTargets = [
   "PrimitiveDifference",
   "MirrorNonIdentification",
   "IncidenceIdentity",
+  "IncidenceLabelExchange",
+  "LinkCensus",
+  "TaggedCarrier",
   "IncidenceBudgets",
   "IncidenceGraphBudgets",
   "ZeroEquivalence",
@@ -90,6 +93,18 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "IncidenceLabelExchange"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "LinkCensus"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "TaggedCarrier"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -389,6 +404,8 @@ roots = [
   "WitnessedDifference.FamilyKnowledge",
   "WitnessedDifference.PointedInitiality",
   "WitnessedDifference.UnorderedPointing",
+  "WitnessedDifference.OneWayReading",
+  "WitnessedDifference.RebuildOneWay",
   "WitnessedDifference.NineReadings",
   "WitnessedDifference.RungIso",
   "WitnessedDifference.DiscreteNoetherLadder",
