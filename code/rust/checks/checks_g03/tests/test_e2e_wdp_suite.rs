@@ -962,12 +962,12 @@ fn tier1_f09_transport_norm_contraction_bound() {
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
     assert_eq!(order.len(), 3349);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3348);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3349);
 }
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (726, 2612, 10));
+    assert_eq!(bucket_counts(), (727, 2612, 10));
 }
 
 #[test]
@@ -1615,8 +1615,8 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
-    assert_eq!(dag_order().len(), 3348);
-    assert_eq!(bucket_counts(), (726, 2612, 10));
+    assert_eq!(dag_order().len(), 3349);
+    assert_eq!(bucket_counts(), (727, 2612, 10));
     assert_eq!(admission_edges(), 3488);
     assert_eq!(dag().g("edges").items().len(), 7357);
     assert_eq!(summary("perfected_count"), Some(658));
@@ -1682,7 +1682,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (538, 13829));
+    assert_eq!((inventory().len(), total), (539, 13829));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");
@@ -1695,7 +1695,7 @@ fn tier4_scenario06_wdp_lean_files_and_education_levels() {
     // 1. every registered lean4/WitnessedDifference file exists and is bound to a DAG node
     let wdp_files: BTreeSet<&str> =
         inventory().iter().map(|e| text(e.g("source"))).filter(|f| f.starts_with("lean4/WitnessedDifference/")).collect();
-    assert_eq!(wdp_files.len(), 400);
+    assert_eq!(wdp_files.len(), 401);
     let mut bound: BTreeSet<&str> = BTreeSet::new();
     for n in dag().g("nodes").items() {
         let artifacts = n.g("artifacts");
