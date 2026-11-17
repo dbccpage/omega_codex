@@ -278,6 +278,8 @@ roots = [
   "WitnessedDifference.ComponentQuantum",
   "WitnessedDifference.ComponentRepair",
   "WitnessedDifference.ComponentReports",
+  # Woland seat-cover model v0 (wo_001): proposal dag/derivations/integration/woland_seat_cover_2026-11-16.
+  "WitnessedDifference.SeatCoverGluing",
   "WitnessedDifference.ComplexGrowth",
   "WitnessedDifference.DyadicCompactOpen",
   "WitnessedDifference.DyadicCompactOpenAxiomReport",
