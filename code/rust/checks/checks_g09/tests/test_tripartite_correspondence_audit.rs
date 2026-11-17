@@ -51,20 +51,20 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3360);
+    assert_eq!(summary["total_nodes"], 3363);
     assert_eq!(summary["perfected_count"], 620);
     assert_eq!(summary["conditionally_perfected_count"], 8);
-    assert_eq!(summary["non_perfected_count"], 2732);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 738, "OWED": 2612, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 13835);
-    assert_eq!(summary["lean_formalized_total_modules"], 545);
-    assert_eq!(summary["unique_rust_checks"], 475);
-    assert_eq!(summary["facet_counts"]["gated_nodes"], 238);
+    assert_eq!(summary["non_perfected_count"], 2735);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 740, "OWED": 2613, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 13863);
+    assert_eq!(summary["lean_formalized_total_modules"], 547);
+    assert_eq!(summary["unique_rust_checks"], 481);
+    assert_eq!(summary["facet_counts"]["gated_nodes"], 240);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 52);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 139);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
-    assert_eq!(summary["rust_files_present"], 1153);
+    assert_eq!(summary["rust_files_present"], 1159);
     assert_eq!(summary["rust_mechanized_nodes_count"], 279);
 }
 
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 620);
     assert_eq!(cond_perfected.len(), 8);
-    assert_eq!(non_perfected.len(), 2732);
+    assert_eq!(non_perfected.len(), 2735);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -130,6 +130,8 @@ fn non_perfected_derived_baseline() {
     // DER-10050 is a Rust-only exactness checker (bqnf_exactness.rs) with no Lean module of its own.
     // DER-10051 through DER-10055 are the modules of the normal_forms Rust port, checked against
     // pinned Python outputs, with no Lean module.
+    // DER-11300 and DER-11301 are the shift-sum and corner-holonomy derivations. The audit records
+    // both as non-perfected; DER-11301 is still DERIVED_CONDITIONALLY on the open fold receipt.
     assert_eq!(
         derived_non_perfected,
         ["DER-07", "DER-08", "DER-10", "DER-13", "DER-14", "DER-19", "DER-20", "DER-24", "DER-38",
@@ -147,7 +149,7 @@ fn non_perfected_derived_baseline() {
             "DER-9340", "DER-9341", "DER-9342", "DER-9343", "DER-9344", "DER-9345", "DER-9347",
             "DER-9348", "DER-9350", "DER-9351", "DER-9352", "DER-9356", "DER-9820", "DER-9821",
             "DER-9822", "DER-9823", "DER-9824", "DER-10050", "DER-10051", "DER-10052", "DER-10053",
-            "DER-10054", "DER-10055"]
+            "DER-10054", "DER-10055", "DER-11300", "DER-11301"]
     );
 }
 

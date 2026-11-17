@@ -165,6 +165,8 @@ roots = [
   "WitnessedDifference.BellFragmentGluing",
   "WitnessedDifference.TriangleNegativeMass",
   "WitnessedDifference.TallyLadder",
+  "WitnessedDifference.ShiftSumPhiOne",
+  "WitnessedDifference.CornerHolonomy",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
   "WitnessedDifference.ReconstructionCertificate",
