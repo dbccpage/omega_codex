@@ -1,0 +1,297 @@
+curriculum_version: 1.0.0
+title: The Symbol Game Unified Curriculum Estate
+pedagogical_ratio: '5-8 concepts : 1 lab : 1 checkpoint per 3-4 labs'
+strands:
+  strand_15_normal_forms:
+    title: 'Strand 15: MSS-N Tower Normal Form Levels & Certified Data Architecture'
+    description: Classical relational dependencies, BQNF incremental repair, GNF gauge slices, CODA-MUR representation transport, EQNF epistemic quotients, ODNF pseudometric separation, and Regge-CDT physical geometries.
+    source_repository: simplex-normal-forms
+    source_location: external_repository
+    path_base: source_repository_root
+    source_path: education/014_normal_forms/levels
+    clusters:
+    - cluster_id: nf_cluster_01
+      title: Classical Relational Normal Forms (0NF to BCNF)
+      concepts:
+      - id: nf_00_zero_normal_form
+        title: Zero Normal Form (0NF) & Ingress Representation
+        file: education/014_normal_forms/levels/level_00_zero_normal_form_unnormalized.md
+        source_ref: 014_normal_forms/levels/level_00_zero_normal_form_unnormalized.md
+        prerequisites: []
+        claims:
+        - id: nf_0nf_ground_state
+          grade: '[Declared]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_01_first_normal_form
+        title: First Normal Form (1NF) & Domain Atomicity
+        file: education/014_normal_forms/levels/level_01_first_normal_form_atomic_scalar.md
+        source_ref: 014_normal_forms/levels/level_01_first_normal_form_atomic_scalar.md
+        prerequisites:
+        - nf_00_zero_normal_form
+        claims:
+        - id: nf_1nf_scalar_atomicity
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_02_second_normal_form
+        title: Second Normal Form (2NF) & Candidate Key Closure
+        file: education/014_normal_forms/levels/level_02_second_normal_form_candidate_key_closure.md
+        source_ref: 014_normal_forms/levels/level_02_second_normal_form_candidate_key_closure.md
+        prerequisites:
+        - nf_01_first_normal_form
+        claims:
+        - id: nf_2nf_full_fd
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_03_third_normal_form
+        title: Third Normal Form (3NF) & Bernstein Synthesis
+        file: education/014_normal_forms/levels/level_03_third_normal_form_transitive_dependency.md
+        source_ref: 014_normal_forms/levels/level_03_third_normal_form_transitive_dependency.md
+        prerequisites:
+        - nf_02_second_normal_form
+        claims:
+        - id: nf_3nf_bernstein_synthesis
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_04_boyce_codd_normal_form
+        title: Boyce-Codd Normal Form (BCNF) & Lossless Join Trees
+        file: education/014_normal_forms/levels/level_04_boyce_codd_normal_form_lossless_decomposition.md
+        source_ref: 014_normal_forms/levels/level_04_boyce_codd_normal_form_lossless_decomposition.md
+        prerequisites:
+        - nf_03_third_normal_form
+        claims:
+        - id: nf_bcnf_determinant_superkey
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+    - cluster_id: nf_cluster_02
+      title: Boundary-Quotient Normal Form & In-Motion CDC Streams
+      concepts:
+      - id: nf_10_boundary_quotient_normal_form
+        title: Boundary-Quotient Normal Form (BQNF) & Incremental Repair
+        file: education/014_normal_forms/levels/level_10_boundary_quotient_normal_form_incremental_repair.md
+        source_ref: 014_normal_forms/levels/level_10_boundary_quotient_normal_form_incremental_repair.md
+        prerequisites:
+        - nf_04_boyce_codd_normal_form
+        claims:
+        - id: nf_bqnf_cdc_fingerprint
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_11_cdc_stream_compaction
+        title: Change Data Capture Stream Compaction & Tombstone Monotonicity
+        file: education/014_normal_forms/levels/level_11_change_data_capture_stream_compaction.md
+        source_ref: 014_normal_forms/levels/level_11_change_data_capture_stream_compaction.md
+        prerequisites:
+        - nf_10_boundary_quotient_normal_form
+        claims:
+        - id: nf_cdc_tombstone_monotonicity
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+    - cluster_id: nf_cluster_03
+      title: Representation Transport, Gauge Slices & Lowering Lineage
+      concepts:
+      - id: nf_12_gauge_normal_form
+        title: Gauge Normal Form (GNF) & Representation Shift Invariance
+        file: education/014_normal_forms/levels/level_12_gauge_normal_form_representation_freedom.md
+        source_ref: 014_normal_forms/levels/level_12_gauge_normal_form_representation_freedom.md
+        prerequisites:
+        - nf_11_cdc_stream_compaction
+        claims:
+        - id: nf_gnf_shift_invariance
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_13_coda_mur_transport
+        title: CODA-MUR Certified Representation Transport & Descent Witness
+        file: education/014_normal_forms/levels/level_13_coda_mur_representation_transport.md
+        source_ref: 014_normal_forms/levels/level_13_coda_mur_representation_transport.md
+        prerequisites:
+        - nf_12_gauge_normal_form
+        claims:
+        - id: nf_mur_descent_witness
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_14_compilation_normal_form
+        title: Compilation Normal Form (CpNF) & Query Lowering Preservation
+        file: education/014_normal_forms/levels/level_14_compilation_normal_form_lowering_preservation.md
+        source_ref: 014_normal_forms/levels/level_14_compilation_normal_form_lowering_preservation.md
+        prerequisites:
+        - nf_13_coda_mur_transport
+        claims:
+        - id: nf_cpnf_lowering_lineage
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+    - cluster_id: nf_cluster_04
+      title: Epistemic Authority, Quotients & Observer Metric Distinguishability
+      concepts:
+      - id: nf_15_epistemic_authority
+        title: Epistemic Authority, Freshness Posets & Invalidation Boundaries
+        file: education/014_normal_forms/levels/level_15_epistemic_freshness_and_authority_boundary.md
+        source_ref: 014_normal_forms/levels/level_15_epistemic_freshness_and_authority_boundary.md
+        prerequisites:
+        - nf_14_compilation_normal_form
+        claims:
+        - id: nf_epistemic_freshness_poset
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_16_epistemic_quotient_normal_form
+        title: Epistemic Quotient Normal Form (EQNF) & Universal Factorization
+        file: education/014_normal_forms/levels/level_16_epistemic_quotient_normal_form.md
+        source_ref: 014_normal_forms/levels/level_16_epistemic_quotient_normal_form.md
+        prerequisites:
+        - nf_15_epistemic_authority
+        claims:
+        - id: nf_eqnf_universal_factor
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_17_observer_distinguishability
+        title: Observer Distinguishability Normal Form (ODNF) & Pseudometric Separation
+        file: education/014_normal_forms/levels/level_17_observer_distinguishability_pseudometric_separation.md
+        source_ref: 014_normal_forms/levels/level_17_observer_distinguishability_pseudometric_separation.md
+        prerequisites:
+        - nf_16_epistemic_quotient_normal_form
+        claims:
+        - id: nf_odnf_pseudometric_separation
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+    - cluster_id: nf_cluster_05
+      title: Topological Simplex, Discrete Hodge, Zero Duality & Regge-CDT
+      concepts:
+      - id: nf_18_topological_simplex
+        title: Topological Simplex Normal Form (TSNF) & Simplicial Complexes
+        file: education/014_normal_forms/levels/level_18_topological_simplex_normal_form.md
+        source_ref: 014_normal_forms/levels/level_18_topological_simplex_normal_form.md
+        prerequisites:
+        - nf_17_observer_distinguishability
+        claims:
+        - id: nf_tsnf_boundary_nilpotency
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_19_discrete_hodge
+        title: Discrete Hodge Normal Form (DHNF) & Combinatorial Laplacian
+        file: education/014_normal_forms/levels/level_19_discrete_hodge_canonical_normal_form.md
+        source_ref: 014_normal_forms/levels/level_19_discrete_hodge_canonical_normal_form.md
+        prerequisites:
+        - nf_18_topological_simplex
+        claims:
+        - id: nf_dhnf_harmonic_orthogonal
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_20_zero_duality_gap
+        title: Zero-Duality-Gap Normal Form (ZFNF) & Rational Certifier
+        file: education/014_normal_forms/levels/level_20_zero_duality_gap_rational_certifier.md
+        source_ref: 014_normal_forms/levels/level_20_zero_duality_gap_rational_certifier.md
+        prerequisites:
+        - nf_19_discrete_hodge
+        claims:
+        - id: nf_zfnf_exact_rational_witness
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+      - id: nf_21_regge_cdt
+        title: Regge-CDT Normal Form & Lorentzian Dynamical Triangulations
+        file: education/014_normal_forms/levels/level_21_regge_lorentzian_cdt_normal_form.md
+        source_ref: 014_normal_forms/levels/level_21_regge_lorentzian_cdt_normal_form.md
+        prerequisites:
+        - nf_20_zero_duality_gap
+        claims:
+        - id: nf_regge_cdt_bianchi
+          grade: '[Tested]'
+        retrieval:
+          due_after_days:
+          - 1
+          - 7
+          - 30
+documentation_collections:
+  - id: oewoland
+    index: documentation/011_oewoland/00_index.md
+  - id: oecogops
+    index: documentation/012_oecogops/00_index.md
+  - id: oegov
+    index: documentation/013_oegov/00_index.md
+  - id: oeos
+    index: documentation/018_oeos/00_index.md
+  - id: oeops
+    index: documentation/019_oeops/00_index.md
+local_dual_text_pairs:
+  - notebook: documentation/011_oewoland/curriculum/1200_woland_retinue_swarm_foundations/notebooks/lesson_1200_01_woland_dialectic_architecture.ipynb
+    concept: documentation/011_oewoland/curriculum/1200_woland_retinue_swarm_foundations/concepts/lesson_1200_01_woland_dialectic_architecture.md
+  - notebook: documentation/011_oewoland/curriculum/1210_gauge_break_and_prosecution/notebooks/lesson_1210_01_gauge_break_and_prosecution.ipynb
+    concept: documentation/011_oewoland/curriculum/1210_gauge_break_and_prosecution/concepts/lesson_1210_01_gauge_break_and_prosecution.md
+  - notebook: documentation/012_oecogops/curriculum/1600_cognitive_operations_foundations/notebooks/02_personality_vectors_and_affective_code_dialogue.ipynb
+    concept: documentation/012_oecogops/curriculum/1600_cognitive_operations_foundations/concepts/02_personality_vectors_and_affective_code_dialogue.md
+  - notebook: documentation/012_oecogops/curriculum/1600_cognitive_operations_foundations/notebooks/lesson_1600_01_affective_stance_modeling.ipynb
+    concept: documentation/012_oecogops/curriculum/1600_cognitive_operations_foundations/concepts/01_four_e_cognition_in_agentic_systems.md
+  - notebook: documentation/012_oecogops/curriculum/1610_epistemic_deliberation_and_cwgate/notebooks/02_deliberation_bouts_and_fail_closed_gates.ipynb
+    concept: documentation/012_oecogops/curriculum/1610_epistemic_deliberation_and_cwgate/concepts/02_deliberation_bouts_and_fail_closed_gates.md
+  - notebook: documentation/012_oecogops/curriculum/1610_epistemic_deliberation_and_cwgate/notebooks/lesson_1610_01_cwgate_disposition_analysis.ipynb
+    concept: documentation/012_oecogops/curriculum/1610_epistemic_deliberation_and_cwgate/concepts/01_cwgate_and_exploit_indicator_audits.md
+  - notebook: documentation/013_oegov/curriculum/1100_government_councils_foundations/notebooks/lesson_1100_01_councils_and_lexicon.ipynb
+    concept: documentation/013_oegov/curriculum/1100_government_councils_foundations/concepts/lesson_1100_01_councils_and_lexicon.md
+  - notebook: documentation/013_oegov/curriculum/1100_government_councils_foundations/notebooks/lesson_1100_02_prime_rules_and_direct_mandates.ipynb
+    concept: documentation/013_oegov/curriculum/1100_government_councils_foundations/concepts/lesson_1100_02_prime_rules_and_direct_mandates.md
+  - notebook: documentation/013_oegov/curriculum/1110_oeags_swarm_architecture/notebooks/lesson_1110_01_oeags_swarm_architecture.ipynb
+    concept: documentation/013_oegov/curriculum/1110_oeags_swarm_architecture/concepts/lesson_1110_01_oeags_swarm_architecture.md
+  - notebook: documentation/013_oegov/curriculum/1110_oeags_swarm_architecture/notebooks/lesson_1110_02_reconciliation_passes_and_delivery_tents.ipynb
+    concept: documentation/013_oegov/curriculum/1110_oeags_swarm_architecture/concepts/lesson_1110_02_reconciliation_passes_and_delivery_tents.md
+lesson_tracks: []

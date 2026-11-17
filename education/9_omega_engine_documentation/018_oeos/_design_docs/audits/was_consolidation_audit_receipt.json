@@ -1,0 +1,43 @@
+{
+  "snapshot_digest": "sha256:f9832b7aadb1f75e7f9dbc7be64da012f3150e56e275e2183c2ef369a96241f2",
+  "total_skills": 142,
+  "total_agents": 13,
+  "total_workflows": 3,
+  "valid_workflows": 2,
+  "workflow_findings_count": 1,
+  "missing_operations": [],
+  "unlicensed_workflow_nodes_count": 0,
+  "catalog_agent_id": "python-dev",
+  "catalog_skill_id": "techne-code-python-principal-developer",
+  "license_id": "sha256:7dfdd43d24e2d85985007140e1b585920678d9b05a1dfd8c502ec72f58e9684d",
+  "licensed_term_id": "sha256:145713a8fc084eeb8f3405d428d50e5c3a90583e6f0070063f8b48a3c6f9d902",
+  "application_receipt": {
+    "receipt_id": "receipt_ec4ce563bf14063d",
+    "licensed_term_id": "sha256:145713a8fc084eeb8f3405d428d50e5c3a90583e6f0070063f8b48a3c6f9d902",
+    "capability_id": "cap_replay_harness",
+    "capability_digest": "sha256:e157b7610e5375d525907799eb148f8d0bb30dd37e20bc2fb4fd60f64e8d751a",
+    "input_digest": "sha256:c9832f1b112a68d286f87da6a3fd5bd6549fef3ea9829f9bf8de7d7f3b7453b2",
+    "status": "SUCCESS",
+    "output_digest": "sha256:ec4ce563bf14063d66f3397e13fbeb242caa7d4e919e210244a3b5d56b533f68",
+    "execution_time_seconds": 0.00019,
+    "bytes_processed": 150,
+    "authority_effect": "None"
+  },
+  "replay_receipt": {
+    "replay_id": "replay_ec4ce563bf14063d",
+    "original_receipt_id": "receipt_ec4ce563bf14063d",
+    "verified": true,
+    "recomputed_digest": "sha256:ec4ce563bf14063d66f3397e13fbeb242caa7d4e919e210244a3b5d56b533f68",
+    "authority_effect": "None"
+  },
+  "replay_verified": true,
+  "estate_validation_status": "HOLD",
+  "evidence_status": "EVIDENCE_ONLY",
+  "nonclaims": [
+    "The shadow adapter does not execute the operation described by the licensed term.",
+    "Replay success does not clear missing operations or unlicensed workflow nodes.",
+    "execution_time_seconds is a local observation and is not replay-verified.",
+    "This receipt grants no authority and performs no promotion or cutover."
+  ],
+  "authority_effect": "None"
+}
